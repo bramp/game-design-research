@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./27_return_to_monkey_island.md) | [Next →](./29_art_styles_and_visual_affordance.md)
+[← Topic Index](../README.md) | [← Previous](./29_foolish_mortals.md) | [Next →](./31_art_styles_and_visual_affordance.md)
 
 # Chapter 4: Styles of Humor, Tone, Dialogue Craft & Localization Traps
 
@@ -172,4 +172,4 @@ Against 11,000-line extraction pipelines, multi-territory dubbing, dialect split
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./27_return_to_monkey_island.md) | [Next →](./29_art_styles_and_visual_affordance.md)
+[← Topic Index](../README.md) | [← Previous](./29_foolish_mortals.md) | [Next →](./31_art_styles_and_visual_affordance.md)

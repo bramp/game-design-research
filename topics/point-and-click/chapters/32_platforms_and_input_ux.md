@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./29_art_styles_and_visual_affordance.md) | [Next →](./31_ui_verbs_hotspots_hints_onboarding.md)
+[← Topic Index](../README.md) | [← Previous](./31_art_styles_and_visual_affordance.md) | [Next →](./33_ui_verbs_hotspots_hints_onboarding.md)
 
 # Chapter 6: Target Platforms & Input Ergonomics (Desktop, Mobile, TV/Gamepad, Handheld)
 
@@ -168,4 +168,4 @@ Cross-platform adventure excellence rests on five rules: (1) **port intent, neve
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./29_art_styles_and_visual_affordance.md) | [Next →](./31_ui_verbs_hotspots_hints_onboarding.md)
+[← Topic Index](../README.md) | [← Previous](./31_art_styles_and_visual_affordance.md) | [Next →](./33_ui_verbs_hotspots_hints_onboarding.md)

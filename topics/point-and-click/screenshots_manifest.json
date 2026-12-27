@@ -944,5 +944,63 @@
         "bytes": 328265
       }
     ]
+  },
+  "lucy_dreaming": {
+    "title": "Lucy Dreaming",
+    "images": [
+      {
+        "filename": "lucy_dreaming_01.jpg",
+        "path": "screenshots/lucy_dreaming_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532710/ss_8e8f07afb36d17d57196c7789ba602d98efd6a31.1920x1080.jpg?t=1791462537",
+        "store_url": "https://store.steampowered.com/app/1532710/",
+        "bytes": 362462
+      },
+      {
+        "filename": "lucy_dreaming_02.jpg",
+        "path": "screenshots/lucy_dreaming_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532710/ss_bfd45dfeaf39ae296ab1edee6c51591ae93b9286.1920x1080.jpg?t=1791462537",
+        "store_url": "https://store.steampowered.com/app/1532710/",
+        "bytes": 349595
+      },
+      {
+        "filename": "lucy_dreaming_03.jpg",
+        "path": "screenshots/lucy_dreaming_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532710/ss_2914f4977bbaa14a7a54cd9ddedd0929722128dc.1920x1080.jpg?t=1791462537",
+        "store_url": "https://store.steampowered.com/app/1532710/",
+        "bytes": 443219
+      }
+    ]
+  },
+  "foolish_mortals": {
+    "title": "Foolish Mortals",
+    "images": [
+      {
+        "filename": "foolish_mortals_01.jpg",
+        "path": "screenshots/foolish_mortals_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848440/ss_7caffe3e2786c4eee57b701e78cada6f79d59ff4.1920x1080.jpg?t=1787855214",
+        "store_url": "https://store.steampowered.com/app/1848440/",
+        "bytes": 756700
+      },
+      {
+        "filename": "foolish_mortals_02.jpg",
+        "path": "screenshots/foolish_mortals_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848440/ss_0769e5b3ecc8358b23b967b881d46cf3bd38a008.1920x1080.jpg?t=1787855214",
+        "store_url": "https://store.steampowered.com/app/1848440/",
+        "bytes": 679559
+      },
+      {
+        "filename": "foolish_mortals_03.jpg",
+        "path": "screenshots/foolish_mortals_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848440/ss_8e072797dea5c904125b3bcb21a70ee6aece4033.1920x1080.jpg?t=1787855214",
+        "store_url": "https://store.steampowered.com/app/1848440/",
+        "bytes": 509802
+      }
+    ]
   }
 }

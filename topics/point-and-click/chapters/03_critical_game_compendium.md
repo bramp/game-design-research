@@ -4,14 +4,14 @@
 
 ## Abstract & Historiographical Methodology
 
-This chapter catalogs and evaluates **58 landmark adventure games** spanning 48 years of commercial and independent production, from Will Crowther's PDP-10 cave simulation (1976) to Robust Games' multi-protagonist murder farce *Loco Motive* (2024). Rather than treating "point-and-click adventure" as a hermetically sealed 1990s subgenre, the survey maps six interlocking evolutionary lineages—**Classic Parser & 2D Point-and-Click**, **First-Person *Myst*-likes**, **FMV & Interactive Drama**, **Handheld Visual-Novel Hybrids**, **Episodic Choice Narratives**, and **Deduction & Narrative-RPG Hybrids**—to expose how interface reductions, puzzle structures, budget escalations, and distribution models shaped both critical reception and product longevity.
+This chapter catalogs and evaluates **60 landmark adventure games** spanning 49 years of commercial and independent production, from Will Crowther's PDP-10 cave simulation (1976) to Inklingwood Studios' 1933 Louisiana mystery *Foolish Mortals* (2025). Rather than treating "point-and-click adventure" as a hermetically sealed 1990s subgenre, the survey maps six interlocking evolutionary lineages—**Classic Parser & 2D Point-and-Click**, **First-Person *Myst*-likes**, **FMV & Interactive Drama**, **Handheld Visual-Novel Hybrids**, **Episodic Choice Narratives**, and **Deduction & Narrative-RPG Hybrids**—to expose how interface reductions, puzzle structures, budget escalations, and distribution models shaped both critical reception and product longevity.
 
 Evaluating games across half a century introduces acute measurement asymmetry. Pre-2000 releases lacked centralized digital review aggregators; where available, legacy consensus relies on archived GameRankings percentages, contemporaneous print publications (*Computer Gaming World*, *PC Gamer*, *Edge*, *Dragon*, *Zzap!64*, *CU Amiga*), and authoritative retrospective essays (*The Digital Antiquarian*). Post-2000 titles draw primarily on Metacritic normalized scores, OpenCritic recommendation rates, *Eurogamer*, and *Adventure Gamers* qualitative verdicts. Because *Adventure Gamers* replaced numeric star ratings with tiered qualitative verdicts (e.g., *Excellent*, *Very good*, *Decent*) during its 2025 site redesign, modern reviews accessed directly from the redesigned site report those exact verdicts rather than reconstructed star scores. All commercial figures, budgets, and Metacritic/GameRankings values reflect verified reporting from the cited sources; currency amounts are expressed in nominal U.S. dollars (or British pounds where originally disclosed) without unstated inflation adjustments.
 
-Structurally, the survey divides its 58 titles into two complementary tiers:
+Structurally, the survey divides its 60 titles into two complementary tiers:
 
 - **34 Detailed Critical Capsules (Section 3):** Full product-and-design critiques of landmark titles **outside** the Part III case-study roster, spanning mainframe text fiction, Sierra/LucasArts rivals and milestones, *Myst*-likes, FMV peaks and cautionary overspends, physical-media anomalies, handheld courtrooms, modern choice dramas, and post-2018 deduction games.
-- **24 Cross-Referenced Synthesis Capsules (Section 4):** Concise comparative positioning entries linking directly to the monograph's dedicated deep-dive case studies (**Chapters 3.01–3.24** in Part III), ensuring unified chronological and analytical coverage inside the Master Comparative Matrix (Section 2).
+- **26 Cross-Referenced Synthesis Capsules (Section 4):** Concise comparative positioning entries linking directly to the monograph's dedicated deep-dive case studies (**Chapters 3.01–3.26** in Part III), ensuring unified chronological and analytical coverage inside the Master Comparative Matrix (Section 2).
 
 ---
 
@@ -60,8 +60,10 @@ flowchart LR
         MI2 --> TP["Thimbleweed Park (2017)"]
         GR --> UNA["Unavowed (2018)"]
         TP --> RTMI["Return to Monkey Island (2022)"]
+        TP --> LD["Lucy Dreaming (2022)"]
         GR --> HB["Hob's Barrow (2022)"]
         DOTT --> LOM["Loco Motive (2024)"]
+        COMI --> FM["Foolish Mortals (2025)"]
     end
 
     subgraph B2["2. First-Person Myst-like"]
@@ -178,7 +180,9 @@ Entries are ordered chronologically by primary commercial release year (original
 | *The Case of the Golden Idol* | 2022 | Color Gray Games | Godot (Unity *Redux*) | Cloze Deduction | MC PC 84; Switch 93 ([Wikipedia](https://en.wikipedia.org/wiki/The_Case_of_the_Golden_Idol)) | Two-mode *Exploring/Thinking* Cloze boards & <=2-error lock | Occasional brute-forcing; grotesque looped sprites (*AG* *Decent*) |
 | *The Excavation of Hob's Barrow* | 2022 | Cloak and Dagger | AGS | Folk-Horror Adv. | MC PC 80; OpenCritic 100% rec. ([Wikipedia](https://en.wikipedia.org/wiki/The_Excavation_of_Hob%27s_Barrow)) | Grounded Victorian dread, retrospective narration & flashbacks | Purple finale glow obscures hotspots; tricky music-door clue (*AG*) |
 | *Return to Monkey Island* **[CS 3.24]** | 2022 | Terrible Toybox | Dinky engine | Modern Point-and-Click | MC PC 87/100 ([Wikipedia](https://en.wikipedia.org/wiki/Return_to_Monkey_Island)) | Progressive Hint Book, *Casual/Hard* & streamlined context cursor | Pre-release art backlash; polarizing theme-park meta ending |
+| *Lucy Dreaming* **[CS 3.25]** | 2022 | Tall Story Games | Visionaire Studio (Lua) | Retro 4-Verb Adv. | MC PC 87/100; Steam 98% ([Metacritic](https://www.metacritic.com/game/lucy-dreaming/critic-reviews/)) | Streamlined 4-verb bar, quick-travel dream/reality box & 80-hotspot room | Dense multi-dream backtracking; retro pixel niche ceiling |
 | *Loco Motive* | 2024 | Robust Games | Unity | Comedic Mystery | MC 77/100; AG 4.5/5 ([Wikipedia](https://en.wikipedia.org/wiki/Loco_Motive_(video_game))) | 3-protagonist *Rashomon* train timeline & mansion finale | Sidelined, predictable mystery; flat vs. *Golden Idol* (*Eurogamer*) |
+| *Foolish Mortals* **[CS 3.26]** | 2025 | Inklingwood Studios | Visionaire Studio | Modern 2D Point-and-Click | MC PC 90/100; Steam 94% ([Wikipedia](https://en.wikipedia.org/wiki/Foolish_Mortals)) | *Curse*-tier HD 2D art (75+ scenes), no-AI pledge & *Murphy's Diary* hints | Ambitious scope delayed launch ~2 yrs past Kickstarter target |
 
 ---
 
@@ -466,9 +470,9 @@ Entries are ordered chronologically by primary commercial release year (original
 
 ---
 
-## 4. Cross-Referenced Synthesis Capsules — 24 Part III Deep-Dive Titles
+## 4. Cross-Referenced Synthesis Capsules — 26 Part III Deep-Dive Titles
 
-The following synthesis entries complete the 58-title survey by anchoring each dedicated monograph case study (**Chapters 3.01–3.24**) inside the comparative lineage above. Full architectural teardowns, puzzle-dependency graphs, telemetry analyses, and production postmortems reside in their linked Part III chapters.
+The following synthesis entries complete the 60-title survey by anchoring each dedicated monograph case study (**Chapters 3.01–3.26**) inside the comparative lineage above. Full architectural teardowns, puzzle-dependency graphs, telemetry analyses, and production postmortems reside in their linked Part III chapters.
 
 - **CS 3.01 — *King's Quest: Quest for the Crown* (1984 / 1990 SCI):** Sierra On-Line's GAL/AGI breakthrough introduced pseudo-3D movement across 1–15 Z-axis priority bands while retaining typed parser commands, selling 100K+ copies by 1986 and anchoring the Softsel Top 20 for 30 weeks. Slow pacing, shallower riddles than Infocom prose games, and unforgiving softlocks prompted the genre's decade-long retreat from parser death traps ([Wikipedia](https://en.wikipedia.org/wiki/King%27s_Quest_I)).
 - **CS 3.02 — *Shadowgate* (1987):** ICOM's `256×171` MacVenture dungeon crawl (*Dragon* 5/5, AllGame 4/5) fused *Déjà Vu*'s icon-verb mouse UI with a first-person dying-torch survival timer. Its harsh trial-and-error lethality became the iconic foil against which *Myst*'s calm exploration and LucasArts' fairness reacted ([Wikipedia](https://en.wikipedia.org/wiki/Shadowgate)).
@@ -481,7 +485,7 @@ The following synthesis entries complete the 58-title survey by anchoring each d
 - **CS 3.09 — *Day of the Tentacle* (1993):** The final classic 9-verb SCUMM game (*CGW* 1994 Adv. GOTY tie; Remaster MC 87/100) unified three playable protagonists across **200-year epochs (-200 / 0 / +200)** inside a single mansion via Chron-O-John item flushing. Only its compact ~6-hour span and hyper-cartoon abstraction limited wider reach ([Wikipedia](https://en.wikipedia.org/wiki/Day_of_the_Tentacle)).
 - **CS 3.10 — *Gabriel Knight: Sins of the Fathers* (1993):** Jane Jensen's SCI2/SCI32 breakthrough (*CGW* 1994 Adv. GOTY tie; 2014 Unity remake MC 74) proved Sierra could deliver deeply researched, adult Gothic horror across a 10-day event-driven structure—marred chiefly by pixel hunts, blind-encounter deaths, and early SCI2 instability ([Wikipedia](https://en.wikipedia.org/wiki/Gabriel_Knight:_Sins_of_the_Fathers)).
 - **CS 3.11 — *Broken Sword: The Shadow of the Templars* (1996):** Revolution's £1M Virtual Theatre thriller (PC MC 80, iOS DC 91, *Edge* 9/10, *GameSpot* 9.2 PC) achieved European feature-film cel fidelity and a sleek smart cursor, while birthing the genre's most famous friction meme: the brutally finicky Ireland **goat puzzle** ([Wikipedia](https://en.wikipedia.org/wiki/Broken_Sword:_The_Shadow_of_the_Templars)).
-- **CS 3.12 — *Grim Fandango* (1998):** LucasArts' **GrimE** (Sith 3D + Lua) magnum opus (MC **94/100**, highest-rated title in this entire 58-game matrix) fused pre-rendered 3D noir sets with zero HUD and iconic head-turn hotspot gazing. Yet awkward **tank controls**, obtuse Rubacava puzzles, and weak retail sales signaled the end of studio-scale adventure financing ([Wikipedia](https://en.wikipedia.org/wiki/Grim_Fandango)).
+- **CS 3.12 — *Grim Fandango* (1998):** LucasArts' **GrimE** (Sith 3D + Lua) magnum opus (MC **94/100**, highest-rated title in this entire 60-game matrix) fused pre-rendered 3D noir sets with zero HUD and iconic head-turn hotspot gazing. Yet awkward **tank controls**, obtuse Rubacava puzzles, and weak retail sales signaled the end of studio-scale adventure financing ([Wikipedia](https://en.wikipedia.org/wiki/Grim_Fandango)).
 - **CS 3.13 — *The Longest Journey* (1999):** Funcom's "Stark" 2.5D epic (MC **91/100**, *GameSpot* 9.3, *IGN* 9.3) counter-programmed 3D minimalism with sprawling dual-world (*Stark*/*Arcadia*) literary scope, though unskippable monologues and its notorious inflatable **rubber-ducky** MacGyver puzzle polarized purists ([Wikipedia](https://en.wikipedia.org/wiki/The_Longest_Journey_(video_game))).
 - **CS 3.14 — *Syberia* (2002):** Benoît Sokal's Virtools 2.1 elegy (MC **82/100**, *GameSpot* 9.1) shifted the European market toward melancholic, art-forward linear rail journeys with gorgeous clockwork monuments—at the cost of vast empty backtracking screens and sparse puzzle density ([Wikipedia](https://en.wikipedia.org/wiki/Syberia_(video_game))).
 - **CS 3.15 — *Runaway: A Road Adventure* (2001/2003):** Pendulo's crisp 1024×768 cel-shaded road caper performed strongly in Europe despite mixed US reviews (MC **74/100**), ironically lending its name to **"Runaway Syndrome"**—the frustrating anti-pattern of trigger-gated item spawning and invisible pixel hunts ([Wikipedia](https://en.wikipedia.org/wiki/Runaway:_A_Road_Adventure)).
@@ -494,12 +498,14 @@ The following synthesis entries complete the 58-title survey by anchoring each d
 - **CS 3.22 — *Thimbleweed Park* (2017):** Ron Gilbert and Gary Winnick's \$626K Kickstarter homage (custom C/C++ SDL, MC **84/100**) revived 9-verb UI purism, five-character switching, *Casual/Hard* tiers, and a post-launch diegetic **4468 HintTron 3000** phone line—while exposing the modest commercial ceiling and divisive fourth-wall meta ending of strict nostalgia ([Wikipedia](https://en.wikipedia.org/wiki/Thimbleweed_Park)).
 - **CS 3.23 — *Unavowed* (2018):** Wadjet Eye's modified `640×360` AGS triumph (MC **87/100**, Switch **91/100**) injected BioWare-style party selection—2 companions per mission mutating puzzle solutions—and 6 origin identities into classic point-and-click structure, trading steep puzzle friction for high narrative replayability ([Wikipedia](https://en.wikipedia.org/wiki/Unavowed)).
 - **CS 3.24 — *Return to Monkey Island* (2022):** Gilbert's **Dinky**-engine comeback (MC **87/100**) perfected modern accessibility through a progressive in-world Hint Book, *Casual/Hard* modes, streamlined contextual cursor, and to-do log—even as toxic pre-release art-style backlash and a polarizing theme-park meta ending underscored the double-edged weight of legacy fandom ([Wikipedia](https://en.wikipedia.org/wiki/Return_to_Monkey_Island)).
+- **CS 3.25 — *Lucy Dreaming* (2022):** Tall Story Games' **Visionaire Studio** debut (£25.6K Kickstarter, MC **87/100**, Steam **98%**, 3.1% HLTB retirement) pared classic SCUMM down to a touch-friendly 4-verb bar linking ~55% surreal dreamscapes with ~45% domestic reality and an 80-hotspot bedroom—demonstrating how husband-and-wife micro-studios can sustain 8–9 hours of dry British comedy into a dark family murder mystery ([Metacritic](https://www.metacritic.com/game/lucy-dreaming/critic-reviews/)).
+- **CS 3.26 — *Foolish Mortals* (2025):** Inklingwood Studios' **Visionaire Studio** debut (£48.7K Kickstarter, 75+ Full HD hand-drawn scenes, 75,000+ words, MC **90/100** *Universal Acclaim*, Steam **94%**, 0% HLTB retirement) paired *Haunted Mansion*-inspired Imagineering pacing with an explicit no-AI pledge and dual-layer *Murphy's Diary* hints—proving boutique human-craft 2D adventures remain critically dominant despite multi-year scope risks ([Wikipedia](https://en.wikipedia.org/wiki/Foolish_Mortals)).
 
 ---
 
 ## 5. Cross-Lineage Product Synthesis & Structural Trade-Offs
 
-Viewed across all 58 titles, the critical record exposes three durable product-design trade-offs that no engine migration or art-style refresh has permanently resolved:
+Viewed across all 60 titles, the critical record exposes three durable product-design trade-offs that no engine migration or art-style refresh has permanently resolved:
 
 1. **Verb Abstraction vs. Expressive Affordance:** Every major commercial expansion followed verb compression—from *Zork*'s open-ended dictionary to *Déjà Vu*'s icons, *Full Throttle*'s pie menu, *Myst*'s single click, and *The Walking Dead*'s timed choices. Yet each compression shrank the player's sense of creative agency until *Disco Elysium* (skill-weighted dialogue), *Return of the Obra Dinn* (3D observation + ledger), and *The Case of the Golden Idol* (Cloze token synthesis) rebuilt cognitive depth *without* restoring combinatorial verb matrices.
 2. **Authorial Economy vs. Reactive Branching:** High-art narrative scripts (*Kentucky Route Zero*, *Pentiment*, *Hob's Barrow*) and high-production-value franchises (*Phantasmagoria*, *The Walking Dead*, *Syberia*) routinely hit the same cost wall: true plot branching multiplies asset costs exponentially. The most critically resilient solutions either constrained the spatial container (*Day of the Tentacle*'s single mansion, *Obra Dinn*'s single ship), shifted branching into character *interiority* (*Kentucky Route Zero*), or randomized systemic clues inside fixed locations (*Blade Runner*).
@@ -509,7 +515,7 @@ Viewed across all 58 titles, the critical record exposes three durable product-d
 
 ### References & Primary Sources
 
-*(All 75 distinct `https://` URLs listed below were verified directly via browsing or search verification during compilation; 46 were accessed via direct page browsing, with supplementary search verification for truncated lower sections and review-aggregator scores.)*
+*(All 77 distinct `https://` URLs listed below were verified directly via browsing or search verification during compilation; 48 were accessed via direct page browsing, with supplementary search verification for truncated lower sections and review-aggregator scores.)*
 
 #### Core Critical Reviews & Retrospective Essays
 1. [Adventure Gamers — *NORCO* (2022) Review](https://adventuregamers.com/games/norco)
@@ -528,67 +534,70 @@ Viewed across all 58 titles, the critical record exposes three durable product-d
 14. [Metacritic — *Monkey Island 2 Special Edition: LeChuck's Revenge* (2010)](https://www.metacritic.com/game/monkey-island-2-special-edition-lechucks-revenge/)
 15. [Metacritic — *Phoenix Wright: Ace Attorney Trilogy* (2014)](https://www.metacritic.com/game/phoenix-wright-ace-attorney-trilogy/)
 
-#### Encyclopedic Title & Engine Records (34 Detailed Capsule Titles + 24 Cross-Referenced Titles + Studio History)
-16. [Wikipedia — *Beneath a Steel Sky*](https://en.wikipedia.org/wiki/Beneath_a_Steel_Sky)
-17. [Wikipedia — *Blade Runner* (1997 video game)](https://en.wikipedia.org/wiki/Blade_Runner_(1997_video_game))
-18. [Wikipedia — *Broken Age*](https://en.wikipedia.org/wiki/Broken_Age)
-19. [Wikipedia — *Broken Sword: The Shadow of the Templars*](https://en.wikipedia.org/wiki/Broken_Sword:_The_Shadow_of_the_Templars)
-20. [Wikipedia — *Colossal Cave Adventure*](https://en.wikipedia.org/wiki/Colossal_Cave_Adventure)
-21. [Wikipedia — *Day of the Tentacle*](https://en.wikipedia.org/wiki/Day_of_the_Tentacle)
-22. [Wikipedia — *Déjà Vu* (video game)](https://en.wikipedia.org/wiki/D%C3%A9j%C3%A0_Vu_(video_game))
-23. [Wikipedia — *Deponia* (video game)](https://en.wikipedia.org/wiki/Deponia_(video_game))
-24. [Wikipedia — *Disco Elysium*](https://en.wikipedia.org/wiki/Disco_Elysium)
-25. [Wikipedia — *Edna & Harvey: The Breakout*](https://en.wikipedia.org/wiki/Edna_%26_Harvey:_The_Breakout)
-26. [Wikipedia — *Fran Bow*](https://en.wikipedia.org/wiki/Fran_Bow)
-27. [Wikipedia — *Full Throttle* (1995 video game)](https://en.wikipedia.org/wiki/Full_Throttle_(1995_video_game))
-28. [Wikipedia — *Gabriel Knight 3: Blood of the Sacred, Blood of the Damned*](https://en.wikipedia.org/wiki/Gabriel_Knight_3:_Blood_of_the_Sacred,_Blood_of_the_Damned)
-29. [Wikipedia — *Gabriel Knight: Sins of the Fathers*](https://en.wikipedia.org/wiki/Gabriel_Knight:_Sins_of_the_Fathers)
-30. [Wikipedia — *Gemini Rue*](https://en.wikipedia.org/wiki/Gemini_Rue)
-31. [Wikipedia — *Grim Fandango*](https://en.wikipedia.org/wiki/Grim_Fandango)
-32. [Wikipedia — *Hotel Dusk: Room 215*](https://en.wikipedia.org/wiki/Hotel_Dusk:_Room_215)
-33. [Wikipedia — *Indiana Jones and the Fate of Atlantis*](https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Fate_of_Atlantis)
-34. [Wikipedia — *Indiana Jones and the Last Crusade: The Graphic Adventure*](https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Last_Crusade:_The_Graphic_Adventure)
-35. [Wikipedia — *Kathy Rain*](https://en.wikipedia.org/wiki/Kathy_Rain)
-36. [Wikipedia — *Kentucky Route Zero*](https://en.wikipedia.org/wiki/Kentucky_Route_Zero)
-37. [Wikipedia — *King's Quest I*](https://en.wikipedia.org/wiki/King%27s_Quest_I)
-38. [Wikipedia — *King's Quest V*](https://en.wikipedia.org/wiki/King%27s_Quest_V)
-39. [Wikipedia — *Loco Motive* (video game)](https://en.wikipedia.org/wiki/Loco_Motive_(video_game))
-40. [Wikipedia — *Loom* (video game)](https://en.wikipedia.org/wiki/Loom_(video_game))
-41. [Wikipedia — *Lucasfilm Games* (iMUSE / ScummVM)](https://en.wikipedia.org/wiki/Lucasfilm_Games)
-42. [Wikipedia — *Machinarium*](https://en.wikipedia.org/wiki/Machinarium)
-43. [Wikipedia — *Maniac Mansion*](https://en.wikipedia.org/wiki/Maniac_Mansion)
-44. [Wikipedia — *Monkey Island 2: LeChuck's Revenge*](https://en.wikipedia.org/wiki/Monkey_Island_2:_LeChuck%27s_Revenge)
-45. [Wikipedia — *Mystery House*](https://en.wikipedia.org/wiki/Mystery_House)
-46. [Wikipedia — *Myst*](https://en.wikipedia.org/wiki/Myst)
-47. [Wikipedia — *Norco* (video game)](https://en.wikipedia.org/wiki/Norco_(video_game))
-48. [Wikipedia — *Pentiment* (video game)](https://en.wikipedia.org/wiki/Pentiment_(video_game))
-49. [Wikipedia — *Phantasmagoria* (video game)](https://en.wikipedia.org/wiki/Phantasmagoria_(video_game))
-50. [Wikipedia — *Phoenix Wright: Ace Attorney*](https://en.wikipedia.org/wiki/Phoenix_Wright:_Ace_Attorney)
-51. [Wikipedia — *Phoenix Wright: Ace Attorney Trilogy*](https://en.wikipedia.org/wiki/Phoenix_Wright:_Ace_Attorney_Trilogy)
-52. [Wikipedia — *Quest for Glory: So You Want to Be a Hero*](https://en.wikipedia.org/wiki/Quest_for_Glory:_So_You_Want_to_Be_a_Hero)
-53. [Wikipedia — *Return of the Obra Dinn*](https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn)
-54. [Wikipedia — *Return to Monkey Island*](https://en.wikipedia.org/wiki/Return_to_Monkey_Island)
-55. [Wikipedia — *Riven*](https://en.wikipedia.org/wiki/Riven)
-56. [Wikipedia — *Runaway: A Road Adventure*](https://en.wikipedia.org/wiki/Runaway:_A_Road_Adventure)
-57. [Wikipedia — *Sam & Max Hit the Road*](https://en.wikipedia.org/wiki/Sam_%26_Max_Hit_the_Road)
-58. [Wikipedia — *Sam & Max Save the World*](https://en.wikipedia.org/wiki/Sam_%26_Max_Save_the_World)
-59. [Wikipedia — *Sanitarium* (video game)](https://en.wikipedia.org/wiki/Sanitarium_(video_game))
-60. [Wikipedia — *Shadowgate*](https://en.wikipedia.org/wiki/Shadowgate)
-61. [Wikipedia — *Space Quest III*](https://en.wikipedia.org/wiki/Space_Quest_III)
-62. [Wikipedia — *Syberia* (video game)](https://en.wikipedia.org/wiki/Syberia_(video_game))
-63. [Wikipedia — *The Beast Within: A Gabriel Knight Mystery*](https://en.wikipedia.org/wiki/The_Beast_Within:_A_Gabriel_Knight_Mystery)
-64. [Wikipedia — *The Black Mirror* (video game)](https://en.wikipedia.org/wiki/The_Black_Mirror_(video_game))
-65. [Wikipedia — *The Case of the Golden Idol*](https://en.wikipedia.org/wiki/The_Case_of_the_Golden_Idol)
-66. [Wikipedia — *The Curse of Monkey Island*](https://en.wikipedia.org/wiki/The_Curse_of_Monkey_Island)
-67. [Wikipedia — *The Excavation of Hob's Barrow*](https://en.wikipedia.org/wiki/The_Excavation_of_Hob%27s_Barrow)
-68. [Wikipedia — *The Longest Journey* (video game)](https://en.wikipedia.org/wiki/The_Longest_Journey_(video_game))
-69. [Wikipedia — *The Neverhood*](https://en.wikipedia.org/wiki/The_Neverhood)
-70. [Wikipedia — *The Secret of Monkey Island*](https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island)
-71. [Wikipedia — *The Walking Dead* (video game)](https://en.wikipedia.org/wiki/The_Walking_Dead_(video_game))
-72. [Wikipedia — *Thimbleweed Park*](https://en.wikipedia.org/wiki/Thimbleweed_Park)
-73. [Wikipedia — *Unavowed*](https://en.wikipedia.org/wiki/Unavowed)
-74. [Wikipedia — *Zak McKracken and the Alien Mindbenders*](https://en.wikipedia.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders)
-75. [Wikipedia — *Zork*](https://en.wikipedia.org/wiki/Zork)
+16. [Metacritic — *Lucy Dreaming* (2022) Critic Reviews](https://www.metacritic.com/game/lucy-dreaming/critic-reviews/)
+
+#### Encyclopedic Title & Engine Records (34 Detailed Capsule Titles + 26 Cross-Referenced Titles + Studio History)
+17. [Wikipedia — *Beneath a Steel Sky*](https://en.wikipedia.org/wiki/Beneath_a_Steel_Sky)
+18. [Wikipedia — *Blade Runner* (1997 video game)](https://en.wikipedia.org/wiki/Blade_Runner_(1997_video_game))
+19. [Wikipedia — *Broken Age*](https://en.wikipedia.org/wiki/Broken_Age)
+20. [Wikipedia — *Broken Sword: The Shadow of the Templars*](https://en.wikipedia.org/wiki/Broken_Sword:_The_Shadow_of_the_Templars)
+21. [Wikipedia — *Colossal Cave Adventure*](https://en.wikipedia.org/wiki/Colossal_Cave_Adventure)
+22. [Wikipedia — *Day of the Tentacle*](https://en.wikipedia.org/wiki/Day_of_the_Tentacle)
+23. [Wikipedia — *Déjà Vu* (video game)](https://en.wikipedia.org/wiki/D%C3%A9j%C3%A0_Vu_(video_game))
+24. [Wikipedia — *Deponia* (video game)](https://en.wikipedia.org/wiki/Deponia_(video_game))
+25. [Wikipedia — *Disco Elysium*](https://en.wikipedia.org/wiki/Disco_Elysium)
+26. [Wikipedia — *Edna & Harvey: The Breakout*](https://en.wikipedia.org/wiki/Edna_%26_Harvey:_The_Breakout)
+27. [Wikipedia — *Fran Bow*](https://en.wikipedia.org/wiki/Fran_Bow)
+28. [Wikipedia — *Full Throttle* (1995 video game)](https://en.wikipedia.org/wiki/Full_Throttle_(1995_video_game))
+29. [Wikipedia — *Gabriel Knight 3: Blood of the Sacred, Blood of the Damned*](https://en.wikipedia.org/wiki/Gabriel_Knight_3:_Blood_of_the_Sacred,_Blood_of_the_Damned)
+30. [Wikipedia — *Gabriel Knight: Sins of the Fathers*](https://en.wikipedia.org/wiki/Gabriel_Knight:_Sins_of_the_Fathers)
+31. [Wikipedia — *Gemini Rue*](https://en.wikipedia.org/wiki/Gemini_Rue)
+32. [Wikipedia — *Grim Fandango*](https://en.wikipedia.org/wiki/Grim_Fandango)
+33. [Wikipedia — *Hotel Dusk: Room 215*](https://en.wikipedia.org/wiki/Hotel_Dusk:_Room_215)
+34. [Wikipedia — *Indiana Jones and the Fate of Atlantis*](https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Fate_of_Atlantis)
+35. [Wikipedia — *Indiana Jones and the Last Crusade: The Graphic Adventure*](https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Last_Crusade:_The_Graphic_Adventure)
+36. [Wikipedia — *Kathy Rain*](https://en.wikipedia.org/wiki/Kathy_Rain)
+37. [Wikipedia — *Kentucky Route Zero*](https://en.wikipedia.org/wiki/Kentucky_Route_Zero)
+38. [Wikipedia — *King's Quest I*](https://en.wikipedia.org/wiki/King%27s_Quest_I)
+39. [Wikipedia — *King's Quest V*](https://en.wikipedia.org/wiki/King%27s_Quest_V)
+40. [Wikipedia — *Loco Motive* (video game)](https://en.wikipedia.org/wiki/Loco_Motive_(video_game))
+41. [Wikipedia — *Loom* (video game)](https://en.wikipedia.org/wiki/Loom_(video_game))
+42. [Wikipedia — *Lucasfilm Games* (iMUSE / ScummVM)](https://en.wikipedia.org/wiki/Lucasfilm_Games)
+43. [Wikipedia — *Machinarium*](https://en.wikipedia.org/wiki/Machinarium)
+44. [Wikipedia — *Maniac Mansion*](https://en.wikipedia.org/wiki/Maniac_Mansion)
+45. [Wikipedia — *Monkey Island 2: LeChuck's Revenge*](https://en.wikipedia.org/wiki/Monkey_Island_2:_LeChuck%27s_Revenge)
+46. [Wikipedia — *Mystery House*](https://en.wikipedia.org/wiki/Mystery_House)
+47. [Wikipedia — *Myst*](https://en.wikipedia.org/wiki/Myst)
+48. [Wikipedia — *Norco* (video game)](https://en.wikipedia.org/wiki/Norco_(video_game))
+49. [Wikipedia — *Pentiment* (video game)](https://en.wikipedia.org/wiki/Pentiment_(video_game))
+50. [Wikipedia — *Phantasmagoria* (video game)](https://en.wikipedia.org/wiki/Phantasmagoria_(video_game))
+51. [Wikipedia — *Phoenix Wright: Ace Attorney*](https://en.wikipedia.org/wiki/Phoenix_Wright:_Ace_Attorney)
+52. [Wikipedia — *Phoenix Wright: Ace Attorney Trilogy*](https://en.wikipedia.org/wiki/Phoenix_Wright:_Ace_Attorney_Trilogy)
+53. [Wikipedia — *Quest for Glory: So You Want to Be a Hero*](https://en.wikipedia.org/wiki/Quest_for_Glory:_So_You_Want_to_Be_a_Hero)
+54. [Wikipedia — *Return of the Obra Dinn*](https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn)
+55. [Wikipedia — *Return to Monkey Island*](https://en.wikipedia.org/wiki/Return_to_Monkey_Island)
+56. [Wikipedia — *Riven*](https://en.wikipedia.org/wiki/Riven)
+57. [Wikipedia — *Runaway: A Road Adventure*](https://en.wikipedia.org/wiki/Runaway:_A_Road_Adventure)
+58. [Wikipedia — *Sam & Max Hit the Road*](https://en.wikipedia.org/wiki/Sam_%26_Max_Hit_the_Road)
+59. [Wikipedia — *Sam & Max Save the World*](https://en.wikipedia.org/wiki/Sam_%26_Max_Save_the_World)
+60. [Wikipedia — *Sanitarium* (video game)](https://en.wikipedia.org/wiki/Sanitarium_(video_game))
+61. [Wikipedia — *Shadowgate*](https://en.wikipedia.org/wiki/Shadowgate)
+62. [Wikipedia — *Space Quest III*](https://en.wikipedia.org/wiki/Space_Quest_III)
+63. [Wikipedia — *Syberia* (video game)](https://en.wikipedia.org/wiki/Syberia_(video_game))
+64. [Wikipedia — *The Beast Within: A Gabriel Knight Mystery*](https://en.wikipedia.org/wiki/The_Beast_Within:_A_Gabriel_Knight_Mystery)
+65. [Wikipedia — *The Black Mirror* (video game)](https://en.wikipedia.org/wiki/The_Black_Mirror_(video_game))
+66. [Wikipedia — *The Case of the Golden Idol*](https://en.wikipedia.org/wiki/The_Case_of_the_Golden_Idol)
+67. [Wikipedia — *The Curse of Monkey Island*](https://en.wikipedia.org/wiki/The_Curse_of_Monkey_Island)
+68. [Wikipedia — *The Excavation of Hob's Barrow*](https://en.wikipedia.org/wiki/The_Excavation_of_Hob%27s_Barrow)
+69. [Wikipedia — *The Longest Journey* (video game)](https://en.wikipedia.org/wiki/The_Longest_Journey_(video_game))
+70. [Wikipedia — *The Neverhood*](https://en.wikipedia.org/wiki/The_Neverhood)
+71. [Wikipedia — *The Secret of Monkey Island*](https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island)
+72. [Wikipedia — *The Walking Dead* (video game)](https://en.wikipedia.org/wiki/The_Walking_Dead_(video_game))
+73. [Wikipedia — *Thimbleweed Park*](https://en.wikipedia.org/wiki/Thimbleweed_Park)
+74. [Wikipedia — *Unavowed*](https://en.wikipedia.org/wiki/Unavowed)
+75. [Wikipedia — *Zak McKracken and the Alien Mindbenders*](https://en.wikipedia.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders)
+76. [Wikipedia — *Zork*](https://en.wikipedia.org/wiki/Zork)
+77. [Wikipedia — *Foolish Mortals*](https://en.wikipedia.org/wiki/Foolish_Mortals)
 
 ---
 

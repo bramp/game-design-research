@@ -5,9 +5,9 @@
   "compiled_filename": "point_and_click_adventure_thesis.md",
   "compiled_date": "2026-12-27",
   "coverage_window": "1976\u20132026",
-  "surveyed_games": 58,
-  "deep_dive_games": 24,
-  "unique_sources": 872,
+  "surveyed_games": 60,
+  "deep_dive_games": 26,
+  "unique_sources": 1028,
   "parts": [
     {
       "id": "part-i",
@@ -231,6 +231,20 @@
           "min_words": 2600,
           "min_urls": 8,
           "min_images": 2
+        },
+        {
+          "file": "28_lucy_dreaming.md",
+          "title": "Case Study 25: Lucy Dreaming (2022)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "29_foolish_mortals.md",
+          "title": "Case Study 26: Foolish Mortals (2025)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
         }
       ]
     },
@@ -239,57 +253,71 @@
       "title": "Part IV: Cross-Cutting Thematic Analysis & Senior PM Commercial Strategy",
       "chapters": [
         {
-          "file": "28_styles_of_humor_and_writing.md",
+          "file": "30_styles_of_humor_and_writing.md",
           "title": "Chapter 4: Styles of Humor, Tone, Dialogue Craft & Localization Traps",
           "min_words": 2800,
           "min_urls": 12,
           "min_images": 0
         },
         {
-          "file": "29_art_styles_and_visual_affordance.md",
+          "file": "31_art_styles_and_visual_affordance.md",
           "title": "Chapter 5: Visual & Art Styles, Hotspot Readability & Production Budgets",
           "min_words": 2800,
           "min_urls": 12,
           "min_images": 2
         },
         {
-          "file": "30_platforms_and_input_ux.md",
+          "file": "32_platforms_and_input_ux.md",
           "title": "Chapter 6: Target Platforms & Input Ergonomics (Desktop, Mobile, TV/Gamepad, Handheld)",
           "min_words": 2800,
           "min_urls": 12,
           "min_images": 0
         },
         {
-          "file": "31_ui_verbs_hotspots_hints_onboarding.md",
+          "file": "33_ui_verbs_hotspots_hints_onboarding.md",
           "title": "Chapter 7: UI/Verb Evolution, Hotspot Ergonomics, Hint Systems & Onboarding",
           "min_words": 2800,
           "min_urls": 12,
           "min_images": 2
         },
         {
-          "file": "32_audio_vo_imuse_sound_puzzles.md",
+          "file": "34_audio_vo_imuse_sound_puzzles.md",
           "title": "Chapter 8: Audio Architecture, Voice Acting Economics, Dynamic Music & Sound Puzzles",
           "min_words": 2800,
           "min_urls": 12,
           "min_images": 0
         },
         {
-          "file": "33_narrative_architecture_pacing_dead_ends.md",
+          "file": "35_narrative_architecture_pacing_dead_ends.md",
           "title": "Chapter 9: Narrative Architecture, Pacing Topologies & Failure/Dead-End Philosophy",
           "min_words": 2800,
           "min_urls": 12,
           "min_images": 0
         },
         {
-          "file": "34_engines_tooling_pipelines.md",
+          "file": "36_engines_tooling_pipelines.md",
           "title": "Chapter 10: Engine & Tooling Ecosystems, QA Automation & Production Pipelines",
           "min_words": 2800,
           "min_urls": 12,
           "min_images": 0
         },
         {
-          "file": "35_commercial_strategy_and_pm_playbook.md",
+          "file": "37_commercial_strategy_and_pm_playbook.md",
           "title": "Chapter 11: Commercial Strategy, Market Benchmarks & Senior PM Greenlight Playbook",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 0
+        },
+        {
+          "file": "38_good_puzzle_design_craft_and_theory.md",
+          "title": "Chapter 12: The Craft & Theory of Good Puzzle Design \u2014 What Works, What Fails, and How to Architect Fair Puzzles",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 0
+        },
+        {
+          "file": "39_indie_developer_path_to_success.md",
+          "title": "Chapter 13: The Indie Adventure Developer's Path to Sustainable Success \u2014 From Zero Audience to Multi-Game Studio",
           "min_words": 2800,
           "min_urls": 12,
           "min_images": 0
@@ -301,7 +329,7 @@
       "title": "Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography",
       "chapters": [
         {
-          "file": "36_synthesis_rubric_and_master_bibliography.md",
+          "file": "40_synthesis_rubric_and_master_bibliography.md",
           "title": "Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography",
           "min_words": 1200,
           "min_urls": 150,

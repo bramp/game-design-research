@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./31_ui_verbs_hotspots_hints_onboarding.md) | [Next →](./33_narrative_architecture_pacing_dead_ends.md)
+[← Topic Index](../README.md) | [← Previous](./33_ui_verbs_hotspots_hints_onboarding.md) | [Next →](./35_narrative_architecture_pacing_dead_ends.md)
 
 # Chapter 8: Audio Architecture, Voice Acting Economics, Dynamic Music & Sound Puzzles
 
@@ -201,4 +201,4 @@ From *King's Quest V*'s staff-voiced CD-ROM to *Return to Monkey Island*'s acces
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./31_ui_verbs_hotspots_hints_onboarding.md) | [Next →](./33_narrative_architecture_pacing_dead_ends.md)
+[← Topic Index](../README.md) | [← Previous](./33_ui_verbs_hotspots_hints_onboarding.md) | [Next →](./35_narrative_architecture_pacing_dead_ends.md)

@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./32_audio_vo_imuse_sound_puzzles.md) | [Next →](./34_engines_tooling_pipelines.md)
+[← Topic Index](../README.md) | [← Previous](./34_audio_vo_imuse_sound_puzzles.md) | [Next →](./36_engines_tooling_pipelines.md)
 
 # Chapter 9: Narrative Architecture, Pacing Topologies & Failure/Dead-End Philosophy
 
@@ -226,4 +226,4 @@ Across topologies, pacing, and failure models, one invariant endures: adventure 
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./32_audio_vo_imuse_sound_puzzles.md) | [Next →](./34_engines_tooling_pipelines.md)
+[← Topic Index](../README.md) | [← Previous](./34_audio_vo_imuse_sound_puzzles.md) | [Next →](./36_engines_tooling_pipelines.md)

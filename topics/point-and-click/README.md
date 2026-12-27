@@ -1,28 +1,28 @@
 # The Architecture of Point-and-Click Adventure Games (1976–2026)
 
-> **Historical Lineage, Mechanical Taxonomy, Walkthrough-Grounded Puzzle & Spatial Analysis, and Commercial Product Strategy**
+> **Historical Lineage, Mechanical Taxonomy, Walkthrough-Grounded Puzzle & Spatial Analysis, Craft Theory, Indie Growth Strategy, and Commercial Product Playbook**
 
-[← Back to Game Design Research Catalog](../../README.md) | [Full Single-File Monograph (1.6 MB)](./point_and_click_adventure_thesis.md) | [Screenshot Provenance Manifest](./screenshots_manifest.json)
+[← Back to Game Design Research Catalog](../../README.md) | [Full Single-File Monograph (1.7 MB)](./point_and_click_adventure_thesis.md) | [Screenshot Provenance Manifest](./screenshots_manifest.json)
 
 > **Note for GitHub web browsing:** Because the single-file monograph exceeds GitHub's ~1 MB Markdown preview threshold, use the **browsable per-chapter links below** to read any chapter inline with full Mermaid diagrams, LaTeX math, tables, and screenshots. Download or clone [`point_and_click_adventure_thesis.md`](./point_and_click_adventure_thesis.md) for full-text local search or LLM ingestion.
 
 ## Abstract
 
-This standalone, objective research monograph investigates fifty years of the **point-and-click adventure game**—tracing its lineage from *Colossal Cave Adventure* (1976) and *King's Quest* (1984) through the 1990s Golden Age of LucasArts, Sierra, and Revolution, the post-1998 European survival and episodic reinvention, the indie renaissance led by Amanita Design, Daedalic Entertainment, Wadjet Eye Games, and Terrible Toybox, and modern deduction and narrative-RPG hybrids (*Return of the Obra Dinn*, *Disco Elysium*, *The Case of the Golden Idol*, *Pentiment*, *NORCO*, *Blue Prince*, and *The Roottrees are Dead*).
+This standalone, objective research monograph investigates fifty years of the **point-and-click adventure game**—tracing its lineage from *Colossal Cave Adventure* (1976) and *King's Quest* (1984) through the 1990s Golden Age of LucasArts, Sierra, and Revolution, the post-1998 European survival and episodic reinvention, the indie renaissance led by Amanita Design, Daedalic Entertainment, Wadjet Eye Games, Terrible Toybox, Tall Story Games (*Lucy Dreaming*), and Inklingwood Studios (*Foolish Mortals*), and modern deduction and narrative-RPG hybrids (*Return of the Obra Dinn*, *Disco Elysium*, *The Case of the Golden Idol*, *Pentiment*, *NORCO*, *Blue Prince*, and *The Roottrees are Dead*).
 
-Every chapter is grounded in actively re-read primary and secondary sources: YouTube longplay/walkthrough references, written walkthrough archives (`StrategyWiki`, `GameFAQs`, `Universal Hint System`, `Just Adventure`, `Walkthrough King`), historical scholarship (`The Digital Antiquarian`, `Wikipedia`, `Adventure Gamers`, `Eurogamer`, `Metacritic`), developer postmortems, engine documentation, and live market/achievement telemetry.
+Every chapter is grounded in actively re-read primary and secondary sources: YouTube longplay/walkthrough references, written walkthrough archives (`StrategyWiki`, `GameFAQs`, `Universal Hint System`, `Just Adventure`, `Walkthrough King`), historical scholarship (`The Digital Antiquarian`, `Wikipedia`, `Adventure Gamers`, `Adventure Game Hotspot`, `Eurogamer`, `Metacritic`), developer postmortems, engine documentation, and live market/achievement telemetry.
 
 ## Quantitative Corpus Summary
 
 | Metric | Value |
 | :--- | :---: |
-| **Total Chapter Files** | **36** (2 History/Taxonomy · 1 Compendium · 24 Case Studies · 8 Thematic/PM · 1 Synthesis & Master Bibliography) |
-| **Total Compiled Words** | **170,710 words** (~569 academic pages at 300 words/page) |
-| **Surveyed Titles (Part II)** | **58 games** across all adventure subgenres |
-| **Full Case Studies (Part III)** | **24 games** (6 per Era × 4 Eras, 1984–2022) |
-| **Unique Verified Screenshots** | **92 files** (95 placements, pixel-inspected prior to captioning) |
-| **Mermaid Diagrams & Charts** | **42 diagrams** (24 Puzzle Dependency DAGs + 18 lineage, UX, audio, topology & PM charts) |
-| **Unique Verified Cited URLs** | **872 sources** (deduplicated & categorized in Chapter 36) |
+| **Total Chapter Files** | **40** (2 History/Taxonomy · 1 Compendium · 26 Case Studies · 10 Thematic/Craft/PM/Indie · 1 Synthesis & Master Bibliography) |
+| **Total Compiled Words** | **189,779 words** (~633 academic pages at 300 words/page; 189,048 chapter words) |
+| **Surveyed Titles (Part II)** | **60 games** across all adventure subgenres (1976–2025) |
+| **Full Case Studies (Part III)** | **26 games** (Era 1–3: 6 each · Era 4: 8, 1984–2025) |
+| **Unique Verified Screenshots** | **98 files** (101 placements, pixel-inspected prior to captioning) |
+| **Mermaid Diagrams & Charts** | **48 diagrams** (26 Puzzle Dependency DAGs + 22 lineage, UX, audio, topology, craft & PM charts) |
+| **Unique Verified Cited URLs** | **1028 sources** (deduplicated & categorized in Chapter 40) |
 
 ## Browsable Chapter Index
 
@@ -33,7 +33,7 @@ Every chapter is grounded in actively re-read primary and secondary sources: You
 
 ### Part II: Comprehensive Critical Game Survey (50+ Landmark Titles)
 
-- [Chapter 3: Critical Compendium of 50+ Landmark Adventure Games Across the Full Lineage](./chapters/03_critical_game_compendium.md) *(~13,623 words)*
+- [Chapter 3: Critical Compendium of 50+ Landmark Adventure Games Across the Full Lineage](./chapters/03_critical_game_compendium.md) *(~13,857 words)*
 
 ### Part III-A: Deep Dives — Era 1: Pioneering & Parser-to-Cursor Transition (1984–1990)
 
@@ -70,18 +70,22 @@ Every chapter is grounded in actively re-read primary and secondary sources: You
 - [Case Study 22: Thimbleweed Park (2017)](./chapters/25_thimbleweed_park.md) *(~3,380 words)*
 - [Case Study 23: Unavowed (2018)](./chapters/26_unavowed.md) *(~3,518 words)*
 - [Case Study 24: Return to Monkey Island (2022)](./chapters/27_return_to_monkey_island.md) *(~3,402 words)*
+- [Case Study 25: Lucy Dreaming (2022)](./chapters/28_lucy_dreaming.md) *(~3,641 words)*
+- [Case Study 26: Foolish Mortals (2025)](./chapters/29_foolish_mortals.md) *(~3,537 words)*
 
 ### Part IV: Cross-Cutting Thematic Analysis & Senior PM Commercial Strategy
 
-- [Chapter 4: Styles of Humor, Tone, Dialogue Craft & Localization Traps](./chapters/28_styles_of_humor_and_writing.md) *(~3,782 words)*
-- [Chapter 5: Visual & Art Styles, Hotspot Readability & Production Budgets](./chapters/29_art_styles_and_visual_affordance.md) *(~3,884 words)*
-- [Chapter 6: Target Platforms & Input Ergonomics (Desktop, Mobile, TV/Gamepad, Handheld)](./chapters/30_platforms_and_input_ux.md) *(~3,682 words)*
-- [Chapter 7: UI/Verb Evolution, Hotspot Ergonomics, Hint Systems & Onboarding](./chapters/31_ui_verbs_hotspots_hints_onboarding.md) *(~3,700 words)*
-- [Chapter 8: Audio Architecture, Voice Acting Economics, Dynamic Music & Sound Puzzles](./chapters/32_audio_vo_imuse_sound_puzzles.md) *(~3,748 words)*
-- [Chapter 9: Narrative Architecture, Pacing Topologies & Failure/Dead-End Philosophy](./chapters/33_narrative_architecture_pacing_dead_ends.md) *(~3,963 words)*
-- [Chapter 10: Engine & Tooling Ecosystems, QA Automation & Production Pipelines](./chapters/34_engines_tooling_pipelines.md) *(~6,084 words)*
-- [Chapter 11: Commercial Strategy, Market Benchmarks & Senior PM Greenlight Playbook](./chapters/35_commercial_strategy_and_pm_playbook.md) *(~6,054 words)*
+- [Chapter 4: Styles of Humor, Tone, Dialogue Craft & Localization Traps](./chapters/30_styles_of_humor_and_writing.md) *(~3,782 words)*
+- [Chapter 5: Visual & Art Styles, Hotspot Readability & Production Budgets](./chapters/31_art_styles_and_visual_affordance.md) *(~3,884 words)*
+- [Chapter 6: Target Platforms & Input Ergonomics (Desktop, Mobile, TV/Gamepad, Handheld)](./chapters/32_platforms_and_input_ux.md) *(~3,682 words)*
+- [Chapter 7: UI/Verb Evolution, Hotspot Ergonomics, Hint Systems & Onboarding](./chapters/33_ui_verbs_hotspots_hints_onboarding.md) *(~3,700 words)*
+- [Chapter 8: Audio Architecture, Voice Acting Economics, Dynamic Music & Sound Puzzles](./chapters/34_audio_vo_imuse_sound_puzzles.md) *(~3,748 words)*
+- [Chapter 9: Narrative Architecture, Pacing Topologies & Failure/Dead-End Philosophy](./chapters/35_narrative_architecture_pacing_dead_ends.md) *(~3,963 words)*
+- [Chapter 10: Engine & Tooling Ecosystems, QA Automation & Production Pipelines](./chapters/36_engines_tooling_pipelines.md) *(~6,084 words)*
+- [Chapter 11: Commercial Strategy, Market Benchmarks & Senior PM Greenlight Playbook](./chapters/37_commercial_strategy_and_pm_playbook.md) *(~6,054 words)*
+- [Chapter 12: The Craft & Theory of Good Puzzle Design — What Works, What Fails, and How to Architect Fair Puzzles](./chapters/38_good_puzzle_design_craft_and_theory.md) *(~4,923 words)*
+- [Chapter 13: The Indie Adventure Developer's Path to Sustainable Success — From Zero Audience to Multi-Game Studio](./chapters/39_indie_developer_path_to_success.md) *(~5,653 words)*
 
 ### Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography
 
-- [Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography](./chapters/36_synthesis_rubric_and_master_bibliography.md) *(~8,122 words)*
+- [Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography](./chapters/40_synthesis_rubric_and_master_bibliography.md) *(~9,224 words)*

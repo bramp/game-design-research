@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./34_engines_tooling_pipelines.md) | [Next →](./36_synthesis_rubric_and_master_bibliography.md)
+[← Topic Index](../README.md) | [← Previous](./36_engines_tooling_pipelines.md) | [Next →](./38_good_puzzle_design_craft_and_theory.md)
 
 # Chapter 11: Commercial Strategy, Market Benchmarks & Senior PM Greenlight Playbook
 
@@ -288,4 +288,4 @@ In 2026 and beyond, adventure games thrive not by shrinking costs into obscurity
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./34_engines_tooling_pipelines.md) | [Next →](./36_synthesis_rubric_and_master_bibliography.md)
+[← Topic Index](../README.md) | [← Previous](./36_engines_tooling_pipelines.md) | [Next →](./38_good_puzzle_design_craft_and_theory.md)

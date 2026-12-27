@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./33_narrative_architecture_pacing_dead_ends.md) | [Next →](./35_commercial_strategy_and_pm_playbook.md)
+[← Topic Index](../README.md) | [← Previous](./35_narrative_architecture_pacing_dead_ends.md) | [Next →](./37_commercial_strategy_and_pm_playbook.md)
 
 # Chapter 10: Engine & Tooling Ecosystems, QA Automation & Production Pipelines
 
@@ -341,4 +341,4 @@ The single costliest post-launch adventure bug is **English-text-as-key** locali
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./33_narrative_architecture_pacing_dead_ends.md) | [Next →](./35_commercial_strategy_and_pm_playbook.md)
+[← Topic Index](../README.md) | [← Previous](./35_narrative_architecture_pacing_dead_ends.md) | [Next →](./37_commercial_strategy_and_pm_playbook.md)

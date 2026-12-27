@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./30_platforms_and_input_ux.md) | [Next →](./32_audio_vo_imuse_sound_puzzles.md)
+[← Topic Index](../README.md) | [← Previous](./32_platforms_and_input_ux.md) | [Next →](./34_audio_vo_imuse_sound_puzzles.md)
 
 # Chapter 7: UI/Verb Evolution, Hotspot Ergonomics, Hint Systems & Onboarding
 
@@ -220,4 +220,4 @@ Strong zero-text openings rely on containment and gaze:
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./30_platforms_and_input_ux.md) | [Next →](./32_audio_vo_imuse_sound_puzzles.md)
+[← Topic Index](../README.md) | [← Previous](./32_platforms_and_input_ux.md) | [Next →](./34_audio_vo_imuse_sound_puzzles.md)

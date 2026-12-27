@@ -6,7 +6,7 @@ A curated collection of deep, objective, source-cited research monographs analyz
 
 | Topic | Coverage | Scope | Read Online | Compiled Edition |
 | :--- | :---: | :--- | :--- | :--- |
-| **Point-and-Click Adventure Games** | 1976–2026 | 36 chapters · 170,710 words · 58 surveyed games · 24 case studies · 92 screenshots · 42 Mermaid diagrams · 872 sources | [Browse Chapters](topics/point-and-click/README.md) | [`point_and_click_adventure_thesis.md`](topics/point-and-click/point_and_click_adventure_thesis.md) |
+| **Point-and-Click Adventure Games** | 1976–2026 | 40 chapters · 189,779 words · 60 surveyed games · 26 case studies · 98 screenshots · 48 Mermaid diagrams · 1028 sources | [Browse Chapters](topics/point-and-click/README.md) | [`point_and_click_adventure_thesis.md`](topics/point-and-click/point_and_click_adventure_thesis.md) |
 
 ## Methodology
 
@@ -32,8 +32,8 @@ game-design-research/
     └── point-and-click/
         ├── README.md            # Topic overview & browsable chapter index
         ├── topic.json           # Declarative chapter manifest
-        ├── chapters/            # 36 individual chapters (GitHub-friendly previews)
-        ├── screenshots/         # 92 verified gameplay screenshots
+        ├── chapters/            # 40 individual chapters (GitHub-friendly previews)
+        ├── screenshots/         # 98 verified gameplay screenshots
         ├── screenshots_manifest.json
         └── point_and_click_adventure_thesis.md
 ```

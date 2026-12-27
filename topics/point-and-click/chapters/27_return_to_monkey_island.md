@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./26_unavowed.md) | [Next →](./28_styles_of_humor_and_writing.md)
+[← Topic Index](../README.md) | [← Previous](./26_unavowed.md) | [Next →](./28_lucy_dreaming.md)
 
 # Case Study 24: Return to Monkey Island (2022)
 
@@ -228,4 +228,4 @@ The Code Wheel reveals a **Mêlée theme-park recreation**, **Stan**, and a ches
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./26_unavowed.md) | [Next →](./28_styles_of_humor_and_writing.md)
+[← Topic Index](../README.md) | [← Previous](./26_unavowed.md) | [Next →](./28_lucy_dreaming.md)

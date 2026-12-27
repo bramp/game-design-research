@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./28_styles_of_humor_and_writing.md) | [Next →](./30_platforms_and_input_ux.md)
+[← Topic Index](../README.md) | [← Previous](./30_styles_of_humor_and_writing.md) | [Next →](./32_platforms_and_input_ux.md)
 
 # Chapter 5: Visual & Art Styles, Hotspot Readability & Production Budgets
 
@@ -198,4 +198,4 @@ Safe HD paint-overs (*MI1:SE*) limit ideological rebellion yet invite sterile fl
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./28_styles_of_humor_and_writing.md) | [Next →](./30_platforms_and_input_ux.md)
+[← Topic Index](../README.md) | [← Previous](./30_styles_of_humor_and_writing.md) | [Next →](./32_platforms_and_input_ux.md)
