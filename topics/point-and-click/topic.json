@@ -1,0 +1,313 @@
+{
+  "slug": "point-and-click",
+  "title": "The Architecture of Point-and-Click Adventure Games (1976\u20132026)",
+  "subtitle": "Historical Lineage, Mechanical Taxonomy, Walkthrough-Grounded Puzzle & Spatial Analysis, and Commercial Product Strategy",
+  "compiled_filename": "point_and_click_adventure_thesis.md",
+  "compiled_date": "2026-12-27",
+  "coverage_window": "1976\u20132026",
+  "surveyed_games": 58,
+  "deep_dive_games": 24,
+  "unique_sources": 872,
+  "parts": [
+    {
+      "id": "part-i",
+      "title": "Part I: Historical Lineage & Mechanical Taxonomy (1976\u20132026)",
+      "chapters": [
+        {
+          "file": "01_history_of_genre.md",
+          "title": "Chapter 1: Historical Evolution of the Point-and-Click Adventure (1976\u20132026)",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 0
+        },
+        {
+          "file": "02_mechanics_taxonomy.md",
+          "title": "Chapter 2: Taxonomy of Adventure Game Mechanics \u2014 What Worked, What Failed, and Why",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 0
+        }
+      ]
+    },
+    {
+      "id": "part-ii",
+      "title": "Part II: Comprehensive Critical Game Survey (50+ Landmark Titles)",
+      "chapters": [
+        {
+          "file": "03_critical_game_compendium.md",
+          "title": "Chapter 3: Critical Compendium of 50+ Landmark Adventure Games Across the Full Lineage",
+          "min_words": 6500,
+          "min_urls": 25,
+          "min_images": 0
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-1",
+      "title": "Part III-A: Deep Dives \u2014 Era 1: Pioneering & Parser-to-Cursor Transition (1984\u20131990)",
+      "chapters": [
+        {
+          "file": "04_kings_quest_1.md",
+          "title": "Case Study 1: King's Quest: Quest for the Crown (1984 / 1990)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "05_shadowgate.md",
+          "title": "Case Study 2: Shadowgate (1987)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "06_maniac_mansion.md",
+          "title": "Case Study 3: Maniac Mansion (1987)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "07_zak_mckracken.md",
+          "title": "Case Study 4: Zak McKracken and the Alien Mindbenders (1988)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "08_last_crusade.md",
+          "title": "Case Study 5: Indiana Jones and the Last Crusade: The Graphic Adventure (1989)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "09_loom.md",
+          "title": "Case Study 6: Loom (1990)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-2",
+      "title": "Part III-B: Deep Dives \u2014 Era 2: The 1990s Golden Age (1990\u20131998)",
+      "chapters": [
+        {
+          "file": "10_secret_of_monkey_island.md",
+          "title": "Case Study 7: The Secret of Monkey Island (1990)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "11_fate_of_atlantis.md",
+          "title": "Case Study 8: Indiana Jones and the Fate of Atlantis (1992)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "12_day_of_the_tentacle.md",
+          "title": "Case Study 9: Day of the Tentacle (1993)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "13_gabriel_knight_1.md",
+          "title": "Case Study 10: Gabriel Knight: Sins of the Fathers (1993)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "14_broken_sword_1.md",
+          "title": "Case Study 11: Broken Sword: The Shadow of the Templars (1996)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "15_grim_fandango.md",
+          "title": "Case Study 12: Grim Fandango (1998)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-3",
+      "title": "Part III-C: Deep Dives \u2014 Era 3: Transition, European Survival & Episodic Reinvention (1999\u20132008)",
+      "chapters": [
+        {
+          "file": "16_the_longest_journey.md",
+          "title": "Case Study 13: The Longest Journey (1999)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "17_syberia.md",
+          "title": "Case Study 14: Syberia (2002)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "18_runaway.md",
+          "title": "Case Study 15: Runaway: A Road Adventure (2001 / 2003)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "19_the_black_mirror.md",
+          "title": "Case Study 16: The Black Mirror (2003)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "20_sam_and_max_s1.md",
+          "title": "Case Study 17: Sam & Max Save the World \u2014 Season One (2006\u20132007)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "21_edna_and_harvey.md",
+          "title": "Case Study 18: Edna & Harvey: The Breakout (2008)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-4",
+      "title": "Part III-D: Deep Dives \u2014 Era 4: Indie Renaissance & Modern Evolution (2009\u20132026)",
+      "chapters": [
+        {
+          "file": "22_machinarium.md",
+          "title": "Case Study 19: Machinarium (2009)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "23_gemini_rue.md",
+          "title": "Case Study 20: Gemini Rue (2011)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "24_deponia.md",
+          "title": "Case Study 21: Deponia (2012)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "25_thimbleweed_park.md",
+          "title": "Case Study 22: Thimbleweed Park (2017)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "26_unavowed.md",
+          "title": "Case Study 23: Unavowed (2018)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        },
+        {
+          "file": "27_return_to_monkey_island.md",
+          "title": "Case Study 24: Return to Monkey Island (2022)",
+          "min_words": 2600,
+          "min_urls": 8,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iv",
+      "title": "Part IV: Cross-Cutting Thematic Analysis & Senior PM Commercial Strategy",
+      "chapters": [
+        {
+          "file": "28_styles_of_humor_and_writing.md",
+          "title": "Chapter 4: Styles of Humor, Tone, Dialogue Craft & Localization Traps",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 0
+        },
+        {
+          "file": "29_art_styles_and_visual_affordance.md",
+          "title": "Chapter 5: Visual & Art Styles, Hotspot Readability & Production Budgets",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 2
+        },
+        {
+          "file": "30_platforms_and_input_ux.md",
+          "title": "Chapter 6: Target Platforms & Input Ergonomics (Desktop, Mobile, TV/Gamepad, Handheld)",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 0
+        },
+        {
+          "file": "31_ui_verbs_hotspots_hints_onboarding.md",
+          "title": "Chapter 7: UI/Verb Evolution, Hotspot Ergonomics, Hint Systems & Onboarding",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 2
+        },
+        {
+          "file": "32_audio_vo_imuse_sound_puzzles.md",
+          "title": "Chapter 8: Audio Architecture, Voice Acting Economics, Dynamic Music & Sound Puzzles",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 0
+        },
+        {
+          "file": "33_narrative_architecture_pacing_dead_ends.md",
+          "title": "Chapter 9: Narrative Architecture, Pacing Topologies & Failure/Dead-End Philosophy",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 0
+        },
+        {
+          "file": "34_engines_tooling_pipelines.md",
+          "title": "Chapter 10: Engine & Tooling Ecosystems, QA Automation & Production Pipelines",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 0
+        },
+        {
+          "file": "35_commercial_strategy_and_pm_playbook.md",
+          "title": "Chapter 11: Commercial Strategy, Market Benchmarks & Senior PM Greenlight Playbook",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 0
+        }
+      ]
+    },
+    {
+      "id": "part-v",
+      "title": "Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography",
+      "chapters": [
+        {
+          "file": "36_synthesis_rubric_and_master_bibliography.md",
+          "title": "Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography",
+          "min_words": 1200,
+          "min_urls": 150,
+          "min_images": 0
+        }
+      ]
+    }
+  ]
+}

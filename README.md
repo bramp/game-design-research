@@ -1,2 +1,57 @@
-# game-design-research
-In-depth, source-cited video game design, history, mechanics, and product strategy research monographs.
+# Video Game Design Research
+
+A curated collection of deep, objective, source-cited research monographs analyzing video game genres—covering historical evolution, mechanical taxonomies, walkthrough-grounded case studies, thematic craft, tooling pipelines, and Senior Product Manager commercial strategy.
+
+## Published Monographs
+
+| Topic | Coverage | Scope | Read Online | Compiled Edition |
+| :--- | :---: | :--- | :--- | :--- |
+| **Point-and-Click Adventure Games** | 1976–2026 | 36 chapters · 170,710 words · 58 surveyed games · 24 case studies · 92 screenshots · 42 Mermaid diagrams · 872 sources | [Browse Chapters](topics/point-and-click/README.md) | [`point_and_click_adventure_thesis.md`](topics/point-and-click/point_and_click_adventure_thesis.md) |
+
+## Methodology
+
+Each monograph follows a source-first research standard:
+
+- **Primary Reference Grounding:** Facts, dates, review scores, puzzle solutions, and commercial figures are verified from re-read primary walkthroughs, longplay references, developer postmortems, engine documentation, and public market data—with inline hyperlinked citations and a deduplicated master bibliography.
+- **Visual Evidence With Provenance:** Every embedded gameplay screenshot is stored locally alongside its provenance manifest (`screenshots_manifest.json`) and inspected prior to captioning.
+- **Structured Design Artifacts:** Progression topologies and puzzle dependency graphs are rendered as Mermaid diagrams alongside comparative design matrices and risk-adjusted PM greenlight rubrics.
+
+## Repository Layout
+
+```text
+game-design-research/
+├── README.md                    # Research catalog (this file)
+├── AGENTS.md                    # Standards for contributing future monographs
+├── Makefile                     # validate / audit / build targets
+├── scripts/                     # Reusable multi-topic Python tooling
+│   ├── validate_repo.py         # Checks LF, links, images, Mermaid, $, path leaks
+│   ├── audit_topic.py           # Audits word counts, URLs, images & Mermaid per topic
+│   ├── build_topic.py           # Compiles chapter files into a single-file monograph
+│   └── fetch_screenshots.py     # Steam / Wikipedia / YouTube thumbnail harvester
+└── topics/
+    └── point-and-click/
+        ├── README.md            # Topic overview & browsable chapter index
+        ├── topic.json           # Declarative chapter manifest
+        ├── chapters/            # 36 individual chapters (GitHub-friendly previews)
+        ├── screenshots/         # 92 verified gameplay screenshots
+        ├── screenshots_manifest.json
+        └── point_and_click_adventure_thesis.md
+```
+
+## Adding a New Research Topic
+
+1. Create `topics/<topic-slug>/` with `topic.json`, `README.md`, `chapters/`, and `screenshots/`.
+2. Harvest verified screenshots with provenance:
+   ```bash
+   python3 scripts/fetch_screenshots.py --topic <topic-slug> --config <games.json>
+   ```
+3. Validate formatting, links, Mermaid blocks, and chapter thresholds:
+   ```bash
+   make validate
+   make audit
+   ```
+4. Optionally rebuild the single-file compiled edition:
+   ```bash
+   python3 scripts/build_topic.py --topic <topic-slug>
+   ```
+5. Add the new monograph row to the **Published Monographs** table above.

@@ -1,0 +1,948 @@
+{
+  "kings_quest_1": {
+    "title": "King's Quest: Quest for the Crown",
+    "images": [
+      {
+        "filename": "kings_quest_1_01.jpg",
+        "path": "screenshots/kings_quest_1_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10100/ss_4977c3812af90eff68a776e8d12fe736e5454117.1920x1080.jpg?t=1481829482",
+        "store_url": "https://store.steampowered.com/app/10100/",
+        "bytes": 96671
+      },
+      {
+        "filename": "kings_quest_1_02.jpg",
+        "path": "screenshots/kings_quest_1_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10100/ss_0ff94a8749f6ea1de8083f547657cb43a9e387b3.1920x1080.jpg?t=1481829482",
+        "store_url": "https://store.steampowered.com/app/10100/",
+        "bytes": 46520
+      },
+      {
+        "filename": "kings_quest_1_03.jpg",
+        "path": "screenshots/kings_quest_1_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10100/ss_91020d4aabe769f41b20f284b713e2629c39c2f0.1920x1080.jpg?t=1481829482",
+        "store_url": "https://store.steampowered.com/app/10100/",
+        "bytes": 109217
+      },
+      {
+        "filename": "kings_quest_1_yt_PJ792E7kmKY.jpg",
+        "path": "screenshots/kings_quest_1_yt_PJ792E7kmKY.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/PJ792E7kmKY/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=PJ792E7kmKY",
+        "bytes": 148781
+      }
+    ]
+  },
+  "shadowgate": {
+    "title": "Shadowgate",
+    "images": [
+      {
+        "filename": "shadowgate_01.jpg",
+        "path": "screenshots/shadowgate_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294440/ss_651bd3544872a5309573a7466dbae4e9bfaf20e7.1920x1080.jpg?t=1654988399",
+        "store_url": "https://store.steampowered.com/app/294440/",
+        "bytes": 219523
+      },
+      {
+        "filename": "shadowgate_02.jpg",
+        "path": "screenshots/shadowgate_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294440/ss_43cd112ff493f212d2520513e740cecda0fd7651.1920x1080.jpg?t=1654988399",
+        "store_url": "https://store.steampowered.com/app/294440/",
+        "bytes": 225822
+      },
+      {
+        "filename": "shadowgate_03.jpg",
+        "path": "screenshots/shadowgate_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294440/ss_8bab7ac321b3f4e6e4a0a47b917b7848083c7c6b.1920x1080.jpg?t=1654988399",
+        "store_url": "https://store.steampowered.com/app/294440/",
+        "bytes": 237675
+      },
+      {
+        "filename": "shadowgate_yt_WfnH4CdJZdU.jpg",
+        "path": "screenshots/shadowgate_yt_WfnH4CdJZdU.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/WfnH4CdJZdU/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=WfnH4CdJZdU",
+        "bytes": 127031
+      }
+    ]
+  },
+  "maniac_mansion": {
+    "title": "Maniac Mansion",
+    "images": [
+      {
+        "filename": "maniac_mansion_01.jpg",
+        "path": "screenshots/maniac_mansion_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529890/ss_2016eb6c69e9d3e92a8e18331cefd7ad32cb13bf.1920x1080.jpg?t=1741809547",
+        "store_url": "https://store.steampowered.com/app/529890/",
+        "bytes": 129657
+      },
+      {
+        "filename": "maniac_mansion_02.jpg",
+        "path": "screenshots/maniac_mansion_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529890/ss_ec9b0f4fd1ea07c0c15a072d3f862afffff2d81d.1920x1080.jpg?t=1741809547",
+        "store_url": "https://store.steampowered.com/app/529890/",
+        "bytes": 294506
+      }
+    ]
+  },
+  "zak_mckracken": {
+    "title": "Zak McKracken and the Alien Mindbenders",
+    "images": [
+      {
+        "filename": "zak_mckracken_01.jpg",
+        "path": "screenshots/zak_mckracken_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/559070/ss_7b1450a5cb2e9081b1340686098dfece266c4a20.1920x1080.jpg?t=1741821106",
+        "store_url": "https://store.steampowered.com/app/559070/",
+        "bytes": 187837
+      },
+      {
+        "filename": "zak_mckracken_02.jpg",
+        "path": "screenshots/zak_mckracken_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/559070/ss_a84f39c3b71bb4a8a51ba48737ed0f2082e12472.1920x1080.jpg?t=1741821106",
+        "store_url": "https://store.steampowered.com/app/559070/",
+        "bytes": 246424
+      },
+      {
+        "filename": "zak_mckracken_03.jpg",
+        "path": "screenshots/zak_mckracken_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/559070/ss_d3b119b7884d2b639f0198865d3d2d904d42f7ee.1920x1080.jpg?t=1741821106",
+        "store_url": "https://store.steampowered.com/app/559070/",
+        "bytes": 179774
+      }
+    ]
+  },
+  "last_crusade": {
+    "title": "Indiana Jones and the Last Crusade: The Graphic Adventure",
+    "images": [
+      {
+        "filename": "last_crusade_01.jpg",
+        "path": "screenshots/last_crusade_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32310/ss_3bfb5c0ac127acc0b7435561772243ea1f8823c6.1920x1080.jpg?t=1741737791",
+        "store_url": "https://store.steampowered.com/app/32310/",
+        "bytes": 194102
+      },
+      {
+        "filename": "last_crusade_02.jpg",
+        "path": "screenshots/last_crusade_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32310/ss_64e35317dd2ac8ba84ee309adad3bb302fc167e4.1920x1080.jpg?t=1741737791",
+        "store_url": "https://store.steampowered.com/app/32310/",
+        "bytes": 171506
+      },
+      {
+        "filename": "last_crusade_03.jpg",
+        "path": "screenshots/last_crusade_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32310/ss_e1d522fb2fed3e44032c998bf62df458533fd282.1920x1080.jpg?t=1741737791",
+        "store_url": "https://store.steampowered.com/app/32310/",
+        "bytes": 129121
+      }
+    ]
+  },
+  "loom": {
+    "title": "Loom",
+    "images": [
+      {
+        "filename": "loom_01.jpg",
+        "path": "screenshots/loom_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32340/ss_8d7a4b03c1dcd42f90917312700156e53b5f344e.1920x1080.jpg?t=1741809404",
+        "store_url": "https://store.steampowered.com/app/32340/",
+        "bytes": 139494
+      },
+      {
+        "filename": "loom_02.jpg",
+        "path": "screenshots/loom_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32340/ss_3f3d477d6c671ffbd0fbc67ea0c03496d93320a9.1920x1080.jpg?t=1741809404",
+        "store_url": "https://store.steampowered.com/app/32340/",
+        "bytes": 145931
+      },
+      {
+        "filename": "loom_03.jpg",
+        "path": "screenshots/loom_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32340/ss_12c991472d4c46007dcadeb126cd01e2b610931d.1920x1080.jpg?t=1741809404",
+        "store_url": "https://store.steampowered.com/app/32340/",
+        "bytes": 147874
+      }
+    ]
+  },
+  "secret_of_monkey_island": {
+    "title": "The Secret of Monkey Island",
+    "images": [
+      {
+        "filename": "secret_of_monkey_island_01.jpg",
+        "path": "screenshots/secret_of_monkey_island_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32360/ss_ce07cc2b68cc3c8b02c8222d078afa975c084a39.1920x1080.jpg?t=1741729431",
+        "store_url": "https://store.steampowered.com/app/32360/",
+        "bytes": 249163
+      },
+      {
+        "filename": "secret_of_monkey_island_02.jpg",
+        "path": "screenshots/secret_of_monkey_island_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32360/ss_9c522a45914b305ebd8d672b4ed8656b983b0fcb.1920x1080.jpg?t=1741729431",
+        "store_url": "https://store.steampowered.com/app/32360/",
+        "bytes": 310827
+      },
+      {
+        "filename": "secret_of_monkey_island_03.jpg",
+        "path": "screenshots/secret_of_monkey_island_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32360/ss_e0f4cc6499fe5fe2cc01cc7314d5bf0b0158cb74.1920x1080.jpg?t=1741729431",
+        "store_url": "https://store.steampowered.com/app/32360/",
+        "bytes": 472421
+      }
+    ]
+  },
+  "fate_of_atlantis": {
+    "title": "Indiana Jones and the Fate of Atlantis",
+    "images": [
+      {
+        "filename": "fate_of_atlantis_01.jpg",
+        "path": "screenshots/fate_of_atlantis_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6010/ss_e166f6588ee19887c64b2851e836ec90c68a27d8.1920x1080.jpg?t=1571778027",
+        "store_url": "https://store.steampowered.com/app/6010/",
+        "bytes": 166978
+      },
+      {
+        "filename": "fate_of_atlantis_02.jpg",
+        "path": "screenshots/fate_of_atlantis_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6010/ss_456971115849be1ce1f4d41d7eaf3cc70c3f9ea7.1920x1080.jpg?t=1571778027",
+        "store_url": "https://store.steampowered.com/app/6010/",
+        "bytes": 224094
+      },
+      {
+        "filename": "fate_of_atlantis_03.jpg",
+        "path": "screenshots/fate_of_atlantis_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6010/ss_e653e999403f742514593ec9e2a04720d1c9fb10.1920x1080.jpg?t=1571778027",
+        "store_url": "https://store.steampowered.com/app/6010/",
+        "bytes": 153219
+      }
+    ]
+  },
+  "day_of_the_tentacle": {
+    "title": "Day of the Tentacle",
+    "images": [
+      {
+        "filename": "day_of_the_tentacle_01.jpg",
+        "path": "screenshots/day_of_the_tentacle_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388210/ss_eec1dc6305f774af4eb030437e4d37c31318f0be.1920x1080.jpg?t=1797448265",
+        "store_url": "https://store.steampowered.com/app/388210/",
+        "bytes": 376031
+      },
+      {
+        "filename": "day_of_the_tentacle_02.jpg",
+        "path": "screenshots/day_of_the_tentacle_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388210/ss_c367f5e1414d6366feceade6bd9618c667162529.1920x1080.jpg?t=1797448265",
+        "store_url": "https://store.steampowered.com/app/388210/",
+        "bytes": 251814
+      },
+      {
+        "filename": "day_of_the_tentacle_03.jpg",
+        "path": "screenshots/day_of_the_tentacle_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388210/ss_72b38cc3ba60d1ad5b9fd140b8c514a6c4d0218c.1920x1080.jpg?t=1797448265",
+        "store_url": "https://store.steampowered.com/app/388210/",
+        "bytes": 225950
+      }
+    ]
+  },
+  "gabriel_knight_1": {
+    "title": "Gabriel Knight: Sins of the Fathers",
+    "images": [
+      {
+        "filename": "gabriel_knight_1_01.jpg",
+        "path": "screenshots/gabriel_knight_1_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/262000/ss_e4fec553d65122c058f3116bd33274f9a6f74fc4.1920x1080.jpg?t=1768246448",
+        "store_url": "https://store.steampowered.com/app/262000/",
+        "bytes": 670950
+      },
+      {
+        "filename": "gabriel_knight_1_02.jpg",
+        "path": "screenshots/gabriel_knight_1_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/262000/ss_76fbf8801109da99b2973a3a56a4e61f61967040.1920x1080.jpg?t=1768246448",
+        "store_url": "https://store.steampowered.com/app/262000/",
+        "bytes": 589075
+      },
+      {
+        "filename": "gabriel_knight_1_03.jpg",
+        "path": "screenshots/gabriel_knight_1_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/262000/ss_9c779088d6ca537163a68e1a692bfab4efc9bd94.1920x1080.jpg?t=1768246448",
+        "store_url": "https://store.steampowered.com/app/262000/",
+        "bytes": 479477
+      }
+    ]
+  },
+  "broken_sword_1": {
+    "title": "Broken Sword: The Shadow of the Templars",
+    "images": [
+      {
+        "filename": "broken_sword_1_01.jpg",
+        "path": "screenshots/broken_sword_1_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57640/ss_bb797028b3e705a7836f8efa9b09793037682568.1920x1080.jpg?t=1731664132",
+        "store_url": "https://store.steampowered.com/app/57640/",
+        "bytes": 101906
+      },
+      {
+        "filename": "broken_sword_1_02.jpg",
+        "path": "screenshots/broken_sword_1_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57640/ss_c92e889f1cc2cafbcd0cc93562a9f84b7cceba61.1920x1080.jpg?t=1731664132",
+        "store_url": "https://store.steampowered.com/app/57640/",
+        "bytes": 91942
+      },
+      {
+        "filename": "broken_sword_1_03.jpg",
+        "path": "screenshots/broken_sword_1_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57640/ss_aed5e8d292efb7d268020218c154d7ab506febd8.1920x1080.jpg?t=1731664132",
+        "store_url": "https://store.steampowered.com/app/57640/",
+        "bytes": 134148
+      }
+    ]
+  },
+  "grim_fandango": {
+    "title": "Grim Fandango",
+    "images": [
+      {
+        "filename": "grim_fandango_01.jpg",
+        "path": "screenshots/grim_fandango_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/316790/ss_e57e9c5775d7f3b6748dea9388df83a0201155c8.1920x1080.jpg?t=1797448202",
+        "store_url": "https://store.steampowered.com/app/316790/",
+        "bytes": 556592
+      },
+      {
+        "filename": "grim_fandango_02.jpg",
+        "path": "screenshots/grim_fandango_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/316790/ss_26a12b801d833e3f5b930568775568523c5090b3.1920x1080.jpg?t=1797448202",
+        "store_url": "https://store.steampowered.com/app/316790/",
+        "bytes": 518311
+      },
+      {
+        "filename": "grim_fandango_03.jpg",
+        "path": "screenshots/grim_fandango_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/316790/ss_83b204e1d085f2b0eb6b1b36674c26caf47e39c0.1920x1080.jpg?t=1797448202",
+        "store_url": "https://store.steampowered.com/app/316790/",
+        "bytes": 551154
+      }
+    ]
+  },
+  "the_longest_journey": {
+    "title": "The Longest Journey",
+    "images": [
+      {
+        "filename": "the_longest_journey_01.jpg",
+        "path": "screenshots/the_longest_journey_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6310/0000001816.1920x1080.jpg?t=1675333329",
+        "store_url": "https://store.steampowered.com/app/6310/",
+        "bytes": 84466
+      },
+      {
+        "filename": "the_longest_journey_02.jpg",
+        "path": "screenshots/the_longest_journey_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6310/0000001830.1920x1080.jpg?t=1675333329",
+        "store_url": "https://store.steampowered.com/app/6310/",
+        "bytes": 76845
+      },
+      {
+        "filename": "the_longest_journey_03.jpg",
+        "path": "screenshots/the_longest_journey_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6310/0000001845.1920x1080.jpg?t=1675333329",
+        "store_url": "https://store.steampowered.com/app/6310/",
+        "bytes": 88548
+      }
+    ]
+  },
+  "syberia": {
+    "title": "Syberia",
+    "images": [
+      {
+        "filename": "syberia_01.jpg",
+        "path": "screenshots/syberia_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46500/ss_501c62765e70e40218b9f75b85be8c3f26ecf06f.1920x1080.jpg?t=1743167577",
+        "store_url": "https://store.steampowered.com/app/46500/",
+        "bytes": 71664
+      },
+      {
+        "filename": "syberia_02.jpg",
+        "path": "screenshots/syberia_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46500/ss_f4f3ed7ff9ce9b1c21e7ee0988977fac4f48dc99.1920x1080.jpg?t=1743167577",
+        "store_url": "https://store.steampowered.com/app/46500/",
+        "bytes": 61030
+      },
+      {
+        "filename": "syberia_03.jpg",
+        "path": "screenshots/syberia_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46500/ss_85f7c039593596c20e230b5611f6bc0874261b6a.1920x1080.jpg?t=1743167577",
+        "store_url": "https://store.steampowered.com/app/46500/",
+        "bytes": 105429
+      }
+    ]
+  },
+  "runaway": {
+    "title": "Runaway: A Road Adventure",
+    "images": [
+      {
+        "filename": "runaway_01.jpg",
+        "path": "screenshots/runaway_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7210/0000001553.1920x1080.jpg?t=1650986919",
+        "store_url": "https://store.steampowered.com/app/7210/",
+        "bytes": 96484
+      },
+      {
+        "filename": "runaway_02.jpg",
+        "path": "screenshots/runaway_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7210/0000001545.1920x1080.jpg?t=1650986919",
+        "store_url": "https://store.steampowered.com/app/7210/",
+        "bytes": 48236
+      },
+      {
+        "filename": "runaway_03.jpg",
+        "path": "screenshots/runaway_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7210/0000001554.1920x1080.jpg?t=1650986919",
+        "store_url": "https://store.steampowered.com/app/7210/",
+        "bytes": 215525
+      }
+    ]
+  },
+  "the_black_mirror": {
+    "title": "The Black Mirror",
+    "images": [
+      {
+        "filename": "the_black_mirror_01.jpg",
+        "path": "screenshots/the_black_mirror_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292930/ss_61c602fb02d7d6043075de4d4785767fbb352ee1.1920x1080.jpg?t=1725012260",
+        "store_url": "https://store.steampowered.com/app/292930/",
+        "bytes": 412464
+      },
+      {
+        "filename": "the_black_mirror_02.jpg",
+        "path": "screenshots/the_black_mirror_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292930/ss_79e623ab7ec670e245fab5bb1f7156459721ec31.1920x1080.jpg?t=1725012260",
+        "store_url": "https://store.steampowered.com/app/292930/",
+        "bytes": 334692
+      },
+      {
+        "filename": "the_black_mirror_03.jpg",
+        "path": "screenshots/the_black_mirror_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292930/ss_e10d872d916b78f256ee25b39f7705f28df9dd00.1920x1080.jpg?t=1725012260",
+        "store_url": "https://store.steampowered.com/app/292930/",
+        "bytes": 127601
+      }
+    ]
+  },
+  "sam_and_max_s1": {
+    "title": "Sam & Max Save the World",
+    "images": [
+      {
+        "filename": "sam_and_max_s1_01.jpg",
+        "path": "screenshots/sam_and_max_s1_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1440440/ss_864f54ab5367c0478c5fa88e1613022ebe6a90f0.1920x1080.jpg?t=1744441844",
+        "store_url": "https://store.steampowered.com/app/1440440/",
+        "bytes": 482711
+      },
+      {
+        "filename": "sam_and_max_s1_02.jpg",
+        "path": "screenshots/sam_and_max_s1_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1440440/ss_21f02902d024861762c9c11f5d72a47481995b76.1920x1080.jpg?t=1744441844",
+        "store_url": "https://store.steampowered.com/app/1440440/",
+        "bytes": 344356
+      },
+      {
+        "filename": "sam_and_max_s1_03.jpg",
+        "path": "screenshots/sam_and_max_s1_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1440440/ss_4ba31c272bc711828fa82fbd9befc01a371ba161.1920x1080.jpg?t=1744441844",
+        "store_url": "https://store.steampowered.com/app/1440440/",
+        "bytes": 318451
+      }
+    ]
+  },
+  "edna_and_harvey": {
+    "title": "Edna & Harvey: The Breakout",
+    "images": [
+      {
+        "filename": "edna_and_harvey_01.jpg",
+        "path": "screenshots/edna_and_harvey_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/959000/ss_c29661374f5b086e84be8928b31b5d3e01b44ade.1920x1080.jpg?t=1793983553",
+        "store_url": "https://store.steampowered.com/app/959000/",
+        "bytes": 496046
+      },
+      {
+        "filename": "edna_and_harvey_02.jpg",
+        "path": "screenshots/edna_and_harvey_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/959000/ss_f0f7d8a7489720908ed6f03e8da0e84d91c2195b.1920x1080.jpg?t=1793983553",
+        "store_url": "https://store.steampowered.com/app/959000/",
+        "bytes": 500087
+      },
+      {
+        "filename": "edna_and_harvey_03.jpg",
+        "path": "screenshots/edna_and_harvey_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/959000/ss_b8c2a407250ad1166dffc8dba648df19158f0215.1920x1080.jpg?t=1793983553",
+        "store_url": "https://store.steampowered.com/app/959000/",
+        "bytes": 348712
+      }
+    ]
+  },
+  "machinarium": {
+    "title": "Machinarium",
+    "images": [
+      {
+        "filename": "machinarium_01.jpg",
+        "path": "screenshots/machinarium_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40700/f44684bc76b27d5b2b2ad4b9d5a02f50ce95da70/ss_f44684bc76b27d5b2b2ad4b9d5a02f50ce95da70.1920x1080.jpg?t=1791501193",
+        "store_url": "https://store.steampowered.com/app/40700/",
+        "bytes": 571245
+      },
+      {
+        "filename": "machinarium_02.jpg",
+        "path": "screenshots/machinarium_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40700/b9653237bc75083e9d599b1945dd91d1b938b951/ss_b9653237bc75083e9d599b1945dd91d1b938b951.1920x1080.jpg?t=1791501193",
+        "store_url": "https://store.steampowered.com/app/40700/",
+        "bytes": 635893
+      },
+      {
+        "filename": "machinarium_03.jpg",
+        "path": "screenshots/machinarium_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40700/4c80c59942ec093ef0377e7f885a91f900ed601c/ss_4c80c59942ec093ef0377e7f885a91f900ed601c.1920x1080.jpg?t=1791501193",
+        "store_url": "https://store.steampowered.com/app/40700/",
+        "bytes": 351909
+      }
+    ]
+  },
+  "gemini_rue": {
+    "title": "Gemini Rue",
+    "images": [
+      {
+        "filename": "gemini_rue_01.jpg",
+        "path": "screenshots/gemini_rue_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/80310/ss_83c82fa4df8648205470a700b41e2e0de08de8d5.1920x1080.jpg?t=1789377818",
+        "store_url": "https://store.steampowered.com/app/80310/",
+        "bytes": 96669
+      },
+      {
+        "filename": "gemini_rue_02.jpg",
+        "path": "screenshots/gemini_rue_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/80310/ss_8d096dc265c065a526595c50b77ee073a2d319d0.1920x1080.jpg?t=1789377818",
+        "store_url": "https://store.steampowered.com/app/80310/",
+        "bytes": 80799
+      },
+      {
+        "filename": "gemini_rue_03.jpg",
+        "path": "screenshots/gemini_rue_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/80310/ss_5b054bf958d5f3d64f84c7fe23061e24d6c8472f.1920x1080.jpg?t=1789377818",
+        "store_url": "https://store.steampowered.com/app/80310/",
+        "bytes": 88505
+      }
+    ]
+  },
+  "deponia": {
+    "title": "Deponia",
+    "images": [
+      {
+        "filename": "deponia_01.jpg",
+        "path": "screenshots/deponia_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/ss_5f5dd80ad681eb78c05e1e8a75be9a99facb1deb.1920x1080.jpg?t=1793896446",
+        "store_url": "https://store.steampowered.com/app/214340/",
+        "bytes": 479728
+      },
+      {
+        "filename": "deponia_02.jpg",
+        "path": "screenshots/deponia_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/ss_93eab97e0a0a7d3178dcf468c36d3a3efde2997b.1920x1080.jpg?t=1793896446",
+        "store_url": "https://store.steampowered.com/app/214340/",
+        "bytes": 574443
+      },
+      {
+        "filename": "deponia_03.jpg",
+        "path": "screenshots/deponia_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/ss_cafd2de848bb46f43b686be03a3f3db66d5296c9.1920x1080.jpg?t=1793896446",
+        "store_url": "https://store.steampowered.com/app/214340/",
+        "bytes": 265546
+      }
+    ]
+  },
+  "thimbleweed_park": {
+    "title": "Thimbleweed Park",
+    "images": [
+      {
+        "filename": "thimbleweed_park_01.jpg",
+        "path": "screenshots/thimbleweed_park_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/569860/ss_16835791fa0280b2fc46f77e0744e910a24b34f1.1920x1080.jpg?t=1667234024",
+        "store_url": "https://store.steampowered.com/app/569860/",
+        "bytes": 484589
+      },
+      {
+        "filename": "thimbleweed_park_02.jpg",
+        "path": "screenshots/thimbleweed_park_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/569860/ss_758d194b730513ac00717fd3e0de8db4832366e4.1920x1080.jpg?t=1667234024",
+        "store_url": "https://store.steampowered.com/app/569860/",
+        "bytes": 526733
+      },
+      {
+        "filename": "thimbleweed_park_03.jpg",
+        "path": "screenshots/thimbleweed_park_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/569860/ss_e4baeb6fa8ea438ae9cff71dc4eeb327e2529e4b.1920x1080.jpg?t=1667234024",
+        "store_url": "https://store.steampowered.com/app/569860/",
+        "bytes": 447304
+      }
+    ]
+  },
+  "unavowed": {
+    "title": "Unavowed",
+    "images": [
+      {
+        "filename": "unavowed_01.jpg",
+        "path": "screenshots/unavowed_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/336140/ss_d96197eb3174fa812b13dee16a5374b39efb6a6e.1920x1080.jpg?t=1728040693",
+        "store_url": "https://store.steampowered.com/app/336140/",
+        "bytes": 321725
+      },
+      {
+        "filename": "unavowed_02.jpg",
+        "path": "screenshots/unavowed_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/336140/ss_863a69b20f24c29df9376d50904611e2473133bd.1920x1080.jpg?t=1728040693",
+        "store_url": "https://store.steampowered.com/app/336140/",
+        "bytes": 424601
+      },
+      {
+        "filename": "unavowed_03.jpg",
+        "path": "screenshots/unavowed_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/336140/ss_13682470c5d11e20068603d2d2bcb8f7e67d2af7.1920x1080.jpg?t=1728040693",
+        "store_url": "https://store.steampowered.com/app/336140/",
+        "bytes": 331091
+      }
+    ]
+  },
+  "return_to_monkey_island": {
+    "title": "Return to Monkey Island",
+    "images": [
+      {
+        "filename": "return_to_monkey_island_01.jpg",
+        "path": "screenshots/return_to_monkey_island_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060130/ss_bd989f1025e559eec8d6993666323c9d06181a04.1920x1080.jpg?t=1711536318",
+        "store_url": "https://store.steampowered.com/app/2060130/",
+        "bytes": 279282
+      },
+      {
+        "filename": "return_to_monkey_island_02.jpg",
+        "path": "screenshots/return_to_monkey_island_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060130/ss_ebae963e0be47f12388ab995d07f461d4462087e.1920x1080.jpg?t=1711536318",
+        "store_url": "https://store.steampowered.com/app/2060130/",
+        "bytes": 172878
+      },
+      {
+        "filename": "return_to_monkey_island_03.jpg",
+        "path": "screenshots/return_to_monkey_island_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060130/ss_81959063916a2e57b9d9749de6c49dce62e608a8.1920x1080.jpg?t=1711536318",
+        "store_url": "https://store.steampowered.com/app/2060130/",
+        "bytes": 432221
+      }
+    ]
+  },
+  "myst": {
+    "title": "Myst",
+    "images": [
+      {
+        "filename": "myst_01.jpg",
+        "path": "screenshots/myst_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63660/a1a1236417d422db9ab6b38ab5bd79a310214728/ss_a1a1236417d422db9ab6b38ab5bd79a310214728.1920x1080.jpg?t=1773701726",
+        "store_url": "https://store.steampowered.com/app/63660/",
+        "bytes": 271052
+      }
+    ]
+  },
+  "curse_of_monkey_island": {
+    "title": "The Curse of Monkey Island",
+    "images": [
+      {
+        "filename": "curse_of_monkey_island_01.jpg",
+        "path": "screenshots/curse_of_monkey_island_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730820/ss_1b6676555bea593e7cfb9a2ac9d45fa8bd549eef.1920x1080.jpg?t=1683094733",
+        "store_url": "https://store.steampowered.com/app/730820/",
+        "bytes": 77645
+      }
+    ]
+  },
+  "the_neverhood": {
+    "title": "The Neverhood",
+    "images": [
+      {
+        "filename": "the_neverhood_yt_Tok7cRwNqqg.jpg",
+        "path": "screenshots/the_neverhood_yt_Tok7cRwNqqg.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/Tok7cRwNqqg/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=Tok7cRwNqqg",
+        "bytes": 135494
+      }
+    ]
+  },
+  "obra_dinn": {
+    "title": "Return of the Obra Dinn",
+    "images": [
+      {
+        "filename": "obra_dinn_01.jpg",
+        "path": "screenshots/obra_dinn_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_7dd3476ace2170e134141e487f9491d4c9d094f3.1920x1080.jpg?t=1686697594",
+        "store_url": "https://store.steampowered.com/app/653530/",
+        "bytes": 156570
+      },
+      {
+        "filename": "obra_dinn_02.jpg",
+        "path": "screenshots/obra_dinn_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_63206a87c60ff7b4a5e22d98f10b426a6789981d.1920x1080.jpg?t=1686697594",
+        "store_url": "https://store.steampowered.com/app/653530/",
+        "bytes": 658104
+      }
+    ]
+  },
+  "disco_elysium": {
+    "title": "Disco Elysium",
+    "images": [
+      {
+        "filename": "disco_elysium_01.jpg",
+        "path": "screenshots/disco_elysium_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_b3694e99ffdb686d1bbbbe16a540d3d2ccd509c4.1920x1080.jpg?t=1780913406",
+        "store_url": "https://store.steampowered.com/app/632470/",
+        "bytes": 635652
+      }
+    ]
+  },
+  "golden_idol": {
+    "title": "The Case of the Golden Idol",
+    "images": [
+      {
+        "filename": "golden_idol_01.jpg",
+        "path": "screenshots/golden_idol_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677770/ss_ca307de7f24032327368d7d1718833331e481cc8.1920x1080.jpg?t=1796664144",
+        "store_url": "https://store.steampowered.com/app/1677770/",
+        "bytes": 510505
+      }
+    ]
+  },
+  "pentiment": {
+    "title": "Pentiment",
+    "images": [
+      {
+        "filename": "pentiment_01.jpg",
+        "path": "screenshots/pentiment_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205520/ss_115917c4fe73896ec794b7e8e1795db02f33a11b.1920x1080.jpg?t=1759874806",
+        "store_url": "https://store.steampowered.com/app/1205520/",
+        "bytes": 650601
+      }
+    ]
+  },
+  "norco": {
+    "title": "NORCO",
+    "images": [
+      {
+        "filename": "norco_01.jpg",
+        "path": "screenshots/norco_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1221250/ss_665735a220bfddfeabd16bb50ca27ab6c42e75a1.1920x1080.jpg?t=1784575011",
+        "store_url": "https://store.steampowered.com/app/1221250/",
+        "bytes": 287893
+      }
+    ]
+  },
+  "the_walking_dead": {
+    "title": "The Walking Dead",
+    "images": [
+      {
+        "filename": "the_walking_dead_01.jpg",
+        "path": "screenshots/the_walking_dead_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/207610/ss_7a2c18f45ed5c6464ae803ae49c32bf3717ae375.1920x1080.jpg?t=1729702559",
+        "store_url": "https://store.steampowered.com/app/207610/",
+        "bytes": 407721
+      }
+    ]
+  },
+  "kentucky_route_zero": {
+    "title": "Kentucky Route Zero",
+    "images": [
+      {
+        "filename": "kentucky_route_zero_01.jpg",
+        "path": "screenshots/kentucky_route_zero_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/231200/ss_86f61b9478c321fd10ab4b8a75c92111138da563.1920x1080.jpg?t=1692292539",
+        "store_url": "https://store.steampowered.com/app/231200/",
+        "bytes": 231500
+      }
+    ]
+  },
+  "beneath_a_steel_sky": {
+    "title": "Beneath a Steel Sky",
+    "images": [
+      {
+        "filename": "beneath_a_steel_sky_01.jpg",
+        "path": "screenshots/beneath_a_steel_sky_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1368340/ss_40be8d1628a82ae170d9f3c7887e43b10dbb0566.1920x1080.jpg?t=1752409966",
+        "store_url": "https://store.steampowered.com/app/1368340/",
+        "bytes": 103562
+      }
+    ]
+  },
+  "full_throttle": {
+    "title": "Full Throttle",
+    "images": [
+      {
+        "filename": "full_throttle_01.jpg",
+        "path": "screenshots/full_throttle_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/228360/ss_91184993610689f35d733158afdc7bdbadb40fb5.1920x1080.jpg?t=1797448112",
+        "store_url": "https://store.steampowered.com/app/228360/",
+        "bytes": 380062
+      }
+    ]
+  },
+  "sam_and_max_hit_road": {
+    "title": "Sam & Max Hit the Road",
+    "images": [
+      {
+        "filename": "sam_and_max_hit_road_01.jpg",
+        "path": "screenshots/sam_and_max_hit_road_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/355170/ss_9fe242903da2e4a994f3605649e0b6ac8d23f6a6.1920x1080.jpg?t=1741810817",
+        "store_url": "https://store.steampowered.com/app/355170/",
+        "bytes": 229191
+      }
+    ]
+  },
+  "fran_bow": {
+    "title": "Fran Bow",
+    "images": [
+      {
+        "filename": "fran_bow_01.jpg",
+        "path": "screenshots/fran_bow_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_bcdd843d50cea0d8f6ba4d1eb9b1a4006a2dbc9a.1920x1080.jpg?t=1693287362",
+        "store_url": "https://store.steampowered.com/app/362680/",
+        "bytes": 69978
+      }
+    ]
+  },
+  "hobs_barrow": {
+    "title": "The Excavation of Hob's Barrow",
+    "images": [
+      {
+        "filename": "hobs_barrow_01.jpg",
+        "path": "screenshots/hobs_barrow_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182310/ss_1cbde44706c0f43e70dfa9470e7eae637a3997ce.1920x1080.jpg?t=1795026392",
+        "store_url": "https://store.steampowered.com/app/1182310/",
+        "bytes": 124451
+      }
+    ]
+  },
+  "monkey_island_2": {
+    "title": "Monkey Island 2: LeChuck's Revenge",
+    "images": [
+      {
+        "filename": "monkey_island_2_01.jpg",
+        "path": "screenshots/monkey_island_2_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32460/ss_7eedb54be0b334d5e99dabecfb5425d1e60fcac2.1920x1080.jpg?t=1741809770",
+        "store_url": "https://store.steampowered.com/app/32460/",
+        "bytes": 88544
+      }
+    ]
+  },
+  "ace_attorney": {
+    "title": "Phoenix Wright: Ace Attorney",
+    "images": [
+      {
+        "filename": "ace_attorney_01.jpg",
+        "path": "screenshots/ace_attorney_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/ss_4d25ad6f263d48f04550c8ed0d4e787e5a1b6080.1920x1080.jpg?t=1768866317",
+        "store_url": "https://store.steampowered.com/app/787480/",
+        "bytes": 364047
+      }
+    ]
+  },
+  "broken_age": {
+    "title": "Broken Age",
+    "images": [
+      {
+        "filename": "broken_age_01.jpg",
+        "path": "screenshots/broken_age_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/232790/ss_50d2f768497d2e3d9a172c5c98e74066ee8ab1ab.1920x1080.jpg?t=1797448123",
+        "store_url": "https://store.steampowered.com/app/232790/",
+        "bytes": 328265
+      }
+    ]
+  }
+}

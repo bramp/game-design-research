@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Validate all Markdown and JSON files in the game-design-research repository.
+
+Checks:
+1. LF line endings only (no CRLF).
+2. All relative Markdown links and image paths resolve to existing files on disk.
+3. All Mermaid code blocks use supported headers and contain no raw HTML tags.
+4. No stray unescaped currency '$' outside code blocks, inline code, $$...$$, and inline LaTeX math.
+5. No leaked local machine paths (home directories or IDE cache folders).
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+MD_LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
+MERMAID_RE = re.compile(r"```mermaid\s*\n(.*?)```", re.DOTALL)
+INLINE_MATH_RE = re.compile(r"(?<!\\)\$(?!\s)([^$\n]*[\\_^=][^$\n]*?)(?<!\s)(?<!\\)\$")
+VALID_MERMAID_HEADERS = (
+    "flowchart ",
+    "graph ",
+    "sequenceDiagram",
+    "stateDiagram-v2",
+    "xychart-beta",
+)
+HTML_TAG_RE = re.compile(r"<br\s*/?>|<b>|</b>|<i>|</i>|<div>|</div>|<span>|</span>", re.IGNORECASE)
+LEAK_PATTERNS = (
+    re.compile(r"/home/" + r"antigravity"),
+    re.compile(r"\.gemini/" + r"jetski"),
+    re.compile(r"/Users/"),
+)
+
+
+def iter_files(suffixes: tuple[str, ...]) -> list[Path]:
+    files: list[Path] = []
+    for p in sorted(REPO_ROOT.rglob("*")):
+        if ".git" in p.parts or "__pycache__" in p.parts:
+            continue
+        if p.is_file() and p.suffix.lower() in suffixes:
+            files.append(p)
+    return files
+
+
+def check_markdown(path: Path) -> list[str]:
+    errs: list[str] = []
+    rel = path.relative_to(REPO_ROOT)
+    raw_bytes = path.read_bytes()
+    if b"\r\n" in raw_bytes:
+        errs.append(f"{rel}: contains CRLF line endings")
+
+    text = raw_bytes.decode("utf-8", errors="replace")
+
+    for pat in LEAK_PATTERNS:
+        if pat.search(text):
+            errs.append(f"{rel}: contains leaked local path matching {pat.pattern!r}")
+
+    # Strip fenced code blocks before link and dollar checks
+    lines = text.splitlines()
+    in_fence = False
+    in_display_math = False
+    non_code_lines: list[tuple[int, str]] = []
+    for ln_no, line in enumerate(lines, 1):
+        st = line.lstrip()
+        if st.startswith("```"):
+            in_fence = not in_fence
+            continue
+        if in_fence:
+            continue
+        if st.startswith("$$"):
+            if st.rstrip().count("$$") == 1:
+                in_display_math = not in_display_math
+            continue
+        if in_display_math:
+            continue
+        non_code_lines.append((ln_no, line))
+
+    # Relative link / image checks (skip inline backtick spans)
+    for ln_no, line in non_code_lines:
+        parts = re.split(r"(`[^`]*`)", line)
+        for idx, part in enumerate(parts):
+            if idx % 2 == 1:
+                continue
+            for m in MD_LINK_RE.finditer(part):
+                target = m.group(1).strip()
+                if not target or target.startswith(("http://", "https://", "mailto:", "#")):
+                    continue
+                path_part = target.split("#", 1)[0].split("?", 1)[0]
+                if not path_part:
+                    continue
+                resolved = (path.parent / path_part).resolve()
+                if not resolved.exists():
+                    errs.append(f"{rel}:{ln_no}: broken relative link -> {target}")
+            # Currency $ check
+            no_math = INLINE_MATH_RE.sub("", part)
+            for dm in re.finditer(r"(?<!\\)\$", no_math):
+                ctx = no_math[max(0, dm.start() - 8) : dm.end() + 16]
+                errs.append(f"{rel}:{ln_no}: stray unescaped '$' -> {ctx!r}")
+
+    # Mermaid checks
+    for idx, blk in enumerate(MERMAID_RE.findall(text), 1):
+        blk_lines = [ln.strip() for ln in blk.splitlines() if ln.strip() and not ln.strip().startswith("%%")]
+        if not blk_lines or not any(blk_lines[0].startswith(h) for h in VALID_MERMAID_HEADERS):
+            errs.append(f"{rel}: mermaid #{idx} invalid header: {blk_lines[0] if blk_lines else 'EMPTY'}")
+        if HTML_TAG_RE.search(blk):
+            errs.append(f"{rel}: mermaid #{idx} contains raw HTML tag")
+
+    return errs
+
+
+def check_json(path: Path) -> list[str]:
+    errs: list[str] = []
+    rel = path.relative_to(REPO_ROOT)
+    raw = path.read_bytes()
+    if b"\r\n" in raw:
+        errs.append(f"{rel}: contains CRLF line endings")
+    text = raw.decode("utf-8", errors="replace")
+    for pat in LEAK_PATTERNS:
+        if pat.search(text):
+            errs.append(f"{rel}: contains leaked local path matching {pat.pattern!r}")
+    try:
+        json.loads(text)
+    except json.JSONDecodeError as exc:
+        errs.append(f"{rel}: invalid JSON ({exc})")
+    return errs
+
+
+def main() -> int:
+    md_files = iter_files((".md",))
+    json_files = iter_files((".json",))
+    py_files = iter_files((".py",))
+    errors: list[str] = []
+
+    for f in md_files:
+        errors.extend(check_markdown(f))
+    for f in json_files:
+        errors.extend(check_json(f))
+    for f in py_files:
+        raw = f.read_bytes()
+        rel = f.relative_to(REPO_ROOT)
+        if b"\r\n" in raw:
+            errors.append(f"{rel}: contains CRLF line endings")
+        if f.name == "validate_repo.py":
+            continue
+        text = raw.decode("utf-8", errors="replace")
+        for pat in LEAK_PATTERNS:
+            if pat.search(text):
+                errors.append(f"{rel}: contains leaked local path matching {pat.pattern!r}")
+
+    print(f"Validated {len(md_files)} Markdown, {len(json_files)} JSON, and {len(py_files)} Python files.")
+    if errors:
+        print(f"FAILED with {len(errors)} error(s):")
+        for e in errors[:50]:
+            print(f"  - {e}")
+        return 1
+    print("PASS: zero validation errors.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
