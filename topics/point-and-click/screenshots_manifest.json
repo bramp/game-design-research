@@ -1002,5 +1002,65 @@
         "bytes": 509802
       }
     ]
+  },
+  "blue_prince": {
+    "title": "Blue Prince",
+    "images": [
+      {
+        "filename": "blue_prince_01.jpg",
+        "path": "screenshots/blue_prince_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/ss_7f4511e2454604568f545436f36674451fed6353.1920x1080.jpg?t=1794319403",
+        "store_url": "https://store.steampowered.com/app/1569580/",
+        "bytes": 492244
+      },
+      {
+        "filename": "blue_prince_02.jpg",
+        "path": "screenshots/blue_prince_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/ss_7ec816e88c44f30e9de7578132091728713d5944.1920x1080.jpg?t=1794319403",
+        "store_url": "https://store.steampowered.com/app/1569580/",
+        "bytes": 532966
+      }
+    ]
+  },
+  "world_of_horror": {
+    "title": "WORLD OF HORROR",
+    "images": [
+      {
+        "filename": "world_of_horror_01.jpg",
+        "path": "screenshots/world_of_horror_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/913740/ss_26f4f9ee59f216ec84d3c9c901743c175ba3a9c3.1920x1080.jpg?t=1793976560",
+        "store_url": "https://store.steampowered.com/app/913740/",
+        "bytes": 618668
+      }
+    ]
+  },
+  "shadows_of_doubt": {
+    "title": "Shadows of Doubt",
+    "images": [
+      {
+        "filename": "shadows_of_doubt_01.jpg",
+        "path": "screenshots/shadows_of_doubt_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/986130/ss_ca595338d1dcb9ae46601ef917bbe38ade9119c4.1920x1080.jpg?t=1797259029",
+        "store_url": "https://store.steampowered.com/app/986130/",
+        "bytes": 668085
+      }
+    ]
+  },
+  "overboard": {
+    "title": "Overboard!",
+    "images": [
+      {
+        "filename": "overboard_01.jpg",
+        "path": "screenshots/overboard_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1546920/ss_cd060d7a463f78e707173e18370f54adb55ef181.1920x1080.jpg?t=1741784169",
+        "store_url": "https://store.steampowered.com/app/1546920/",
+        "bytes": 330810
+      }
+    ]
   }
 }

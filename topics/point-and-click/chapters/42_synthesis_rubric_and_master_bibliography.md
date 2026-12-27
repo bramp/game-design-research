@@ -1,0 +1,1225 @@
+[← Topic Index](../README.md) | [← Previous](./41_ai_tools_landscape_and_consumer_expectations.md)
+
+# Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography
+
+## Executive Design & Commercial Synthesis
+
+Synthesizing 50 years of design history (Chapter 1), 60 surveyed landmark titles (Chapter 3), 26 exhaustive walkthrough-grounded case studies (Part III), and 12 thematic, puzzle-craft, commercial/indie, procedural-hybrid, and AI-economics investigations (Part IV) yields **seven overarching structural laws** governing point-and-click adventure games in the modern market:
+
+1. **The Verb-Bar Ceiling Is Real, But Puzzle Pleasure Is Eternal.** Across the 1984–2022 lineage, interface friction systematically shifted downward—from 2-word text parsers (*King's Quest I*) to 15-verb SCUMM (*Maniac Mansion*, *Zak McKracken*), 9-verb SCUMM (*Monkey Island*, *Day of the Tentacle*), icon bars (*Gabriel Knight*, *Sam & Max Hit the Road*), verb coins (*Full Throttle*, *Curse of Monkey Island*), 2-button smart cursors (*Broken Sword*), wordless thought bubbles (*Machinarium*), and smart 2-verb previews (*Return to Monkey Island*). Yet stripping verbs never killed the *cognitive joy* of lateral synthesis; it merely stopped players from fighting syntax. Commercially, however, 2025 Steam genre metrics prove pure nostalgic verb-bar clones face severe breakout odds (0.18% reaching 1,000 reviews; Chapter 11), whereas **deduction, folk/cosmic horror, tactile craft, and RPG-adjacent hybrids** routinely capture multiples of that audience.
+2. **Spatial & Dependency Architecture Determines Pacing More Than Writing Quality.** Ron Gilbert's 1989 diagnosis—*caging* the player inside narrow linear bottlenecks amplifies every hard puzzle into a churn event—remains validated across every era. The canonical high-water marks (*The Secret of Monkey Island*'s Three Trials, *Day of the Tentacle*'s tri-era mansion, *Indiana Jones and the Fate of Atlantis*'s Team/Wits/Fists spine, *Unavowed*'s companion cases) widen the player's option frontier into **3–5 concurrent solvable threads**, then deploy **Act-boundary bottlenecks** to cull inventory and collapse the `N_i × N_h` combinatorial surface by ~67% (Chapter 10).
+3. **Fairness Beats Obscurity; Respectful Failure Beats Cruel Death.** The historical arc conclusively killed unannounced soft-locks (*Zak McKracken* cash/air traps, *Maniac Mansion* wasted consumables, *King's Quest* missed treasures) and guess-to-survive deaths (*Shadowgate* trial-and-error chambers, *The Black Mirror* instant fatalities). Modern commercial retention demands *zero silent soft-locks*, automated BFS solver validation on Puzzle Dependency Charts, and either deathless dramatic tension or instantaneous rewind—reserving lethal comedy beats strictly for optional, instantly reversible gags.
+4. **Readability, Input Parity & Accessibility Are Conversion Features.** Cluttered painterly scenes (*Runaway* state-gated pixel hunts), awkward control schemes (*Grim Fandango*'s 1998 tank controls vs. Remastered mouse/pad parity), audio-only puzzles without visual dual coding (*Loom*, *Myst*'s Selenitic Age), and tiny unreadable fonts at 10-foot TV distance drive immediate refund and drop-off risk inside Steam's 2-hour window. Successful modern releases bake in **hotspot reveal toggles, click-to-skip room transitions, scalable subtitles, dual-coded audio clues, and multi-tier spoiler-safe hint books** (*Machinarium*, *Thimbleweed Park* HintTron, *Return to Monkey Island*) from Gate 1 vertical slice onward.
+5. **Voice Acting & Localization Multiply Scope Nonlinearly.** Moving from text-only to full multi-language VO locks scripts at Alpha, multiplies revision cost, and exposes idiomatic pun puzzles (*Monkey Island 2*'s "monkey wrench", *Deponia*'s German-to-English wordplay, *Grim Fandango*'s regional Spanish traps) to expensive transcreation failure. Teams below \$750K should explicitly evaluate **wordless/gibberish storytelling** (*Machinarium*'s 4M+ copy global ROI), **typographic voice** (*Pentiment*), or **partial key-beat VO** paired with a strict **5-tier semantic fallback matrix** (`InteractionResolver`, Chapter 10) rather than full combinatorial dubbing.
+6. **Budget Tier Must Match Honest Genre Positioning & Ownership.** History is unforgiving to over-scoped narrative bets (*Grim Fandango*'s ~\$3M budget vs. ~500K units; *Broken Age*'s ~2× spend above its \$3.3M+ Kickstarter; Daedalic's 2023 internal dev closure; Telltale's 2018 collapse). Meanwhile, **Micro Indie (\$50K–\$150K)** and **Boutique Indie (\$250K–\$750K)** teams using **Godot 4, AGS, Visionaire, or Unity + Adventure Creator** achieve sustainable breakeven at roughly **7,000–21,000** or **36,000–107,000 net units** respectively (at an illustrative \$7.00 net-per-unit benchmark, self-published)—dramatically safer than AA \$1.5M–\$4M+ gambles lacking proven IP or publisher minimum guarantees.
+7. **Discovery in 2026+ Demands Streamer-Safe Hooks & Multi-Beat Visibility.** With Valve cancelling February 2027's Steam Next Fest amid content saturation (Chapter 11) and 68%–88% of Next Fest wishlisters never playing the demo, a modern greenlight cannot lean on nostalgia, Kickstarter, or a single festival slot. Capsule clarity, distinct art direction, sub-30-second GIF hooks, creator-safe OST toggles, Nintendo Switch parity, and replay- or discussion-driving mystery loops (*Obra Dinn*, *Golden Idol*, *Blue Prince*) now determine commercial survival.
+
+---
+
+## 25-Point Senior PM Greenlight Rubric
+
+Score each dimension **0 (Missing / Red Flag)**, **1 (Partial / Needs Rework)**, or **2 (Validated / Production-Ready)** at Gate 0 (Paper Concept), Gate 1 (Vertical Slice), and Gate 3 (Alpha Lock). **Maximum Score: 50 points.** Recommended thresholds: **≥ 40** Greenlight Full Production · **30–39** Conditional / Re-Scope · **< 30** Hold, Pivot, or Kill.
+
+| # | Pillar | Greenlight Criterion (Score 2 = Production-Ready) | Reference Chapter |
+| :-: | :--- | :--- | :--- |
+| 1 | **Positioning** | Clear adjacent/hybrid hook beyond "nostalgic 1990s verb-bar clone" (deduction, horror, RPG, cozy craft, procedural/time-loop hybrid, or strong IP). | Ch. 3, Ch. 11, Ch. 13, Ch. 14 |
+| 2 | **Budget Discipline** | Total budget locked in **Micro (\$50K–\$150K)** or **Boutique (\$250K–\$750K)** tier—or backed by publisher MG if AA. | Ch. 11, Ch. 13 |
+| 3 | **Breakeven Realism** | Unit breakeven calculated using conservative blended net-per-unit (30%–40% of list), stress-tested ±25%. | Ch. 11, Ch. 13 |
+| 4 | **No Single-Point Funding** | Financing does **not** depend exclusively on Kickstarter or volatile subscription-exclusive buyouts. | Ch. 11, Ch. 13 |
+| 5 | **Engine & Porting Fit** | Engine (Godot 4, AGS, Visionaire, Unity+AC) verified for target platforms, console audio (FMOD/Wwise), and license safety. | Ch. 10 |
+| 6 | **Art Pipeline Integrity** | Zero AI-upscaled/generated core art shortcuts; cohesive style optimized for small-team animation throughput. | Ch. 5, Ch. 11, Ch. 15 |
+| 7 | **Figure-Ground Clarity** | Interactive hotspots separate clearly from background art via value/saturation contrast without requiring random pixel hunting. | Ch. 5, Ch. 7 |
+| 8 | **Puzzle Dependency Chart** | Complete Act-level PDC mapped before production; minimum 3 concurrent threads in hub acts to eliminate "cage syndrome." | Ch. 2, Ch. 9, Ch. 10, Ch. 12 |
+| 9 | **Zero Silent Soft-Locks** | Act-boundary inventory culling planned; game provably completable from any reachable state; no missed-early-item traps. | Ch. 2, Ch. 9, Ch. 10, Ch. 12 |
+| 10 | **Fair Signposting** | Every puzzle exposes the *problem before the solution* and passes the "Of course!" vs. "Never would've guessed" test. | Ch. 2, Part III, Ch. 12 |
+| 11 | **Blind Playtest Gate** | Vertical slice achieves **≥ 70% unassisted completion** with zero dev hints and crisp sub-goal clarity in the first 10 minutes. | Ch. 7, Ch. 11, Ch. 12 |
+| 12 | **Failure Philosophy** | Death/failure states are either absent, comedy-reversible, or instant-rewind—zero forced save-scumming (and loop fast-forward for time-loop designs). | Ch. 9, Ch. 14 |
+| 13 | **Verb & UI Minimalism** | Modern 1-click/2-verb smart cursor, context tooltips, or diegetic UI (classic 9-verb bar only if explicit niche brand). | Ch. 7 |
+| 14 | **Hotspot & Traversal QoL** | Dedicated hotspot-highlight toggle, double-click instant exits/fast-walk, and skip-cutscene/dialogue support included. | Ch. 7 |
+| 15 | **Built-In Hint System** | Progressive, escalating, **low-spoiler hint system** integrated diegetically (tiers: nudge → clue → explicit step). | Ch. 7, Ch. 11 |
+| 16 | **Input & Platform Parity** | Full ergonomic support across Mouse+KB, Gamepad hotspot cycling (LB/RB), and Touch (no hover dependency, 44–48pt targets). | Ch. 6 |
+| 17 | **Multi-Distance Legibility** | Typography and UI tested at 6" mobile, 27" desktop, 480p compressed stream, and 10-foot living-room TV distance. | Ch. 6, Ch. 8, Ch. 11 |
+| 18 | **Audio Dual-Coding** | Zero puzzles require pitch/audio discrimination alone; every sound cue paired with visual notation or contextual captions. | Ch. 8 |
+| 19 | **Fallback Matrix Scope** | Uses a **5-tier semantic fallback resolver** (`exact → pair → tag×tag → class → rotating default`) instead of `O(N²)` custom barks. | Ch. 10 |
+| 20 | **VO & Script-Lock Discipline** | Voice tier matches budget (none/partial/full) with hard **Alpha Script Lock** and human-actor AI-consent protections enforced prior to studio recording. | Ch. 8, Ch. 10, Ch. 11, Ch. 15 |
+| 21 | **Localization Safety** | Zero untranslatable pun-gated critical puzzles; stable string IDs, gender/plural tokens, and pseudo-loc overflow QA. | Ch. 4, Ch. 10 |
+| 22 | **Humor & Tone Fit** | Distinct character voices, aged-gag audit, likable or empathetically grounded protagonist, zero puzzle-telegraphing barks. | Ch. 4 |
+| 23 | **Automated QA & Saves** | Versioned JSON save envelope (`schema_version` migrations) + headless graph/BFS/seed solver integrated into CI. | Ch. 10, Ch. 14, Ch. 15 |
+| 24 | **Refund & Runtime Fit** | Priced honestly against runtime (3–5 hr / 6–10 hr / 12–15 hr), with Act 1 hook landing well before Steam's 2-hour window. | Ch. 9, Ch. 11 |
+| 25 | **Creator & Discovery Plan** | Multi-beat discovery calendar (capsule tests, curated events, spoiler-safe demo, honest AI/human-craft posture, DMCA-safe OST toggle, Switch parity). | Ch. 11, Ch. 13, Ch. 14, Ch. 15 |
+
+---
+
+## How This Monograph Maps Back to Production Practice
+
+A Senior PM greenlighting an adventure game should treat this document as a **living design audit tool**, not shelfware:
+- **During Concept (Gate 0):** Read Chapters 1, 2, 3, 11, 13, 14 (if considering time-loop or procedural replayability), and 15 (AI governance & store positioning) alongside 2–3 structurally analogous Part III case studies (e.g., *Day of the Tentacle* for temporal dependencies, *The Secret of Monkey Island* for hub pacing, *Unavowed* for party permutations, *Machinarium* for wordless/hint-book economics, *Return to Monkey Island* for modern 2-verb + hint UX).
+- **During Pre-Production (Gate 1):** Use Chapters 4, 5, 6, 7, 8, 9, and 12 to lock art readability rules, tone guidelines, multi-platform input bindings, hint tiers, dual-coded audio specs, failure rules, and fair backwards-constructed puzzle dependency charts.
+- **During Production & QA (Gates 2–4):** Operationalize Chapter 10's 5-tier `InteractionResolver`, stable string IDs, versioned save envelopes, and automated BFS reachability testing alongside Chapters 11, 13, 14 (seed solvability & replay metrics), and 15's AI compliance, copyright, and Steam disclosure checklist.
+
+---
+
+## Master Consolidated Bibliography & Source Index
+
+Every URL below was extracted and deduplicated automatically from the compiled monograph's inline citations, chapter reference blocks, and verified screenshot provenance manifest (**1129 unique verified sources**).
+
+### A. YouTube Walkthroughs & Longplay Video Corpus (100)
+
+- **`[R001]`** YouTube, 2016 — <https://www.youtube.com/watch?v=-fOMmblXgjw>
+- **`[R002]`** https://www.youtube.com/watch?v=-SadBVdMouU — <https://www.youtube.com/watch?v=-SadBVdMouU>
+- **`[R003]`** YouTube, 2012 — <https://www.youtube.com/watch?v=-Tk8ELoARj0>
+- **`[R004]`** https://www.youtube.com/watch?v=-uP9N7e4Ejs — <https://www.youtube.com/watch?v=-uP9N7e4Ejs>
+- **`[R005]`** YouTube — <https://www.youtube.com/watch?v=0dcH7k-wJfs>
+- **`[R006]`** Joshiball, 2018 — <https://www.youtube.com/watch?v=3IVUwT55SFE>
+- **`[R007]`** 100% Full Gameplay Walkthrough + All Achievements — <https://www.youtube.com/watch?v=454z03AUFe8>
+- **`[R008]`** YouTube — <https://www.youtube.com/watch?v=4ltNwFumuqo>
+- **`[R009]`** Adventure Vault, 2022 — <https://www.youtube.com/watch?v=4xb3IImki-4>
+- **`[R010]`** YouTube, 2022 — <https://www.youtube.com/watch?v=7bMinzf8NnQ>
+- **`[R011]`** https://www.youtube.com/watch?v=7o2elJLEWA8 — <https://www.youtube.com/watch?v=7o2elJLEWA8>
+- **`[R012]`** YouTube (`9EU0Ml28keg`) — <https://www.youtube.com/watch?v=9EU0Ml28keg>
+- **`[R013]`** https://www.youtube.com/watch?v=9ivNLD75rAU — <https://www.youtube.com/watch?v=9ivNLD75rAU>
+- **`[R014]`** *FULL GAME Walkthrough* — <https://www.youtube.com/watch?v=9l3TK3rrYsQ>
+- **`[R015]`** *Complete Gameplay* — <https://www.youtube.com/watch?v=_9RpYSSYpmY>
+- **`[R016]`** Playthrough — <https://www.youtube.com/watch?v=a9dk4Qykobo>
+- **`[R017]`** YouTube, 2012 — <https://www.youtube.com/watch?v=AGBPTWlqfr8>
+- **`[R018]`** YouTube, 2020 — <https://www.youtube.com/watch?v=ak7LgAdtPNQ>
+- **`[R019]`** *Complete Gameplay Walkthrough* — <https://www.youtube.com/watch?v=aynblJwsT5s>
+- **`[R020]`** YouTube, 2022 — <https://www.youtube.com/watch?v=BbZVMwzmsPQ>
+- **`[R021]`** YouTube (`BH4MzyKwaxU`) — <https://www.youtube.com/watch?v=BH4MzyKwaxU>
+- **`[R022]`** YouTube, 2015 — <https://www.youtube.com/watch?v=BjQqd0zNI-w>
+- **`[R023]`** https://www.youtube.com/watch?v=bM_Vq2j7CcQ — <https://www.youtube.com/watch?v=bM_Vq2j7CcQ>
+- **`[R024]`** YouTube (`CnAgED5c5iQ`) — <https://www.youtube.com/watch?v=CnAgED5c5iQ>
+- **`[R025]`** YouTube, 2015 — <https://www.youtube.com/watch?v=csvt9bSw-hA>
+- **`[R026]`** https://www.youtube.com/watch?v=Cy3paATQYBM — <https://www.youtube.com/watch?v=Cy3paATQYBM>
+- **`[R027]`** *Review & Story Retrospective* — <https://www.youtube.com/watch?v=D2KUYerBB1U>
+- **`[R028]`** YouTube, 2014 — <https://www.youtube.com/watch?v=ddPTymAiN2Y>
+- **`[R029]`** *Syberia PC Complete Walkthrough* — <https://www.youtube.com/watch?v=eFFFZqcbTxc>
+- **`[R030]`** YouTube, 2016 — <https://www.youtube.com/watch?v=eW283uY3sLI>
+- **`[R031]`** YouTube, 2024 — <https://www.youtube.com/watch?v=f3GgQn3mRPc>
+- **`[R032]`** https://www.youtube.com/watch?v=FmvHurme4is — <https://www.youtube.com/watch?v=FmvHurme4is>
+- **`[R033]`** https://www.youtube.com/watch?v=FoqOUMNwndY — <https://www.youtube.com/watch?v=FoqOUMNwndY>
+- **`[R034]`** YouTube, 2024 — <https://www.youtube.com/watch?v=GffIzVKSeCE>
+- **`[R035]`** YouTube OST, 2014 — <https://www.youtube.com/watch?v=GfR5Y3IH2lY>
+- **`[R036]`** YouTube (`gKlZzAWIlJc`) — <https://www.youtube.com/watch?v=gKlZzAWIlJc>
+- **`[R037]`** YouTube, cited in Stum — <https://www.youtube.com/watch?v=gSOYsZQWyIs>
+- **`[R038]`** YouTube, 2022 — <https://www.youtube.com/watch?v=he_DDsOnqI0>
+- **`[R039]`** Chocoholie, 2022 — <https://www.youtube.com/watch?v=HtQbR8BT4uo>
+- **`[R040]`** YouTube, 2018 — <https://www.youtube.com/watch?v=isarvDoO1OM>
+- **`[R041]`** https://www.youtube.com/watch?v=janr-q1PBO8 — <https://www.youtube.com/watch?v=janr-q1PBO8>
+- **`[R042]`** AchievementSquad, 2024 — <https://www.youtube.com/watch?v=jNEzvdYGOak>
+- **`[R043]`** *Full Game Walkthrough* — <https://www.youtube.com/watch?v=jNoaqfErhrU>
+- **`[R044]`** https://www.youtube.com/watch?v=jUaPKdUdtX0 — <https://www.youtube.com/watch?v=jUaPKdUdtX0>
+- **`[R045]`** World of Longplays, 2011 — <https://www.youtube.com/watch?v=k0H1C8mD5o0>
+- **`[R046]`** YouTube — <https://www.youtube.com/watch?v=kcqj0APsDsM>
+- **`[R047]`** Remastered - All Episodes Longplay — <https://www.youtube.com/watch?v=KG-aIs9p7wE>
+- **`[R048]`** Dr_Ravenholm, 2020 — <https://www.youtube.com/watch?v=KgagAdRHcgc>
+- **`[R049]`** YouTube (`KPv9qt24Xio`) — <https://www.youtube.com/watch?v=KPv9qt24Xio>
+- **`[R050]`** watch?v=kRMm0sShu1Q — <https://www.youtube.com/watch?v=kRMm0sShu1Q>
+- **`[R051]`** https://www.youtube.com/watch?v=kznpq7UCsmk — <https://www.youtube.com/watch?v=kznpq7UCsmk>
+- **`[R052]`** World of Longplays, 2012 — <https://www.youtube.com/watch?v=lXh3OAoCXo0>
+- **`[R053]`** YouTube, 2024 — <https://www.youtube.com/watch?v=M2v2mj0cmg0>
+- **`[R054]`** Adventure Vault, 2021 — <https://www.youtube.com/watch?v=MKXF7R3HWAI>
+- **`[R055]`** YouTube, 2020 — <https://www.youtube.com/watch?v=MPcL_eScS6I>
+- **`[R056]`** YouTube, 2010 — <https://www.youtube.com/watch?v=mrP90v5N5u4>
+- **`[R057]`** Wall St. — <https://www.youtube.com/watch?v=nD5j0FFkC6Y>
+- **`[R058]`** AppUnwrapper SI — <https://www.youtube.com/watch?v=nI90Io3WB8U>
+- **`[R059]`** https://www.youtube.com/watch?v=nIqGy4mJ89E — <https://www.youtube.com/watch?v=nIqGy4mJ89E>
+- **`[R060]`** YouTube, 2012 — <https://www.youtube.com/watch?v=nMSDHryYsb4>
+- **`[R061]`** YouTube (`OvzAzxX3Y5M`) — <https://www.youtube.com/watch?v=OvzAzxX3Y5M>
+- **`[R062]`** watch?v=p5p09019Nms — <https://www.youtube.com/watch?v=p5p09019Nms>
+- **`[R063]`** ThePlatformGamerX, 2025 — <https://www.youtube.com/watch?v=P92Tqi9w-2I>
+- **`[R064]`** *Syberia (2002) Xbox Longplay* — <https://www.youtube.com/watch?v=pD5pW9O8WkM>
+- **`[R065]`** https://www.youtube.com/watch?v=pIqXmi9FnoQ — <https://www.youtube.com/watch?v=pIqXmi9FnoQ>
+- **`[R066]`** **King's Quest I — AGI EGA fullplay longplay (1987 DOS)** — <https://www.youtube.com/watch?v=PJ792E7kmKY>
+- **`[R067]`** *Full Game Hard Mode* — <https://www.youtube.com/watch?v=PTPkPn90hDw>
+- **`[R068]`** YouTube, 2017 — <https://www.youtube.com/watch?v=QgRIXntFhww>
+- **`[R069]`** YouTube Ending, 2019 — <https://www.youtube.com/watch?v=QQVBFfcgnuE>
+- **`[R070]`** YouTube (`qyPpd2ytlaY`) — <https://www.youtube.com/watch?v=qyPpd2ytlaY>
+- **`[R071]`** https://www.youtube.com/watch?v=ruF2hqQnwcE — <https://www.youtube.com/watch?v=ruF2hqQnwcE>
+- **`[R072]`** watch?v=S0HOCWyp3_U — <https://www.youtube.com/watch?v=S0HOCWyp3_U>
+- **`[R073]`** @AdventureGameFan8 — <https://www.youtube.com/watch?v=S9CKWEuzCgI>
+- **`[R074]`** YouTube `sA9i6TPm64M` — <https://www.youtube.com/watch?v=sA9i6TPm64M>
+- **`[R075]`** YouTube, 2024 — <https://www.youtube.com/watch?v=sHkrJsQ7894>
+- **`[R076]`** Baronhaynes, 2020 — <https://www.youtube.com/watch?v=SwLqa9mMZDw>
+- **`[R077]`** YouTube, 2021 — <https://www.youtube.com/watch?v=tH2p8c-oWlk>
+- **`[R078]`** The Neverhood — youtube_thumbnail record — <https://www.youtube.com/watch?v=Tok7cRwNqqg>
+- **`[R079]`** *Full Game Walkthrough* — <https://www.youtube.com/watch?v=UiNMzcs7ZKI>
+- **`[R080]`** `@world-of-longplays` — <https://www.youtube.com/watch?v=UqwkLihRsQQ>
+- **`[R081]`** https://www.youtube.com/watch?v=Vd2fwZRFej0 — <https://www.youtube.com/watch?v=Vd2fwZRFej0>
+- **`[R082]`** Full Game Walkthrough (No Commentary) — <https://www.youtube.com/watch?v=W_rcNsS60QM>
+- **`[R083]`** **Classic Mac Longplay: Shadowgate** — <https://www.youtube.com/watch?v=WfnH4CdJZdU>
+- **`[R084]`** Chocoholie, 2024 — <https://www.youtube.com/watch?v=WjNJp2xKkbU>
+- **`[R085]`** YouTube, cited in Filfre — <https://www.youtube.com/watch?v=wsyV_lwYDVI>
+- **`[R086]`** YouTube, 2009 — <https://www.youtube.com/watch?v=WULkhdQmJQw>
+- **`[R087]`** 100% Full Game Walkthrough + All Achievements — <https://www.youtube.com/watch?v=Xrz3esgd6GI>
+- **`[R088]`** *Complete Gameplay Walkthrough* — <https://www.youtube.com/watch?v=XUgJxvt0qNw>
+- **`[R089]`** *PC Longplay* — <https://www.youtube.com/watch?v=Y95v5pTaVSc>
+- **`[R090]`** **King's Quest I: Quest for the Crown (1990 Remake)** — <https://www.youtube.com/watch?v=Y_S49x0fouE>
+- **`[R091]`** YouTube (`ydij0byAzfc`) — <https://www.youtube.com/watch?v=ydij0byAzfc>
+- **`[R092]`** *Full Playthrough* — <https://www.youtube.com/watch?v=YLVfyIqfsu8>
+- **`[R093]`** YouTube / GAMESPUBYT, 2022 — <https://www.youtube.com/watch?v=YX5e4n-JtKA>
+- **`[R094]`** watch?v=yxHGbW_r6fE — <https://www.youtube.com/watch?v=yxHGbW_r6fE>
+- **`[R095]`** *Complete Gameplay Walkthrough* — <https://www.youtube.com/watch?v=YzKBbTEeRQQ>
+- **`[R096]`** YouTube L4, 2011 — <https://www.youtube.com/watch?v=Zbo9vfEdC_U>
+- **`[R097]`** **Shadowgate Full Playthrough (NES) \| Let's Play #294** — <https://www.youtube.com/watch?v=ZEO8doOn27Y>
+- **`[R098]`** AppUnwrapper HQ — <https://www.youtube.com/watch?v=zka8wQKsGPE>
+- **`[R099]`** YouTube, 2023 — <https://www.youtube.com/watch?v=ZkVjpnBeP6c>
+- **`[R100]`** *No Commentary Playthrough* — <https://www.youtube.com/watch?v=zUgtUA7luGc>
+
+### B. Primary Written Walkthroughs, Hint Archives & Guides (113)
+
+- **`[R101]`** Simple Game Solutions, 2026 — <https://amigamaster.github.io/Simple-Game-Solutions/solutions/F/Foolish%20Mortals-EN.html>
+- **`[R102]`** GameFAQs, 2012 — <https://gamefaqs.gamespot.com/iphone/678915-edna-and-harvey-the-breakout/faqs/64912>
+- **`[R103]`** Sulpher, 2007 — <https://gamefaqs.gamespot.com/nes/563455-shadowgate-1987/faqs/19883>
+- **`[R104]`** GameFAQs PC, 2008 — <https://gamefaqs.gamespot.com/pc/196920-broken-sword-the-shadow-of-the-templars/faqs/7301>
+- **`[R105]`** GameFAQs, 2025 — <https://gamefaqs.gamespot.com/pc/363534-return-to-monkey-island/faqs/81664/part-iv-things-get-complicated-e>
+- **`[R106]`** GameFAQs PC Guide, 2001 — <https://gamefaqs.gamespot.com/pc/468722-maniac-mansion/faqs/14211>
+- **`[R107]`** GameFAQs, 2008 — <https://gamefaqs.gamespot.com/pc/50544-grim-fandango/faqs/26625>
+- **`[R108]`** GameFAQs Sultan — <https://gamefaqs.gamespot.com/pc/545345-syberia/faqs/29765>
+- **`[R109]`** GameFAQs IQ — <https://gamefaqs.gamespot.com/pc/562678-indiana-jones-and-the-fate-of-atlantis/faqs/57088>
+- **`[R110]`** GF Act 1 — <https://gamefaqs.gamespot.com/pc/562678-indiana-jones-and-the-fate-of-atlantis/faqs/76062/act-one-the-lost-dialogue-of-plato>
+- **`[R111]`** GF Act 3 — <https://gamefaqs.gamespot.com/pc/562678-indiana-jones-and-the-fate-of-atlantis/faqs/76062/act-three-the-fate-of-atlantis>
+- **`[R112]`** GF Fists — <https://gamefaqs.gamespot.com/pc/562678-indiana-jones-and-the-fate-of-atlantis/faqs/76062/act-two-the-search-for-atlantis-fists>
+- **`[R113]`** GF Team — <https://gamefaqs.gamespot.com/pc/562678-indiana-jones-and-the-fate-of-atlantis/faqs/76062/act-two-the-search-for-atlantis-team>
+- **`[R114]`** GF Wits — <https://gamefaqs.gamespot.com/pc/562678-indiana-jones-and-the-fate-of-atlantis/faqs/76062/act-two-the-search-for-atlantis-wits>
+- **`[R115]`** GF Combat — <https://gamefaqs.gamespot.com/pc/562678-indiana-jones-and-the-fate-of-atlantis/faqs/76062/combat>
+- **`[R116]`** Dig Sites — <https://gamefaqs.gamespot.com/pc/562678-indiana-jones-and-the-fate-of-atlantis/faqs/76062/dig-site-locations>
+- **`[R117]`** Balloon — <https://gamefaqs.gamespot.com/pc/562678-indiana-jones-and-the-fate-of-atlantis/faqs/76062/hot-air-balloon>
+- **`[R118]`** Intro — <https://gamefaqs.gamespot.com/pc/562678-indiana-jones-and-the-fate-of-atlantis/faqs/76062/introduction>
+- **`[R119]`** Stone Alignments — <https://gamefaqs.gamespot.com/pc/562678-indiana-jones-and-the-fate-of-atlantis/faqs/76062/stone-alignments>
+- **`[R120]`** GameFAQs — <https://gamefaqs.gamespot.com/pc/562681-the-secret-of-monkey-island/faqs/11678>
+- **`[R121]`** GameFAQs, 2026 — <https://gamefaqs.gamespot.com/pc/564903-maniac-mansion-day-of-the-tentacle/faqs/2034>
+- **`[R122]`** GameFAQs `faqs/18788`, 2017 — <https://gamefaqs.gamespot.com/pc/564916-zak-mckracken-and-the-alien-mindbenders/faqs/18788>
+- **`[R123]`** `faqs/68143` — <https://gamefaqs.gamespot.com/pc/564916-zak-mckracken-and-the-alien-mindbenders/faqs/68143>
+- **`[R124]`** https://gamefaqs.gamespot.com/pc/564920-loom/faqs/26748 — <https://gamefaqs.gamespot.com/pc/564920-loom/faqs/26748>
+- **`[R125]`** GameFAQs DC, 2017 — <https://gamefaqs.gamespot.com/pc/605725-broken-sword-shadow-of-the-templars-the-directors-cut/faqs/75393>
+- **`[R126]`** Xoneris, 2012 — <https://gamefaqs.gamespot.com/pc/926375-roberta-williams-kings-quest-i-quest-for-the-crown/faqs/63609>
+- **`[R127]`** GameFAQs, 2009 — <https://gamefaqs.gamespot.com/pc/972998-machinarium/faqs/58012>
+- **`[R128]`** GameFAQs Credits, 2016 — <https://gamefaqs.gamespot.com/vita/124899-day-of-the-tentacle-remastered/credit>
+- **`[R129]`** LadiesGamers Walkthrough — <https://ladiesgamers.com/lucy-dreaming-story-walkthrough-guide/>
+- **`[R130]`** StrategyWiki Characters, 2010 — <https://strategywiki.org/wiki/Broken_Sword:_The_Shadow_of_the_Templars/Characters>
+- **`[R131]`** StrategyWiki Items, 2025 — <https://strategywiki.org/wiki/Broken_Sword:_The_Shadow_of_the_Templars/Items>
+- **`[R132]`** StrategyWiki Walkthrough, 2021 — <https://strategywiki.org/wiki/Broken_Sword:_The_Shadow_of_the_Templars/Walkthrough>
+- **`[R133]`** Main — <https://strategywiki.org/wiki/Grim_Fandango>
+- **`[R134]`** StrategyWiki Controls, 2026 — <https://strategywiki.org/wiki/Grim_Fandango/Controls>
+- **`[R135]`** StrategyWiki Year One, 2021 — <https://strategywiki.org/wiki/Grim_Fandango/Year_One>
+- **`[R136]`** StrategyWiki TOC — <https://strategywiki.org/wiki/Indiana_Jones_and_the_Fate_of_Atlantis/Table_of_Contents>
+- **`[R137]`** https://strategywiki.org/wiki/Indiana_Jones_and_the_Last_Crusade:_The_Graphic_Adventure/Venice — <https://strategywiki.org/wiki/Indiana_Jones_and_the_Last_Crusade:_The_Graphic_Adventure/Venice>
+- **`[R138]`** StrategyWiki, 2026 — <https://strategywiki.org/wiki/King%27s_Quest:_Quest_for_the_Crown>
+- **`[R139]`** StrategyWiki Points, 2010 — <https://strategywiki.org/wiki/King%27s_Quest:_Quest_for_the_Crown/Commands_and_points>
+- **`[R140]`** https://strategywiki.org/wiki/Loom/Controls — <https://strategywiki.org/wiki/Loom/Controls>
+- **`[R141]`** https://strategywiki.org/wiki/Loom/Drafts — <https://strategywiki.org/wiki/Loom/Drafts>
+- **`[R142]`** https://strategywiki.org/wiki/Loom/Gameplay — <https://strategywiki.org/wiki/Loom/Gameplay>
+- **`[R143]`** https://strategywiki.org/wiki/Loom/Guilds — <https://strategywiki.org/wiki/Loom/Guilds>
+- **`[R144]`** https://strategywiki.org/wiki/Loom/Walkthrough — <https://strategywiki.org/wiki/Loom/Walkthrough>
+- **`[R145]`** StrategyWiki, 2025 — <https://strategywiki.org/wiki/Machinarium/Walkthrough>
+- **`[R146]`** StrategyWiki Characters, 2014 — <https://strategywiki.org/wiki/Maniac_Mansion/Characters>
+- **`[R147]`** StrategyWiki Controls, 2024 — <https://strategywiki.org/wiki/Maniac_Mansion/Controls>
+- **`[R148]`** StrategyWiki Layout, 2017 — <https://strategywiki.org/wiki/Maniac_Mansion/Mansion_layout>
+- **`[R149]`** SW 101–106 — <https://strategywiki.org/wiki/Sam_%26_Max_Save_the_World/Episode_101:_Culture_Shock>
+- **`[R150]`** SW 102 — <https://strategywiki.org/wiki/Sam_%26_Max_Save_the_World/Episode_102:_Situation:_Comedy>
+- **`[R151]`** SW 103 — <https://strategywiki.org/wiki/Sam_%26_Max_Save_the_World/Episode_103:_The_Mole,_the_Mob,_and_the_Meatball>
+- **`[R152]`** SW 104 — <https://strategywiki.org/wiki/Sam_%26_Max_Save_the_World/Episode_104:_Abe_Lincoln_Must_Die!>
+- **`[R153]`** SW 104–106 — <https://strategywiki.org/wiki/Sam_%26_Max_Save_the_World/Episode_105:_Reality_2.0>
+- **`[R154]`** SW 103–106 — <https://strategywiki.org/wiki/Sam_%26_Max_Save_the_World/Episode_106:_Bright_Side_of_the_Moon>
+- **`[R155]`** SW Main, 2026 — <https://strategywiki.org/wiki/Shadowgate>
+- **`[R156]`** SW Deaths, 2025 — <https://strategywiki.org/wiki/Shadowgate/Deaths>
+- **`[R157]`** P1 — <https://strategywiki.org/wiki/Shadowgate/Part_One>
+- **`[R158]`** P3 — <https://strategywiki.org/wiki/Shadowgate/Part_Three>
+- **`[R159]`** P2 — <https://strategywiki.org/wiki/Shadowgate/Part_Two>
+- **`[R160]`** SW 2014, 2025 — <https://strategywiki.org/wiki/Shadowgate_(2014>
+- **`[R161]`** StrategyWiki, 2022 — <https://strategywiki.org/wiki/The_Longest_Journey>
+- **`[R162]`** Characters — <https://strategywiki.org/wiki/The_Secret_of_Monkey_Island/Characters>
+- **`[R163]`** Part Four — <https://strategywiki.org/wiki/The_Secret_of_Monkey_Island/Part_Four:_Guybrush_Kicks_Butt>
+- **`[R164]`** SW Part 1 — <https://strategywiki.org/wiki/The_Secret_of_Monkey_Island/Part_One:_The_Three_Trials>
+- **`[R165]`** Part Three — <https://strategywiki.org/wiki/The_Secret_of_Monkey_Island/Part_Three:_Under_Monkey_Island>
+- **`[R166]`** SW Part 2 — <https://strategywiki.org/wiki/The_Secret_of_Monkey_Island/Part_Two:_The_Journey>
+- **`[R167]`** Sword-Fighting Insults — <https://strategywiki.org/wiki/The_Secret_of_Monkey_Island/Sword-Fighting_Insults>
+- **`[R168]`** SW Walkthrough — <https://strategywiki.org/wiki/The_Secret_of_Monkey_Island/Walkthrough>
+- **`[R169]`** StrategyWiki, 2026 — <https://strategywiki.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders>
+- **`[R170]`** StrategyWiki Bermuda, 2018 — <https://strategywiki.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders/Bermuda_Triangle>
+- **`[R171]`** StrategyWiki Characters, 2019 — <https://strategywiki.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders/Characters>
+- **`[R172]`** StrategyWiki Controls, 2021 — <https://strategywiki.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders/Controls>
+- **`[R173]`** StrategyWiki Dead ends, 2023 — <https://strategywiki.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders/Dead_ends>
+- **`[R174]`** StrategyWiki Egypt, 2026 — <https://strategywiki.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders/Egypt>
+- **`[R175]`** StrategyWiki England, 2011 — <https://strategywiki.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders/England>
+- **`[R176]`** StrategyWiki Mars, 2012 — <https://strategywiki.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders/Mars>
+- **`[R177]`** StrategyWiki Mexico, 2012 — <https://strategywiki.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders/Mexico>
+- **`[R178]`** StrategyWiki Nepal, 2025 — <https://strategywiki.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders/Nepal>
+- **`[R179]`** StrategyWiki Peru, 2012 — <https://strategywiki.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders/Peru>
+- **`[R180]`** StrategyWiki Prices, 2013 — <https://strategywiki.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders/Prices>
+- **`[R181]`** StrategyWiki SF, 2018 — <https://strategywiki.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders/San_Francisco>
+- **`[R182]`** StrategyWiki Zaire, 2011 — <https://strategywiki.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders/Zaire>
+- **`[R183]`** https://www.ign.com/articles/2007/03/29/sam-max-episode-5-reality-20-review — <https://www.ign.com/articles/2007/03/29/sam-max-episode-5-reality-20-review>
+- **`[R184]`** IGN — <https://www.ign.com/articles/2009/07/15/the-secret-of-monkey-island-special-edition-review-2>
+- **`[R185]`** IGN, 2009 — <https://www.ign.com/articles/2009/10/20/machinarium-review>
+- **`[R186]`** *IGN* hint report — <https://www.ign.com/articles/return-to-monkey-island-will-have-an-easy-mode-and-hint-system>
+- **`[R187]`** IGN, 2021 — <https://www.ign.com/articles/twelve-minutes-review>
+- **`[R188]`** IGN Endings, 2022 — <https://www.ign.com/wikis/return-to-monkey-island/All_Endings_Explained>
+- **`[R189]`** IGN Part I, 2022 — <https://www.ign.com/wikis/return-to-monkey-island/Part_1_-_A_Friendly_Place>
+- **`[R190]`** Nice Game Hints (95 guides) — <https://www.nicegamehints.com/guide/lucy-dreaming>
+- **`[R191]`** Nice Game Hints Ch. 4, 2026 — <https://www.nicegamehints.com/guide/lucy-dreaming/chapter-4/>
+- **`[R192]`** RPS, 2022 — <https://www.rockpapershotgun.com/dave-gilbert-on-branching-out-to-gothic-horror-and-why-voice-acting-is-his-favourite-thing-in-the-world>
+- **`[R193]`** 2011 — <https://www.rockpapershotgun.com/eurogamer-review-edna-harvey>
+- **`[R194]`** RPS "Have You Played" (2015) — <https://www.rockpapershotgun.com/have-you-played-the-longest-journey>
+- **`[R195]`** Walker, 2012 — <https://www.rockpapershotgun.com/interview-tim-schafer-on-adventures>
+- **`[R196]`** *Ragnar Tørnquist On... The Longest Journey* — <https://www.rockpapershotgun.com/ragnar-trnquist-on-the-longest-journey>
+- **`[R197]`** RPS, 2022 — <https://www.rockpapershotgun.com/ron-gilbert-doesnt-want-to-talk-about-return-to-monkey-island-anymore>
+- **`[R198]`** https://www.rockpapershotgun.com/runaway-a-twist-of-fate — <https://www.rockpapershotgun.com/runaway-a-twist-of-fate>
+- **`[R199]`** RPS Retrospective (2007) — <https://www.rockpapershotgun.com/the-longest-journey-a-retrospective>
+- **`[R200]`** Tom Francis Structure Essay — <https://www.rockpapershotgun.com/what-works-and-why-story-structure-in-unavowed>
+- **`[R201]`** Walker, 2012 — <https://www.rockpapershotgun.com/wot-i-think-deponia>
+- **`[R202]`** Walker, 2013 — <https://www.rockpapershotgun.com/wot-i-think-goodbye-deponia>
+- **`[R203]`** John Walker Review — <https://www.rockpapershotgun.com/wot-i-think-unavowed>
+- **`[R204]`** https://www.uhs-hints.com/articles/reviews/blackmirror.php — <https://www.uhs-hints.com/articles/reviews/blackmirror.php>
+- **`[R205]`** Garson, 2003 — <https://www.uhs-hints.com/articles/reviews/runaway.php>
+- **`[R206]`** UHS, 2026 — <https://www.uhs-hints.com/uhsweb/brokensword-dc>
+- **`[R207]`** UHS, 2026 — <https://www.uhs-hints.com/uhsweb/dott>
+- **`[R208]`** UHS Hints — <https://www.uhs-hints.com/uhsweb/grimfand>
+- **`[R209]`** https://www.uhs-hints.com/uhsweb/loom — <https://www.uhs-hints.com/uhsweb/loom>
+- **`[R210]`** UHS, 2026 — <https://www.uhs-hints.com/uhsweb/machinarium>
+- **`[R211]`** UHS Hints — <https://www.uhs-hints.com/uhsweb/monkey>
+- **`[R212]`** https://www.uhs-hints.com/uhsweb/phoenix-wright — <https://www.uhs-hints.com/uhsweb/phoenix-wright>
+- **`[R213]`** *TLJ Hints* — <https://www.uhs-hints.com/uhsweb/tlj>
+
+### C. Design Manifestos, Developer Postmortems, Technical Wikis & Academic Papers (91)
+
+- **`[R214]`** Adventure Game Hotspot Interview, 2022 — <https://adventuregamehotspot.com/interview/14/tom-hardwidge-tall-story-games-interview-lucy-dreaming>
+- **`[R215]`** AGH Interview, 2022 — <https://adventuregamehotspot.com/interview/36/david-younger-inklingwood-studios-interview-foolish-mortals>
+- **`[R216]`** Apr 2015 — <https://blog.thimbleweedpark.com/act_123_puzzles.html>
+- **`[R217]`** Thimbleweed Park Blog, 2015 — <https://blog.thimbleweedpark.com/budget1.html>
+- **`[R218]`** https://blog.thimbleweedpark.com/controllers.html — <https://blog.thimbleweedpark.com/controllers.html>
+- **`[R219]`** May 2015 — <https://blog.thimbleweedpark.com/final_puzzles.html>
+- **`[R220]`** https://blog.thimbleweedpark.com/hints_and_dialogs.html — <https://blog.thimbleweedpark.com/hints_and_dialogs.html>
+- **`[R221]`** TWP Blog, Apr 2017 — <https://blog.thimbleweedpark.com/patch_notes.html>
+- **`[R222]`** Gilbert, 2017b — <https://blog.thimbleweedpark.com/podcast67.html>
+- **`[R223]`** TWP Blog, Nov 2015 — <https://blog.thimbleweedpark.com/questions4.html>
+- **`[R224]`** Thimbleweed Park Blog, 2017b — <https://blog.thimbleweedpark.com/stateofthegame4.html>
+- **`[R225]`** Gilbert, 2016 — <https://blog.thimbleweedpark.com/text_lock.html>
+- **`[R226]`** Thimbleweed Park Blog, 2017a — <https://blog.thimbleweedpark.com/tracking_talkies.html>
+- **`[R227]`** https://blog.thimbleweedpark.com/tutorials.html — <https://blog.thimbleweedpark.com/tutorials.html>
+- **`[R228]`** https://blog.thimbleweedpark.com/ui_changes.html — <https://blog.thimbleweedpark.com/ui_changes.html>
+- **`[R229]`** Gilbert, 2017a — <https://blog.thimbleweedpark.com/whiteboards.html>
+- **`[R230]`** Game Accessibility Guidelines — Color, n.d. — <https://gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-a-fixed-colour-alone/>
+- **`[R231]`** Game Accessibility Guidelines — Sound, n.d. — <https://gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-sounds-alone/>
+- **`[R232]`** GDCA, 2026 — <https://gdconf.com/article/clair-obscur-expedition-33-wins-5-awards-including-game-of-the-year-at-gdca-2026/>
+- **`[R233]`** gdconf.com — <https://gdconf.com/state-of-the-game-industry-november-2026/>
+- **`[R234]`** https://gdcvault.com/play/1021862/Classic-Game-Postmortem — <https://gdcvault.com/play/1021862/Classic-Game-Postmortem>
+- **`[R235]`** Brown, 2024 — <https://gmtk.substack.com/p/the-secret-to-designing-mysterious>
+- **`[R236]`** https://grumpygamer.com/making_ip/ — <https://grumpygamer.com/making_ip/>
+- **`[R237]`** Grumpy Gamer, 2011 — <https://grumpygamer.com/making_of_maniac_mansion/>
+- **`[R238]`** Gilbert, 2018a — <https://grumpygamer.com/octopath_traveler/>
+- **`[R239]`** Gilbert, 2018b — <https://grumpygamer.com/page/23/>
+- **`[R240]`** https://grumpygamer.com/puzzle_dependency_charts/ — <https://grumpygamer.com/puzzle_dependency_charts/>
+- **`[R241]`** Gilbert, 2020 — <https://grumpygamer.com/right_click_to_skip_dialog/>
+- **`[R242]`** https://grumpygamer.com/twp_sales/ — <https://grumpygamer.com/twp_sales/>
+- **`[R243]`** https://grumpygamer.com/twp_sales_by_store/ — <https://grumpygamer.com/twp_sales_by_store/>
+- **`[R244]`** https://grumpygamer.com/verbs_verbs_verbs/ — <https://grumpygamer.com/verbs_verbs_verbs/>
+- **`[R245]`** When I Made Another Monkey Island — <https://grumpygamer.com/when_i_made_another_monkeyisland/>
+- **`[R246]`** *Why Adventure Games Suck* — <https://grumpygamer.com/why_adventure_games_suck/>
+- **`[R247]`** https://indyguide.mixnmojo.com/temple.html — <https://indyguide.mixnmojo.com/temple.html>
+- **`[R248]`** Alexander, 2008 — <https://thealexandrian.net/wordpress/1118/roleplaying-games/three-clue-rule>
+- **`[R249]`** https://wiki.scummvm.org/index.php/AGI — <https://wiki.scummvm.org/index.php/AGI>
+- **`[R250]`** https://wiki.scummvm.org/index.php/Category:Virtual_Theatre_Games — <https://wiki.scummvm.org/index.php/Category:Virtual_Theatre_Games>
+- **`[R251]`** https://wiki.scummvm.org/index.php/Engines — <https://wiki.scummvm.org/index.php/Engines>
+- **`[R252]`** https://wiki.scummvm.org/index.php/GrimE — <https://wiki.scummvm.org/index.php/GrimE>
+- **`[R253]`** https://wiki.scummvm.org/index.php/SCI — <https://wiki.scummvm.org/index.php/SCI>
+- **`[R254]`** ScummVM Wiki — <https://wiki.scummvm.org/index.php/The_Secret_of_Monkey_Island>
+- **`[R255]`** ACM, 2026 — <https://www.acm.org/public-policy/techbriefs>
+- **`[R256]`** copyright.gov — <https://www.copyright.gov/newsnet/2025/1060.html>
+- **`[R257]`** https://www.gamedeveloper.com/art/broken-sword-s-ai-upscaling-wasn-t-enormously-satisfactory- — <https://www.gamedeveloper.com/art/broken-sword-s-ai-upscaling-wasn-t-enormously-satisfactory->
+- **`[R258]`** Adams, 2009 — <https://www.gamedeveloper.com/audio/the-designer-s-notebook-the-genre-that-i-would-not-die-i->
+- **`[R259]`** Game Developer, 2016 — <https://www.gamedeveloper.com/business/-i-that-dragon-cancer-i-dev-on-a-difficult-relationship-with-let-s-plays>
+- **`[R260]`** Game Developer, 2023 — <https://www.gamedeveloper.com/business/-the-case-of-the-golden-idol-i-used-frequent-testing-to-improve-its-mystery-solving>
+- **`[R261]`** https://www.gamedeveloper.com/business/as-i-blackwell-i-comes-to-an-end-what-s-next-for-wadjet-eye- — <https://www.gamedeveloper.com/business/as-i-blackwell-i-comes-to-an-end-what-s-next-for-wadjet-eye->
+- **`[R262]`** Game Developer, 2011b — <https://www.gamedeveloper.com/business/gamasutra-s-best-of-2011-top-10-indie-games>
+- **`[R263]`** https://www.gamedeveloper.com/business/growth-toxicity-crunch-devs-talk-about-what-went-wrong-at-telltale — <https://www.gamedeveloper.com/business/growth-toxicity-crunch-devs-talk-about-what-went-wrong-at-telltale>
+- **`[R264]`** https://www.gamedeveloper.com/business/machinarium-sales-infographic — <https://www.gamedeveloper.com/business/machinarium-sales-infographic>
+- **`[R265]`** Couture, 2019 — <https://www.gamedeveloper.com/business/road-to-the-igf-lucas-pope-s-i-return-of-the-obra-dinn-i->
+- **`[R266]`** Game Developer, Dec 22, 2026 — <https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements>
+- **`[R267]`** Game Developer, 2026 — <https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-next-fest-replacements>
+- **`[R268]`** Cifaldi Pt. 1, 2006 — <https://www.gamedeveloper.com/business/telltale-tells-all-pt-1---an-interview-with-dave-grossman>
+- **`[R269]`** Cifaldi Pt. 2, 2006 — <https://www.gamedeveloper.com/business/telltale-tells-all-pt-2---hit-by-the-business-end-of-the-rabbity-thing>
+- **`[R270]`** Game Developer, 2020 — <https://www.gamedeveloper.com/business/what-makes-for-a-good-game-publishing-contract-2>
+- **`[R271]`** Grossman, 2010 — <https://www.gamedeveloper.com/design/a-journey-across-the-main-stream-games-for-my-mother-in-law>
+- **`[R272]`** Game Developer, 2017 — <https://www.gamedeveloper.com/design/bob-bates-i-thaumistry-i-is-an-experiment-in-reviving-text-based-games>
+- **`[R273]`** https://www.gamedeveloper.com/design/building-an-in-game-hint-hotline-for-i-the-beard-in-the-mirror-i- — <https://www.gamedeveloper.com/design/building-an-in-game-hint-hotline-for-i-the-beard-in-the-mirror-i->
+- **`[R274]`** Game Developer, 2022a — <https://www.gamedeveloper.com/design/case-of-the-golden-idol>
+- **`[R275]`** Game Developer, 2013/2024 — <https://www.gamedeveloper.com/design/classic-postmortem-telltale-games-the-walking-dead-2012>
+- **`[R276]`** BioWare Inspiration Interview — <https://www.gamedeveloper.com/design/dave-gilbert-explains-how-bioware-rpgs-inspired-adventure-game-i-unavowed-i->
+- **`[R277]`** Game Developer, 2018 — <https://www.gamedeveloper.com/design/for-lucas-pope-i-return-of-the-obra-dinn-i-was-a-bunch-of-appealing-design-problems>
+- **`[R278]`** https://www.gamedeveloper.com/design/how-and-why-to-write-low-spoiler-hints-for-adventure-games- — <https://www.gamedeveloper.com/design/how-and-why-to-write-low-spoiler-hints-for-adventure-games->
+- **`[R279]`** Graft, 2019 — <https://www.gamedeveloper.com/design/live-die-repeat-how-i-outer-wilds-i-piques-curiosity-in-an-ambivalent-solar-system>
+- **`[R280]`** Game Developer, 2025 — <https://www.gamedeveloper.com/design/pentiment-director-explains-how-going-all-in-on-fonts-helped-elevate-the-medieval-detective-rpg->
+- **`[R281]`** https://www.gamedeveloper.com/design/return-to-monkey-island-ron-gilbert-dave-grossman-writing-design — <https://www.gamedeveloper.com/design/return-to-monkey-island-ron-gilbert-dave-grossman-writing-design>
+- **`[R282]`** McWilliams, 2013 — <https://www.gamedeveloper.com/design/the-player-s-bill-of-rights>
+- **`[R283]`** Cifaldi, 2013 — <https://www.gamedeveloper.com/design/the-technique-lucasarts-used-to-design-its-classic-adventure-games>
+- **`[R284]`** Game Developer, 2023 — <https://www.gamedeveloper.com/game-platforms/deponia-creator-daedalic-co-founder-poki-cult-classic>
+- **`[R285]`** Sheffield, 2009 — <https://www.gamedeveloper.com/game-platforms/interview-amanita-design-s-dvorsky-on-i-machinarium-i-s-eerie-adventure>
+- **`[R286]`** Game Developer, 2009 — <https://www.gamedeveloper.com/game-platforms/interview-floex-and-the-music-of-i-machinarium-i->
+- **`[R287]`** Caoili, 2009 — <https://www.gamedeveloper.com/game-platforms/road-to-the-igf-amanita-design-s-i-machinarium-i->
+- **`[R288]`** Game Developer, 2010 — <https://www.gamedeveloper.com/game-platforms/top-ipad-game-apps-i-gta-chinatown-wars-i-i-slice-it-i-make-impressive-debuts>
+- **`[R289]`** Game Developer, 2011 — <https://www.gamedeveloper.com/production/gamecareerguide-feature-postmortem---i-gemini-rue-i->
+- **`[R290]`** https://www.gamedeveloper.com/programming/automated-testing-building-a-flexible-game-solver — <https://www.gamedeveloper.com/programming/automated-testing-building-a-flexible-game-solver>
+- **`[R291]`** IWGB et al., 2026 — <https://www.gameworkers.co.uk/ai-manifesto/>
+- **`[R292]`** https://www.grumpygamer.com/delores_dev/ — <https://www.grumpygamer.com/delores_dev/>
+- **`[R293]`** https://www.grumpygamer.com/rtmi_pdc/ — <https://www.grumpygamer.com/rtmi_pdc/>
+- **`[R294]`** Grumpy Gamer, 2026 — <https://www.grumpygamer.com/twp2_announce/>
+- **`[R295]`** Wolpaw, 2000a — <https://www.oldmanmurray.com/features/77.html>
+- **`[R296]`** Wolpaw, 2000b — <https://www.oldmanmurray.com/features/78.html>
+- **`[R297]`** Wolpaw, 2000c — <https://www.oldmanmurray.com/features/79.html>
+- **`[R298]`** Dormans, 2010 — <https://www.researchgate.net/publication/228994305_Adventures_in_level_design_Generating_missions_and_spaces_for_action_adventure_games>
+- **`[R299]`** SAG-AFTRA, 2025 — <https://www.sagaftra.org/contracts-industry-resources/interactive/2025-interactive-media-video-game-agreement>
+- **`[R300]`** SAG-AFTRA, 2026 — <https://www.sagaftra.org/sag-aftra-introduces-new-video-game-agreement-pre-funding-pitches>
+- **`[R301]`** https://www.scummvm.org/ — <https://www.scummvm.org/>
+- **`[R302]`** Visionaire — <https://www.visionaire-studio.net/cms/references.html?lang=en>
+- **`[R303]`** Visionaire Studio, 2026 — <https://www.visionaire-studio.net/references/lucy-dreaming/?lang=en>
+- **`[R304]`** https://www.visionaire-studio.net/shop — <https://www.visionaire-studio.net/shop>
+
+### D. Commercial Market Intelligence, Sales Disclosures & Crowdfunding Data (54)
+
+- **`[R305]`** https://app.sensortower.com/vgi/game/norco — <https://app.sensortower.com/vgi/game/norco>
+- **`[R306]`** Creative Europe MEDIA — <https://culture.ec.europa.eu/creative-europe/creative-europe-media-strand/content-cluster>
+- **`[R307]`** Futigo, 2026 — <https://futigo.io/insights/steam-generative-ai-disclosure-statistics-2026>
+- **`[R308]`** https://gamalytic.com/game/1205520 — <https://gamalytic.com/game/1205520>
+- **`[R309]`** Gamalytic, 2026 — <https://gamalytic.com/game/1574580>
+- **`[R310]`** https://gamalytic.com/game/1677770 — <https://gamalytic.com/game/1677770>
+- **`[R311]`** Gamalytic, 2026 — <https://gamalytic.com/game/2754380>
+- **`[R312]`** Gamalytic, 2026 — <https://gamalytic.com/game/362680?utm_source=SteamDB>
+- **`[R313]`** https://gamalytic.com/game/632470 — <https://gamalytic.com/game/632470>
+- **`[R314]`** Gamalytic, 2026 — <https://gamalytic.com/game/714120>
+- **`[R315]`** How to Market a Game, 2022 — <https://howtomarketagame.com/2022/01/25/why-your-first-10-reviews-are-the-most-important/>
+- **`[R316]`** https://howtomarketagame.com/2022/04/18/what-genres-are-popular-on-steam-in-2022/ — <https://howtomarketagame.com/2022/04/18/what-genres-are-popular-on-steam-in-2022/>
+- **`[R317]`** https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/ — <https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/>
+- **`[R318]`** How to Market a Game, Oct 2026 — <https://howtomarketagame.com/2026/10/21/how-sloppy-is-the-october-2026-steam-next-fest/>
+- **`[R319]`** newsletter.gamediscover.co — <https://newsletter.gamediscover.co/p/what-do-steam-fans-really-think-about>
+- **`[R320]`** GameDiscoverCo, 2020 — <https://newsletter.gamediscover.co/p/what-makes-for-a-good-game-publishing>
+- **`[R321]`** GameDiscoverCo, 2025 — <https://newsletter.gamediscover.co/p/when-sequels-work-how-strange-antiquities>
+- **`[R322]`** newsletter.gamediscover.co — <https://newsletter.gamediscover.co/p/will-fewer-people-buy-your-steam>
+- **`[R323]`** Raijin, 2026 — <https://raijin.gg/app/1848440/Foolish_Mortals>
+- **`[R324]`** Raijin, 2026 — <https://raijin.gg/app/362680/Fran_Bow>
+- **`[R325]`** SteamDB, 2026 — <https://steamdb.info/app/1569580/charts/>
+- **`[R326]`** SteamDB, 2026 — <https://steamdb.info/app/2060130/charts/>
+- **`[R327]`** UK Games Fund — <https://ukgamesfund.com/prototype-fund/>
+- **`[R328]`** VicScreen — <https://vicscreen.vic.gov.au/funding/digital-games/>
+- **`[R329]`** EGDF, 2026 — <https://www.egdf.eu/documentation/i-creative-europe/crea-media-2026-devvgim-video-games-and-immersive-content-development/>
+- **`[R330]`** FFF Bayern — <https://www.fff-bayern.de/en/funded-areas/games/>
+- **`[R331]`** Game Genius Lab, 2026 — <https://www.gamegeniuslab.com/steam-ai-disclosure/>
+- **`[R332]`** https://www.gamesindustry.biz/a-post-mortem-of-telltale-games — <https://www.gamesindustry.biz/a-post-mortem-of-telltale-games>
+- **`[R333]`** gamesindustry.biz — <https://www.gamesindustry.biz/ai-was-an-expensive-mistake-charles-cecil-on-innovation-insolvency-and-broken-sword>
+- **`[R334]`** https://www.gamesindustry.biz/are-steam-followers-the-best-predictor-of-success-for-unreleased-games — <https://www.gamesindustry.biz/are-steam-followers-the-best-predictor-of-success-for-unreleased-games>
+- **`[R335]`** https://www.gamesindustry.biz/broken-sword-the-director-s-cut-updated-iphone-version-imminent — <https://www.gamesindustry.biz/broken-sword-the-director-s-cut-updated-iphone-version-imminent>
+- **`[R336]`** https://www.gamesindustry.biz/daedalic-halting-internal-game-dev-laying-off-25-employees — <https://www.gamesindustry.biz/daedalic-halting-internal-game-dev-laying-off-25-employees>
+- **`[R337]`** GamesIndustry.biz, 2022 — <https://www.gamesindustry.biz/deep-dive-inside-strange-horticultures-delightful-steam-success>
+- **`[R338]`** gamesindustry.biz — <https://www.gamesindustry.biz/epic-games-ceo-calls-steams-ai-disclosure-policies-a-political-act>
+- **`[R339]`** gamesindustry.biz — <https://www.gamesindustry.biz/epics-sweeney-says-platforms-should-stop-tagging-games-made-with-ai>
+- **`[R340]`** GamesIndustry.biz, Dec 2026 — <https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off>
+- **`[R341]`** gamesindustry.biz — <https://www.gamesindustry.biz/gdc-state-of-the-game-industry-report-40-of-developers-are-using-generative-ai-for-work>
+- **`[R342]`** GamesIndustry.biz, 2026a — <https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation>
+- **`[R343]`** GamesIndustry.biz, 2026 — <https://www.gamesindustry.biz/how-evil-trout-aims-to-turn-a-cult-free-game-into-a-steam-hit-again>
+- **`[R344]`** gamesindustry.biz — <https://www.gamesindustry.biz/iwgb-game-workers-union-leads-manifesto-on-generative-ai-use-in-the-industry>
+- **`[R345]`** Batchelor, 2022 — <https://www.gamesindustry.biz/making-a-true-detective-game-in-shadows-of-doubt>
+- **`[R346]`** GamesIndustry.biz, Dec 14, 2026 — <https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027>
+- **`[R347]`** gamesindustry.biz — <https://www.gamesindustry.biz/nicalis-removes-ai-generated-music-from-the-binding-of-isaac-repentance-after-player-backlash>
+- **`[R348]`** GamesIndustry.biz, 2016 — <https://www.gamesindustry.biz/raw-fury-wants-to-close-the-gates-on-the-developer-valley-of-death>
+- **`[R349]`** https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review — <https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review>
+- **`[R350]`** Batchelor, 2019 — <https://www.gamesindustry.biz/time-loop-games>
+- **`[R351]`** gamesindustry.biz — <https://www.gamesindustry.biz/ukie-partners-with-sheridans-on-ai-compliance-and-accreditation-service-to-guide-uk-studios-in-using-ai-lawfully-and-responsibly>
+- **`[R352]`** GamesIndustry.biz, Dec 1, 2026 — <https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes>
+- **`[R353]`** gamesindustry.biz — <https://www.gamesindustry.biz/valve-slightly-relaxes-ai-disclosure-guidelines-on-steam>
+- **`[R354]`** https://www.gamesindustry.biz/what-might-your-steam-long-tail-revenue-be — <https://www.gamesindustry.biz/what-might-your-steam-long-tail-revenue-be>
+- **`[R355]`** *Lucy Dreaming* Campaign — <https://www.kickstarter.com/projects/hardwidge/lucy-dreaming-a-pixel-art-point-and-click-comedy-adventure>
+- **`[R356]`** Screen AU Emerging — <https://www.screenaustralia.gov.au/fund/emerging-gamemakers-fund-2/>
+- **`[R357]`** Screen Australia — <https://www.screenaustralia.gov.au/fund/games-production-fund/>
+- **`[R358]`** Totally Human, 2025 — <https://www.totallyhuman.io/blog/the-surprising-new-number-of-genai-games-on-steam>
+
+### E. Historical Scholarship, Critical Reviews & Encyclopedic References (556)
+
+- **`[R359]`** http://www.adventureclassicgaming.com/index.php/site/interviews/212 — <http://www.adventureclassicgaming.com/index.php/site/interviews/212>
+- **`[R360]`** Oxford *Adaptation*, 2026 — <https://academic.oup.com/adaptation/article/19/3/apag022/8733464>
+- **`[R361]`** Access-Ability, 2022 — <https://access-ability.uk/2022/10/07/return-to-monkey-islands-beautifully-accessible-subtitle-sizing/>
+- **`[R362]`** Adventure Game Hotspot, 2025 — <https://adventuregamehotspot.com/feature/3569/25-must-play-adventure-games-for-2025>
+- **`[R363]`** AGH, 2025 — <https://adventuregamehotspot.com/game/34/lucy-dreaming>
+- **`[R364]`** https://adventuregamehotspot.com/review/3621/the-rise-of-the-golden-idol — <https://adventuregamehotspot.com/review/3621/the-rise-of-the-golden-idol>
+- **`[R365]`** AGH, 2025 — <https://adventuregamehotspot.com/review/4188/old-skies>
+- **`[R366]`** AGH Review (100%) — <https://adventuregamehotspot.com/review/5467/foolish-mortals>
+- **`[R367]`** Adventure Game Hotspot Review, 2022 — <https://adventuregamehotspot.com/review/62/lucy-dreaming>
+- **`[R368]`** AG, 2004 — <https://adventuregamers.com/article/10_kings_quest_i_quest_for_the_crown>
+- **`[R369]`** Adventure Gamers (#14 Top 20, 2004) — <https://adventuregamers.com/article/14_maniac_mansion>
+- **`[R370]`** Adventure Gamers — <https://adventuregamers.com/article/2_the_secret_of_monkey_island>
+- **`[R371]`** Adventure Gamers Sokal Interview — <https://adventuregamers.com/article/benot_sokal>
+- **`[R372]`** AG Hands-On, 2025 — <https://adventuregamers.com/article/gabriel_knight_20th_anniversary_edition_hands_on>
+- **`[R373]`** AG, 2011 — <https://adventuregamers.com/article/gemini_rue_hands-on>
+- **`[R374]`** Adventure Gamers, 2009 — <https://adventuregamers.com/article/machinarium_hands-on>
+- **`[R375]`** Adventure Gamers — <https://adventuregamers.com/games/lucy-dreaming>
+- **`[R376]`** Adventure Gamers — *NORCO* (2022) Review — <https://adventuregamers.com/games/norco>
+- **`[R377]`** Adventure Gamers — *Return of the Obra Dinn* (2018) Review — <https://adventuregamers.com/games/return-of-the-obra-dinn>
+- **`[R378]`** https://adventuregamers.com/games/runaway-a-road-adventure — <https://adventuregamers.com/games/runaway-a-road-adventure>
+- **`[R379]`** AG, 2025 — <https://adventuregamers.com/games/shadowgate-2014>
+- **`[R380]`** https://adventuregamers.com/games/the-black-mirror — <https://adventuregamers.com/games/the-black-mirror>
+- **`[R381]`** Adventure Gamers — *The Case of the Golden Idol* (2022) Review — <https://adventuregamers.com/games/the-case-of-golden-idol>
+- **`[R382]`** Adventure Gamers — *The Excavation of Hob's Barrow* (2022) Review — <https://adventuregamers.com/games/the-excavation-of-hobs-barrow>
+- **`[R383]`** *Syberia 2 Interview* — <https://adventuregamers.com/news/interview_with_benoit_sokal_on_syberia_2>
+- **`[R384]`** https://adventuregamers.com/walkthroughs/indiana-jones-and-the-last-crusade-the-graphic-adventure — <https://adventuregamers.com/walkthroughs/indiana-jones-and-the-last-crusade-the-graphic-adventure>
+- **`[R385]`** Adventure Gamers, 2025 — <https://adventuregamers.com/walkthroughs/zak-mckracken-and-the-alien-mindbenders>
+- **`[R386]`** https://advgamer.blogspot.com/2013/02/game-28-indiana-jones-and-last-crusade_7.html — <https://advgamer.blogspot.com/2013/02/game-28-indiana-jones-and-last-crusade_7.html>
+- **`[R387]`** https://advgamer.blogspot.com/2013/10/game-37-loom-turn-loose-swans.html — <https://advgamer.blogspot.com/2013/10/game-37-loom-turn-loose-swans.html>
+- **`[R388]`** Aftermath, 2026 — <https://aftermath.site/big-walk-ai-igf-jurors-controversy/>
+- **`[R389]`** AGI Wiki, 2026 — <https://agiwiki.sierrahelp.com/index.php/King%27s_Quest:_Quest_for_the_Crown>
+- **`[R390]`** https://alternativemagazineonline.co.uk/2009/11/23/game-review-machinarium/ — <https://alternativemagazineonline.co.uk/2009/11/23/game-review-machinarium/>
+- **`[R391]`** Alternative Magazine Online, 2009 — <https://alternativemagazineonline.co.uk/2009/11/24/interview-in-conversation-with-jakub-dvorsky-founder-of-amanita-design-and-creator-of-machinarium/>
+- **`[R392]`** Alternative Magazine Online, 2010 — <https://alternativemagazineonline.co.uk/2010/07/09/game-review-the-secret-of-monkey-island-special-edition/>
+- **`[R393]`** AMO Review, 2011 — <https://alternativemagazineonline.co.uk/2011/02/24/game-review-gemini-rue/>
+- **`[R394]`** AMO Interview, 2011 — <https://alternativemagazineonline.co.uk/2011/04/16/interview-in-conversation-with-joshua-nuernberger-creator-of-gemini-rue/>
+- **`[R395]`** https://apps.apple.com/us/app/return-to-monkey-island/id1658628321 — <https://apps.apple.com/us/app/return-to-monkey-island/id1658628321>
+- **`[R396]`** https://asset-prices.xamin.it/asset/adventure-creator-11896 — <https://asset-prices.xamin.it/asset/adventure-creator-11896>
+- **`[R397]`** Axon Active, 2026 — <https://axonactive.com/blog/invisible-line-vibe-coding-professional-ai-engineering/>
+- **`[R398]`** Promise Legal, 2026 — <https://blog.promise.legal/ai-game-assets-three-layer-risk-map-2026/>
+- **`[R399]`** https://blog2.thimbleweedpark.com/twp2_tech/ — <https://blog2.thimbleweedpark.com/twp2_tech/>
+- **`[R400]`** Bounthavy, 2026 — <https://bounthavy.com/en/interview-with-jakub-dvorsky-botanicula-machinarium-samorost/>
+- **`[R401]`** BS Wiki, 2026 — <https://brokensword.fandom.com/wiki/Goat_of_Lochmarne_Castle>
+- **`[R402]`** CellCog, 2026 — <https://cellcog.ai/blog/big-walk-ai-igf-jurors/>
+- **`[R403]`** Fernández-Vara, 2008 — <https://clarafv.com/wp-content/uploads/2014/07/extending-experiences-book-chapter.pdf>
+- **`[R404]`** https://clkoerner.com/2019/08/02/small-type-in-a-big-game/ — <https://clkoerner.com/2019/08/02/small-type-in-a-big-game/>
+- **`[R405]`** COGconnected, 2012 — <https://cogconnected.com/review/edna-harvey-the-breakout-ios-review/>
+- **`[R406]`** https://de.wikipedia.org/wiki/Black_Mirror_(Computerspiel) — <https://de.wikipedia.org/wiki/Black_Mirror_(Computerspiel>
+- **`[R407]`** Wikipedia DE, 2026 — <https://de.wikipedia.org/wiki/Edna_bricht_aus>
+- **`[R408]`** DE Wiki, 2026 — <https://de.wikipedia.org/wiki/Gemini_Rue>
+- **`[R409]`** Wikipedia DE *Harveys neue Augen* — <https://de.wikipedia.org/wiki/Harveys_neue_Augen>
+- **`[R410]`** https://docs.yarnspinner.dev/branding — <https://docs.yarnspinner.dev/branding>
+- **`[R411]`** Dot Esports, 2026 — <https://dotesports.com/general/news/itch-io-deletes-ai-slop>
+- **`[R412]`** Pope, 2017 — <https://dukope.com/devlogs/obra-dinn/tig-32/>
+- **`[R413]`** Plotkin, 2019 — <https://eblong.com/zarf/essays/cruelty-revisited.html>
+- **`[R414]`** Bruce Broker Wiki — <https://ednaandharvey.fandom.com/wiki/Bruce_Broker>
+- **`[R415]`** Characters Wiki — <https://ednaandharvey.fandom.com/wiki/Characters>
+- **`[R416]`** Keymaster Wiki — <https://ednaandharvey.fandom.com/wiki/Keymaster>
+- **`[R417]`** Wikipedia (*Adventure game*) — <https://en.wikipedia.org/wiki/Adventure_game>
+- **`[R418]`** Wikipedia — *Beneath a Steel Sky* — <https://en.wikipedia.org/wiki/Beneath_a_Steel_Sky>
+- **`[R419]`** Wikipedia — *Blade Runner* (1997 video game) — <https://en.wikipedia.org/wiki/Blade_Runner_(1997_video_game>
+- **`[R420]`** Wikipedia, Blue Prince — <https://en.wikipedia.org/wiki/Blue_Prince>
+- **`[R421]`** https://en.wikipedia.org/wiki/Broken_Age — <https://en.wikipedia.org/wiki/Broken_Age>
+- **`[R422]`** https://en.wikipedia.org/wiki/Broken_Sword — <https://en.wikipedia.org/wiki/Broken_Sword>
+- **`[R423]`** Wikipedia DC, 2026 — <https://en.wikipedia.org/wiki/Broken_Sword:_Shadow_of_the_Templars_%E2%80%93_The_Director%27s_Cut>
+- **`[R424]`** Wikipedia — *Broken Sword: The Shadow of the Templars* — <https://en.wikipedia.org/wiki/Broken_Sword:_The_Shadow_of_the_Templars>
+- **`[R425]`** Wikipedia — *Colossal Cave Adventure* — <https://en.wikipedia.org/wiki/Colossal_Cave_Adventure>
+- **`[R426]`** https://en.wikipedia.org/wiki/D%C3%A9j%C3%A0_Vu_(video_game) — <https://en.wikipedia.org/wiki/D%C3%A9j%C3%A0_Vu_(video_game>
+- **`[R427]`** Wikipedia, Daedalic Entertainment — <https://en.wikipedia.org/wiki/Daedalic_Entertainment>
+- **`[R428]`** Wikipedia — *Day of the Tentacle* — <https://en.wikipedia.org/wiki/Day_of_the_Tentacle>
+- **`[R429]`** Wikipedia — *Deponia* (video game) — <https://en.wikipedia.org/wiki/Deponia_(video_game>
+- **`[R430]`** https://en.wikipedia.org/wiki/Disco_Elysium — <https://en.wikipedia.org/wiki/Disco_Elysium>
+- **`[R431]`** Wikipedia — *Edna & Harvey: The Breakout* — <https://en.wikipedia.org/wiki/Edna_%26_Harvey:_The_Breakout>
+- **`[R432]`** Wikipedia, 2026d — <https://en.wikipedia.org/wiki/Elsinore_(video_game>
+- **`[R433]`** Wikipedia — *Foolish Mortals* — <https://en.wikipedia.org/wiki/Foolish_Mortals>
+- **`[R434]`** Wikipedia — *Fran Bow* — <https://en.wikipedia.org/wiki/Fran_Bow>
+- **`[R435]`** Wikipedia — *Full Throttle* (1995 video game) — <https://en.wikipedia.org/wiki/Full_Throttle_(1995_video_game>
+- **`[R436]`** Wikipedia — *Gabriel Knight: Sins of the Fathers* — <https://en.wikipedia.org/wiki/Gabriel_Knight:_Sins_of_the_Fathers>
+- **`[R437]`** Wikipedia — *Gabriel Knight 3: Blood of the Sacred, Blood of the Damned* — <https://en.wikipedia.org/wiki/Gabriel_Knight_3:_Blood_of_the_Sacred,_Blood_of_the_Damned>
+- **`[R438]`** Wikipedia — *Gemini Rue* — <https://en.wikipedia.org/wiki/Gemini_Rue>
+- **`[R439]`** https://en.wikipedia.org/wiki/Grim_Fandango — <https://en.wikipedia.org/wiki/Grim_Fandango>
+- **`[R440]`** Wikipedia — *Hotel Dusk: Room 215* — <https://en.wikipedia.org/wiki/Hotel_Dusk:_Room_215>
+- **`[R441]`** Wikipedia, 2026a — <https://en.wikipedia.org/wiki/Indiana_Jones_and_His_Desktop_Adventures>
+- **`[R442]`** Wikipedia — *Indiana Jones and the Fate of Atlantis* — <https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Fate_of_Atlantis>
+- **`[R443]`** https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Last_Crusade:_The_Graphic_Adventure — <https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Last_Crusade:_The_Graphic_Adventure>
+- **`[R444]`** Wikipedia, 2026g — <https://en.wikipedia.org/wiki/Inscryption>
+- **`[R445]`** Wikipedia — *Kathy Rain* — <https://en.wikipedia.org/wiki/Kathy_Rain>
+- **`[R446]`** Wikipedia — *Kentucky Route Zero* — <https://en.wikipedia.org/wiki/Kentucky_Route_Zero>
+- **`[R447]`** https://en.wikipedia.org/wiki/King%27s_Quest — <https://en.wikipedia.org/wiki/King%27s_Quest>
+- **`[R448]`** Wikipedia — *King's Quest I* — <https://en.wikipedia.org/wiki/King%27s_Quest_I>
+- **`[R449]`** https://en.wikipedia.org/wiki/King%27s_Quest_V — <https://en.wikipedia.org/wiki/King%27s_Quest_V>
+- **`[R450]`** Wikipedia, 2026d — <https://en.wikipedia.org/wiki/King%27s_Quest_VI>
+- **`[R451]`** https://en.wikipedia.org/wiki/King%27s_Quest_VII — <https://en.wikipedia.org/wiki/King%27s_Quest_VII>
+- **`[R452]`** Wikipedia — *Loco Motive* (video game) — <https://en.wikipedia.org/wiki/Loco_Motive_(video_game>
+- **`[R453]`** https://en.wikipedia.org/wiki/Loom_(video_game) — <https://en.wikipedia.org/wiki/Loom_(video_game>
+- **`[R454]`** Wikipedia — *Lucasfilm Games* (iMUSE / ScummVM) — <https://en.wikipedia.org/wiki/Lucasfilm_Games>
+- **`[R455]`** Wikipedia — *Machinarium* — <https://en.wikipedia.org/wiki/Machinarium>
+- **`[R456]`** Wikipedia, MacVenture — <https://en.wikipedia.org/wiki/MacVenture>
+- **`[R457]`** https://en.wikipedia.org/wiki/Maniac_Mansion — <https://en.wikipedia.org/wiki/Maniac_Mansion>
+- **`[R458]`** https://en.wikipedia.org/wiki/Monkey_Island_2:_LeChuck%27s_Revenge — <https://en.wikipedia.org/wiki/Monkey_Island_2:_LeChuck%27s_Revenge>
+- **`[R459]`** https://en.wikipedia.org/wiki/Myst — <https://en.wikipedia.org/wiki/Myst>
+- **`[R460]`** Wikipedia — *Mystery House* — <https://en.wikipedia.org/wiki/Mystery_House>
+- **`[R461]`** Wikipedia — *Norco* (video game) — <https://en.wikipedia.org/wiki/Norco_(video_game>
+- **`[R462]`** Wikipedia, 2026l — <https://en.wikipedia.org/wiki/Outer_Wilds>
+- **`[R463]`** Wikipedia, 2026e — <https://en.wikipedia.org/wiki/Overboard!_(2021_video_game>
+- **`[R464]`** Wikipedia — *Pentiment* (video game) — <https://en.wikipedia.org/wiki/Pentiment_(video_game>
+- **`[R465]`** Wikipedia — *Phantasmagoria* (video game) — <https://en.wikipedia.org/wiki/Phantasmagoria_(video_game>
+- **`[R466]`** Wikipedia — *Phoenix Wright: Ace Attorney* — <https://en.wikipedia.org/wiki/Phoenix_Wright:_Ace_Attorney>
+- **`[R467]`** Wikipedia — *Phoenix Wright: Ace Attorney Trilogy* — <https://en.wikipedia.org/wiki/Phoenix_Wright:_Ace_Attorney_Trilogy>
+- **`[R468]`** https://en.wikipedia.org/wiki/Professor_Layton — <https://en.wikipedia.org/wiki/Professor_Layton>
+- **`[R469]`** Wikipedia — *Quest for Glory: So You Want to Be a Hero* — <https://en.wikipedia.org/wiki/Quest_for_Glory:_So_You_Want_to_Be_a_Hero>
+- **`[R470]`** Wikipedia — *Return of the Obra Dinn* — <https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn>
+- **`[R471]`** https://en.wikipedia.org/wiki/Return_to_Monkey_Island — <https://en.wikipedia.org/wiki/Return_to_Monkey_Island>
+- **`[R472]`** Wikipedia — *Riven* — <https://en.wikipedia.org/wiki/Riven>
+- **`[R473]`** https://en.wikipedia.org/wiki/Runaway:_A_Road_Adventure — <https://en.wikipedia.org/wiki/Runaway:_A_Road_Adventure>
+- **`[R474]`** Wikipedia — *Sam & Max Hit the Road* — <https://en.wikipedia.org/wiki/Sam_%26_Max_Hit_the_Road>
+- **`[R475]`** Wikipedia — *Sam & Max Save the World* — <https://en.wikipedia.org/wiki/Sam_%26_Max_Save_the_World>
+- **`[R476]`** Wikipedia — *Sanitarium* (video game) — <https://en.wikipedia.org/wiki/Sanitarium_(video_game>
+- **`[R477]`** https://en.wikipedia.org/wiki/SCUMM — <https://en.wikipedia.org/wiki/SCUMM>
+- **`[R478]`** Wikipedia — *Shadowgate* — <https://en.wikipedia.org/wiki/Shadowgate>
+- **`[R479]`** Wikipedia, 2026i — <https://en.wikipedia.org/wiki/Shadows_of_Doubt>
+- **`[R480]`** Wikipedia, Sierra Creative Interpreter — <https://en.wikipedia.org/wiki/Sierra_Creative_Interpreter>
+- **`[R481]`** Wikipedia — *Space Quest III* — <https://en.wikipedia.org/wiki/Space_Quest_III>
+- **`[R482]`** Wikipedia, 2026b — <https://en.wikipedia.org/wiki/Star_Wars:_Yoda_Stories>
+- **`[R483]`** Wikipedia, *Syberia* — <https://en.wikipedia.org/wiki/Syberia>
+- **`[R484]`** Wikipedia — *Syberia* (video game) — <https://en.wikipedia.org/wiki/Syberia_(video_game>
+- **`[R485]`** Telltale Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Telltale_Games>
+- **`[R486]`** Wikipedia, The 7th Guest — <https://en.wikipedia.org/wiki/The_7th_Guest>
+- **`[R487]`** Wikipedia — *The Beast Within: A Gabriel Knight Mystery* — <https://en.wikipedia.org/wiki/The_Beast_Within:_A_Gabriel_Knight_Mystery>
+- **`[R488]`** https://en.wikipedia.org/wiki/The_Black_Mirror_(video_game) — <https://en.wikipedia.org/wiki/The_Black_Mirror_(video_game>
+- **`[R489]`** Wikipedia — *The Case of the Golden Idol* — <https://en.wikipedia.org/wiki/The_Case_of_the_Golden_Idol>
+- **`[R490]`** https://en.wikipedia.org/wiki/The_Curse_of_Monkey_Island — <https://en.wikipedia.org/wiki/The_Curse_of_Monkey_Island>
+- **`[R491]`** Wikipedia — *The Excavation of Hob's Barrow* — <https://en.wikipedia.org/wiki/The_Excavation_of_Hob%27s_Barrow>
+- **`[R492]`** Wikipedia Goat, 2026 — <https://en.wikipedia.org/wiki/The_Goat_Puzzle>
+- **`[R493]`** Wikipedia — *The Longest Journey* (video game) — <https://en.wikipedia.org/wiki/The_Longest_Journey_(video_game>
+- **`[R494]`** Wikipedia — *The Neverhood* — <https://en.wikipedia.org/wiki/The_Neverhood>
+- **`[R495]`** Wikipedia, The Rise of the Golden Idol — <https://en.wikipedia.org/wiki/The_Rise_of_the_Golden_Idol>
+- **`[R496]`** Wikipedia, The Roottrees are Dead — <https://en.wikipedia.org/wiki/The_Roottrees_are_Dead>
+- **`[R497]`** https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island — <https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island>
+- **`[R498]`** Source — <https://en.wikipedia.org/wiki/The_Sexy_Brutale>
+- **`[R499]`** Wikipedia — *The Walking Dead* (video game) — <https://en.wikipedia.org/wiki/The_Walking_Dead_(video_game>
+- **`[R500]`** https://en.wikipedia.org/wiki/Thimbleweed_Park — <https://en.wikipedia.org/wiki/Thimbleweed_Park>
+- **`[R501]`** Wikipedia, 2026f — <https://en.wikipedia.org/wiki/Twelve_Minutes>
+- **`[R502]`** https://en.wikipedia.org/wiki/Twine_(software) — <https://en.wikipedia.org/wiki/Twine_(software>
+- **`[R503]`** Wikipedia — *Unavowed* — <https://en.wikipedia.org/wiki/Unavowed>
+- **`[R504]`** Wikipedia VT, 2026 — <https://en.wikipedia.org/wiki/Virtual_Theatre>
+- **`[R505]`** Wikipedia, Wadjet Eye Games — <https://en.wikipedia.org/wiki/Wadjet_Eye_Games>
+- **`[R506]`** Wikipedia, 2026h — <https://en.wikipedia.org/wiki/World_of_Horror>
+- **`[R507]`** Wikipedia, 2026m — <https://en.wikipedia.org/wiki/Yahtzee_Croshaw>
+- **`[R508]`** Wikipedia — *Zak McKracken and the Alien Mindbenders* — <https://en.wikipedia.org/wiki/Zak_McKracken_and_the_Alien_Mindbenders>
+- **`[R509]`** Wikipedia — *Zork* — <https://en.wikipedia.org/wiki/Zork>
+- **`[R510]`** EN VO Wiki, 2026 — <https://english-voice-over.fandom.com/wiki/Gabriel_Knight:_Sins_of_the_Fathers_20th_Anniversary_Edition_(2014>
+- **`[R511]`** Voice Over Wikia, 2026 — <https://english-voice-over.fandom.com/wiki/Gemini_Rue_(2011>
+- **`[R512]`** Entertainment Focus — <https://entertainment-focus.com/2025/12/18/review-foolish-mortals-might-be-the-best-point-and-click-adventure-since-monkey-island/>
+- **`[R513]`** Episodic Content, 2015 — <https://episodiccontentmag.com/2015/10/13/gabrielknight_ch2/>
+- **`[R514]`** https://es.wikipedia.org/wiki/Anexo:Personajes_de_Runaway:_A_Road_Adventure — <https://es.wikipedia.org/wiki/Anexo:Personajes_de_Runaway:_A_Road_Adventure>
+- **`[R515]`** Wikipedia ES, 2026 — <https://es.wikipedia.org/wiki/Daedalic_Entertainment>
+- **`[R516]`** https://expansivedlc.com/return-to-monkey-island-is-everything-i-hoped-it-would-be-and-more/ — <https://expansivedlc.com/return-to-monkey-island-is-everything-i-hoped-it-would-be-and-more/>
+- **`[R517]`** Film Stories, 2022 — <https://filmstories.co.uk/reviews/lucy-dreaming-review-lucasarts-throwback-clicks-into-place/>
+- **`[R518]`** FFG, 2011 — <https://forceforgood.co.uk/adventure/gemini-rue/>
+- **`[R519]`** forums.unrealengine.com — <https://forums.unrealengine.com/t/update-on-products-generated-with-ai/2523501>
+- **`[R520]`** https://fr.wikipedia.org/wiki/The_Black_Mirror — <https://fr.wikipedia.org/wiki/The_Black_Mirror>
+- **`[R521]`** Crash GK1HD, 2026 — <https://gabrielknight.fandom.com/wiki/Crash_(GK1HD>
+- **`[R522]`** Dr. John GK1HD, 2026 — <https://gabrielknight.fandom.com/wiki/Dr._John_(GK1HD>
+- **`[R523]`** GK Fandom Comparisons, 2026 — <https://gabrielknight.fandom.com/wiki/Gabriel_Knight:_Sins_of_the_Fathers_comparisons>
+- **`[R524]`** Gabriel GK1HD, 2026 — <https://gabrielknight.fandom.com/wiki/Gabriel_Knight_(GK1HD>
+- **`[R525]`** *Syberia (2002) Retrospective* — <https://gameblur.net/featured/syberia-2002-retrospective/>
+- **`[R526]`** https://gamecenter.nyu.edu/game-designers-in-detail-brian-moriarty/ — <https://gamecenter.nyu.edu/game-designers-in-detail-brian-moriarty/>
+- **`[R527]`** VGHF, 2018 — <https://gamehistory.org/gallery/grim-fandango-puzzle-design-document/>
+- **`[R528]`** VGHF — <https://gamehistory.org/monkeyisland/>
+- **`[R529]`** *Gameplay Tips* Casual delta guide — <https://gameplay.tips/guides/return-to-monkey-island-casual-mode-changes-helpful-for-speedrunner.html>
+- **`[R530]`** Gameranx, 2022 — <https://gameranx.com/features/id/372058/article/return-to-monkey-island-how-to-get-all-endings/>
+- **`[R531]`** GAMES.GG, 2025 — <https://games.gg/news/strange-antiquities-hits-100k-sales/>
+- **`[R532]`** Bonello Rutter Giappone, 2015 — <https://gamestudies.org/1501/articles/bonello_k/index.html>
+- **`[R533]`** https://gaming.stackexchange.com/questions/207897/what-is-the-highest-iq-you-can-earn-in-one-episode — <https://gaming.stackexchange.com/questions/207897/what-is-the-highest-iq-you-can-earn-in-one-episode>
+- **`[R534]`** https://github.com/adventuregamestudio/ags — <https://github.com/adventuregamestudio/ags>
+- **`[R535]`** https://github.com/carenalgas/popochiu — <https://github.com/carenalgas/popochiu>
+- **`[R536]`** https://github.com/deep-entertainment/escoria — <https://github.com/deep-entertainment/escoria>
+- **`[R537]`** https://github.com/nathanhoad/godot_dialogue_manager — <https://github.com/nathanhoad/godot_dialogue_manager>
+- **`[R538]`** https://gizmodo.com/monkey-island-2-is-what-all-ipad-gaming-should-be-5584814 — <https://gizmodo.com/monkey-island-2-is-what-all-ipad-gaming-should-be-5584814>
+- **`[R539]`** https://godotengine.org/license/ — <https://godotengine.org/license/>
+- **`[R540]`** Goomba Stomp, 2022 — <https://goombastomp.com/return-to-monkey-island-review/>
+- **`[R541]`** GFN Puzzle Doc, 2026 — <https://grimfandango.network/downloads/puzzle-document>
+- **`[R542]`** Dialogue (7,332 lines) — <https://grimfandango.network/game-info/dialogue>
+- **`[R543]`** https://grimfandango.network/game-info/walkthrough — <https://grimfandango.network/game-info/walkthrough>
+- **`[R544]`** Panchanadikar & Freeman, 2024 — <https://guof.people.clemson.edu/papers/chiplay24.pdf>
+- **`[R545]`** *Return to Monkey Island* (109863) — <https://howlongtobeat.com/game/109863>
+- **`[R546]`** HLTB (117460) — <https://howlongtobeat.com/game/117460>
+- **`[R547]`** HLTB (176691) — <https://howlongtobeat.com/game/176691>
+- **`[R548]`** HLTB, 2026 — <https://howlongtobeat.com/game/3060>
+- **`[R549]`** HLTB, 2026 — <https://howlongtobeat.com/game/3876>
+- **`[R550]`** HLTB VGA, 2026 — <https://howlongtobeat.com/game/5026>
+- **`[R551]`** HLTB, 2026 — <https://howlongtobeat.com/game/5036>
+- **`[R552]`** *Unavowed* (54219) — <https://howlongtobeat.com/game/54219>
+- **`[R553]`** HLTB, 2026 — <https://howlongtobeat.com/game/5478>
+- **`[R554]`** HLTB, 2026 — <https://howlongtobeat.com/game/8113>
+- **`[R555]`** HLTB, 2026 — <https://howlongtobeat.com/game/8356>
+- **`[R556]`** HuguesJohnson, 2026 — <https://huguesjohnson.com/guides/shadowgate/>
+- **`[R557]`** https://ian-hamilton.com/how-to-do-subtitles-well-basics-and-good-practices/ — <https://ian-hamilton.com/how-to-do-subtitles-well-basics-and-good-practices/>
+- **`[R558]`** IGEA, 2025 — <https://igea.net/author/raeleneknowles/>
+- **`[R559]`** IGN India, 2014 — <https://in.ign.com/maniac-mansion-day-of-the-tentacle/4344/revisiting-day-of-the-tentacle>
+- **`[R560]`** https://indianajones.fandom.com/wiki/Indiana_Jones_and_the_Last_Crusade:_The_Graphic_Adventure — <https://indianajones.fandom.com/wiki/Indiana_Jones_and_the_Last_Crusade:_The_Graphic_Adventure>
+- **`[R561]`** Indie Bandits, 2023 — <https://indiebandits.com/2023/06/12/how-to-run-a-successful-kickstarter/>
+- **`[R562]`** Indie Cup, 2024 — <https://indiecup.net/germany/participants/prim/>
+- **`[R563]`** Tall Story Games Feature — <https://indiegamefans.com/tall-story-games-talk-point-and-click-adventure-and-british-comedy-in-lucy-dreaming/>
+- **`[R564]`** Indie Game Picks, 2021 — <https://indiegamepicks.wordpress.com/2021/05/19/lucy-dreaming-interview/>
+- **`[R565]`** David Younger Interview — <https://indiegamesdevel.com/foolish-mortals-interview-with-david-younger/>
+- **`[R566]`** inkle, 2021 — <https://inkle.itch.io/overboard>
+- **`[R567]`** https://it.wikipedia.org/wiki/Runaway:_A_Road_Adventure — <https://it.wikipedia.org/wiki/Runaway:_A_Road_Adventure>
+- **`[R568]`** itch.io, 2024 — <https://itch.io/t/4309690/generative-ai-disclosure-tagging>
+- **`[R569]`** Compute!, 1985 — <https://kingsquest.fandom.com/wiki/Inside_King%27s_Quest>
+- **`[R570]`** KQ1 Comparisons — <https://kingsquest.fandom.com/wiki/KQ1_comparisons>
+- **`[R571]`** Kotaku, 2026 — <https://kotaku.com/blue-prince-color-blind-accessibility-2000691703>
+- **`[R572]`** *Hair-Tearingly Ridiculous Puzzles* — <https://kotaku.com/how-we-survived-adventure-gamings-most-hair-tearingly-r-5903932>
+- **`[R573]`** LadiesGamers, 2025 — <https://ladiesgamers.com/foolish-mortals-review/>
+- **`[R574]`** https://learn.microsoft.com/en-us/xbox/accessibility/accessibility-feature-tags — <https://learn.microsoft.com/en-us/xbox/accessibility/accessibility-feature-tags>
+- **`[R575]`** Legend of MI Review, 2022 — <https://legendofmi.com/reviews/return-to-monkey-island-a-review-by-nicolas-deneschau-26>
+- **`[R576]`** Casual — <https://legendofmi.com/walkthroughs/rmi/casual/>
+- **`[R577]`** Legend of MI Hard, 2022 — <https://legendofmi.com/walkthroughs/rmi/hard/>
+- **`[R578]`** lib.reviews, 2021 — <https://lib.reviews/review/6173b0c7-0853-48b5-b8cb-b9f317da27fe>
+- **`[R579]`** https://lucasfilm.fandom.com/wiki/Noah_Falstein — <https://lucasfilm.fandom.com/wiki/Noah_Falstein>
+- **`[R580]`** Lucasfilm Wiki — <https://lucasfilm.fandom.com/wiki/The_Secret_of_Monkey_Island>
+- **`[R581]`** Arcade 1, Fandom — <https://machinarium.fandom.com/wiki/Arcade_Game_1_Puzzle>
+- **`[R582]`** Arcade 2, Fandom — <https://machinarium.fandom.com/wiki/Arcade_Game_2_Puzzle>
+- **`[R583]`** Castle Safe, Fandom — <https://machinarium.fandom.com/wiki/Castle_Safe_Puzzle>
+- **`[R584]`** Characters, Fandom — <https://machinarium.fandom.com/wiki/Characters>
+- **`[R585]`** Elevator Puzzle, Fandom — <https://machinarium.fandom.com/wiki/Elevator_Control_Box_Puzzle>
+- **`[R586]`** Hint, Fandom — <https://machinarium.fandom.com/wiki/Game_Hint_Function>
+- **`[R587]`** Brain Puzzle, Fandom — <https://machinarium.fandom.com/wiki/Game_in_the_Brain_Puzzle>
+- **`[R588]`** Walkthrough, Fandom — <https://machinarium.fandom.com/wiki/Game_Walkthrough_Function>
+- **`[R589]`** Levels, Fandom — <https://machinarium.fandom.com/wiki/Levels>
+- **`[R590]`** Mayor, Fandom — <https://machinarium.fandom.com/wiki/Mayor_of_Machinarium>
+- **`[R591]`** Mini-games, Fandom — <https://machinarium.fandom.com/wiki/Mini-games>
+- **`[R592]`** Pub Gomoku, Fandom — <https://machinarium.fandom.com/wiki/Pub_Gomoku_Puzzle>
+- **`[R593]`** Soundtracks, Fandom — <https://machinarium.fandom.com/wiki/Soundtracks>
+- **`[R594]`** https://machinarium.fandom.com/wiki/Spiders_Puzzle — <https://machinarium.fandom.com/wiki/Spiders_Puzzle>
+- **`[R595]`** Handagote, Fandom — <https://machinarium.fandom.com/wiki/Stepladder_robot/Mr._Handagote>
+- **`[R596]`** Mad Octopus, 2026 — <https://madoctopus.fun/blog/indie-game-publishers-accepting-submissions-2026/>
+- **`[R597]`** Magica, 2026 — <https://magica.com/news/steam-ai-disclosures-october-2026>
+- **`[R598]`** Maniac Mansion Wiki, 2026 — <https://maniacmansion.fandom.com/wiki/Ed_Edison>
+- **`[R599]`** Maniac Mansion Wiki, 2026 — <https://maniacmansion.fandom.com/wiki/Edna_Edison>
+- **`[R600]`** Maniac Mansion Wiki (*Meteor*) — <https://maniacmansion.fandom.com/wiki/Meteor>
+- **`[R601]`** Mashable, 2017 — <https://mashable.com/article/thimbleweed-park-review-round-up>
+- **`[R602]`** https://medium.com/@dboon2024/runaway-a-road-adventure-e823152fa83 — <https://medium.com/@dboon2024/runaway-a-road-adventure-e823152fa83>
+- **`[R603]`** https://medium.com/picking-up-the-pieces/two-histories-of-myst-8b37e1504f9e — <https://medium.com/picking-up-the-pieces/two-histories-of-myst-8b37e1504f9e>
+- **`[R604]`** METR, 2025 — <https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/>
+- **`[R605]`** https://metzomagic.com/showArticle.php?index=591 — <https://metzomagic.com/showArticle.php?index=591>
+- **`[R606]`** MI Wiki Hook — <https://monkeyisland.fandom.com/wiki/Hook_Isle>
+- **`[R607]`** MI Wiki Lila, 2026 — <https://monkeyisland.fandom.com/wiki/Lila>
+- **`[R608]`** MI Wiki Spell — <https://monkeyisland.fandom.com/wiki/Navigation_Spell>
+- **`[R609]`** MI Wiki, 2026 — <https://monkeyisland.fandom.com/wiki/Return_to_Monkey_Island>
+- **`[R610]`** MI Wiki Mojo — <https://monkeyisland.fandom.com/wiki/The_International_House_of_Mojo>
+- **`[R611]`** MonsterVine, 2025 — <https://monstervine.com/2025/11/strange-antiquities-interview/>
+- **`[R612]`** Ilari, 2021 — <https://multilingual.com/issues/march-april-2021/the-challenge-of-localizing-video-games-for-latin-american-spanish/>
+- **`[R613]`** https://naninovel.com/ — <https://naninovel.com/>
+- **`[R614]`** NBF, 2013 — <https://nerdybutflirty.com/2013/05/12/gemini-rue-for-ios-review/>
+- **`[R615]`** Eight Things You Should Know — <https://news.xbox.com/en-us/2022/11/09/eight-things-you-should-know-before-playing-return-to-monkey-island/>
+- **`[R616]`** OpenCritic, 2026 — <https://opencritic.com/game/6439/unavowed>
+- **`[R617]`** AromaPrime Scents — <https://parkworld-online.com/theme-park-inspired-video-game-comes-with-real-smells/>
+- **`[R618]`** https://partner.steamgames.com/doc/features/cloud — <https://partner.steamgames.com/doc/features/cloud>
+- **`[R619]`** https://partner.steamgames.com/doc/steamhardware/compat?language=malay&l=english — <https://partner.steamgames.com/doc/steamhardware/compat?language=malay&l=english>
+- **`[R620]`** PC Express, 2024 — <https://pcx.com.ph/blogs/tech-news/happening-now-on-steam-storyteller-s-festival-2024>
+- **`[R621]`** https://presskit.gg/field-guides/analyzing-next-fest-results — <https://presskit.gg/field-guides/analyzing-next-fest-results>
+- **`[R622]`** https://presskit.gg/field-guides/indie-game-marketing-timeline — <https://presskit.gg/field-guides/indie-game-marketing-timeline>
+- **`[R623]`** Punished Backlog, 2025 — <https://punishedbacklog.com/case-of-the-golden-idol-save-bug-nintendo-switch/>
+- **`[R624]`** Puzzlebyrinth, 2026 — <https://puzzlebyrinth.com/en/articles/designer-ros>
+- **`[R625]`** Puzzlebyrinth, 2012/2026 — <https://puzzlebyrinth.com/en/reviews/deponia>
+- **`[R626]`** Ragequit.gr, 2025 — <https://ragequit.gr/en/reviews/item/foolish-mortals-pc-review/>
+- **`[R627]`** Raw Fury, 2026 — <https://rawfury.com/games/kathy-rain/>
+- **`[R628]`** Raw Fury, 2026 — <https://rawfury.com/games/whispers-of-a-machine/>
+- **`[R629]`** RPGamer, 2023 — <https://rpgamer.com/review/world-of-horror-review/>
+- **`[R630]`** https://ruxar.com/blog/posts/steam-game-completion-rates.html — <https://ruxar.com/blog/posts/steam-game-completion-rates.html>
+- **`[R631]`** Bosco's Wiki — <https://samandmax.fandom.com/wiki/Bosco%27s_Inconvenience>
+- **`[R632]`** Transcript — <https://samandmax.fandom.com/wiki/Culture_Shock_Transcript>
+- **`[R633]`** Max's Vices Wiki — <https://samandmax.fandom.com/wiki/Max%27s_Vices>
+- **`[R634]`** Bosco Wiki — <https://samandmax.fandom.com/wiki/Roscoe_Bosco>
+- **`[R635]`** S&M Wiki — <https://samandmax.fandom.com/wiki/Sam_%26_Max_Save_the_World>
+- **`[R636]`** Sybil Wiki — <https://samandmax.fandom.com/wiki/Sybil_Pandemik>
+- **`[R637]`** The Bug Wiki — <https://samandmax.fandom.com/wiki/The_Bug>
+- **`[R638]`** ScummBar, 2020 — <https://scummbar.com/game/delores/>
+- **`[R639]`** Set The Tape, 2018 — <https://setthetape.com/2018/08/13/unavowed-game-review/>
+- **`[R640]`** Sawyer, 2022 — <https://sharpweb.org/sharpnews/2022/12/07/pentiment-an-interview-with-josh-sawyer/>
+- **`[R641]`** ShiftDelete, 2026 — <https://shiftdelete.net/en/steam-ai-disclosure>
+- **`[R642]`** Starchild Music, 2026b — <https://starchild.music/blog/how-video-game-music-adapts>
+- **`[R643]`** Starchild Music, 2026a — <https://starchild.music/blog/what-is-imuse-lucasarts-interactive-music-system>
+- **`[R644]`** https://steam-revenue-calculator.com/app/2060130/return-to-monkey-island — <https://steam-revenue-calculator.com/app/2060130/return-to-monkey-island>
+- **`[R645]`** Steam Rev. Calc., 2026 — <https://steam-revenue-calculator.com/app/362680/fran-bow>
+- **`[R646]`** https://steam-revenue-calculator.com/app/653530/return-of-the-obra-dinn — <https://steam-revenue-calculator.com/app/653530/return-of-the-obra-dinn>
+- **`[R647]`** Steam Reviews, 2026 — <https://steamcommunity.com/app/559070/reviews/?p=1&browsefilter=mostrecent>
+- **`[R648]`** https://steamcommunity.com/app/7210/negativereviews/?browsefilter=toprated — <https://steamcommunity.com/app/7210/negativereviews/?browsefilter=toprated>
+- **`[R649]`** Steam Discussions, 2017 — <https://steamcommunity.com/app/80310/discussions/0/135508398031589163/>
+- **`[R650]`** Steam 100% achievement guide — <https://steamcommunity.com/sharedfiles/filedetails/?id=1470560967>
+- **`[R651]`** Steam Guide CN/KR, 2018 — <https://steamcommunity.com/sharedfiles/filedetails/?id=1473676763&l=koreana>
+- **`[R652]`** Steam Guide, 2014 — <https://steamcommunity.com/sharedfiles/filedetails/?id=186363144>
+- **`[R653]`** Steam Guide via Search, 2025 — <https://steamcommunity.com/sharedfiles/filedetails/?id=3567213354>
+- **`[R654]`** Steam Guide, 2015 — <https://steamcommunity.com/sharedfiles/filedetails/?id=450193300>
+- **`[R655]`** *Mixing The Blue Helena Cocktail* — <https://steamcommunity.com/sharedfiles/filedetails/?id=721709856>
+- **`[R656]`** Steam Guide, 2017/2023 — <https://steamcommunity.com/sharedfiles/filedetails/?id=897134002>
+- **`[R657]`** Steam Guide CN, 2018 — <https://steamcommunity.com/sharedfiles/filedetails/?l=czech&id=1564168190>
+- **`[R658]`** https://steamcommunity.com/stats/1221250/achievements — <https://steamcommunity.com/stats/1221250/achievements>
+- **`[R659]`** https://steamcommunity.com/stats/1677770/achievements — <https://steamcommunity.com/stats/1677770/achievements>
+- **`[R660]`** https://steamcommunity.com/stats/232790/achievements — <https://steamcommunity.com/stats/232790/achievements>
+- **`[R661]`** https://steamcommunity.com/stats/316790/achievements — <https://steamcommunity.com/stats/316790/achievements>
+- **`[R662]`** https://steamcommunity.com/stats/388210/achievements — <https://steamcommunity.com/stats/388210/achievements>
+- **`[R663]`** https://steamcommunity.com/stats/40700/achievements — <https://steamcommunity.com/stats/40700/achievements>
+- **`[R664]`** https://steamcommunity.com/stats/653530/achievements — <https://steamcommunity.com/stats/653530/achievements>
+- **`[R665]`** SteamPublisher, 2026 — <https://steampublisher.com/publishers/fellow-traveller>
+- **`[R666]`** support.google.com — <https://support.google.com/googleplay/android-developer/answer/13985936?hl=en>
+- **`[R667]`** Syberia Wiki — Aralbad — <https://syberia.fandom.com/wiki/Aralbad>
+- **`[R668]`** https://takeontheneslibrary.com/finished/137-shadowgate/ — <https://takeontheneslibrary.com/finished/137-shadowgate/>
+- **`[R669]`** TestingBuddies, 2026 — <https://testingbuddies.de/thomas-dibke-im-interview-visionaire-studio-deponia-engine-und-the-mystery-of-oak-island>
+- **`[R670]`** https://the-black-mirror.fandom.com/wiki/Black_Mirror_1_Walkthrough — <https://the-black-mirror.fandom.com/wiki/Black_Mirror_1_Walkthrough>
+- **`[R671]`** The Neverhood Wiki, 2026 — <https://theneverhood.fandom.com/wiki/Spitting_Puzzle>
+- **`[R672]`** TV Tropes Chars, 2026 — <https://tvtropes.org/pmwiki/pmwiki.php/Characters/MonkeyIsland>
+- **`[R673]`** TV Tropes Chars, 2019 — <https://tvtropes.org/pmwiki/pmwiki.php/Characters/Unavowed>
+- **`[R674]`** https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/IndianaJonesAndTheLastCrusadeTheGraphicAdventure — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/IndianaJonesAndTheLastCrusadeTheGraphicAdventure>
+- **`[R675]`** TV Tropes, 2026 — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/KingsQuestIQuestForTheCrown>
+- **`[R676]`** TV Tropes, 2026 — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/LucyDreaming>
+- **`[R677]`** TV Tropes, 2026 — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/ManiacMansion>
+- **`[R678]`** TV Tropes, 2026 — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/ReturnToMonkeyIsland>
+- **`[R679]`** TV Tropes, 2019 — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/Unavowed>
+- **`[R680]`** TV Tropes, 2026 — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/ZakMcKrackenAndTheAlienMindbenders>
+- **`[R681]`** https://unity.com/products — <https://unity.com/products>
+- **`[R682]`** Wadjet Eye Wiki, 2026 — <https://wadjet-eye.fandom.com/wiki/Unavowed_characters>
+- **`[R683]`** Wadjet Eye Blog, 2016 — <https://wadjeteyegames.com/blog/>
+- **`[R684]`** Freeola, 2026 — <https://walkthrough.freeola.com/game/7370/pc/day-of-the-tentacle.html>
+- **`[R685]`** https://wildwinter.medium.com/dink-a-dialogue-pipeline-for-ink-5020894752ee — <https://wildwinter.medium.com/dink-a-dialogue-pipeline-for-ink-5020894752ee>
+- **`[R686]`** Fernández Casella, 2026 — <https://www.421.news/en/gabriel-knight-sierra-games-en/>
+- **`[R687]`** https://www.4gamer.net/games/999/G999905/20150307018/ — <https://www.4gamer.net/games/999/G999905/20150307018/>
+- **`[R688]`** https://www.abandonwaredos.com/docawd.php?sf=loom_manual.txt&st=manual&sg=Loom&idg=1051 — <https://www.abandonwaredos.com/docawd.php?sf=loom_manual.txt&st=manual&sg=Loom&idg=1051>
+- **`[R689]`** Adventure Corner, 2018 — <https://www.adventurecorner.de/reviews/9168/unavowed-review>
+- **`[R690]`** https://www.adventurecorner.de/walkthroughs/9254/runaway-loesung — <https://www.adventurecorner.de/walkthroughs/9254/runaway-loesung>
+- **`[R691]`** AdventureX — <https://www.adventurexpo.org/>
+- **`[R692]`** AGI Wiki, *Specifications Ch. 2* — <https://www.agiwiki.sierrahelp.com/index.php/AGI_Specifications:_Chapter_2_-_Overview>
+- **`[R693]`** https://www.appetiteui.com/blog/touch-target-size-ios-android — <https://www.appetiteui.com/blog/touch-target-size-ios-android>
+- **`[R694]`** https://www.articy.com/shop/pricing/single-user/ — <https://www.articy.com/shop/pricing/single-user/>
+- **`[R695]`** BAFTA, 2026a — <https://www.bafta.org/awards/games/game-design/>
+- **`[R696]`** BAFTA, 2026b — <https://www.bafta.org/media-centre/press-releases/winners-2026-games-awards/>
+- **`[R697]`** Baker Donelson, 2026 — <https://www.bakerdonelson.com/supreme-court-denies-certiorari-in-thaler-v-perlmutter-ai-cannot-be-an-author-under-the-copyright-act>
+- **`[R698]`** BTVA, 2026 — <https://www.behindthevoiceactors.com/video-games/Day-of-the-Tentacle/>
+- **`[R699]`** BTVA, 2026 — <https://www.behindthevoiceactors.com/video-games/Deponia/>
+- **`[R700]`** *Syberia Cast* — <https://www.behindthevoiceactors.com/video-games/Syberia/>
+- **`[R701]`** *TLJ Voice Cast* — <https://www.behindthevoiceactors.com/video-games/The-Longest-Journey/>
+- **`[R702]`** BTVA — <https://www.behindthevoiceactors.com/video-games/Thimbleweed-Park/>
+- **`[R703]`** BFI, 2025 — <https://www.bfi.org.uk/interviews/broken-sword-reforged-charles-cecil>
+- **`[R704]`** Udonis, 2026 — <https://www.blog.udonis.co/mobile-marketing/mobile-games/indie-game-publishers>
+- **`[R705]`** Cerebral Puzzle Showcase — <https://www.cerebralpuzzleshowcase.com/>
+- **`[R706]`** CGW, 2013 — <https://www.cgw.com/Press-Center/News/2013/Pencil-Test-Studios-Presents-a-New-Adventure-Gam.aspx>
+- **`[R707]`** CNET, 2011 — <https://www.cnet.com/culture/flash-derived-ipad-game-tops-app-store-charts/>
+- **`[R708]`** https://www.cnet.com/tech/gaming/stay-cool-inside-this-summer-with-the-latest-apple-arcade-games/ — <https://www.cnet.com/tech/gaming/stay-cool-inside-this-summer-with-the-latest-apple-arcade-games/>
+- **`[R709]`** Cubed3, 2026 — <https://www.cubed3.com/features/interviews/powerhoof-discusses-the-drifter-1>
+- **`[R710]`** Cubed3, 2016 — <https://www.cubed3.com/games/reviews/pc/gemini-rue>
+- **`[R711]`** Daedalic Support — <https://www.daedalicsupport.com/en/>
+- **`[R712]`** Daedalic Support, 2012 — <https://www.daedalicsupport.com/en/games/deponia/>
+- **`[R713]`** dasklapptsonicht, 2022 — <https://www.dasklapptsonicht.de/lucy-dreaming/>
+- **`[R714]`** Destructoid, 2012 — <https://www.destructoid.com/reviews/review-deponia/>
+- **`[R715]`** https://www.digitalgamemuseum.org/the-rise-and-fall-of-adventure-games/ — <https://www.digitalgamemuseum.org/the-rise-and-fall-of-adventure-games/>
+- **`[R716]`** DiVA thesis, 2013 — <https://www.diva-portal.org/smash/get/diva2:629026/FULLTEXT01.pdf>
+- **`[R717]`** DualShockers, 2017 — <https://www.dualshockers.com/thimbleweed-park-update-dialogue-hint-system/>
+- **`[R718]`** Edenwaith, 2019 — <https://www.edenwaith.com/blog/index.php?p=100>
+- **`[R719]`** Engadget, 2011 — <https://www.engadget.com/2011-01-19-15-minutes-of-fame-the-music-of-nathan-allen-pinard.html>
+- **`[R720]`** Engadget, 2026 — <https://www.engadget.com/2184279/a-private-equity-company-has-acquired-balatro-publisher-playstack/>
+- **`[R721]`** Eurogamer.es, 2025 — <https://www.eurogamer.es/netflix-sacara-de-su-catalogo-una-veintena-de-juegos-para-smartphones-hades-monument-valley-golden-idol>
+- **`[R722]`** Eurogamer — *Disco Elysium* Review (2019) — <https://www.eurogamer.net/disco-elysium-review-large-scale-whodunit-with-a-lack-of-focus>
+- **`[R723]`** Eurogamer, 2011 — <https://www.eurogamer.net/edna-and-harvey-the-breakout-review>
+- **`[R724]`** Eurogamer p.2, 2011 — <https://www.eurogamer.net/edna-and-harvey-the-breakout-review?page=2>
+- **`[R725]`** Eurogamer — *Kentucky Route Zero* Review (2020) — <https://www.eurogamer.net/kentucky-route-zero-review-haunting-drifters-odyssey-comes-to-an-end>
+- **`[R726]`** Eurogamer UI, 2022 — <https://www.eurogamer.net/latest-return-to-monkey-island-clip-shines-light-on-new-hint-system>
+- **`[R727]`** Eurogamer — *Loco Motive* Review (2024) — <https://www.eurogamer.net/loco-motive-review>
+- **`[R728]`** Eurogamer, 2009 — <https://www.eurogamer.net/machinarium-review>
+- **`[R729]`** Eurogamer, 2009 — <https://www.eurogamer.net/machinarium-review?page=2>
+- **`[R730]`** Eurogamer — *Pentiment* Review (2022) — <https://www.eurogamer.net/pentiment-review-a-sixteenth-century-mystery-that-blossoms-with-intrigue-and-human-warmth>
+- **`[R731]`** *Syberia Review (PS2)* — <https://www.eurogamer.net/r-syberia-ps2>
+- **`[R732]`** Eurogamer Review, 2022 — <https://www.eurogamer.net/return-to-monkey-island-review-buried-treasure>
+- **`[R733]`** Eurogamer Easy, 2022 — <https://www.eurogamer.net/return-to-monkey-island-will-have-its-own-take-on-an-easy-mode>
+- **`[R734]`** Eurogamer, 2022 — <https://www.eurogamer.net/ron-gilbert-and-dave-grossman-reveal-their-one-monkey-island-regret>
+- **`[R735]`** Eurogamer 104, 2007 — <https://www.eurogamer.net/sam-and-max-episode-4-abe-lincoln-must-die-review>
+- **`[R736]`** Eurogamer 105, 2007 — <https://www.eurogamer.net/sam-and-max-episode-5-reality-20-review>
+- **`[R737]`** Eurogamer — <https://www.eurogamer.net/the-secret-of-monkey-island-special-edition-review>
+- **`[R738]`** Eurogamer, 2017 — <https://www.eurogamer.net/thimbleweed-park-review>
+- **`[R739]`** Fandom, 2016 — <https://www.fandom.com/articles/top-five-games-within-games>
+- **`[R740]`** Fellow Traveller, 2026 — <https://www.fellowtraveller.games/blog/ludonarracon-2026-is-live/>
+- **`[R741]`** Fellow Traveller, 2026 — <https://www.fellowtraveller.games/blog/ludonarracon-2026/>
+- **`[R742]`** Story-Rich Showcase — <https://www.fellowtraveller.games/story-rich-showcase/>
+- **`[R743]`** The Digital Antiquarian, 2011a — <https://www.filfre.net/2011/05/will-crowthers-adventure-part-1/>
+- **`[R744]`** The Digital Antiquarian, 2011b — <https://www.filfre.net/2011/10/mystery-house-part-2/>
+- **`[R745]`** The Digital Antiquarian, 2013 — <https://www.filfre.net/2013/07/the-unmaking-and-remaking-of-sierra-on-line/>
+- **`[R746]`** The Digital Antiquarian, 2015b — <https://www.filfre.net/2015/07/a-new-force-in-games-part-3-scumm/>
+- **`[R747]`** The Digital Antiquarian, 2015a — <https://www.filfre.net/2015/07/the-14-deadly-sins-of-graphic-adventure-design/>
+- **`[R748]`** https://www.filfre.net/2017/02/loom-or-how-brian-moriarty-proved-that-less-is-sometimes-more/ — <https://www.filfre.net/2017/02/loom-or-how-brian-moriarty-proved-that-less-is-sometimes-more/>
+- **`[R749]`** The Digital Antiquarian, 2017a — <https://www.filfre.net/2017/03/monkey-island-or-how-ron-gilbert-made-an-adventure-game-that-didnt-suck/>
+- **`[R750]`** The Digital Antiquarian, 2018 — <https://www.filfre.net/2018/09/indiana-jones-and-the-fate-of-atlantis-or-of-movies-and-games-and-whether-the-twain-shall-meet/>
+- **`[R751]`** The Digital Antiquarian Gallery, 2018 — <https://www.filfre.net/2018/09/indiana-jones-and-the-fate-of-atlantis-or-of-movies-and-games-and-whether-the-twain-shall-meet/crusade/>
+- **`[R752]`** The Digital Antiquarian, 2018 — <https://www.filfre.net/2018/11/ten-great-adventure-game-puzzles/>
+- **`[R753]`** The Digital Antiquarian, 2019 — <https://www.filfre.net/2019/06/day-of-the-tentacle/>
+- **`[R754]`** Digital Antiquarian — *Sam & Max Hit the Road* (2019) — <https://www.filfre.net/2019/06/sam-and-max-hit-the-road/>
+- **`[R755]`** The Digital Antiquarian, 2019 — <https://www.filfre.net/2019/08/gabriel-knight-sins-of-the-fathers/>
+- **`[R756]`** The Digital Antiquarian, 2019 — <https://www.filfre.net/2019/08/gabriel-knight-sins-of-the-Fathers/>
+- **`[R757]`** Digital Antiquarian — *Myst (or The Drawbacks to Success)* (2020) — <https://www.filfre.net/2020/02/myst-or-the-drawbacks-to-success/>
+- **`[R758]`** The Digital Antiquarian, 2021a — <https://www.filfre.net/2021/07/full-throttle/>
+- **`[R759]`** The Digital Antiquarian, 2021b — <https://www.filfre.net/2021/08/making-sierra-pay/>
+- **`[R760]`** Digital Antiquarian — *The Beast Within: A Gabriel Knight Mystery* (2021) — <https://www.filfre.net/2021/08/the-beast-within-a-gabriel-knight-mystery/>
+- **`[R761]`** Digital Antiquarian, 2022 — <https://www.filfre.net/2022/07/broken-sword-the-shadow-of-the-templars/>
+- **`[R762]`** Maher, 2024a — <https://www.filfre.net/2024/04/the-curse-of-monkey-island/>
+- **`[R763]`** Maher, 2024 — <https://www.filfre.net/2024/05/blade-runner/>
+- **`[R764]`** The Digital Antiquarian, 2024 — <https://www.filfre.net/2024/05/riven/>
+- **`[R765]`** Digital Antiquarian — *Sanitarium* (2024) — <https://www.filfre.net/2024/08/sanitarium/>
+- **`[R766]`** Digital Antiquarian, 2024 — <https://www.filfre.net/2024/11/grim-fandango/>
+- **`[R767]`** Maher, 2026 — <https://www.filfre.net/2026/02/gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned/>
+- **`[R768]`** Galaxus, 2026 — <https://www.galaxus.at/en/page/broken-sword-creator-charles-cecil-i-take-full-responsibility-for-the-goat-puzzle-43401>
+- **`[R769]`** Game Oracle, 2026 — <https://www.game-oracle.com/blog/ai-part2>
+- **`[R770]`** Price Tracker — <https://www.gameassetdeals.com/asset/135453/naninovel-visual-novel-dialogue-cutscene-storytelling-engine-for-unity>
+- **`[R771]`** Game Dev Outsourcing, 2026 — <https://www.gamedevoutsourcing.com/blog/game-localization-cost-guide>
+- **`[R772]`** Game Revolution, 2022 — <https://www.gamerevolution.com/guides/715154-return-to-monkey-island-writers-cut-differences-changes>
+- **`[R773]`** GamesHub, 2023 — <https://www.gameshub.com/news/opinions-analysis/sxsw-sydney-games-showcase-2023-review-2631977/>
+- **`[R774]`** GameSkinny, 2014 — <https://www.gameskinny.com/culture/interview-with-killmonday-games-what-makes-fran-bow-so-special/>
+- **`[R775]`** https://www.gamespot.com/articles/4-million-copies-of-beloved-adventure-game-machina/1100-6442044/ — <https://www.gamespot.com/articles/4-million-copies-of-beloved-adventure-game-machina/1100-6442044/>
+- **`[R776]`** https://www.gamespot.com/articles/double-fines-broken-age-will-probably-break-even-s/1100-6428991/ — <https://www.gamespot.com/articles/double-fines-broken-age-will-probably-break-even-s/1100-6428991/>
+- **`[R777]`** GameSpot, 2014 — <https://www.gamespot.com/reviews/gabriel-knight-sins-of-the-fathers-20th-anniversar/1900-6415939/>
+- **`[R778]`** GameSpot, 2011 — <https://www.gamespot.com/reviews/gemini-rue-review/1900-6320402/>
+- **`[R779]`** GameSpot, 2009 — <https://www.gamespot.com/reviews/machinarium-review/1900-6239407/>
+- **`[R780]`** *Syberia Review* — <https://www.gamespot.com/reviews/syberia-review/1900-2879350/>
+- **`[R781]`** *The Longest Journey Review* — <https://www.gamespot.com/reviews/the-longest-journey-review/1900-2594178/>
+- **`[R782]`** GameSpot, 2000 — <https://www.gamespot.com/reviews/yoda-stories-review/1900-2557841/>
+- **`[R783]`** Games Press, 2025 — <https://www.gamespress.com/Critically-Acclaimed-Point-and-Click-Adventure-Lucy-Dreaming-Comes-to->
+- **`[R784]`** Games Press VO, 2024 — <https://www.gamespress.com/INKLINGWOOD-STUDIOS-joins-forces-with-THE-GAME-EDITORS-Jess-Haskins-an>
+- **`[R785]`** Games Press Launch, 2025 — <https://www.gamespress.com/Point-Click-Adventure-Game-FOOLISH-MORTALS-Now-Available>
+- **`[R786]`** GamesPress, 2025 — <https://www.gamespress.com/Raw-Furys-Blue-Prince-to-Launch-on-PlayStation-5-and-Xbox-Series-XS>
+- **`[R787]`** Games Press, 2021 — <https://www.gamespress.com/Wadjet-Eyes-hit-urban-fantasy-adventure-Unavowed-is-on-Nintendo-Switch>
+- **`[R788]`** GamesRadar+, 2026 — <https://www.gamesradar.com/games/adventure/broken-sword-devs-showered-in-usd400-000-after-promising-to-drop-ai-upscaling-and-draw-55-000-frames-by-hand-for-remastered-sequel-no-ai-just-humans/>
+- **`[R789]`** GamesRadar+, 2025 — <https://www.gamesradar.com/games/adventure/the-physical-world-gave-us-possibilities-we-didnt-have-before-how-grim-fandangos-3d-environments-revolutionized-pc-gaming-in-1998/>
+- **`[R790]`** GamingOnLinux, 2023 — <https://www.gamingonlinux.com/2023/09/robot-gentleman-dev-of-60-seconds-blasts-unity-switches-to-godot-and-increases-funding/>
+- **`[R791]`** Gratissaugen, 2025 — <https://www.gratissaugen.de/ultimatetalkies/deponia_1.html>
+- **`[R792]`** HPP, 2012 — <https://www.heypoorplayer.com/2012/11/21/inside-shadowgate-an-interview-with-dave-marsh/>
+- **`[R793]`** HPP, 2013 — <https://www.heypoorplayer.com/2013/12/30/unified-parallel-gemini-rue-review/>
+- **`[R794]`** HPP, 2014 — <https://www.heypoorplayer.com/2014/08/24/shadowgate-review/>
+- **`[R795]`** Hey Poor Player, 2018 — <https://www.heypoorplayer.com/2018/08/08/unavowed-review-pc/>
+- **`[R796]`** HonestGamers FM Towns review (2007) — <https://www.honestgamers.com/5406/fm-towns/zak-mckracken-and-the-alien-mindbenders/review.html>
+- **`[R797]`** IGN Users, 2026 — <https://www.ign.com/games/machinarium/user-reviews>
+- **`[R798]`** https://www.inklestudios.com/ink/ — <https://www.inklestudios.com/ink/>
+- **`[R799]`** https://www.jeremyspillmann.com/blog/hooray-for-stylus — <https://www.jeremyspillmann.com/blog/hooray-for-stylus>
+- **`[R800]`** https://www.juegostudio.com/blog/console-certification-failures-outsourced-games — <https://www.juegostudio.com/blog/console-certification-failures-outsourced-games>
+- **`[R801]`** *Interview with Ragnar Tornquist* — <https://www.justadventure.com/2001/07/21/interview-with-ragnar-tornquist/>
+- **`[R802]`** *Syberia Review — Part 1* — <https://www.justadventure.com/2002/07/05/syberia-review-part-1/>
+- **`[R803]`** https://www.justadventure.com/2003/07/29/black-mirror-review/ — <https://www.justadventure.com/2003/07/29/black-mirror-review/>
+- **`[R804]`** https://www.justadventure.com/walkthrough/black-mirror-2/ — <https://www.justadventure.com/walkthrough/black-mirror-2/>
+- **`[R805]`** https://www.justadventure.com/walkthrough/black-mirror-walkthrough/ — <https://www.justadventure.com/walkthrough/black-mirror-walkthrough/>
+- **`[R806]`** https://www.justadventure.com/walkthrough/black-mirror-walkthrough/3/ — <https://www.justadventure.com/walkthrough/black-mirror-walkthrough/3/>
+- **`[R807]`** Just Adventure, 2008 — <https://www.justadventure.com/walkthrough/day-of-the-tentacle/>
+- **`[R808]`** Just Adventure, 2026 — <https://www.justadventure.com/walkthrough/deponia/>
+- **`[R809]`** Just Adventure — <https://www.justadventure.com/walkthrough/edna-harvey-the-breakout/>
+- **`[R810]`** Just Adventure 2014 p. 1, 2015 — <https://www.justadventure.com/walkthrough/gabriel-knight-sins-of-the-fathers-20th-anniversary-edition-walkthrough/>
+- **`[R811]`** Just Adventure 2014 p. 3, 2015 — <https://www.justadventure.com/walkthrough/gabriel-knight-sins-of-the-fathers-20th-anniversary-edition-walkthrough/3/>
+- **`[R812]`** Just Adventure 2014 p. 6, 2015 — <https://www.justadventure.com/walkthrough/gabriel-knight-sins-of-the-fathers-20th-anniversary-edition-walkthrough/6/>
+- **`[R813]`** Just Adventure 2014 p. 7, 2015 — <https://www.justadventure.com/walkthrough/gabriel-knight-sins-of-the-fathers-20th-anniversary-edition-walkthrough/7/>
+- **`[R814]`** Just Adventure 2014 p. 8, 2015 — <https://www.justadventure.com/walkthrough/gabriel-knight-sins-of-the-fathers-20th-anniversary-edition-walkthrough/8/>
+- **`[R815]`** Just Adventure 1993, 2026 — <https://www.justadventure.com/walkthrough/gabriel-knight-sins-of-the-fathers-3/>
+- **`[R816]`** Just Adventure, 2026 — <https://www.justadventure.com/walkthrough/gemini-rue/>
+- **`[R817]`** Just Adventure, 2026 — <https://www.justadventure.com/walkthrough/grim-fandango-5/>
+- **`[R818]`** https://www.justadventure.com/walkthrough/runaway-a-road-adventure/ — <https://www.justadventure.com/walkthrough/runaway-a-road-adventure/>
+- **`[R819]`** Just Adventure Allia — <https://www.justadventure.com/walkthrough/syberia-1-cheats/>
+- **`[R820]`** Just Adventure, 2003b — <https://www.justadventure.com/walkthrough/syberia-ja/2/>
+- **`[R821]`** Just Adventure Outrider Pt.1 — <https://www.justadventure.com/walkthrough/the-longest-journey-3/>
+- **`[R822]`** Just Adventure, 2003b — <https://www.justadventure.com/walkthrough/the-longest-journey-3/2/>
+- **`[R823]`** Just Adventure, 2002 — <https://www.justadventure.com/walkthrough/the-longest-journey-5/>
+- **`[R824]`** https://www.lucasdelirium.it/indy3.php — <https://www.lucasdelirium.it/indy3.php>
+- **`[R825]`** https://www.lucasdelirium.it/loom.php — <https://www.lucasdelirium.it/loom.php>
+- **`[R826]`** Lucasdelirium, n.d. — <https://www.lucasdelirium.it/petermcinterview.php>
+- **`[R827]`** 7 Cases & Endings — <https://www.mejoress.com/unavowed-walkthrough-7-cases-endings/>
+- **`[R828]`** Metacritic, 2026 — <https://www.metacritic.com/company/wadjet-eye-games/>
+- **`[R829]`** Metacritic, 2026 — <https://www.metacritic.com/game/60-parsecs/>
+- **`[R830]`** Metacritic — *Blade Runner: Enhanced Edition* (2022) — <https://www.metacritic.com/game/blade-runner-enhanced-edition/>
+- **`[R831]`** Metacritic AE, 2020 — <https://www.metacritic.com/game/edna-and-harvey-the-breakout-10th-anniversary/critic-reviews/?platform=xbox-one>
+- **`[R832]`** *Foolish Mortals* (90) — <https://www.metacritic.com/game/foolish-mortals/>
+- **`[R833]`** Metacritic — *Lucy Dreaming* (2022) Critic Reviews — <https://www.metacritic.com/game/lucy-dreaming/critic-reviews/>
+- **`[R834]`** Metacritic Details, 2026 — <https://www.metacritic.com/game/lucy-dreaming/details/>
+- **`[R835]`** Metacritic — *Monkey Island 2 Special Edition: LeChuck's Revenge* (2010) — <https://www.metacritic.com/game/monkey-island-2-special-edition-lechucks-revenge/>
+- **`[R836]`** Metacritic — *Phoenix Wright: Ace Attorney Trilogy* (2014) — <https://www.metacritic.com/game/phoenix-wright-ace-attorney-trilogy/>
+- **`[R837]`** https://www.metacritic.com/game/runaway-a-road-adventure/ — <https://www.metacritic.com/game/runaway-a-road-adventure/>
+- **`[R838]`** Metacritic, 2020 — <https://www.metacritic.com/game/sam-and-max-save-the-world-remastered/critic-reviews/?platform=pc>
+- **`[R839]`** Metacritic, 2026 — <https://www.metacritic.com/game/syberia/>
+- **`[R840]`** https://www.metacritic.com/game/the-black-mirror/ — <https://www.metacritic.com/game/the-black-mirror/>
+- **`[R841]`** *The Longest Journey (PC)* — <https://www.metacritic.com/game/the-longest-journey/>
+- **`[R842]`** Metacritic — <https://www.metacritic.com/game/the-secret-of-monkey-island-special-edition/>
+- **`[R843]`** Metacritic, 2026 — <https://www.metacritic.com/game/unavowed/details/>
+- **`[R844]`** https://www.metzomagic.com/showArticle.php?index=587 — <https://www.metzomagic.com/showArticle.php?index=587>
+- **`[R845]`** Mobius Digital, 2015 — <https://www.mobiusdigitalgames.com/news/breaking-the-laws-of-physics>
+- **`[R846]`** https://www.newgamenetwork.com/article/2590/return-to-monkey-island-review/ — <https://www.newgamenetwork.com/article/2590/return-to-monkey-island-review/>
+- **`[R847]`** West, 2025 — <https://www.nicegamehints.com/a/interview-francisco-gonzalez/>
+- **`[R848]`** https://www.nintendolife.com/guides/best-point-and-click-adventure-games-for-nintendo-switch — <https://www.nintendolife.com/guides/best-point-and-click-adventure-games-for-nintendo-switch>
+- **`[R849]`** *Switch Surprise Release* — <https://www.nintendolife.com/news/2021/07/supernatural_detective_game_unavowed_gets_surprise_switch_release>
+- **`[R850]`** PC Gamer, 2018 — <https://www.pcgamer.com/everything-changed-between-return-of-the-obra-dinns-demo-and-launch/>
+- **`[R851]`** PC Gamer, 2014 — <https://www.pcgamer.com/gabriel-knight-interview-jane-jensen-on-the-revival-of-her-classic-adventure-game/>
+- **`[R852]`** Livingston, 2025 — <https://www.pcgamer.com/games/adventure/great-moments-in-pc-gaming-getting-so-badly-stuck-on-an-adventure-game-puzzle-i-called-the-developer-for-a-hint/>
+- **`[R853]`** PC Gamer Detective 2025 — <https://www.pcgamer.com/games/adventure/im-obsessed-with-detective-games-and-i-think-these-9-prove-that-2025-was-the-best-year-for-the-genre-ever/>
+- **`[R854]`** PC Gamer, 2025 — <https://www.pcgamer.com/games/rpg/indie-game-awards-pulls-two-awards-from-clair-obscur-over-generative-ai-use-we-have-a-hard-stance-against-gen-ai-in-videogames/>
+- **`[R855]`** PC Gamer, 2025 — <https://www.pcgamer.com/games/rpg/ron-gilbert-canceled-his-zelda-inspired-rpg-in-part-because-a-good-publisher-is-hard-to-come-by-these-days-its-like-they-have-formulas-that-they-apply-to-games-to-try-to-figure-out-how-much-money-they-could-make/>
+- **`[R856]`** PC Gamer, 2014 — <https://www.pcgamer.com/grim-fandango-finally-a-point-and-click-adventure-game-thanks-to-modder/>
+- **`[R857]`** PC Gamer, 2022 — <https://www.pcgamer.com/how-pentiments-hand-crafted-fonts-give-pen-and-ink-a-voice/>
+- **`[R858]`** PC Gamer, 2022 — <https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/>
+- **`[R859]`** Fenlon, 2022 — <https://www.pcgamer.com/loom-postmortem-the-history-of-an-underappreciated-gem-25-years-later/>
+- **`[R860]`** *PC Gamer* backlash report — <https://www.pcgamer.com/monkey-island-creator-says-hes-done-sharing-the-new-game-after-personal-attack-comments/>
+- **`[R861]`** PC Gamer art feature — <https://www.pcgamer.com/the-classic-style-adventure-game-background-art-of-unavowed/>
+- **`[R862]`** PC Gamer, 2017 — <https://www.pcgamer.com/the-tricky-business-of-making-modern-adventure-games/>
+- **`[R863]`** PC Gamer, 2018 — <https://www.pcgamer.com/unavowed-is-a-retro-adventure-about-demonic-possession-and-what-comes-after/>
+- **`[R864]`** PC Gamer, 2021 — <https://www.pcgamer.com/we-talk-to-disco-elysiums-incredible-narrator-who-recorded-350000-words-of-dialogue-and-has-never-acted-before/>
+- **`[R865]`** Donnelly, 2016 — <https://www.pcgamesn.com/broken-sword-directors-cut/the-making-of-broken-sword>
+- **`[R866]`** PCG Book, 2016 — <https://www.pcgbook.com/>
+- **`[R867]`** https://www.pcmag.com/news/7-retro-console-games-best-played-with-a-mouse — <https://www.pcmag.com/news/7-retro-console-games-best-played-with-a-mouse>
+- **`[R868]`** PCMag, 2026 — <https://www.pcmag.com/news/valves-cancellation-of-steam-next-fest-throws-game-developers-for-a-loop>
+- **`[R869]`** Hayden Dingman Interview — <https://www.pcworld.com/article/406095/how-wadjet-eyes-unavowed-weaves-modern-design-into-a-gritty-point-and-click-adventure.html>
+- **`[R870]`** PocketGamer.biz, 2026 — <https://www.pocketgamer.biz/events/adventurex-2026/>
+- **`[R871]`** Pocket Gamer, 2021 — <https://www.pocketgamer.com/disco-elysium/disco-elysium-the-final-cut-is-out-today-on-google-stadia/>
+- **`[R872]`** Pocket Gamer, 2022 — <https://www.pocketgamer.com/foolish-mortals/upcoming-demo/>
+- **`[R873]`** https://www.pocketgamer.com/gemini-rue/tap-out-the-truth-in-imminent-ios-sci-fi-adventure-gemini-rue/ — <https://www.pocketgamer.com/gemini-rue/tap-out-the-truth-in-imminent-ios-sci-fi-adventure-gemini-rue/>
+- **`[R874]`** https://www.popmatters.com/174420-loom-2495732315.html — <https://www.popmatters.com/174420-loom-2495732315.html>
+- **`[R875]`** Powerhoof, 2026 — <https://www.powerhoof.com/the-drifter-jumps-a-boxcar-onto-switch-and-switch-2/>
+- **`[R876]`** Push Square, 2024 — <https://www.pushsquare.com/reviews/ps5/broken-sword-shadow-of-the-templars-reforged>
+- **`[R877]`** Talbot, 2022 — <https://www.pushsquare.com/reviews/ps5/return-to-monkey-island>
+- **`[R878]`** r/adventuregames ending thread — <https://www.reddit.com/r/adventuregames/comments/1cqe6bz/lucy_dreaming_a_fantastic_pcadventure_game_except/>
+- **`[R879]`** D. Younger Reddit — <https://www.reddit.com/r/adventuregames/comments/1plp7j2/foolish_mortals_is_the_best_point_and_click_game/>
+- **`[R880]`** GameCareerGuide/Reddit, 2011 — <https://www.reddit.com/r/GeminiRue/comments/wwrs7b/postmortem_joshua_nuernbergers_gemini_rue/>
+- **`[R881]`** https://www.reddit.com/r/IAmA/comments/6a5v6m/im_noah_falstein_ive_been_making_games/ — <https://www.reddit.com/r/IAmA/comments/6a5v6m/im_noah_falstein_ive_been_making_games/>
+- **`[R882]`** u/ploz, 2026 — <https://www.reddit.com/r/Steam/comments/1xlexwi/almost_half_of_the_games_released_on_steam_in/>
+- **`[R883]`** RPGFan, 2024 — <https://www.rpgfan.com/review/broken-sword-shadow-of-the-templars-reforged/>
+- **`[R884]`** PS5 Review (84) — <https://www.rpgfan.com/review/lucy-dreaming/>
+- **`[R885]`** Young, 2016 — <https://www.shamusyoung.com/twentysidedtale/?p=34307>
+- **`[R886]`** Shane The Gamer, 2026 — <https://www.shanethegamer.com/news/itchio-ai-slop-deleted-no-ai-filter/>
+- **`[R887]`** Stay Forever — <https://www.stayforever.de/artikel/indiana-jones-and-the-fate-of-atlantis-a-conversation-with-noah-falstein>
+- **`[R888]`** Stay Forever, 2021 — <https://www.stayforever.de/artikel/zac-mckracken-a-conversation-with-david-fox>
+- **`[R889]`** Steam Page Analyzer, 2026 — <https://www.steampageanalyzer.com/blog/indie-game-publisher-vs-self-publishing>
+- **`[R890]`** https://www.steampageanalyzer.com/blog/median-steam-game-2026 — <https://www.steampageanalyzer.com/blog/median-steam-game-2026>
+- **`[R891]`** Steam Page Analyzer, 2026 — <https://www.steampageanalyzer.com/blog/steam-review-score-thresholds>
+- **`[R892]`** Steam Page Analyzer, 2026 — <https://www.steampageanalyzer.com/games/1569580>
+- **`[R893]`** Part 1 — <https://www.stum.de/2013/01/20/the-intro-sequence-dissecting-indiana-jones-and-the-fate-of-atlantis-part-1/>
+- **`[R894]`** Stum 2 — <https://www.stum.de/2013/01/21/game-flow-part-one-dissecting-indiana-jones-and-the-fate-of-atlantis-part-2/>
+- **`[R895]`** Swords and Software, 2023 — <https://www.swordsandsoftware.com/dott.php>
+- **`[R896]`** TechRadar, 2024 — <https://www.techradar.com/gaming/why-wadjet-eye-games-would-take-millions-of-dollars-and-keep-making-point-and-click-games>
+- **`[R897]`** Time Extension, 2024 — <https://www.timeextension.com/features/best-of-2024-an-enormous-headache-the-amazing-story-behind-indiana-jones-and-the-fate-of-atlantis>
+- **`[R898]`** Time Extension, 2024 — <https://www.timeextension.com/features/interview-shadowgates-co-creator-on-returning-to-the-nes-classic-30-years-later>
+- **`[R899]`** Time Extension, 2024 — <https://www.timeextension.com/news/2024/05/anniversary-the-kings-quest-series-is-now-40-years-old>
+- **`[R900]`** TrueAchievements, 2026 — <https://www.trueachievements.com/game/Myst/walkthrough/7>
+- **`[R901]`** https://www.unrealengine.com/license — <https://www.unrealengine.com/license>
+- **`[R902]`** https://www.uxpin.com/studio/blog/responsive-design-touch-devices-key-considerations/ — <https://www.uxpin.com/studio/blog/responsive-design-touch-devices-key-considerations/>
+- **`[R903]`** VG247/USgamer, 2016 — <https://www.vg247.com/behind-the-art-of-day-of-the-tentacle>
+- **`[R904]`** VG247/USgamer, 2016, p. 2 — <https://www.vg247.com/behind-the-art-of-day-of-the-tentacle?page=2>
+- **`[R905]`** VG247, 2013 — <https://www.vg247.com/ben-yahtzee-croshaw-releases-horror-rogue-like-the-consuming-shadow>
+- **`[R906]`** VG247/USgamer, 2016/2018 — <https://www.vg247.com/day-of-the-tentacle-the-oral-history>
+- **`[R907]`** VG247, 2015 — <https://www.vg247.com/i-dont-know-if-a-duck-is-going-to-swallow-me-whole-the-tim-schafer-interview?page=2>
+- **`[R908]`** VG247, 2020 — <https://www.vg247.com/it-feels-like-we-made-10-games-kentucky-route-zero-at-the-end-of-the-road>
+- **`[R909]`** videogameschronicle.com — <https://www.videogameschronicle.com/news/epic-games-ceo-says-its-really-irresponsible-of-steam-to-make-studios-disclose-ai-use/>
+- **`[R910]`** https://www.walkthroughking.com/text/indianajoneslastcrusade.aspx — <https://www.walkthroughking.com/text/indianajoneslastcrusade.aspx>
+- **`[R911]`** Walkthrough King, 2003 — <https://www.walkthroughking.com/text/longestjourney.aspx>
+- **`[R912]`** https://www.walkthroughking.com/text/runaway.aspx — <https://www.walkthroughking.com/text/runaway.aspx>
+- **`[R913]`** Work With Indies, 2026 — <https://www.workwithindies.com/careers/fellow-traveller-community-manager>
+- **`[R914]`** WWNO, 2022 — <https://www.wwno.org/coastal-desk/2022-04-01/q-a-with-the-creator-of-norco-a-transformative-point-and-click-game-exploring-the-south>
+
+### F. Official Store Pages & Screenshot Provenance Archives (215)
+
+- **`[R915]`** King's Quest: Quest for the Crown — youtube_thumbnail screenshot — <https://i.ytimg.com/vi/PJ792E7kmKY/maxresdefault.jpg>
+- **`[R916]`** The Neverhood — youtube_thumbnail screenshot — <https://i.ytimg.com/vi/Tok7cRwNqqg/maxresdefault.jpg>
+- **`[R917]`** Shadowgate — youtube_thumbnail screenshot — <https://i.ytimg.com/vi/WfnH4CdJZdU/maxresdefault.jpg>
+- **`[R918]`** King's Quest: Quest for the Crown — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10100/ss_0ff94a8749f6ea1de8083f547657cb43a9e387b3.1920x1080.jpg?t=1481829482>
+- **`[R919]`** King's Quest: Quest for the Crown — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10100/ss_4977c3812af90eff68a776e8d12fe736e5454117.1920x1080.jpg?t=1481829482>
+- **`[R920]`** King's Quest: Quest for the Crown — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10100/ss_91020d4aabe769f41b20f284b713e2629c39c2f0.1920x1080.jpg?t=1481829482>
+- **`[R921]`** The Excavation of Hob's Barrow — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182310/ss_1cbde44706c0f43e70dfa9470e7eae637a3997ce.1920x1080.jpg?t=1795026392>
+- **`[R922]`** Pentiment — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205520/ss_115917c4fe73896ec794b7e8e1795db02f33a11b.1920x1080.jpg?t=1759874806>
+- **`[R923]`** NORCO — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1221250/ss_665735a220bfddfeabd16bb50ca27ab6c42e75a1.1920x1080.jpg?t=1784575011>
+- **`[R924]`** Beneath a Steel Sky — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1368340/ss_40be8d1628a82ae170d9f3c7887e43b10dbb0566.1920x1080.jpg?t=1752409966>
+- **`[R925]`** Sam & Max Save the World — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1440440/ss_21f02902d024861762c9c11f5d72a47481995b76.1920x1080.jpg?t=1744441844>
+- **`[R926]`** Sam & Max Save the World — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1440440/ss_4ba31c272bc711828fa82fbd9befc01a371ba161.1920x1080.jpg?t=1744441844>
+- **`[R927]`** Sam & Max Save the World — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1440440/ss_864f54ab5367c0478c5fa88e1613022ebe6a90f0.1920x1080.jpg?t=1744441844>
+- **`[R928]`** Lucy Dreaming — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532710/ss_2914f4977bbaa14a7a54cd9ddedd0929722128dc.1920x1080.jpg?t=1791462537>
+- **`[R929]`** Lucy Dreaming — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532710/ss_8e8f07afb36d17d57196c7789ba602d98efd6a31.1920x1080.jpg?t=1791462537>
+- **`[R930]`** Lucy Dreaming — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532710/ss_bfd45dfeaf39ae296ab1edee6c51591ae93b9286.1920x1080.jpg?t=1791462537>
+- **`[R931]`** Overboard! — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1546920/ss_cd060d7a463f78e707173e18370f54adb55ef181.1920x1080.jpg?t=1741784169>
+- **`[R932]`** Blue Prince — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/ss_7ec816e88c44f30e9de7578132091728713d5944.1920x1080.jpg?t=1794319403>
+- **`[R933]`** Blue Prince — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/ss_7f4511e2454604568f545436f36674451fed6353.1920x1080.jpg?t=1794319403>
+- **`[R934]`** The Case of the Golden Idol — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677770/ss_ca307de7f24032327368d7d1718833331e481cc8.1920x1080.jpg?t=1796664144>
+- **`[R935]`** Foolish Mortals — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848440/ss_0769e5b3ecc8358b23b967b881d46cf3bd38a008.1920x1080.jpg?t=1787855214>
+- **`[R936]`** Foolish Mortals — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848440/ss_7caffe3e2786c4eee57b701e78cada6f79d59ff4.1920x1080.jpg?t=1787855214>
+- **`[R937]`** Foolish Mortals — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848440/ss_8e072797dea5c904125b3bcb21a70ee6aece4033.1920x1080.jpg?t=1787855214>
+- **`[R938]`** Return to Monkey Island — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060130/ss_81959063916a2e57b9d9749de6c49dce62e608a8.1920x1080.jpg?t=1711536318>
+- **`[R939]`** Return to Monkey Island — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060130/ss_bd989f1025e559eec8d6993666323c9d06181a04.1920x1080.jpg?t=1711536318>
+- **`[R940]`** Return to Monkey Island — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060130/ss_ebae963e0be47f12388ab995d07f461d4462087e.1920x1080.jpg?t=1711536318>
+- **`[R941]`** The Walking Dead — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/207610/ss_7a2c18f45ed5c6464ae803ae49c32bf3717ae375.1920x1080.jpg?t=1729702559>
+- **`[R942]`** Deponia — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/ss_5f5dd80ad681eb78c05e1e8a75be9a99facb1deb.1920x1080.jpg?t=1793896446>
+- **`[R943]`** Deponia — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/ss_93eab97e0a0a7d3178dcf468c36d3a3efde2997b.1920x1080.jpg?t=1793896446>
+- **`[R944]`** Deponia — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/ss_cafd2de848bb46f43b686be03a3f3db66d5296c9.1920x1080.jpg?t=1793896446>
+- **`[R945]`** Full Throttle — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/228360/ss_91184993610689f35d733158afdc7bdbadb40fb5.1920x1080.jpg?t=1797448112>
+- **`[R946]`** Kentucky Route Zero — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/231200/ss_86f61b9478c321fd10ab4b8a75c92111138da563.1920x1080.jpg?t=1692292539>
+- **`[R947]`** Broken Age — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/232790/ss_50d2f768497d2e3d9a172c5c98e74066ee8ab1ab.1920x1080.jpg?t=1797448123>
+- **`[R948]`** Gabriel Knight: Sins of the Fathers — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/262000/ss_76fbf8801109da99b2973a3a56a4e61f61967040.1920x1080.jpg?t=1768246448>
+- **`[R949]`** Gabriel Knight: Sins of the Fathers — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/262000/ss_9c779088d6ca537163a68e1a692bfab4efc9bd94.1920x1080.jpg?t=1768246448>
+- **`[R950]`** Gabriel Knight: Sins of the Fathers — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/262000/ss_e4fec553d65122c058f3116bd33274f9a6f74fc4.1920x1080.jpg?t=1768246448>
+- **`[R951]`** The Black Mirror — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292930/ss_61c602fb02d7d6043075de4d4785767fbb352ee1.1920x1080.jpg?t=1725012260>
+- **`[R952]`** The Black Mirror — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292930/ss_79e623ab7ec670e245fab5bb1f7156459721ec31.1920x1080.jpg?t=1725012260>
+- **`[R953]`** The Black Mirror — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292930/ss_e10d872d916b78f256ee25b39f7705f28df9dd00.1920x1080.jpg?t=1725012260>
+- **`[R954]`** Shadowgate — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294440/ss_43cd112ff493f212d2520513e740cecda0fd7651.1920x1080.jpg?t=1654988399>
+- **`[R955]`** Shadowgate — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294440/ss_651bd3544872a5309573a7466dbae4e9bfaf20e7.1920x1080.jpg?t=1654988399>
+- **`[R956]`** Shadowgate — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294440/ss_8bab7ac321b3f4e6e4a0a47b917b7848083c7c6b.1920x1080.jpg?t=1654988399>
+- **`[R957]`** Grim Fandango — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/316790/ss_26a12b801d833e3f5b930568775568523c5090b3.1920x1080.jpg?t=1797448202>
+- **`[R958]`** Grim Fandango — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/316790/ss_83b204e1d085f2b0eb6b1b36674c26caf47e39c0.1920x1080.jpg?t=1797448202>
+- **`[R959]`** Grim Fandango — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/316790/ss_e57e9c5775d7f3b6748dea9388df83a0201155c8.1920x1080.jpg?t=1797448202>
+- **`[R960]`** Indiana Jones and the Last Crusade: The Graphic Adventure — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32310/ss_3bfb5c0ac127acc0b7435561772243ea1f8823c6.1920x1080.jpg?t=1741737791>
+- **`[R961]`** Indiana Jones and the Last Crusade: The Graphic Adventure — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32310/ss_64e35317dd2ac8ba84ee309adad3bb302fc167e4.1920x1080.jpg?t=1741737791>
+- **`[R962]`** Indiana Jones and the Last Crusade: The Graphic Adventure — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32310/ss_e1d522fb2fed3e44032c998bf62df458533fd282.1920x1080.jpg?t=1741737791>
+- **`[R963]`** Loom — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32340/ss_12c991472d4c46007dcadeb126cd01e2b610931d.1920x1080.jpg?t=1741809404>
+- **`[R964]`** Loom — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32340/ss_3f3d477d6c671ffbd0fbc67ea0c03496d93320a9.1920x1080.jpg?t=1741809404>
+- **`[R965]`** Loom — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32340/ss_8d7a4b03c1dcd42f90917312700156e53b5f344e.1920x1080.jpg?t=1741809404>
+- **`[R966]`** The Secret of Monkey Island — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32360/ss_9c522a45914b305ebd8d672b4ed8656b983b0fcb.1920x1080.jpg?t=1741729431>
+- **`[R967]`** The Secret of Monkey Island — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32360/ss_ce07cc2b68cc3c8b02c8222d078afa975c084a39.1920x1080.jpg?t=1741729431>
+- **`[R968]`** The Secret of Monkey Island — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32360/ss_e0f4cc6499fe5fe2cc01cc7314d5bf0b0158cb74.1920x1080.jpg?t=1741729431>
+- **`[R969]`** Monkey Island 2: LeChuck's Revenge — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32460/ss_7eedb54be0b334d5e99dabecfb5425d1e60fcac2.1920x1080.jpg?t=1741809770>
+- **`[R970]`** Unavowed — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/336140/ss_13682470c5d11e20068603d2d2bcb8f7e67d2af7.1920x1080.jpg?t=1728040693>
+- **`[R971]`** Unavowed — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/336140/ss_863a69b20f24c29df9376d50904611e2473133bd.1920x1080.jpg?t=1728040693>
+- **`[R972]`** Unavowed — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/336140/ss_d96197eb3174fa812b13dee16a5374b39efb6a6e.1920x1080.jpg?t=1728040693>
+- **`[R973]`** Sam & Max Hit the Road — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/355170/ss_9fe242903da2e4a994f3605649e0b6ac8d23f6a6.1920x1080.jpg?t=1741810817>
+- **`[R974]`** Fran Bow — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_bcdd843d50cea0d8f6ba4d1eb9b1a4006a2dbc9a.1920x1080.jpg?t=1693287362>
+- **`[R975]`** Day of the Tentacle — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388210/ss_72b38cc3ba60d1ad5b9fd140b8c514a6c4d0218c.1920x1080.jpg?t=1797448265>
+- **`[R976]`** Day of the Tentacle — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388210/ss_c367f5e1414d6366feceade6bd9618c667162529.1920x1080.jpg?t=1797448265>
+- **`[R977]`** Day of the Tentacle — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388210/ss_eec1dc6305f774af4eb030437e4d37c31318f0be.1920x1080.jpg?t=1797448265>
+- **`[R978]`** Machinarium — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40700/4c80c59942ec093ef0377e7f885a91f900ed601c/ss_4c80c59942ec093ef0377e7f885a91f900ed601c.1920x1080.jpg?t=1791501193>
+- **`[R979]`** Machinarium — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40700/b9653237bc75083e9d599b1945dd91d1b938b951/ss_b9653237bc75083e9d599b1945dd91d1b938b951.1920x1080.jpg?t=1791501193>
+- **`[R980]`** Machinarium — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40700/f44684bc76b27d5b2b2ad4b9d5a02f50ce95da70/ss_f44684bc76b27d5b2b2ad4b9d5a02f50ce95da70.1920x1080.jpg?t=1791501193>
+- **`[R981]`** Syberia — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46500/ss_501c62765e70e40218b9f75b85be8c3f26ecf06f.1920x1080.jpg?t=1743167577>
+- **`[R982]`** Syberia — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46500/ss_85f7c039593596c20e230b5611f6bc0874261b6a.1920x1080.jpg?t=1743167577>
+- **`[R983]`** Syberia — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46500/ss_f4f3ed7ff9ce9b1c21e7ee0988977fac4f48dc99.1920x1080.jpg?t=1743167577>
+- **`[R984]`** Maniac Mansion — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529890/ss_2016eb6c69e9d3e92a8e18331cefd7ad32cb13bf.1920x1080.jpg?t=1741809547>
+- **`[R985]`** Maniac Mansion — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529890/ss_ec9b0f4fd1ea07c0c15a072d3f862afffff2d81d.1920x1080.jpg?t=1741809547>
+- **`[R986]`** Zak McKracken and the Alien Mindbenders — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/559070/ss_7b1450a5cb2e9081b1340686098dfece266c4a20.1920x1080.jpg?t=1741821106>
+- **`[R987]`** Zak McKracken and the Alien Mindbenders — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/559070/ss_a84f39c3b71bb4a8a51ba48737ed0f2082e12472.1920x1080.jpg?t=1741821106>
+- **`[R988]`** Zak McKracken and the Alien Mindbenders — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/559070/ss_d3b119b7884d2b639f0198865d3d2d904d42f7ee.1920x1080.jpg?t=1741821106>
+- **`[R989]`** Thimbleweed Park — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/569860/ss_16835791fa0280b2fc46f77e0744e910a24b34f1.1920x1080.jpg?t=1667234024>
+- **`[R990]`** Thimbleweed Park — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/569860/ss_758d194b730513ac00717fd3e0de8db4832366e4.1920x1080.jpg?t=1667234024>
+- **`[R991]`** Thimbleweed Park — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/569860/ss_e4baeb6fa8ea438ae9cff71dc4eeb327e2529e4b.1920x1080.jpg?t=1667234024>
+- **`[R992]`** Broken Sword: The Shadow of the Templars — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57640/ss_aed5e8d292efb7d268020218c154d7ab506febd8.1920x1080.jpg?t=1731664132>
+- **`[R993]`** Broken Sword: The Shadow of the Templars — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57640/ss_bb797028b3e705a7836f8efa9b09793037682568.1920x1080.jpg?t=1731664132>
+- **`[R994]`** Broken Sword: The Shadow of the Templars — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57640/ss_c92e889f1cc2cafbcd0cc93562a9f84b7cceba61.1920x1080.jpg?t=1731664132>
+- **`[R995]`** Indiana Jones and the Fate of Atlantis — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6010/ss_456971115849be1ce1f4d41d7eaf3cc70c3f9ea7.1920x1080.jpg?t=1571778027>
+- **`[R996]`** Indiana Jones and the Fate of Atlantis — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6010/ss_e166f6588ee19887c64b2851e836ec90c68a27d8.1920x1080.jpg?t=1571778027>
+- **`[R997]`** Indiana Jones and the Fate of Atlantis — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6010/ss_e653e999403f742514593ec9e2a04720d1c9fb10.1920x1080.jpg?t=1571778027>
+- **`[R998]`** The Longest Journey — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6310/0000001816.1920x1080.jpg?t=1675333329>
+- **`[R999]`** The Longest Journey — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6310/0000001830.1920x1080.jpg?t=1675333329>
+- **`[R1000]`** The Longest Journey — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6310/0000001845.1920x1080.jpg?t=1675333329>
+- **`[R1001]`** Disco Elysium — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_b3694e99ffdb686d1bbbbe16a540d3d2ccd509c4.1920x1080.jpg?t=1780913406>
+- **`[R1002]`** Myst — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63660/a1a1236417d422db9ab6b38ab5bd79a310214728/ss_a1a1236417d422db9ab6b38ab5bd79a310214728.1920x1080.jpg?t=1773701726>
+- **`[R1003]`** Return of the Obra Dinn — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_63206a87c60ff7b4a5e22d98f10b426a6789981d.1920x1080.jpg?t=1686697594>
+- **`[R1004]`** Return of the Obra Dinn — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_7dd3476ace2170e134141e487f9491d4c9d094f3.1920x1080.jpg?t=1686697594>
+- **`[R1005]`** Runaway: A Road Adventure — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7210/0000001545.1920x1080.jpg?t=1650986919>
+- **`[R1006]`** Runaway: A Road Adventure — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7210/0000001553.1920x1080.jpg?t=1650986919>
+- **`[R1007]`** Runaway: A Road Adventure — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7210/0000001554.1920x1080.jpg?t=1650986919>
+- **`[R1008]`** The Curse of Monkey Island — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730820/ss_1b6676555bea593e7cfb9a2ac9d45fa8bd549eef.1920x1080.jpg?t=1683094733>
+- **`[R1009]`** Phoenix Wright: Ace Attorney — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/ss_4d25ad6f263d48f04550c8ed0d4e787e5a1b6080.1920x1080.jpg?t=1768866317>
+- **`[R1010]`** Gemini Rue — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/80310/ss_5b054bf958d5f3d64f84c7fe23061e24d6c8472f.1920x1080.jpg?t=1789377818>
+- **`[R1011]`** Gemini Rue — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/80310/ss_83c82fa4df8648205470a700b41e2e0de08de8d5.1920x1080.jpg?t=1789377818>
+- **`[R1012]`** Gemini Rue — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/80310/ss_8d096dc265c065a526595c50b77ee073a2d319d0.1920x1080.jpg?t=1789377818>
+- **`[R1013]`** WORLD OF HORROR — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/913740/ss_26f4f9ee59f216ec84d3c9c901743c175ba3a9c3.1920x1080.jpg?t=1793976560>
+- **`[R1014]`** Edna & Harvey: The Breakout — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/959000/ss_b8c2a407250ad1166dffc8dba648df19158f0215.1920x1080.jpg?t=1793983553>
+- **`[R1015]`** Edna & Harvey: The Breakout — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/959000/ss_c29661374f5b086e84be8928b31b5d3e01b44ade.1920x1080.jpg?t=1793983553>
+- **`[R1016]`** Edna & Harvey: The Breakout — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/959000/ss_f0f7d8a7489720908ed6f03e8da0e84d91c2195b.1920x1080.jpg?t=1793983553>
+- **`[R1017]`** Shadows of Doubt — steam screenshot — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/986130/ss_ca595338d1dcb9ae46601ef917bbe38ade9119c4.1920x1080.jpg?t=1797259029>
+- **`[R1018]`** Steam, 2026 — <https://store.steampowered.com/app/10100/>
+- **`[R1019]`** Steam, 2026f — <https://store.steampowered.com/app/1092790/Inscryption/>
+- **`[R1020]`** Steam, 2026e — <https://store.steampowered.com/app/1097200/Twelve_Minutes/>
+- **`[R1021]`** Steam, 2026 — <https://store.steampowered.com/app/1170570/The_Drifter/>
+- **`[R1022]`** The Excavation of Hob's Barrow — steam record — <https://store.steampowered.com/app/1182310/>
+- **`[R1023]`** Hob's Barrow — <https://store.steampowered.com/app/1182310/The_Excavation_of_Hobs_Barrow/>
+- **`[R1024]`** Pentiment — steam record — <https://store.steampowered.com/app/1205520/>
+- **`[R1025]`** NORCO — steam record — <https://store.steampowered.com/app/1221250/>
+- **`[R1026]`** Beneath a Steel Sky — steam record — <https://store.steampowered.com/app/1368340/>
+- **`[R1027]`** Steam App 1440440 — <https://store.steampowered.com/app/1440440/>
+- **`[R1028]`** Steam, 2026 — <https://store.steampowered.com/app/1466390/Kathy_Rain_2_Soothsayer/>
+- **`[R1029]`** Lucy Dreaming — steam record — <https://store.steampowered.com/app/1532710/>
+- **`[R1030]`** *Lucy Dreaming* (1532710) — <https://store.steampowered.com/app/1532710/Lucy_Dreaming/>
+- **`[R1031]`** Overboard! — steam record — <https://store.steampowered.com/app/1546920/>
+- **`[R1032]`** Source — <https://store.steampowered.com/app/1546920/Overboard/>
+- **`[R1033]`** Blue Prince — steam record — <https://store.steampowered.com/app/1569580/>
+- **`[R1034]`** Steam, 2026i — <https://store.steampowered.com/app/1569580/Blue_Prince/>
+- **`[R1035]`** Horticulture — <https://store.steampowered.com/app/1574580/Strange_Horticulture/>
+- **`[R1036]`** The Case of the Golden Idol — steam record — <https://store.steampowered.com/app/1677770/>
+- **`[R1037]`** Steam, 2026 — <https://store.steampowered.com/app/1677770/The_Case_of_the_Golden_Idol/>
+- **`[R1038]`** Foolish Mortals — steam record — <https://store.steampowered.com/app/1848440/>
+- **`[R1039]`** Steam — *Foolish Mortals*, 2026 — <https://store.steampowered.com/app/1848440/Foolish_Mortals/>
+- **`[R1040]`** Return to Monkey Island — steam record — <https://store.steampowered.com/app/2060130/>
+- **`[R1041]`** Store (2060130) — <https://store.steampowered.com/app/2060130/Return_to_Monkey_Island/>
+- **`[R1042]`** The Walking Dead — steam record — <https://store.steampowered.com/app/207610/>
+- **`[R1043]`** Steam App 214340 — <https://store.steampowered.com/app/214340/>
+- **`[R1044]`** Steam, 2026 — <https://store.steampowered.com/app/214340/Deponia/>
+- **`[R1045]`** Steam — *Vaudeville*, 2026 — <https://store.steampowered.com/app/2240920/Vaudeville/>
+- **`[R1046]`** Full Throttle — steam record — <https://store.steampowered.com/app/228360/>
+- **`[R1047]`** Kentucky Route Zero — steam record — <https://store.steampowered.com/app/231200/>
+- **`[R1048]`** Broken Age — steam record — <https://store.steampowered.com/app/232790/>
+- **`[R1049]`** Steam, 2026 — <https://store.steampowered.com/app/2431920/Heir_of_the_Dog/>
+- **`[R1050]`** Gabriel Knight: Sins of the Fathers — steam record — <https://store.steampowered.com/app/262000/>
+- **`[R1051]`** Steam App 262000 — <https://store.steampowered.com/app/262000/Gabriel_Knight_Sins_of_the_Fathers_20th_Anniversary_Edition/>
+- **`[R1052]`** Steam, 2026 — <https://store.steampowered.com/app/2716400/The_Rise_of_the_Golden_Idol/>
+- **`[R1053]`** Steam — *Suck Up!*, 2026 — <https://store.steampowered.com/app/2726370/Suck_Up/>
+- **`[R1054]`** Steam, 2026 — <https://store.steampowered.com/app/2754380/The_Roottrees_are_Dead/>
+- **`[R1055]`** Steam — *1001 Nights*, 2026 — <https://store.steampowered.com/app/2782660/1001_Nights_Demo/>
+- **`[R1056]`** https://store.steampowered.com/app/292930/ — <https://store.steampowered.com/app/292930/>
+- **`[R1057]`** Steam 2014 — <https://store.steampowered.com/app/294440/>
+- **`[R1058]`** Steam App 316790 — <https://store.steampowered.com/app/316790/>
+- **`[R1059]`** Steam, 2026 — <https://store.steampowered.com/app/316790/Grim_Fandango_Remastered/>
+- **`[R1060]`** Indiana Jones and the Last Crusade: The Graphic Adventure — steam record — <https://store.steampowered.com/app/32310/>
+- **`[R1061]`** https://store.steampowered.com/app/32310/Indiana_Jones_and_the_Last_Crusade/ — <https://store.steampowered.com/app/32310/Indiana_Jones_and_the_Last_Crusade/>
+- **`[R1062]`** Loom — steam record — <https://store.steampowered.com/app/32340/>
+- **`[R1063]`** https://store.steampowered.com/app/32340/LOOM/ — <https://store.steampowered.com/app/32340/LOOM/>
+- **`[R1064]`** Steam app 32360 — <https://store.steampowered.com/app/32360/>
+- **`[R1065]`** Monkey Island 2: LeChuck's Revenge — steam record — <https://store.steampowered.com/app/32460/>
+- **`[R1066]`** Age of Restraint — <https://store.steampowered.com/app/3335340/?l=english&snr=1_1056_4_franchise_salebrowseallreleased&curator_clanid=39826181>
+- **`[R1067]`** Unavowed — steam record — <https://store.steampowered.com/app/336140/>
+- **`[R1068]`** *Unavowed* (336140) — <https://store.steampowered.com/app/336140/Unavowed/>
+- **`[R1069]`** Steam 2015 — <https://store.steampowered.com/app/343800/Shadowgate_MacVenture_Series/>
+- **`[R1070]`** Sam & Max Hit the Road — steam record — <https://store.steampowered.com/app/355170/>
+- **`[R1071]`** Fran Bow — steam record — <https://store.steampowered.com/app/362680/>
+- **`[R1072]`** Galley House — <https://store.steampowered.com/app/3641000/The_Incident_at_Galley_House/>
+- **`[R1073]`** Steam, 2026 — <https://store.steampowered.com/app/370910/Kathy_Rain/>
+- **`[R1074]`** Day of the Tentacle — steam record — <https://store.steampowered.com/app/388210/>
+- **`[R1075]`** Steam App 388210 — <https://store.steampowered.com/app/388210/Day_of_the_Tentacle_Remastered/>
+- **`[R1076]`** Steam, 2026a — <https://store.steampowered.com/app/403830/The_Consuming_Shadow/>
+- **`[R1077]`** Machinarium — steam record — <https://store.steampowered.com/app/40700/>
+- **`[R1078]`** Steam, 2026 — <https://store.steampowered.com/app/40700/Machinarium/>
+- **`[R1079]`** Syberia — steam record — <https://store.steampowered.com/app/46500/>
+- **`[R1080]`** *Syberia* (App 46500) — <https://store.steampowered.com/app/46500/Syberia/>
+- **`[R1081]`** Source — <https://store.steampowered.com/app/512890/Elsinore/>
+- **`[R1082]`** Maniac Mansion — steam record — <https://store.steampowered.com/app/529890/>
+- **`[R1083]`** Steam store dossier — <https://store.steampowered.com/app/529890/Maniac_Mansion/>
+- **`[R1084]`** Source — <https://store.steampowered.com/app/552590/The_Sexy_Brutale/>
+- **`[R1085]`** Zak McKracken and the Alien Mindbenders — steam record — <https://store.steampowered.com/app/559070/>
+- **`[R1086]`** Steam `app/559070` — <https://store.steampowered.com/app/559070/Zak_McKracken_and_the_Alien_Mindbenders/>
+- **`[R1087]`** Steam App 569860 — <https://store.steampowered.com/app/569860/>
+- **`[R1088]`** Steam, 2026 — <https://store.steampowered.com/app/569860/Thimbleweed_Park/>
+- **`[R1089]`** Steam App 57640 — <https://store.steampowered.com/app/57640/>
+- **`[R1090]`** Indiana Jones and the Fate of Atlantis — steam record — <https://store.steampowered.com/app/6010/>
+- **`[R1091]`** Steam app 6010 — <https://store.steampowered.com/app/6010/Indiana_Jones_and_the_Fate_of_Atlantis/>
+- **`[R1092]`** The Longest Journey — steam record — <https://store.steampowered.com/app/6310/>
+- **`[R1093]`** *The Longest Journey* (App 6310) — <https://store.steampowered.com/app/6310/The_Longest_Journey/>
+- **`[R1094]`** Steam, 2026 — <https://store.steampowered.com/app/631570/Whispers_of_a_Machine/>
+- **`[R1095]`** Disco Elysium — steam record — <https://store.steampowered.com/app/632470/>
+- **`[R1096]`** Myst — steam record — <https://store.steampowered.com/app/63660/>
+- **`[R1097]`** Steam, 2026b — <https://store.steampowered.com/app/646270/60_Parsecs/>
+- **`[R1098]`** Return of the Obra Dinn — steam record — <https://store.steampowered.com/app/653530/>
+- **`[R1099]`** https://store.steampowered.com/app/7210/ — <https://store.steampowered.com/app/7210/>
+- **`[R1100]`** The Curse of Monkey Island — steam record — <https://store.steampowered.com/app/730820/>
+- **`[R1101]`** Source — <https://store.steampowered.com/app/753640/Outer_Wilds/>
+- **`[R1102]`** Phoenix Wright: Ace Attorney — steam record — <https://store.steampowered.com/app/787480/>
+- **`[R1103]`** Gemini Rue — steam record — <https://store.steampowered.com/app/80310/>
+- **`[R1104]`** Steam, 2026 — <https://store.steampowered.com/app/80310/Gemini_Rue/>
+- **`[R1105]`** WORLD OF HORROR — steam record — <https://store.steampowered.com/app/913740/>
+- **`[R1106]`** Steam, 2026g — <https://store.steampowered.com/app/913740/WORLD_OF_HORROR/>
+- **`[R1107]`** Steam App 959000 — <https://store.steampowered.com/app/959000/>
+- **`[R1108]`** Shadows of Doubt — steam record — <https://store.steampowered.com/app/986130/>
+- **`[R1109]`** Steam, 2026h — <https://store.steampowered.com/app/986130/Shadows_of_Doubt/>
+- **`[R1110]`** *The (Im)mortal Bundle* — <https://store.steampowered.com/bundle/61071/The_Immortal_Bundle/>
+- **`[R1111]`** *Earth Must Die* — <https://store.steampowered.com/bundle/66900/Earth_Must_Die_x_Foolish_Mortals/>
+- **`[R1112]`** Curious Tales — <https://store.steampowered.com/bundle/79658/Curious_Tales_Bundle_Whirlight__Foolish_Mortals/>
+- **`[R1113]`** Roottrees × Legion — <https://store.steampowered.com/bundle/88553/The_Roottrees_are_Dead_x_Legion_Was_Here/?snr=1_5_9__403>
+- **`[R1114]`** Storyteller's Festival — <https://store.steampowered.com/developer/TwoHalfStudios/sale/storytellersfestival2026>
+- **`[R1115]`** Steam Armato, 2022 — <https://store.steampowered.com/news/app/1532710/view/3360268461453152451>
+- **`[R1116]`** Steam Oct 29 Patch, 2022 — <https://store.steampowered.com/news/app/1532710/view/3361400702521885001>
+- **`[R1117]`** Steam News, 2024 — <https://store.steampowered.com/news/app/1532710/view/4373641791972649951>
+- **`[R1118]`** Steam Localization, 2025 — <https://store.steampowered.com/news/app/1532710/view/525348887751295048>
+- **`[R1119]`** Steam News, 2026 — <https://store.steampowered.com/news/app/1532710/view/704406925525124998>
+- **`[R1120]`** Steam News, 2026 — <https://store.steampowered.com/news/app/1569580/view/686378575516926242>
+- **`[R1121]`** Steam 2.0, 2026 — <https://store.steampowered.com/news/app/1848440/view/678508056965808472?snr=1_5_9_>
+- **`[R1122]`** Steam News, 2026 — <https://store.steampowered.com/news/app/214340/view/706662533824512155?snr=1_5_9_>
+- **`[R1123]`** Steam News, 2025 — <https://store.steampowered.com/news/app/2754380/view/508463020330975860>
+- **`[R1124]`** Steam News, 2026 — <https://store.steampowered.com/news/app/2754380/view/705531556791321544>
+- **`[R1125]`** Steam News, 2017 — <https://store.steampowered.com/news/app/569860/view/4645982290499768744>
+- **`[R1126]`** Steam News, 2026 — <https://store.steampowered.com/news/group/40848570/view/507352249371985625>
+- **`[R1127]`** Steam Detective Fest — <https://store.steampowered.com/news/group/41316928/view/613180506112000148>
+- **`[R1128]`** store.steampowered.com — <https://store.steampowered.com/news/group/4145017/view/689776572217952829>
+- **`[R1129]`** store.steampowered.com — <https://store.steampowered.com/news/group/4145017/view/696530069632320391>
+
+---
+
+## Colophon & Compilation Verification
+
+- **Monograph Title:** *The Architecture of Point-and-Click Adventure Games (1976–2026)*
+- **Final Compiled Scope:** **42 Chapter Files** across Parts I–V (**60 surveyed games**, **26 full 11-section case studies**, **103 unique verified local screenshots / 106 placements**, **52 Mermaid diagrams**, **1129 unique deduplicated verified sources**)
+- **Primary Source Grounding:** Compiled from re-read primary walkthroughs, YouTube longplay/walkthrough references, critical reviews, developer postmortems, engine documentation, and live market/achievement telemetry retrieved in December 2026.
+- **Formatting Integrity:** LF line endings, prose currency escaped as `\$` while preserving Chapter 10 LaTeX equations, clean heading hierarchy, and quoted HTML-free Mermaid diagrams.
+- **Editorial Independence:** Standalone, objective industry research monograph.
+
+---
+
+[← Topic Index](../README.md) | [← Previous](./41_ai_tools_landscape_and_consumer_expectations.md)

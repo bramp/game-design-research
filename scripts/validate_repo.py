@@ -38,11 +38,62 @@ LEAK_PATTERNS = (
 def iter_files(suffixes: tuple[str, ...]) -> list[Path]:
     files: list[Path] = []
     for p in sorted(REPO_ROOT.rglob("*")):
-        if ".git" in p.parts or "__pycache__" in p.parts:
+        if ".git" in p.parts or "__pycache__" in p.parts or "_site" in p.parts:
             continue
         if p.is_file() and p.suffix.lower() in suffixes:
             files.append(p)
     return files
+
+
+def check_workflows() -> tuple[int, list[str]]:
+    wf_dir = REPO_ROOT / ".github" / "workflows"
+    if not wf_dir.exists():
+        return 0, []
+    wf_files = sorted(p for p in wf_dir.iterdir() if p.is_file() and p.suffix in (".yml", ".yaml"))
+    errs: list[str] = []
+    sha_pin_re = re.compile(r"uses:\s+[^\s@]+@[0-9a-f]{40}\s+#\s*v\S+")
+    for wf in wf_files:
+        rel = wf.relative_to(REPO_ROOT)
+        raw = wf.read_bytes()
+        if b"\r\n" in raw:
+            errs.append(f"{rel}: contains CRLF line endings")
+        text = raw.decode("utf-8", errors="replace")
+        if not re.search(r"^permissions:\s*\n\s+contents:\s*read\b", text, re.MULTILINE):
+            errs.append(f"{rel}: missing top-level 'permissions: contents: read'")
+        if not re.search(r"^concurrency:", text, re.MULTILINE):
+            errs.append(f"{rel}: missing top-level 'concurrency:' block")
+        # Check every job under jobs: has timeout-minutes
+        if "jobs:" in text:
+            jobs_part = text.split("jobs:", 1)[1]
+            job_blocks = re.split(r"(?m)^  ([a-zA-Z0-9_-]+):\s*$", jobs_part)
+            for idx in range(1, len(job_blocks), 2):
+                jname, jbody = job_blocks[idx], job_blocks[idx + 1]
+                if "timeout-minutes:" not in jbody:
+                    errs.append(f"{rel}: job '{jname}' missing timeout-minutes:")
+        for ln_no, line in enumerate(text.splitlines(), 1):
+            st = line.strip()
+            if st.startswith("uses:") or st.startswith("- uses:"):
+                if not sha_pin_re.search(line):
+                    errs.append(f"{rel}:{ln_no}: action not pinned to 40-char SHA with # vX.Y.Z comment -> {st}")
+        # Check run: blocks for untrusted github.event.* interpolation
+        in_run_block = False
+        run_indent = 0
+        for ln_no, line in enumerate(text.splitlines(), 1):
+            if re.match(r"^\s*run:\s*", line):
+                in_run_block = True
+                run_indent = len(line) - len(line.lstrip())
+                if "${{ github.event." in line:
+                    errs.append(f"{rel}:{ln_no}: untrusted github.event.* interpolation in run:")
+                continue
+            if in_run_block:
+                if not line.strip():
+                    continue
+                cur_indent = len(line) - len(line.lstrip())
+                if cur_indent <= run_indent:
+                    in_run_block = False
+                elif "${{ github.event." in line:
+                    errs.append(f"{rel}:{ln_no}: untrusted github.event.* interpolation in run: block")
+    return len(wf_files), errs
 
 
 def check_markdown(path: Path) -> list[str]:
@@ -150,7 +201,12 @@ def main() -> int:
             if pat.search(text):
                 errors.append(f"{rel}: contains leaked local path matching {pat.pattern!r}")
 
-    print(f"Validated {len(md_files)} Markdown, {len(json_files)} JSON, and {len(py_files)} Python files.")
+    wf_count, wf_errs = check_workflows()
+    errors.extend(wf_errs)
+
+    print(
+        f"Validated {len(md_files)} Markdown, {len(json_files)} JSON, {len(py_files)} Python, and {wf_count} workflow files."
+    )
     if errors:
         print(f"FAILED with {len(errors)} error(s):")
         for e in errors[:50]:

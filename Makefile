@@ -1,4 +1,4 @@
-.PHONY: validate audit build
+.PHONY: validate audit build site
 
 validate:
 	python3 scripts/validate_repo.py
@@ -8,3 +8,6 @@ audit:
 
 build:
 	python3 scripts/build_topic.py --all
+
+site:
+	python3 scripts/build_site.py --out _site --verify

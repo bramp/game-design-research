@@ -1,28 +1,28 @@
 # The Architecture of Point-and-Click Adventure Games (1976–2026)
 
-> **Historical Lineage, Mechanical Taxonomy, Walkthrough-Grounded Puzzle & Spatial Analysis, Craft Theory, Indie Growth Strategy, and Commercial Product Playbook**
+> **Historical Lineage, Mechanical Taxonomy, Walkthrough-Grounded Puzzle & Spatial Analysis, Craft Theory, Indie Growth Strategy, Roguelike Hybrids, AI Production Economics, and Commercial Product Playbook**
 
-[← Back to Game Design Research Catalog](../../README.md) | [Full Single-File Monograph (1.7 MB)](./point_and_click_adventure_thesis.md) | [Screenshot Provenance Manifest](./screenshots_manifest.json)
+[← Back to Game Design Research Catalog](../../README.md) | [**Read Online (GitHub Pages)**](https://bramp.net/game-design-research/point-and-click/) | [Full Single-File Monograph (1.8 MB)](./point_and_click_adventure_thesis.md) | [Screenshot Provenance Manifest](./screenshots_manifest.json)
 
-> **Note for GitHub web browsing:** Because the single-file monograph exceeds GitHub's ~1 MB Markdown preview threshold, use the **browsable per-chapter links below** to read any chapter inline with full Mermaid diagrams, LaTeX math, tables, and screenshots. Download or clone [`point_and_click_adventure_thesis.md`](./point_and_click_adventure_thesis.md) for full-text local search or LLM ingestion.
+> **Recommended reading experience:** Browse the formatted book edition with interactive Mermaid diagrams, KaTeX math, full-text search, dark mode, and screenshot zoom on **[GitHub Pages](https://bramp.net/game-design-research/point-and-click/)**, or use the per-chapter links below directly on GitHub. Download [`point_and_click_adventure_thesis.md`](./point_and_click_adventure_thesis.md) for offline search or LLM ingestion.
 
 ## Abstract
 
-This standalone, objective research monograph investigates fifty years of the **point-and-click adventure game**—tracing its lineage from *Colossal Cave Adventure* (1976) and *King's Quest* (1984) through the 1990s Golden Age of LucasArts, Sierra, and Revolution, the post-1998 European survival and episodic reinvention, the indie renaissance led by Amanita Design, Daedalic Entertainment, Wadjet Eye Games, Terrible Toybox, Tall Story Games (*Lucy Dreaming*), and Inklingwood Studios (*Foolish Mortals*), and modern deduction and narrative-RPG hybrids (*Return of the Obra Dinn*, *Disco Elysium*, *The Case of the Golden Idol*, *Pentiment*, *NORCO*, *Blue Prince*, and *The Roottrees are Dead*).
+This standalone, objective research monograph investigates fifty years of the **point-and-click adventure game**—tracing its lineage from *Colossal Cave Adventure* (1976) and *King's Quest* (1984) through the 1990s Golden Age of LucasArts, Sierra, and Revolution, the post-1998 European survival and episodic reinvention, the indie renaissance led by Amanita Design, Daedalic Entertainment, Wadjet Eye Games, Terrible Toybox, Tall Story Games (*Lucy Dreaming*), and Inklingwood Studios (*Foolish Mortals*), modern deduction, roguelike, and time-loop hybrids (*Return of the Obra Dinn*, *Disco Elysium*, *The Case of the Golden Idol*, *Pentiment*, *NORCO*, *Blue Prince*, *WORLD OF HORROR*, *Shadows of Doubt*, *Overboard!*), and the 2024–2026 AI production & consumer-craft shift.
 
-Every chapter is grounded in actively re-read primary and secondary sources: YouTube longplay/walkthrough references, written walkthrough archives (`StrategyWiki`, `GameFAQs`, `Universal Hint System`, `Just Adventure`, `Walkthrough King`), historical scholarship (`The Digital Antiquarian`, `Wikipedia`, `Adventure Gamers`, `Adventure Game Hotspot`, `Eurogamer`, `Metacritic`), developer postmortems, engine documentation, and live market/achievement telemetry.
+Every chapter is grounded in actively re-read primary and secondary sources: YouTube longplay/walkthrough references, written walkthrough archives (`StrategyWiki`, `GameFAQs`, `Universal Hint System`, `Just Adventure`, `Walkthrough King`), historical scholarship (`The Digital Antiquarian`, `Wikipedia`, `Adventure Gamers`, `Adventure Game Hotspot`, `Eurogamer`, `Metacritic`), developer postmortems, engine documentation, industry surveys, and live market/achievement telemetry.
 
 ## Quantitative Corpus Summary
 
 | Metric | Value |
 | :--- | :---: |
-| **Total Chapter Files** | **40** (2 History/Taxonomy · 1 Compendium · 26 Case Studies · 10 Thematic/Craft/PM/Indie · 1 Synthesis & Master Bibliography) |
-| **Total Compiled Words** | **189,779 words** (~633 academic pages at 300 words/page; 189,048 chapter words) |
+| **Total Chapter Files** | **42** (2 History/Taxonomy · 1 Compendium · 26 Case Studies · 12 Thematic/Craft/PM/Indie/Hybrid/AI · 1 Synthesis & Master Bibliography) |
+| **Total Compiled Words** | **200,558 words** (~669 academic pages at 300 words/page; 199,833 chapter words) |
 | **Surveyed Titles (Part II)** | **60 games** across all adventure subgenres (1976–2025) |
 | **Full Case Studies (Part III)** | **26 games** (Era 1–3: 6 each · Era 4: 8, 1984–2025) |
-| **Unique Verified Screenshots** | **98 files** (101 placements, pixel-inspected prior to captioning) |
-| **Mermaid Diagrams & Charts** | **48 diagrams** (26 Puzzle Dependency DAGs + 22 lineage, UX, audio, topology, craft & PM charts) |
-| **Unique Verified Cited URLs** | **1028 sources** (deduplicated & categorized in Chapter 40) |
+| **Unique Verified Screenshots** | **103 files** (106 placements, pixel-inspected prior to captioning) |
+| **Mermaid Diagrams & Charts** | **52 diagrams** (26 Puzzle Dependency DAGs + 26 lineage, UX, audio, topology, craft, PM, hybrid & AI charts) |
+| **Unique Verified Cited URLs** | **1129 sources** (deduplicated & categorized in Chapter 42) |
 
 ## Browsable Chapter Index
 
@@ -56,7 +56,7 @@ Every chapter is grounded in actively re-read primary and secondary sources: You
 ### Part III-C: Deep Dives — Era 3: Transition, European Survival & Episodic Reinvention (1999–2008)
 
 - [Case Study 13: The Longest Journey (1999)](./chapters/16_the_longest_journey.md) *(~3,630 words)*
-- [Case Study 14: Syberia (2002)](./chapters/17_syberia.md) *(~3,203 words)*
+- [Case Study 14: Syberia (2002)](./chapters/17_syberia.md) *(~3,204 words)*
 - [Case Study 15: Runaway: A Road Adventure (2001 / 2003)](./chapters/18_runaway.md) *(~7,346 words)*
 - [Case Study 16: The Black Mirror (2003)](./chapters/19_the_black_mirror.md) *(~6,493 words)*
 - [Case Study 17: Sam & Max Save the World — Season One (2006–2007)](./chapters/20_sam_and_max_s1.md) *(~3,755 words)*
@@ -85,7 +85,9 @@ Every chapter is grounded in actively re-read primary and secondary sources: You
 - [Chapter 11: Commercial Strategy, Market Benchmarks & Senior PM Greenlight Playbook](./chapters/37_commercial_strategy_and_pm_playbook.md) *(~6,054 words)*
 - [Chapter 12: The Craft & Theory of Good Puzzle Design — What Works, What Fails, and How to Architect Fair Puzzles](./chapters/38_good_puzzle_design_craft_and_theory.md) *(~4,923 words)*
 - [Chapter 13: The Indie Adventure Developer's Path to Sustainable Success — From Zero Audience to Multi-Game Studio](./chapters/39_indie_developer_path_to_success.md) *(~5,653 words)*
+- [Chapter 14: Roguelike, Procedural & Time-Loop Point-and-Click Hybrids — Resolving the Information-Reset Paradox](./chapters/40_roguelike_and_procedural_adventure_hybrids.md) *(~5,013 words)*
+- [Chapter 15: AI Tools, Production Economics, Storefront Saturation & Shifting Consumer Craft Expectations](./chapters/41_ai_tools_landscape_and_consumer_expectations.md) *(~5,073 words)*
 
 ### Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography
 
-- [Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography](./chapters/40_synthesis_rubric_and_master_bibliography.md) *(~9,224 words)*
+- [Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography](./chapters/42_synthesis_rubric_and_master_bibliography.md) *(~9,922 words)*

@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./38_good_puzzle_design_craft_and_theory.md) | [Next →](./40_synthesis_rubric_and_master_bibliography.md)
+[← Topic Index](../README.md) | [← Previous](./38_good_puzzle_design_craft_and_theory.md) | [Next →](./40_roguelike_and_procedural_adventure_hybrids.md)
 
 # Chapter 13: The Indie Adventure Developer's Path to Sustainable Success — From Zero Audience to Multi-Game Studio
 
@@ -280,4 +280,4 @@ By contrast, **mass charity bundles** three months post-launch mean *"you're adm
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./38_good_puzzle_design_craft_and_theory.md) | [Next →](./40_synthesis_rubric_and_master_bibliography.md)
+[← Topic Index](../README.md) | [← Previous](./38_good_puzzle_design_craft_and_theory.md) | [Next →](./40_roguelike_and_procedural_adventure_hybrids.md)

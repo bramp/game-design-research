@@ -2,11 +2,13 @@
 
 A curated collection of deep, objective, source-cited research monographs analyzing video game genres—covering historical evolution, mechanical taxonomies, walkthrough-grounded case studies, thematic craft, tooling pipelines, and Senior Product Manager commercial strategy.
 
+Read online via **[GitHub Pages](https://bramp.net/game-design-research/)** — complete with collapsible navigation, Mermaid diagrams, LaTeX math, full-text search, dark mode, and screenshot lightbox zoom.
+
 ## Published Monographs
 
 | Topic | Coverage | Scope | Read Online | Compiled Edition |
 | :--- | :---: | :--- | :--- | :--- |
-| **Point-and-Click Adventure Games** | 1976–2026 | 40 chapters · 189,779 words · 60 surveyed games · 26 case studies · 98 screenshots · 48 Mermaid diagrams · 1028 sources | [Browse Chapters](topics/point-and-click/README.md) | [`point_and_click_adventure_thesis.md`](topics/point-and-click/point_and_click_adventure_thesis.md) |
+| **Point-and-Click Adventure Games** | 1976–2026 | 42 chapters · 200,558 words · 60 surveyed games · 26 case studies · 103 screenshots · 52 Mermaid diagrams · 1129 sources | [Pages](https://bramp.net/game-design-research/point-and-click/) · [GitHub](topics/point-and-click/README.md) | [`point_and_click_adventure_thesis.md`](topics/point-and-click/point_and_click_adventure_thesis.md) |
 
 ## Methodology
 
@@ -32,8 +34,8 @@ game-design-research/
     └── point-and-click/
         ├── README.md            # Topic overview & browsable chapter index
         ├── topic.json           # Declarative chapter manifest
-        ├── chapters/            # 40 individual chapters (GitHub-friendly previews)
-        ├── screenshots/         # 98 verified gameplay screenshots
+        ├── chapters/            # 42 individual chapters (GitHub & Pages previews)
+        ├── screenshots/         # 103 verified gameplay screenshots
         ├── screenshots_manifest.json
         └── point_and_click_adventure_thesis.md
 ```

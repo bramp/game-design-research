@@ -46,7 +46,7 @@ flowchart TD
     VW --> B0["2. Barrockstadt (University)"]
     B0 --> B1["Pons Lab: Yangala-Cola + Cylinder"]
     B0 --> B2["Grapes -> Cuckoo Egg -> Bandstand"]
-    B2 --> B3["\$100 -> Lock #42*/#41* -> Tow Train"]
+    B2 --> B3["USD 100 -> Lock #42*/#41* -> Tow Train"]
     B1 --> BW["Wall Telescope + Visa + Wind Train"]
     B3 --> BW
 
