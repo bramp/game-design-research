@@ -1,0 +1,209 @@
+{
+  "slug": "indie-marketing-publishing",
+  "category": "general",
+  "category_label": "General Strategy & Publishing Playbook",
+  "title": "The Indie Game Marketing, Conventions & Publishing Playbook (2016–2026)",
+  "subtitle": "Empirical Storefront Discovery, Global Convention & Showcase ROI, Publisher Contract Economics, Campaign Case Studies, and the Small-Team Go-To-Market Playbook",
+  "compiled_filename": "indie_marketing_and_publishing_playbook.md",
+  "compiled_date": "2026-12-28",
+  "coverage_window": "2016–2026",
+  "surveyed_games": 45,
+  "deep_dive_games": 12,
+  "stat_labels": {
+    "surveyed_games": "Benchmarked Campaigns & Venues",
+    "deep_dive_games": "GTM & Postmortem Case Studies"
+  },
+  "unique_sources": 721,
+  "parts": [
+    {
+      "id": "part-i",
+      "title": "Part I: Empirical Foundations of Game Discovery & Storefront Algorithms",
+      "chapters": [
+        {
+          "file": "01_economics_of_indie_discovery.md",
+          "title": "Chapter 1: The Empirical Economics of Indie Game Discovery (2016–2026) — Power Laws, Storefront Crowding & Product-Market Fit",
+          "min_words": 3500,
+          "min_urls": 18,
+          "min_images": 2
+        },
+        {
+          "file": "02_storefront_algorithms_and_steam_funnel.md",
+          "title": "Chapter 2: Storefront Algorithms, Steam Visibility Mechanics & High-Converting Store Page Architecture",
+          "min_words": 3500,
+          "min_urls": 16,
+          "min_images": 2
+        },
+        {
+          "file": "03_demos_playtests_and_steam_next_fest.md",
+          "title": "Chapter 3: Playable Marketing — Tiered Steam Playtests, Standalone Demo Pages & The Steam Next Fest Playbook",
+          "min_words": 3500,
+          "min_urls": 16,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-ii",
+      "title": "Part II: Global Conventions, Trade Venues & Digital Showcases — Costs, Deadlines & Real ROI",
+      "chapters": [
+        {
+          "file": "04_physical_conventions_taxonomy_and_roi_math.md",
+          "title": "Chapter 4: The Cold Math of Physical Conventions — B2C Consumer Expos vs. B2B Trade Venues, Hidden Drayage Costs & ROI Modeling",
+          "min_words": 3400,
+          "min_urls": 15,
+          "min_images": 0
+        },
+        {
+          "file": "05_north_american_venues_and_conventions.md",
+          "title": "Chapter 5: North American Venues & Conventions Playbook — GDC, IGF, PAX East/West/Unplugged, Day of the Devs, SXSW, MAGFest & IndieCade",
+          "min_words": 3800,
+          "min_urls": 18,
+          "min_images": 2
+        },
+        {
+          "file": "06_european_and_apac_venues_and_conventions.md",
+          "title": "Chapter 6: European, Asian & Global Venues Playbook — Gamescom (Indie Arena Booth), Tokyo Game Show (Selected Indie 80), Taipei Game Show, BitSummit, Nordic Game & gamescom latam",
+          "min_words": 4000,
+          "min_urls": 20,
+          "min_images": 2
+        },
+        {
+          "file": "07_digital_showcases_awards_and_themed_fests.md",
+          "title": "Chapter 7: Digital Showcases, Steam Themed Festivals & On-Floor Booth Execution — Free Curation vs. Pay-to-Play Traps",
+          "min_words": 3600,
+          "min_urls": 18,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii",
+      "title": "Part III: Marketing Channels — Deep Evidence on What Works vs. What Wastes Time & Capital",
+      "chapters": [
+        {
+          "file": "08_channel_effectiveness_what_works_vs_what_fails.md",
+          "title": "Chapter 8: Empirical Marketing Channel Audit (2024–2026) — High-Leverage Multipliers vs. Cargo-Cult Busywork",
+          "min_words": 3600,
+          "min_urls": 18,
+          "min_images": 0
+        },
+        {
+          "file": "09_influencers_streamers_press_and_pr_execution.md",
+          "title": "Chapter 9: Content Creators, YouTube vs. Twitch Dynamics, Key Distribution Hygiene, Press Kits & PR Execution",
+          "min_words": 3500,
+          "min_urls": 16,
+          "min_images": 2
+        },
+        {
+          "file": "10_social_video_community_and_paid_ads.md",
+          "title": "Chapter 10: Short-Form Video (TikTok/Reels/Shorts), Reddit, Owned Email/Discord Funnels & Paid User Acquisition Math",
+          "min_words": 3400,
+          "min_urls": 16,
+          "min_images": 0
+        }
+      ]
+    },
+    {
+      "id": "part-iv",
+      "title": "Part IV: Publishing Models, Contract Waterfalls, Monetization Architecture, Pricing & Storefront Integrity",
+      "chapters": [
+        {
+          "file": "11_self_publishing_vs_indie_publishers.md",
+          "title": "Chapter 11: Publishing Models in 2026 — Self-Publishing vs. Indie Publishers, Micro-Funds, Cultural Grants & Pitching",
+          "min_words": 3800,
+          "min_urls": 18,
+          "min_images": 2
+        },
+        {
+          "file": "12_publishing_contracts_recoup_and_legal_red_flags.md",
+          "title": "Chapter 12: Anatomy of a Publishing Contract — Recoup Waterfalls, No-Recoup Alternatives, IP Retention & 12 Predatory Red Flags",
+          "min_words": 3600,
+          "min_urls": 16,
+          "min_images": 0
+        },
+        {
+          "file": "13_pricing_discounting_localization_and_platforms.md",
+          "title": "Chapter 13: Pricing Psychology, Discounting Ladders, Peer Steam Bundles, Localization ROI, Consoles & Subscription Economics",
+          "min_words": 3800,
+          "min_urls": 18,
+          "min_images": 2
+        },
+        {
+          "file": "14_revenue_models_iap_ads_dlc_and_webshops.md",
+          "title": "Chapter 14: Revenue Sources & Monetization Architecture — Upfront Premium vs. In-App Purchases, In-Game Ads, DLC/Supporter Packs, Webshops & Secondary Streams",
+          "min_words": 4200,
+          "min_urls": 22,
+          "min_images": 2
+        },
+        {
+          "file": "15_ai_slop_shovelware_and_deceptive_techniques.md",
+          "title": "Chapter 15: The Economics of AI Slop, Shovelware Mills & Deceptive Techniques — Quantity-Spam P&Ls, Storefront Loopholes, Dark Patterns & Platform Crackdowns",
+          "min_words": 4200,
+          "min_urls": 22,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-v",
+      "title": "Part V: Empirical Campaign Case Studies & Cautionary Commercial Postmortems",
+      "chapters": [
+        {
+          "file": "16_case_study_balatro_and_demo_streamer_flywheels.md",
+          "title": "Case Study 1: Balatro (2024) & Slay the Spire (2019) — Iterative Demo Loops, Streamer Contagion & Global Multi-Platform Tails",
+          "min_words": 3200,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "17_case_study_manor_lords_and_hooded_horse_model.md",
+          "title": "Case Study 2: Manor Lords (2024) & Against the Storm (2023) — Multi-Year Wishlist Compounding & No-Recoup Strategy Publishing",
+          "min_words": 3200,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "18_case_study_animal_well_and_curated_prestige.md",
+          "title": "Case Study 3: Animal Well (2024) & Hollow Knight (2017) — Curated Prestige, Creator-Led Publishing & Community Secret-Hunting",
+          "min_words": 3000,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "19_case_study_lethal_company_mouthwashing_and_viral_hooks.md",
+          "title": "Case Study 4: Lethal Company (2023), Mouthwashing (2024) & Vampire Survivors (2022) — Zero-Press Clip Virality, Fan-Art Fandoms & Price Accessibility",
+          "min_words": 3200,
+          "min_urls": 15,
+          "min_images": 3
+        },
+        {
+          "file": "20_cautionary_postmortems_what_goes_wrong.md",
+          "title": "Case Study 5: Cautionary Postmortems — Brigador's Relaunch Rescue, Mimimi's Budget Ceiling, Publisher Restructurings & Convention Money Pits",
+          "min_words": 3400,
+          "min_urls": 16,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-vi",
+      "title": "Part VI: The Small Indie Team Commercial Playbook, 25-Point GTM Rubric & Master Bibliography",
+      "chapters": [
+        {
+          "file": "21_small_indie_team_commercial_playbook.md",
+          "title": "Chapter 16: The Small Indie Team Playbook (1–5 Devs, $0–$50K Budget) — 24-Month Go-To-Market Roadmap, Weekly Time Budget & Launch Operations",
+          "min_words": 4600,
+          "min_urls": 18,
+          "min_images": 0
+        },
+        {
+          "file": "22_synthesis_gtm_rubric_and_master_bibliography.md",
+          "title": "Part VI: Executive Synthesis, 25-Point Commercial & GTM Readiness Rubric & Master Consolidated Bibliography",
+          "min_words": 3000,
+          "min_urls": 160,
+          "min_images": 0
+        }
+      ]
+    }
+  ]
+}

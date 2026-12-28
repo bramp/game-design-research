@@ -80,8 +80,9 @@ def strip_nav_bars(text: str) -> str:
 
 def format_chapter(text: str, title: str, chapter_anchors: dict[str, str] | None = None) -> str:
     text = strip_nav_bars(text)
-    # Convert ../screenshots/ -> ./screenshots/ for the topic-root compiled file
+    # Convert ../screenshots/ -> ./screenshots/ and ../../ -> ../ for the topic-root compiled file
     text = text.replace("](../screenshots/", "](./screenshots/")
+    text = text.replace("](../../", "](../")
     # Rewrite sibling chapter links (./XX_slug.md) -> self-contained #anchor links
     if chapter_anchors:
         def _anchor_sub(m: re.Match[str]) -> str:
@@ -132,7 +133,7 @@ def format_chapter(text: str, title: str, chapter_anchors: dict[str, str] | None
             else:
                 new_blines.append(bl)
         body = "".join(new_blines)
-    return f"### {title}\n\n{sanitize_dollars(body).rstrip()}\n"
+    return f"### {sanitize_dollars(title)}\n\n{sanitize_dollars(body).rstrip()}\n"
 
 
 def build_topic(topic_dir: Path, output_override: Path | None = None) -> int:
@@ -162,12 +163,12 @@ def build_topic(topic_dir: Path, output_override: Path | None = None) -> int:
 
     for part in meta.get("parts", []):
         ptitle = part["title"]
-        header.append(f"- [{ptitle}](#{slugify_gh(ptitle)})")
-        body_chunks.append(f"## {ptitle}\n\n")
+        header.append(f"- [{sanitize_dollars(ptitle)}](#{slugify_gh(ptitle)})")
+        body_chunks.append(f"## {sanitize_dollars(ptitle)}\n\n")
         for ch in part.get("chapters", []):
             ctitle = ch["title"]
             if ctitle != ptitle:
-                header.append(f"  - [{ctitle}](#{slugify_gh(ctitle)})")
+                header.append(f"  - [{sanitize_dollars(ctitle)}](#{slugify_gh(ctitle)})")
             cpath = chapters_dir / ch["file"]
             raw = cpath.read_text(encoding="utf-8").replace("\r\n", "\n")
             for u in RAW_URL_RE.findall(raw):

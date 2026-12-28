@@ -1,0 +1,407 @@
+{
+  "balatro": {
+    "title": "Balatro",
+    "images": [
+      {
+        "filename": "balatro_01.jpg",
+        "path": "screenshots/balatro_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/96208723dbedef49d71bf1b0a74aee1689018c50/ss_96208723dbedef49d71bf1b0a74aee1689018c50.1920x1080.jpg?t=1790693638",
+        "store_url": "https://store.steampowered.com/app/2379780/",
+        "bytes": 446484
+      },
+      {
+        "filename": "balatro_02.jpg",
+        "path": "screenshots/balatro_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/ss_ae055e0e583ac65000920ce33511df73f40814f4.1920x1080.jpg?t=1790693638",
+        "store_url": "https://store.steampowered.com/app/2379780/",
+        "bytes": 657360
+      },
+      {
+        "filename": "balatro_03.jpg",
+        "path": "screenshots/balatro_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/ss_5ab29592c9b5cafe5ce787740afc411eecb9664a.1920x1080.jpg?t=1790693638",
+        "store_url": "https://store.steampowered.com/app/2379780/",
+        "bytes": 277655
+      }
+    ]
+  },
+  "manor_lords": {
+    "title": "Manor Lords",
+    "images": [
+      {
+        "filename": "manor_lords_01.jpg",
+        "path": "screenshots/manor_lords_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/bffe9f34abaae09855becd6e8ca2ddb9065b2ebb/ss_bffe9f34abaae09855becd6e8ca2ddb9065b2ebb.1920x1080.jpg?t=1797516932",
+        "store_url": "https://store.steampowered.com/app/1363080/",
+        "bytes": 760203
+      },
+      {
+        "filename": "manor_lords_02.jpg",
+        "path": "screenshots/manor_lords_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/541dce83a952beb779f2221cb107c6557f192439/ss_541dce83a952beb779f2221cb107c6557f192439.1920x1080.jpg?t=1797516932",
+        "store_url": "https://store.steampowered.com/app/1363080/",
+        "bytes": 834998
+      },
+      {
+        "filename": "manor_lords_03.jpg",
+        "path": "screenshots/manor_lords_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/89792c7ac6f16c06ffc12f22f8dbdcece85f9c7a/ss_89792c7ac6f16c06ffc12f22f8dbdcece85f9c7a.1920x1080.jpg?t=1797516932",
+        "store_url": "https://store.steampowered.com/app/1363080/",
+        "bytes": 720845
+      }
+    ]
+  },
+  "against_the_storm": {
+    "title": "Against the Storm",
+    "images": [
+      {
+        "filename": "against_the_storm_01.jpg",
+        "path": "screenshots/against_the_storm_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/ss_c7a8ad6065ddaa4789935d28d99e24c940c2181c.1920x1080.jpg?t=1797516394",
+        "store_url": "https://store.steampowered.com/app/1336490/",
+        "bytes": 870370
+      },
+      {
+        "filename": "against_the_storm_02.jpg",
+        "path": "screenshots/against_the_storm_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/f8d4b49bd5a1609af1eb7708873acd9e91c2c127/ss_f8d4b49bd5a1609af1eb7708873acd9e91c2c127.1920x1080.jpg?t=1797516394",
+        "store_url": "https://store.steampowered.com/app/1336490/",
+        "bytes": 954337
+      }
+    ]
+  },
+  "animal_well": {
+    "title": "ANIMAL WELL",
+    "images": [
+      {
+        "filename": "animal_well_01.jpg",
+        "path": "screenshots/animal_well_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/ss_87a9f2941e114a2bb834db6350ccbedc1ade794d.1920x1080.jpg?t=1788379439",
+        "store_url": "https://store.steampowered.com/app/813230/",
+        "bytes": 445532
+      },
+      {
+        "filename": "animal_well_02.jpg",
+        "path": "screenshots/animal_well_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/ss_8773f0939bfd96fe25fbb7395bbae3d725044b12.1920x1080.jpg?t=1788379439",
+        "store_url": "https://store.steampowered.com/app/813230/",
+        "bytes": 557932
+      },
+      {
+        "filename": "animal_well_03.jpg",
+        "path": "screenshots/animal_well_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/ss_28291d66dbfce3ba9da6d7bcc8dfa55ba234d66b.1920x1080.jpg?t=1788379439",
+        "store_url": "https://store.steampowered.com/app/813230/",
+        "bytes": 579724
+      }
+    ]
+  },
+  "hollow_knight": {
+    "title": "Hollow Knight",
+    "images": [
+      {
+        "filename": "hollow_knight_01.jpg",
+        "path": "screenshots/hollow_knight_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/ss_5384f9f8b96a0b9934b2bc35a4058376211636d2.1920x1080.jpg?t=1776125684",
+        "store_url": "https://store.steampowered.com/app/367520/",
+        "bytes": 658060
+      },
+      {
+        "filename": "hollow_knight_02.jpg",
+        "path": "screenshots/hollow_knight_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/ss_5478c9192023a3b3e438c030caa0809b62523587.1920x1080.jpg?t=1776125684",
+        "store_url": "https://store.steampowered.com/app/367520/",
+        "bytes": 609002
+      }
+    ]
+  },
+  "lethal_company": {
+    "title": "Lethal Company",
+    "images": [
+      {
+        "filename": "lethal_company_01.jpg",
+        "path": "screenshots/lethal_company_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966720/ss_78075e9a94675823024f12fce9d69b243cca94f8.1920x1080.jpg?t=1775380053",
+        "store_url": "https://store.steampowered.com/app/1966720/",
+        "bytes": 264472
+      },
+      {
+        "filename": "lethal_company_02.jpg",
+        "path": "screenshots/lethal_company_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966720/ss_e07f1d6ee90e3669118096dab1fe52c20ec6ce10.1920x1080.jpg?t=1775380053",
+        "store_url": "https://store.steampowered.com/app/1966720/",
+        "bytes": 252652
+      },
+      {
+        "filename": "lethal_company_03.jpg",
+        "path": "screenshots/lethal_company_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966720/ss_27eb66c9d0e327f90915cef23b1377e9b10bc27b.1920x1080.jpg?t=1775380053",
+        "store_url": "https://store.steampowered.com/app/1966720/",
+        "bytes": 166981
+      }
+    ]
+  },
+  "mouthwashing": {
+    "title": "Mouthwashing",
+    "images": [
+      {
+        "filename": "mouthwashing_01.jpg",
+        "path": "screenshots/mouthwashing_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2475490/ss_d582f6e384652c1a05fb6e928ab6557b0abba1b3.1920x1080.jpg?t=1794832023",
+        "store_url": "https://store.steampowered.com/app/2475490/",
+        "bytes": 710935
+      },
+      {
+        "filename": "mouthwashing_02.jpg",
+        "path": "screenshots/mouthwashing_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2475490/ss_fc1d15989f3d8ef8c6493881bb68dd284defa0cb.1920x1080.jpg?t=1794832023",
+        "store_url": "https://store.steampowered.com/app/2475490/",
+        "bytes": 549406
+      },
+      {
+        "filename": "mouthwashing_03.jpg",
+        "path": "screenshots/mouthwashing_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2475490/ss_b2763de3055881847e5741fd10ddab2305033f6a.1920x1080.jpg?t=1794832023",
+        "store_url": "https://store.steampowered.com/app/2475490/",
+        "bytes": 638747
+      }
+    ]
+  },
+  "vampire_survivors": {
+    "title": "Vampire Survivors",
+    "images": [
+      {
+        "filename": "vampire_survivors_01.jpg",
+        "path": "screenshots/vampire_survivors_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/ss_6c55afe36be2a7784bf18cb9b3218321ae2d10e5.1920x1080.jpg?t=1797451797",
+        "store_url": "https://store.steampowered.com/app/1794680/",
+        "bytes": 631271
+      },
+      {
+        "filename": "vampire_survivors_02.jpg",
+        "path": "screenshots/vampire_survivors_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/ss_01ec75b8055dbaa6895a0be127508ff569917a1e.1920x1080.jpg?t=1797451797",
+        "store_url": "https://store.steampowered.com/app/1794680/",
+        "bytes": 456901
+      },
+      {
+        "filename": "vampire_survivors_03.jpg",
+        "path": "screenshots/vampire_survivors_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/ss_3e82b3bdc06e40b15252490c25a9afe09a086fdf.1920x1080.jpg?t=1797451797",
+        "store_url": "https://store.steampowered.com/app/1794680/",
+        "bytes": 314004
+      }
+    ]
+  },
+  "slay_the_spire": {
+    "title": "Slay the Spire",
+    "images": [
+      {
+        "filename": "slay_the_spire_01.jpg",
+        "path": "screenshots/slay_the_spire_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.1920x1080.jpg?t=1774015376",
+        "store_url": "https://store.steampowered.com/app/646570/",
+        "bytes": 269407
+      },
+      {
+        "filename": "slay_the_spire_02.jpg",
+        "path": "screenshots/slay_the_spire_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_5b2b32f09da5a5bed99d5c5168b50fd681a4690c.1920x1080.jpg?t=1774015376",
+        "store_url": "https://store.steampowered.com/app/646570/",
+        "bytes": 246638
+      }
+    ]
+  },
+  "brotato": {
+    "title": "Brotato",
+    "images": [
+      {
+        "filename": "brotato_01.jpg",
+        "path": "screenshots/brotato_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/ss_79be0eea0299da76bc50cef160fb669509f74e0b.1920x1080.jpg?t=1797559420",
+        "store_url": "https://store.steampowered.com/app/1942280/",
+        "bytes": 316041
+      },
+      {
+        "filename": "brotato_02.jpg",
+        "path": "screenshots/brotato_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/ss_6d2f09b839af705c732d4eaf8080a24b9939aca9.1920x1080.jpg?t=1797559420",
+        "store_url": "https://store.steampowered.com/app/1942280/",
+        "bytes": 305617
+      }
+    ]
+  },
+  "buckshot_roulette": {
+    "title": "Buckshot Roulette",
+    "images": [
+      {
+        "filename": "buckshot_roulette_01.jpg",
+        "path": "screenshots/buckshot_roulette_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/ss_c9c2df013e1c2d1b97f2c5cce57c22c24efd5178.1920x1080.jpg?t=1797423320",
+        "store_url": "https://store.steampowered.com/app/2835570/",
+        "bytes": 620569
+      },
+      {
+        "filename": "buckshot_roulette_02.jpg",
+        "path": "screenshots/buckshot_roulette_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/ss_a0b2f3ddf7fa2389fa9edbc185c54332f2c76b46.1920x1080.jpg?t=1797423320",
+        "store_url": "https://store.steampowered.com/app/2835570/",
+        "bytes": 692163
+      }
+    ]
+  },
+  "brigador": {
+    "title": "Brigador: Up-Armored Edition",
+    "images": [
+      {
+        "filename": "brigador_01.jpg",
+        "path": "screenshots/brigador_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274500/ss_dcf66caa6147d6007c112e83066ad7f359788b35.1920x1080.jpg?t=1769686572",
+        "store_url": "https://store.steampowered.com/app/274500/",
+        "bytes": 858098
+      },
+      {
+        "filename": "brigador_02.jpg",
+        "path": "screenshots/brigador_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274500/ss_7ab2e1471731d2ddc2aaf41a5b1eb34d167ba816.1920x1080.jpg?t=1769686572",
+        "store_url": "https://store.steampowered.com/app/274500/",
+        "bytes": 851648
+      }
+    ]
+  },
+  "shadow_gambit": {
+    "title": "Shadow Gambit: The Cursed Crew",
+    "images": [
+      {
+        "filename": "shadow_gambit_01.jpg",
+        "path": "screenshots/shadow_gambit_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545560/ss_82623aed56e92c85b8c0fdb618871162003006c6.1920x1080.jpg?t=1797518024",
+        "store_url": "https://store.steampowered.com/app/1545560/",
+        "bytes": 952914
+      },
+      {
+        "filename": "shadow_gambit_02.jpg",
+        "path": "screenshots/shadow_gambit_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545560/ss_1b589ec4927a2c4f032883c1b70f788c7c12a14f.1920x1080.jpg?t=1797518024",
+        "store_url": "https://store.steampowered.com/app/1545560/",
+        "bytes": 755372
+      }
+    ]
+  },
+  "dredge": {
+    "title": "DREDGE",
+    "images": [
+      {
+        "filename": "dredge_01.jpg",
+        "path": "screenshots/dredge_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/ss_70f88014423ed93eaa111c0d0daca2c500f76908.1920x1080.jpg?t=1793158823",
+        "store_url": "https://store.steampowered.com/app/1562430/",
+        "bytes": 170394
+      },
+      {
+        "filename": "dredge_02.jpg",
+        "path": "screenshots/dredge_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/ss_1d4854c6dff662b68b4218cdfaa4ee7ec9251da9.1920x1080.jpg?t=1793158823",
+        "store_url": "https://store.steampowered.com/app/1562430/",
+        "bytes": 98700
+      }
+    ]
+  },
+  "deep_rock_galactic": {
+    "title": "Deep Rock Galactic",
+    "images": [
+      {
+        "filename": "deep_rock_galactic_01.jpg",
+        "path": "screenshots/deep_rock_galactic_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/4ae569803aaf7ceca569494a22731db8f00615f3/ss_4ae569803aaf7ceca569494a22731db8f00615f3.1920x1080.jpg?t=1797509141",
+        "store_url": "https://store.steampowered.com/app/548430/",
+        "bytes": 418046
+      },
+      {
+        "filename": "deep_rock_galactic_02.jpg",
+        "path": "screenshots/deep_rock_galactic_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/ss_47dfb094023993edd6d2fd7f33ad7f907ef43c79.1920x1080.jpg?t=1797509141",
+        "store_url": "https://store.steampowered.com/app/548430/",
+        "bytes": 473432
+      }
+    ]
+  },
+  "bloons_td_6": {
+    "title": "Bloons TD 6",
+    "images": [
+      {
+        "filename": "bloons_td_6_01.jpg",
+        "path": "screenshots/bloons_td_6_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/ss_a20e85177d96408281e0672927f8e9137c1f423a.1920x1080.jpg?t=1782123772",
+        "store_url": "https://store.steampowered.com/app/960090/",
+        "bytes": 838838
+      },
+      {
+        "filename": "bloons_td_6_02.jpg",
+        "path": "screenshots/bloons_td_6_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/ss_d82f8f2022db8c36bb28393434d6e65dea2d9c64.1920x1080.jpg?t=1782123772",
+        "store_url": "https://store.steampowered.com/app/960090/",
+        "bytes": 511177
+      }
+    ]
+  },
+  "banana": {
+    "title": "Banana",
+    "images": [
+      {
+        "filename": "banana_01.jpg",
+        "path": "screenshots/banana_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2923300/169b727227fcfc92a9ab6b3ed9f876b8af6f7b4e/ss_169b727227fcfc92a9ab6b3ed9f876b8af6f7b4e.1920x1080.jpg?t=1782951547",
+        "store_url": "https://store.steampowered.com/app/2923300/",
+        "bytes": 375774
+      },
+      {
+        "filename": "banana_02.jpg",
+        "path": "screenshots/banana_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2923300/2427814bdff8fcfb4da24d3cc8e2ac60bedd3f7b/ss_2427814bdff8fcfb4da24d3cc8e2ac60bedd3f7b.1920x1080.jpg?t=1782951547",
+        "store_url": "https://store.steampowered.com/app/2923300/",
+        "bytes": 396247
+      }
+    ]
+  }
+}

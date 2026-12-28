@@ -6,6 +6,16 @@ Read online via **[GitHub Pages](https://bramp.net/game-design-research/)** — 
 
 ## Published Monographs
 
+### General Strategy & Publishing Playbooks
+
+Cross-genre commercial strategy, global convention & showcase ROI, creator outreach, publisher contract waterfalls, localization, and small-team go-to-market execution applicable across every game review monograph below.
+
+| Topic | Coverage | Scope | Read Online | Compiled Edition |
+| :--- | :---: | :--- | :--- | :--- |
+| **Indie Game Marketing, Conventions & Publishing Playbook** | 2016–2026 | 22 chapters · 125,784 words · 45 benchmarked campaigns & venues · 12 case studies & postmortems · 38 embedded screenshots (40 files) · 42 Mermaid diagrams · 721 sources | [Pages](https://bramp.net/game-design-research/indie-marketing-publishing/) · [GitHub](topics/indie-marketing-publishing/README.md) | [`indie_marketing_and_publishing_playbook.md`](topics/indie-marketing-publishing/indie_marketing_and_publishing_playbook.md) |
+
+### Genre Design & Review Monographs
+
 | Topic | Coverage | Scope | Read Online | Compiled Edition |
 | :--- | :---: | :--- | :--- | :--- |
 | **Point-and-Click Adventure Games** | 1976–2026 | 43 chapters · 205,860 words · 60 surveyed games · 26 case studies · 103 screenshots · 54 Mermaid diagrams · 1131 sources | [Pages](https://bramp.net/game-design-research/point-and-click/) · [Scorecard](https://bramp.net/game-design-research/point-and-click/scorecard.html) · [GitHub](topics/point-and-click/README.md) | [`point_and_click_adventure_thesis.md`](topics/point-and-click/point_and_click_adventure_thesis.md) |
@@ -33,6 +43,13 @@ game-design-research/
 │   ├── build_topic.py           # Compiles chapter files into a single-file monograph
 │   └── fetch_screenshots.py     # Steam / Wikipedia / YouTube thumbnail harvester
 └── topics/
+    ├── indie-marketing-publishing/
+    │   ├── README.md            # Cross-genre playbook overview & chapter index
+    │   ├── topic.json           # Declarative chapter manifest (category: general)
+    │   ├── chapters/            # 22 individual chapters (GitHub & Pages previews)
+    │   ├── screenshots/         # 40 harvested screenshots (38 unique embedded)
+    │   ├── screenshots_manifest.json
+    │   └── indie_marketing_and_publishing_playbook.md
     ├── point-and-click/
     │   ├── README.md            # Topic overview & browsable chapter index
     │   ├── topic.json           # Declarative chapter manifest

@@ -95,16 +95,24 @@ def rewrite_href(href: str, context: str, compiled_names: set[str], topic_slugs:
         return path_part + frag_suffix
 
     if context == "chapter":
+        if path_part == "../../../README.md":
+            return "../../index.html" + frag_suffix
+        if any(path_part == f"../../{s}/README.md" for s in topic_slugs):
+            return path_part[: -len("README.md")] + "index.html" + frag_suffix
         if path_part == "../../README.md":
             return "../../index.html" + frag_suffix
         if path_part == "../README.md":
             return "../index.html" + frag_suffix
+        if path_part.endswith("/README.md"):
+            return path_part[: -len("README.md")] + "index.html" + frag_suffix
         if path_part.endswith(".md"):
             return path_part[:-3] + ".html" + frag_suffix
         return href
     if context == "topic":
         if path_part == "../../README.md":
             return "../index.html" + frag_suffix
+        if path_part.endswith("/README.md"):
+            return path_part[: -len("README.md")] + "index.html" + frag_suffix
         if path_part.startswith("./chapters/") and path_part.endswith(".md"):
             return path_part[:-3] + ".html" + frag_suffix
         if path_part.startswith("chapters/") and path_part.endswith(".md"):
@@ -773,6 +781,12 @@ body {
 .topic-card h2 { margin: 0 0 8px; font-size: 1.38rem; }
 .topic-card h2 a { color: var(--text); text-decoration: none; }
 .topic-card h2 a:hover { color: var(--accent); }
+.cat-badge {
+  display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.05em; color: var(--accent); background: var(--accent-soft);
+  border: 1px solid var(--border); border-radius: 999px; padding: 3px 9px; margin-bottom: 8px;
+}
+.cat-lead { color: var(--text-muted); margin: -6px 0 16px; font-size: 0.94rem; }
 .chapter-grid {
   display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; margin: 12px 0 28px;
 }
@@ -1247,7 +1261,13 @@ if (window.__rerenderMermaid) window.__rerenderMermaid();
 """
 
 
-def build_sidebar(meta: dict, active_file: str | None, rel_to_topic: str) -> str:
+def build_sidebar(
+    meta: dict,
+    active_file: str | None,
+    rel_to_topic: str,
+    *,
+    has_publishing_playbook: bool = False,
+) -> str:
     groups: list[str] = [
         '<aside id="sidebar" class="sidebar" aria-label="Chapter navigation">',
         f'<a class="sidebar-home" href="{rel_to_topic}index.html">← {html.escape(meta["title"])}</a>',
@@ -1255,6 +1275,10 @@ def build_sidebar(meta: dict, active_file: str | None, rel_to_topic: str) -> str
     if meta.get("slug") == "point-and-click":
         sc_cls = ' class="sidebar-scorecard active"' if active_file == "__scorecard__" else ' class="sidebar-scorecard"'
         groups.append(f'<a{sc_cls} href="{rel_to_topic}scorecard.html">Interactive 100-Pt Scorecard →</a>')
+    if has_publishing_playbook and meta.get("category", "genre") != "general":
+        groups.append(
+            f'<a class="sidebar-scorecard" href="{rel_to_topic}../indie-marketing-publishing/index.html">Indie Marketing &amp; Publishing Playbook →</a>'
+        )
     for part in meta["parts"]:
         has_active = any(ch["file"] == active_file for ch in part["chapters"])
         open_attr = " open" if (has_active or active_file is None) else ""
@@ -1582,8 +1606,13 @@ SCORECARD_BODY = r"""<main class="content-col">
 """
 
 
-def build_scorecard_page(t_out: Path, meta: dict) -> None:
-    sidebar_html = build_sidebar(meta, "__scorecard__", "./")
+def build_scorecard_page(t_out: Path, meta: dict, *, has_publishing_playbook: bool = False) -> None:
+    sidebar_html = build_sidebar(
+        meta,
+        "__scorecard__",
+        "./",
+        has_publishing_playbook=has_publishing_playbook,
+    )
     out_html = page_shell(
         title=f'Interactive 100-Pt Evaluation Scorecard — {meta["title"]}',
         rel_root="../",
@@ -1627,7 +1656,10 @@ def build_site(out_dir: Path) -> int:
     metas = {td.name: json.loads((td / "topic.json").read_text(encoding="utf-8")) for td in topic_dirs}
     compiled_names = {m.get("compiled_filename", f"{slug}.md") for slug, m in metas.items()}
 
-    topic_cards: list[str] = []
+    has_publishing_playbook = "indie-marketing-publishing" in topic_slugs
+    general_cards: list[str] = []
+    genre_cards: list[str] = []
+    global_search_docs: list[dict] = []
     total_pages = 0
 
     for td in topic_dirs:
@@ -1693,6 +1725,14 @@ def build_site(out_dir: Path) -> int:
                     "body": plain[:14000],
                 }
             )
+            global_search_docs.append(
+                {
+                    "title": ch["title"],
+                    "part": f"{slug} · {part_title}",
+                    "url": f"{slug}/chapters/{stem}.html",
+                    "body": plain[:14000],
+                }
+            )
 
             pager_parts = []
             if idx > 0:
@@ -1735,7 +1775,12 @@ def build_site(out_dir: Path) -> int:
     </footer>
   </article>
 </main>"""
-            sidebar_html = build_sidebar(meta, fn, "../")
+            sidebar_html = build_sidebar(
+                meta,
+                fn,
+                "../",
+                has_publishing_playbook=has_publishing_playbook,
+            )
             toc_html = build_toc(toc_entries)
             layout_cls = "" if toc_entries else "no-toc"
             out_html = page_shell(
@@ -1756,7 +1801,11 @@ def build_site(out_dir: Path) -> int:
 
         (t_out / "search-index.json").write_text(json.dumps(search_docs, ensure_ascii=False), encoding="utf-8")
         if slug == "point-and-click":
-            build_scorecard_page(t_out, meta)
+            build_scorecard_page(
+                t_out,
+                meta,
+                has_publishing_playbook=has_publishing_playbook,
+            )
             total_pages += 1
 
         # Build topic landing page
@@ -1783,10 +1832,19 @@ def build_site(out_dir: Path) -> int:
             if slug == "point-and-click"
             else ""
         )
+        stat_labels = meta.get("stat_labels", {})
+        lbl_surveyed = html.escape(stat_labels.get("surveyed_games", "Surveyed Games"))
+        lbl_deep = html.escape(stat_labels.get("deep_dive_games", "Full Case Studies"))
+        cat_badge_html = (
+            f'<div class="cat-badge">{html.escape(meta["category_label"])}</div>'
+            if meta.get("category_label")
+            else ""
+        )
         topic_main = f"""<main class="content-col">
   <div class="article" style="max-width: 960px; font-family: var(--font-sans);">
     <nav class="breadcrumbs"><a href="../index.html">Catalog</a><span>/</span><span>{html.escape(slug)}</span></nav>
     <div class="hero">
+      {cat_badge_html}
       <h1>{html.escape(meta["title"])}</h1>
       <p class="lead">{html.escape(meta.get("subtitle", ""))}</p>
       <div class="hero-actions">
@@ -1798,8 +1856,8 @@ def build_site(out_dir: Path) -> int:
     <div class="stats-grid">
       <div class="stat-card"><div class="stat-val">{len(ordered)}</div><div class="stat-lbl">Chapter Files</div></div>
       <div class="stat-card"><div class="stat-val">{topic_words:,}</div><div class="stat-lbl">Total Words (~{topic_words // 300:,} pages)</div></div>
-      <div class="stat-card"><div class="stat-val">{meta.get("surveyed_games", "—")}</div><div class="stat-lbl">Surveyed Games</div></div>
-      <div class="stat-card"><div class="stat-val">{meta.get("deep_dive_games", "—")}</div><div class="stat-lbl">Full Case Studies</div></div>
+      <div class="stat-card"><div class="stat-val">{meta.get("surveyed_games", "—")}</div><div class="stat-lbl">{lbl_surveyed}</div></div>
+      <div class="stat-card"><div class="stat-val">{meta.get("deep_dive_games", "—")}</div><div class="stat-lbl">{lbl_deep}</div></div>
       <div class="stat-card"><div class="stat-val">{shot_count}</div><div class="stat-lbl">Verified Screenshots</div></div>
       <div class="stat-card"><div class="stat-val">{meta.get("unique_sources", "—")}</div><div class="stat-lbl">Unique Cited Sources</div></div>
     </div>
@@ -1809,7 +1867,12 @@ def build_site(out_dir: Path) -> int:
     </footer>
   </div>
 </main>"""
-        t_sidebar = build_sidebar(meta, None, "./")
+        t_sidebar = build_sidebar(
+            meta,
+            None,
+            "./",
+            has_publishing_playbook=has_publishing_playbook,
+        )
         (t_out / "index.html").write_text(
             page_shell(
                 title=meta["title"],
@@ -1830,8 +1893,8 @@ def build_site(out_dir: Path) -> int:
             if slug == "point-and-click"
             else ""
         )
-        topic_cards.append(
-            f"""<section class="topic-card">
+        card_html = f"""<section class="topic-card">
+  {cat_badge_html}
   <h2><a href="./{html.escape(slug)}/index.html">{html.escape(meta["title"])}</a></h2>
   <p style="color:var(--text-muted); margin-top:4px;">{html.escape(meta.get("subtitle", ""))}</p>
   <div class="article-meta" style="margin:12px 0 18px;">
@@ -1848,7 +1911,15 @@ def build_site(out_dir: Path) -> int:
     <a class="btn-secondary" href="./{html.escape(slug)}/{html.escape(compiled_name)}" download>Single-File .md</a>
   </div>
 </section>"""
-        )
+        if meta.get("category", "genre") == "general":
+            general_cards.append(card_html)
+        else:
+            genre_cards.append(card_html)
+
+    # Combined global search index across all monographs
+    (out_dir / "search-index.json").write_text(
+        json.dumps(global_search_docs, ensure_ascii=False), encoding="utf-8"
+    )
 
     # Root catalog index.html
     root_readme_html = ""
@@ -1862,18 +1933,40 @@ def build_site(out_dir: Path) -> int:
                 "## Research Methodology\n\n" + meth, "root", compiled_names, topic_slugs, strip_first_h1=False
             )
 
+    catalog_sections: list[str] = []
+    if general_cards:
+        catalog_sections.append(
+            "<h2>General Strategy &amp; Publishing Playbooks</h2>"
+            '<p class="cat-lead">Cross-genre commercial strategy, global convention &amp; showcase ROI, '
+            "publisher contract economics, and small-team go-to-market execution applicable across all game genres.</p>"
+            + "".join(general_cards)
+        )
+    if genre_cards:
+        catalog_sections.append(
+            '<h2 id="genre-monographs">Genre Design &amp; Review Monographs</h2>'
+            '<p class="cat-lead">Deep historical lineages, mechanical taxonomies, walkthrough-grounded '
+            "case studies, and genre-specific product strategy.</p>"
+            + "".join(genre_cards)
+        )
+
+    primary_hero_btn = (
+        '<a class="btn-primary" href="./indie-marketing-publishing/index.html">Indie Marketing &amp; Publishing Playbook →</a>'
+        '<a class="btn-secondary" href="#genre-monographs">Explore Genre Monographs</a>'
+        if has_publishing_playbook
+        else f'<a class="btn-primary" href="./{html.escape(topic_dirs[0].name)}/index.html">Explore Published Monograph →</a>'
+    )
+
     root_body = f"""<main>
   <div class="hero">
     <h1>Video Game Design Research</h1>
-    <p class="lead">Objective, source-cited, monograph-scale research analyzing video game genres — covering historical evolution, mechanical taxonomies, walkthrough-grounded case studies, craft theory, tooling pipelines, and commercial strategy.</p>
+    <p class="lead">Objective, source-cited, monograph-scale research spanning both cross-genre indie marketing, convention ROI, and publishing playbooks and deep genre analyses — covering historical evolution, mechanical taxonomies, walkthrough-grounded case studies, craft theory, tooling pipelines, and commercial strategy.</p>
     <div class="hero-actions">
-      <a class="btn-primary" href="./{html.escape(topic_dirs[0].name)}/index.html">Explore Published Monograph →</a>
+      {primary_hero_btn}
       <a class="btn-secondary" href="./point-and-click/scorecard.html">Interactive 100-Pt Scorecard</a>
       <a class="btn-secondary" href="{REPO_URL}" target="_blank" rel="noopener">GitHub Repository</a>
     </div>
   </div>
-  <h2>Published Monographs</h2>
-  {"".join(topic_cards)}
+  {"".join(catalog_sections)}
   <div class="article" style="max-width:none; margin-top:28px;">{root_readme_html}</div>
   <footer class="site-footer">
     Multi-topic research catalog · Built with pure Python 3 &amp; deployed keyless via GitHub Pages · <a href="{REPO_URL}" target="_blank" rel="noopener">bramp/game-design-research</a>
@@ -1885,8 +1978,8 @@ def build_site(out_dir: Path) -> int:
             rel_root="./",
             body_html=root_body,
             layout_class="catalog",
-            search_index_rel=f"./{topic_dirs[0].name}/search-index.json",
-            site_base_rel=f"./{topic_dirs[0].name}/",
+            search_index_rel="./search-index.json",
+            site_base_rel="./",
             scorecard_href="./point-and-click/scorecard.html",
         ),
         encoding="utf-8",

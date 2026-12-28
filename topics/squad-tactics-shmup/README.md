@@ -5,6 +5,8 @@
 [← Back to Game Design Research Catalog](../../README.md) | [**Read Online (GitHub Pages)**](https://bramp.net/game-design-research/squad-tactics-shmup/) | [Full Single-File Monograph (1.4 MB)](./squad_tactics_shmup_thesis.md) | [Screenshot Provenance Manifest](./screenshots_manifest.json)
 
 > **Recommended reading experience:** Browse the formatted book edition with interactive Mermaid diagrams, KaTeX math, full-text search, dark mode, and screenshot zoom on **[GitHub Pages](https://bramp.net/game-design-research/squad-tactics-shmup/)**, or use the per-chapter links below directly on GitHub. Download [`squad_tactics_shmup_thesis.md`](./squad_tactics_shmup_thesis.md) for offline search or LLM ingestion.
+>
+> **Cross-genre commercial playbook:** For convention & showcase ROI, Steam Next Fest mechanics, creator outreach, publishing contracts, localization, and small-team go-to-market execution applicable to all genres, see **[The Indie Game Marketing, Conventions & Publishing Playbook](../indie-marketing-publishing/README.md)**.
 
 ## Abstract
 

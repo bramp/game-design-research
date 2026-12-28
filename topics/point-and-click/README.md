@@ -5,6 +5,8 @@
 [← Back to Game Design Research Catalog](../../README.md) | [**Read Online (GitHub Pages)**](https://bramp.net/game-design-research/point-and-click/) | [**Interactive 100-Pt Scorecard**](https://bramp.net/game-design-research/point-and-click/scorecard.html) | [Full Single-File Monograph (1.9 MB)](./point_and_click_adventure_thesis.md) | [Screenshot Provenance Manifest](./screenshots_manifest.json)
 
 > **Recommended reading experience:** Browse the formatted book edition with interactive Mermaid diagrams, KaTeX math, full-text search, dark mode, and screenshot zoom on **[GitHub Pages](https://bramp.net/game-design-research/point-and-click/)**, score and compare titles directly in the **[Interactive 100-Pt Scorecard](https://bramp.net/game-design-research/point-and-click/scorecard.html)**, or use the per-chapter links below directly on GitHub. Download [`point_and_click_adventure_thesis.md`](./point_and_click_adventure_thesis.md) for offline search or LLM ingestion.
+>
+> **Cross-genre commercial playbook:** For convention & showcase ROI, Steam Next Fest mechanics, creator outreach, publishing contracts, localization, and small-team go-to-market execution applicable to all genres, see **[The Indie Game Marketing, Conventions & Publishing Playbook](../indie-marketing-publishing/README.md)**.
 
 ## Abstract
 

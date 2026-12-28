@@ -1,5 +1,6 @@
 {
   "slug": "top-down-racing",
+  "category": "genre",
   "title": "The Architecture of Top-Down, Isometric & Arcade Racing Games (1974–2026)",
   "subtitle": "Historical Lineage, Handling & Camera Engineering, Walkthrough-Grounded Case Studies, Multiplayer & UGC Systems, and Platform-Agnostic Commercial Product Strategy",
   "compiled_filename": "top_down_racing_thesis.md",
