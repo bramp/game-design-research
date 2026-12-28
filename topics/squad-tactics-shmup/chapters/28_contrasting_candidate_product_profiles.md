@@ -199,7 +199,7 @@ Abort or re-scope if more than one gate returns **No**:
 4. **One Gold-Master Input:** Is one primary control grammar locked (cursor-lead, spline-RTWP, twin-stick, or thumb-drag) rather than compromising UX across every device at launch?
 5. **90-Day Kill Gate:** Do external tests hit **30+ min median demo playtime** or repeatable unprompted clip moments before committing the remaining 75% of budget?
 
-With a profile locked, proceed to [Chapter 13](./29_commercial_strategy_and_market_benchmarks.md) for pricing elasticity, wishlist-to-sales funnels, and storefront launch benchmarks.
+With a profile locked, proceed to [Chapter 13](./29_commercial_strategy_and_market_benchmarks.md) for pricing elasticity, wishlist-to-sales funnels, and storefront launch benchmarks, or jump to [Chapter 15](./31_small_indie_profile_execution_playbooks.md) for small-indie (1–6 dev) execution playbooks, scope-cut ledgers, and 90-day vertical-slice plans for every profile and hybrid wedge.
 
 ---
 

@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./29_commercial_strategy_and_market_benchmarks.md) | [Next →](./31_synthesis_rubric_and_master_bibliography.md)
+[← Topic Index](../README.md) | [← Previous](./29_commercial_strategy_and_market_benchmarks.md) | [Next →](./31_small_indie_profile_execution_playbooks.md)
 
 # Chapter 14: The Indie Tactics Studio's Path to Sustainable Success, Community Flywheels & 2026 AI Governance
 
@@ -208,4 +208,4 @@ Before greenlighting full production or signing a publishing term sheet for a mo
 - [Windows Central — The 'AI Stigma' Is Real and Severely Punishes Developers (June 23, 2026)](https://www.windowscentral.com/gaming/pc-gaming/ai-game-development-stigma-study)
 - [WN Hub — Key Success Factors for *ZERO Sievert* (Chris Zukowski Analysis Summary, 2023)](https://wnhub.io/news/other/item-1533)
 
-[← Topic Index](../README.md) | [← Previous](./29_commercial_strategy_and_market_benchmarks.md) | [Next →](./31_synthesis_rubric_and_master_bibliography.md)
+[← Topic Index](../README.md) | [← Previous](./29_commercial_strategy_and_market_benchmarks.md) | [Next →](./31_small_indie_profile_execution_playbooks.md)

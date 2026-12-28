@@ -2,7 +2,7 @@
 
 > **Historical Lineage, Mechanical Taxonomy, Walkthrough-Grounded Tactical Case Studies, Battlefield Craft, Five Candidate Product Profile Contrasts, Commercial Benchmarks, AI Governance, and Senior PM Greenlight Strategy**
 
-[← Back to Game Design Research Catalog](../../README.md) | [**Read Online (GitHub Pages)**](https://bramp.net/game-design-research/squad-tactics-shmup/) | [Full Single-File Monograph (1.3 MB)](./squad_tactics_shmup_thesis.md) | [Screenshot Provenance Manifest](./screenshots_manifest.json)
+[← Back to Game Design Research Catalog](../../README.md) | [**Read Online (GitHub Pages)**](https://bramp.net/game-design-research/squad-tactics-shmup/) | [Full Single-File Monograph (1.4 MB)](./squad_tactics_shmup_thesis.md) | [Screenshot Provenance Manifest](./screenshots_manifest.json)
 
 > **Recommended reading experience:** Browse the formatted book edition with interactive Mermaid diagrams, KaTeX math, full-text search, dark mode, and screenshot zoom on **[GitHub Pages](https://bramp.net/game-design-research/squad-tactics-shmup/)**, or use the per-chapter links below directly on GitHub. Download [`squad_tactics_shmup_thesis.md`](./squad_tactics_shmup_thesis.md) for offline search or LLM ingestion.
 
@@ -16,13 +16,13 @@ Every chapter is grounded in actively re-read primary and secondary sources: **8
 
 | Metric | Value |
 | :--- | :---: |
-| **Total Chapter Files** | **31** (2 History/Taxonomy · 1 Compendium · 16 Case Studies · 11 Thematic/Profile-Contrast/Commercial/AI · 1 Synthesis & Master Bibliography) |
-| **Total Compiled Words** | **148,284 words** (~494 academic pages at 300 words/page; 148,201 chapter words) |
+| **Total Chapter Files** | **32** (2 History/Taxonomy · 1 Compendium · 16 Case Studies · 12 Thematic/Profile-Contrast/Playbook/Commercial/AI · 1 Synthesis & Master Bibliography) |
+| **Total Compiled Words** | **154,559 words** (~515 academic pages at 300 words/page; 154,475 chapter words) |
 | **Surveyed Titles (Part II)** | **48 games** across five evolutionary branches (1985–2025) |
 | **Full Case Studies (Part III)** | **16 games** (4 per era across Eras 1–4, 1986–2025) |
 | **Unique Verified Screenshots** | **61 files** (66 placements, pixel-inspected prior to captioning) |
-| **Mermaid Diagrams & Charts** | **30 diagrams** (lineage, control/LoS, tactical state machines, audio bus, netcode, profile decision tree, and revenue charts) |
-| **Unique Verified Cited URLs** | **910 sources** (82/82 YouTube IDs verified HTTP 200; deduplicated & categorized in Chapter 31) |
+| **Mermaid Diagrams & Charts** | **31 diagrams** (lineage, control/LoS, tactical state machines, audio bus, netcode, profile decision tree, small-indie hybrid pipeline, and revenue charts) |
+| **Unique Verified Cited URLs** | **916 sources** (82/82 YouTube IDs verified HTTP 200; deduplicated & categorized in Chapter 32) |
 
 ## Browsable Chapter Index
 
@@ -73,10 +73,11 @@ Every chapter is grounded in actively re-read primary and secondary sources: **8
 - [Chapter 9: Audio Architecture, Tactical Voice Barks, Ballistic Punch & Dynamic Combat Music](./chapters/25_audio_architecture_barks_and_combat_feedback.md) *(~5,136 words)*
 - [Chapter 10: Campaign Topologies, Procedural/Roguelite Replayability, Extraction Loops & Co-op Architecture](./chapters/26_mission_topologies_roguelite_loops_and_coop.md) *(~3,200 words)*
 - [Chapter 11: Engine & Tooling Ecosystems, Deterministic Netcode, AI Debugging & Automated QA](./chapters/27_engines_tooling_netcode_and_qa_pipelines.md) *(~2,839 words)*
-- [Chapter 12: Contrasting Candidate Product Profiles — Five Strategic Blueprints for a Modern Cannon Fodder Successor](./chapters/28_contrasting_candidate_product_profiles.md) *(~4,741 words)*
+- [Chapter 12: Contrasting Candidate Product Profiles — Five Strategic Blueprints for a Modern Cannon Fodder Successor](./chapters/28_contrasting_candidate_product_profiles.md) *(~4,764 words)*
 - [Chapter 13: Commercial Strategy, Market Benchmarks & Storefront Economics](./chapters/29_commercial_strategy_and_market_benchmarks.md) *(~5,956 words)*
 - [Chapter 14: The Indie Tactics Studio's Path to Sustainable Success, Community Flywheels & 2026 AI Governance](./chapters/30_indie_studio_roadmap_and_ai_production_landscape.md) *(~4,715 words)*
+- [Chapter 15: Small-Indie Execution Playbooks by Product Profile — What Works, What Fails, Scope Cuts & Go-To-Market Roadmaps](./chapters/31_small_indie_profile_execution_playbooks.md) *(~6,148 words)*
 
 ### Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography
 
-- [Part V: Executive Synthesis, 25-Point Senior PM Greenlight Rubric & Master Consolidated Bibliography](./chapters/31_synthesis_rubric_and_master_bibliography.md) *(~10,360 words)*
+- [Part V: Executive Synthesis, 25-Point Senior PM Greenlight Rubric & Master Consolidated Bibliography](./chapters/32_synthesis_rubric_and_master_bibliography.md) *(~10,463 words)*

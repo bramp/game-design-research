@@ -7,7 +7,7 @@
   "coverage_window": "1985–2026",
   "surveyed_games": 48,
   "deep_dive_games": 16,
-  "unique_sources": 910,
+  "unique_sources": 916,
   "parts": [
     {
       "id": "part-i",
@@ -258,6 +258,13 @@
           "min_words": 2800,
           "min_urls": 14,
           "min_images": 0
+        },
+        {
+          "file": "31_small_indie_profile_execution_playbooks.md",
+          "title": "Chapter 15: Small-Indie Execution Playbooks by Product Profile — What Works, What Fails, Scope Cuts & Go-To-Market Roadmaps",
+          "min_words": 4500,
+          "min_urls": 18,
+          "min_images": 0
         }
       ]
     },
@@ -266,7 +273,7 @@
       "title": "Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography",
       "chapters": [
         {
-          "file": "31_synthesis_rubric_and_master_bibliography.md",
+          "file": "32_synthesis_rubric_and_master_bibliography.md",
           "title": "Part V: Executive Synthesis, 25-Point Senior PM Greenlight Rubric & Master Consolidated Bibliography",
           "min_words": 2500,
           "min_urls": 150,

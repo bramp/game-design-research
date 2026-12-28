@@ -41,12 +41,13 @@
   - [Chapter 12: Contrasting Candidate Product Profiles — Five Strategic Blueprints for a Modern Cannon Fodder Successor](#chapter-12-contrasting-candidate-product-profiles-five-strategic-blueprints-for-a-modern-cannon-fodder-successor)
   - [Chapter 13: Commercial Strategy, Market Benchmarks & Storefront Economics](#chapter-13-commercial-strategy-market-benchmarks-storefront-economics)
   - [Chapter 14: The Indie Tactics Studio's Path to Sustainable Success, Community Flywheels & 2026 AI Governance](#chapter-14-the-indie-tactics-studios-path-to-sustainable-success-community-flywheels-2026-ai-governance)
+  - [Chapter 15: Small-Indie Execution Playbooks by Product Profile — What Works, What Fails, Scope Cuts & Go-To-Market Roadmaps](#chapter-15-small-indie-execution-playbooks-by-product-profile-what-works-what-fails-scope-cuts-go-to-market-roadmaps)
 - [Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography](#part-v-executive-synthesis-25-point-pm-greenlight-rubric-master-bibliography)
   - [Part V: Executive Synthesis, 25-Point Senior PM Greenlight Rubric & Master Consolidated Bibliography](#part-v-executive-synthesis-25-point-senior-pm-greenlight-rubric-master-consolidated-bibliography)
 
 ---
 
-*Unique URLs referenced across chapters: 910*
+*Unique URLs referenced across chapters: 916*
 
 ---
 ## Part I: Historical Lineage & Mechanical Taxonomy (1985–2026)
@@ -6324,7 +6325,7 @@ Abort or re-scope if more than one gate returns **No**:
 4. **One Gold-Master Input:** Is one primary control grammar locked (cursor-lead, spline-RTWP, twin-stick, or thumb-drag) rather than compromising UX across every device at launch?
 5. **90-Day Kill Gate:** Do external tests hit **30+ min median demo playtime** or repeatable unprompted clip moments before committing the remaining 75% of budget?
 
-With a profile locked, proceed to [Chapter 13](#chapter-13-commercial-strategy-market-benchmarks-storefront-economics) for pricing elasticity, wishlist-to-sales funnels, and storefront launch benchmarks.
+With a profile locked, proceed to [Chapter 13](#chapter-13-commercial-strategy-market-benchmarks-storefront-economics) for pricing elasticity, wishlist-to-sales funnels, and storefront launch benchmarks, or jump to [Chapter 15](#chapter-15-small-indie-execution-playbooks-by-product-profile-what-works-what-fails-scope-cuts-go-to-market-roadmaps) for small-indie (1–6 dev) execution playbooks, scope-cut ledgers, and 90-day vertical-slice plans for every profile and hybrid wedge.
 
 ---
 
@@ -6897,13 +6898,345 @@ Before greenlighting full production or signing a publishing term sheet for a mo
 
 ---
 
+### Chapter 15: Small-Indie Execution Playbooks by Product Profile — What Works, What Fails, Scope Cuts & Go-To-Market Roadmaps
+
+> **Scope & Provenance Note:** This chapter translates the comparative architecture of [Chapter 12](#chapter-12-contrasting-candidate-product-profiles-five-strategic-blueprints-for-a-modern-cannon-fodder-successor) and market benchmarks of [Chapter 13](#chapter-13-commercial-strategy-market-benchmarks-storefront-economics) into concrete, executable strategies specifically for a **small indie team of 1–6 developers** operating inside a **Micro (\$50K–\$150K)** or **Lean Boutique (\$200K–\$550K)** budget. Every figure is labeled as **`Disclosed Actual`**, **`Third-Party Estimate`**, or **`Illustrative PM Model`**. Breakeven baselines assume Steam's standard self-published **\$0.365 cash yield per \$1.00 of US MSRP** (\$5.47–\$7.30 net/unit at \$14.99–\$19.99, pre-tax/pre-recoup; stress-tested ±25% for shallow launch discounts vs. heavy bundles), and **\$2.80–\$3.50 net/unit** for mobile-only SKUs (`Illustrative PM Model`, derived from [Chapter 13](#chapter-13-commercial-strategy-market-benchmarks-storefront-economics) and [SteamPageAnalyzer, 2026](https://www.steampageanalyzer.com/blog/median-steam-game-2026)).
+
+---
+
+#### 15.1 The Small-Indie Advantage & Constraint Envelope (1–6 Devs, \$50K–\$550K)
+
+Large AA studios have structural overhead that collides brutally with niche tactics economics. When **Mimimi Games** (~38 staff by late 2021) announced its closure on August 29, 2023—just two weeks after shipping the acclaimed *Shadow Gambit: The Cursed Crew*—co-founders Dominik Abé and Johannes Roth pointed directly to the cost-versus-ceiling trap: *"our future production costs are growing faster than potential revenues of our genre"* ([Mimimi Games, 2023](https://www.mimimi.games/our-final-game/)). Devolver-owned **Artificer** similarly halved headcount in February 2024 despite *Showgunners*' 93% positive Steam rating ([Game World Observer, 2024](https://gameworldobserver.com/2024/02/01/artificer-layoffs-half-staff-devolver-showgunners)).
+
+Small teams invert that equation. Throughout four decades of top-down action-tactics history, **almost every paradigm-shifting milestone was built by 1–6 people working in tight creative proximity**:
+
+- **6 developers:** Sensible Software built *Cannon Fodder* (1993)—24 missions, 72 phases, and up to 360 named recruits—with six people in one office, passing **>100,000 Amiga units** by late 1994 (`Disclosed Actual`, [Wikipedia: Cannon Fodder](https://en.wikipedia.org/wiki/Cannon_Fodder_%28video_game%29); [Critical Moves, 2024](https://criticalmovespodcast.com/cannon-fodder/)).
+- **2 developers:** Modulaatio/Osumia Games built *Running With Rifles* (2015) on a custom Ogre3D/AngelScript stack, maintaining **89% Very Positive across 5,103 English reviews** over a decade later ([Wikipedia: Running with Rifles](https://en.wikipedia.org/wiki/Running_with_Rifles); [Steam: Running With Rifles](https://store.steampowered.com/app/270150/RUNNING_WITH_RIFLES/)).
+- **3 developers:** Plausible Concept created *Bad North* (2018), compressing squad RTS controls into minimalist diorama gestures and launching first on Nintendo Switch before PC and mobile ([Reddit AMA, 2018](https://www.reddit.com/r/nintendo/comments/98vpli/hello_were_plausible_concept_the_developers/)).
+- **1 developer (core):** Luca Carbonera's *ZERO Sievert* passed **600,000+ copies sold** (`Disclosed Actual`, [Steam: ZERO Sievert](https://store.steampowered.com/app/1782120/ZERO_Sievert/)) after entering Early Access solo-built with publisher Modern Wolf ([Modern Wolf, 2026](https://modernwolf.net/blog/modern-wolf-proudly-announces-zero-sievert-2)). Solo French developer **GFX47** followed *Gladiabots* with *No Plan B: Tactical Planning* (EA Dec 1, 2021 → 1.0 Apr 3, 2024, **86% positive across 770+ reviews**), staying self-published specifically to preserve creative control ([Point'n Think, 2024](https://www.pointnthink.fr/en/gfx37-no-plan-b/); [Steam: No Plan B](https://store.steampowered.com/app/1269020/No_Plan_B_Tactical_Planning/)).
+- **Small veteran founding team:** KillHouse Games started *Door Kickers 1* (2014) in Bucharest as a compact veteran studio, disclosing **>1 million copies worldwide** (`Disclosed Actual`, [KillHouse Games, 2020](https://inthekillhouse.com/door-kickers-2-task-force-north-now-available-in-steam-early-access/)) and scaling into *Door Kickers 2* (96% Overwhelmingly Positive across 8,254 reviews; [Steam: Door Kickers 2](https://store.steampowered.com/app/1239080/Door_Kickers_2_Task_Force_North/)).
+
+##### Two Distinct Small-Indie Envelopes
+
+Treat "small indie team" as two sharply different operational realities—do not mix a Micro Pod's budget with a Lean Boutique's scope:
+
+| Envelope | Headcount & Runway | Total Cash Budget (`Illustrative PM Model`) | Self-Pub Breakeven @ \$17.99 (`~6.57/u` net) | What You *Can* Own | What Kills You Immediately |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Micro Pod** | **1–3 devs**, 12–18 months *(founders often partly deferred)* | **\$50K–\$150K** *(contractors for OST/SFX/capsule)* | **7,600–22,800 units** *(~10K–30K at −25% bundle drag)* | One crisp mechanic, 2D/low-poly stylized visuals, modular tiles or 2D blueprints, single primary input | Custom multiplayer netcode, 20+ bespoke 3D maps, full voice acting, mobile-only launch |
+| **Lean Boutique** | **4–6 devs**, 16–24 months *(stable stipends + QA/loc line)* | **\$200K–\$550K** *(incl. \$15K–\$35K marketing/fest/capsule)* | **30,400–83,700 units** *(~40K–111K at −25% bundle drag)* | Handcrafted chunk library, Workshop editor, optional 2P Steam P2P co-op (with veteran MP dev), barks + rich VFX | Dedicated server ops, day-and-date 5-platform parity, Mimimi-scale 60-min 3D stealth dioramas |
+
+##### Weighted 100-Point Small-Team Capability Fit Scorecard (`Illustrative PM Model`)
+
+Before picking a profile below, score your actual team **1 (Absent) → 5 (Proven/Shipped)** on each row, multiply by the weight, and sum to **500 max (normalized to 100%)**. Target **≥75%** for a safe greenlight; **<60%** indicates a skill-to-profile mismatch requiring either a contractor or a pivot.
+
+| Team Criterion | Weight | Profile A (Campaign) | Profile B (Co-op) | Profile C (2D CQB) | Profile D (Extraction) | Profile E (PC→Mob) |
+| :--- | :---: | :--- | :--- | :--- | :--- | :--- |
+| **Headcount & Cash Runway** | **15%** | 4–6 devs, 18+ mo | 4–6 devs, 20+ mo | 1–6 devs, 12–24 mo | 1–5 devs, 12–20 mo | 2–5 devs, 10–18 mo |
+| **Systems vs. Level-Authoring DNA** | **15%** | Strong handcrafted pacing | Strong encounter escalation | Strong floorplan/puzzle sense | **Strong procgen + synergy math** | Strong crisp micro-levels |
+| **Shipped Netcode Experience** | **15%** | Not required (1 OK) | **Mandatory 5/5** | Optional (3+ if 2P) | Not required (solo-first) | Not required (1 OK) |
+| **2D / Stylized Art Throughput** | **14%** | High tile/prop output | High VFX readability | Clean blueprint/2.5D icons | Modular biome kits + loot | **Cohesive minimal diorama** |
+| **Input / Combat-Feel Polish** | **12%** | Aim/explosion/split feel | Twin-stick + FF juice | Snappy spline/drag/pause | **Active reload/ballistics** | **44–48pt touch/Deck feel** |
+| **Tools / Workshop / Modding Skill** | **10%** | Bonus (post-launch) | High (cures map drought) | **Core multiplier (Day 1)** | Moderate (item/map JSON) | Low |
+| **Humor / Tone / Audio Voice** | **10%** | **Mandatory 5/5** (satire!) | High (propaganda barks) | Low–Med (tactical radio) | Low–Med (mood/foley) | Low (visual charm) |
+| **Early Access / Community Stamina** | **9%** | Moderate (feedback patches) | High (live lobby tuning) | **High (map/patch loops)** | **High (balance/loot loop)** | Moderate (port comms) |
+| **Total Weight** | **100%** | — | — | — | — | — |
+
+---
+
+#### 15.2 Profile A Playbook: Single-Player Satirical Permadeath Campaign
+
+*Lineage: Cannon Fodder (1993), Syndicate (1993), Aliens: Dark Descent (2023). Small-team verdict: **High-Risk at Micro (1–3 devs); Viable Sweet Spot at Lean Boutique (4–6 devs, \$250K–\$550K)**.*
+
+##### What Works for Small Teams
+
+1. **Wordless Attrition Theater Over Expensive Narrative:** Sensible Software created unforgettable emotional investment without a single voiced cutscene—pairing a named queue of recruits, a hillside gravestone memorial (*Boot Hill*), and escalating rank pips (*Heroes in Victory*) ([Wikipedia: Cannon Fodder](https://en.wikipedia.org/wiki/Cannon_Fodder_%28video_game%29); [Critical Moves, 2024](https://criticalmovespodcast.com/cannon-fodder/)). A four-person studio can ship a procedural cemetery, trauma scars, and medal-pinning ceremonies for under 2% of the cost of animated dialogue.
+2. **Multi-Phase Biome Reuse:** *Cannon Fodder*'s 24×3 structure (72 short phases) extracted huge runtime from just three core tilesets plus base interiors ([Wikipedia: Cannon Fodder](https://en.wikipedia.org/wiki/Cannon_Fodder_%28video_game%29)). Build **3–4 richly interactive biomes** (e.g., Jungle, Snow, Desert, Industrial Bunker) and swap objective rules (spawner huts → hostage extraction → vehicle convoy → bunker demolition) instead of commissioning 18 unique art themes.
+3. **Destructible Spawners + Bailout Safety Valves:** Gun-immune enemy huts requiring finite grenades/rockets create signature push-pull tension—provided you place **guaranteed resupply crates** or secondary explosive barrels so players never soft-lock. Pairing mission permadeath with *Aliens: Dark Descent*-style **mid-mission extraction** lets bruised squads flee, keep surviving veterans, and pay a macro cost instead of reloading a save ([Steam: Aliens: Dark Descent](https://store.steampowered.com/app/1150440/Aliens_Dark_Descent/)).
+4. **Crisp Non-Verbal Barks + Foley Comedy:** Use short recorded radio stings, whistles, death yelps, and propaganda brass hits rather than full script dubbing—keeping localization cheap and avoiding *Cannon Fodder 3*'s translated-humor disaster.
+
+##### What Doesn't Work (Small-Team Traps)
+
+- **Chasing Nostalgic Humor Without Cultural Grounding:** Burut CT / GFI's *Cannon Fodder 3* (2011–2012) swapped sharp British anti-war irony for clumsy jokes, perceived ethnic stereotypes, health bars, and awkward controls—crashing to **53% *PC Gamer UK*, 5/10 *PC PowerPlay*, and 3/10 *Metro UK*** ([Wikipedia: Cannon Fodder 3](https://en.wikipedia.org/wiki/Cannon_Fodder_3)). Dark satire only works when the *mechanics themselves* carry the joke (e.g., cheerful recruitment slogans juxtaposed against instant ragdoll deaths and growing graves).
+- **24 Unique Bespoke 3D Maps:** Handcrafting 24 sprawling AA arenas drains a 4–6 person team into crunch and leaves you vulnerable to "short campaign, zero replay" Steam refunds.
+- **Unrecoverable Late-Campaign Veteran Wipes:** Pure *Cannon Fodder* attrition risks the **Veterancy Snowball Paradox**: losing four max-rank soldiers on Mission 18 forces players to restart with rookies who cannot survive late-game fire density. Always add **auto-scaled rookie drafts, evac helicopters, or optional mission retries**.
+- **Naive 1-HP Escort Quests:** Uncommandable civilians wandering into machine guns generate instant refund rage; make rescued NPCs auto-follow-to-cover, toggleable (*Hold/Move*), or carry-to-chopper objectives.
+- **Licensing Borrowed IP You Cannot Own:** Never pitch around *Cannon Fodder* or *Syndicate* nostalgia branding; invent original flexible IP ([Chapter 14](#chapter-14-the-indie-tactics-studios-path-to-sustainable-success-community-flywheels-2026-ai-governance)).
+
+##### Concrete Ship vs. Cut Ledger
+
+| Ship in 1.0 (Core DNA) | Cut Permanently (AA Scope Poison) |
+| :--- | :--- |
+| 15–18 tight handcrafted missions (35–45 short phases) across 3–4 destructible biomes | Full 3D rotatable cinematic camera & mocapped cutscenes |
+| Persistent Memorial Hill / Tombstone tracker + named recruits + catch-up XP curve | Full multi-language voiced story dialogue (stick to short barks + text) |
+| 2–3 iconic vehicles (e.g., Jeep, Tank, optional Gunship) balanced by finite fuel/AT counters | 10+ vehicle types with custom physics rigs |
+| Unified-squad or 2-sub-squad quick-split + **1-button grenade/ordnance chord** | Complex RPG skill trees, loot rarity colors, or crafting tables |
+| **Post-campaign "Remixed Tour" endless/Ironman mode** reusing biome phases | Online co-op or PvP modes (zero netcode budget) |
+
+##### 90-Day Vertical Slice & Go-To-Market Playbook
+
+- **Day 30:** One greybox jungle/village compound, 4-trooper snake/unified formation, destructible hut + guaranteed explosive barrel fallback, LMB move / RMB shoot / Space-or-Chord frag, and immediate death ragdolls.
+- **Day 90 Kill Gate:** 15-minute playable build covering **3 escalating phases + persistent Memorial Hill**. Require external blind testers to hit **≥25–30 minutes median playtime** (roughly double the 14-min Steam demo median cited in [Chapter 12](#chapter-12-contrasting-candidate-product-profiles-five-strategic-blueprints-for-a-modern-cannon-fodder-successor)) *and* spontaneously laugh or wince when a named recruit dies.
+- **Pricing & GTM:** **\$14.99–\$17.99 MSRP** (10% launch discount). Target **Steam Real-Time Strategy Fest (May 10–17, 2027)** ([Steamworks Upcoming Events, 2026](https://partner.steamgames.com/doc/marketing/upcoming_events)), pitch retro-British/tactics YouTubers with **30-second silent Boot Hill + explosion GIFs**, and add an **Ironman/No-Reload challenge toggle** for serialized streamer runs. *Illustrative breakeven at \$17.99 (\$6.57/u net): ~38,000–83,700 units for a \$250K–\$550K Lean Boutique build.*
+
+---
+
+#### 15.3 Profile B Playbook: 2–4P Co-op Tactical Overhead Shooter-RTT
+
+*Lineage: Helldivers (2015), Alien Swarm (2010), Magicka (2011), Running With Rifles (2015). Small-team verdict: **NO-GO for 1–3 devs; CONDITIONAL ONLY for 4–6 devs (\$300K–\$550K) WITH a shipped multiplayer engineer on day one**.*
+
+##### What Works for Small Teams
+
+1. **Valve's Free Steam Datagram Relay (SDR) P2P Listen-Host Stack:** Never pay AWS/PlayFab dedicated server bills for a 4-player indie PvE game. Using `ISteamNetworkingSockets::CreateListenSocketP2P` and `ConnectP2P` routes player-hosted sessions over Valve's backbone with **built-in DDoS protection, encryption, authentication, NAT traversal, and \$0 ongoing server OPEX** on Steam ([Steamworks SDR Docs](https://partner.steamgames.com/doc/features/multiplayer/steamdatagramrelay)).
+2. **Solo-Viable Battlefield Fallback (*Running With Rifles* Rule):** Pure 4P co-op games die the week public lobbies thin out. *Running With Rifles* survived a decade with two developers because **solo play uses the exact same bot-populated frontlines as multiplayer** ([Wikipedia: Running with Rifles](https://en.wikipedia.org/wiki/Running_with_Rifles)). Ensure every mission is thrilling solo *before* adding buddies.
+3. **Friendly-Fire Slapstick + Rapid Drop-Pod Reinforcements:** High-lethality friendly fire produces priceless Discord laughter and viral clips—but **only** when dying triggers a fast 5–10 second drop-pod or beacon respawn rather than sidelining a friend for 12 minutes of spectating. Separate private friend chaos from public griefing via **Invite-Only / Friends-Only / Public toggles + vote-kick**.
+4. **Soft Class Interlocks Over Hard Soft-Locks:** *Alien Swarm*'s lone-Tech requirement caused brutal pub-lobby mission restarts whenever that one player died ([Wikipedia: Alien Swarm](https://en.wikipedia.org/wiki/Alien_Swarm)). Keep class bonuses meaningful (*Medics heal faster, Techs hack 2× faster*) while allowing *any* survivor to finish objectives slowly.
+
+##### What Doesn't Work (Small-Team Traps)
+
+- **Building Public Matchmaking & Live-Ops Progression First:** Arrowhead scaled *Helldivers 2* from ~20 devs to ~150 yet still fought launch server queues ([GamesRadar+, 2025](https://www.gamesradar.com/games/third-person-shooter/helldivers-2-only-had-20-devs-working-on-it-when-development-began-but-high-command-is-now-over-6-times-larger-and-has-continued-to-expand-since-launch/)). A 5-person team cannot run matchmaking ELO, seasonal battle passes, or weekly GM campaigns. Build **friends-list Steam invites + drop-in/out server browser** only.
+- **Short Static Campaigns Without Workshop:** Valve's free *Alien Swarm* peaked at 60,467 CCU in July 2010 and collapsed to ~20 average CCU because 7 fixed maps offered no built-in UGC loop; volunteer fork *Reactive Drop* (2017) sustains 3×–5× higher live concurrency purely through **Steam Workshop campaigns and Challenge mutations** ([Steam: Alien Swarm: Reactive Drop](https://store.steampowered.com/app/563560/Alien_Swarm_Reactive_Drop/)).
+- **Brittle AI Companion Bots:** *Reactive Drop* community guides document bots charging hordes for ammo and stalling on catwalks ([Steam Community Guide, 2017](https://steamcommunity.com/sharedfiles/filedetails/?id=932189549)). Keep solo fallback allies dead-simple (tethered follow, auto-cover, invulnerable to self-frag) rather than mimicking human hacking/welding logic.
+- **Year-2 Co-op Retrofits:** Never write "we'll add online co-op after Early Access." That architectural wall stalled *ZERO Sievert* in June 2024 and forced a 2.5-year delay plus a full-rewrite sequel ([Steam News, Jun 2024](https://store.steampowered.com/news/app/1782120/view/4184486168277811737); [Modern Wolf, 2026](https://modernwolf.net/blog/modern-wolf-proudly-announces-zero-sievert-2)).
+
+##### Concrete Ship vs. Cut Ledger
+
+| Ship in 1.0 (Core DNA) | Cut Permanently (Small-Team Poison) |
+| :--- | :--- |
+| **Steam P2P listen-host via SDR** (friends/lobby browser + host-crash checkpoint) | Dedicated servers, cross-platform PC/console Day-1 cross-play, or ranked PvP |
+| 100% solo-playable missions (with lightweight AI squad or scaling wave counts) | Unwinnable hard-gated class locks ("need Tech alive to open door") |
+| Shared-screen OR semi-free camera + **drop-pod rapid respawn** + friendly-fire toggle | Custom 24/7 MMO galactic simulation or paid live-ops battle passes |
+| **12–15 modular objective layouts** + 6–8 escalating hazard/difficulty tiers | Hand-scripted cinematic story campaign with lip-synced NPCs |
+| Native **2-command ping wheel** + D-pad/chord airstrike callouts (*Helldivers* DNA) | Built-in VoIP codec engineering (players live in Discord; use Steam Voice if needed) |
+
+##### 90-Day Vertical Slice & Go-To-Market Playbook
+
+- **Day 30–60 Netcode Gate:** Two remote testers on different ISP NATs complete a 10-minute loop over **Steam P2P SDR** with **zero fatal desyncs**, crisp weapon feel (client-predicted shooting), friendly-fire explosions, and a 90-second extract holdout. *If remote P2P fails at Day 90, cut multiplayer immediately and pivot to Profile A or D.*
+- **Pricing & GTM:** **\$14.99–\$19.99 MSRP** (consider a **4-pack bundle** or **Friend's Pass demo** letting 1 owner host 3 guests to explode lobby seeding). Target **Steam Couch Co-Op Fest** (Feb 8–15, 2027, *only if* local shared-screen co-op ships!) ([Steamworks Upcoming Events, 2026](https://partner.steamgames.com/doc/marketing/upcoming_events)) and seed **variety 4-stack YouTubers/Twitch crews** with free keys—prioritizing *friendly-fire betrayal clip density* in trailer cuts. *Illustrative breakeven at \$19.99 (\$7.30/u net): ~41,000–75,300 units for \$300K–\$550K (note: co-op buyers often purchase in pairs, lifting conversion during Discord nights).*
+
+---
+
+#### 15.4 Profile C Playbook: Real-Time-with-Pause / Plan-and-Execute CQB & Commando Sandbox
+
+*Lineage: Door Kickers 1 & 2 (2014 / 2025), No Plan B (2024), Shadow Tactics (2016). Small-team verdict: **VIABLE across BOTH Micro (1–3 devs, 2D blueprint) and Lean Boutique (4–6 devs, 2D/2.5D + Workshop + optional 2P co-op)**.*
+
+##### What Works for Small Teams
+
+1. **Top-Down 2D / Clean 2.5D Orthographic Blueprints:** Eliminating perspective roofs, 3D occlusion, and photorealistic PBR assets multiplies map output 5×–10×. *Door Kickers 1* broke **>1M copies** on crisp tactical floorplans ([KillHouse Games, 2020](https://inthekillhouse.com/door-kickers-2-task-force-north-now-available-in-steam-early-access/)), and solo developer **GFX47** shipped *No Plan B* at \$14.99 with clean low-poly overhead rooms ([Steam: No Plan B](https://store.steampowered.com/app/1269020/No_Plan_B_Tactical_Planning/)).
+2. **Bite-Sized 2–8 Minute Compounds + 3-Star Mastery:** Short missions eliminate mid-map quicksave scumming, maximize instant retry velocity (*"one more breach to shave 4 seconds"*), and turn every clean clear into a **shareable 20-second video clip**.
+3. **Day-1 Plain-Text JSON/XML Level Editor → Steam Workshop:** *Door Kickers 2* amassed thousands of community missions (7,000+ cited in studio/storefront coverage; 2,000+ active curated overhauls/maps in Workshop indexes) because maps are plain-text data edited directly inside the game ([Steam: Door Kickers 2](https://store.steampowered.com/app/1239080/Door_Kickers_2_Task_Force_North/)). Shipping a drag-and-drop tile editor during Early Access gives a 3-person studio virtually infinite endgame content.
+4. **Editor Layers & One-Button Replay Theater:** Randomizing enemy spawns, locked doors, and lighting *inside handcrafted floorplans* beats raw procedural noise every time. GFX47 also emphasized how dynamic replay camera controls sparked organic Japanese and Chinese creator tutorials on X and YouTube ([Point'n Think, 2024](https://www.pointnthink.fr/en/gfx37-no-plan-b/)).
+5. **Single Active Vision Cone + Color-Coded Go-Codes:** Following Mimimi's hard-won lesson, cap displayed enemy sightlines cleanly (one hovered/pinned cone at a time + crisp raycast player fog-of-war) so overlapping cones never melt into visual soup.
+
+##### What Doesn't Work (Small-Team Traps)
+
+- **Underestimating Rewindable Timeline Sync Complexity:** GFX47 candidly disclosed that *No Plan B*'s fully rewindable spatial timeline took **3–6 months of grueling solo engineering** (*"I wondered why nobody had done it before... Ah, okay, that's why"*, [Point'n Think, 2024](https://www.pointnthink.fr/en/gfx37-no-plan-b/)). For a first title, stick to *Door Kickers*' simpler **pause + Go-Code (`Alpha/Bravo`) + instant mission restart** rather than scrubbing physics backwards.
+- **Mimimi-Scale 60-Minute 3D Stealth-RTT Maps:** Full-3D historical dioramas with bespoke vertical climbing, multi-language voice casts, and 15-guard interlocking patrol scripts bankrupted AA sustainability even with a 38-person veteran team ([Mimimi Games, 2023](https://www.mimimi.games/our-final-game/)).
+- **Spreadsheet/Panel Clutter (*Strain Tactics* Trap):** Overloading the viewport with nested inventory windows, tiny unspaced hitbox dots, and wall-of-text tutorials kills Steam conversion despite high praise from hardcore converts ([Metacritic: Strain Tactics](https://www.metacritic.com/game/strain-tactics/)).
+- **Global Freeze Tug-of-War in Co-op:** If you add 2P co-op, never let one player's radial menu freeze the other player's screen; restrict pauses to explicit `Space` presses or per-operator local holds ([Chapter 11](#chapter-11-engine-tooling-ecosystems-deterministic-netcode-ai-debugging-automated-qa)).
+
+##### Concrete Ship vs. Cut Ledger
+
+| Ship in 1.0 (Core DNA) | Cut Permanently (Small-Team Poison) |
+| :--- | :--- |
+| Clean 2D/2.5D orthographic wall/door/window sightlines + breachable doors/walls | Full-3D multi-story interiors with free rotating cameras |
+| Pause, waypoint spline drawing, 2–4 Go-Codes, **instant restart (<0.5 s)** | Arbitrary timeline rewind/time-scrubbing (unless that *is* your sole hook) |
+| **35–50 compact handcrafted missions** + 3 challenge badges (*Clean Run, Single Plan, Speed*) | 90-minute narrative stealth epic with full voice acting |
+| **Built-in JSON/XML tile editor + Steam Workshop + Localizor** community translation | Proprietary binary map formats or 3ds Max–only mod pipelines |
+| 30 KB deterministic input replay export (doubles as **bug repro + shareable highlight**) | Unfocused RPG base-building meta-layer between breaches |
+
+##### 90-Day Vertical Slice & Go-To-Market Playbook
+
+- **Day 30–90 Kill Gate:** Build **5 crisp breachable compounds** (door kick, flashbang, wall charge, hostage room, silent entry) + **1 built-in editor screen**. Verify zero doorway AI snags using headless stuck-agent checks. Pass gate if blind players spontaneously **replay Map 1 ≥3 times** chasing a cleaner 3-star Single Plan.
+- **Pricing & GTM:** Follow *Door Kickers 2* / *No Plan B*'s proven **Early Access ladder**: launch EA at **\$14.99** with 20 maps + live Workshop editor, iterate visibly via Discord + **FeedBear-style public voting boards** ([Point'n Think, 2024](https://www.pointnthink.fr/en/gfx37-no-plan-b/)), ship a Tour-of-Duty Ironman update, and raise to **\$19.99 at 1.0** (using Valve's 30-day cooldown rule). Target **Steam Real-Time Strategy Fest (May 10–17, 2027)** ([Steamworks Upcoming Events, 2026](https://partner.steamgames.com/doc/marketing/upcoming_events)) and **CQB/veteran military creator channels**—plus **real-world-inspired 20-second synchronized breach videos** for Reddit/YouTube Shorts. *Illustrative breakeven at \$17.99 (\$6.57/u net): ~15,200 units (Micro \$100K) or ~53,300 units (Boutique \$350K).*
+
+---
+
+#### 15.5 Profile D Playbook: Tactical Squad Roguelite / Extraction Run-and-Gun
+
+*Lineage: ZERO Sievert (2022–2024), Synthetik: Legion Rising (2018), Bad North (2018), Strain Tactics (2017). Small-team verdict: **#1 HIGHEST RISK-ADJUSTED ROI for small indie teams (1–6 devs, \$75K–\$500K)**.*
+
+##### What Works for Small Teams
+
+1. **Handcrafted Chunk-Stitching Over Raw Noise:** Pure procedural maps produce flat corridors with broken firing lines ("procedural oatmeal"). Instead, author **20–30 handcrafted combat chunks** (checkpoints, fuel depots, sniper barns, wrecked convoys, bunker courtyards) and stitch them around a macro extraction spline with randomized barricades, weather, and loot spawns. You get *curated sightlines* at *10× lower asset burn* than a linear campaign.
+2. **Tactile Gunplay Micro-Skills:** *Synthetik* earned **95% Overwhelmingly Positive** and an estimated ~601K units (`Third-Party Estimate`, [Chapter 12](#chapter-12-contrasting-candidate-product-profiles-five-strategic-blueprints-for-a-modern-cannon-fodder-successor)) largely because *reloading itself feels thrilling*—manual magazine eject, active-reload sweet spot, heat/jamming, and brass casing physics ([Steam: SYNTHETIK: Legion Rising](https://store.steampowered.com/app/528230/SYNTHETIK_Legion_Rising/)). Deep tactile weapon feel turns recycled rooms into endless mastery playgrounds.
+3. **Greedy Extraction Push-Your-Luck Stakes:** *ZERO Sievert* proved **600,000+ buyers** (`Disclosed Actual`, [Steam: ZERO Sievert](https://store.steampowered.com/app/1782120/ZERO_Sievert/)) crave the single psychological knot of extraction: *my pack is half-full, ammo is low, a flare burns 400m north—do I hit one more bunker or bail now?* Adding a small **2–4 soldier squad + extraction timer** makes that knot feel uniquely distinct from solo loot shooters.
+4. **Horizontal Build Synergies & Modular Difficulty Stacks:** Replace flat `+5% damage` unlocks with rule-bending modifiers (*incendiary breach shells, noisy minigun with fear aura, corpse-hauling revive bonus*) plus toggleable **heat/difficulty mutators** (*Synthetik*'s 11-modifier model) that scale retention past 50+ hours with zero new art.
+5. **Bunker / Helibase Hub Loop:** A single static diegetic base screen (stash, squad roster, contract board, gunsmith, air-support loadout) anchors emotional progression between tense 12–20 minute raids for minimal UI engineering.
+
+##### What Doesn't Work (Small-Team Traps)
+
+- **Generic "Tarkov-But-2D" Without a Hook:** Extraction and roguelite tags draw voracious Steam buyers—yet crowded tag pools bury lookalike pixel clones. Anchor your capsule and trailer in **one unmissable visual differentiator**: squad formations, destructible bunkers, gunship extraction, or dark anti-war irony (see **Hybrid 1: `A+D`** below).
+- **Mid-Cycle Multiplayer Scope Creep:** Learn directly from CABO Studio pausing *ZERO Sievert* multiplayer in June 2024 because single-player architecture demanded a rewrite ([Steam News, Jun 2024](https://store.steampowered.com/news/app/1782120/view/4184486168277811737)). Ship **100% solo, tight, and profitable first**—and save co-op for a funded *Sequel 2* unless built into Month 1 by a multiplayer veteran.
+- **Unfair One-Shot Off-Screen Ambiguity:** Losing a 20-minute loot haul to an unseen sniper outside the camera viewport triggers instant negative reviews. Enforce **aim-lead cameras, off-screen sound/muzzle pings, and generous red laser sightline telegraphs** (*Synthetik* style).
+- **Bloated Item Spreadsheets:** Resist building 150 guns with microscopic ammo-caliber variants on a 2-person team (*Strain Tactics*' complexity wall). Start with **18–25 sharply distinct weapons** and **30–40 impactful perks/traits**.
+
+##### Concrete Ship vs. Cut Ledger
+
+| Ship in 1.0 (Core DNA) | Cut Permanently (Small-Team Poison) |
+| :--- | :--- |
+| **2–3 biome tilesets × 20 handcrafted stitched chunks** + dynamic weather/time | Vast hand-drawn open world or 50-hour branching RPG quests |
+| 12–20 min raids with **dual extraction options** (safe near / greedy high-value far) | Persistent 24/7 multiplayer servers or Tarkov-style player flea markets |
+| **20–25 distinct weapons** + active-reload/overheat + armor-vs-AT contrast | 150+ near-identical guns or 12 ammo calibers clogging inventory |
+| 1 clean hub screen (stash, squad traits, radio/air-support loadout, contracts) | Full walkable 3D base colony with NPC relationship trees |
+| **6–10 toggleable difficulty mutators** + Steam Deck verified controller parity | Online co-op retrofit post-Early Access (defer to Sequel 2) |
+
+##### 90-Day Vertical Slice & Go-To-Market Playbook
+
+- **Day 30–90 "One-More-Run" Kill Gate:** Ship 1 biome, **10 stitched chunks**, 6 weapons with active reload, 1 extraction zone with 60-second defense wave, and a working stash hub. **Kill Gate:** Do ≥40% of external playtesters immediately launch **Run #2 within 60 seconds** of extracting or wiping? If they quit after Run #1, fix combat feel and greed tension *before* drawing Biome #2.
+- **Pricing & GTM:** **\$14.99–\$19.99 MSRP** (matching *ZERO Sievert*'s \$19.99 and *Synthetik*'s \$19.99 benchmark). Stack **`Extraction Shooter` + `Action Roguelike` + `Tactics`** tags—historically stronger 1,000-review conversion lanes than pure `RTS` ([How To Market A Game, 2026](https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/)). Run an evergreen **free Steam Demo** feeding roguelite/extraction mid-tier YouTubers (note *ZERO Sievert*'s creator long tail of **~35 wishlists/day** in quiet months; [Chapter 14](#chapter-14-the-indie-tactics-studios-path-to-sustainable-success-community-flywheels-2026-ai-governance)), publish transparent EA update notes, and keep **Steam Workshop JSON weapon/map mods** queued for post-1.0 longevity. *Illustrative breakeven at \$19.99 (\$7.30/u net): ~10,300–20,500 units (Micro \$75K–\$150K) or ~34,200–68,500 units (Boutique \$250K–\$500K).*
+
+---
+
+#### 15.6 Profile E Playbook: Touch-First / Cross-Platform Micro-Tactics
+
+*Lineage: Bad North (2018), Door Kickers iPad (2015), Door Kickers 2 iOS (Dec 2026). Small-team verdict: **NO-GO as Mobile-Only Unknown IP; VIABLE ONLY as PC/Steam Deck + Switch FIRST → Year-2 Mobile Port (\$75K–\$350K)**.*
+
+##### What Works for Small Teams
+
+1. **PC/Switch First → Mobile Second (The *Balatro* / *Bad North* / *Door Kickers 2* Playbook):** AppMagic data reported by *GamesIndustry.biz* confirms premium mobile releases jumped **77% in 2025**, with **PC/console-to-mobile port revenue rising from ~\$7M (2022) to ~\$15M (2025) and ~\$10.2M in the first five months of 2026**—yet F2P still commands **96% of downloads**, and Playdigious CEO Abrial Da Costa emphasizes sales track *existing PC community notoriety* (`Third-Party Estimate`, [GamesIndustry.biz, 2026](https://www.gamesindustry.biz/premium-mobile-games-are-back-with-releases-up-77-in-2025)). Follow *Door Kickers 2*: prove the game at \$14.99–\$24.99 on PC first, then ship mobile at **\$4.99–\$9.99** once players actively ask for it ([App Store: Door Kickers 2](https://apps.apple.com/us/app/door-kickers-2/id6817019580)).
+2. **Unified Hover-Less Gesture Grammar (`44–48pt` Targets):** Design *every* interaction to feel effortless on **glass, Steam Deck trackpad/stick, Joy-Con, and mouse** from Day 1: tap squad → drag glowing path arc → tap target/ability icon. Eliminate right-click dependencies, hover tooltips, and sub-32px icon clusters that burned *Door Kickers*' early iPad build ([KillHouse Games, 2015](https://inthekillhouse.com/door-kickers-ipad-is-now-complete/)).
+3. **Gorgeous Minimalist Diorama Art:** Three developers at Plausible Concept turned flat-shaded islands, sharp color-coded Vikings, and bold silhouettes into timeless marketing stills that scale crisply from 6-inch phones to 4K monitors ([Reddit AMA, 2018](https://www.reddit.com/r/nintendo/comments/98vpli/hello_were_plausible_concept_the_developers/)).
+4. **3–7 Minute Skirmish Rhythm + Instant Suspend/Save:** Every single wave saves deterministically so commuters, handheld travelers, and Steam Deck parents can finish one raid between stops with zero lost progress.
+
+##### What Doesn't Work (Small-Team Traps)
+
+- **Launching an Unknown Paid App Organically on iOS/Android:** At \$2.80–\$3.50 net per mobile sale, even a modest \$150K game needs **43,000–54,000 paid downloads** against zero organic App Store search discovery and ruthless F2P competition.
+- **Counting on Uncontracted Apple Arcade / Netflix Buyouts:** Post-2020 Arcade bonus-pool declines and project cancellations make subscriptions a *bonus B2B pitch*, never your sole funding assumption ([MobileGamer.biz, 2024](https://mobilegamer.biz/inside-apple-arcade-axed-games-declining-payouts-disillusioned-studios-and-an-uncertain-future/)).
+- **"Mobile Port UI" Aesthetics on Steam:** Oversized glossy translucent buttons, portrait phone framing, or cramped 2-column HUDs scream "cash-grab mobile port" to PC tactics enthusiasts, tanking launch reviews. Hide touch-scaled HUD bars behind **input-device auto-detection**.
+- **Deep Inventory & Micro-Management Grids:** *Strain Tactics* proved that touch-derived concepts overloaded with 150 items and tiny squad dots confuse both mouse and thumb players simultaneously ([Metacritic: Strain Tactics](https://www.metacritic.com/game/strain-tactics/)).
+
+##### Concrete Ship vs. Cut Ledger
+
+| Ship in 1.0 (PC/Switch/Deck Lead) | Cut / Defer to Year 2 |
+| :--- | :--- |
+| Clean stylized diorama islands/compounds with bold enemy-archetype silhouettes | High-poly PBR assets, dark noisy foliage, or tiny readable fonts |
+| **Auto-switching UI chrome** (compact desktop corners vs. `44–48pt` touch targets) | Always-visible oversized mobile button decks on desktop |
+| 3–4 distinct squad archetypes + 1–2 tactical callouts (gunship, smoke, mines) | Drag-and-drop loot inventories, ammo micromanagement, or chat lobbies |
+| Deterministic **instant suspend/resume** per skirmish + Steam Cloud / iCloud ready | Online multiplayer, F2P ad SDKs, energy timers, or gacha monetization |
+| Procedural 5–8 node expedition arc + **daily seeded challenge leaderboard** | Cutscene story mode or voiced dialogue |
+
+##### 90-Day Vertical Slice & Go-To-Market Playbook
+
+- **Day 30–90 Kill Gate:** Playable build tested on **three form factors simultaneously**: Desktop Mouse, Steam Deck (`1280×800`), and iPad/touch emulator. Pass gate when a first-time player clears Wave 1 **with zero text tutorial** using only drag-and-ability gestures and rates touch/Deck feel equal to mouse.
+- **Pricing & GTM:** Lead on **Steam + Steam Deck + Switch at \$12.99–\$14.99** (leveraging Switch Direct / indie showcase pitches—Plausible Concept explicitly credited Switch's safer discoverability over mobile/PC in 2018; [Reddit AMA, 2018](https://www.reddit.com/r/nintendo/comments/98vpli/hello_were_plausible_concept_the_developers/)). Once Steam hits **500–1,000+ positive reviews**, pitch **Playdigious-style rev-share mobile porting** or release a **\$4.99–\$6.99** paid/try-before-you-buy mobile edition (remembering **App Store Small Business Program 15%** commission under \$1M and Google Play's unbundled **15% first-\$1M tier effective mid-2026**; [Apple Small Business Program](https://developer.apple.com/app-store/small-business-program/); [Google Play Fees 2026](https://support.google.com/googleplay/android-developer/answer/16954621?hl=en)). *Illustrative breakeven at \$13.99 PC/Switch (\$5.11/u net): ~19,600–29,400 units for Micro \$100K–\$150K.*
+
+---
+
+#### 15.7 Execution Roadmaps for the Three De-Risked Small-Indie Hybrids
+
+For most **1–6 developer teams**, blending two complementary profiles neutralizes the single fatal flaw of every pure blueprint above. Below are concrete 12–18 month role allocations, milestone plans, and budget waterfalls (`Illustrative PM Model`).
+
+```mermaid
+flowchart LR
+    G0["Gate 0: Team Fit Score (>=75%) & Profile Lock"] --> G1["Gate 1: Day-30 Greybox Combat Gym (1 Room, 30s Feel Clip)"]
+    G1 -->|"Weak feel / cluttered camera"| G1
+    G1 -->|"Crisp feel"| G2["Gate 2: Day-90 External Demo & Kill Gate"]
+    G2 -->|"P2P fails / <20m median / no replay"| PIV["Pivot Scope: Cut MP or Switch to Hybrid D+E / A+D"]
+    PIV --> G1
+    G2 -->|"Pass: >=30m median / >=40% Run-2"| G3["Gate 3: Evergreen Demo, RTS Fest & EA + Workshop"]
+    G3 --> G4["Gate 4: 1.0 Launch, Price Step-Up & Yr-2 Ports/DLC"]
+```
+
+##### Hybrid 1 (`Profile A + D`): Satirical Permadeath Roguelite Squad Campaign — *Best True Cannon Fodder Successor*
+
+- **Ideal Small Team:** **4–6 devs** (\$300K–\$500K, 16–20 mo): 1 Lead Gameplay/AI Engineer, 1 Systems/UI/Tools Engineer, 1 Stylized 2D/3D Artist + Animator, 1 Environment/FX Artist, 0.5 Producer/Level Designer (chunk author), contracted Sound/Composer (\$18K–\$30K).
+- **Engine:** **Unity 6** (if aiming at day-one Switch/console later) or **Godot 4.8+** (zero-royalty lean 2D/stylized 3D ahead of 2027 donated console tooling; [Chapter 11](#chapter-11-engine-tooling-ecosystems-deterministic-netcode-ai-debugging-automated-qa)).
+- **18-Month Milestone Spine:**
+  - *M1–M3 (Core & Kill Gate):* Unified 4–6 trooper movement, mouse/pad aiming, destructible bunker chunk kit (10 chunks), persistent Boot Hill memorial, 1 chopper-extraction loop.
+  - *M4–M8 (Vertical Depth & Demo):* 3 biomes × 10 chunks each (30 total), 18 distinct weapons, propaganda barks, 2 vehicles (jeep + slow tank w/ fuel), evergreen free Steam Demo + public creator seeding.
+  - *M9–M14 (Early Access):* Procedural **Tours of Duty** with 3 boss compounds, rookie catch-up XP curve, Steam Deck Verified pass, **8–10 difficulty mutators**.
+  - *M15–M18 (1.0 & Tail):* Final biome/end-war arc, localization (top 8–10 Steam languages via pro + community proofread), \$17.99 → \$19.99 1.0 polish.
+- **Why It Wins:** Cuts Profile A's map burn in half while curing Profile D's soullessness with unforgettable dead recruits and gallows humor.
+
+##### Hybrid 2 (`Profile C + B`): Solo-First 2D/2.5D CQB RTWP + Optional 2P Co-op & Workshop
+
+- **Ideal Small Team:** **4–6 devs** (\$350K–\$550K, 18–24 mo): 1 Simulation/Lockstep Netcode Vet (**mandatory!**), 1 Gameplay/UI/Editor Engineer, 1 Clean 2D/2.5D Artist, 1 Level/CQB Designer, 0.5 Community/QA Lead + Audio Contractor.
+- **Engine:** **Unity 6** or **Custom C++/C# deterministic sim** (core simulation separated strictly from rendering for 30 KB replays and lockstep sync!).
+- **20-Month Milestone Spine:**
+  - *M1–M4 (Determinism + P2P Proof):* Fixed-tick deterministic simulation, raycast fog-of-war, 2-unit spline drawing + 2 Go-Codes, **2P Steam P2P SDR remote co-op verified before Day 120**. (If P2P slips, cut B permanently and ship pure C.)
+  - *M5–M10 (Editor & EA Prep):* Built-in plain-text JSON map editor, Steam Workshop upload/subscribe hook, 15 compact CQB compounds, replay clip camera, public **FeedBear-style** roadmap board.
+  - *M11–M17 (EA + Community Flywheel):* Curated weekly Workshop spotlights, Tour-of-Duty Ironman campaign, **local per-unit holds** replacing global co-op freeze, pre-release modder beta branch.
+  - *M18–M20 (1.0 Polish):* 40+ curated official missions, Steam Deck trackpad/pad preset, \$19.99 1.0 launch + RTS Fest tie-in.
+- **Why It Wins:** Zero empty-lobby risk (100% soloable), viral 2P synchronized-breach clips, and *Door Kickers 2*-grade Workshop longevity.
+
+##### Hybrid 3 (`Profile D + E`): Streamlined Extraction Micro-Tactics (PC/Switch → Mobile)
+
+- **Ideal Small Team:** **2–3 devs** (\$100K–\$150K, 10–14 mo): 1 Programmer/Designer, 1 Stylized Artist/UI Designer, 0.5–1 Systems/Port Engineer + Audio Contractor.
+- **Engine:** **Unity 6** (fastest simultaneous PC, Deck, Switch, and Year-2 iOS/Android pipeline!).
+- **12-Month Milestone Spine:**
+  - *M1–M3 (Multi-Input Kill Gate):* 1 stylized diorama biome, 3 squad archetypes, 1 gunship strike, drag-gesture UX verified simultaneously on mouse, Deck, and touch tablet.
+  - *M4–M7 (Run Depth & Evergreen Demo):* 15 modular island/compound layouts, 5-node extraction run, meta-unlock badges, daily seeded challenge, free Steam Demo + Switch indie showcase pitch.
+  - *M8–M12 (1.0 PC/Deck/Switch Launch):* 3 biomes, 25–30 tactical traits, crisp **auto-hiding touch chrome**, \$12.99–\$14.99 launch across Steam + Switch.
+  - *Year 2 (Mobile Expansion):* Paid **\$4.99–\$6.99** iOS/Android edition (or Playdigious-style rev-share port) once Steam builds brand trust.
+- **Why It Wins:** Smallest capital outlay, fastest time-to-revenue, zero netcode tax, and natural multi-platform upside without App Store suicide.
+
+---
+
+#### 15.8 Master Small-Indie Strategy Comparison Matrix (`Illustrative PM Model`)
+
+| Profile / Hybrid | Min Team | Sweet-Spot Budget | Recommended Engine | MVP Content Target | Netcode Rule | MSRP (`PC`) | Self-Pub Breakeven Units | Best Steam Event / Hook | #1 Scope Cut to Enforce |
+| :--- | :---: | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| **A: Satirical Campaign** | 4–6 | \$250K–\$550K | Unity 6 / Godot 4.8 | 15–18 missions, 3–4 biomes, Boot Hill | **None** | \$14.99–\$17.99 | ~38K–84K | RTS Fest / Boot Hill GIFs | Cut full VO & 3D cinematics |
+| **B: 2–4P Co-op Shooter** | 4–6 *(+MP vet)* | \$300K–\$550K | Unity 6 / Godot 4.8 | 12–15 layouts + solo bot fallback | **Day-1 Steam SDR P2P** | \$14.99–\$19.99 | ~41K–75K | Couch Co-Op / FF betrayal clips | Cut public matchmaking & servers |
+| **C: 2D RTWP CQB** | **1–6** | \$100K–\$500K | Unity 6 / Godot 4.8 | 35–50 compact maps + **JSON Workshop** | None (or Day-1 2P) | \$14.99–\$19.99 | ~15K–76K | RTS Fest / 20s breach replays | Cut rewind timelines & 3D roofs |
+| **D: Roguelite Extraction** | **1–5** | \$75K–\$450K | Unity 6 / GM / Godot | 20–30 stitched chunks, 20–25 guns, hub | **None** (save for Seq. 2) | \$14.99–\$19.99 | ~10K–62K | Extraction/RL creators + Demo | Cut co-op retrofit & 150-gun sprawl |
+| **E: Micro-Tactics (PC→Mob)** | **2–4** | \$75K–\$300K | Unity 6 | 3 diorama themes, 4–7 min raids | **None** (cloud sync) | \$12.99–\$14.99 | ~15K–59K | Switch pitch + Deck Verified | Cut mobile-first launch & inventories |
+| **H1 (`A+D`): Permadeath Tour** | 4–6 | \$300K–\$500K | Unity 6 / Godot 4.8 | 30 stitched chunks, Boot Hill, Tour mode | **None** | \$17.99–\$19.99 | ~41K–76K | RTS Fest / Ironman series | Cut linear 24-mission bespoke maps |
+| **H2 (`C+B`): CQB + 2P + Mods** | 4–6 *(+MP vet)* | \$350K–\$550K | Unity 6 / Custom C++ | 40 maps, Day-1 editor, 2P P2P lockstep | **Month-1 deterministic** | \$19.99 | ~48K–75K | RTS Fest / Workshop creators | Cut 4P crossplay & global freeze |
+| **H3 (`D+E`): Micro Extract** | **2–3** | \$100K–\$150K | Unity 6 | 15 modular islands, 3 squads, 1 gunship | **None** | \$12.99–\$14.99 | ~20K–32K | Deck/Switch + Yr-2 Mobile | Cut multi-panel HUD & deep loot |
+
+> **Final Small-Indie Recommendation:**
+> - **1–3 devs (\$50K–\$150K):** Choose **Profile D** (solo/duo extraction roguelite), **2D Profile C** (*No Plan B* / *Door Kickers 1* blueprint CQB), or **Hybrid 3 (`D+E`)** (PC/Deck + Switch first, mobile Year 2). Refuse real-time multiplayer.
+> - **4–6 devs (\$250K–\$550K), no MP vet:** Choose **Hybrid 1 (`A+D`)** for the truest modern *Cannon Fodder* spirit without lethal map burn.
+> - **4–6 devs (\$350K–\$550K), shipped MP engineer:** Choose **Hybrid 2 (`C+B`)** for solo-safe Workshop longevity plus viral 2P breach chaos.
+
+---
+
+#### 15.9 References
+
+1. [Apple Developer — App Store Small Business Program](https://developer.apple.com/app-store/small-business-program/)
+2. [Apple App Store — *Door Kickers 2* (iOS, Dec 2026)](https://apps.apple.com/us/app/door-kickers-2/id6817019580)
+3. [Critical Moves Podcast (Oct 2024) — *Cannon Fodder* Retrospective](https://criticalmovespodcast.com/cannon-fodder/)
+4. [Game World Observer (Feb 2024) — *Artificer Layoffs Half Its Staff*](https://gameworldobserver.com/2024/02/01/artificer-layoffs-half-staff-devolver-showgunners)
+5. [GamesIndustry.biz (2026) — *Premium Mobile Games Are Back, Releases Up 77% in 2025*](https://www.gamesindustry.biz/premium-mobile-games-are-back-with-releases-up-77-in-2025)
+6. [GamesRadar+ (2025) — *Helldivers 2* Team Growth from 20 Devs](https://www.gamesradar.com/games/third-person-shooter/helldivers-2-only-had-20-devs-working-on-it-when-development-began-but-high-command-is-now-over-6-times-larger-and-has-continued-to-expand-since-launch/)
+7. [Google Play Console Help (2026) — *Service Fees & Games Level Up*](https://support.google.com/googleplay/android-developer/answer/16954621?hl=en)
+8. [How To Market A Game (Jan 2026) — *What the Hell Happened in 2025?*](https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/)
+9. [KillHouse Games (2015) — *Door Kickers iPad Is Now Complete!*](https://inthekillhouse.com/door-kickers-ipad-is-now-complete/)
+10. [KillHouse Games (Nov 2020) — *Door Kickers 2 Early Access Launch & 1M+ DK1 Copies*](https://inthekillhouse.com/door-kickers-2-task-force-north-now-available-in-steam-early-access/)
+11. [Metacritic — *Strain Tactics* Reviews](https://www.metacritic.com/game/strain-tactics/)
+12. [Mimimi Games (Aug 2023) — *Our Final Game*](https://www.mimimi.games/our-final-game/)
+13. [MobileGamer.biz (Feb 2024) — *Inside Apple Arcade*](https://mobilegamer.biz/inside-apple-arcade-axed-games-declining-payouts-disillusioned-studios-and-an-uncertain-future/)
+14. [Modern Wolf (May 2026) — *ZERO Sievert 2 Announcement*](https://modernwolf.net/blog/modern-wolf-proudly-announces-zero-sievert-2)
+15. [Point'n Think (Jul 2024) — *GFX47, Creator of No Plan B*](https://www.pointnthink.fr/en/gfx37-no-plan-b/)
+16. [Reddit AMA / Plausible Concept (2018) — *Bad North* Switch Launch](https://www.reddit.com/r/nintendo/comments/98vpli/hello_were_plausible_concept_the_developers/)
+17. [Steam Community Guide (2017) — *Brutal with Bots (Reactive Drop)*](https://steamcommunity.com/sharedfiles/filedetails/?id=932189549)
+18. [Steam News (Jun 2024) — *ZERO Sievert Dev Update 2024 Vol. 4*](https://store.steampowered.com/news/app/1782120/view/4184486168277811737)
+19. [Steam Store — *Alien Swarm: Reactive Drop*](https://store.steampowered.com/app/563560/Alien_Swarm_Reactive_Drop/)
+20. [Steam Store — *Aliens: Dark Descent*](https://store.steampowered.com/app/1150440/Aliens_Dark_Descent/)
+21. [Steam Store — *Door Kickers 2: Task Force North*](https://store.steampowered.com/app/1239080/Door_Kickers_2_Task_Force_North/)
+22. [Steam Store — *No Plan B: Tactical Planning*](https://store.steampowered.com/app/1269020/No_Plan_B_Tactical_Planning/)
+23. [Steam Store — *RUNNING WITH RIFLES*](https://store.steampowered.com/app/270150/RUNNING_WITH_RIFLES/)
+24. [Steam Store — *SYNTHETIK: Legion Rising*](https://store.steampowered.com/app/528230/SYNTHETIK_Legion_Rising/)
+25. [Steam Store — *ZERO Sievert*](https://store.steampowered.com/app/1782120/ZERO_Sievert/)
+26. [SteamPageAnalyzer (2026) — *The Median Steam Game in 2026*](https://www.steampageanalyzer.com/blog/median-steam-game-2026)
+27. [Steamworks Documentation — *Steam Datagram Relay (SDR)*](https://partner.steamgames.com/doc/features/multiplayer/steamdatagramrelay)
+28. [Steamworks Documentation — *Upcoming Steam Events (2026–2027)*](https://partner.steamgames.com/doc/marketing/upcoming_events)
+29. [Wikipedia — *Alien Swarm*](https://en.wikipedia.org/wiki/Alien_Swarm)
+30. [Wikipedia — *Cannon Fodder (video game)*](https://en.wikipedia.org/wiki/Cannon_Fodder_%28video_game%29)
+31. [Wikipedia — *Cannon Fodder 3*](https://en.wikipedia.org/wiki/Cannon_Fodder_3)
+32. [Wikipedia — *Running with Rifles*](https://en.wikipedia.org/wiki/Running_with_Rifles)
+
+
+---
+
 ## Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography
 
 ### Part V: Executive Synthesis, 25-Point Senior PM Greenlight Rubric & Master Consolidated Bibliography
 
 #### Executive Design & Commercial Synthesis
 
-Synthesizing forty-one years of genre history (Chapter 1), ten core mechanical systems (Chapter 2), 48 surveyed landmark titles (Chapter 3), 16 exhaustive walkthrough-grounded deep-dive case studies (Part III), and 11 cross-cutting craft, engineering, product-profile, commercial, and AI-governance investigations (Part IV) yields **seven overarching structural laws** governing top-down action-tactics and squad shoot 'em ups in the modern market:
+Synthesizing forty-one years of genre history (Chapter 1), ten core mechanical systems (Chapter 2), 48 surveyed landmark titles (Chapter 3), 16 exhaustive walkthrough-grounded deep-dive case studies (Part III), and 12 cross-cutting craft, engineering, product-profile, small-indie execution, commercial, and AI-governance investigations (Part IV) yields **seven overarching structural laws** governing top-down action-tactics and squad shoot 'em ups in the modern market:
 
 1. **Control-Grammar Fidelity Dictates Genre Reach More Than Graphical Spectacle.** Across the 1985–2025 lineage, the genre thrived whenever designers decoupled *movement*, *aiming*, and *command tempo* cleanly for the host hardware—SNK's LS-30 rotary stick in *Ikari Warriors* (1986), Sensible Software's two-button verb-less cursor in *Cannon Fodder* (1993), Mimimi's *Shadow Mode* in *Shadow Tactics* (2016) and *Desperados III* (2020), Tindalos's unified-squad formation organism in *Aliens: Dark Descent* (2023), and KillHouse's draw-path RTWP splines plus Go-Codes in *Door Kickers 2* (2020 / 2025). Whenever proprietary inputs collapsed in ports (*Ikari Warriors* NES) or real-time micro outpaced human attention (*Commandos: BEL*'s punishing split-second sync; *Strain Tactics*' dense touch-on-PC HUD), friction cannibalized brilliant mechanics (Chapters 1, 2, 5, and 6).
 2. **Line-of-Sight Readability and Ballistic Honesty Are Core Fairness Contracts.** Players accept brutal lethality—one-shot deaths in *Cannon Fodder*, *Close Combat*, *Hotline Miami*, or *Door Kickers 2*—when danger is **spatially telegraphed** prior to commitment. Translucent dual-green vision cones (*Commandos: BEL*), shadow-mapped single-cone pinning and hatched roof occlusions (*Shadow Tactics* / *Desperados III*), dynamic raycast fog-of-war (*Door Kickers*), red low-ammo tracers (*Helldivers*), and crisp cover-chevron silhouettes turn fatal mistakes into *"my fault, retry immediately"* moments rather than opaque pixel traps (Chapters 2, 4, 6, and 7).
@@ -6911,7 +7244,7 @@ Synthesizing forty-one years of genre history (Chapter 1), ten core mechanical s
 4. **Friendly Fire, Ordnance Economy, and Vehicles Multiply Systemic Drama When Guardrailed.** Chain-reaction explosions (*Ikari Warriors*), destructible spawner huts (*Cannon Fodder*), armor-slope ricochets (*Soldiers: Heroes of World War II*), active-reload jamming (*Synthetik*), and 100% friendly fire (*Helldivers*) transform predictable shooting galleries into unscripted war stories. Those same systems destroy playability without guardrails: finite explosives must never soft-lock gun-immune spawners, overpowered tanks must answer to fuel/ammo/AT vulnerabilities, and slapstick co-op friendly fire requires lobby privacy controls, selective AoE tuning, and rapid reinforcement loops to separate private comedy from public griefing (Chapters 2, 7, and 10).
 5. **Product Profile Selection Determines Team Burnout and Revenue Ceiling Before Code Is Written.** Comparing five candidate blueprints across Micro (`\$50K–\$150K`), Boutique (`\$250K–\$750K`), and AA (`\$1.5M–\$4M`) budgets exposes an unforgiving law: **match content burn directly to studio headcount**. Pure handcrafted stealth gauntlets burned out even celebrated masters (Mimimi's August 2023 closure after *Shadow Gambit*, despite acclaimed releases), and free 7-map co-op campaigns without Workshop support hit vertical retention cliffs (*Alien Swarm*'s 60,467 → ~20 concurrent drop vs. *Reactive Drop*'s sustained UGC tail). Conversely, procedural roguelites/extractions (*Bad North*, *Synthetik*, *ZERO Sievert*) and hybrid handcrafted-plus-Tour sandboxes (*Door Kickers 2*) multiply finite systems into multi-year tails at disciplined team sizes (Chapters 10, 12, and 13).
 6. **Audio Telemetry, Modding Pipelines, and Headless QA Are Force Multipliers.** In chaotic firefights across 200-bot sandboxes (*Running With Rifles*) or 53-region persistent wars (*Foxhole*), spatial gunfire, motion-tracker pings (*Aliens: Dark Descent*), breach thumps (*Door Kickers 2*), and cooldown-gated voice barks convey tactical state faster than crowded corner widgets. Under the hood, plain-text Workshop formats, decoupled fixed-tick simulation loops, 2D endpoint-raycast fog-of-war culling, Monte Carlo balance sweeps, and 30 KB deterministic input replays collapse bug-repro time while turning players into long-tail content creators and QA partners (Chapters 9, 10, and 11).
-7. **2026+ Commercial Survival Requires De-Risked Discovery, Honest AI Posture, and Clear Platform Ergonomics.** Amid crowded Steam Next Fest calendars (including Valve's late-2026 cancellations and tighter third-party demo-festival rules), tighter Kickstarter funding, and strict consumer scrutiny over Valve's updated Steamworks AI disclosure policy, studios cannot rely on nostalgia alone—as *Cannon Fodder 3*'s collapse demonstrated. Winning releases pair a **sub-30-second readable combat hook** (GIF-ready tracers, breaches, or chain blasts), Steam Deck/gamepad parity, transparent human-craft asset pipelines, and strategic publishing alignment (distinguishing zero-recoup strategy specialists like Hooded Horse from systemic indie partners like Modern Wolf) with conservative net-per-unit breakeven modeling (Chapters 12, 13, and 14).
+7. **2026+ Commercial Survival Requires De-Risked Discovery, Honest AI Posture, and Clear Platform Ergonomics.** Amid crowded Steam Next Fest calendars (including Valve's late-2026 cancellations and tighter third-party demo-festival rules), tighter Kickstarter funding, and strict consumer scrutiny over Valve's updated Steamworks AI disclosure policy, studios cannot rely on nostalgia alone—as *Cannon Fodder 3*'s collapse demonstrated. Winning releases pair a **sub-30-second readable combat hook** (GIF-ready tracers, breaches, or chain blasts), Steam Deck/gamepad parity, transparent human-craft asset pipelines, and strategic publishing alignment (distinguishing zero-recoup strategy specialists like Hooded Horse from systemic indie partners like Modern Wolf) with conservative net-per-unit breakeven modeling (Chapters 12, 13, 14, and 15).
 
 ---
 
@@ -6921,8 +7254,8 @@ Score each dimension **0 (Missing / Red Flag)**, **1 (Partial / Needs Rework)**,
 
 | # | Pillar | Greenlight Criterion (Score 2 = Production-Ready) | Reference Chapter |
 | :-: | :--- | :--- | :--- |
-| 1 | **Product Profile Lock** | Explicitly commits to one of Profiles A–E (or a vetted hybrid wedge) rather than blending contradictory loops. | Ch. 12 |
-| 2 | **Budget-to-Burn Fit** | Total budget (`Micro \$50K–\$150K`, `Boutique \$250K–\$750K`, or publisher-backed `AA \$1.5M–\$4M`) matches content-burn topology. | Ch. 10, Ch. 12, Ch. 13 |
+| 1 | **Product Profile Lock** | Explicitly commits to one of Profiles A–E (or a vetted hybrid wedge) rather than blending contradictory loops. | Ch. 12, Ch. 15 |
+| 2 | **Budget-to-Burn Fit** | Total budget (Micro \$50K–\$150K, Boutique \$250K–\$750K, or publisher-backed AA \$1.5M–\$4M) matches content-burn topology. | Ch. 10, Ch. 12, Ch. 13, Ch. 15 |
 | 3 | **Breakeven Realism** | Unit breakeven uses conservative blended net-per-unit (30%–40% of list), stress-tested ±25% with zero conflation of estimates vs. actuals. | Ch. 13 |
 | 4 | **No Single-Point Funding** | Financing does **not** rely solely on Kickstarter, a single Next Fest spike, or volatile subscription buyouts. | Ch. 13, Ch. 14 |
 | 5 | **Engine & Porting Fit** | Engine (Unity 6, Godot 4.8+, UE5, GameMaker, or justified C++) verified against console roadmap, batching, and license risk. | Ch. 11 |
@@ -6953,7 +7286,7 @@ Score each dimension **0 (Missing / Red Flag)**, **1 (Partial / Needs Rework)**,
 
 A Senior PM greenlighting a top-down action-tactics or squad shoot 'em up should deploy this monograph as an active stage-gate workbook:
 
-- **Gate 0 — Paper Concept & Profile Selection:** Read Chapters 1, 2, 12, 13, and 14 alongside 2–3 structurally analogous Part III case studies (e.g., *Cannon Fodder* and *Aliens: Dark Descent* for Profile A; *Helldivers* and *Alien Swarm* for Profile B; *Door Kickers 2* and *Shadow Tactics* for Profile C; *Strain Tactics* and *Running With Rifles* for Profile D/open-frontline hybrids; *Gain Ground* and *The Chaos Engine* for compact arcade/co-op readability). Lock **one** target profile and stress-test its 15-cell Budget-Tier feasibility matrix before hiring.
+- **Gate 0 — Paper Concept & Profile Selection:** Read Chapters 1, 2, 12, 13, 14, and 15 alongside 2–3 structurally analogous Part III case studies (e.g., *Cannon Fodder* and *Aliens: Dark Descent* for Profile A; *Helldivers* and *Alien Swarm* for Profile B; *Door Kickers 2* and *Shadow Tactics* for Profile C; *Strain Tactics* and *Running With Rifles* for Profile D/open-frontline hybrids; *Gain Ground* and *The Chaos Engine* for compact arcade/co-op readability). Lock **one** target profile and stress-test its 15-cell Budget-Tier feasibility matrix before hiring.
 - **Gate 1 — 30-Second Combat Gym & Vertical Slice:** Operationalize Chapters 4, 5, 6, 7, 8, and 9 inside a single greybox combat room plus one finished showcase arena. Prove unassisted player comprehension of cover, vision cones, movement/aim decoupling, friendly fire, and audio danger cues within 60 seconds—without text walls—across both Mouse+KB and Gamepad/Steam Deck.
 - **Gates 2–4 — Production, Netcode, QA & Modding:** Enforce Chapter 11's decoupled tick architecture, dirty-chunk raycast/NavMesh updates, Monte Carlo TTK sweeps, spatial KIA heatmaps, and versioned save/replay envelopes. If co-op is scoped, resolve listen-host migration, RTWP pause ownership, and private-vs-public friendly-fire rules *before* Alpha Lock. Lock VO scripts prior to casting under SAG-AFTRA-aligned AI-consent terms (Chapters 9 and 14).
 - **Post-Launch — Workshop, Balance & Multi-Platform Expansion:** Follow the *Door Kickers 2* and *Alien Swarm: Reactive Drop* retention playbook (Chapters 10, 13, and 14): curate community maps/mutations, maintain replay backward-compatibility via ruleset hashes, monitor Early Access review sentiment before console porting, and invest sequel cash flow into proven pillars rather than scope-creeping AA headcount.
@@ -6962,7 +7295,7 @@ A Senior PM greenlighting a top-down action-tactics or squad shoot 'em up should
 
 #### Master Consolidated Bibliography & Source Index
 
-Every URL below was extracted and deduplicated automatically from Chapters 01–30 and the verified screenshot provenance manifest (**910 unique verified sources**).
+Every URL below was extracted and deduplicated automatically from Chapters 01–31 and the verified screenshot provenance manifest (**916 unique verified sources**).
 
 ##### A. YouTube Walkthroughs, Longplays & Video Corpus (89)
 
@@ -7223,7 +7556,7 @@ Every URL below was extracted and deduplicated automatically from Chapters 01–
 - **`[R252]`** PixelatedArcade — <https://www.pixelatedarcade.com/games/ikari-warriors/techspecs>
 - **`[R253]`** Syndicate Manual / Scribd — <https://www.scribd.com/document/90377000/Syndicate-Game-Manual>
 
-##### C. Developer Postmortems, Interviews & Technical Documentation (90)
+##### C. Developer Postmortems, Interviews & Technical Documentation (92)
 
 - **`[R254]`** Aalto University Thesis — Deterministic & Synchronous Computation (2025) — <https://aaltodoc.aalto.fi/bitstreams/783d7d7c-8168-451b-a7e9-8de5a67db5a4/download>
 - **`[R255]`** Drachen & Schubert — Spatial Game Analytics and Visualization (CIG 2013) — <https://andersdrachen.com/wp-content/uploads/2014/07/spatialgameanalytics_cig2013.pdf>
@@ -7242,7 +7575,7 @@ Every URL below was extracted and deduplicated automatically from Chapters 01–
 - **`[R268]`** Liu et al. — Feature-Based Projections for Effective Playtrace Analysis (FDG 2011) — <https://grail.cs.washington.edu/projects/playtracer/fdg2011/fdg2011.pdf>
 - **`[R269]`** KillHouse About — <https://inthekillhouse.com/about/>
 - **`[R270]`** KillHouse 2016 Post — <https://inthekillhouse.com/door-kickers-2-announced/>
-- **`[R271]`** KillHouse Games (2020). *Door Kickers 2 Early Access Launch*. — <https://inthekillhouse.com/door-kickers-2-task-force-north-now-available-in-steam-early-access/>
+- **`[R271]`** KillHouse Games (Nov 2020) — *Door Kickers 2 Early Access Launch & 1M+ DK1 Copies* — <https://inthekillhouse.com/door-kickers-2-task-force-north-now-available-in-steam-early-access/>
 - **`[R272]`** KillHouse 1.0 Post, 2025 — <https://inthekillhouse.com/door-kickers-2-task-force-north-release-announcement/>
 - **`[R273]`** KillHouse Games (2015). *Door Kickers iPad is now complete!*. — <https://inthekillhouse.com/door-kickers-ipad-is-now-complete/>
 - **`[R274]`** KillHouse Games — Door Kickers 2: Task Force North — <https://inthekillhouse.com/doorkickers2/>
@@ -7252,642 +7585,648 @@ Every URL below was extracted and deduplicated automatically from Chapters 01–
 - **`[R278]`** Medium / War Is Boring (2014). *'Door Kickers' Breathes Life Into Tactical Games*. — <https://medium.com/war-is-boring/door-kickers-breathes-life-into-tactical-games-6822a586c712>
 - **`[R279]`** Mighty Professional — Networking: Netcode & Rollback Tutorial — <https://mightyprofessionalgaming.com/tutorials/netcode-from-scratch.html>
 - **`[R280]`** Steamworks Documentation — Steam Networking — <https://partner.steamgames.com/doc/features/multiplayer/networking>
-- **`[R281]`** Steamworks Documentation — Content Survey (Section 3: Generative AI Content) — <https://partner.steamgames.com/doc/gettingstarted/contentsurvey>
-- **`[R282]`** Steamworks: Germany Age Ratings — <https://partner.steamgames.com/doc/gettingstarted/contentsurvey/germany>
-- **`[R283]`** Steamworks Documentation (2026), *Steam Deck and Steam Machine Compatibility Review* — <https://partner.steamgames.com/doc/steamdeck/compat>
-- **`[R284]`** Raw Fury — Bad North — <https://rawfury.com/games/bad-north/>
-- **`[R285]`** Kristensen, ITU PhD Thesis — Operationalising Difficulty in Games (2022) — <https://researcher.itu.dk/ws/files/109068185/PhD_Thesis_Final_version_Jeppe_Kristensen.pdf>
-- **`[R286]`** Shmuplations — <https://shmuplations.com/snkgoldenage/>
-- **`[R287]`** Shmuplations *Twinkle Star Sprites* interview — <https://shmuplations.com/tss-megagun/>
-- **`[R288]`** Steam Community (2023), *Steam deck experience? — Door Kickers 2 General Discussions* — <https://steamcommunity.com/app/1239080/discussions/0/3785876382869988663/>
-- **`[R289]`** Steam Community — Door Kickers 2 Tour of Duty Discussion — <https://steamcommunity.com/app/1239080/discussions/0/783166243925461614/>
-- **`[R290]`** Steam Community (2025b), *Game is great! But... — Door Kickers 2 General Discussions* — <https://steamcommunity.com/app/1239080/discussions/0/783166243925465619/>
-- **`[R291]`** Steam Workshop — *Door Kickers 2* Official Hub — <https://steamcommunity.com/app/1239080/workshop/>
-- **`[R292]`** Steam Discussions — <https://steamcommunity.com/app/270150/discussions/0/4632611275488192008/>
-- **`[R293]`** Steam Community, 2020 — <https://steamcommunity.com/app/610370/discussions/0/2527030866853019551/>
-- **`[R294]`** Steam Community, 2017b — <https://steamcommunity.com/app/621810/discussions/0/1291816880501629048/>
-- **`[R295]`** Steam Reviews — <https://steamcommunity.com/app/621810/reviews/?browsefilter=toprated>
-- **`[R296]`** Steam Community — *Close Combat: Last Stand Arnhem* Player Reviews — <https://steamcommunity.com/app/936530/reviews/?l=english&browsefilter=toprated>
-- **`[R297]`** Achievements Guide — <https://steamcommunity.com/sharedfiles/filedetails/?id=121111827>
-- **`[R298]`** Dream Team — <https://steamcommunity.com/sharedfiles/filedetails/?id=1701903761>
-- **`[R299]`** Steam Basics Guide (2013) — <https://steamcommunity.com/sharedfiles/filedetails/?id=178411641>
-- **`[R300]`** Steam Guide — Brigador Modding Documentation v0.8 — <https://steamcommunity.com/sharedfiles/filedetails/?id=2464626495>
-- **`[R301]`** Steam Tactical Guide — <https://steamcommunity.com/sharedfiles/filedetails/?id=272476416>
-- **`[R302]`** Steam Tech Guide — <https://steamcommunity.com/sharedfiles/filedetails/?id=2964024221>
-- **`[R303]`** Weapon & Unit Guide — <https://steamcommunity.com/sharedfiles/filedetails/?id=3274961810>
-- **`[R304]`** Steam Guide 2014 — <https://steamcommunity.com/sharedfiles/filedetails/?id=340540127>
-- **`[R305]`** Steam Community (2025a), *Guide: Door Kicking 101 — Door Kickers 2* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3426423113>
-- **`[R306]`** Workshop Medal Spec — <https://steamcommunity.com/sharedfiles/filedetails/?id=3793099694>
-- **`[R307]`** Steam Guide 2016 — <https://steamcommunity.com/sharedfiles/filedetails/?id=686010172>
-- **`[R308]`** WASD Guide — <https://steamcommunity.com/sharedfiles/filedetails/?id=816996652>
-- **`[R309]`** Steam Community (2017a), *The Ultimate Alien Swarm Guide* — <https://steamcommunity.com/sharedfiles/filedetails/?id=911974564>
-- **`[R310]`** Steam Community Guide (2017). *Brutal with Bots — Reactive Drop*. — <https://steamcommunity.com/sharedfiles/filedetails/?id=932189549>
-- **`[R311]`** DK2 Guide — <https://steamcommunity.com/sharedfiles/filedetails/?l=french&id=2424108620>
-- **`[R312]`** Steam Workshop — Men of War: Assault Squad 2 — <https://steamcommunity.com/workshop/about/?appid=244450>
-- **`[R313]`** Stellar Jockeys / itch.io (2026), *THE SAWBUCK UPDATE — Brigador Killers Devlog* — <https://stellar-jockeys.itch.io/brigadorkillers/devlog/1740258/the-sawbuck-update>
-- **`[R314]`** Unity Blog — Unity is Canceling the Runtime Fee (Sep 2024) — <https://unity.com/blog/unity-is-canceling-the-runtime-fee>
-- **`[R315]`** Code Monkey — Flow Field Pathfinding in Unity DOTS — <https://unitycodemonkey.com/text.php?v=xV0pFUAb7wc>
-- **`[R316]`** Voyager — Godot vs Unity (2026): Which Engine to Choose — <https://voyager.so/blog/godot-vs-unity>
-- **`[R317]`** Antstream Arcade (2020) — <https://www.antstream.com/post/game-developer-interview-jon-hare-part-two>
-- **`[R318]`** Thibaut Claudel Interview — <https://www.avpgalaxy.net/website/interviews/thibaut-claudel/>
-- **`[R319]`** Udonis — 50+ Indie Game Publishers Accepting Submissions (Feb 2026) — <https://www.blog.udonis.co/mobile-marketing/mobile-games/indie-game-publishers>
-- **`[R320]`** Pilestedt Feb 2024 interview — <https://www.cgmagonline.com/interviews/helldivers-2-johan-pilestedt/>
-- **`[R321]`** Factorio — Friday Facts #415: Fix, Improve, Optimize (2024) — <https://www.factorio.com/blog/post/fff-415>
-- **`[R322]`** Game Developer (2008), *In-Depth: How Valve Makes Art To Enhance Gameplay* — <https://www.gamedeveloper.com/art/in-depth-how-valve-makes-art-to-enhance-gameplay>
-- **`[R323]`** GD Closure — <https://www.gamedeveloper.com/business/-i-shadow-gambit-i-developer-mimimi-games-is-shutting-down>
-- **`[R324]`** Game Developer (2024). *Apple Arcade devs allege 'smell of death'*. — <https://www.gamedeveloper.com/business/apple-arcade-devs-allege-smell-of-death-amid-payout-reductions-and-canceled-projects>
-- **`[R325]`** Game Developer — Devolver Digital Wants to Cease Public Trading and Go Private (Aug 6, 2026) — <https://www.gamedeveloper.com/business/devolver-wants-to-delist-because-indie-publishing-is-not-compatible-with-public-trading>
-- **`[R326]`** Game Developer (2024) — <https://www.gamedeveloper.com/business/hooded-horse-co-founder-says-publishers-should-ditch-horrible-recoup-clauses-to-help-devs>
-- **`[R327]`** Game Developer, 2026d — <https://www.gamedeveloper.com/business/layoffs-ai-and-next-gen-what-2-600-game-professionals-told-gdc-this-year>
-- **`[R328]`** Game Developer — Postmortem: Mimimi's Shadow Tactics: Blades of the Shogun (Dec 2017) — <https://www.gamedeveloper.com/business/postmortem-mimimi-s-i-shadow-tactics-blades-of-the-shogun-i->
-- **`[R329]`** Game Developer, 2026b — <https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements>
-- **`[R330]`** Game Developer (2017a), *Game Design Deep Dive: Dynamic detection in Shadow Tactics* — <https://www.gamedeveloper.com/design/game-design-deep-dive-dynamic-detection-in-i-shadow-tactics-i->
-- **`[R331]`** GD Save-Scum — <https://www.gamedeveloper.com/design/how-shadow-gambit-the-cursed-crew-was-able-to-make-save-scumming-a-central-mechanic>
-- **`[R332]`** Game Developer (2009), *The History of Robotron: 2084 — Running Away While Defending Humanoids* — <https://www.gamedeveloper.com/design/the-history-of-robotron-2084---running-away-while-defending-humanoids>
-- **`[R333]`** Game Developer — Video: Valve's System for Creating AI-Driven Dynamic Dialog (2013) — <https://www.gamedeveloper.com/design/video-valve-s-system-for-creating-ai-driven-dynamic-dialog>
-- **`[R334]`** Game Developer (2022), *How Townscaper Works: A Story Four Games in the Making* — <https://www.gamedeveloper.com/game-platforms/how-townscaper-works-a-story-four-games-in-the-making>
-- **`[R335]`** Game Developer — <https://www.gamedeveloper.com/game-platforms/valve-to-freely-release-source-powered-i-alien-swarm-i-entire-codebase>
-- **`[R336]`** Game Developer — Valve Weighs In on Next Fest AI Cloning Phenomenon (Oct 28, 2026) — <https://www.gamedeveloper.com/pc/valve-addresses-steam-ai-cloning-problem>
-- **`[R337]`** Game Developer — Valve Cancels Upcoming Steam Next Fest After AI Submission Surge (Dec 1, 2026) — <https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements>
-- **`[R338]`** Game Developer — 1500 Archers on a 28.8: Network Programming in Age of Empires (2001) — <https://www.gamedeveloper.com/programming/1500-archers-on-a-28-8-network-programming-in-age-of-empires-and-beyond>
-- **`[R339]`** GamingOnLinux — Interview With Pasi Kainiemi, Developer of *Running With Rifles* (2014) — <https://www.gamingonlinux.com/2014/04/interview-with-pasi-kainiemi-developer-of-running-with-rifles-linux-gameplay-video/>
-- **`[R340]`** Inverse — How the Blistering Satire of *Helldivers 2* Came to Be (Russ Nickel Interview) (2024) — <https://www.inverse.com/gaming/helldivers-2-lead-writer-interview-russ-nickel>
-- **`[R341]`** Retro Video Gamer (2018), *RVG Interviews: Stoo Cambridge* — <https://www.retrovideogamer.co.uk/rvg-interviews-stoo-cambridge/>
-- **`[R342]`** Dan Dimitrescu Interview (2016) — <https://www.rockpapershotgun.com/the-flare-path-dan-dimitrescu-interview>
-- **`[R343]`** Unreal Engine — Improved Royalty Reporting System & Launch Everywhere (2025) — <https://www.unrealengine.com/news/unreal-engines-improved-royalty-reporting-system>
+- **`[R281]`** Steamworks Documentation — *Steam Datagram Relay (SDR)* — <https://partner.steamgames.com/doc/features/multiplayer/steamdatagramrelay>
+- **`[R282]`** Steamworks Documentation — Content Survey (Section 3: Generative AI Content) — <https://partner.steamgames.com/doc/gettingstarted/contentsurvey>
+- **`[R283]`** Steamworks: Germany Age Ratings — <https://partner.steamgames.com/doc/gettingstarted/contentsurvey/germany>
+- **`[R284]`** Steamworks Documentation — *Upcoming Steam Events (2026–2027)* — <https://partner.steamgames.com/doc/marketing/upcoming_events>
+- **`[R285]`** Steamworks Documentation (2026), *Steam Deck and Steam Machine Compatibility Review* — <https://partner.steamgames.com/doc/steamdeck/compat>
+- **`[R286]`** Raw Fury — Bad North — <https://rawfury.com/games/bad-north/>
+- **`[R287]`** Kristensen, ITU PhD Thesis — Operationalising Difficulty in Games (2022) — <https://researcher.itu.dk/ws/files/109068185/PhD_Thesis_Final_version_Jeppe_Kristensen.pdf>
+- **`[R288]`** Shmuplations — <https://shmuplations.com/snkgoldenage/>
+- **`[R289]`** Shmuplations *Twinkle Star Sprites* interview — <https://shmuplations.com/tss-megagun/>
+- **`[R290]`** Steam Community (2023), *Steam deck experience? — Door Kickers 2 General Discussions* — <https://steamcommunity.com/app/1239080/discussions/0/3785876382869988663/>
+- **`[R291]`** Steam Community — Door Kickers 2 Tour of Duty Discussion — <https://steamcommunity.com/app/1239080/discussions/0/783166243925461614/>
+- **`[R292]`** Steam Community (2025b), *Game is great! But... — Door Kickers 2 General Discussions* — <https://steamcommunity.com/app/1239080/discussions/0/783166243925465619/>
+- **`[R293]`** Steam Workshop — *Door Kickers 2* Official Hub — <https://steamcommunity.com/app/1239080/workshop/>
+- **`[R294]`** Steam Discussions — <https://steamcommunity.com/app/270150/discussions/0/4632611275488192008/>
+- **`[R295]`** Steam Community, 2020 — <https://steamcommunity.com/app/610370/discussions/0/2527030866853019551/>
+- **`[R296]`** Steam Community, 2017b — <https://steamcommunity.com/app/621810/discussions/0/1291816880501629048/>
+- **`[R297]`** Steam Reviews — <https://steamcommunity.com/app/621810/reviews/?browsefilter=toprated>
+- **`[R298]`** Steam Community — *Close Combat: Last Stand Arnhem* Player Reviews — <https://steamcommunity.com/app/936530/reviews/?l=english&browsefilter=toprated>
+- **`[R299]`** Achievements Guide — <https://steamcommunity.com/sharedfiles/filedetails/?id=121111827>
+- **`[R300]`** Dream Team — <https://steamcommunity.com/sharedfiles/filedetails/?id=1701903761>
+- **`[R301]`** Steam Basics Guide (2013) — <https://steamcommunity.com/sharedfiles/filedetails/?id=178411641>
+- **`[R302]`** Steam Guide — Brigador Modding Documentation v0.8 — <https://steamcommunity.com/sharedfiles/filedetails/?id=2464626495>
+- **`[R303]`** Steam Tactical Guide — <https://steamcommunity.com/sharedfiles/filedetails/?id=272476416>
+- **`[R304]`** Steam Tech Guide — <https://steamcommunity.com/sharedfiles/filedetails/?id=2964024221>
+- **`[R305]`** Weapon & Unit Guide — <https://steamcommunity.com/sharedfiles/filedetails/?id=3274961810>
+- **`[R306]`** Steam Guide 2014 — <https://steamcommunity.com/sharedfiles/filedetails/?id=340540127>
+- **`[R307]`** Steam Community (2025a), *Guide: Door Kicking 101 — Door Kickers 2* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3426423113>
+- **`[R308]`** Workshop Medal Spec — <https://steamcommunity.com/sharedfiles/filedetails/?id=3793099694>
+- **`[R309]`** Steam Guide 2016 — <https://steamcommunity.com/sharedfiles/filedetails/?id=686010172>
+- **`[R310]`** WASD Guide — <https://steamcommunity.com/sharedfiles/filedetails/?id=816996652>
+- **`[R311]`** Steam Community (2017a), *The Ultimate Alien Swarm Guide* — <https://steamcommunity.com/sharedfiles/filedetails/?id=911974564>
+- **`[R312]`** Steam Community Guide (2017). *Brutal with Bots — Reactive Drop*. — <https://steamcommunity.com/sharedfiles/filedetails/?id=932189549>
+- **`[R313]`** DK2 Guide — <https://steamcommunity.com/sharedfiles/filedetails/?l=french&id=2424108620>
+- **`[R314]`** Steam Workshop — Men of War: Assault Squad 2 — <https://steamcommunity.com/workshop/about/?appid=244450>
+- **`[R315]`** Stellar Jockeys / itch.io (2026), *THE SAWBUCK UPDATE — Brigador Killers Devlog* — <https://stellar-jockeys.itch.io/brigadorkillers/devlog/1740258/the-sawbuck-update>
+- **`[R316]`** Unity Blog — Unity is Canceling the Runtime Fee (Sep 2024) — <https://unity.com/blog/unity-is-canceling-the-runtime-fee>
+- **`[R317]`** Code Monkey — Flow Field Pathfinding in Unity DOTS — <https://unitycodemonkey.com/text.php?v=xV0pFUAb7wc>
+- **`[R318]`** Voyager — Godot vs Unity (2026): Which Engine to Choose — <https://voyager.so/blog/godot-vs-unity>
+- **`[R319]`** Antstream Arcade (2020) — <https://www.antstream.com/post/game-developer-interview-jon-hare-part-two>
+- **`[R320]`** Thibaut Claudel Interview — <https://www.avpgalaxy.net/website/interviews/thibaut-claudel/>
+- **`[R321]`** Udonis — 50+ Indie Game Publishers Accepting Submissions (Feb 2026) — <https://www.blog.udonis.co/mobile-marketing/mobile-games/indie-game-publishers>
+- **`[R322]`** Pilestedt Feb 2024 interview — <https://www.cgmagonline.com/interviews/helldivers-2-johan-pilestedt/>
+- **`[R323]`** Factorio — Friday Facts #415: Fix, Improve, Optimize (2024) — <https://www.factorio.com/blog/post/fff-415>
+- **`[R324]`** Game Developer (2008), *In-Depth: How Valve Makes Art To Enhance Gameplay* — <https://www.gamedeveloper.com/art/in-depth-how-valve-makes-art-to-enhance-gameplay>
+- **`[R325]`** GD Closure — <https://www.gamedeveloper.com/business/-i-shadow-gambit-i-developer-mimimi-games-is-shutting-down>
+- **`[R326]`** Game Developer (2024). *Apple Arcade devs allege 'smell of death'*. — <https://www.gamedeveloper.com/business/apple-arcade-devs-allege-smell-of-death-amid-payout-reductions-and-canceled-projects>
+- **`[R327]`** Game Developer — Devolver Digital Wants to Cease Public Trading and Go Private (Aug 6, 2026) — <https://www.gamedeveloper.com/business/devolver-wants-to-delist-because-indie-publishing-is-not-compatible-with-public-trading>
+- **`[R328]`** Game Developer (2024) — <https://www.gamedeveloper.com/business/hooded-horse-co-founder-says-publishers-should-ditch-horrible-recoup-clauses-to-help-devs>
+- **`[R329]`** Game Developer, 2026d — <https://www.gamedeveloper.com/business/layoffs-ai-and-next-gen-what-2-600-game-professionals-told-gdc-this-year>
+- **`[R330]`** Game Developer — Postmortem: Mimimi's Shadow Tactics: Blades of the Shogun (Dec 2017) — <https://www.gamedeveloper.com/business/postmortem-mimimi-s-i-shadow-tactics-blades-of-the-shogun-i->
+- **`[R331]`** Game Developer, 2026b — <https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements>
+- **`[R332]`** Game Developer (2017a), *Game Design Deep Dive: Dynamic detection in Shadow Tactics* — <https://www.gamedeveloper.com/design/game-design-deep-dive-dynamic-detection-in-i-shadow-tactics-i->
+- **`[R333]`** GD Save-Scum — <https://www.gamedeveloper.com/design/how-shadow-gambit-the-cursed-crew-was-able-to-make-save-scumming-a-central-mechanic>
+- **`[R334]`** Game Developer (2009), *The History of Robotron: 2084 — Running Away While Defending Humanoids* — <https://www.gamedeveloper.com/design/the-history-of-robotron-2084---running-away-while-defending-humanoids>
+- **`[R335]`** Game Developer — Video: Valve's System for Creating AI-Driven Dynamic Dialog (2013) — <https://www.gamedeveloper.com/design/video-valve-s-system-for-creating-ai-driven-dynamic-dialog>
+- **`[R336]`** Game Developer (2022), *How Townscaper Works: A Story Four Games in the Making* — <https://www.gamedeveloper.com/game-platforms/how-townscaper-works-a-story-four-games-in-the-making>
+- **`[R337]`** Game Developer — <https://www.gamedeveloper.com/game-platforms/valve-to-freely-release-source-powered-i-alien-swarm-i-entire-codebase>
+- **`[R338]`** Game Developer — Valve Weighs In on Next Fest AI Cloning Phenomenon (Oct 28, 2026) — <https://www.gamedeveloper.com/pc/valve-addresses-steam-ai-cloning-problem>
+- **`[R339]`** Game Developer — Valve Cancels Upcoming Steam Next Fest After AI Submission Surge (Dec 1, 2026) — <https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements>
+- **`[R340]`** Game Developer — 1500 Archers on a 28.8: Network Programming in Age of Empires (2001) — <https://www.gamedeveloper.com/programming/1500-archers-on-a-28-8-network-programming-in-age-of-empires-and-beyond>
+- **`[R341]`** GamingOnLinux — Interview With Pasi Kainiemi, Developer of *Running With Rifles* (2014) — <https://www.gamingonlinux.com/2014/04/interview-with-pasi-kainiemi-developer-of-running-with-rifles-linux-gameplay-video/>
+- **`[R342]`** Inverse — How the Blistering Satire of *Helldivers 2* Came to Be (Russ Nickel Interview) (2024) — <https://www.inverse.com/gaming/helldivers-2-lead-writer-interview-russ-nickel>
+- **`[R343]`** Retro Video Gamer (2018), *RVG Interviews: Stoo Cambridge* — <https://www.retrovideogamer.co.uk/rvg-interviews-stoo-cambridge/>
+- **`[R344]`** Dan Dimitrescu Interview (2016) — <https://www.rockpapershotgun.com/the-flare-path-dan-dimitrescu-interview>
+- **`[R345]`** Unreal Engine — Improved Royalty Reporting System & Launch Everywhere (2025) — <https://www.unrealengine.com/news/unreal-engines-improved-royalty-reporting-system>
 
-##### D. Critical Reviews, Aggregators & Historical Scholarship (385)
+##### D. Critical Reviews, Aggregators & Historical Scholarship (389)
 
-- **`[R344]`** CRPG Addict, 2024 — <http://crpgaddict.blogspot.com/2024/08/brief-syndicate-1993.html>
-- **`[R345]`** VGJUNK — <http://retrovania-vgjunk.blogspot.com/2014/06/the-chaos-engine-amiga.html>
-- **`[R346]`** glazball 3DO manual summary — <http://www.droog.x10host.com/page23.html>
-- **`[R347]`** Game AI Pro PDF — <http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter23_Crowd_Pathfinding_and_Steering_Using_Flow_Field_Tiles.pdf>
-- **`[R348]`** Game AI Pro 3 (2017), *RVO and ORCA: How They Really Work* (Ch. 19) — <http://www.gameaipro.com/GameAIPro3/GameAIPro3_Chapter19_RVO_and_ORCA_How_They_Really_Work.pdf>
-- **`[R349]`** Stanford AI PDF — <https://ai.stanford.edu/~nilsson/OnlinePubs-Nils/PublishedPapers/astar.pdf>
-- **`[R350]`** Hall of Light — *Cannon Fodder* Credits & Amiga Entry — <https://amiga.abime.net/games/view/cannon-fodder>
-- **`[R351]`** Hall of Light — *Syndicate* Credits & Amiga Entry — <https://amiga.abime.net/games/view/syndicate>
-- **`[R352]`** Hall of Light — <https://amiga.abime.net/games/view/the-chaos-engine>
-- **`[R353]`** Amiga Magazine Rack — *Syndicate*, *Amiga Power* #28 (Aug 1993) — <https://amr.abime.net/review_1329>
-- **`[R354]`** Amiga Magazine Rack — *Cannon Fodder*, *Amiga Power* #32 (Dec 1993) — <https://amr.abime.net/review_1413>
-- **`[R355]`** Amiga Magazine Rack — *The Chaos Engine*, *Amiga Format* #45 (Apr 1993) — <https://amr.abime.net/review_2294>
-- **`[R356]`** Amiga Magazine Rack — *Cannon Fodder*, *Amiga Format* #54 (Xmas 1993) — <https://amr.abime.net/review_2906>
-- **`[R357]`** Amiga Magazine Rack — *The Chaos Engine*, *CU Amiga* (Mar 1993) — <https://amr.abime.net/review_4730>
-- **`[R358]`** Amiga Magazine Rack — *The Chaos Engine*, *Amiga Action* #42 (Mar 1993) — <https://amr.abime.net/review_49465>
-- **`[R359]`** Amiga Magazine Rack — *The Chaos Engine*, *Amiga Power* #22 (Feb 1993) — <https://amr.abime.net/review_715>
-- **`[R360]`** Amiga Magazine Rack — *The Chaos Engine*, *Amiga Computing* #59 (Apr 1993) — <https://amr.abime.net/review_8248>
-- **`[R361]`** App Store (2026), *Door Kickers iPad User Reviews (US storefront mirror)* — <https://apps.apple.com/us/app/975683986?l=zh-Hans-CN&see-all=reviews&platform=ipad>
-- **`[R362]`** Apple App Store (2026). *Door Kickers 2*. — <https://apps.apple.com/us/app/door-kickers-2/id6817019580>
-- **`[R363]`** AppsHunter (2026), *Door Kickers game for iPhone — User Reviews* — <https://appshunter.io/ios/app/door-kickers/id975683986>
-- **`[R364]`** 1997 Official Manual (*Doc. X03-17108*) — <https://archive.org/stream/CLOSE_COMBAT_II_A_BRIDGE_TOO_FAR/CLOSE_COMBAT_II_A_BRIDGE_TOO_FAR_djvu.txt>
-- **`[R365]`** About Us / 1999–2025 Timeline — <https://bestway.com.ua/about-us/>
-- **`[R366]`** GEM RTS Architecture — <https://bestway.com.ua/engines/gem-rts/>
-- **`[R367]`** Best Way — Gates of Hell — <https://bestway.com.ua/games/call-to-arms-gates-of-hell/>
-- **`[R368]`** Soldiers Product & GEM1 Postmortem — <https://bestway.com.ua/games/soldiers-heroes-of-world-war-ii/>
-- **`[R369]`** Bleeding Cool — <https://bleedingcool.com/games/wondering-im-fighting-strain-tactics/>
-- **`[R370]`** Boiling Steam (2025), *Door Kickers 2 Review* — <https://boilingsteam.com/door-kickers-2-review/>
-- **`[R371]`** Boss Rush, 2023 — <https://bossrush.net/2023/03/pax-east-2023-an-early-look-at-aliens-dark-descent/>
-- **`[R372]`** Boss Rush Network, 2023 — <https://bossrush.net/2023/08/game-review-aliens-dark-descent/>
-- **`[R373]`** COGconnected (2017), *Strain Tactics Review — Diamond in the Rough* — <https://cogconnected.com/review/strain-tactics-review/>
-- **`[R374]`** Core Gamers — <https://coregamers.com/walkthrough/commandos-behind-enemy-lines>
-- **`[R375]`** Cutscene — 51 Studio Closures Since 2022: Scores, Sales and Accounts (Dec 2026) — <https://cutscene.fr/en/video-games/features/studio-closures-since-2022/>
-- **`[R376]`** German Wikipedia: *Cannon Fodder* — <https://de.wikipedia.org/wiki/Cannon_Fodder>
-- **`[R377]`** German Wikipedia — *Commandos: Origins* (UE5 & last-gen release verification) — <https://de.wikipedia.org/wiki/Commandos:_Origins>
-- **`[R378]`** German Wikipedia — <https://de.wikipedia.org/wiki/Running_with_Rifles>
-- **`[R379]`** German Wikipedia: *Syndicate* (1993) — <https://de.wikipedia.org/wiki/Syndicate_%281993%29>
-- **`[R380]`** German Wikipedia: *Syndicate* (2012) — <https://de.wikipedia.org/wiki/Syndicate_%282012%29>
-- **`[R381]`** Games/Bavaria — <https://en.games-bavaria.com/these-bavarian-companies-receive-production-funding/>
-- **`[R382]`** NamuWiki stage HP/bug catalog — <https://en.namu.wiki/w/%EA%B2%8C%EC%9D%B8%20%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C>
-- **`[R383]`** NamuWiki — <https://en.namu.wiki/w/%EC%97%90%EC%9D%B4%EB%A6%AC%EC%96%B8:%20%EB%8B%A4%ED%81%AC%20%EB%94%94%EC%84%BC%ED%8A%B8>
-- **`[R384]`** NamuWiki (2026). *Bad North*. — <https://en.namu.wiki/w/Bad%20North>
-- **`[R385]`** RWR Maps & Final Mission 2 — <https://en.namu.wiki/w/RUNNING%20WITH%20RIFLES/%EB%A7%B5>
-- **`[R386]`** 19th Annual D.I.C.E. Awards — <https://en.wikipedia.org/wiki/19th_Annual_D.I.C.E._Awards>
-- **`[R387]`** Wikipedia: *2024–2025 SAG-AFTRA video game strike* — <https://en.wikipedia.org/wiki/2024%E2%80%932025_SAG-AFTRA_video_game_strike>
-- **`[R388]`** Wikipedia — *Alien Breed* (video game) — <https://en.wikipedia.org/wiki/Alien_Breed_(video_game>
-- **`[R389]`** Wikipedia (2026g), *Alien Swarm* — <https://en.wikipedia.org/wiki/Alien_Swarm>
-- **`[R390]`** Wikipedia — *Alien Syndrome* — <https://en.wikipedia.org/wiki/Alien_Syndrome>
-- **`[R391]`** Wikipedia (2026h), *Aliens: Dark Descent* — <https://en.wikipedia.org/wiki/Aliens:_Dark_Descent>
-- **`[R392]`** Atomic Games — <https://en.wikipedia.org/wiki/Atomic_Games>
-- **`[R393]`** Wikipedia (2026f), *Bad North* — <https://en.wikipedia.org/wiki/Bad_North>
-- **`[R394]`** Wikipedia — *Brigador* — <https://en.wikipedia.org/wiki/Brigador>
-- **`[R395]`** Wikipedia (*Bullfrog Productions*) — <https://en.wikipedia.org/wiki/Bullfrog_Productions>
-- **`[R396]`** Wikipedia (*Cannon Fodder* series) — <https://en.wikipedia.org/wiki/Cannon_Fodder>
-- **`[R397]`** Wikipedia (2026a), *Cannon Fodder (video game)* — <https://en.wikipedia.org/wiki/Cannon_Fodder_%28video_game%29>
-- **`[R398]`** Wikipedia — *Cannon Fodder* (video game) — <https://en.wikipedia.org/wiki/Cannon_Fodder_(video_game>
-- **`[R399]`** Wikipedia — *Cannon Fodder 2* — <https://en.wikipedia.org/wiki/Cannon_Fodder_2>
-- **`[R400]`** Wikipedia — *Cannon Fodder 3* — <https://en.wikipedia.org/wiki/Cannon_Fodder_3>
-- **`[R401]`** Wikipedia (2026c), *Close Combat: A Bridge Too Far* — <https://en.wikipedia.org/wiki/Close_Combat:_A_Bridge_Too_Far>
-- **`[R402]`** Wikipedia: *Close Combat* (series) — <https://en.wikipedia.org/wiki/Close_Combat_%28series%29>
-- **`[R403]`** Wikipedia (2026b), *Close Combat (video game)* — <https://en.wikipedia.org/wiki/Close_Combat_%28video_game%29>
-- **`[R404]`** Series Wiki — <https://en.wikipedia.org/wiki/Close_Combat_(series>
-- **`[R405]`** Wikipedia — Close Combat (video game) — <https://en.wikipedia.org/wiki/Close_Combat_(video_game>
-- **`[R406]`** Wikipedia — *Commando* (video game) — <https://en.wikipedia.org/wiki/Commando_(video_game>
-- **`[R407]`** Wikipedia (2026b), *Commandos: Behind Enemy Lines* — <https://en.wikipedia.org/wiki/Commandos:_Behind_Enemy_Lines>
-- **`[R408]`** Wikipedia — *Commandos: Origins* — <https://en.wikipedia.org/wiki/Commandos:_Origins>
-- **`[R409]`** Wikipedia — Commandos (series) — <https://en.wikipedia.org/wiki/Commandos_%28series%29>
-- **`[R410]`** Wikipedia — *Commandos 2: Men of Courage* — <https://en.wikipedia.org/wiki/Commandos_2:_Men_of_Courage>
-- **`[R411]`** CoH Wiki — <https://en.wikipedia.org/wiki/Company_of_Heroes>
-- **`[R412]`** Wikipedia — Company of Heroes (video game) — <https://en.wikipedia.org/wiki/Company_of_Heroes_(video_game>
-- **`[R413]`** Wikipedia — Company of Heroes 2 — <https://en.wikipedia.org/wiki/Company_of_Heroes_2>
-- **`[R414]`** Wikipedia — *Crusader: No Remorse* — <https://en.wikipedia.org/wiki/Crusader:_No_Remorse>
-- **`[R415]`** Wikipedia (*Demis Hassabis*) — <https://en.wikipedia.org/wiki/Demis_Hassabis>
-- **`[R416]`** Wikipedia — *Desperados* (video game series) — <https://en.wikipedia.org/wiki/Desperados_(video_game_series>
-- **`[R417]`** Wikipedia — *Desperados III* — <https://en.wikipedia.org/wiki/Desperados_III>
-- **`[R418]`** Wikipedia (2026i), *Door Kickers* — <https://en.wikipedia.org/wiki/Door_Kickers>
-- **`[R419]`** Wikipedia (2026j), *Door Kickers 2: Task Force North* — <https://en.wikipedia.org/wiki/Door_Kickers_2:_Task_Force_North>
-- **`[R420]`** Wikipedia — *Foxhole* (Video Game) — <https://en.wikipedia.org/wiki/Foxhole_%28video_game%29>
-- **`[R421]`** Wikipedia — *Foxhole* (video game) — <https://en.wikipedia.org/wiki/Foxhole_(video_game>
-- **`[R422]`** Wikipedia — *Freedom Fighters* (video game) — <https://en.wikipedia.org/wiki/Freedom_Fighters_(video_game>
-- **`[R423]`** Wikipedia — *Frozen Synapse* — <https://en.wikipedia.org/wiki/Frozen_Synapse>
-- **`[R424]`** Wikipedia — *Full Spectrum Warrior* — <https://en.wikipedia.org/wiki/Full_Spectrum_Warrior>
-- **`[R425]`** Wikipedia — *Gain Ground* — <https://en.wikipedia.org/wiki/Gain_Ground>
-- **`[R426]`** Wikipedia — *General Chaos* — <https://en.wikipedia.org/wiki/General_Chaos>
-- **`[R427]`** Wikipedia — Gideon Emery (Voice Acting Credits) — <https://en.wikipedia.org/wiki/Gideon_Emery>
-- **`[R428]`** Wikipedia — Godot (game engine) — <https://en.wikipedia.org/wiki/Godot_%28game_engine%29>
-- **`[R429]`** Wikipedia — *Helldivers* — <https://en.wikipedia.org/wiki/Helldivers>
-- **`[R430]`** Wikipedia — Helldivers 2 — <https://en.wikipedia.org/wiki/Helldivers_2>
-- **`[R431]`** Wikipedia (2026k), *Hotline Miami* — <https://en.wikipedia.org/wiki/Hotline_Miami>
-- **`[R432]`** Wikipedia — *Ikari Warriors* — <https://en.wikipedia.org/wiki/Ikari_Warriors>
-- **`[R433]`** Wikipedia — *Laser Squad* — <https://en.wikipedia.org/wiki/Laser_Squad>
-- **`[R434]`** L4D Wiki — <https://en.wikipedia.org/wiki/Left_4_Dead_%28franchise%29>
-- **`[R435]`** Wikipedia. *List of best-selling PC games*. — <https://en.wikipedia.org/wiki/List_of_best-selling_PC_games>
-- **`[R436]`** Wikipedia — *Loaded* (video game) — <https://en.wikipedia.org/wiki/Loaded_(video_game>
-- **`[R437]`** Wikipedia — *Magicka* — <https://en.wikipedia.org/wiki/Magicka>
-- **`[R438]`** Wikipedia — Men of War — <https://en.wikipedia.org/wiki/Men_of_War_%28video_game%29>
-- **`[R439]`** Wikipedia — *Mercs* — <https://en.wikipedia.org/wiki/Mercs>
-- **`[R440]`** Wikipedia (2026l), *Mimimi Games* — <https://en.wikipedia.org/wiki/Mimimi_Games>
-- **`[R441]`** Wikipedia — Myth: The Fallen Lords — <https://en.wikipedia.org/wiki/Myth:_The_Fallen_Lords>
-- **`[R442]`** Wikipedia: *PEGI* — <https://en.wikipedia.org/wiki/PEGI>
-- **`[R443]`** Relic Wiki — <https://en.wikipedia.org/wiki/Relic_Entertainment>
-- **`[R444]`** Wikipedia — *Robin Hood: The Legend of Sherwood* — <https://en.wikipedia.org/wiki/Robin_Hood:_The_Legend_of_Sherwood>
-- **`[R445]`** Wikipedia (2026e), *Running with Rifles* — <https://en.wikipedia.org/wiki/Running_with_Rifles>
-- **`[R446]`** Wikipedia (*Satellite Reign*, 2015) — <https://en.wikipedia.org/wiki/Satellite_Reign>
-- **`[R447]`** *Sega Ages* — <https://en.wikipedia.org/wiki/Sega_Ages>
-- **`[R448]`** Wikipedia (*Sensible Soccer*) — <https://en.wikipedia.org/wiki/Sensible_Soccer>
-- **`[R449]`** Wikipedia — *Shadow Gambit: The Cursed Crew* — <https://en.wikipedia.org/wiki/Shadow_Gambit:_The_Cursed_Crew>
-- **`[R450]`** Wikipedia (2026c), *Shadow Tactics: Blades of the Shogun* — <https://en.wikipedia.org/wiki/Shadow_Tactics:_Blades_of_the_Shogun>
-- **`[R451]`** Wikipedia — *Smash TV* — <https://en.wikipedia.org/wiki/Smash_TV>
-- **`[R452]`** Wikipedia — *Soldiers: Heroes of World War II* — <https://en.wikipedia.org/wiki/Soldiers:_Heroes_of_World_War_II>
-- **`[R453]`** Wikipedia — Steam (service) — <https://en.wikipedia.org/wiki/Steam_%28service%29>
-- **`[R454]`** Wikipedia — *Sudden Strike* (video game) — <https://en.wikipedia.org/wiki/Sudden_Strike_(video_game>
-- **`[R455]`** Wikipedia (*American Revolt*) — <https://en.wikipedia.org/wiki/Syndicate:_American_Revolt>
-- **`[R456]`** Wikipedia (2026c), *Syndicate (1993 video game)* — <https://en.wikipedia.org/wiki/Syndicate_%281993_video_game%29>
-- **`[R457]`** Wikipedia: *Syndicate* (2012) — <https://en.wikipedia.org/wiki/Syndicate_%282012_video_game%29>
-- **`[R458]`** Wikipedia — *Syndicate* (1993 video game) — <https://en.wikipedia.org/wiki/Syndicate_(1993_video_game>
-- **`[R459]`** Wikipedia (*Syndicate*, 2012) — <https://en.wikipedia.org/wiki/Syndicate_(2012_video_game>
-- **`[R460]`** Wikipedia — *Syndicate Wars* — <https://en.wikipedia.org/wiki/Syndicate_Wars>
-- **`[R461]`** Wikipedia — *Synthetik: Legion Rising* — <https://en.wikipedia.org/wiki/Synthetik:_Legion_Rising>
-- **`[R462]`** Wikipedia (2026b), *The Chaos Engine* — <https://en.wikipedia.org/wiki/The_Chaos_Engine>
-- **`[R463]`** Wikipedia — *Thief: The Dark Project* — <https://en.wikipedia.org/wiki/Thief:_The_Dark_Project>
-- **`[R464]`** Wikipedia — Video Game Music (MOD/Tracker & *Cannon Fodder*) — <https://en.wikipedia.org/wiki/Video_game_music>
-- **`[R465]`** Wikipedia — Warhammer 40,000: Dawn of War — <https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War>
-- **`[R466]`** Wikipedia (2026d), *Warhammer 40,000: Dawn of War II* — <https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_II>
-- **`[R467]`** Wikipedia — Warhammer 40,000: Dawn of War II – Chaos Rising — <https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_II_%E2%80%93_Chaos_Rising>
-- **`[R468]`** Wikipedia — Warhammer 40,000: Dawn of War II – Retribution — <https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_II_%E2%80%93_Retribution>
-- **`[R469]`** DoW III Wiki — <https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_III>
-- **`[R470]`** Wikipedia — *X-COM: Apocalypse* — <https://en.wikipedia.org/wiki/X-COM:_Apocalypse>
-- **`[R471]`** Wikipedia: *XCOM: Enemy Unknown* — <https://en.wikipedia.org/wiki/XCOM:_Enemy_Unknown>
-- **`[R472]`** Family Game Squad — <https://familygamesquad.com/best-of-sega-genesis-games-gain-ground/>
-- **`[R473]`** Film Stories, 2023 — <https://filmstories.co.uk/features/syndicate-bullfrogs-dystopian-classic-at-30/>
-- **`[R474]`** Finger Guns — *Aliens: Dark Descent* Review (PS5) (2023) — <https://fingerguns.net/games/2023/06/27/aliens-dark-descent-review-ps5-game-over-man/>
-- **`[R475]`** Wikipedia FR — Grid Inventory — <https://fr.wikipedia.org/wiki/Soldiers:_Heroes_of_World_War_II>
-- **`[R476]`** GameCloud (2015), *Helldivers Review* — <https://gamecloud.net.au/review/helldivers>
-- **`[R477]`** GameDev.net — Godot Foundation W4 Games Console Porting Donation (Dec 2026) — <https://gamedev.net/news/7510-godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/>
-- **`[R478]`** GDT Solutions Archive — <https://gamedevtraum.com/en/game-and-app-development-with-unity/video-game-analysis/commandos-behind-enemy-lines-all-missions-passwords-and-gameplay/>
-- **`[R479]`** M10 — <https://gameranx.com/features/id/114539/article/shadow-tactics-walkthrough-mission-10-mount-tsuru-prison/>
-- **`[R480]`** M13 — <https://gameranx.com/features/id/115023/article/shadow-tactics-walkthrough-mission-13-sunpu-castle/>
-- **`[R481]`** M12 — <https://gamerwalkthroughs.com/shadow-tactics-blades-of-the-shogun/mission-12-myogi-pass/>
-- **`[R482]`** M5 — <https://gamerwalkthroughs.com/shadow-tactics-blades-of-the-shogun/mission-5-lord-yabus-palace/>
-- **`[R483]`** M9 — <https://gamerwalkthroughs.com/shadow-tactics-blades-of-the-shogun/mission-9-kage-samas-camp/>
-- **`[R484]`** GameSensor — Foxhole Steam Sales & Revenue Estimates — <https://gamesensor.info/app/505460>
-- **`[R485]`** GameSensor (2026). *Desperados III Steam estimates*. — <https://gamesensor.info/app/610370>
-- **`[R486]`** GameSphere (2026), *Commandos: Behind Enemy Lines (1998) PC Review* — <https://gamespheremagazine.com/2026/09/04/commandos-behind-enemy-lines-the-art-of-war-is-patience/>
-- **`[R487]`** Game World Observer (2024). *Artificer cuts half its staff*. — <https://gameworldobserver.com/2024/02/01/artificer-layoffs-half-staff-devolver-showgunners>
-- **`[R488]`** Game World Observer, 2024 — <https://gameworldobserver.com/2024/05/14/helldivers-2-sales-12-million-copies-sony-fy23-report>
-- **`[R489]`** Arqade / Stack Exchange — Meaning of German Words in *Commandos* (2010) — <https://gaming.stackexchange.com/questions/7452/what-is-the-meaning-of-the-german-words-in-commandos>
-- **`[R490]`** GamingBolt (2025), *Commandos Origins Review — An Isometric Blast from the Past* — <https://gamingbolt.com/commandos-origins-review-an-isometric-blast-from-the-past>
-- **`[R491]`** Gaming Boulevard — Review: *Shadow Tactics: Blades of the Shogun* (Switch 2) (2026) — <https://gamingboulevard.com/2026/03/review-shadow-tactics-blades-of-the-shogun-nintendo-switch-2/>
-- **`[R492]`** GDC Vault — All Systems No: Learning from the Doomed Launch of 'Brigador' (2017) — <https://gdcvault.com/play/1024608/All-Systems-No-Learning-from>
-- **`[R493]`** God is a Geek (2023), *10 Desperados III tips to help you out in the Wild West* — <https://godisageek.com/2020/06/10-desperados-iii-tips-to-help-you-out-in-the-wild-west/>
-- **`[R494]`** Gold-Plated Games (2018), *Review: SYNTHETIK: Legion Rising* — <https://goldplatedgames.com/2018/12/15/review-synthetik-legion-rising/>
-- **`[R495]`** libsyndicate documentation (icculus.org, 2007) — <https://icculus.org/libsyndicate/libsyndicate.html>
-- **`[R496]`** IGF 2018 — <https://igf.com/entry/2018/strain-tactics/>
-- **`[R497]`** Syndicate (gog) — <https://images.gog-statics.com/05c7cd6c9189f79ed008907a1af9f1c66d0be0daf60b72629311d32b0cfc6231_ggvgm_2x.jpg>
-- **`[R498]`** Close Combat: A Bridge Too Far (gog) — <https://images.gog-statics.com/1937f35b72e7c24681f0f533365e09cf7e1896e7ba48e09f80597ecd189a6b51_ggvgm_2x.jpg>
-- **`[R499]`** Cannon Fodder (gog) — <https://images.gog-statics.com/349c4714dd9c5ac4ea3f2f062b1f78238d6660475dc59aabea023cc2569c1608_ggvgm_2x.jpg>
-- **`[R500]`** Cannon Fodder (gog) — <https://images.gog-statics.com/61602e554a7ffb86725f5a9200a10991f7aa97a7e7a4acdf4a2cf99538557869_ggvgm_2x.jpg>
-- **`[R501]`** Close Combat: A Bridge Too Far (gog) — <https://images.gog-statics.com/8ddf7e2ab07c98619df01e505e7187b477448d29c76e5df4ccf6b53b45be5748_ggvgm_2x.jpg>
-- **`[R502]`** Syndicate (gog) — <https://images.gog-statics.com/959ce4d6a09735e1c09084c320ddeea5ff0f3576198cc94d995f6110f7244921_ggvgm_2x.jpg>
-- **`[R503]`** Syndicate (gog) — <https://images.gog-statics.com/a9f9b1c6ee7c26d3aa7712240ef612010df2c41222e022f038c682d1eab2e901_ggvgm_2x.jpg>
-- **`[R504]`** Close Combat: A Bridge Too Far (gog) — <https://images.gog-statics.com/c08f5425f7cb12cc420ed2d3e66ab100a61bd706b8eb7fd586831e4881e37603_ggvgm_2x.jpg>
-- **`[R505]`** Cannon Fodder (gog) — <https://images.gog-statics.com/f8c7c37e832a2a42bd9194326366d08f9d156c0b1b8b1637abbeb07e6482c778_ggvgm_2x.jpg>
-- **`[R506]`** Jeff's Jaguar Jungle (2026), *Cannon Fodder Review (Atari Jaguar)* — <https://jungle.jvgs.net/rev_can.htm>
-- **`[R507]`** King Toko Equipment Guide — <https://kingtoko.com/2012/01/19/syndicate-game-guide-part-01-weapons-equipment-and-items/>
-- **`[R508]`** Kirk Hamilton Launch Impressions, Apr 2015 — <https://kotaku.com/a-tactical-pc-shooter-thats-like-battlefield-meets-hotl-1696604207>
-- **`[R509]`** Kotaku (2015), *Helldivers Is Like A Video Game Version Of Starship Troopers* — <https://kotaku.com/helldivers-is-like-the-video-game-version-of-starship-t-1689222322>
-- **`[R510]`** Phil Owen, Feb 2014 — <https://kotaku.com/helldivers-is-proof-that-friendly-fire-can-be-a-wonderf-1525866877>
-- **`[R511]`** Lilura1 DOS technical dossier — <https://lilura1.blogspot.com/2022/04/Syndicate-IBM-PC-MS-DOS-1993-Bullfrog-Productions-Sean-Cooper.html>
-- **`[R512]`** Material Design 3 (2026), *Touch targets — Accessibility designing* — <https://m3.material.io/foundations/designing/structure>
-- **`[R513]`** Markan (2026). *SYNTHETIK: Arena & Legion Rising estimates*. — <https://markan.games/games/984110-synthetik-arena/>
-- **`[R514]`** Marooners' Rock (2019), *Bad North: Jotunn Edition (Android) Review* — <https://maroonersrock.com/bad-north-jotunn-edition-android-review/>
-- **`[R515]`** MiniReview. *Bad North mobile pricing & UX notes*. — <https://minireview.io/rts/crying-suns/games-like>
-- **`[R516]`** MobileGamer.biz (2024). *Inside Apple Arcade*. — <https://mobilegamer.biz/inside-apple-arcade-axed-games-declining-payouts-disillusioned-studios-and-an-uncertain-future/>
-- **`[R517]`** Modern Wolf — Modern Wolf Proudly Announces *ZERO Sievert 2* (May 1, 2026) — <https://modernwolf.net/blog/modern-wolf-proudly-announces-zero-sievert-2>
-- **`[R518]`** Movies Games and Tech, 2022 — <https://moviesgamesandtech.com/2022/10/03/review-door-kickers-2/>
-- **`[R519]`** Xbox Wire, 2023 — <https://news.xbox.com/en-us/2023/08/22/shadow-gambit-the-cursed-crew-on-xbox-series-xs/>
-- **`[R520]`** Novy PR — <https://novyunlimited.com/project/strain-tactics/>
-- **`[R521]`** Overclock3D — <https://overclock3d.net/news/software/relic-refocus-on-new-projects-fails-to-hit-sales-targets-with-dawn-of-war-iii/>
-- **`[R522]`** Google Play — <https://play.google.com/store/apps/details?id=com.khg.doorkickers2>
-- **`[R523]`** Fagerholt & Lorentzon, 2009 — <https://publications.lib.chalmers.se/records/fulltext/111921.pdf>
-- **`[R524]`** Raijin.gg (2026). *Aliens: Dark Descent Steam Stats*. — <https://raijin.gg/app/1150440/Aliens_Dark_Descent>
-- **`[R525]`** Recast Navigation (2026), *Introduction — Recast & Detour* (Mikko Mononen) — <https://recastnav.com/md_Docs_2__1__Introduction.html>
-- **`[R526]`** Retro Archives port survey (2019) — <https://retroarchives.fr/cannon-fodder/>
-- **`[R527]`** Retro Games Manual — <https://retrogames.biz/games/amiga/chaos-engine/>
-- **`[R528]`** Wikipedia RU — Aliens: Dark Descent — <https://ru.wikipedia.org/wiki/Aliens:_Dark_Descent>
-- **`[R529]`** Spelskaparna (2019), *Episode 91: Dan Malone and Mattias Kylen* — <https://spelskaparna.com/episode/91/>
-- **`[R530]`** Steam Revenue Calculator. *Shadow Tactics (Boxleiter Estimate)*. — <https://steam-revenue-calculator.com/app/418240/shadow-tactics:-blades-of-the-shogun>
-- **`[R531]`** Steam Dashboard — HELLDIVERS 2 Player Count & Reviews (Dec 2026) — <https://steamdb.com/en/tools/steam-charts/helldivers-2>
-- **`[R532]`** Epic Games Store, 2023 — <https://store.epicgames.com/news/samurai-cowboys-and-the-tactical-legacy-of-mimimi-games?lang=uk>
-- **`[R533]`** Google Accessibility Help (2026), *Touch target size — Android accessibility Help* — <https://support.google.com/accessibility/android/answer/7101858?hl=en-GB>
-- **`[R534]`** Take on the NES Library — <https://takeontheneslibrary.com/finished/24-ikari-warriors/>
-- **`[R535]`** Taoteque, 2024 — <https://taoscribe.wordpress.com/tag/alien/>
-- **`[R536]`** The Cake Is a Lie — *Cannon Fodder*: War Has Never Been So Much Fun! (2015) — <https://thecakeisaliegaming.wordpress.com/2015/11/08/cannon-fodder-war-has-never-been-so-much-fun/>
-- **`[R537]`** The Codemasters Archive — *Cannon Fodder* Rights & Archive Entry — <https://thecodemastersarchive.co.uk/games/cannon-fodder/>
-- **`[R538]`** The King of Grabs — *Syndicate* (PC) Review (2022) — <https://thekingofgrabs.com/2022/06/01/syndicate-pc/>
-- **`[R539]`** King of Grabs — <https://thekingofgrabs.com/2022/12/03/the-chaos-engine-pc/>
-- **`[R540]`** The King of Grabs (2023a), *Cannon Fodder, 3DO* — <https://thekingofgrabs.com/2023/11/14/cannon-fodder-3do/>
-- **`[R541]`** The King of Grabs (2023b), *Cannon Fodder, Megadrive/Genesis* — <https://thekingofgrabs.com/2023/11/16/cannon-fodder-megadrive-genesis/>
-- **`[R542]`** This Is My Joystick! — <https://thisismyjoystick.com/reviews/review-alien-swarm/>
-- **`[R543]`** TV Tropes — <https://tvtropes.org/pmwiki/pmwiki.php/Characters/AliensDarkDescent>
-- **`[R544]`** TV Tropes — Helldivers II — <https://tvtropes.org/pmwiki/pmwiki.php/HelldiversII/TropesDToM>
-- **`[R545]`** TV Tropes — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/CloseCombat>
-- **`[R546]`** TV Tropes — *Commandos* Video Game Notes — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/Commandos>
-- **`[R547]`** VeryVeryGaming — <https://veryverygaming.wordpress.com/2019/01/22/sega-ages-gain-ground-switch-the-game-i-bought-a-switch-for/>
-- **`[R548]`** Vintage is the New Old — Retro Revisited: Cannon Fodder (Amiga) — <https://vitno.org/2018/03/21/retro-revisited-join-us-as-we-return-to-the-front-lines-with-cannon-fodder-for-the-commodore-amiga/>
-- **`[R549]`** Phenixx Gaming — *Door Kickers 2* Gets New Update and Mobile Port (Nov 30, 2026) — <https://web.phenixxgaming.com/2026/11/30/door-kickers-2-gets-new-update-and-mobile-port/>
-- **`[R550]`** Whatoplay — <https://whatoplay.com/games/strain-tactics/>
-- **`[R551]`** WN Hub — Key Success Factors for *ZERO Sievert* (Chris Zukowski Analysis Summary, 2023) — <https://wnhub.io/news/other/item-1533>
-- **`[R552]`** WN Hub — Commandos: Origins Released on Steam to Mixed Reviews (Apr 2025) — <https://wnhub.io/news/stores-and-publishing/item-47542>
-- **`[R553]`** Worthplaying — PC Review: *Shadow Tactics: Blades of the Shogun* (2017) — <https://worthplaying.com/article/2017/1/10/reviews/101896-pc-review-shadow-tactics-blades-of-the-shogun/>
-- **`[R554]`** Analog Stick Gaming (2023), *Aliens: Dark Descent Review* — <https://www.analogstickgaming.com/game-reviews/2023/6/25/aliens-dark-descent>
-- **`[R555]`** AppBrain (2026). *Door Kickers 2 for iPhone — Stats, Reviews & Downloads*. — <https://www.appbrain.com/appstore/door-kickers-2/ios-6817019580>
-- **`[R556]`** Arcade Attack — Pérez Dolset, 2019 — <https://www.arcadeattack.co.uk/ignacio-perez-dolset/>
-- **`[R557]`** Arcade Attack — Beltran de Heredia, 2020 — <https://www.arcadeattack.co.uk/jon-beltran-de-heredia/>
-- **`[R558]`** Audiokinetic — Wwise SDK 2026.1: Understanding Playback Limit and Priority — <https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=SDK&id=concept_advanced_settings.html>
-- **`[R559]`** A.V. Club, 2015 — <https://www.avclub.com/hotline-miami-2-wrong-number-reviewgore-bore>
-- **`[R560]`** AvP Galaxy (2023), *Aliens: Dark Descent (2023) — Info, Story & Reviews (Post-Launch Updates)* — <https://www.avpgalaxy.net/games/aliens-dark-descent/>
-- **`[R561]`** AvP Galaxy — Enemies — <https://www.avpgalaxy.net/games/aliens-dark-descent/enemies/>
-- **`[R562]`** Business Wire / Focus Entertainment (2023). *Q1 2023/24 Revenues: €38.6 M*. — <https://www.businesswire.com/news/home/20230720729639/en/Focus-Entertainment-Q1-202324-Revenues-%E2%82%AC38.6-M>
-- **`[R563]`** CombatSim (1998), *Commandos — Behind Enemy Lines Review* — <https://www.combatsim.com/review.php?id=81>
-- **`[R564]`** CCH Archive — <https://www.computinghistory.org.uk/cgi/archive.pl?type=Games&platform=&author=&publisher=Renegade&order=Date>
-- **`[R565]`** Console Creatures — <https://www.consolecreatures.com/mimimi-games-is-closing-its-doors/>
-- **`[R566]`** Creative Bloq — GameMaker GMRT Free for Commercial Use from 2027 (Oct 2026) — <https://www.creativebloq.com/news/gamemaker-will-let-indie-developers-sell-their-games-for-free-from-2027>
-- **`[R567]`** Daedalic FAQ — <https://www.daedalicsupport.com/en/games/shadow-tactics/>
-- **`[R568]`** Den of Geek, 2014 — <https://www.denofgeek.com/games/celebrating-syndicate-the-ultimate-videogame-dystopia/>
-- **`[R569]`** Greenlight — <https://www.deviantart.com/ukitakumuki/art/STRAIN-TACTICS%3A-Now-on-Greenlight%21-651882346>
-- **`[R570]`** Digitec — Do You Remember: Syndicate (Jan 2019) — <https://www.digitec.ch/en/page/do-you-remember-syndicate-10481>
-- **`[R571]`** DL-Sounds — Streamer-Safe Game Music: A Guide for Indie Developers (2026) — <https://www.dl-sounds.com/streamer-safe-game-music/>
-- **`[R572]`** DSOGaming — *Aliens: Dark Descent* PC Review (2023) — <https://www.dsogaming.com/special/reviews/aliens-dark-descent-pc-review/>
-- **`[R573]`** Focus Q1 2024/25 — <https://www.eqs-news.com/de/news/fr-regulatory/focus-entertainment-2024-25-first-quarter-revenue-of-e34-2m-driven-by-a-solid-back-catalogue-up-sharply-by-17/39989210-26b2-4453-b6c7-2d5bbf3d64a8>
-- **`[R574]`** Focus H1 2023/24 — <https://www.eqs-news.com/de/news/fr-regulatory/focus-entertainment-h1-2023-2024-results-strong-growth-in-revenue-and-lower-profitability/c9983e15-9381-49e8-8819-3f5446396b98_en>
-- **`[R575]`** ESRB Ratings Guide — <https://www.esrb.org/ratings-guide/>
-- **`[R576]`** Eurogamer Hub — <https://www.eurogamer.net/games/helldivers>
-- **`[R577]`** Eurogamer (2024). *Helldivers 2 review*. — <https://www.eurogamer.net/helldivers-2-review>
-- **`[R578]`** Eurogamer (2015), *Helldivers Review* — <https://www.eurogamer.net/helldivers-review>
-- **`[R579]`** Eurogamer (2013) — <https://www.eurogamer.net/heres-what-the-new-chaos-engine-looks-like>
-- **`[R580]`** Eurogamer — Never Been So Much Fun: The Making of *Cannon Fodder* (2013) — <https://www.eurogamer.net/never-been-so-much-fun-the-making-of-cannon-fodder>
-- **`[R581]`** Eurogamer — EGX Rezzed 2018: Best Games (Bad North) — <https://www.eurogamer.net/rezzed-2018-best-games-from-the-show-floor>
-- **`[R582]`** Eurogamer (2023), *Shadow Gambit: The Cursed Crew developer announces closure* — <https://www.eurogamer.net/shadow-gambit-the-cursed-crew-developer-announces-closure>
-- **`[R583]`** Eurogamer GFWL — <https://www.eurogamer.net/warhammer-40k-dawn-of-war-2-ditches-games-for-windows-live>
-- **`[R584]`** The Digital Antiquarian (2020) — <https://www.filfre.net/2020/09/bullfrog-after-populous/>
-- **`[R585]`** FMOD — Core API Managing Resources 2.04 (Virtual Voice System & CPU Performance) — <https://www.fmod.com/docs/2.04/api/managing-resources-in-the-core-api.html>
-- **`[R586]`** FMOD — Studio 2.04 Effect Reference (Compressor & Sidechain) — <https://www.fmod.com/docs/2.04/studio/effect-reference.html>
-- **`[R587]`** G2A News — Most Hated Game Mechanics (2026) — <https://www.g2a.com/news/features/gaming-entries/most-hated-game-mechanics/>
-- **`[R588]`** GameIndustry.com — Commandos: Origins Review (2025) — <https://www.gameindustry.com/reviews/game-review/commandos-origins-brings-its-classic-wwii-action-to-modern-gaming/>
-- **`[R589]`** Gamepressure Death Clock — <https://www.gamepressure.com/aliens-dark-descent/death-clock/zd10d26>
-- **`[R590]`** Gamepressure, 2023 — <https://www.gamepressure.com/aliens-dark-descent/how-to-get-rid-of-trauma/z810d12>
-- **`[R591]`** GamersTemple — <https://www.gamerstemple.com/games4/000698/000698g106.asp>
-- **`[R592]`** GamersTemple Walkthrough — <https://www.gamerstemple.com/games4/000698/000698g107.asp>
-- **`[R593]`** GamersTemple — <https://www.gamerstemple.com/games4/000698/000698g109.asp>
-- **`[R594]`** GamersTemple — <https://www.gamerstemple.com/games4/000698/000698g122.asp>
-- **`[R595]`** GamersTemple — <https://www.gamerstemple.com/games4/000698/000698g125.asp>
-- **`[R596]`** GamesIndustry.biz — A Closer Look at Raw Fury's Publishing Contract (2021) — <https://www.gamesindustry.biz/a-closer-look-at-raw-furys-publisher-agreement>
-- **`[R597]`** Christopher Dring interview, May 2024 — <https://www.gamesindustry.biz/arrowhead-games-we-want-to-be-the-next-from-software-or-blizzard>
-- **`[R598]`** GamesIndustry.biz, 2026a — <https://www.gamesindustry.biz/crowdfunding-is-fundamentally-a-marketing-and-a-community-exercise-what-developers-need-to-know-about-funding-a-game-with-kickstarter-in-2026>
-- **`[R599]`** GamesIndustry.biz — GameMaker Next-Gen Runtime GMRT Announcement (Oct 2026) — <https://www.gamesindustry.biz/gamemaker-to-make-its-next-generation-runtime-gmrt-free-for-commercial-use-in-january-2027>
-- **`[R600]`** GamesIndustry.biz, 2018 — <https://www.gamesindustry.biz/germany-relaxes-stance-on-nazi-symbols-in-video-games>
-- **`[R601]`** GamesIndustry.biz, 2026b — <https://www.gamesindustry.biz/griffin-gaming-partners-launches-100m-indie-dev-fund-led-by-hooded-horse-ceo-tim-bender>
-- **`[R602]`** GamesIndustry.biz — IWGB Game Workers Union Leads Manifesto on Generative AI Use (Nov 17, 2026) — <https://www.gamesindustry.biz/iwgb-game-workers-union-leads-manifesto-on-generative-ai-use-in-the-industry>
-- **`[R603]`** GamesIndustry.biz — Microsoft Confirms Game Pass Cannibalizes Sales (Feb 2023) — <https://www.gamesindustry.biz/microsoft-confirms-game-pass-cannibalizes-sales>
-- **`[R604]`** GamesIndustry.biz (2026). *Premium mobile games are back, with releases up 77% in 2025*. — <https://www.gamesindustry.biz/premium-mobile-games-are-back-with-releases-up-77-in-2025>
-- **`[R605]`** GamesMarket (2026). *How and Why Mimimi's Shadow Tactics Launches on Switch 2*. — <https://www.gamesmarket.global/how-and-why-mimimis-shadow-tactics-launches-on-switch-2/>
-- **`[R606]`** GamesMarket Global — Shadow Tactics & Aiko's Choice Switch 2 (Mar 2026) — <https://www.gamesmarket.global/shadow-tactics-blades-of-the-shogun-aikos-choice-switch-2/>
-- **`[R607]`** GameSpot Preview — <https://www.gamespot.com/articles/commandos-behind-enemy-lines-preview/1100-2558590/>
-- **`[R608]`** GameSpot (2002a), *Commandos 2: Men of Courage Review (PS2)* — <https://www.gamespot.com/reviews/commandos-2-men-of-courage-review/1900-2879150/>
-- **`[R609]`** GameSpot (2002b), *Commandos 2: Men of Courage Review (Xbox)* — <https://www.gamespot.com/reviews/commandos-2-men-of-courage-review/1900-2880839/>
-- **`[R610]`** GameSpot Review, 1998 — <https://www.gamespot.com/reviews/commandos-behind-enemy-lines-review/1900-2538454/>
-- **`[R611]`** GameSpot — *Desperados: Wanted Dead or Alive* Review (Scott Osborne, Jul 23, 2001) — <https://www.gamespot.com/reviews/desperados-wanted-dead-or-alive-review/1900-2795563/>
-- **`[R612]`** GameSpot — *Gain Ground* Review (2007) — <https://www.gamespot.com/reviews/gain-ground-review/1900-6168459/>
-- **`[R613]`** GameSpot — *Satellite Reign* Review (Don Saas, Sep 16, 2015) — <https://www.gamespot.com/reviews/satellite-reign-review/1900-6416244/>
-- **`[R614]`** GameSpot — <https://www.gamespot.com/reviews/shadow-tactics-blades-of-the-shogun-review/1900-6416593/>
-- **`[R615]`** GameSpot (2004), *Soldiers: Heroes of World War II Review* — <https://www.gamespot.com/reviews/soldiers-heroes-of-world-war-ii-review/1900-6101715/>
-- **`[R616]`** Games Press — <https://www.gamespress.com/A-Recently-Unemployed-Hero-Escapes-Financial-Ruin-through-Trading-in-T>
-- **`[R617]`** Games Press, Jan 21, 2025 — <https://www.gamespress.com/Soldiers-Heroes-of-World-War-II-Returns-in-a-Brand-New-Update>
-- **`[R618]`** Games Press / Modern Wolf (2024), *ZERO SIEVERT Reveals 1.0 October Launch Date* — <https://www.gamespress.com/ZERO-SIEVERT-REVEALS-10-OCTOBER-LAUNCH-DATE>
-- **`[R619]`** GamesRadar+ — <https://www.gamesradar.com/alien-swarm-review/>
-- **`[R620]`** Pilestedt Magicka design interview, Mar 2025 — <https://www.gamesradar.com/games/action/helldivers-2-boss-outlines-the-single-design-trick-that-eventually-led-to-his-breakout-success-this-works-i-think-were-gonna-be-rich-someday/>
-- **`[R621]`** GamesRadar+ (2025). *Helldivers 2 only had 20 devs when development began*. — <https://www.gamesradar.com/games/third-person-shooter/helldivers-2-only-had-20-devs-working-on-it-when-development-began-but-high-command-is-now-over-6-times-larger-and-has-continued-to-expand-since-launch/>
-- **`[R622]`** GamesUnit.de (2026) — <https://www.gamesunit.de/feed/jon-hare-returns-to-war-on-11th-november-237061.html>
-- **`[R623]`** GDC Vault — Elan Ruskin: AI-Driven Dynamic Dialog Through Fuzzy Pattern Matching (2012) — <https://www.gdcvault.com/play/1015317/ai-driven-dynamic-dialog-through>
-- **`[R624]`** Rolling Our Own Tech (GDC Vault) — <https://www.gdcvault.com/play/1023237/How-We-Won-GameDev-by>
-- **`[R625]`** Gearbrain (2024), *Master Top Strategies for Desperados III Success* — <https://www.gearbrain.com/desperadosiii-strategies-tips-wild-west-2670401780.html>
-- **`[R626]`** Hey Poor Player — <https://www.heypoorplayer.com/2020/07/25/8-bit-chronicles-ikari-warriors/>
-- **`[R627]`** IGN Review, 1998 — <https://www.ign.com/articles/1998/09/01/commandos-behind-enemy-lines>
-- **`[R628]`** IGN, 2004 — <https://www.ign.com/articles/2004/06/29/soldiers-heroes-of-world-war-ii>
-- **`[R629]`** IGN 1993 Walkthrough & Equipment Stats — <https://www.ign.com/articles/2005/03/08/syndicate-1993-walkthrough-594462>
-- **`[R630]`** IGN Wii VC (7.5/10) — <https://www.ign.com/articles/2007/02/09/gain-ground-review>
-- **`[R631]`** IGN Renovation — <https://www.ign.com/articles/2008/06/17/top-10-renovation-games>
-- **`[R632]`** IGN — <https://www.ign.com/articles/2009/02/17/warhammer-40000-dawn-of-war-ii-review>
-- **`[R633]`** IGN (2015), *Helldivers Review* — <https://www.ign.com/articles/2015/03/14/helldivers-review>
-- **`[R634]`** IGN — <https://www.ign.com/articles/2016/12/15/shadow-tactics-blades-of-the-shogun-review>
-- **`[R635]`** IGN Review, 2023 — <https://www.ign.com/articles/aliens-dark-descent-review>
-- **`[R636]`** May 2024 Sales Report — <https://www.ign.com/articles/helldivers-2-is-playstations-fastest-selling-game-of-all-time-with-over-12-million-sold-in-12-weeks>
-- **`[R637]`** IGN Classes, 2023 — <https://www.ign.com/wikis/aliens-dark-descent/Classes_Explained>
-- **`[R638]`** IGN Dead Hills, 2023 — <https://www.ign.com/wikis/aliens-dark-descent/Dead_Hills>
-- **`[R639]`** IGN Facing the Beast, 2023 — <https://www.ign.com/wikis/aliens-dark-descent/Facing_the_Beast>
-- **`[R640]`** IGN — Aliens: Dark Descent: How to Lower Infestation Level (2026) — <https://www.ign.com/wikis/aliens-dark-descent/How_to_Lower_Infestation_Level>
-- **`[R641]`** IGN, 2023b — <https://www.ign.com/wikis/aliens-dark-descent/How_to_Remove_Traumas>
-- **`[R642]`** IGN Olduvai, 2023 — <https://www.ign.com/wikis/aliens-dark-descent/Olduvai_Dig_Site>
-- **`[R643]`** IGN Walkthrough, 2023 — <https://www.ign.com/wikis/aliens-dark-descent/Walkthrough>
-- **`[R644]`** IGN Guide Pt. 1 — <https://www.ign.com/wikis/commandos-behind-enemy-lines/Commandos:_Behind_Enemy_Lines>
-- **`[R645]`** Part 2 (M11–M20) — <https://www.ign.com/wikis/commandos-behind-enemy-lines/Commandos:_Behind_Enemy_Lines_part_2>
-- **`[R646]`** IGN (2013), *Company of Heroes 2 Starter Guide* — <https://www.ign.com/wikis/company-of-heroes-2/Starter_Guide>
-- **`[R647]`** IGN Cheats — <https://www.ign.com/wikis/nes-cheats/Ikari_Warriors_Cheats>
-- **`[R648]`** Jump Dash Roll Review — <https://www.jumpdashroll.com/article/door-kickers-2-task-force-north-review>
-- **`[R649]`** Metacritic — *Cannon Fodder 3* (2012) — <https://www.metacritic.com/game/cannon-fodder-3/>
-- **`[R650]`** Metacritic — <https://www.metacritic.com/game/close-combat-a-bridge-too-far/details/>
-- **`[R651]`** Metacritic — *Commandos: Origins* (2025) — <https://www.metacritic.com/game/commandos-origins/>
-- **`[R652]`** Metacritic — *Desperados: Wanted Dead or Alive* (2001) — <https://www.metacritic.com/game/desperados-wanted-dead-or-alive/>
-- **`[R653]`** Metacritic — *Foxhole* (2017 / 2022) — <https://www.metacritic.com/game/foxhole/>
-- **`[R654]`** Metacritic — <https://www.metacritic.com/game/shadow-tactics-blades-of-the-shogun/>
-- **`[R655]`** Metacritic. *Strain Tactics Reviews*. — <https://www.metacritic.com/game/strain-tactics/>
-- **`[R656]`** Mimimi Games — Mimimi's Final Game (Aug 29, 2023) — <https://www.mimimi.games/our-final-game/>
-- **`[R657]`** Elite Mod Nexus — <https://www.nexusmods.com/dawnofwar2retribution/mods/1>
-- **`[R658]`** NL Arcade Archives — <https://www.nintendolife.com/games/switch-eshop/arcade_archives_ikari_warriors>
-- **`[R659]`** Sega Ages Guide — <https://www.nintendolife.com/guides/every-sega-ages-game-on-nintendo-switch-plus-our-top-picks>
-- **`[R660]`** Nintendo Classics NES — <https://www.nintendolife.com/news/2026/09/nintendo-expands-switch-onlines-nes-library-with-three-more-titles>
-- **`[R661]`** *SNK 40th Anniversary* — <https://www.nintendolife.com/reviews/nintendo-switch/snk_40th_anniversary_collection>
-- **`[R662]`** Nintendo Life (5/10) — <https://www.nintendolife.com/reviews/switch-eshop/sega_ages_gain_ground>
-- **`[R663]`** Noble Knight Games — Soldiers: Heroes of World War II Product Overview — <https://www.nobleknight.com/P/2147457261/Soldiers---Heroes-of-World-War-II>
-- **`[R664]`** Notebookcheck — Shadow Tactics 96% Positive Steam Review Coverage (Jul 2026) — <https://www.notebookcheck.net/This-stealth-tactics-hit-with-96-positive-reviews-is-under-4-on-Steam.1354776.0.html>
-- **`[R665]`** PC Gamer (2023), *Aliens: Dark Descent Review* — <https://www.pcgamer.com/aliens-dark-descent-review/>
-- **`[R666]`** PC Gamer — The Best Warhammer 40K Games Ranked (2026) — <https://www.pcgamer.com/best-warhammer-40k-games/>
-- **`[R667]`** PC Gamer, 2022 — <https://www.pcgamer.com/close-combat-5-remains-a-brilliant-wargame-two-decades-later/>
-- **`[R668]`** PC Gamer GFWL — <https://www.pcgamer.com/dawn-of-war-2-drops-games-for-windows-live/>
-- **`[R669]`** PC Gamer Surprise Launch Report — <https://www.pcgamer.com/door-kickers-2-gets-a-surprise-launch-after-fan-demands-release-the-damn-game/>
-- **`[R670]`** PC Gamer (2014), *Door Kickers Review* — <https://www.pcgamer.com/door-kickers-review/>
-- **`[R671]`** PC Gamer, 2025 — <https://www.pcgamer.com/games/fps/the-united-nations-asked-helldivers-2-studio-arrowhead-if-itd-give-a-talk-on-psychological-manipulation-could-we-brainwash-an-entire-community-to-fight-for-a-fascist-state-would-we-be-okay-with-that-turns-out-yeah/>
-- **`[R672]`** PC Gamer — <https://www.pcgamer.com/games/rts/dawn-of-war-2-review-2009/>
-- **`[R673]`** PC Gamer, 2024a — <https://www.pcgamer.com/games/third-person-shooter/helldivers-2-boss-says-the-studios-going-for-starship-troopers-without-the-plot-armour-and-nothing-captures-that-better-than-your-frantic-near-death-videos/>
-- **`[R674]`** PC Gamer — How Often Do We See Game Sequels Totally Shift Genres? (Feb 2026) — <https://www.pcgamer.com/gaming-industry/how-often-do-we-see-game-sequels-totally-shift-genres/>
-- **`[R675]`** PC Gamer, 2024b — <https://www.pcgamer.com/helldivers-2-lore/>
-- **`[R676]`** PC Gamer — *Helldivers 2* Review (2024) — <https://www.pcgamer.com/helldivers-2-review/>
-- **`[R677]`** PC Gamer — It's Finally Time to Try Foxhole Hitting 1.0 (Sep 2022) — <https://www.pcgamer.com/its-finally-time-to-try-foxhole-the-tremendous-war-mmo-hitting-10-tomorrow/>
-- **`[R678]`** PC Gamer — *Satellite Reign* Review (Andy Kelly, Aug 24, 2015) — <https://www.pcgamer.com/satellite-reign-review/>
-- **`[R679]`** PCG Closure — <https://www.pcgamer.com/shadow-tactics-developer-mimimi-games-shutting-down-working-on-increasingly-ambitious-games-took-a-heavy-personal-toll-on-us-and-our-families/>
-- **`[R680]`** PC Gamer — <https://www.pcgamer.com/shadow-tactics-review/>
-- **`[R681]`** PC Gamer, 2026 — <https://www.pcgamer.com/software/ai/data-analyst-finds-ai-stigma-on-steam-can-reduce-the-number-of-reviews-a-game-gets-by-around-53-percent-and-the-reviews-it-does-get-are-more-negative/>
-- **`[R682]`** PC Gamer, 2018 — <https://www.pcgamer.com/why-cracking-a-tough-mission-in-2014s-door-kickers-is-one-of-the-best-things-i-did-last-year/>
-- **`[R683]`** PCGamesN — *Door Kickers 2* 1.0 Launch Coverage (Feb 10, 2025) — <https://www.pcgamesn.com/door-kickers-2/steam-1-0-launch>
-- **`[R684]`** PCMag — <https://www.pcmag.com/news/the-worst-arcade-conversions-of-all-time>
-- **`[R685]`** PlayStationTrophies (2015), *Helldivers (PS4, PS3 & Vita) Trophy Guide & Road Map* — <https://www.playstationtrophies.org/game/helldivers/guide/>
-- **`[R686]`** PocketGamer.biz (2018). *Raw Fury boost / Bad North Switch quote*. — <https://www.pocketgamer.biz/indie-publisher-raw-fury-gets-55m-boost-from-nordisk-film-games/>
-- **`[R687]`** PocketGamer.biz (2026). *Top 30 Nordic Game Makers of 2026*. — <https://www.pocketgamer.biz/the-top-30-nordic-game-makers-of-2026/>
-- **`[R688]`** Pocket Gamer (2015), *Door Kickers busts its way onto mobile in May, starting with iPad* — <https://www.pocketgamer.com/door-kickers/door-kickers-busts-its-way-onto-mobile-in-may-starting-with-ipad/>
-- **`[R689]`** Pocket Gamer — <https://www.pocketgamer.com/strain-tactics/touch-dimensions-apocalyptic-strategy-game-strain-tactics-revealed-to-be-releasi/>
-- **`[R690]`** Pure Xbox (2023), *Aliens: Dark Descent Review (Xbox Series X|S)* — <https://www.purexbox.com/reviews/xbox-series-x/aliens-dark-descent>
-- **`[R691]`** Push Square — <https://www.pushsquare.com/games/ps4/helldivers>
-- **`[R692]`** Aug 1, 2023 Patch Notes — <https://www.reddit.com/r/AliensDarkDescent/comments/15fag1u/new_patch_brings_options_to_disable_the_death/>
-- **`[R693]`** r/doorkickers Classes — <https://www.reddit.com/r/doorkickers/comments/1ioux9l/making_modded_guns_available_on_other_team_ie/>
-- **`[R694]`** DK2 RMG Discussion, 2025 — <https://www.reddit.com/r/doorkickers/comments/1k5vqxm/procedurally_generated_campaign_map_mostly_all/>
-- **`[R695]`** DK2 Shotgun Thread — <https://www.reddit.com/r/doorkickers/comments/1omkifd/whats_the_point_of_the_breaching_shotgun/>
-- **`[R696]`** DK2 Hammer Thread — <https://www.reddit.com/r/doorkickers/comments/o15bgl/breaching_shotgun_vs_dynamic_hammer/>
-- **`[R697]`** r/doorkickers Classes — <https://www.reddit.com/r/doorkickers/comments/r9ndx1/i_just_got_2_what_are_the_uses_for_all_the/>
-- **`[R698]`** r/gamedev Custom C++ Engine Thread — <https://www.reddit.com/r/gamedev/comments/fr44ox/probably_dumb_but_we_keep_making_our_own/>
-- **`[R699]`** r/LV426, 2023 — <https://www.reddit.com/r/LV426/comments/14fpmrl/aliens_dark_descent_is_a_nightmare_fueled_rts_i/>
-- **`[R700]`** Reddit AMA / Plausible Concept (2018). *Bad North Switch Launch*. — <https://www.reddit.com/r/nintendo/comments/98vpli/hello_were_plausible_concept_the_developers/>
-- **`[R701]`** Relic Entertainment — Official Studio History (*Dawn of War II*) — <https://www.relic.com/>
-- **`[R702]`** Relic Entertainment — Game With Us / Dawn of War Franchise (Jun 2017) — <https://www.relic.com/article/8334>
-- **`[R703]`** Rock Paper Shotgun — *Aliens: Dark Descent* Review (2023) — <https://www.rockpapershotgun.com/aliens-dark-descent-review>
-- **`[R704]`** Rock Paper Shotgun (2016), *Pilot Mechs In Brigador's Chill Cityscape, Out Now* — <https://www.rockpapershotgun.com/brigador-released>
-- **`[R705]`** Rock Paper Shotgun (2020), *Desperados 3 Review* — <https://www.rockpapershotgun.com/desperados-3-review>
-- **`[R706]`** RPS AAR (Tim Stone, 2011) — <https://www.rockpapershotgun.com/heavily-engaged-close-combat-2>
-- **`[R707]`** Jim Rossignol Pre-Alpha, Jun 2011 — <https://www.rockpapershotgun.com/in-the-trenches-running-with-rifles>
-- **`[R708]`** Rock Paper Shotgun (2007) — <https://www.rockpapershotgun.com/retrospective-cannon-fodder>
-- **`[R709]`** Co-op Stealth Beta, Mar 2013 — <https://www.rockpapershotgun.com/running-with-rifles-is-also-creeping-with-rifles>
-- **`[R710]`** Rock Paper Shotgun — *Synthetik: Legion Rising* (Dominic Tarason, Oct 3, 2018) — <https://www.rockpapershotgun.com/synthetik-legion-rising-rogue-shooter>
-- **`[R711]`** The Flare Path endangers Rangers (2020) — <https://www.rockpapershotgun.com/the-flare-path-endangers-rangers>
-- **`[R712]`** RPS — <https://www.rockpapershotgun.com/wot-i-think-shadow-tactics-blades-of-the-shogun>
-- **`[R713]`** SAG-AFTRA — 2025 Interactive Media Video Game Agreement (Ratified July 9, 2025) — <https://www.sagaftra.org/contracts-industry-resources/interactive/2025-interactive-media-video-game-agreement>
-- **`[R714]`** Sega-16 (2016) — <https://www.sega-16.com/2016/01/side-by-side-the-chaos-engine-mega-drive-vs-amiga-cd32/>
-- **`[R715]`** Sega-16 (10/10) — <https://www.sega-16.com/2022/07/gain-ground/>
-- **`[R716]`** *The Bloody First* — <https://www.slitherine.com/game/close-combat-the-bloody-first>
-- **`[R717]`** Stray Spark Studio (2026), *Shipping a 60fps UE5 Game on Steam Deck and Handheld PCs* — <https://www.strayspark.studio/blog/shipping-60fps-ue5-steam-deck>
-- **`[R718]`** StraySpark — Steam's 2026 AI Disclosure Rules: Indie Developer Guide (Mar 25, 2026) — <https://www.strayspark.studio/blog/steam-ai-disclosure-rules-2026-indie-developer-guide>
-- **`[R719]`** TechPowerUp — Commandos: Origins Launching on PC, Consoles & Game Pass (Apr 2025) — <https://www.techpowerup.com/335199/commandos-origins-launching-tomorrow-on-pc-consoles>
-- **`[R720]`** TechRadar (2021), *The 50 best arcade games of all time, ever* — <https://www.techradar.com/news/best-arcade-games>
-- **`[R721]`** Time Extension — Tim Cain on Escort Quests (Dec 2025) — <https://www.timeextension.com/news/2025/12/ive-never-seen-a-review-asking-for-more-escort-quests-fallouts-creator-comments-on-why-escort-missions-are-rarely-done-well>
-- **`[R722]`** Tindalos Interactive — Official Studio Portfolio (*Aliens: Dark Descent* player base) — <https://www.tindalos-interactive.com/>
-- **`[R723]`** TrueAchievements, 2023 — <https://www.trueachievements.com/a395757/this-aint-no-picnic-achievement>
-- **`[R724]`** VICE / *Bitmap Brothers: Universe* (2016) — <https://www.vice.com/en/article/read-an-excerpt-from-the-bitmap-brothers-universe-on-the-creation-of-the-chaos-engine/>
-- **`[R725]`** Voice Crafters — GVAA Rate Guide 2026: Voice Over Rates & Costs — <https://www.voicecrafters.com/industry-standard-voice-over-rates/>
-- **`[R726]`** Wes Ellis (2026), *Brigador: Great Leader Is Dead, Solo Nobre Must Fall* — <https://www.wesellis.com/blog/brigador-review/>
-- **`[R727]`** Windows Central — The 'AI Stigma' Is Real and Severely Punishes Developers (June 23, 2026) — <https://www.windowscentral.com/gaming/pc-gaming/ai-game-development-stigma-study>
-- **`[R728]`** *Last Stand Arnhem* — <https://www6.slitherine.com/game/close-combat-last-stand-arnhem>
+- **`[R346]`** CRPG Addict, 2024 — <http://crpgaddict.blogspot.com/2024/08/brief-syndicate-1993.html>
+- **`[R347]`** VGJUNK — <http://retrovania-vgjunk.blogspot.com/2014/06/the-chaos-engine-amiga.html>
+- **`[R348]`** glazball 3DO manual summary — <http://www.droog.x10host.com/page23.html>
+- **`[R349]`** Game AI Pro PDF — <http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter23_Crowd_Pathfinding_and_Steering_Using_Flow_Field_Tiles.pdf>
+- **`[R350]`** Game AI Pro 3 (2017), *RVO and ORCA: How They Really Work* (Ch. 19) — <http://www.gameaipro.com/GameAIPro3/GameAIPro3_Chapter19_RVO_and_ORCA_How_They_Really_Work.pdf>
+- **`[R351]`** Stanford AI PDF — <https://ai.stanford.edu/~nilsson/OnlinePubs-Nils/PublishedPapers/astar.pdf>
+- **`[R352]`** Hall of Light — *Cannon Fodder* Credits & Amiga Entry — <https://amiga.abime.net/games/view/cannon-fodder>
+- **`[R353]`** Hall of Light — *Syndicate* Credits & Amiga Entry — <https://amiga.abime.net/games/view/syndicate>
+- **`[R354]`** Hall of Light — <https://amiga.abime.net/games/view/the-chaos-engine>
+- **`[R355]`** Amiga Magazine Rack — *Syndicate*, *Amiga Power* #28 (Aug 1993) — <https://amr.abime.net/review_1329>
+- **`[R356]`** Amiga Magazine Rack — *Cannon Fodder*, *Amiga Power* #32 (Dec 1993) — <https://amr.abime.net/review_1413>
+- **`[R357]`** Amiga Magazine Rack — *The Chaos Engine*, *Amiga Format* #45 (Apr 1993) — <https://amr.abime.net/review_2294>
+- **`[R358]`** Amiga Magazine Rack — *Cannon Fodder*, *Amiga Format* #54 (Xmas 1993) — <https://amr.abime.net/review_2906>
+- **`[R359]`** Amiga Magazine Rack — *The Chaos Engine*, *CU Amiga* (Mar 1993) — <https://amr.abime.net/review_4730>
+- **`[R360]`** Amiga Magazine Rack — *The Chaos Engine*, *Amiga Action* #42 (Mar 1993) — <https://amr.abime.net/review_49465>
+- **`[R361]`** Amiga Magazine Rack — *The Chaos Engine*, *Amiga Power* #22 (Feb 1993) — <https://amr.abime.net/review_715>
+- **`[R362]`** Amiga Magazine Rack — *The Chaos Engine*, *Amiga Computing* #59 (Apr 1993) — <https://amr.abime.net/review_8248>
+- **`[R363]`** App Store (2026), *Door Kickers iPad User Reviews (US storefront mirror)* — <https://apps.apple.com/us/app/975683986?l=zh-Hans-CN&see-all=reviews&platform=ipad>
+- **`[R364]`** Apple App Store — *Door Kickers 2* (iOS, Dec 2026) — <https://apps.apple.com/us/app/door-kickers-2/id6817019580>
+- **`[R365]`** AppsHunter (2026), *Door Kickers game for iPhone — User Reviews* — <https://appshunter.io/ios/app/door-kickers/id975683986>
+- **`[R366]`** 1997 Official Manual (*Doc. X03-17108*) — <https://archive.org/stream/CLOSE_COMBAT_II_A_BRIDGE_TOO_FAR/CLOSE_COMBAT_II_A_BRIDGE_TOO_FAR_djvu.txt>
+- **`[R367]`** About Us / 1999–2025 Timeline — <https://bestway.com.ua/about-us/>
+- **`[R368]`** GEM RTS Architecture — <https://bestway.com.ua/engines/gem-rts/>
+- **`[R369]`** Best Way — Gates of Hell — <https://bestway.com.ua/games/call-to-arms-gates-of-hell/>
+- **`[R370]`** Soldiers Product & GEM1 Postmortem — <https://bestway.com.ua/games/soldiers-heroes-of-world-war-ii/>
+- **`[R371]`** Bleeding Cool — <https://bleedingcool.com/games/wondering-im-fighting-strain-tactics/>
+- **`[R372]`** Boiling Steam (2025), *Door Kickers 2 Review* — <https://boilingsteam.com/door-kickers-2-review/>
+- **`[R373]`** Boss Rush, 2023 — <https://bossrush.net/2023/03/pax-east-2023-an-early-look-at-aliens-dark-descent/>
+- **`[R374]`** Boss Rush Network, 2023 — <https://bossrush.net/2023/08/game-review-aliens-dark-descent/>
+- **`[R375]`** COGconnected (2017), *Strain Tactics Review — Diamond in the Rough* — <https://cogconnected.com/review/strain-tactics-review/>
+- **`[R376]`** Core Gamers — <https://coregamers.com/walkthrough/commandos-behind-enemy-lines>
+- **`[R377]`** Critical Moves Podcast (Oct 2024) — *Cannon Fodder* Retrospective — <https://criticalmovespodcast.com/cannon-fodder/>
+- **`[R378]`** Cutscene — 51 Studio Closures Since 2022: Scores, Sales and Accounts (Dec 2026) — <https://cutscene.fr/en/video-games/features/studio-closures-since-2022/>
+- **`[R379]`** German Wikipedia: *Cannon Fodder* — <https://de.wikipedia.org/wiki/Cannon_Fodder>
+- **`[R380]`** German Wikipedia — *Commandos: Origins* (UE5 & last-gen release verification) — <https://de.wikipedia.org/wiki/Commandos:_Origins>
+- **`[R381]`** German Wikipedia — <https://de.wikipedia.org/wiki/Running_with_Rifles>
+- **`[R382]`** German Wikipedia: *Syndicate* (1993) — <https://de.wikipedia.org/wiki/Syndicate_%281993%29>
+- **`[R383]`** German Wikipedia: *Syndicate* (2012) — <https://de.wikipedia.org/wiki/Syndicate_%282012%29>
+- **`[R384]`** Apple Developer — App Store Small Business Program — <https://developer.apple.com/app-store/small-business-program/>
+- **`[R385]`** Games/Bavaria — <https://en.games-bavaria.com/these-bavarian-companies-receive-production-funding/>
+- **`[R386]`** NamuWiki stage HP/bug catalog — <https://en.namu.wiki/w/%EA%B2%8C%EC%9D%B8%20%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C>
+- **`[R387]`** NamuWiki — <https://en.namu.wiki/w/%EC%97%90%EC%9D%B4%EB%A6%AC%EC%96%B8:%20%EB%8B%A4%ED%81%AC%20%EB%94%94%EC%84%BC%ED%8A%B8>
+- **`[R388]`** NamuWiki (2026). *Bad North*. — <https://en.namu.wiki/w/Bad%20North>
+- **`[R389]`** RWR Maps & Final Mission 2 — <https://en.namu.wiki/w/RUNNING%20WITH%20RIFLES/%EB%A7%B5>
+- **`[R390]`** 19th Annual D.I.C.E. Awards — <https://en.wikipedia.org/wiki/19th_Annual_D.I.C.E._Awards>
+- **`[R391]`** Wikipedia: *2024–2025 SAG-AFTRA video game strike* — <https://en.wikipedia.org/wiki/2024%E2%80%932025_SAG-AFTRA_video_game_strike>
+- **`[R392]`** Wikipedia — *Alien Breed* (video game) — <https://en.wikipedia.org/wiki/Alien_Breed_(video_game>
+- **`[R393]`** Wikipedia (2026g), *Alien Swarm* — <https://en.wikipedia.org/wiki/Alien_Swarm>
+- **`[R394]`** Wikipedia — *Alien Syndrome* — <https://en.wikipedia.org/wiki/Alien_Syndrome>
+- **`[R395]`** Wikipedia (2026h), *Aliens: Dark Descent* — <https://en.wikipedia.org/wiki/Aliens:_Dark_Descent>
+- **`[R396]`** Atomic Games — <https://en.wikipedia.org/wiki/Atomic_Games>
+- **`[R397]`** Wikipedia (2026f), *Bad North* — <https://en.wikipedia.org/wiki/Bad_North>
+- **`[R398]`** Wikipedia — *Brigador* — <https://en.wikipedia.org/wiki/Brigador>
+- **`[R399]`** Wikipedia (*Bullfrog Productions*) — <https://en.wikipedia.org/wiki/Bullfrog_Productions>
+- **`[R400]`** Wikipedia (*Cannon Fodder* series) — <https://en.wikipedia.org/wiki/Cannon_Fodder>
+- **`[R401]`** Wikipedia (2026a), *Cannon Fodder (video game)* — <https://en.wikipedia.org/wiki/Cannon_Fodder_%28video_game%29>
+- **`[R402]`** Wikipedia — *Cannon Fodder* (video game) — <https://en.wikipedia.org/wiki/Cannon_Fodder_(video_game>
+- **`[R403]`** Wikipedia — *Cannon Fodder 2* — <https://en.wikipedia.org/wiki/Cannon_Fodder_2>
+- **`[R404]`** Wikipedia — *Cannon Fodder 3* — <https://en.wikipedia.org/wiki/Cannon_Fodder_3>
+- **`[R405]`** Wikipedia (2026c), *Close Combat: A Bridge Too Far* — <https://en.wikipedia.org/wiki/Close_Combat:_A_Bridge_Too_Far>
+- **`[R406]`** Wikipedia: *Close Combat* (series) — <https://en.wikipedia.org/wiki/Close_Combat_%28series%29>
+- **`[R407]`** Wikipedia (2026b), *Close Combat (video game)* — <https://en.wikipedia.org/wiki/Close_Combat_%28video_game%29>
+- **`[R408]`** Series Wiki — <https://en.wikipedia.org/wiki/Close_Combat_(series>
+- **`[R409]`** Wikipedia — Close Combat (video game) — <https://en.wikipedia.org/wiki/Close_Combat_(video_game>
+- **`[R410]`** Wikipedia — *Commando* (video game) — <https://en.wikipedia.org/wiki/Commando_(video_game>
+- **`[R411]`** Wikipedia (2026b), *Commandos: Behind Enemy Lines* — <https://en.wikipedia.org/wiki/Commandos:_Behind_Enemy_Lines>
+- **`[R412]`** Wikipedia — *Commandos: Origins* — <https://en.wikipedia.org/wiki/Commandos:_Origins>
+- **`[R413]`** Wikipedia — Commandos (series) — <https://en.wikipedia.org/wiki/Commandos_%28series%29>
+- **`[R414]`** Wikipedia — *Commandos 2: Men of Courage* — <https://en.wikipedia.org/wiki/Commandos_2:_Men_of_Courage>
+- **`[R415]`** CoH Wiki — <https://en.wikipedia.org/wiki/Company_of_Heroes>
+- **`[R416]`** Wikipedia — Company of Heroes (video game) — <https://en.wikipedia.org/wiki/Company_of_Heroes_(video_game>
+- **`[R417]`** Wikipedia — Company of Heroes 2 — <https://en.wikipedia.org/wiki/Company_of_Heroes_2>
+- **`[R418]`** Wikipedia — *Crusader: No Remorse* — <https://en.wikipedia.org/wiki/Crusader:_No_Remorse>
+- **`[R419]`** Wikipedia (*Demis Hassabis*) — <https://en.wikipedia.org/wiki/Demis_Hassabis>
+- **`[R420]`** Wikipedia — *Desperados* (video game series) — <https://en.wikipedia.org/wiki/Desperados_(video_game_series>
+- **`[R421]`** Wikipedia — *Desperados III* — <https://en.wikipedia.org/wiki/Desperados_III>
+- **`[R422]`** Wikipedia (2026i), *Door Kickers* — <https://en.wikipedia.org/wiki/Door_Kickers>
+- **`[R423]`** Wikipedia (2026j), *Door Kickers 2: Task Force North* — <https://en.wikipedia.org/wiki/Door_Kickers_2:_Task_Force_North>
+- **`[R424]`** Wikipedia — *Foxhole* (Video Game) — <https://en.wikipedia.org/wiki/Foxhole_%28video_game%29>
+- **`[R425]`** Wikipedia — *Foxhole* (video game) — <https://en.wikipedia.org/wiki/Foxhole_(video_game>
+- **`[R426]`** Wikipedia — *Freedom Fighters* (video game) — <https://en.wikipedia.org/wiki/Freedom_Fighters_(video_game>
+- **`[R427]`** Wikipedia — *Frozen Synapse* — <https://en.wikipedia.org/wiki/Frozen_Synapse>
+- **`[R428]`** Wikipedia — *Full Spectrum Warrior* — <https://en.wikipedia.org/wiki/Full_Spectrum_Warrior>
+- **`[R429]`** Wikipedia — *Gain Ground* — <https://en.wikipedia.org/wiki/Gain_Ground>
+- **`[R430]`** Wikipedia — *General Chaos* — <https://en.wikipedia.org/wiki/General_Chaos>
+- **`[R431]`** Wikipedia — Gideon Emery (Voice Acting Credits) — <https://en.wikipedia.org/wiki/Gideon_Emery>
+- **`[R432]`** Wikipedia — Godot (game engine) — <https://en.wikipedia.org/wiki/Godot_%28game_engine%29>
+- **`[R433]`** Wikipedia — *Helldivers* — <https://en.wikipedia.org/wiki/Helldivers>
+- **`[R434]`** Wikipedia — Helldivers 2 — <https://en.wikipedia.org/wiki/Helldivers_2>
+- **`[R435]`** Wikipedia (2026k), *Hotline Miami* — <https://en.wikipedia.org/wiki/Hotline_Miami>
+- **`[R436]`** Wikipedia — *Ikari Warriors* — <https://en.wikipedia.org/wiki/Ikari_Warriors>
+- **`[R437]`** Wikipedia — *Laser Squad* — <https://en.wikipedia.org/wiki/Laser_Squad>
+- **`[R438]`** L4D Wiki — <https://en.wikipedia.org/wiki/Left_4_Dead_%28franchise%29>
+- **`[R439]`** Wikipedia. *List of best-selling PC games*. — <https://en.wikipedia.org/wiki/List_of_best-selling_PC_games>
+- **`[R440]`** Wikipedia — *Loaded* (video game) — <https://en.wikipedia.org/wiki/Loaded_(video_game>
+- **`[R441]`** Wikipedia — *Magicka* — <https://en.wikipedia.org/wiki/Magicka>
+- **`[R442]`** Wikipedia — Men of War — <https://en.wikipedia.org/wiki/Men_of_War_%28video_game%29>
+- **`[R443]`** Wikipedia — *Mercs* — <https://en.wikipedia.org/wiki/Mercs>
+- **`[R444]`** Wikipedia (2026l), *Mimimi Games* — <https://en.wikipedia.org/wiki/Mimimi_Games>
+- **`[R445]`** Wikipedia — Myth: The Fallen Lords — <https://en.wikipedia.org/wiki/Myth:_The_Fallen_Lords>
+- **`[R446]`** Wikipedia: *PEGI* — <https://en.wikipedia.org/wiki/PEGI>
+- **`[R447]`** Relic Wiki — <https://en.wikipedia.org/wiki/Relic_Entertainment>
+- **`[R448]`** Wikipedia — *Robin Hood: The Legend of Sherwood* — <https://en.wikipedia.org/wiki/Robin_Hood:_The_Legend_of_Sherwood>
+- **`[R449]`** Wikipedia (2026e), *Running with Rifles* — <https://en.wikipedia.org/wiki/Running_with_Rifles>
+- **`[R450]`** Wikipedia (*Satellite Reign*, 2015) — <https://en.wikipedia.org/wiki/Satellite_Reign>
+- **`[R451]`** *Sega Ages* — <https://en.wikipedia.org/wiki/Sega_Ages>
+- **`[R452]`** Wikipedia (*Sensible Soccer*) — <https://en.wikipedia.org/wiki/Sensible_Soccer>
+- **`[R453]`** Wikipedia — *Shadow Gambit: The Cursed Crew* — <https://en.wikipedia.org/wiki/Shadow_Gambit:_The_Cursed_Crew>
+- **`[R454]`** Wikipedia (2026c), *Shadow Tactics: Blades of the Shogun* — <https://en.wikipedia.org/wiki/Shadow_Tactics:_Blades_of_the_Shogun>
+- **`[R455]`** Wikipedia — *Smash TV* — <https://en.wikipedia.org/wiki/Smash_TV>
+- **`[R456]`** Wikipedia — *Soldiers: Heroes of World War II* — <https://en.wikipedia.org/wiki/Soldiers:_Heroes_of_World_War_II>
+- **`[R457]`** Wikipedia — Steam (service) — <https://en.wikipedia.org/wiki/Steam_%28service%29>
+- **`[R458]`** Wikipedia — *Sudden Strike* (video game) — <https://en.wikipedia.org/wiki/Sudden_Strike_(video_game>
+- **`[R459]`** Wikipedia (*American Revolt*) — <https://en.wikipedia.org/wiki/Syndicate:_American_Revolt>
+- **`[R460]`** Wikipedia (2026c), *Syndicate (1993 video game)* — <https://en.wikipedia.org/wiki/Syndicate_%281993_video_game%29>
+- **`[R461]`** Wikipedia: *Syndicate* (2012) — <https://en.wikipedia.org/wiki/Syndicate_%282012_video_game%29>
+- **`[R462]`** Wikipedia — *Syndicate* (1993 video game) — <https://en.wikipedia.org/wiki/Syndicate_(1993_video_game>
+- **`[R463]`** Wikipedia (*Syndicate*, 2012) — <https://en.wikipedia.org/wiki/Syndicate_(2012_video_game>
+- **`[R464]`** Wikipedia — *Syndicate Wars* — <https://en.wikipedia.org/wiki/Syndicate_Wars>
+- **`[R465]`** Wikipedia — *Synthetik: Legion Rising* — <https://en.wikipedia.org/wiki/Synthetik:_Legion_Rising>
+- **`[R466]`** Wikipedia (2026b), *The Chaos Engine* — <https://en.wikipedia.org/wiki/The_Chaos_Engine>
+- **`[R467]`** Wikipedia — *Thief: The Dark Project* — <https://en.wikipedia.org/wiki/Thief:_The_Dark_Project>
+- **`[R468]`** Wikipedia — Video Game Music (MOD/Tracker & *Cannon Fodder*) — <https://en.wikipedia.org/wiki/Video_game_music>
+- **`[R469]`** Wikipedia — Warhammer 40,000: Dawn of War — <https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War>
+- **`[R470]`** Wikipedia (2026d), *Warhammer 40,000: Dawn of War II* — <https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_II>
+- **`[R471]`** Wikipedia — Warhammer 40,000: Dawn of War II – Chaos Rising — <https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_II_%E2%80%93_Chaos_Rising>
+- **`[R472]`** Wikipedia — Warhammer 40,000: Dawn of War II – Retribution — <https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_II_%E2%80%93_Retribution>
+- **`[R473]`** DoW III Wiki — <https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_III>
+- **`[R474]`** Wikipedia — *X-COM: Apocalypse* — <https://en.wikipedia.org/wiki/X-COM:_Apocalypse>
+- **`[R475]`** Wikipedia: *XCOM: Enemy Unknown* — <https://en.wikipedia.org/wiki/XCOM:_Enemy_Unknown>
+- **`[R476]`** Family Game Squad — <https://familygamesquad.com/best-of-sega-genesis-games-gain-ground/>
+- **`[R477]`** Film Stories, 2023 — <https://filmstories.co.uk/features/syndicate-bullfrogs-dystopian-classic-at-30/>
+- **`[R478]`** Finger Guns — *Aliens: Dark Descent* Review (PS5) (2023) — <https://fingerguns.net/games/2023/06/27/aliens-dark-descent-review-ps5-game-over-man/>
+- **`[R479]`** Wikipedia FR — Grid Inventory — <https://fr.wikipedia.org/wiki/Soldiers:_Heroes_of_World_War_II>
+- **`[R480]`** GameCloud (2015), *Helldivers Review* — <https://gamecloud.net.au/review/helldivers>
+- **`[R481]`** GameDev.net — Godot Foundation W4 Games Console Porting Donation (Dec 2026) — <https://gamedev.net/news/7510-godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/>
+- **`[R482]`** GDT Solutions Archive — <https://gamedevtraum.com/en/game-and-app-development-with-unity/video-game-analysis/commandos-behind-enemy-lines-all-missions-passwords-and-gameplay/>
+- **`[R483]`** M10 — <https://gameranx.com/features/id/114539/article/shadow-tactics-walkthrough-mission-10-mount-tsuru-prison/>
+- **`[R484]`** M13 — <https://gameranx.com/features/id/115023/article/shadow-tactics-walkthrough-mission-13-sunpu-castle/>
+- **`[R485]`** M12 — <https://gamerwalkthroughs.com/shadow-tactics-blades-of-the-shogun/mission-12-myogi-pass/>
+- **`[R486]`** M5 — <https://gamerwalkthroughs.com/shadow-tactics-blades-of-the-shogun/mission-5-lord-yabus-palace/>
+- **`[R487]`** M9 — <https://gamerwalkthroughs.com/shadow-tactics-blades-of-the-shogun/mission-9-kage-samas-camp/>
+- **`[R488]`** GameSensor — Foxhole Steam Sales & Revenue Estimates — <https://gamesensor.info/app/505460>
+- **`[R489]`** GameSensor (2026). *Desperados III Steam estimates*. — <https://gamesensor.info/app/610370>
+- **`[R490]`** GameSphere (2026), *Commandos: Behind Enemy Lines (1998) PC Review* — <https://gamespheremagazine.com/2026/09/04/commandos-behind-enemy-lines-the-art-of-war-is-patience/>
+- **`[R491]`** Game World Observer (Feb 2024) — *Artificer Layoffs Half Its Staff* — <https://gameworldobserver.com/2024/02/01/artificer-layoffs-half-staff-devolver-showgunners>
+- **`[R492]`** Game World Observer, 2024 — <https://gameworldobserver.com/2024/05/14/helldivers-2-sales-12-million-copies-sony-fy23-report>
+- **`[R493]`** Arqade / Stack Exchange — Meaning of German Words in *Commandos* (2010) — <https://gaming.stackexchange.com/questions/7452/what-is-the-meaning-of-the-german-words-in-commandos>
+- **`[R494]`** GamingBolt (2025), *Commandos Origins Review — An Isometric Blast from the Past* — <https://gamingbolt.com/commandos-origins-review-an-isometric-blast-from-the-past>
+- **`[R495]`** Gaming Boulevard — Review: *Shadow Tactics: Blades of the Shogun* (Switch 2) (2026) — <https://gamingboulevard.com/2026/03/review-shadow-tactics-blades-of-the-shogun-nintendo-switch-2/>
+- **`[R496]`** GDC Vault — All Systems No: Learning from the Doomed Launch of 'Brigador' (2017) — <https://gdcvault.com/play/1024608/All-Systems-No-Learning-from>
+- **`[R497]`** God is a Geek (2023), *10 Desperados III tips to help you out in the Wild West* — <https://godisageek.com/2020/06/10-desperados-iii-tips-to-help-you-out-in-the-wild-west/>
+- **`[R498]`** Gold-Plated Games (2018), *Review: SYNTHETIK: Legion Rising* — <https://goldplatedgames.com/2018/12/15/review-synthetik-legion-rising/>
+- **`[R499]`** libsyndicate documentation (icculus.org, 2007) — <https://icculus.org/libsyndicate/libsyndicate.html>
+- **`[R500]`** IGF 2018 — <https://igf.com/entry/2018/strain-tactics/>
+- **`[R501]`** Syndicate (gog) — <https://images.gog-statics.com/05c7cd6c9189f79ed008907a1af9f1c66d0be0daf60b72629311d32b0cfc6231_ggvgm_2x.jpg>
+- **`[R502]`** Close Combat: A Bridge Too Far (gog) — <https://images.gog-statics.com/1937f35b72e7c24681f0f533365e09cf7e1896e7ba48e09f80597ecd189a6b51_ggvgm_2x.jpg>
+- **`[R503]`** Cannon Fodder (gog) — <https://images.gog-statics.com/349c4714dd9c5ac4ea3f2f062b1f78238d6660475dc59aabea023cc2569c1608_ggvgm_2x.jpg>
+- **`[R504]`** Cannon Fodder (gog) — <https://images.gog-statics.com/61602e554a7ffb86725f5a9200a10991f7aa97a7e7a4acdf4a2cf99538557869_ggvgm_2x.jpg>
+- **`[R505]`** Close Combat: A Bridge Too Far (gog) — <https://images.gog-statics.com/8ddf7e2ab07c98619df01e505e7187b477448d29c76e5df4ccf6b53b45be5748_ggvgm_2x.jpg>
+- **`[R506]`** Syndicate (gog) — <https://images.gog-statics.com/959ce4d6a09735e1c09084c320ddeea5ff0f3576198cc94d995f6110f7244921_ggvgm_2x.jpg>
+- **`[R507]`** Syndicate (gog) — <https://images.gog-statics.com/a9f9b1c6ee7c26d3aa7712240ef612010df2c41222e022f038c682d1eab2e901_ggvgm_2x.jpg>
+- **`[R508]`** Close Combat: A Bridge Too Far (gog) — <https://images.gog-statics.com/c08f5425f7cb12cc420ed2d3e66ab100a61bd706b8eb7fd586831e4881e37603_ggvgm_2x.jpg>
+- **`[R509]`** Cannon Fodder (gog) — <https://images.gog-statics.com/f8c7c37e832a2a42bd9194326366d08f9d156c0b1b8b1637abbeb07e6482c778_ggvgm_2x.jpg>
+- **`[R510]`** Jeff's Jaguar Jungle (2026), *Cannon Fodder Review (Atari Jaguar)* — <https://jungle.jvgs.net/rev_can.htm>
+- **`[R511]`** King Toko Equipment Guide — <https://kingtoko.com/2012/01/19/syndicate-game-guide-part-01-weapons-equipment-and-items/>
+- **`[R512]`** Kirk Hamilton Launch Impressions, Apr 2015 — <https://kotaku.com/a-tactical-pc-shooter-thats-like-battlefield-meets-hotl-1696604207>
+- **`[R513]`** Kotaku (2015), *Helldivers Is Like A Video Game Version Of Starship Troopers* — <https://kotaku.com/helldivers-is-like-the-video-game-version-of-starship-t-1689222322>
+- **`[R514]`** Phil Owen, Feb 2014 — <https://kotaku.com/helldivers-is-proof-that-friendly-fire-can-be-a-wonderf-1525866877>
+- **`[R515]`** Lilura1 DOS technical dossier — <https://lilura1.blogspot.com/2022/04/Syndicate-IBM-PC-MS-DOS-1993-Bullfrog-Productions-Sean-Cooper.html>
+- **`[R516]`** Material Design 3 (2026), *Touch targets — Accessibility designing* — <https://m3.material.io/foundations/designing/structure>
+- **`[R517]`** Markan (2026). *SYNTHETIK: Arena & Legion Rising estimates*. — <https://markan.games/games/984110-synthetik-arena/>
+- **`[R518]`** Marooners' Rock (2019), *Bad North: Jotunn Edition (Android) Review* — <https://maroonersrock.com/bad-north-jotunn-edition-android-review/>
+- **`[R519]`** MiniReview. *Bad North mobile pricing & UX notes*. — <https://minireview.io/rts/crying-suns/games-like>
+- **`[R520]`** MobileGamer.biz (Feb 2024) — *Inside Apple Arcade* — <https://mobilegamer.biz/inside-apple-arcade-axed-games-declining-payouts-disillusioned-studios-and-an-uncertain-future/>
+- **`[R521]`** Modern Wolf — Modern Wolf Proudly Announces *ZERO Sievert 2* (May 1, 2026) — <https://modernwolf.net/blog/modern-wolf-proudly-announces-zero-sievert-2>
+- **`[R522]`** Movies Games and Tech, 2022 — <https://moviesgamesandtech.com/2022/10/03/review-door-kickers-2/>
+- **`[R523]`** Xbox Wire, 2023 — <https://news.xbox.com/en-us/2023/08/22/shadow-gambit-the-cursed-crew-on-xbox-series-xs/>
+- **`[R524]`** Novy PR — <https://novyunlimited.com/project/strain-tactics/>
+- **`[R525]`** Overclock3D — <https://overclock3d.net/news/software/relic-refocus-on-new-projects-fails-to-hit-sales-targets-with-dawn-of-war-iii/>
+- **`[R526]`** Google Play — <https://play.google.com/store/apps/details?id=com.khg.doorkickers2>
+- **`[R527]`** Fagerholt & Lorentzon, 2009 — <https://publications.lib.chalmers.se/records/fulltext/111921.pdf>
+- **`[R528]`** Raijin.gg (2026). *Aliens: Dark Descent Steam Stats*. — <https://raijin.gg/app/1150440/Aliens_Dark_Descent>
+- **`[R529]`** Recast Navigation (2026), *Introduction — Recast & Detour* (Mikko Mononen) — <https://recastnav.com/md_Docs_2__1__Introduction.html>
+- **`[R530]`** Retro Archives port survey (2019) — <https://retroarchives.fr/cannon-fodder/>
+- **`[R531]`** Retro Games Manual — <https://retrogames.biz/games/amiga/chaos-engine/>
+- **`[R532]`** Wikipedia RU — Aliens: Dark Descent — <https://ru.wikipedia.org/wiki/Aliens:_Dark_Descent>
+- **`[R533]`** Spelskaparna (2019), *Episode 91: Dan Malone and Mattias Kylen* — <https://spelskaparna.com/episode/91/>
+- **`[R534]`** Steam Revenue Calculator. *Shadow Tactics (Boxleiter Estimate)*. — <https://steam-revenue-calculator.com/app/418240/shadow-tactics:-blades-of-the-shogun>
+- **`[R535]`** Steam Dashboard — HELLDIVERS 2 Player Count & Reviews (Dec 2026) — <https://steamdb.com/en/tools/steam-charts/helldivers-2>
+- **`[R536]`** Epic Games Store, 2023 — <https://store.epicgames.com/news/samurai-cowboys-and-the-tactical-legacy-of-mimimi-games?lang=uk>
+- **`[R537]`** Google Accessibility Help (2026), *Touch target size — Android accessibility Help* — <https://support.google.com/accessibility/android/answer/7101858?hl=en-GB>
+- **`[R538]`** Google Play Console Help (2026) — *Service Fees & Games Level Up* — <https://support.google.com/googleplay/android-developer/answer/16954621?hl=en>
+- **`[R539]`** Take on the NES Library — <https://takeontheneslibrary.com/finished/24-ikari-warriors/>
+- **`[R540]`** Taoteque, 2024 — <https://taoscribe.wordpress.com/tag/alien/>
+- **`[R541]`** The Cake Is a Lie — *Cannon Fodder*: War Has Never Been So Much Fun! (2015) — <https://thecakeisaliegaming.wordpress.com/2015/11/08/cannon-fodder-war-has-never-been-so-much-fun/>
+- **`[R542]`** The Codemasters Archive — *Cannon Fodder* Rights & Archive Entry — <https://thecodemastersarchive.co.uk/games/cannon-fodder/>
+- **`[R543]`** The King of Grabs — *Syndicate* (PC) Review (2022) — <https://thekingofgrabs.com/2022/06/01/syndicate-pc/>
+- **`[R544]`** King of Grabs — <https://thekingofgrabs.com/2022/12/03/the-chaos-engine-pc/>
+- **`[R545]`** The King of Grabs (2023a), *Cannon Fodder, 3DO* — <https://thekingofgrabs.com/2023/11/14/cannon-fodder-3do/>
+- **`[R546]`** The King of Grabs (2023b), *Cannon Fodder, Megadrive/Genesis* — <https://thekingofgrabs.com/2023/11/16/cannon-fodder-megadrive-genesis/>
+- **`[R547]`** This Is My Joystick! — <https://thisismyjoystick.com/reviews/review-alien-swarm/>
+- **`[R548]`** TV Tropes — <https://tvtropes.org/pmwiki/pmwiki.php/Characters/AliensDarkDescent>
+- **`[R549]`** TV Tropes — Helldivers II — <https://tvtropes.org/pmwiki/pmwiki.php/HelldiversII/TropesDToM>
+- **`[R550]`** TV Tropes — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/CloseCombat>
+- **`[R551]`** TV Tropes — *Commandos* Video Game Notes — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/Commandos>
+- **`[R552]`** VeryVeryGaming — <https://veryverygaming.wordpress.com/2019/01/22/sega-ages-gain-ground-switch-the-game-i-bought-a-switch-for/>
+- **`[R553]`** Vintage is the New Old — Retro Revisited: Cannon Fodder (Amiga) — <https://vitno.org/2018/03/21/retro-revisited-join-us-as-we-return-to-the-front-lines-with-cannon-fodder-for-the-commodore-amiga/>
+- **`[R554]`** Phenixx Gaming — *Door Kickers 2* Gets New Update and Mobile Port (Nov 30, 2026) — <https://web.phenixxgaming.com/2026/11/30/door-kickers-2-gets-new-update-and-mobile-port/>
+- **`[R555]`** Whatoplay — <https://whatoplay.com/games/strain-tactics/>
+- **`[R556]`** WN Hub — Key Success Factors for *ZERO Sievert* (Chris Zukowski Analysis Summary, 2023) — <https://wnhub.io/news/other/item-1533>
+- **`[R557]`** WN Hub — Commandos: Origins Released on Steam to Mixed Reviews (Apr 2025) — <https://wnhub.io/news/stores-and-publishing/item-47542>
+- **`[R558]`** Worthplaying — PC Review: *Shadow Tactics: Blades of the Shogun* (2017) — <https://worthplaying.com/article/2017/1/10/reviews/101896-pc-review-shadow-tactics-blades-of-the-shogun/>
+- **`[R559]`** Analog Stick Gaming (2023), *Aliens: Dark Descent Review* — <https://www.analogstickgaming.com/game-reviews/2023/6/25/aliens-dark-descent>
+- **`[R560]`** AppBrain (2026). *Door Kickers 2 for iPhone — Stats, Reviews & Downloads*. — <https://www.appbrain.com/appstore/door-kickers-2/ios-6817019580>
+- **`[R561]`** Arcade Attack — Pérez Dolset, 2019 — <https://www.arcadeattack.co.uk/ignacio-perez-dolset/>
+- **`[R562]`** Arcade Attack — Beltran de Heredia, 2020 — <https://www.arcadeattack.co.uk/jon-beltran-de-heredia/>
+- **`[R563]`** Audiokinetic — Wwise SDK 2026.1: Understanding Playback Limit and Priority — <https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=SDK&id=concept_advanced_settings.html>
+- **`[R564]`** A.V. Club, 2015 — <https://www.avclub.com/hotline-miami-2-wrong-number-reviewgore-bore>
+- **`[R565]`** AvP Galaxy (2023), *Aliens: Dark Descent (2023) — Info, Story & Reviews (Post-Launch Updates)* — <https://www.avpgalaxy.net/games/aliens-dark-descent/>
+- **`[R566]`** AvP Galaxy — Enemies — <https://www.avpgalaxy.net/games/aliens-dark-descent/enemies/>
+- **`[R567]`** Business Wire / Focus Entertainment (2023). *Q1 2023/24 Revenues: €38.6 M*. — <https://www.businesswire.com/news/home/20230720729639/en/Focus-Entertainment-Q1-202324-Revenues-%E2%82%AC38.6-M>
+- **`[R568]`** CombatSim (1998), *Commandos — Behind Enemy Lines Review* — <https://www.combatsim.com/review.php?id=81>
+- **`[R569]`** CCH Archive — <https://www.computinghistory.org.uk/cgi/archive.pl?type=Games&platform=&author=&publisher=Renegade&order=Date>
+- **`[R570]`** Console Creatures — <https://www.consolecreatures.com/mimimi-games-is-closing-its-doors/>
+- **`[R571]`** Creative Bloq — GameMaker GMRT Free for Commercial Use from 2027 (Oct 2026) — <https://www.creativebloq.com/news/gamemaker-will-let-indie-developers-sell-their-games-for-free-from-2027>
+- **`[R572]`** Daedalic FAQ — <https://www.daedalicsupport.com/en/games/shadow-tactics/>
+- **`[R573]`** Den of Geek, 2014 — <https://www.denofgeek.com/games/celebrating-syndicate-the-ultimate-videogame-dystopia/>
+- **`[R574]`** Greenlight — <https://www.deviantart.com/ukitakumuki/art/STRAIN-TACTICS%3A-Now-on-Greenlight%21-651882346>
+- **`[R575]`** Digitec — Do You Remember: Syndicate (Jan 2019) — <https://www.digitec.ch/en/page/do-you-remember-syndicate-10481>
+- **`[R576]`** DL-Sounds — Streamer-Safe Game Music: A Guide for Indie Developers (2026) — <https://www.dl-sounds.com/streamer-safe-game-music/>
+- **`[R577]`** DSOGaming — *Aliens: Dark Descent* PC Review (2023) — <https://www.dsogaming.com/special/reviews/aliens-dark-descent-pc-review/>
+- **`[R578]`** Focus Q1 2024/25 — <https://www.eqs-news.com/de/news/fr-regulatory/focus-entertainment-2024-25-first-quarter-revenue-of-e34-2m-driven-by-a-solid-back-catalogue-up-sharply-by-17/39989210-26b2-4453-b6c7-2d5bbf3d64a8>
+- **`[R579]`** Focus H1 2023/24 — <https://www.eqs-news.com/de/news/fr-regulatory/focus-entertainment-h1-2023-2024-results-strong-growth-in-revenue-and-lower-profitability/c9983e15-9381-49e8-8819-3f5446396b98_en>
+- **`[R580]`** ESRB Ratings Guide — <https://www.esrb.org/ratings-guide/>
+- **`[R581]`** Eurogamer Hub — <https://www.eurogamer.net/games/helldivers>
+- **`[R582]`** Eurogamer (2024). *Helldivers 2 review*. — <https://www.eurogamer.net/helldivers-2-review>
+- **`[R583]`** Eurogamer (2015), *Helldivers Review* — <https://www.eurogamer.net/helldivers-review>
+- **`[R584]`** Eurogamer (2013) — <https://www.eurogamer.net/heres-what-the-new-chaos-engine-looks-like>
+- **`[R585]`** Eurogamer — Never Been So Much Fun: The Making of *Cannon Fodder* (2013) — <https://www.eurogamer.net/never-been-so-much-fun-the-making-of-cannon-fodder>
+- **`[R586]`** Eurogamer — EGX Rezzed 2018: Best Games (Bad North) — <https://www.eurogamer.net/rezzed-2018-best-games-from-the-show-floor>
+- **`[R587]`** Eurogamer (2023), *Shadow Gambit: The Cursed Crew developer announces closure* — <https://www.eurogamer.net/shadow-gambit-the-cursed-crew-developer-announces-closure>
+- **`[R588]`** Eurogamer GFWL — <https://www.eurogamer.net/warhammer-40k-dawn-of-war-2-ditches-games-for-windows-live>
+- **`[R589]`** The Digital Antiquarian (2020) — <https://www.filfre.net/2020/09/bullfrog-after-populous/>
+- **`[R590]`** FMOD — Core API Managing Resources 2.04 (Virtual Voice System & CPU Performance) — <https://www.fmod.com/docs/2.04/api/managing-resources-in-the-core-api.html>
+- **`[R591]`** FMOD — Studio 2.04 Effect Reference (Compressor & Sidechain) — <https://www.fmod.com/docs/2.04/studio/effect-reference.html>
+- **`[R592]`** G2A News — Most Hated Game Mechanics (2026) — <https://www.g2a.com/news/features/gaming-entries/most-hated-game-mechanics/>
+- **`[R593]`** GameIndustry.com — Commandos: Origins Review (2025) — <https://www.gameindustry.com/reviews/game-review/commandos-origins-brings-its-classic-wwii-action-to-modern-gaming/>
+- **`[R594]`** Gamepressure Death Clock — <https://www.gamepressure.com/aliens-dark-descent/death-clock/zd10d26>
+- **`[R595]`** Gamepressure, 2023 — <https://www.gamepressure.com/aliens-dark-descent/how-to-get-rid-of-trauma/z810d12>
+- **`[R596]`** GamersTemple — <https://www.gamerstemple.com/games4/000698/000698g106.asp>
+- **`[R597]`** GamersTemple Walkthrough — <https://www.gamerstemple.com/games4/000698/000698g107.asp>
+- **`[R598]`** GamersTemple — <https://www.gamerstemple.com/games4/000698/000698g109.asp>
+- **`[R599]`** GamersTemple — <https://www.gamerstemple.com/games4/000698/000698g122.asp>
+- **`[R600]`** GamersTemple — <https://www.gamerstemple.com/games4/000698/000698g125.asp>
+- **`[R601]`** GamesIndustry.biz — A Closer Look at Raw Fury's Publishing Contract (2021) — <https://www.gamesindustry.biz/a-closer-look-at-raw-furys-publisher-agreement>
+- **`[R602]`** Christopher Dring interview, May 2024 — <https://www.gamesindustry.biz/arrowhead-games-we-want-to-be-the-next-from-software-or-blizzard>
+- **`[R603]`** GamesIndustry.biz, 2026a — <https://www.gamesindustry.biz/crowdfunding-is-fundamentally-a-marketing-and-a-community-exercise-what-developers-need-to-know-about-funding-a-game-with-kickstarter-in-2026>
+- **`[R604]`** GamesIndustry.biz — GameMaker Next-Gen Runtime GMRT Announcement (Oct 2026) — <https://www.gamesindustry.biz/gamemaker-to-make-its-next-generation-runtime-gmrt-free-for-commercial-use-in-january-2027>
+- **`[R605]`** GamesIndustry.biz, 2018 — <https://www.gamesindustry.biz/germany-relaxes-stance-on-nazi-symbols-in-video-games>
+- **`[R606]`** GamesIndustry.biz, 2026b — <https://www.gamesindustry.biz/griffin-gaming-partners-launches-100m-indie-dev-fund-led-by-hooded-horse-ceo-tim-bender>
+- **`[R607]`** GamesIndustry.biz — IWGB Game Workers Union Leads Manifesto on Generative AI Use (Nov 17, 2026) — <https://www.gamesindustry.biz/iwgb-game-workers-union-leads-manifesto-on-generative-ai-use-in-the-industry>
+- **`[R608]`** GamesIndustry.biz — Microsoft Confirms Game Pass Cannibalizes Sales (Feb 2023) — <https://www.gamesindustry.biz/microsoft-confirms-game-pass-cannibalizes-sales>
+- **`[R609]`** GamesIndustry.biz (2026). *Premium mobile games are back, with releases up 77% in 2025*. — <https://www.gamesindustry.biz/premium-mobile-games-are-back-with-releases-up-77-in-2025>
+- **`[R610]`** GamesMarket (2026). *How and Why Mimimi's Shadow Tactics Launches on Switch 2*. — <https://www.gamesmarket.global/how-and-why-mimimis-shadow-tactics-launches-on-switch-2/>
+- **`[R611]`** GamesMarket Global — Shadow Tactics & Aiko's Choice Switch 2 (Mar 2026) — <https://www.gamesmarket.global/shadow-tactics-blades-of-the-shogun-aikos-choice-switch-2/>
+- **`[R612]`** GameSpot Preview — <https://www.gamespot.com/articles/commandos-behind-enemy-lines-preview/1100-2558590/>
+- **`[R613]`** GameSpot (2002a), *Commandos 2: Men of Courage Review (PS2)* — <https://www.gamespot.com/reviews/commandos-2-men-of-courage-review/1900-2879150/>
+- **`[R614]`** GameSpot (2002b), *Commandos 2: Men of Courage Review (Xbox)* — <https://www.gamespot.com/reviews/commandos-2-men-of-courage-review/1900-2880839/>
+- **`[R615]`** GameSpot Review, 1998 — <https://www.gamespot.com/reviews/commandos-behind-enemy-lines-review/1900-2538454/>
+- **`[R616]`** GameSpot — *Desperados: Wanted Dead or Alive* Review (Scott Osborne, Jul 23, 2001) — <https://www.gamespot.com/reviews/desperados-wanted-dead-or-alive-review/1900-2795563/>
+- **`[R617]`** GameSpot — *Gain Ground* Review (2007) — <https://www.gamespot.com/reviews/gain-ground-review/1900-6168459/>
+- **`[R618]`** GameSpot — *Satellite Reign* Review (Don Saas, Sep 16, 2015) — <https://www.gamespot.com/reviews/satellite-reign-review/1900-6416244/>
+- **`[R619]`** GameSpot — <https://www.gamespot.com/reviews/shadow-tactics-blades-of-the-shogun-review/1900-6416593/>
+- **`[R620]`** GameSpot (2004), *Soldiers: Heroes of World War II Review* — <https://www.gamespot.com/reviews/soldiers-heroes-of-world-war-ii-review/1900-6101715/>
+- **`[R621]`** Games Press — <https://www.gamespress.com/A-Recently-Unemployed-Hero-Escapes-Financial-Ruin-through-Trading-in-T>
+- **`[R622]`** Games Press, Jan 21, 2025 — <https://www.gamespress.com/Soldiers-Heroes-of-World-War-II-Returns-in-a-Brand-New-Update>
+- **`[R623]`** Games Press / Modern Wolf (2024), *ZERO SIEVERT Reveals 1.0 October Launch Date* — <https://www.gamespress.com/ZERO-SIEVERT-REVEALS-10-OCTOBER-LAUNCH-DATE>
+- **`[R624]`** GamesRadar+ — <https://www.gamesradar.com/alien-swarm-review/>
+- **`[R625]`** Pilestedt Magicka design interview, Mar 2025 — <https://www.gamesradar.com/games/action/helldivers-2-boss-outlines-the-single-design-trick-that-eventually-led-to-his-breakout-success-this-works-i-think-were-gonna-be-rich-someday/>
+- **`[R626]`** GamesRadar+ (2025). *Helldivers 2 only had 20 devs when development began*. — <https://www.gamesradar.com/games/third-person-shooter/helldivers-2-only-had-20-devs-working-on-it-when-development-began-but-high-command-is-now-over-6-times-larger-and-has-continued-to-expand-since-launch/>
+- **`[R627]`** GamesUnit.de (2026) — <https://www.gamesunit.de/feed/jon-hare-returns-to-war-on-11th-november-237061.html>
+- **`[R628]`** GDC Vault — Elan Ruskin: AI-Driven Dynamic Dialog Through Fuzzy Pattern Matching (2012) — <https://www.gdcvault.com/play/1015317/ai-driven-dynamic-dialog-through>
+- **`[R629]`** Rolling Our Own Tech (GDC Vault) — <https://www.gdcvault.com/play/1023237/How-We-Won-GameDev-by>
+- **`[R630]`** Gearbrain (2024), *Master Top Strategies for Desperados III Success* — <https://www.gearbrain.com/desperadosiii-strategies-tips-wild-west-2670401780.html>
+- **`[R631]`** Hey Poor Player — <https://www.heypoorplayer.com/2020/07/25/8-bit-chronicles-ikari-warriors/>
+- **`[R632]`** IGN Review, 1998 — <https://www.ign.com/articles/1998/09/01/commandos-behind-enemy-lines>
+- **`[R633]`** IGN, 2004 — <https://www.ign.com/articles/2004/06/29/soldiers-heroes-of-world-war-ii>
+- **`[R634]`** IGN 1993 Walkthrough & Equipment Stats — <https://www.ign.com/articles/2005/03/08/syndicate-1993-walkthrough-594462>
+- **`[R635]`** IGN Wii VC (7.5/10) — <https://www.ign.com/articles/2007/02/09/gain-ground-review>
+- **`[R636]`** IGN Renovation — <https://www.ign.com/articles/2008/06/17/top-10-renovation-games>
+- **`[R637]`** IGN — <https://www.ign.com/articles/2009/02/17/warhammer-40000-dawn-of-war-ii-review>
+- **`[R638]`** IGN (2015), *Helldivers Review* — <https://www.ign.com/articles/2015/03/14/helldivers-review>
+- **`[R639]`** IGN — <https://www.ign.com/articles/2016/12/15/shadow-tactics-blades-of-the-shogun-review>
+- **`[R640]`** IGN Review, 2023 — <https://www.ign.com/articles/aliens-dark-descent-review>
+- **`[R641]`** May 2024 Sales Report — <https://www.ign.com/articles/helldivers-2-is-playstations-fastest-selling-game-of-all-time-with-over-12-million-sold-in-12-weeks>
+- **`[R642]`** IGN Classes, 2023 — <https://www.ign.com/wikis/aliens-dark-descent/Classes_Explained>
+- **`[R643]`** IGN Dead Hills, 2023 — <https://www.ign.com/wikis/aliens-dark-descent/Dead_Hills>
+- **`[R644]`** IGN Facing the Beast, 2023 — <https://www.ign.com/wikis/aliens-dark-descent/Facing_the_Beast>
+- **`[R645]`** IGN — Aliens: Dark Descent: How to Lower Infestation Level (2026) — <https://www.ign.com/wikis/aliens-dark-descent/How_to_Lower_Infestation_Level>
+- **`[R646]`** IGN, 2023b — <https://www.ign.com/wikis/aliens-dark-descent/How_to_Remove_Traumas>
+- **`[R647]`** IGN Olduvai, 2023 — <https://www.ign.com/wikis/aliens-dark-descent/Olduvai_Dig_Site>
+- **`[R648]`** IGN Walkthrough, 2023 — <https://www.ign.com/wikis/aliens-dark-descent/Walkthrough>
+- **`[R649]`** IGN Guide Pt. 1 — <https://www.ign.com/wikis/commandos-behind-enemy-lines/Commandos:_Behind_Enemy_Lines>
+- **`[R650]`** Part 2 (M11–M20) — <https://www.ign.com/wikis/commandos-behind-enemy-lines/Commandos:_Behind_Enemy_Lines_part_2>
+- **`[R651]`** IGN (2013), *Company of Heroes 2 Starter Guide* — <https://www.ign.com/wikis/company-of-heroes-2/Starter_Guide>
+- **`[R652]`** IGN Cheats — <https://www.ign.com/wikis/nes-cheats/Ikari_Warriors_Cheats>
+- **`[R653]`** Jump Dash Roll Review — <https://www.jumpdashroll.com/article/door-kickers-2-task-force-north-review>
+- **`[R654]`** Metacritic — *Cannon Fodder 3* (2012) — <https://www.metacritic.com/game/cannon-fodder-3/>
+- **`[R655]`** Metacritic — <https://www.metacritic.com/game/close-combat-a-bridge-too-far/details/>
+- **`[R656]`** Metacritic — *Commandos: Origins* (2025) — <https://www.metacritic.com/game/commandos-origins/>
+- **`[R657]`** Metacritic — *Desperados: Wanted Dead or Alive* (2001) — <https://www.metacritic.com/game/desperados-wanted-dead-or-alive/>
+- **`[R658]`** Metacritic — *Foxhole* (2017 / 2022) — <https://www.metacritic.com/game/foxhole/>
+- **`[R659]`** Metacritic — <https://www.metacritic.com/game/shadow-tactics-blades-of-the-shogun/>
+- **`[R660]`** Metacritic. *Strain Tactics Reviews*. — <https://www.metacritic.com/game/strain-tactics/>
+- **`[R661]`** Mimimi Games — Mimimi's Final Game (Aug 29, 2023) — <https://www.mimimi.games/our-final-game/>
+- **`[R662]`** Elite Mod Nexus — <https://www.nexusmods.com/dawnofwar2retribution/mods/1>
+- **`[R663]`** NL Arcade Archives — <https://www.nintendolife.com/games/switch-eshop/arcade_archives_ikari_warriors>
+- **`[R664]`** Sega Ages Guide — <https://www.nintendolife.com/guides/every-sega-ages-game-on-nintendo-switch-plus-our-top-picks>
+- **`[R665]`** Nintendo Classics NES — <https://www.nintendolife.com/news/2026/09/nintendo-expands-switch-onlines-nes-library-with-three-more-titles>
+- **`[R666]`** *SNK 40th Anniversary* — <https://www.nintendolife.com/reviews/nintendo-switch/snk_40th_anniversary_collection>
+- **`[R667]`** Nintendo Life (5/10) — <https://www.nintendolife.com/reviews/switch-eshop/sega_ages_gain_ground>
+- **`[R668]`** Noble Knight Games — Soldiers: Heroes of World War II Product Overview — <https://www.nobleknight.com/P/2147457261/Soldiers---Heroes-of-World-War-II>
+- **`[R669]`** Notebookcheck — Shadow Tactics 96% Positive Steam Review Coverage (Jul 2026) — <https://www.notebookcheck.net/This-stealth-tactics-hit-with-96-positive-reviews-is-under-4-on-Steam.1354776.0.html>
+- **`[R670]`** PC Gamer (2023), *Aliens: Dark Descent Review* — <https://www.pcgamer.com/aliens-dark-descent-review/>
+- **`[R671]`** PC Gamer — The Best Warhammer 40K Games Ranked (2026) — <https://www.pcgamer.com/best-warhammer-40k-games/>
+- **`[R672]`** PC Gamer, 2022 — <https://www.pcgamer.com/close-combat-5-remains-a-brilliant-wargame-two-decades-later/>
+- **`[R673]`** PC Gamer GFWL — <https://www.pcgamer.com/dawn-of-war-2-drops-games-for-windows-live/>
+- **`[R674]`** PC Gamer Surprise Launch Report — <https://www.pcgamer.com/door-kickers-2-gets-a-surprise-launch-after-fan-demands-release-the-damn-game/>
+- **`[R675]`** PC Gamer (2014), *Door Kickers Review* — <https://www.pcgamer.com/door-kickers-review/>
+- **`[R676]`** PC Gamer, 2025 — <https://www.pcgamer.com/games/fps/the-united-nations-asked-helldivers-2-studio-arrowhead-if-itd-give-a-talk-on-psychological-manipulation-could-we-brainwash-an-entire-community-to-fight-for-a-fascist-state-would-we-be-okay-with-that-turns-out-yeah/>
+- **`[R677]`** PC Gamer — <https://www.pcgamer.com/games/rts/dawn-of-war-2-review-2009/>
+- **`[R678]`** PC Gamer, 2024a — <https://www.pcgamer.com/games/third-person-shooter/helldivers-2-boss-says-the-studios-going-for-starship-troopers-without-the-plot-armour-and-nothing-captures-that-better-than-your-frantic-near-death-videos/>
+- **`[R679]`** PC Gamer — How Often Do We See Game Sequels Totally Shift Genres? (Feb 2026) — <https://www.pcgamer.com/gaming-industry/how-often-do-we-see-game-sequels-totally-shift-genres/>
+- **`[R680]`** PC Gamer, 2024b — <https://www.pcgamer.com/helldivers-2-lore/>
+- **`[R681]`** PC Gamer — *Helldivers 2* Review (2024) — <https://www.pcgamer.com/helldivers-2-review/>
+- **`[R682]`** PC Gamer — It's Finally Time to Try Foxhole Hitting 1.0 (Sep 2022) — <https://www.pcgamer.com/its-finally-time-to-try-foxhole-the-tremendous-war-mmo-hitting-10-tomorrow/>
+- **`[R683]`** PC Gamer — *Satellite Reign* Review (Andy Kelly, Aug 24, 2015) — <https://www.pcgamer.com/satellite-reign-review/>
+- **`[R684]`** PCG Closure — <https://www.pcgamer.com/shadow-tactics-developer-mimimi-games-shutting-down-working-on-increasingly-ambitious-games-took-a-heavy-personal-toll-on-us-and-our-families/>
+- **`[R685]`** PC Gamer — <https://www.pcgamer.com/shadow-tactics-review/>
+- **`[R686]`** PC Gamer, 2026 — <https://www.pcgamer.com/software/ai/data-analyst-finds-ai-stigma-on-steam-can-reduce-the-number-of-reviews-a-game-gets-by-around-53-percent-and-the-reviews-it-does-get-are-more-negative/>
+- **`[R687]`** PC Gamer, 2018 — <https://www.pcgamer.com/why-cracking-a-tough-mission-in-2014s-door-kickers-is-one-of-the-best-things-i-did-last-year/>
+- **`[R688]`** PCGamesN — *Door Kickers 2* 1.0 Launch Coverage (Feb 10, 2025) — <https://www.pcgamesn.com/door-kickers-2/steam-1-0-launch>
+- **`[R689]`** PCMag — <https://www.pcmag.com/news/the-worst-arcade-conversions-of-all-time>
+- **`[R690]`** PlayStationTrophies (2015), *Helldivers (PS4, PS3 & Vita) Trophy Guide & Road Map* — <https://www.playstationtrophies.org/game/helldivers/guide/>
+- **`[R691]`** PocketGamer.biz (2018). *Raw Fury boost / Bad North Switch quote*. — <https://www.pocketgamer.biz/indie-publisher-raw-fury-gets-55m-boost-from-nordisk-film-games/>
+- **`[R692]`** PocketGamer.biz (2026). *Top 30 Nordic Game Makers of 2026*. — <https://www.pocketgamer.biz/the-top-30-nordic-game-makers-of-2026/>
+- **`[R693]`** Pocket Gamer (2015), *Door Kickers busts its way onto mobile in May, starting with iPad* — <https://www.pocketgamer.com/door-kickers/door-kickers-busts-its-way-onto-mobile-in-may-starting-with-ipad/>
+- **`[R694]`** Pocket Gamer — <https://www.pocketgamer.com/strain-tactics/touch-dimensions-apocalyptic-strategy-game-strain-tactics-revealed-to-be-releasi/>
+- **`[R695]`** Point'n Think (Jul 2024) — *GFX47, Creator of No Plan B* — <https://www.pointnthink.fr/en/gfx37-no-plan-b/>
+- **`[R696]`** Pure Xbox (2023), *Aliens: Dark Descent Review (Xbox Series X|S)* — <https://www.purexbox.com/reviews/xbox-series-x/aliens-dark-descent>
+- **`[R697]`** Push Square — <https://www.pushsquare.com/games/ps4/helldivers>
+- **`[R698]`** Aug 1, 2023 Patch Notes — <https://www.reddit.com/r/AliensDarkDescent/comments/15fag1u/new_patch_brings_options_to_disable_the_death/>
+- **`[R699]`** r/doorkickers Classes — <https://www.reddit.com/r/doorkickers/comments/1ioux9l/making_modded_guns_available_on_other_team_ie/>
+- **`[R700]`** DK2 RMG Discussion, 2025 — <https://www.reddit.com/r/doorkickers/comments/1k5vqxm/procedurally_generated_campaign_map_mostly_all/>
+- **`[R701]`** DK2 Shotgun Thread — <https://www.reddit.com/r/doorkickers/comments/1omkifd/whats_the_point_of_the_breaching_shotgun/>
+- **`[R702]`** DK2 Hammer Thread — <https://www.reddit.com/r/doorkickers/comments/o15bgl/breaching_shotgun_vs_dynamic_hammer/>
+- **`[R703]`** r/doorkickers Classes — <https://www.reddit.com/r/doorkickers/comments/r9ndx1/i_just_got_2_what_are_the_uses_for_all_the/>
+- **`[R704]`** r/gamedev Custom C++ Engine Thread — <https://www.reddit.com/r/gamedev/comments/fr44ox/probably_dumb_but_we_keep_making_our_own/>
+- **`[R705]`** r/LV426, 2023 — <https://www.reddit.com/r/LV426/comments/14fpmrl/aliens_dark_descent_is_a_nightmare_fueled_rts_i/>
+- **`[R706]`** Reddit AMA / Plausible Concept (2018). *Bad North Switch Launch*. — <https://www.reddit.com/r/nintendo/comments/98vpli/hello_were_plausible_concept_the_developers/>
+- **`[R707]`** Relic Entertainment — Official Studio History (*Dawn of War II*) — <https://www.relic.com/>
+- **`[R708]`** Relic Entertainment — Game With Us / Dawn of War Franchise (Jun 2017) — <https://www.relic.com/article/8334>
+- **`[R709]`** Rock Paper Shotgun — *Aliens: Dark Descent* Review (2023) — <https://www.rockpapershotgun.com/aliens-dark-descent-review>
+- **`[R710]`** Rock Paper Shotgun (2016), *Pilot Mechs In Brigador's Chill Cityscape, Out Now* — <https://www.rockpapershotgun.com/brigador-released>
+- **`[R711]`** Rock Paper Shotgun (2020), *Desperados 3 Review* — <https://www.rockpapershotgun.com/desperados-3-review>
+- **`[R712]`** RPS AAR (Tim Stone, 2011) — <https://www.rockpapershotgun.com/heavily-engaged-close-combat-2>
+- **`[R713]`** Jim Rossignol Pre-Alpha, Jun 2011 — <https://www.rockpapershotgun.com/in-the-trenches-running-with-rifles>
+- **`[R714]`** Rock Paper Shotgun (2007) — <https://www.rockpapershotgun.com/retrospective-cannon-fodder>
+- **`[R715]`** Co-op Stealth Beta, Mar 2013 — <https://www.rockpapershotgun.com/running-with-rifles-is-also-creeping-with-rifles>
+- **`[R716]`** Rock Paper Shotgun — *Synthetik: Legion Rising* (Dominic Tarason, Oct 3, 2018) — <https://www.rockpapershotgun.com/synthetik-legion-rising-rogue-shooter>
+- **`[R717]`** The Flare Path endangers Rangers (2020) — <https://www.rockpapershotgun.com/the-flare-path-endangers-rangers>
+- **`[R718]`** RPS — <https://www.rockpapershotgun.com/wot-i-think-shadow-tactics-blades-of-the-shogun>
+- **`[R719]`** SAG-AFTRA — 2025 Interactive Media Video Game Agreement (Ratified July 9, 2025) — <https://www.sagaftra.org/contracts-industry-resources/interactive/2025-interactive-media-video-game-agreement>
+- **`[R720]`** Sega-16 (2016) — <https://www.sega-16.com/2016/01/side-by-side-the-chaos-engine-mega-drive-vs-amiga-cd32/>
+- **`[R721]`** Sega-16 (10/10) — <https://www.sega-16.com/2022/07/gain-ground/>
+- **`[R722]`** *The Bloody First* — <https://www.slitherine.com/game/close-combat-the-bloody-first>
+- **`[R723]`** Stray Spark Studio (2026), *Shipping a 60fps UE5 Game on Steam Deck and Handheld PCs* — <https://www.strayspark.studio/blog/shipping-60fps-ue5-steam-deck>
+- **`[R724]`** StraySpark — Steam's 2026 AI Disclosure Rules: Indie Developer Guide (Mar 25, 2026) — <https://www.strayspark.studio/blog/steam-ai-disclosure-rules-2026-indie-developer-guide>
+- **`[R725]`** TechPowerUp — Commandos: Origins Launching on PC, Consoles & Game Pass (Apr 2025) — <https://www.techpowerup.com/335199/commandos-origins-launching-tomorrow-on-pc-consoles>
+- **`[R726]`** TechRadar (2021), *The 50 best arcade games of all time, ever* — <https://www.techradar.com/news/best-arcade-games>
+- **`[R727]`** Time Extension — Tim Cain on Escort Quests (Dec 2025) — <https://www.timeextension.com/news/2025/12/ive-never-seen-a-review-asking-for-more-escort-quests-fallouts-creator-comments-on-why-escort-missions-are-rarely-done-well>
+- **`[R728]`** Tindalos Interactive — Official Studio Portfolio (*Aliens: Dark Descent* player base) — <https://www.tindalos-interactive.com/>
+- **`[R729]`** TrueAchievements, 2023 — <https://www.trueachievements.com/a395757/this-aint-no-picnic-achievement>
+- **`[R730]`** VICE / *Bitmap Brothers: Universe* (2016) — <https://www.vice.com/en/article/read-an-excerpt-from-the-bitmap-brothers-universe-on-the-creation-of-the-chaos-engine/>
+- **`[R731]`** Voice Crafters — GVAA Rate Guide 2026: Voice Over Rates & Costs — <https://www.voicecrafters.com/industry-standard-voice-over-rates/>
+- **`[R732]`** Wes Ellis (2026), *Brigador: Great Leader Is Dead, Solo Nobre Must Fall* — <https://www.wesellis.com/blog/brigador-review/>
+- **`[R733]`** Windows Central — The 'AI Stigma' Is Real and Severely Punishes Developers (June 23, 2026) — <https://www.windowscentral.com/gaming/pc-gaming/ai-game-development-stigma-study>
+- **`[R734]`** *Last Stand Arnhem* — <https://www6.slitherine.com/game/close-combat-last-stand-arnhem>
 
 ##### E. Storefronts, Telemetry, Screenshot Provenance & Market Analytics (182)
 
-- **`[R729]`** VG Insights — <https://app.sensortower.com/vgi/game/aliens-dark-descent>
-- **`[R730]`** Sensor Tower VGI — Bad North: Jotunn Edition (Estimate) — <https://app.sensortower.com/vgi/game/bad-north-jotunn-edition>
-- **`[R731]`** Sensor Tower VGI — Desperados III (Estimate) — <https://app.sensortower.com/vgi/game/desperados-iii>
-- **`[R732]`** Sensor Tower VGI — Door Kickers 2 (Estimate) — <https://app.sensortower.com/vgi/game/door-kickers-2>
-- **`[R733]`** Sensor Tower VGI — Shadow Tactics: Blades of the Shogun (Estimate) — <https://app.sensortower.com/vgi/game/shadow-tactics-blades-of-the-shogun>
-- **`[R734]`** AppInstitute (2026), *App design guide: UX, UI and usability rules* — <https://appinstitute.com/app-design-guide/>
-- **`[R735]`** AppInstitute — App Store Fees 2026 (Dec 2026) — <https://appinstitute.com/app-store-fees/>
-- **`[R736]`** Valve, 2008 — <https://cdn.fastly.steamstatic.com/apps/valve/2008/GDC2008_StylizationWithAPurpose_TF2.pdf>
-- **`[R737]`** Gamalytic — <https://gamalytic.com/developer/Mimimi%20Games>
-- **`[R738]`** Gamalytic — Aliens: Dark Descent (Estimate) — <https://gamalytic.com/game/1150440>
-- **`[R739]`** Gamalytic — ZERO Sievert (Estimate) — <https://gamalytic.com/game/1782120>
-- **`[R740]`** Gamalytic Table — <https://gamalytic.com/game/2950790>
-- **`[R741]`** Gamalytic — Shadow Tactics: Blades of the Shogun (Estimate) — <https://gamalytic.com/game/418240?utm_source=SteamDB>
-- **`[R742]`** Gamalytic — SYNTHETIK: Legion Rising (Estimate) — <https://gamalytic.com/game/528230>
-- **`[R743]`** Gamalytic — Desperados III (Estimate) — <https://gamalytic.com/game/610370>
-- **`[R744]`** Gamalytic (2026), *Bad North: Jotunn Edition Steam stats (Third-Party Estimates)* — <https://gamalytic.com/game/688420>
-- **`[R745]`** How To Market A Game, 2023 — <https://howtomarketagame.com/2023/01/18/how-a-pixel-art-shooter-achieved-a-million-dollar-launch-the-zero-sievert-story/>
-- **`[R746]`** How To Market A Game (2024). *What games are selling: Q2 Report*. — <https://howtomarketagame.com/2024/07/16/what-games-are-selling-q2-2024/>
-- **`[R747]`** How To Market A Game, 2026b — <https://howtomarketagame.com/2025/03/26/benchmarks-how-many-wishlists-can-i-get-from-steam-next-fest/>
-- **`[R748]`** How to Market a Game — What the Hell Happened in 2025? (Jan 2026) — <https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/>
-- **`[R749]`** How To Market A Game — How Sloppy Is the October 2026 Steam Next Fest (Oct 21, 2026) — <https://howtomarketagame.com/2026/10/21/how-sloppy-is-the-october-2026-steam-next-fest/>
-- **`[R750]`** Indie Wolverine — The Definitive Guide to Steam Wishlists, 2027 Edition (Dec 2026) — <https://indiewolverine.com/steam-wishlists-guide/>
-- **`[R751]`** GameDiscoverCo — How 'The Farmer Was Replaced' Hit 39,000% Revenue Increase at 1.0 (Oct 2025) — <https://newsletter.gamediscover.co/p/how-the-farmer-was-replaced-hit-39000>
-- **`[R752]`** Soldiers: Heroes of World War II (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11480/372743d56c56c6bf2ec61acc75396530ab4a8ae4/ss_372743d56c56c6bf2ec61acc75396530ab4a8ae4.1920x1080.jpg?t=1796147683>
-- **`[R753]`** Soldiers: Heroes of World War II (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11480/3fa6772f367a1048a19b6383a906dd203959f9f1/ss_3fa6772f367a1048a19b6383a906dd203959f9f1.1920x1080.jpg?t=1796147683>
-- **`[R754]`** Soldiers: Heroes of World War II (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11480/83afd8de19b16e9e9faab36548b2a4f942c19759/ss_83afd8de19b16e9e9faab36548b2a4f942c19759.1920x1080.jpg?t=1796147683>
-- **`[R755]`** Aliens: Dark Descent (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/ss_4023ef4f6c67b548db543896cb98afa27248051b.1920x1080.jpg?t=1757943677>
-- **`[R756]`** Aliens: Dark Descent (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/ss_613cab01d11c191e5edf899e45218282ba231b6c.1920x1080.jpg?t=1757943677>
-- **`[R757]`** Aliens: Dark Descent (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/ss_f07c797da1b6541c013296b76d60c0481b814ad4.1920x1080.jpg?t=1757943677>
-- **`[R758]`** Door Kickers 2: Task Force North (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239080/ss_373639e3ef26b508cfe82b6fa03440bd799dfd40.1920x1080.jpg?t=1788117500>
-- **`[R759]`** Door Kickers 2: Task Force North (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239080/ss_5cf03dc7a0ee5f05acef849354fea30309aa0d02.1920x1080.jpg?t=1788117500>
-- **`[R760]`** Door Kickers 2: Task Force North (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239080/ss_b5684cb21e49e1bfee6cbdfcd9384f8180a868b5.1920x1080.jpg?t=1788117500>
-- **`[R761]`** Commandos: Origins (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1479730/777ce488f1cd0909b5872584936cbf0bf7b0a337/ss_777ce488f1cd0909b5872584936cbf0bf7b0a337.1920x1080.jpg?t=1778060427>
-- **`[R762]`** Commandos: Origins (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1479730/c59463c15b0e20412cc94476eeb0693382696c15/ss_c59463c15b0e20412cc94476eeb0693382696c15.1920x1080.jpg?t=1778060427>
-- **`[R763]`** Warhammer 40,000: Dawn of War II (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15620/ss_a42253522436151ce21a90cae55ad4a845cbff01.1920x1080.jpg?t=1786145538>
-- **`[R764]`** Warhammer 40,000: Dawn of War II (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15620/ss_bff13558d11fc776b06c20771627b60ce01429c1.1920x1080.jpg?t=1786145538>
-- **`[R765]`** Warhammer 40,000: Dawn of War II (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15620/ss_deb46822f8c5349c25a7e52879f3a323a742b2c1.1920x1080.jpg?t=1786145538>
-- **`[R766]`** Zero Sievert (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/341f1ce1b0fc88db949e06ded75508a478d89ed0/ss_341f1ce1b0fc88db949e06ded75508a478d89ed0.1920x1080.jpg?t=1797961500>
-- **`[R767]`** Zero Sievert (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/74f9138ddb44d5a7e0420e6d01287a3bcefc731a/ss_74f9138ddb44d5a7e0420e6d01287a3bcefc731a.1920x1080.jpg?t=1797961500>
-- **`[R768]`** Hotline Miami (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219150/ss_263387d83df0626c58a484baa8f78f9394074b76.1920x1080.jpg?t=1785434922>
-- **`[R769]`** The Chaos Engine (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242530/ss_75a5fda85b94b7294b28d6723bdb4909add86244.1920x1080.jpg?t=1574864269>
-- **`[R770]`** The Chaos Engine (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242530/ss_968dbc31b8384f7098bd0c3b045b82547535d015.1920x1080.jpg?t=1574864269>
-- **`[R771]`** The Chaos Engine (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242530/ss_b8979e31b9443a126fa432556eefe1827516bf43.1920x1080.jpg?t=1574864269>
-- **`[R772]`** Door Kickers (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/248610/ss_9a58454a8a8ffe671b14af41dd8b3fe753e90792.1920x1080.jpg?t=1725309217>
-- **`[R773]`** Door Kickers (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/248610/ss_f04f558ff07359b15638db238a9e642421ea13f5.1920x1080.jpg?t=1725309217>
-- **`[R774]`** Running With Rifles (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270150/ss_28c0e9c5c755fffff57cea3503750324c3045f6a.1920x1080.jpg?t=1772982285>
-- **`[R775]`** Running With Rifles (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270150/ss_88483a17cabc86f6c3377cbe5e7aeeed8f878a08.1920x1080.jpg?t=1772982285>
-- **`[R776]`** Running With Rifles (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270150/ss_c8f0bb9e7c07d5dc96472b2b417e6315c4f86c6d.1920x1080.jpg?t=1772982285>
-- **`[R777]`** Brigador: Up-Armored Edition (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274500/ss_7ab2e1471731d2ddc2aaf41a5b1eb34d167ba816.1920x1080.jpg?t=1769686572>
-- **`[R778]`** Brigador: Up-Armored Edition (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274500/ss_dcf66caa6147d6007c112e83066ad7f359788b35.1920x1080.jpg?t=1769686572>
-- **`[R779]`** Helldivers (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394510/ss_1e2dd538ead2a2b0920065127e49e83bc1048c88.1920x1080.jpg?t=1750950223>
-- **`[R780]`** Helldivers (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394510/ss_487d792377661b10a8ed2a5765cfcfc6893f7dbb.1920x1080.jpg?t=1750950223>
-- **`[R781]`** Helldivers (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394510/ss_f7dc1a3299cb614797029b0d52894849c4ceafd2.1920x1080.jpg?t=1750950223>
-- **`[R782]`** Shadow Tactics: Blades of the Shogun (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_20cfb05c204a45fea2178c46c00d69b80cab2323.1920x1080.jpg?t=1789475696>
-- **`[R783]`** Shadow Tactics: Blades of the Shogun (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_410b4a15c97f1d27ab2e2e86bc7a1ffa1d175f3f.1920x1080.jpg?t=1789475696>
-- **`[R784]`** Shadow Tactics: Blades of the Shogun (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_44f896f63746d9743a6e8f6cb44fbe499e0cbd81.1920x1080.jpg?t=1789475696>
-- **`[R785]`** Foxhole (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505460/ss_1c1d60f0dd0c75837caca2aff1babf66401e7984.1920x1080.jpg?t=1793798545>
-- **`[R786]`** Foxhole (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505460/ss_77542d8a200d37995da0d394a40ad6e8f8077b1e.1920x1080.jpg?t=1793798545>
-- **`[R787]`** Synthetik: Legion Rising (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/528230/ss_0ba2e926a1799d81e1e9fadaa9d1f5b178eb8972.1920x1080.jpg?t=1792067993>
-- **`[R788]`** Synthetik: Legion Rising (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/528230/ss_9106672c29ac485fa7ee2f96701435b6aa1e28cc.1920x1080.jpg?t=1792067993>
-- **`[R789]`** Desperados III (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610370/ss_0278ff2c4d3a7bc4b2e2968f27b07db332d81edf.1920x1080.jpg?t=1725010859>
-- **`[R790]`** Desperados III (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610370/ss_85c798308bf1ca4583b6be1ad1fedec0568fba2c.1920x1080.jpg?t=1725010859>
-- **`[R791]`** Strain Tactics (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621810/ss_19167ef5e9c0f4334691f4cc21a4b23017cea360.1920x1080.jpg?t=1508843505>
-- **`[R792]`** Strain Tactics (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621810/ss_3ec86b66204a4c4fa3a5d220e9ebb5412f96676a.1920x1080.jpg?t=1508843505>
-- **`[R793]`** Strain Tactics (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621810/ss_b3581cc6aaa2cb517dc685759e8f3e1f26c709ff.1920x1080.jpg?t=1508843505>
-- **`[R794]`** Alien Swarm (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/630/ss_5ed4a9e439d1a0c8565fccfc0c1517c8e9d16782.1920x1080.jpg?t=1763407010>
-- **`[R795]`** Alien Swarm (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/630/ss_af9de9ae848cd98b099b636e917e8bd550998d32.1920x1080.jpg?t=1763407010>
-- **`[R796]`** Alien Swarm (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/630/ss_c95b51026c6523796a6d9fe6ddbfd31558d04af5.1920x1080.jpg?t=1763407010>
-- **`[R797]`** Commandos: Behind Enemy Lines (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6800/ss_248e33ced08e90e5985be7422979b6bc092214b0.1920x1080.jpg?t=1744213285>
-- **`[R798]`** Commandos: Behind Enemy Lines (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6800/ss_39f0e35e75e68d12efc1440b29f7592c6077c8f3.1920x1080.jpg?t=1744213285>
-- **`[R799]`** Commandos: Behind Enemy Lines (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6800/ss_dd7052fb13e576a100e26b0ec2ee7afac6d33b13.1920x1080.jpg?t=1744213285>
-- **`[R800]`** Bad North (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/688420/ss_3688deb4c6d5fb479068b924f086412ff2947f68.1920x1080.jpg?t=1792068496>
-- **`[R801]`** Bad North (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/688420/ss_8c3675db0a388f3717e530c93d0db27f526a5c0a.1920x1080.jpg?t=1792068496>
-- **`[R802]`** SteamCharts 563560 — <https://steamcharts.com/app/563560>
-- **`[R803]`** SteamCharts 630 — <https://steamcharts.com/app/630>
-- **`[R804]`** SteamDB 11480 Achievements — <https://steamdb.info/app/11480/stats/>
-- **`[R805]`** SteamDB. *Aliens: Dark Descent — Charts*. — <https://steamdb.info/app/1150440/charts/>
-- **`[R806]`** SteamDB Charts — <https://steamdb.info/app/1239080/charts/>
-- **`[R807]`** SteamDB Stats — <https://steamdb.info/app/1239080/stats/>
-- **`[R808]`** SteamDB — Shadow Gambit: The Cursed Crew Info — <https://steamdb.info/app/1545560/info/>
-- **`[R809]`** SteamDB — RUNNING WITH RIFLES Charts — <https://steamdb.info/app/270150/charts/>
-- **`[R810]`** SteamDB — HELLDIVERS Dive Harder Edition Charts — <https://steamdb.info/app/394510/charts/>
-- **`[R811]`** SteamDB — *Shadow Tactics: Blades of the Shogun* (third-party owner estimates) — <https://steamdb.info/app/418240/charts/>
-- **`[R812]`** SteamDB — SYNTHETIK: Legion Rising Charts — <https://steamdb.info/app/528230/charts/>
-- **`[R813]`** SteamDB — *Alien Swarm: Reactive Drop* Charts — <https://steamdb.info/app/563560/charts/>
-- **`[R814]`** SteamDB — <https://steamdb.info/app/621810/charts/>
-- **`[R815]`** SteamDB 630 — <https://steamdb.info/app/630/charts/>
-- **`[R816]`** Stats — <https://steamdb.info/app/630/stats/>
-- **`[R817]`** SteamDB Patch 1.98 — <https://steamdb.info/patchnotes/14628471/>
-- **`[R818]`** SteamDB — Door Kickers 2 1.0 Full Release Patch Notes (Feb 2025) — <https://steamdb.info/patchnotes/17307128/>
-- **`[R819]`** Focus Publisher — <https://steamdb.info/publisher/Focus+Entertainment/>
-- **`[R820]`** Soldiers: Heroes of World War II (steam) — <https://store.steampowered.com/app/11480/>
-- **`[R821]`** Steam App 11480 (*Enhanced Edition*) — <https://store.steampowered.com/app/11480/Soldiers_Heroes_of_World_War_II_Enhanced_Edition/>
-- **`[R822]`** Aliens: Dark Descent (steam) — <https://store.steampowered.com/app/1150440/>
-- **`[R823]`** Steam — *Aliens: Dark Descent* — <https://store.steampowered.com/app/1150440/Aliens_Dark_Descent/>
-- **`[R824]`** *EDELWEISS* App 1210750 — <https://store.steampowered.com/app/1210750/RUNNING_WITH_RIFLES_EDELWEISS/>
-- **`[R825]`** Door Kickers 2: Task Force North (steam) — <https://store.steampowered.com/app/1239080/>
-- **`[R826]`** Steam Store. *Door Kickers 2: Task Force North*. — <https://store.steampowered.com/app/1239080/Door_Kickers_2_Task_Force_North/>
-- **`[R827]`** Steam Store. *No Plan B: Tactical Planning*. — <https://store.steampowered.com/app/1269020/No_Plan_B_Tactical_Planning/>
-- **`[R828]`** Commandos: Origins (steam) — <https://store.steampowered.com/app/1479730/>
-- **`[R829]`** Steam Store. *Commandos: Origins*. — <https://store.steampowered.com/app/1479730/Commandos_Origins/>
-- **`[R830]`** Warhammer 40,000: Dawn of War II (steam) — <https://store.steampowered.com/app/15620/>
-- **`[R831]`** Steam 15620 — <https://store.steampowered.com/app/15620/Warhammer_40000_Dawn_of_War_II_Anniversary_Edition_Classic/>
-- **`[R832]`** Steam 1579380 — <https://store.steampowered.com/app/1579380/Shadow_Tactics_Aikos_Choice/>
-- **`[R833]`** Zero Sievert (steam) — <https://store.steampowered.com/app/1782120/>
-- **`[R834]`** Steam — *ZERO Sievert* Store Page (Modern Wolf) — <https://store.steampowered.com/app/1782120/ZERO_Sievert/>
-- **`[R835]`** *EASTERN FRONT* App 1962360 — <https://store.steampowered.com/app/1962360/RUNNING_WITH_RIFLES_EASTERN_FRONT/>
-- **`[R836]`** Hotline Miami (steam) — <https://store.steampowered.com/app/219150/>
-- **`[R837]`** Steam — *Hotline Miami* — <https://store.steampowered.com/app/219150/Hotline_Miami/>
-- **`[R838]`** The Chaos Engine (steam) — <https://store.steampowered.com/app/242530/>
-- **`[R839]`** Steam App 242530 — <https://store.steampowered.com/app/242530/The_Chaos_Engine/>
-- **`[R840]`** Steam App 244450 — <https://store.steampowered.com/app/244450/Men_of_War_Assault_Squad_2/>
-- **`[R841]`** Door Kickers (steam) — <https://store.steampowered.com/app/248610/>
-- **`[R842]`** Steam Store. *Door Kickers*. — <https://store.steampowered.com/app/248610/Door_Kickers/>
-- **`[R843]`** Steam — Intravenous 2 — <https://store.steampowered.com/app/2608270/Intravenous_2/>
-- **`[R844]`** Running With Rifles (steam) — <https://store.steampowered.com/app/270150/>
-- **`[R845]`** Steam Store. *RUNNING WITH RIFLES*. — <https://store.steampowered.com/app/270150/RUNNING_WITH_RIFLES/>
-- **`[R846]`** Brigador: Up-Armored Edition (steam) — <https://store.steampowered.com/app/274500/>
-- **`[R847]`** Steam 2916170 — <https://store.steampowered.com/app/2916170/Close_Combat_2_A_Bridge_Too_Far/>
-- **`[R848]`** Steam — *Thunder Tier One* — <https://store.steampowered.com/app/377300/Thunder_Tier_One/>
-- **`[R849]`** Helldivers (steam) — <https://store.steampowered.com/app/394510/>
-- **`[R850]`** Steam Store. *HELLDIVERS Dive Harder Edition*. — <https://store.steampowered.com/app/394510/HELLDIVERS_Dive_Harder_Edition/>
-- **`[R851]`** Steam App 400750 — <https://store.steampowered.com/app/400750/Call_to_Arms_Gates_of_Hell_Ostfront/>
-- **`[R852]`** Shadow Tactics: Blades of the Shogun (steam) — <https://store.steampowered.com/app/418240/>
-- **`[R853]`** Steam 418240 — <https://store.steampowered.com/app/418240/Shadow_Tactics_Blades_of_the_Shogun/>
-- **`[R854]`** Steam Store. *ZERO Sievert 2*. — <https://store.steampowered.com/app/4210060/ZERO_Sievert_2/>
-- **`[R855]`** Steam — *Robin Hood: The Legend of Sherwood* — <https://store.steampowered.com/app/46560/Robin_Hood_The_Legend_of_Sherwood/>
-- **`[R856]`** Foxhole (steam) — <https://store.steampowered.com/app/505460/>
-- **`[R857]`** Steam — *Foxhole* — <https://store.steampowered.com/app/505460/Foxhole/>
-- **`[R858]`** Synthetik: Legion Rising (steam) — <https://store.steampowered.com/app/528230/>
-- **`[R859]`** Steam — *SYNTHETIK: Legion Rising* — <https://store.steampowered.com/app/528230/SYNTHETIK_Legion_Rising/>
-- **`[R860]`** Steam — *Xenonauts 2* Store Page (Hooded Horse) — <https://store.steampowered.com/app/538030/Xenonauts_2/>
-- **`[R861]`** Steam — *Alien Swarm: Reactive Drop* Store Page — <https://store.steampowered.com/app/563560/Alien_Swarm_Reactive_Drop/>
-- **`[R862]`** Desperados III (steam) — <https://store.steampowered.com/app/610370/>
-- **`[R863]`** Steam Store (2017), *Strain Tactics — Touch Dimensions Interactive* — <https://store.steampowered.com/app/621810>
-- **`[R864]`** Strain Tactics (steam) — <https://store.steampowered.com/app/621810/>
-- **`[R865]`** Steam Store. *Strain Tactics*. — <https://store.steampowered.com/app/621810/Strain_Tactics/>
-- **`[R866]`** Alien Swarm (steam) — <https://store.steampowered.com/app/630/>
-- **`[R867]`** Steam 630 — <https://store.steampowered.com/app/630/Alien_Swarm/>
-- **`[R868]`** Commandos: Behind Enemy Lines (steam) — <https://store.steampowered.com/app/6800/>
-- **`[R869]`** Steam App 6800 — <https://store.steampowered.com/app/6800/Commandos_Behind_Enemy_Lines/>
-- **`[R870]`** Steam App 6810 — <https://store.steampowered.com/app/6810/Commandos_Beyond_the_Call_of_Duty/>
-- **`[R871]`** Bad North (steam) — <https://store.steampowered.com/app/688420/>
-- **`[R872]`** Steam Store. *Bad North: Jotunn Edition*. — <https://store.steampowered.com/app/688420/Bad_North_Jotunn_Edition/>
-- **`[R873]`** Steam 811880 — <https://store.steampowered.com/app/811880/Close_Combat_The_Bloody_First/>
-- **`[R874]`** Steam 936530 — <https://store.steampowered.com/app/936530/Close_Combat_Last_Stand_Arnhem/>
-- **`[R875]`** Steam: *Tactical Squad Creations* Bundle — <https://store.steampowered.com/bundle/33948/Tactical_Squad_Creations/>
-- **`[R876]`** Steam Announcements — Door Kickers 2 (2025), *Community Announcements (Patch v1.14)* — <https://store.steampowered.com/news/?appids=1239080&appgroupname=Door+Kickers+2&feed=steam_community_announcements>
-- **`[R877]`** Steam News — *Door Kickers 2: Task Force North* Community Announcements — <https://store.steampowered.com/news/?feed=steam_community_announcements&appids=1239080&appgroupname=Door+Kickers+2&enddate=1735718400>
-- **`[R878]`** Steam News — Door Kickers 2 v0.22 Suppressors, Co-op Sync & Replay Compatibility (2021) — <https://store.steampowered.com/news/app/1239080/view/5169564337045588920>
-- **`[R879]`** Steam News — Nov 2026 Mobile & Ja'Far Update — <https://store.steampowered.com/news/app/1239080/view/708915602349098461>
-- **`[R880]`** Steam News — Anvil Empires Devblog 1 (R2 Engine) — <https://store.steampowered.com/news/app/1373910/view/3678917974943854148>
-- **`[R881]`** Steam News — Commandos: Origins (2025), *Update 1.1 Patch Notes* — <https://store.steampowered.com/news/app/1479730/view/536599641627558024>
-- **`[R882]`** Steam News (Jun 2024). *ZERO Sievert Dev Update 2024 Vol.4*. — <https://store.steampowered.com/news/app/1782120/view/4184486168277811737>
-- **`[R883]`** Steam News — ZERO Sievert Patch 1.1.12 (GameMaker Upgrade & Workshop, 2025) — <https://store.steampowered.com/news/app/1782120/view/497193144876531925>
-- **`[R884]`** Steam News (Dec 2026). *ZERO Sievert 1.5 Official 4-Player Co-op*. — <https://store.steampowered.com/news/app/1782120/view/706665159038337533>
-- **`[R885]`** Steam News. *RUNNING WITH RIFLES News Hub*. — <https://store.steampowered.com/news/app/270150>
-- **`[R886]`** Update 1.78 / *EDELWEISS* — <https://store.steampowered.com/news/app/270150/view/2913224685348322068>
-- **`[R887]`** Update 1.92 / *EASTERN FRONT* — <https://store.steampowered.com/news/app/270150/view/3209386458064153916>
-- **`[R888]`** Steam News — Brigador (2023), *Explaining Brigador's Art Pipeline* — <https://store.steampowered.com/news/app/274500/view/3662024223190614902>
-- **`[R889]`** A New Hell Liberty Day Update, Oct 2018 — <https://store.steampowered.com/news/app/394510/view/3928784047052341892>
-- **`[R890]`** Steam News — SYNTHETIK: Legion Rising (2026), *Update 27 — Calibrated* — <https://store.steampowered.com/news/app/528230/view/693149828915399849>
-- **`[R891]`** Steam News — *Alien Swarm: Reactive Drop* Update & 2022 Player Statistics (Apr 20, 2023) — <https://store.steampowered.com/news/app/563560/view/3267945303133398273>
-- **`[R892]`** Patch Notes — <https://store.steampowered.com/news/app/621810/view/4580680095903273018>
-- **`[R893]`** Steam News — Bad North: Jotunn Edition Patch & Campaign Updates — <https://store.steampowered.com/news/posts/?appids=688420&appgroupname=Bad+North&enddate=1564003199>
-- **`[R894]`** Steam Announcements — <https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=1239080&appgroupname=Door+Kickers+2&enddate=1683790257>
-- **`[R895]`** Steam News — Door Kickers 2 (2021), *Workshop Release & 2000+ Entries Community Announcements* — <https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=1239080&enddate=1640162979>
-- **`[R896]`** Steam News — Running with Rifles (2021 Mod Moderation & Updates) — <https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=270150&enddate=1640196518>
-- **`[R897]`** Steam Community Announcement — <https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=901206%2C901190%2C33610%2C33600%2C33620%2C23490%2C33550%2C6830%2C33560%2C33520%2C5354%2C33510%2C33500%2C23430%2C23469%2C900863%2C23400%2C6840%2C6810%2C6800%2C33570%2C33580%2C900937%2C900860%2C900859%2C5234%2C23470%2C5191%2C5190%2C900719%2C900694%2C23480%2C23410&enddate=1461832965>
-- **`[R898]`** Steam News — Alien Swarm: Reactive Drop Patches — <https://store.steampowered.com/oldnews/?l=latam&appids=563560&appgroupname=Alien+Swarm%3A+Reactive+Drop&feed=steam_community_announcements>
-- **`[R899]`** SyncGTM — How Much Money Do Developers Make Per \$60 Game Sale (May 2026) — <https://syncgtm.com/blog/how-much-money-do-developers-make-per-game-video-game-sale-broke-down-60-dollars>
-- **`[R900]`** GOG Preservation Program listing — <https://www.gog.com/en/game/cannon_fodder>
-- **`[R901]`** GOG — <https://www.gog.com/en/game/close_combat_2_a_bridge_too_far>
-- **`[R902]`** GOG (2026), *Syndicate — Digital Release & Player Critiques* — <https://www.gog.com/en/game/syndicate>
-- **`[R903]`** GOG — <https://www.gog.com/en/game/the_chaos_engine>
-- **`[R904]`** Orbital Tech — How Much Does It Cost to Build an App: Honest 2026 Prices (Dec 2026) — <https://www.orbitaltechltd.com/insights/how-much-does-it-cost-to-build-an-app>
-- **`[R905]`** Steam Page Analyzer — How Much Does the Average Steam Game Make? (Nov 2026) — <https://www.steampageanalyzer.com/blog/how-much-does-steam-game-make>
-- **`[R906]`** Steam Page Analyzer — The Median Steam Game in 2026: A Data Portrait (Sep/Nov 2026) — <https://www.steampageanalyzer.com/blog/median-steam-game-2026>
-- **`[R907]`** Steam Page Analyzer (2026), *Steam Deck Optimization for Store Pages* — <https://www.steampageanalyzer.com/blog/steam-deck-store-page-optimization>
-- **`[R908]`** Steam Page Analyzer — Steam Revenue Share Explained (Dec 2026) — <https://www.steampageanalyzer.com/blog/steam-revenue-share-explained>
-- **`[R909]`** Trapster (2026). *Game Marketing KPIs for Steam*. — <https://www.trapster.gg/blog/game-marketing-kpis>
-- **`[R910]`** Trapster — How Much Do Indie Games Make on Steam? (Nov 2026) — <https://www.trapster.gg/blog/how-much-do-indie-games-make>
+- **`[R735]`** VG Insights — <https://app.sensortower.com/vgi/game/aliens-dark-descent>
+- **`[R736]`** Sensor Tower VGI — Bad North: Jotunn Edition (Estimate) — <https://app.sensortower.com/vgi/game/bad-north-jotunn-edition>
+- **`[R737]`** Sensor Tower VGI — Desperados III (Estimate) — <https://app.sensortower.com/vgi/game/desperados-iii>
+- **`[R738]`** Sensor Tower VGI — Door Kickers 2 (Estimate) — <https://app.sensortower.com/vgi/game/door-kickers-2>
+- **`[R739]`** Sensor Tower VGI — Shadow Tactics: Blades of the Shogun (Estimate) — <https://app.sensortower.com/vgi/game/shadow-tactics-blades-of-the-shogun>
+- **`[R740]`** AppInstitute (2026), *App design guide: UX, UI and usability rules* — <https://appinstitute.com/app-design-guide/>
+- **`[R741]`** AppInstitute — App Store Fees 2026 (Dec 2026) — <https://appinstitute.com/app-store-fees/>
+- **`[R742]`** Valve, 2008 — <https://cdn.fastly.steamstatic.com/apps/valve/2008/GDC2008_StylizationWithAPurpose_TF2.pdf>
+- **`[R743]`** Gamalytic — <https://gamalytic.com/developer/Mimimi%20Games>
+- **`[R744]`** Gamalytic — Aliens: Dark Descent (Estimate) — <https://gamalytic.com/game/1150440>
+- **`[R745]`** Gamalytic — ZERO Sievert (Estimate) — <https://gamalytic.com/game/1782120>
+- **`[R746]`** Gamalytic Table — <https://gamalytic.com/game/2950790>
+- **`[R747]`** Gamalytic — Shadow Tactics: Blades of the Shogun (Estimate) — <https://gamalytic.com/game/418240?utm_source=SteamDB>
+- **`[R748]`** Gamalytic — SYNTHETIK: Legion Rising (Estimate) — <https://gamalytic.com/game/528230>
+- **`[R749]`** Gamalytic — Desperados III (Estimate) — <https://gamalytic.com/game/610370>
+- **`[R750]`** Gamalytic (2026), *Bad North: Jotunn Edition Steam stats (Third-Party Estimates)* — <https://gamalytic.com/game/688420>
+- **`[R751]`** How To Market A Game, 2023 — <https://howtomarketagame.com/2023/01/18/how-a-pixel-art-shooter-achieved-a-million-dollar-launch-the-zero-sievert-story/>
+- **`[R752]`** How To Market A Game (2024). *What games are selling: Q2 Report*. — <https://howtomarketagame.com/2024/07/16/what-games-are-selling-q2-2024/>
+- **`[R753]`** How To Market A Game, 2026b — <https://howtomarketagame.com/2025/03/26/benchmarks-how-many-wishlists-can-i-get-from-steam-next-fest/>
+- **`[R754]`** How To Market A Game (Jan 2026) — *What the Hell Happened in 2025?* — <https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/>
+- **`[R755]`** How To Market A Game — How Sloppy Is the October 2026 Steam Next Fest (Oct 21, 2026) — <https://howtomarketagame.com/2026/10/21/how-sloppy-is-the-october-2026-steam-next-fest/>
+- **`[R756]`** Indie Wolverine — The Definitive Guide to Steam Wishlists, 2027 Edition (Dec 2026) — <https://indiewolverine.com/steam-wishlists-guide/>
+- **`[R757]`** GameDiscoverCo — How 'The Farmer Was Replaced' Hit 39,000% Revenue Increase at 1.0 (Oct 2025) — <https://newsletter.gamediscover.co/p/how-the-farmer-was-replaced-hit-39000>
+- **`[R758]`** Soldiers: Heroes of World War II (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11480/372743d56c56c6bf2ec61acc75396530ab4a8ae4/ss_372743d56c56c6bf2ec61acc75396530ab4a8ae4.1920x1080.jpg?t=1796147683>
+- **`[R759]`** Soldiers: Heroes of World War II (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11480/3fa6772f367a1048a19b6383a906dd203959f9f1/ss_3fa6772f367a1048a19b6383a906dd203959f9f1.1920x1080.jpg?t=1796147683>
+- **`[R760]`** Soldiers: Heroes of World War II (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11480/83afd8de19b16e9e9faab36548b2a4f942c19759/ss_83afd8de19b16e9e9faab36548b2a4f942c19759.1920x1080.jpg?t=1796147683>
+- **`[R761]`** Aliens: Dark Descent (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/ss_4023ef4f6c67b548db543896cb98afa27248051b.1920x1080.jpg?t=1757943677>
+- **`[R762]`** Aliens: Dark Descent (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/ss_613cab01d11c191e5edf899e45218282ba231b6c.1920x1080.jpg?t=1757943677>
+- **`[R763]`** Aliens: Dark Descent (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/ss_f07c797da1b6541c013296b76d60c0481b814ad4.1920x1080.jpg?t=1757943677>
+- **`[R764]`** Door Kickers 2: Task Force North (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239080/ss_373639e3ef26b508cfe82b6fa03440bd799dfd40.1920x1080.jpg?t=1788117500>
+- **`[R765]`** Door Kickers 2: Task Force North (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239080/ss_5cf03dc7a0ee5f05acef849354fea30309aa0d02.1920x1080.jpg?t=1788117500>
+- **`[R766]`** Door Kickers 2: Task Force North (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239080/ss_b5684cb21e49e1bfee6cbdfcd9384f8180a868b5.1920x1080.jpg?t=1788117500>
+- **`[R767]`** Commandos: Origins (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1479730/777ce488f1cd0909b5872584936cbf0bf7b0a337/ss_777ce488f1cd0909b5872584936cbf0bf7b0a337.1920x1080.jpg?t=1778060427>
+- **`[R768]`** Commandos: Origins (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1479730/c59463c15b0e20412cc94476eeb0693382696c15/ss_c59463c15b0e20412cc94476eeb0693382696c15.1920x1080.jpg?t=1778060427>
+- **`[R769]`** Warhammer 40,000: Dawn of War II (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15620/ss_a42253522436151ce21a90cae55ad4a845cbff01.1920x1080.jpg?t=1786145538>
+- **`[R770]`** Warhammer 40,000: Dawn of War II (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15620/ss_bff13558d11fc776b06c20771627b60ce01429c1.1920x1080.jpg?t=1786145538>
+- **`[R771]`** Warhammer 40,000: Dawn of War II (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15620/ss_deb46822f8c5349c25a7e52879f3a323a742b2c1.1920x1080.jpg?t=1786145538>
+- **`[R772]`** Zero Sievert (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/341f1ce1b0fc88db949e06ded75508a478d89ed0/ss_341f1ce1b0fc88db949e06ded75508a478d89ed0.1920x1080.jpg?t=1797961500>
+- **`[R773]`** Zero Sievert (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/74f9138ddb44d5a7e0420e6d01287a3bcefc731a/ss_74f9138ddb44d5a7e0420e6d01287a3bcefc731a.1920x1080.jpg?t=1797961500>
+- **`[R774]`** Hotline Miami (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219150/ss_263387d83df0626c58a484baa8f78f9394074b76.1920x1080.jpg?t=1785434922>
+- **`[R775]`** The Chaos Engine (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242530/ss_75a5fda85b94b7294b28d6723bdb4909add86244.1920x1080.jpg?t=1574864269>
+- **`[R776]`** The Chaos Engine (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242530/ss_968dbc31b8384f7098bd0c3b045b82547535d015.1920x1080.jpg?t=1574864269>
+- **`[R777]`** The Chaos Engine (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242530/ss_b8979e31b9443a126fa432556eefe1827516bf43.1920x1080.jpg?t=1574864269>
+- **`[R778]`** Door Kickers (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/248610/ss_9a58454a8a8ffe671b14af41dd8b3fe753e90792.1920x1080.jpg?t=1725309217>
+- **`[R779]`** Door Kickers (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/248610/ss_f04f558ff07359b15638db238a9e642421ea13f5.1920x1080.jpg?t=1725309217>
+- **`[R780]`** Running With Rifles (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270150/ss_28c0e9c5c755fffff57cea3503750324c3045f6a.1920x1080.jpg?t=1772982285>
+- **`[R781]`** Running With Rifles (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270150/ss_88483a17cabc86f6c3377cbe5e7aeeed8f878a08.1920x1080.jpg?t=1772982285>
+- **`[R782]`** Running With Rifles (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270150/ss_c8f0bb9e7c07d5dc96472b2b417e6315c4f86c6d.1920x1080.jpg?t=1772982285>
+- **`[R783]`** Brigador: Up-Armored Edition (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274500/ss_7ab2e1471731d2ddc2aaf41a5b1eb34d167ba816.1920x1080.jpg?t=1769686572>
+- **`[R784]`** Brigador: Up-Armored Edition (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274500/ss_dcf66caa6147d6007c112e83066ad7f359788b35.1920x1080.jpg?t=1769686572>
+- **`[R785]`** Helldivers (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394510/ss_1e2dd538ead2a2b0920065127e49e83bc1048c88.1920x1080.jpg?t=1750950223>
+- **`[R786]`** Helldivers (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394510/ss_487d792377661b10a8ed2a5765cfcfc6893f7dbb.1920x1080.jpg?t=1750950223>
+- **`[R787]`** Helldivers (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394510/ss_f7dc1a3299cb614797029b0d52894849c4ceafd2.1920x1080.jpg?t=1750950223>
+- **`[R788]`** Shadow Tactics: Blades of the Shogun (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_20cfb05c204a45fea2178c46c00d69b80cab2323.1920x1080.jpg?t=1789475696>
+- **`[R789]`** Shadow Tactics: Blades of the Shogun (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_410b4a15c97f1d27ab2e2e86bc7a1ffa1d175f3f.1920x1080.jpg?t=1789475696>
+- **`[R790]`** Shadow Tactics: Blades of the Shogun (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_44f896f63746d9743a6e8f6cb44fbe499e0cbd81.1920x1080.jpg?t=1789475696>
+- **`[R791]`** Foxhole (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505460/ss_1c1d60f0dd0c75837caca2aff1babf66401e7984.1920x1080.jpg?t=1793798545>
+- **`[R792]`** Foxhole (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505460/ss_77542d8a200d37995da0d394a40ad6e8f8077b1e.1920x1080.jpg?t=1793798545>
+- **`[R793]`** Synthetik: Legion Rising (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/528230/ss_0ba2e926a1799d81e1e9fadaa9d1f5b178eb8972.1920x1080.jpg?t=1792067993>
+- **`[R794]`** Synthetik: Legion Rising (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/528230/ss_9106672c29ac485fa7ee2f96701435b6aa1e28cc.1920x1080.jpg?t=1792067993>
+- **`[R795]`** Desperados III (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610370/ss_0278ff2c4d3a7bc4b2e2968f27b07db332d81edf.1920x1080.jpg?t=1725010859>
+- **`[R796]`** Desperados III (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610370/ss_85c798308bf1ca4583b6be1ad1fedec0568fba2c.1920x1080.jpg?t=1725010859>
+- **`[R797]`** Strain Tactics (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621810/ss_19167ef5e9c0f4334691f4cc21a4b23017cea360.1920x1080.jpg?t=1508843505>
+- **`[R798]`** Strain Tactics (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621810/ss_3ec86b66204a4c4fa3a5d220e9ebb5412f96676a.1920x1080.jpg?t=1508843505>
+- **`[R799]`** Strain Tactics (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621810/ss_b3581cc6aaa2cb517dc685759e8f3e1f26c709ff.1920x1080.jpg?t=1508843505>
+- **`[R800]`** Alien Swarm (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/630/ss_5ed4a9e439d1a0c8565fccfc0c1517c8e9d16782.1920x1080.jpg?t=1763407010>
+- **`[R801]`** Alien Swarm (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/630/ss_af9de9ae848cd98b099b636e917e8bd550998d32.1920x1080.jpg?t=1763407010>
+- **`[R802]`** Alien Swarm (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/630/ss_c95b51026c6523796a6d9fe6ddbfd31558d04af5.1920x1080.jpg?t=1763407010>
+- **`[R803]`** Commandos: Behind Enemy Lines (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6800/ss_248e33ced08e90e5985be7422979b6bc092214b0.1920x1080.jpg?t=1744213285>
+- **`[R804]`** Commandos: Behind Enemy Lines (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6800/ss_39f0e35e75e68d12efc1440b29f7592c6077c8f3.1920x1080.jpg?t=1744213285>
+- **`[R805]`** Commandos: Behind Enemy Lines (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6800/ss_dd7052fb13e576a100e26b0ec2ee7afac6d33b13.1920x1080.jpg?t=1744213285>
+- **`[R806]`** Bad North (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/688420/ss_3688deb4c6d5fb479068b924f086412ff2947f68.1920x1080.jpg?t=1792068496>
+- **`[R807]`** Bad North (steam) — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/688420/ss_8c3675db0a388f3717e530c93d0db27f526a5c0a.1920x1080.jpg?t=1792068496>
+- **`[R808]`** SteamCharts 563560 — <https://steamcharts.com/app/563560>
+- **`[R809]`** SteamCharts 630 — <https://steamcharts.com/app/630>
+- **`[R810]`** SteamDB 11480 Achievements — <https://steamdb.info/app/11480/stats/>
+- **`[R811]`** SteamDB. *Aliens: Dark Descent — Charts*. — <https://steamdb.info/app/1150440/charts/>
+- **`[R812]`** SteamDB Charts — <https://steamdb.info/app/1239080/charts/>
+- **`[R813]`** SteamDB Stats — <https://steamdb.info/app/1239080/stats/>
+- **`[R814]`** SteamDB — Shadow Gambit: The Cursed Crew Info — <https://steamdb.info/app/1545560/info/>
+- **`[R815]`** SteamDB — RUNNING WITH RIFLES Charts — <https://steamdb.info/app/270150/charts/>
+- **`[R816]`** SteamDB — HELLDIVERS Dive Harder Edition Charts — <https://steamdb.info/app/394510/charts/>
+- **`[R817]`** SteamDB — *Shadow Tactics: Blades of the Shogun* (third-party owner estimates) — <https://steamdb.info/app/418240/charts/>
+- **`[R818]`** SteamDB — SYNTHETIK: Legion Rising Charts — <https://steamdb.info/app/528230/charts/>
+- **`[R819]`** SteamDB — *Alien Swarm: Reactive Drop* Charts — <https://steamdb.info/app/563560/charts/>
+- **`[R820]`** SteamDB — <https://steamdb.info/app/621810/charts/>
+- **`[R821]`** SteamDB 630 — <https://steamdb.info/app/630/charts/>
+- **`[R822]`** Stats — <https://steamdb.info/app/630/stats/>
+- **`[R823]`** SteamDB Patch 1.98 — <https://steamdb.info/patchnotes/14628471/>
+- **`[R824]`** SteamDB — Door Kickers 2 1.0 Full Release Patch Notes (Feb 2025) — <https://steamdb.info/patchnotes/17307128/>
+- **`[R825]`** Focus Publisher — <https://steamdb.info/publisher/Focus+Entertainment/>
+- **`[R826]`** Soldiers: Heroes of World War II (steam) — <https://store.steampowered.com/app/11480/>
+- **`[R827]`** Steam App 11480 (*Enhanced Edition*) — <https://store.steampowered.com/app/11480/Soldiers_Heroes_of_World_War_II_Enhanced_Edition/>
+- **`[R828]`** Aliens: Dark Descent (steam) — <https://store.steampowered.com/app/1150440/>
+- **`[R829]`** Steam Store — *Aliens: Dark Descent* — <https://store.steampowered.com/app/1150440/Aliens_Dark_Descent/>
+- **`[R830]`** *EDELWEISS* App 1210750 — <https://store.steampowered.com/app/1210750/RUNNING_WITH_RIFLES_EDELWEISS/>
+- **`[R831]`** Door Kickers 2: Task Force North (steam) — <https://store.steampowered.com/app/1239080/>
+- **`[R832]`** Steam Store. *Door Kickers 2: Task Force North*. — <https://store.steampowered.com/app/1239080/Door_Kickers_2_Task_Force_North/>
+- **`[R833]`** Steam Store. *No Plan B: Tactical Planning*. — <https://store.steampowered.com/app/1269020/No_Plan_B_Tactical_Planning/>
+- **`[R834]`** Commandos: Origins (steam) — <https://store.steampowered.com/app/1479730/>
+- **`[R835]`** Steam Store. *Commandos: Origins*. — <https://store.steampowered.com/app/1479730/Commandos_Origins/>
+- **`[R836]`** Warhammer 40,000: Dawn of War II (steam) — <https://store.steampowered.com/app/15620/>
+- **`[R837]`** Steam 15620 — <https://store.steampowered.com/app/15620/Warhammer_40000_Dawn_of_War_II_Anniversary_Edition_Classic/>
+- **`[R838]`** Steam 1579380 — <https://store.steampowered.com/app/1579380/Shadow_Tactics_Aikos_Choice/>
+- **`[R839]`** Zero Sievert (steam) — <https://store.steampowered.com/app/1782120/>
+- **`[R840]`** Steam — *ZERO Sievert* Store Page (Modern Wolf) — <https://store.steampowered.com/app/1782120/ZERO_Sievert/>
+- **`[R841]`** *EASTERN FRONT* App 1962360 — <https://store.steampowered.com/app/1962360/RUNNING_WITH_RIFLES_EASTERN_FRONT/>
+- **`[R842]`** Hotline Miami (steam) — <https://store.steampowered.com/app/219150/>
+- **`[R843]`** Steam — *Hotline Miami* — <https://store.steampowered.com/app/219150/Hotline_Miami/>
+- **`[R844]`** The Chaos Engine (steam) — <https://store.steampowered.com/app/242530/>
+- **`[R845]`** Steam App 242530 — <https://store.steampowered.com/app/242530/The_Chaos_Engine/>
+- **`[R846]`** Steam App 244450 — <https://store.steampowered.com/app/244450/Men_of_War_Assault_Squad_2/>
+- **`[R847]`** Door Kickers (steam) — <https://store.steampowered.com/app/248610/>
+- **`[R848]`** Steam Store. *Door Kickers*. — <https://store.steampowered.com/app/248610/Door_Kickers/>
+- **`[R849]`** Steam — Intravenous 2 — <https://store.steampowered.com/app/2608270/Intravenous_2/>
+- **`[R850]`** Running With Rifles (steam) — <https://store.steampowered.com/app/270150/>
+- **`[R851]`** Steam Store. *RUNNING WITH RIFLES*. — <https://store.steampowered.com/app/270150/RUNNING_WITH_RIFLES/>
+- **`[R852]`** Brigador: Up-Armored Edition (steam) — <https://store.steampowered.com/app/274500/>
+- **`[R853]`** Steam 2916170 — <https://store.steampowered.com/app/2916170/Close_Combat_2_A_Bridge_Too_Far/>
+- **`[R854]`** Steam — *Thunder Tier One* — <https://store.steampowered.com/app/377300/Thunder_Tier_One/>
+- **`[R855]`** Helldivers (steam) — <https://store.steampowered.com/app/394510/>
+- **`[R856]`** Steam Store. *HELLDIVERS Dive Harder Edition*. — <https://store.steampowered.com/app/394510/HELLDIVERS_Dive_Harder_Edition/>
+- **`[R857]`** Steam App 400750 — <https://store.steampowered.com/app/400750/Call_to_Arms_Gates_of_Hell_Ostfront/>
+- **`[R858]`** Shadow Tactics: Blades of the Shogun (steam) — <https://store.steampowered.com/app/418240/>
+- **`[R859]`** Steam 418240 — <https://store.steampowered.com/app/418240/Shadow_Tactics_Blades_of_the_Shogun/>
+- **`[R860]`** Steam Store. *ZERO Sievert 2*. — <https://store.steampowered.com/app/4210060/ZERO_Sievert_2/>
+- **`[R861]`** Steam — *Robin Hood: The Legend of Sherwood* — <https://store.steampowered.com/app/46560/Robin_Hood_The_Legend_of_Sherwood/>
+- **`[R862]`** Foxhole (steam) — <https://store.steampowered.com/app/505460/>
+- **`[R863]`** Steam — *Foxhole* — <https://store.steampowered.com/app/505460/Foxhole/>
+- **`[R864]`** Synthetik: Legion Rising (steam) — <https://store.steampowered.com/app/528230/>
+- **`[R865]`** Steam Store — *SYNTHETIK: Legion Rising* — <https://store.steampowered.com/app/528230/SYNTHETIK_Legion_Rising/>
+- **`[R866]`** Steam — *Xenonauts 2* Store Page (Hooded Horse) — <https://store.steampowered.com/app/538030/Xenonauts_2/>
+- **`[R867]`** Steam — *Alien Swarm: Reactive Drop* Store Page — <https://store.steampowered.com/app/563560/Alien_Swarm_Reactive_Drop/>
+- **`[R868]`** Desperados III (steam) — <https://store.steampowered.com/app/610370/>
+- **`[R869]`** Steam Store (2017), *Strain Tactics — Touch Dimensions Interactive* — <https://store.steampowered.com/app/621810>
+- **`[R870]`** Strain Tactics (steam) — <https://store.steampowered.com/app/621810/>
+- **`[R871]`** Steam Store. *Strain Tactics*. — <https://store.steampowered.com/app/621810/Strain_Tactics/>
+- **`[R872]`** Alien Swarm (steam) — <https://store.steampowered.com/app/630/>
+- **`[R873]`** Steam 630 — <https://store.steampowered.com/app/630/Alien_Swarm/>
+- **`[R874]`** Commandos: Behind Enemy Lines (steam) — <https://store.steampowered.com/app/6800/>
+- **`[R875]`** Steam App 6800 — <https://store.steampowered.com/app/6800/Commandos_Behind_Enemy_Lines/>
+- **`[R876]`** Steam App 6810 — <https://store.steampowered.com/app/6810/Commandos_Beyond_the_Call_of_Duty/>
+- **`[R877]`** Bad North (steam) — <https://store.steampowered.com/app/688420/>
+- **`[R878]`** Steam Store. *Bad North: Jotunn Edition*. — <https://store.steampowered.com/app/688420/Bad_North_Jotunn_Edition/>
+- **`[R879]`** Steam 811880 — <https://store.steampowered.com/app/811880/Close_Combat_The_Bloody_First/>
+- **`[R880]`** Steam 936530 — <https://store.steampowered.com/app/936530/Close_Combat_Last_Stand_Arnhem/>
+- **`[R881]`** Steam: *Tactical Squad Creations* Bundle — <https://store.steampowered.com/bundle/33948/Tactical_Squad_Creations/>
+- **`[R882]`** Steam Announcements — Door Kickers 2 (2025), *Community Announcements (Patch v1.14)* — <https://store.steampowered.com/news/?appids=1239080&appgroupname=Door+Kickers+2&feed=steam_community_announcements>
+- **`[R883]`** Steam News — *Door Kickers 2: Task Force North* Community Announcements — <https://store.steampowered.com/news/?feed=steam_community_announcements&appids=1239080&appgroupname=Door+Kickers+2&enddate=1735718400>
+- **`[R884]`** Steam News — Door Kickers 2 v0.22 Suppressors, Co-op Sync & Replay Compatibility (2021) — <https://store.steampowered.com/news/app/1239080/view/5169564337045588920>
+- **`[R885]`** Steam News — Nov 2026 Mobile & Ja'Far Update — <https://store.steampowered.com/news/app/1239080/view/708915602349098461>
+- **`[R886]`** Steam News — Anvil Empires Devblog 1 (R2 Engine) — <https://store.steampowered.com/news/app/1373910/view/3678917974943854148>
+- **`[R887]`** Steam News — Commandos: Origins (2025), *Update 1.1 Patch Notes* — <https://store.steampowered.com/news/app/1479730/view/536599641627558024>
+- **`[R888]`** Steam News (Jun 2024) — *ZERO Sievert Dev Update 2024 Vol. 4* — <https://store.steampowered.com/news/app/1782120/view/4184486168277811737>
+- **`[R889]`** Steam News — ZERO Sievert Patch 1.1.12 (GameMaker Upgrade & Workshop, 2025) — <https://store.steampowered.com/news/app/1782120/view/497193144876531925>
+- **`[R890]`** Steam News (Dec 2026). *ZERO Sievert 1.5 Official 4-Player Co-op*. — <https://store.steampowered.com/news/app/1782120/view/706665159038337533>
+- **`[R891]`** Steam News. *RUNNING WITH RIFLES News Hub*. — <https://store.steampowered.com/news/app/270150>
+- **`[R892]`** Update 1.78 / *EDELWEISS* — <https://store.steampowered.com/news/app/270150/view/2913224685348322068>
+- **`[R893]`** Update 1.92 / *EASTERN FRONT* — <https://store.steampowered.com/news/app/270150/view/3209386458064153916>
+- **`[R894]`** Steam News — Brigador (2023), *Explaining Brigador's Art Pipeline* — <https://store.steampowered.com/news/app/274500/view/3662024223190614902>
+- **`[R895]`** A New Hell Liberty Day Update, Oct 2018 — <https://store.steampowered.com/news/app/394510/view/3928784047052341892>
+- **`[R896]`** Steam News — SYNTHETIK: Legion Rising (2026), *Update 27 — Calibrated* — <https://store.steampowered.com/news/app/528230/view/693149828915399849>
+- **`[R897]`** Steam News — *Alien Swarm: Reactive Drop* Update & 2022 Player Statistics (Apr 20, 2023) — <https://store.steampowered.com/news/app/563560/view/3267945303133398273>
+- **`[R898]`** Patch Notes — <https://store.steampowered.com/news/app/621810/view/4580680095903273018>
+- **`[R899]`** Steam News — Bad North: Jotunn Edition Patch & Campaign Updates — <https://store.steampowered.com/news/posts/?appids=688420&appgroupname=Bad+North&enddate=1564003199>
+- **`[R900]`** Steam Announcements — <https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=1239080&appgroupname=Door+Kickers+2&enddate=1683790257>
+- **`[R901]`** Steam News — Door Kickers 2 (2021), *Workshop Release & 2000+ Entries Community Announcements* — <https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=1239080&enddate=1640162979>
+- **`[R902]`** Steam News — Running with Rifles (2021 Mod Moderation & Updates) — <https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=270150&enddate=1640196518>
+- **`[R903]`** Steam Community Announcement — <https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=901206%2C901190%2C33610%2C33600%2C33620%2C23490%2C33550%2C6830%2C33560%2C33520%2C5354%2C33510%2C33500%2C23430%2C23469%2C900863%2C23400%2C6840%2C6810%2C6800%2C33570%2C33580%2C900937%2C900860%2C900859%2C5234%2C23470%2C5191%2C5190%2C900719%2C900694%2C23480%2C23410&enddate=1461832965>
+- **`[R904]`** Steam News — Alien Swarm: Reactive Drop Patches — <https://store.steampowered.com/oldnews/?l=latam&appids=563560&appgroupname=Alien+Swarm%3A+Reactive+Drop&feed=steam_community_announcements>
+- **`[R905]`** SyncGTM — How Much Money Do Developers Make Per \$60 Game Sale (May 2026) — <https://syncgtm.com/blog/how-much-money-do-developers-make-per-game-video-game-sale-broke-down-60-dollars>
+- **`[R906]`** GOG Preservation Program listing — <https://www.gog.com/en/game/cannon_fodder>
+- **`[R907]`** GOG — <https://www.gog.com/en/game/close_combat_2_a_bridge_too_far>
+- **`[R908]`** GOG (2026), *Syndicate — Digital Release & Player Critiques* — <https://www.gog.com/en/game/syndicate>
+- **`[R909]`** GOG — <https://www.gog.com/en/game/the_chaos_engine>
+- **`[R910]`** Orbital Tech — How Much Does It Cost to Build an App: Honest 2026 Prices (Dec 2026) — <https://www.orbitaltechltd.com/insights/how-much-does-it-cost-to-build-an-app>
+- **`[R911]`** Steam Page Analyzer — How Much Does the Average Steam Game Make? (Nov 2026) — <https://www.steampageanalyzer.com/blog/how-much-does-steam-game-make>
+- **`[R912]`** Steam Page Analyzer — The Median Steam Game in 2026: A Data Portrait (Sep/Nov 2026) — <https://www.steampageanalyzer.com/blog/median-steam-game-2026>
+- **`[R913]`** Steam Page Analyzer (2026), *Steam Deck Optimization for Store Pages* — <https://www.steampageanalyzer.com/blog/steam-deck-store-page-optimization>
+- **`[R914]`** Steam Page Analyzer — Steam Revenue Share Explained (Dec 2026) — <https://www.steampageanalyzer.com/blog/steam-revenue-share-explained>
+- **`[R915]`** Trapster (2026). *Game Marketing KPIs for Steam*. — <https://www.trapster.gg/blog/game-marketing-kpis>
+- **`[R916]`** Trapster — How Much Do Indie Games Make on Steam? (Nov 2026) — <https://www.trapster.gg/blog/how-much-do-indie-games-make>
 
 
 ---
