@@ -10,6 +10,7 @@ Read online via **[GitHub Pages](https://bramp.net/game-design-research/)** — 
 | :--- | :---: | :--- | :--- | :--- |
 | **Point-and-Click Adventure Games** | 1976–2026 | 43 chapters · 205,860 words · 60 surveyed games · 26 case studies · 103 screenshots · 54 Mermaid diagrams · 1131 sources | [Pages](https://bramp.net/game-design-research/point-and-click/) · [Scorecard](https://bramp.net/game-design-research/point-and-click/scorecard.html) · [GitHub](topics/point-and-click/README.md) | [`point_and_click_adventure_thesis.md`](topics/point-and-click/point_and_click_adventure_thesis.md) |
 | **Top-Down, Isometric & Arcade Racing Games** | 1974–2026 | 34 chapters · 289,183 words · 60 surveyed games · 18 case studies · 73 embedded screenshots (92 files) · 54 Mermaid diagrams · 1284 sources | [Pages](https://bramp.net/game-design-research/top-down-racing/) · [GitHub](topics/top-down-racing/README.md) | [`top_down_racing_thesis.md`](topics/top-down-racing/top_down_racing_thesis.md) |
+| **Top-Down Action-Tactics & Squad Shoot 'Em Ups** | 1985–2026 | 31 chapters · 148,284 words · 48 surveyed games · 16 case studies · 61 screenshots · 30 Mermaid diagrams · 910 sources | [Pages](https://bramp.net/game-design-research/squad-tactics-shmup/) · [GitHub](topics/squad-tactics-shmup/README.md) | [`squad_tactics_shmup_thesis.md`](topics/squad-tactics-shmup/squad_tactics_shmup_thesis.md) |
 
 ## Methodology
 
@@ -39,6 +40,13 @@ game-design-research/
     │   ├── screenshots/         # 103 verified gameplay screenshots
     │   ├── screenshots_manifest.json
     │   └── point_and_click_adventure_thesis.md
+    ├── squad-tactics-shmup/
+    │   ├── README.md            # Topic overview & browsable chapter index
+    │   ├── topic.json           # Declarative chapter manifest
+    │   ├── chapters/            # 31 individual chapters (GitHub & Pages previews)
+    │   ├── screenshots/         # 61 embedded verified gameplay screenshots
+    │   ├── screenshots_manifest.json
+    │   └── squad_tactics_shmup_thesis.md
     └── top-down-racing/
         ├── README.md            # Topic overview & browsable chapter index
         ├── topic.json           # Declarative chapter manifest

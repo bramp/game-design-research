@@ -1,0 +1,278 @@
+{
+  "slug": "squad-tactics-shmup",
+  "title": "The Architecture of Top-Down Action-Tactics & Squad Shoot 'Em Ups (1985–2026)",
+  "subtitle": "Historical Lineage, Mechanical Taxonomy, Walkthrough-Grounded Tactical Case Studies, Battlefield Craft, Product Profile Contrasts, and Commercial Strategy",
+  "compiled_filename": "squad_tactics_shmup_thesis.md",
+  "compiled_date": "2026-12-28",
+  "coverage_window": "1985–2026",
+  "surveyed_games": 48,
+  "deep_dive_games": 16,
+  "unique_sources": 910,
+  "parts": [
+    {
+      "id": "part-i",
+      "title": "Part I: Historical Lineage & Mechanical Taxonomy (1985–2026)",
+      "chapters": [
+        {
+          "file": "01_history_of_genre.md",
+          "title": "Chapter 1: Historical Evolution of Overhead Squad Shoot 'Em Ups & Real-Time Tactics (1985–2026)",
+          "min_words": 3200,
+          "min_urls": 15,
+          "min_images": 2
+        },
+        {
+          "file": "02_mechanics_taxonomy.md",
+          "title": "Chapter 2: Taxonomy of Top-Down Action-Tactics Mechanics — What Worked, What Failed, and Why",
+          "min_words": 3200,
+          "min_urls": 15,
+          "min_images": 0
+        }
+      ]
+    },
+    {
+      "id": "part-ii",
+      "title": "Part II: Comprehensive Critical Game Survey (48 Landmark Titles)",
+      "chapters": [
+        {
+          "file": "03_critical_game_compendium.md",
+          "title": "Chapter 3: Critical Compendium of 48 Landmark Overhead Shooters & Real-Time Tactics Games (1985–2025)",
+          "min_words": 6500,
+          "min_urls": 30,
+          "min_images": 0
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-1",
+      "title": "Part III-A: Deep Dives — Era 1: Arcade Run-and-Gun Roots & The 1993 Amiga Genesis (1986–1993)",
+      "chapters": [
+        {
+          "file": "04_ikari_warriors.md",
+          "title": "Case Study 1: Ikari Warriors (1986)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "05_gain_ground.md",
+          "title": "Case Study 2: Gain Ground (1988 / 1991)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "06_cannon_fodder.md",
+          "title": "Case Study 3: Cannon Fodder (1993)",
+          "min_words": 3600,
+          "min_urls": 12,
+          "min_images": 3
+        },
+        {
+          "file": "07_syndicate.md",
+          "title": "Case Study 4: Syndicate (1993)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-2",
+      "title": "Part III-B: Deep Dives — Era 2: Asymmetric Co-op, Psychological Wargaming & Stealth-RTT (1993–2004)",
+      "chapters": [
+        {
+          "file": "08_the_chaos_engine.md",
+          "title": "Case Study 5: The Chaos Engine (1993)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "09_close_combat_a_bridge_too_far.md",
+          "title": "Case Study 6: Close Combat: A Bridge Too Far (1997)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "10_commandos_behind_enemy_lines.md",
+          "title": "Case Study 7: Commandos: Behind Enemy Lines (1998)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "11_soldiers_heroes_of_ww2.md",
+          "title": "Case Study 8: Soldiers: Heroes of World War II (2004)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-3",
+      "title": "Part III-C: Deep Dives — Era 3: Squad-RTS Convergence, Co-op Tactical Shooters & Mass Sandbox (2009–2015)",
+      "chapters": [
+        {
+          "file": "12_dawn_of_war_2.md",
+          "title": "Case Study 9: Warhammer 40,000: Dawn of War II (2009)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "13_alien_swarm.md",
+          "title": "Case Study 10: Alien Swarm (2010)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "14_helldivers_1.md",
+          "title": "Case Study 11: Helldivers (2015)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "15_running_with_rifles.md",
+          "title": "Case Study 12: Running With Rifles (2015)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-4",
+      "title": "Part III-D: Deep Dives — Era 4: Modern Stealth Revival, Heliborne RTT, Unified-Squad & CQB 1.0 (2016–2025)",
+      "chapters": [
+        {
+          "file": "16_shadow_tactics_blades_of_the_shogun.md",
+          "title": "Case Study 13: Shadow Tactics: Blades of the Shogun (2016)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "17_strain_tactics.md",
+          "title": "Case Study 14: Strain Tactics (2017)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "18_aliens_dark_descent.md",
+          "title": "Case Study 15: Aliens: Dark Descent (2023)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "19_door_kickers_2.md",
+          "title": "Case Study 16: Door Kickers 2: Task Force North (2020 / 2025)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iv",
+      "title": "Part IV: Cross-Cutting Thematic Analysis, Product Profile Contrasts & Senior PM Commercial Strategy",
+      "chapters": [
+        {
+          "file": "20_art_styles_camera_and_battlefield_readability.md",
+          "title": "Chapter 4: Visual & Art Styles, Camera Projections, Silhouette Readability & Production Budgets",
+          "min_words": 3000,
+          "min_urls": 12,
+          "min_images": 3
+        },
+        {
+          "file": "21_platforms_and_dual_input_ux.md",
+          "title": "Chapter 5: Target Platforms & Input Ergonomics — Mouse Cursor, Twin-Stick Gamepad, Steam Deck & Touch",
+          "min_words": 3000,
+          "min_urls": 12,
+          "min_images": 2
+        },
+        {
+          "file": "22_hud_command_grammars_los_and_onboarding.md",
+          "title": "Chapter 6: Command Grammars, HUD Telemetry, Line-of-Sight Visualization & Tactical Onboarding",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 2
+        },
+        {
+          "file": "23_squad_ai_pathfinding_ballistics_and_vehicles.md",
+          "title": "Chapter 7: Squad AI, Formation Pathfinding, Ballistic Simulation & Vehicular Force Multipliers",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 2
+        },
+        {
+          "file": "24_tone_satire_permadeath_and_emergent_narrative.md",
+          "title": "Chapter 8: Tone, Anti-War Satire, Named Permadeath & Emergent Squad Attachment",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 2
+        },
+        {
+          "file": "25_audio_architecture_barks_and_combat_feedback.md",
+          "title": "Chapter 9: Audio Architecture, Tactical Voice Barks, Ballistic Punch & Dynamic Combat Music",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 0
+        },
+        {
+          "file": "26_mission_topologies_roguelite_loops_and_coop.md",
+          "title": "Chapter 10: Campaign Topologies, Procedural/Roguelite Replayability, Extraction Loops & Co-op Architecture",
+          "min_words": 3000,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "27_engines_tooling_netcode_and_qa_pipelines.md",
+          "title": "Chapter 11: Engine & Tooling Ecosystems, Deterministic Netcode, AI Debugging & Automated QA",
+          "min_words": 2800,
+          "min_urls": 12,
+          "min_images": 0
+        },
+        {
+          "file": "28_contrasting_candidate_product_profiles.md",
+          "title": "Chapter 12: Contrasting Candidate Product Profiles — Five Strategic Blueprints for a Modern Cannon Fodder Successor",
+          "min_words": 3500,
+          "min_urls": 14,
+          "min_images": 0
+        },
+        {
+          "file": "29_commercial_strategy_and_market_benchmarks.md",
+          "title": "Chapter 13: Commercial Strategy, Market Benchmarks & Storefront Economics",
+          "min_words": 3200,
+          "min_urls": 16,
+          "min_images": 0
+        },
+        {
+          "file": "30_indie_studio_roadmap_and_ai_production_landscape.md",
+          "title": "Chapter 14: The Indie Tactics Studio's Path to Sustainable Success, Community Flywheels & 2026 AI Governance",
+          "min_words": 2800,
+          "min_urls": 14,
+          "min_images": 0
+        }
+      ]
+    },
+    {
+      "id": "part-v",
+      "title": "Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography",
+      "chapters": [
+        {
+          "file": "31_synthesis_rubric_and_master_bibliography.md",
+          "title": "Part V: Executive Synthesis, 25-Point Senior PM Greenlight Rubric & Master Consolidated Bibliography",
+          "min_words": 2500,
+          "min_urls": 150,
+          "min_images": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,655 @@
+{
+  "the_chaos_engine": {
+    "title": "The Chaos Engine",
+    "images": [
+      {
+        "filename": "the_chaos_engine_01.jpg",
+        "path": "screenshots/the_chaos_engine_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242530/ss_968dbc31b8384f7098bd0c3b045b82547535d015.1920x1080.jpg?t=1574864269",
+        "store_url": "https://store.steampowered.com/app/242530/",
+        "bytes": 711189
+      },
+      {
+        "filename": "the_chaos_engine_02.jpg",
+        "path": "screenshots/the_chaos_engine_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242530/ss_b8979e31b9443a126fa432556eefe1827516bf43.1920x1080.jpg?t=1574864269",
+        "store_url": "https://store.steampowered.com/app/242530/",
+        "bytes": 483647
+      },
+      {
+        "filename": "the_chaos_engine_03.jpg",
+        "path": "screenshots/the_chaos_engine_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242530/ss_75a5fda85b94b7294b28d6723bdb4909add86244.1920x1080.jpg?t=1574864269",
+        "store_url": "https://store.steampowered.com/app/242530/",
+        "bytes": 561810
+      }
+    ]
+  },
+  "commandos_bel": {
+    "title": "Commandos: Behind Enemy Lines",
+    "images": [
+      {
+        "filename": "commandos_bel_01.jpg",
+        "path": "screenshots/commandos_bel_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6800/ss_39f0e35e75e68d12efc1440b29f7592c6077c8f3.1920x1080.jpg?t=1744213285",
+        "store_url": "https://store.steampowered.com/app/6800/",
+        "bytes": 472873
+      },
+      {
+        "filename": "commandos_bel_02.jpg",
+        "path": "screenshots/commandos_bel_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6800/ss_dd7052fb13e576a100e26b0ec2ee7afac6d33b13.1920x1080.jpg?t=1744213285",
+        "store_url": "https://store.steampowered.com/app/6800/",
+        "bytes": 1081316
+      },
+      {
+        "filename": "commandos_bel_03.jpg",
+        "path": "screenshots/commandos_bel_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6800/ss_248e33ced08e90e5985be7422979b6bc092214b0.1920x1080.jpg?t=1744213285",
+        "store_url": "https://store.steampowered.com/app/6800/",
+        "bytes": 1148197
+      }
+    ]
+  },
+  "soldiers_heroes_ww2": {
+    "title": "Soldiers: Heroes of World War II",
+    "images": [
+      {
+        "filename": "soldiers_heroes_ww2_01.jpg",
+        "path": "screenshots/soldiers_heroes_ww2_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11480/3fa6772f367a1048a19b6383a906dd203959f9f1/ss_3fa6772f367a1048a19b6383a906dd203959f9f1.1920x1080.jpg?t=1796147683",
+        "store_url": "https://store.steampowered.com/app/11480/",
+        "bytes": 917751
+      },
+      {
+        "filename": "soldiers_heroes_ww2_02.jpg",
+        "path": "screenshots/soldiers_heroes_ww2_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11480/372743d56c56c6bf2ec61acc75396530ab4a8ae4/ss_372743d56c56c6bf2ec61acc75396530ab4a8ae4.1920x1080.jpg?t=1796147683",
+        "store_url": "https://store.steampowered.com/app/11480/",
+        "bytes": 1534006
+      },
+      {
+        "filename": "soldiers_heroes_ww2_03.jpg",
+        "path": "screenshots/soldiers_heroes_ww2_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11480/83afd8de19b16e9e9faab36548b2a4f942c19759/ss_83afd8de19b16e9e9faab36548b2a4f942c19759.1920x1080.jpg?t=1796147683",
+        "store_url": "https://store.steampowered.com/app/11480/",
+        "bytes": 1120914
+      }
+    ]
+  },
+  "dawn_of_war_2": {
+    "title": "Warhammer 40,000: Dawn of War II",
+    "images": [
+      {
+        "filename": "dawn_of_war_2_01.jpg",
+        "path": "screenshots/dawn_of_war_2_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15620/ss_bff13558d11fc776b06c20771627b60ce01429c1.1920x1080.jpg?t=1786145538",
+        "store_url": "https://store.steampowered.com/app/15620/",
+        "bytes": 732623
+      },
+      {
+        "filename": "dawn_of_war_2_02.jpg",
+        "path": "screenshots/dawn_of_war_2_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15620/ss_a42253522436151ce21a90cae55ad4a845cbff01.1920x1080.jpg?t=1786145538",
+        "store_url": "https://store.steampowered.com/app/15620/",
+        "bytes": 720599
+      },
+      {
+        "filename": "dawn_of_war_2_03.jpg",
+        "path": "screenshots/dawn_of_war_2_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15620/ss_deb46822f8c5349c25a7e52879f3a323a742b2c1.1920x1080.jpg?t=1786145538",
+        "store_url": "https://store.steampowered.com/app/15620/",
+        "bytes": 774854
+      }
+    ]
+  },
+  "alien_swarm": {
+    "title": "Alien Swarm",
+    "images": [
+      {
+        "filename": "alien_swarm_01.jpg",
+        "path": "screenshots/alien_swarm_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/630/ss_5ed4a9e439d1a0c8565fccfc0c1517c8e9d16782.1920x1080.jpg?t=1763407010",
+        "store_url": "https://store.steampowered.com/app/630/",
+        "bytes": 141060
+      },
+      {
+        "filename": "alien_swarm_02.jpg",
+        "path": "screenshots/alien_swarm_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/630/ss_c95b51026c6523796a6d9fe6ddbfd31558d04af5.1920x1080.jpg?t=1763407010",
+        "store_url": "https://store.steampowered.com/app/630/",
+        "bytes": 143782
+      },
+      {
+        "filename": "alien_swarm_03.jpg",
+        "path": "screenshots/alien_swarm_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/630/ss_af9de9ae848cd98b099b636e917e8bd550998d32.1920x1080.jpg?t=1763407010",
+        "store_url": "https://store.steampowered.com/app/630/",
+        "bytes": 158270
+      }
+    ]
+  },
+  "helldivers_1": {
+    "title": "Helldivers",
+    "images": [
+      {
+        "filename": "helldivers_1_01.jpg",
+        "path": "screenshots/helldivers_1_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394510/ss_487d792377661b10a8ed2a5765cfcfc6893f7dbb.1920x1080.jpg?t=1750950223",
+        "store_url": "https://store.steampowered.com/app/394510/",
+        "bytes": 465009
+      },
+      {
+        "filename": "helldivers_1_02.jpg",
+        "path": "screenshots/helldivers_1_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394510/ss_1e2dd538ead2a2b0920065127e49e83bc1048c88.1920x1080.jpg?t=1750950223",
+        "store_url": "https://store.steampowered.com/app/394510/",
+        "bytes": 479372
+      },
+      {
+        "filename": "helldivers_1_03.jpg",
+        "path": "screenshots/helldivers_1_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394510/ss_f7dc1a3299cb614797029b0d52894849c4ceafd2.1920x1080.jpg?t=1750950223",
+        "store_url": "https://store.steampowered.com/app/394510/",
+        "bytes": 446612
+      }
+    ]
+  },
+  "running_with_rifles": {
+    "title": "Running With Rifles",
+    "images": [
+      {
+        "filename": "running_with_rifles_01.jpg",
+        "path": "screenshots/running_with_rifles_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270150/ss_28c0e9c5c755fffff57cea3503750324c3045f6a.1920x1080.jpg?t=1772982285",
+        "store_url": "https://store.steampowered.com/app/270150/",
+        "bytes": 259450
+      },
+      {
+        "filename": "running_with_rifles_02.jpg",
+        "path": "screenshots/running_with_rifles_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270150/ss_88483a17cabc86f6c3377cbe5e7aeeed8f878a08.1920x1080.jpg?t=1772982285",
+        "store_url": "https://store.steampowered.com/app/270150/",
+        "bytes": 380733
+      },
+      {
+        "filename": "running_with_rifles_03.jpg",
+        "path": "screenshots/running_with_rifles_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270150/ss_c8f0bb9e7c07d5dc96472b2b417e6315c4f86c6d.1920x1080.jpg?t=1772982285",
+        "store_url": "https://store.steampowered.com/app/270150/",
+        "bytes": 367055
+      }
+    ]
+  },
+  "shadow_tactics": {
+    "title": "Shadow Tactics: Blades of the Shogun",
+    "images": [
+      {
+        "filename": "shadow_tactics_01.jpg",
+        "path": "screenshots/shadow_tactics_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_410b4a15c97f1d27ab2e2e86bc7a1ffa1d175f3f.1920x1080.jpg?t=1789475696",
+        "store_url": "https://store.steampowered.com/app/418240/",
+        "bytes": 811860
+      },
+      {
+        "filename": "shadow_tactics_02.jpg",
+        "path": "screenshots/shadow_tactics_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_44f896f63746d9743a6e8f6cb44fbe499e0cbd81.1920x1080.jpg?t=1789475696",
+        "store_url": "https://store.steampowered.com/app/418240/",
+        "bytes": 847354
+      },
+      {
+        "filename": "shadow_tactics_03.jpg",
+        "path": "screenshots/shadow_tactics_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_20cfb05c204a45fea2178c46c00d69b80cab2323.1920x1080.jpg?t=1789475696",
+        "store_url": "https://store.steampowered.com/app/418240/",
+        "bytes": 937554
+      }
+    ]
+  },
+  "strain_tactics": {
+    "title": "Strain Tactics",
+    "images": [
+      {
+        "filename": "strain_tactics_01.jpg",
+        "path": "screenshots/strain_tactics_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621810/ss_3ec86b66204a4c4fa3a5d220e9ebb5412f96676a.1920x1080.jpg?t=1508843505",
+        "store_url": "https://store.steampowered.com/app/621810/",
+        "bytes": 343550
+      },
+      {
+        "filename": "strain_tactics_02.jpg",
+        "path": "screenshots/strain_tactics_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621810/ss_19167ef5e9c0f4334691f4cc21a4b23017cea360.1920x1080.jpg?t=1508843505",
+        "store_url": "https://store.steampowered.com/app/621810/",
+        "bytes": 264105
+      },
+      {
+        "filename": "strain_tactics_03.jpg",
+        "path": "screenshots/strain_tactics_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621810/ss_b3581cc6aaa2cb517dc685759e8f3e1f26c709ff.1920x1080.jpg?t=1508843505",
+        "store_url": "https://store.steampowered.com/app/621810/",
+        "bytes": 502514
+      }
+    ]
+  },
+  "aliens_dark_descent": {
+    "title": "Aliens: Dark Descent",
+    "images": [
+      {
+        "filename": "aliens_dark_descent_01.jpg",
+        "path": "screenshots/aliens_dark_descent_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/ss_613cab01d11c191e5edf899e45218282ba231b6c.1920x1080.jpg?t=1757943677",
+        "store_url": "https://store.steampowered.com/app/1150440/",
+        "bytes": 676907
+      },
+      {
+        "filename": "aliens_dark_descent_02.jpg",
+        "path": "screenshots/aliens_dark_descent_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/ss_f07c797da1b6541c013296b76d60c0481b814ad4.1920x1080.jpg?t=1757943677",
+        "store_url": "https://store.steampowered.com/app/1150440/",
+        "bytes": 750316
+      },
+      {
+        "filename": "aliens_dark_descent_03.jpg",
+        "path": "screenshots/aliens_dark_descent_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/ss_4023ef4f6c67b548db543896cb98afa27248051b.1920x1080.jpg?t=1757943677",
+        "store_url": "https://store.steampowered.com/app/1150440/",
+        "bytes": 429146
+      }
+    ]
+  },
+  "door_kickers_2": {
+    "title": "Door Kickers 2: Task Force North",
+    "images": [
+      {
+        "filename": "door_kickers_2_01.jpg",
+        "path": "screenshots/door_kickers_2_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239080/ss_5cf03dc7a0ee5f05acef849354fea30309aa0d02.1920x1080.jpg?t=1788117500",
+        "store_url": "https://store.steampowered.com/app/1239080/",
+        "bytes": 595087
+      },
+      {
+        "filename": "door_kickers_2_02.jpg",
+        "path": "screenshots/door_kickers_2_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239080/ss_b5684cb21e49e1bfee6cbdfcd9384f8180a868b5.1920x1080.jpg?t=1788117500",
+        "store_url": "https://store.steampowered.com/app/1239080/",
+        "bytes": 653731
+      },
+      {
+        "filename": "door_kickers_2_03.jpg",
+        "path": "screenshots/door_kickers_2_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239080/ss_373639e3ef26b508cfe82b6fa03440bd799dfd40.1920x1080.jpg?t=1788117500",
+        "store_url": "https://store.steampowered.com/app/1239080/",
+        "bytes": 482479
+      }
+    ]
+  },
+  "brigador": {
+    "title": "Brigador: Up-Armored Edition",
+    "images": [
+      {
+        "filename": "brigador_01.jpg",
+        "path": "screenshots/brigador_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274500/ss_dcf66caa6147d6007c112e83066ad7f359788b35.1920x1080.jpg?t=1769686572",
+        "store_url": "https://store.steampowered.com/app/274500/",
+        "bytes": 858098
+      },
+      {
+        "filename": "brigador_02.jpg",
+        "path": "screenshots/brigador_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274500/ss_7ab2e1471731d2ddc2aaf41a5b1eb34d167ba816.1920x1080.jpg?t=1769686572",
+        "store_url": "https://store.steampowered.com/app/274500/",
+        "bytes": 851648
+      }
+    ]
+  },
+  "bad_north": {
+    "title": "Bad North",
+    "images": [
+      {
+        "filename": "bad_north_01.jpg",
+        "path": "screenshots/bad_north_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/688420/ss_8c3675db0a388f3717e530c93d0db27f526a5c0a.1920x1080.jpg?t=1792068496",
+        "store_url": "https://store.steampowered.com/app/688420/",
+        "bytes": 236976
+      },
+      {
+        "filename": "bad_north_02.jpg",
+        "path": "screenshots/bad_north_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/688420/ss_3688deb4c6d5fb479068b924f086412ff2947f68.1920x1080.jpg?t=1792068496",
+        "store_url": "https://store.steampowered.com/app/688420/",
+        "bytes": 301623
+      }
+    ]
+  },
+  "synthetik": {
+    "title": "Synthetik: Legion Rising",
+    "images": [
+      {
+        "filename": "synthetik_01.jpg",
+        "path": "screenshots/synthetik_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/528230/ss_9106672c29ac485fa7ee2f96701435b6aa1e28cc.1920x1080.jpg?t=1792067993",
+        "store_url": "https://store.steampowered.com/app/528230/",
+        "bytes": 313207
+      },
+      {
+        "filename": "synthetik_02.jpg",
+        "path": "screenshots/synthetik_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/528230/ss_0ba2e926a1799d81e1e9fadaa9d1f5b178eb8972.1920x1080.jpg?t=1792067993",
+        "store_url": "https://store.steampowered.com/app/528230/",
+        "bytes": 413371
+      }
+    ]
+  },
+  "zero_sievert": {
+    "title": "Zero Sievert",
+    "images": [
+      {
+        "filename": "zero_sievert_01.jpg",
+        "path": "screenshots/zero_sievert_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/341f1ce1b0fc88db949e06ded75508a478d89ed0/ss_341f1ce1b0fc88db949e06ded75508a478d89ed0.1920x1080.jpg?t=1797961500",
+        "store_url": "https://store.steampowered.com/app/1782120/",
+        "bytes": 640550
+      },
+      {
+        "filename": "zero_sievert_02.jpg",
+        "path": "screenshots/zero_sievert_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/74f9138ddb44d5a7e0420e6d01287a3bcefc731a/ss_74f9138ddb44d5a7e0420e6d01287a3bcefc731a.1920x1080.jpg?t=1797961500",
+        "store_url": "https://store.steampowered.com/app/1782120/",
+        "bytes": 250804
+      }
+    ]
+  },
+  "foxhole": {
+    "title": "Foxhole",
+    "images": [
+      {
+        "filename": "foxhole_01.jpg",
+        "path": "screenshots/foxhole_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505460/ss_1c1d60f0dd0c75837caca2aff1babf66401e7984.1920x1080.jpg?t=1793798545",
+        "store_url": "https://store.steampowered.com/app/505460/",
+        "bytes": 621482
+      },
+      {
+        "filename": "foxhole_02.jpg",
+        "path": "screenshots/foxhole_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505460/ss_77542d8a200d37995da0d394a40ad6e8f8077b1e.1920x1080.jpg?t=1793798545",
+        "store_url": "https://store.steampowered.com/app/505460/",
+        "bytes": 477257
+      }
+    ]
+  },
+  "desperados_3": {
+    "title": "Desperados III",
+    "images": [
+      {
+        "filename": "desperados_3_01.jpg",
+        "path": "screenshots/desperados_3_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610370/ss_0278ff2c4d3a7bc4b2e2968f27b07db332d81edf.1920x1080.jpg?t=1725010859",
+        "store_url": "https://store.steampowered.com/app/610370/",
+        "bytes": 827091
+      },
+      {
+        "filename": "desperados_3_02.jpg",
+        "path": "screenshots/desperados_3_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610370/ss_85c798308bf1ca4583b6be1ad1fedec0568fba2c.1920x1080.jpg?t=1725010859",
+        "store_url": "https://store.steampowered.com/app/610370/",
+        "bytes": 817652
+      }
+    ]
+  },
+  "commandos_origins": {
+    "title": "Commandos: Origins",
+    "images": [
+      {
+        "filename": "commandos_origins_01.jpg",
+        "path": "screenshots/commandos_origins_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1479730/777ce488f1cd0909b5872584936cbf0bf7b0a337/ss_777ce488f1cd0909b5872584936cbf0bf7b0a337.1920x1080.jpg?t=1778060427",
+        "store_url": "https://store.steampowered.com/app/1479730/",
+        "bytes": 828592
+      },
+      {
+        "filename": "commandos_origins_02.jpg",
+        "path": "screenshots/commandos_origins_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1479730/c59463c15b0e20412cc94476eeb0693382696c15/ss_c59463c15b0e20412cc94476eeb0693382696c15.1920x1080.jpg?t=1778060427",
+        "store_url": "https://store.steampowered.com/app/1479730/",
+        "bytes": 642388
+      }
+    ]
+  },
+  "hotline_miami": {
+    "title": "Hotline Miami",
+    "images": [
+      {
+        "filename": "hotline_miami_01.jpg",
+        "path": "screenshots/hotline_miami_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219150/ss_263387d83df0626c58a484baa8f78f9394074b76.1920x1080.jpg?t=1785434922",
+        "store_url": "https://store.steampowered.com/app/219150/",
+        "bytes": 386237
+      }
+    ]
+  },
+  "door_kickers_1": {
+    "title": "Door Kickers",
+    "images": [
+      {
+        "filename": "door_kickers_1_01.jpg",
+        "path": "screenshots/door_kickers_1_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/248610/ss_f04f558ff07359b15638db238a9e642421ea13f5.1920x1080.jpg?t=1725309217",
+        "store_url": "https://store.steampowered.com/app/248610/",
+        "bytes": 312693
+      },
+      {
+        "filename": "door_kickers_1_02.jpg",
+        "path": "screenshots/door_kickers_1_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/248610/ss_9a58454a8a8ffe671b14af41dd8b3fe753e90792.1920x1080.jpg?t=1725309217",
+        "store_url": "https://store.steampowered.com/app/248610/",
+        "bytes": 600818
+      }
+    ]
+  },
+  "cannon_fodder": {
+    "title": "Cannon Fodder",
+    "images": [
+      {
+        "filename": "cannon_fodder_gog_01.jpg",
+        "path": "screenshots/cannon_fodder_gog_01.jpg",
+        "source": "gog",
+        "source_url": "https://images.gog-statics.com/61602e554a7ffb86725f5a9200a10991f7aa97a7e7a4acdf4a2cf99538557869_ggvgm_2x.jpg",
+        "store_url": "https://www.gog.com/en/game/cannon_fodder",
+        "bytes": 29750
+      },
+      {
+        "filename": "cannon_fodder_gog_02.jpg",
+        "path": "screenshots/cannon_fodder_gog_02.jpg",
+        "source": "gog",
+        "source_url": "https://images.gog-statics.com/f8c7c37e832a2a42bd9194326366d08f9d156c0b1b8b1637abbeb07e6482c778_ggvgm_2x.jpg",
+        "store_url": "https://www.gog.com/en/game/cannon_fodder",
+        "bytes": 36089
+      },
+      {
+        "filename": "cannon_fodder_gog_03.jpg",
+        "path": "screenshots/cannon_fodder_gog_03.jpg",
+        "source": "gog",
+        "source_url": "https://images.gog-statics.com/349c4714dd9c5ac4ea3f2f062b1f78238d6660475dc59aabea023cc2569c1608_ggvgm_2x.jpg",
+        "store_url": "https://www.gog.com/en/game/cannon_fodder",
+        "bytes": 61083
+      },
+      {
+        "filename": "cannon_fodder_yt_1XUqK4l3VAU.jpg",
+        "path": "screenshots/cannon_fodder_yt_1XUqK4l3VAU.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/1XUqK4l3VAU/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=1XUqK4l3VAU",
+        "bytes": 198128
+      }
+    ]
+  },
+  "syndicate": {
+    "title": "Syndicate",
+    "images": [
+      {
+        "filename": "syndicate_gog_01.jpg",
+        "path": "screenshots/syndicate_gog_01.jpg",
+        "source": "gog",
+        "source_url": "https://images.gog-statics.com/959ce4d6a09735e1c09084c320ddeea5ff0f3576198cc94d995f6110f7244921_ggvgm_2x.jpg",
+        "store_url": "https://www.gog.com/en/game/syndicate",
+        "bytes": 35300
+      },
+      {
+        "filename": "syndicate_gog_02.jpg",
+        "path": "screenshots/syndicate_gog_02.jpg",
+        "source": "gog",
+        "source_url": "https://images.gog-statics.com/05c7cd6c9189f79ed008907a1af9f1c66d0be0daf60b72629311d32b0cfc6231_ggvgm_2x.jpg",
+        "store_url": "https://www.gog.com/en/game/syndicate",
+        "bytes": 76296
+      },
+      {
+        "filename": "syndicate_gog_03.jpg",
+        "path": "screenshots/syndicate_gog_03.jpg",
+        "source": "gog",
+        "source_url": "https://images.gog-statics.com/a9f9b1c6ee7c26d3aa7712240ef612010df2c41222e022f038c682d1eab2e901_ggvgm_2x.jpg",
+        "store_url": "https://www.gog.com/en/game/syndicate",
+        "bytes": 91901
+      }
+    ]
+  },
+  "close_combat_2": {
+    "title": "Close Combat: A Bridge Too Far",
+    "images": [
+      {
+        "filename": "close_combat_2_gog_01.jpg",
+        "path": "screenshots/close_combat_2_gog_01.jpg",
+        "source": "gog",
+        "source_url": "https://images.gog-statics.com/8ddf7e2ab07c98619df01e505e7187b477448d29c76e5df4ccf6b53b45be5748_ggvgm_2x.jpg",
+        "store_url": "https://www.gog.com/en/game/close_combat_2_a_bridge_too_far",
+        "bytes": 86072
+      },
+      {
+        "filename": "close_combat_2_gog_02.jpg",
+        "path": "screenshots/close_combat_2_gog_02.jpg",
+        "source": "gog",
+        "source_url": "https://images.gog-statics.com/1937f35b72e7c24681f0f533365e09cf7e1896e7ba48e09f80597ecd189a6b51_ggvgm_2x.jpg",
+        "store_url": "https://www.gog.com/en/game/close_combat_2_a_bridge_too_far",
+        "bytes": 82790
+      },
+      {
+        "filename": "close_combat_2_gog_03.jpg",
+        "path": "screenshots/close_combat_2_gog_03.jpg",
+        "source": "gog",
+        "source_url": "https://images.gog-statics.com/c08f5425f7cb12cc420ed2d3e66ab100a61bd706b8eb7fd586831e4881e37603_ggvgm_2x.jpg",
+        "store_url": "https://www.gog.com/en/game/close_combat_2_a_bridge_too_far",
+        "bytes": 77293
+      },
+      {
+        "filename": "close_combat_2_yt_9sw6YCKaX8g.jpg",
+        "path": "screenshots/close_combat_2_yt_9sw6YCKaX8g.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/9sw6YCKaX8g/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=9sw6YCKaX8g",
+        "bytes": 157040
+      },
+      {
+        "filename": "close_combat_2_yt_qkK1BSuBZ6w.jpg",
+        "path": "screenshots/close_combat_2_yt_qkK1BSuBZ6w.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/qkK1BSuBZ6w/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=qkK1BSuBZ6w",
+        "bytes": 326153
+      }
+    ]
+  },
+  "ikari_warriors": {
+    "title": "ikari_warriors",
+    "images": [
+      {
+        "filename": "ikari_warriors_yt_8ECiZUWoz8c.jpg",
+        "path": "screenshots/ikari_warriors_yt_8ECiZUWoz8c.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/8ECiZUWoz8c/sddefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=8ECiZUWoz8c",
+        "bytes": 64452
+      },
+      {
+        "filename": "ikari_warriors_yt_er0uLLUb_uc.jpg",
+        "path": "screenshots/ikari_warriors_yt_er0uLLUb_uc.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/er0uLLUb_uc/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=er0uLLUb_uc",
+        "bytes": 200657
+      }
+    ]
+  },
+  "gain_ground": {
+    "title": "gain_ground",
+    "images": [
+      {
+        "filename": "gain_ground_yt_na94rrvmJNI.jpg",
+        "path": "screenshots/gain_ground_yt_na94rrvmJNI.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/na94rrvmJNI/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=na94rrvmJNI",
+        "bytes": 41690
+      },
+      {
+        "filename": "gain_ground_yt_MG1FRBvbtOE.jpg",
+        "path": "screenshots/gain_ground_yt_MG1FRBvbtOE.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/MG1FRBvbtOE/sddefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=MG1FRBvbtOE",
+        "bytes": 72361
+      }
+    ]
+  }
+}
