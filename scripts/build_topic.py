@@ -78,10 +78,19 @@ def strip_nav_bars(text: str) -> str:
     return "\n".join(lines).strip() + "\n"
 
 
-def format_chapter(text: str, title: str) -> str:
+def format_chapter(text: str, title: str, chapter_anchors: dict[str, str] | None = None) -> str:
     text = strip_nav_bars(text)
     # Convert ../screenshots/ -> ./screenshots/ for the topic-root compiled file
     text = text.replace("](../screenshots/", "](./screenshots/")
+    # Rewrite sibling chapter links (./XX_slug.md) -> self-contained #anchor links
+    if chapter_anchors:
+        def _anchor_sub(m: re.Match[str]) -> str:
+            fn = m.group(1)
+            if fn in chapter_anchors:
+                return f"](#{chapter_anchors[fn]})"
+            return m.group(0)
+
+        text = re.sub(r"\]\(\./([^)#\s]+\.md)(?:#[^)\s]*)?\)", _anchor_sub, text)
     lines = text.splitlines(keepends=True)
     body_start = 0
     for i, ln in enumerate(lines):
@@ -145,6 +154,11 @@ def build_topic(topic_dir: Path, output_override: Path | None = None) -> int:
     ]
     url_count: set[str] = set()
     body_chunks: list[str] = []
+    chapter_anchors = {
+        ch["file"]: slugify_gh(ch["title"])
+        for part in meta.get("parts", [])
+        for ch in part.get("chapters", [])
+    }
 
     for part in meta.get("parts", []):
         ptitle = part["title"]
@@ -158,7 +172,7 @@ def build_topic(topic_dir: Path, output_override: Path | None = None) -> int:
             raw = cpath.read_text(encoding="utf-8").replace("\r\n", "\n")
             for u in RAW_URL_RE.findall(raw):
                 url_count.add(u.rstrip(".,;:)"))
-            body_chunks.append(format_chapter(raw, ctitle))
+            body_chunks.append(format_chapter(raw, ctitle, chapter_anchors))
             body_chunks.append("\n\n---\n\n")
 
     header.extend(["", "---", "", f"*Unique URLs referenced across chapters: {len(url_count)}*", "", "---", ""])

@@ -9,6 +9,7 @@ Read online via **[GitHub Pages](https://bramp.net/game-design-research/)** — 
 | Topic | Coverage | Scope | Read Online | Compiled Edition |
 | :--- | :---: | :--- | :--- | :--- |
 | **Point-and-Click Adventure Games** | 1976–2026 | 43 chapters · 205,860 words · 60 surveyed games · 26 case studies · 103 screenshots · 54 Mermaid diagrams · 1131 sources | [Pages](https://bramp.net/game-design-research/point-and-click/) · [Scorecard](https://bramp.net/game-design-research/point-and-click/scorecard.html) · [GitHub](topics/point-and-click/README.md) | [`point_and_click_adventure_thesis.md`](topics/point-and-click/point_and_click_adventure_thesis.md) |
+| **Top-Down, Isometric & Arcade Racing Games** | 1974–2026 | 34 chapters · 289,183 words · 60 surveyed games · 18 case studies · 73 embedded screenshots (92 files) · 54 Mermaid diagrams · 1284 sources | [Pages](https://bramp.net/game-design-research/top-down-racing/) · [GitHub](topics/top-down-racing/README.md) | [`top_down_racing_thesis.md`](topics/top-down-racing/top_down_racing_thesis.md) |
 
 ## Methodology
 
@@ -31,13 +32,20 @@ game-design-research/
 │   ├── build_topic.py           # Compiles chapter files into a single-file monograph
 │   └── fetch_screenshots.py     # Steam / Wikipedia / YouTube thumbnail harvester
 └── topics/
-    └── point-and-click/
+    ├── point-and-click/
+    │   ├── README.md            # Topic overview & browsable chapter index
+    │   ├── topic.json           # Declarative chapter manifest
+    │   ├── chapters/            # 43 individual chapters (GitHub & Pages previews)
+    │   ├── screenshots/         # 103 verified gameplay screenshots
+    │   ├── screenshots_manifest.json
+    │   └── point_and_click_adventure_thesis.md
+    └── top-down-racing/
         ├── README.md            # Topic overview & browsable chapter index
         ├── topic.json           # Declarative chapter manifest
-        ├── chapters/            # 43 individual chapters (GitHub & Pages previews)
-        ├── screenshots/         # 103 verified gameplay screenshots
+        ├── chapters/            # 34 individual chapters (GitHub & Pages previews)
+        ├── screenshots/         # 92 harvested screenshots (73 unique embedded)
         ├── screenshots_manifest.json
-        └── point_and_click_adventure_thesis.md
+        └── top_down_racing_thesis.md
 ```
 
 ## Adding a New Research Topic

@@ -1,0 +1,299 @@
+{
+  "slug": "top-down-racing",
+  "title": "The Architecture of Top-Down, Isometric & Arcade Racing Games (1974–2026)",
+  "subtitle": "Historical Lineage, Handling & Camera Engineering, Walkthrough-Grounded Case Studies, Multiplayer & UGC Systems, and Platform-Agnostic Commercial Product Strategy",
+  "compiled_filename": "top_down_racing_thesis.md",
+  "compiled_date": "2026-12-28",
+  "coverage_window": "1974–2026",
+  "surveyed_games": 60,
+  "deep_dive_games": 18,
+  "unique_sources": 1284,
+  "parts": [
+    {
+      "id": "part-i",
+      "title": "Part I: Historical Lineage & Mechanical Taxonomy (1974–2026)",
+      "chapters": [
+        {
+          "file": "01_history_of_genre.md",
+          "title": "Chapter 1: Historical Evolution of Top-Down, Isometric & Arcade Racing (1974–2026)",
+          "min_words": 3500,
+          "min_urls": 20,
+          "min_images": 2
+        },
+        {
+          "file": "02_mechanics_taxonomy.md",
+          "title": "Chapter 2: Taxonomy of Top-Down & Arcade Racing Mechanics — What Worked, What Failed, and Why",
+          "min_words": 4000,
+          "min_urls": 20,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-ii",
+      "title": "Part II: Comprehensive Critical Game Survey (60 Landmark Titles)",
+      "chapters": [
+        {
+          "file": "03_critical_game_compendium.md",
+          "title": "Chapter 3: Critical Compendium of 60 Landmark Top-Down, Isometric & Arcade Racers (1974–2026)",
+          "min_words": 9500,
+          "min_urls": 40,
+          "min_images": 4
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-1",
+      "title": "Part III-A: Deep Dives — Era 1: Arcade Cabinets & 8-Bit Arena/Isometric Pioneers (1974–1991)",
+      "chapters": [
+        {
+          "file": "04_sprint_and_super_sprint.md",
+          "title": "Case Study 1: Gran Trak 10, Sprint 2 & Super Sprint (1974–1986)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "05_rc_pro_am.md",
+          "title": "Case Study 2: R.C. Pro-Am (1988)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "06_super_off_road.md",
+          "title": "Case Study 3: Ivan \"Ironman\" Stewart's Super Off Road (1989)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "07_super_cars_ii.md",
+          "title": "Case Study 4: Super Cars II (1991)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-2",
+      "title": "Part III-B: Deep Dives — Era 2: The 16-Bit, Amiga & Console Golden Age (1991–1996)",
+      "chapters": [
+        {
+          "file": "08_micro_machines_1_and_2.md",
+          "title": "Case Study 5: Micro Machines (1991) & Micro Machines 2: Turbo Tournament (1994)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "09_super_mario_kart.md",
+          "title": "Case Study 6: Super Mario Kart (1992)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "10_rock_n_roll_racing.md",
+          "title": "Case Study 7: Rock n' Roll Racing (1993)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "11_skidmarks_and_super_skidmarks.md",
+          "title": "Case Study 8: Skidmarks (1993) & Super Skidmarks (1995)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "12_death_rally.md",
+          "title": "Case Study 9: Death Rally (1996)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-3",
+      "title": "Part III-C: Deep Dives — Era 3: 3D Transition, Couch-Elimination, Freeware & Touch (1997–2013)",
+      "chapters": [
+        {
+          "file": "13_micro_machines_v3_and_mashed.md",
+          "title": "Case Study 10: Micro Machines V3 (1997) & Mashed: Drive to Survive (2004)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "14_ignition.md",
+          "title": "Case Study 11: Ignition (1997)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "15_generally.md",
+          "title": "Case Study 12: GeneRally (2002)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "16_reckless_racing_and_motorstorm_rc.md",
+          "title": "Case Study 13: Reckless Racing (2010–2014) & MotorStorm: RC (2012)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-4",
+      "title": "Part III-D: Deep Dives — Era 4: Indie Simcade, Retro-Motorsport & Party Track-Builders (2014–2026)",
+      "chapters": [
+        {
+          "file": "17_art_of_rally.md",
+          "title": "Case Study 14: Art of Rally (2020)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "18_circuit_superstars.md",
+          "title": "Case Study 15: Circuit Superstars (2021)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "19_super_woden_gp_2.md",
+          "title": "Case Study 16: Super Woden GP 2 (2023)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "20_make_way.md",
+          "title": "Case Study 17: Make Way (2023)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "21_new_star_gp.md",
+          "title": "Case Study 18: New Star GP (2024)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iv",
+      "title": "Part IV: Cross-Cutting Engineering, Craft & Senior PM Commercial Strategy",
+      "chapters": [
+        {
+          "file": "22_vehicle_physics_handling_and_drift_models.md",
+          "title": "Chapter 4: 2D & 2.5D Vehicle Physics, Tire Grip, Drift Feel & Collision Engineering",
+          "min_words": 3600,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "23_camera_systems_screen_edge_and_track_readability.md",
+          "title": "Chapter 5: Camera Architectures, Look-Ahead Framing, Shared-Screen Elimination & Track Readability",
+          "min_words": 3600,
+          "min_urls": 14,
+          "min_images": 3
+        },
+        {
+          "file": "24_controls_steering_paradigms_and_platform_ux.md",
+          "title": "Chapter 6: Steering Paradigms, Input Ergonomics & Platform UX (Gamepad, Keyboard, Touch, Couch, Deck)",
+          "min_words": 3400,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "25_track_design_shortcuts_surfaces_and_combat_balance.md",
+          "title": "Chapter 7: Track Topology, Corner Grammar, Surface Friction, Shortcuts & Combat Item Balancing",
+          "min_words": 3400,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "26_art_styles_silhouettes_vfx_and_production_budgets.md",
+          "title": "Chapter 8: Visual & Art Styles, Vehicle Silhouette Readability, Skidmark/Particle Juice & Production Budgets",
+          "min_words": 3500,
+          "min_urls": 15,
+          "min_images": 4
+        },
+        {
+          "file": "27_audio_engine_synthesis_music_and_commentary.md",
+          "title": "Chapter 9: Audio Architecture — Engine RPM Synthesis, Tire-Slip Telemetry, Dynamic Music & Announcers",
+          "min_words": 3200,
+          "min_urls": 14,
+          "min_images": 0
+        },
+        {
+          "file": "28_multiplayer_netcode_couch_coop_and_party_design.md",
+          "title": "Chapter 10: Multiplayer Architecture — Couch Party Ergonomics, Physics Netcode & Asynchronous Ghosts",
+          "min_words": 3600,
+          "min_urls": 15,
+          "min_images": 2
+        },
+        {
+          "file": "29_ai_opponents_rubber_banding_and_skill_ceilings.md",
+          "title": "Chapter 11: AI Racers, Rubber-Banding Pathology, Dynamic Difficulty & Onboarding-to-Mastery Curves",
+          "min_words": 3400,
+          "min_urls": 14,
+          "min_images": 0
+        },
+        {
+          "file": "30_meta_progression_track_editors_ugc_and_roguelike_hybrids.md",
+          "title": "Chapter 12: Career Meta-Progression, Track Editors / Steam Workshop UGC & Roguelike Racing Hybrids",
+          "min_words": 3500,
+          "min_urls": 15,
+          "min_images": 2
+        },
+        {
+          "file": "31_engines_tooling_qa_and_ai_production_economics.md",
+          "title": "Chapter 13: Engine & Tooling Stack, Automated Physics/Lap QA & 2026 AI Production Economics",
+          "min_words": 3400,
+          "min_urls": 15,
+          "min_images": 0
+        },
+        {
+          "file": "32_commercial_strategy_and_lane_comparison.md",
+          "title": "Chapter 14: Commercial Landscape & Empirical Benchmarks Across PC/Console, Couch-Party & Mobile Lanes",
+          "min_words": 4400,
+          "min_urls": 22,
+          "min_images": 0
+        },
+        {
+          "file": "33_senior_pm_greenlight_playbook_and_product_blueprint.md",
+          "title": "Chapter 15: Senior PM Strategy Playbook — Choosing Your Lane, Budget Tiers, GTM & Vertical-Slice Specs",
+          "min_words": 4000,
+          "min_urls": 16,
+          "min_images": 0
+        }
+      ]
+    },
+    {
+      "id": "part-v",
+      "title": "Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography",
+      "chapters": [
+        {
+          "file": "34_synthesis_rubric_and_master_bibliography.md",
+          "title": "Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography",
+          "min_words": 2500,
+          "min_urls": 200,
+          "min_images": 0
+        }
+      ]
+    }
+  ]
+}
