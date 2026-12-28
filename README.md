@@ -8,7 +8,7 @@ Read online via **[GitHub Pages](https://bramp.net/game-design-research/)** — 
 
 | Topic | Coverage | Scope | Read Online | Compiled Edition |
 | :--- | :---: | :--- | :--- | :--- |
-| **Point-and-Click Adventure Games** | 1976–2026 | 42 chapters · 200,558 words · 60 surveyed games · 26 case studies · 103 screenshots · 52 Mermaid diagrams · 1129 sources | [Pages](https://bramp.net/game-design-research/point-and-click/) · [GitHub](topics/point-and-click/README.md) | [`point_and_click_adventure_thesis.md`](topics/point-and-click/point_and_click_adventure_thesis.md) |
+| **Point-and-Click Adventure Games** | 1976–2026 | 43 chapters · 205,860 words · 60 surveyed games · 26 case studies · 103 screenshots · 54 Mermaid diagrams · 1131 sources | [Pages](https://bramp.net/game-design-research/point-and-click/) · [Scorecard](https://bramp.net/game-design-research/point-and-click/scorecard.html) · [GitHub](topics/point-and-click/README.md) | [`point_and_click_adventure_thesis.md`](topics/point-and-click/point_and_click_adventure_thesis.md) |
 
 ## Methodology
 
@@ -34,7 +34,7 @@ game-design-research/
     └── point-and-click/
         ├── README.md            # Topic overview & browsable chapter index
         ├── topic.json           # Declarative chapter manifest
-        ├── chapters/            # 42 individual chapters (GitHub & Pages previews)
+        ├── chapters/            # 43 individual chapters (GitHub & Pages previews)
         ├── screenshots/         # 103 verified gameplay screenshots
         ├── screenshots_manifest.json
         └── point_and_click_adventure_thesis.md

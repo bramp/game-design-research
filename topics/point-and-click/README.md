@@ -1,14 +1,14 @@
 # The Architecture of Point-and-Click Adventure Games (1976–2026)
 
-> **Historical Lineage, Mechanical Taxonomy, Walkthrough-Grounded Puzzle & Spatial Analysis, Craft Theory, Indie Growth Strategy, Roguelike Hybrids, AI Production Economics, and Commercial Product Playbook**
+> **Historical Lineage, Mechanical Taxonomy, Walkthrough-Grounded Puzzle & Spatial Analysis, Craft Theory, Indie Growth Strategy, Roguelike Hybrids, AI Production Economics, Comparative Evaluation Scorecard, and Commercial Product Playbook**
 
-[← Back to Game Design Research Catalog](../../README.md) | [**Read Online (GitHub Pages)**](https://bramp.net/game-design-research/point-and-click/) | [Full Single-File Monograph (1.8 MB)](./point_and_click_adventure_thesis.md) | [Screenshot Provenance Manifest](./screenshots_manifest.json)
+[← Back to Game Design Research Catalog](../../README.md) | [**Read Online (GitHub Pages)**](https://bramp.net/game-design-research/point-and-click/) | [**Interactive 100-Pt Scorecard**](https://bramp.net/game-design-research/point-and-click/scorecard.html) | [Full Single-File Monograph (1.9 MB)](./point_and_click_adventure_thesis.md) | [Screenshot Provenance Manifest](./screenshots_manifest.json)
 
-> **Recommended reading experience:** Browse the formatted book edition with interactive Mermaid diagrams, KaTeX math, full-text search, dark mode, and screenshot zoom on **[GitHub Pages](https://bramp.net/game-design-research/point-and-click/)**, or use the per-chapter links below directly on GitHub. Download [`point_and_click_adventure_thesis.md`](./point_and_click_adventure_thesis.md) for offline search or LLM ingestion.
+> **Recommended reading experience:** Browse the formatted book edition with interactive Mermaid diagrams, KaTeX math, full-text search, dark mode, and screenshot zoom on **[GitHub Pages](https://bramp.net/game-design-research/point-and-click/)**, score and compare titles directly in the **[Interactive 100-Pt Scorecard](https://bramp.net/game-design-research/point-and-click/scorecard.html)**, or use the per-chapter links below directly on GitHub. Download [`point_and_click_adventure_thesis.md`](./point_and_click_adventure_thesis.md) for offline search or LLM ingestion.
 
 ## Abstract
 
-This standalone, objective research monograph investigates fifty years of the **point-and-click adventure game**—tracing its lineage from *Colossal Cave Adventure* (1976) and *King's Quest* (1984) through the 1990s Golden Age of LucasArts, Sierra, and Revolution, the post-1998 European survival and episodic reinvention, the indie renaissance led by Amanita Design, Daedalic Entertainment, Wadjet Eye Games, Terrible Toybox, Tall Story Games (*Lucy Dreaming*), and Inklingwood Studios (*Foolish Mortals*), modern deduction, roguelike, and time-loop hybrids (*Return of the Obra Dinn*, *Disco Elysium*, *The Case of the Golden Idol*, *Pentiment*, *NORCO*, *Blue Prince*, *WORLD OF HORROR*, *Shadows of Doubt*, *Overboard!*), and the 2024–2026 AI production & consumer-craft shift.
+This standalone, objective research monograph investigates fifty years of the **point-and-click adventure game**—tracing its lineage from *Colossal Cave Adventure* (1976) and *King's Quest* (1984) through the 1990s Golden Age of LucasArts, Sierra, and Revolution, the post-1998 European survival and episodic reinvention, the indie renaissance led by Amanita Design, Daedalic Entertainment, Wadjet Eye Games, Terrible Toybox, Tall Story Games (*Lucy Dreaming*), and Inklingwood Studios (*Foolish Mortals*), modern deduction, roguelike, and time-loop hybrids (*Return of the Obra Dinn*, *Disco Elysium*, *The Case of the Golden Idol*, *Pentiment*, *NORCO*, *Blue Prince*, *WORLD OF HORROR*, *Shadows of Doubt*, *Overboard!*), the 2024–2026 AI production & consumer-craft shift, and a calibrated 100-point comparative game evaluation scorecard.
 
 Every chapter is grounded in actively re-read primary and secondary sources: YouTube longplay/walkthrough references, written walkthrough archives (`StrategyWiki`, `GameFAQs`, `Universal Hint System`, `Just Adventure`, `Walkthrough King`), historical scholarship (`The Digital Antiquarian`, `Wikipedia`, `Adventure Gamers`, `Adventure Game Hotspot`, `Eurogamer`, `Metacritic`), developer postmortems, engine documentation, industry surveys, and live market/achievement telemetry.
 
@@ -16,13 +16,13 @@ Every chapter is grounded in actively re-read primary and secondary sources: You
 
 | Metric | Value |
 | :--- | :---: |
-| **Total Chapter Files** | **42** (2 History/Taxonomy · 1 Compendium · 26 Case Studies · 12 Thematic/Craft/PM/Indie/Hybrid/AI · 1 Synthesis & Master Bibliography) |
-| **Total Compiled Words** | **200,558 words** (~669 academic pages at 300 words/page; 199,833 chapter words) |
+| **Total Chapter Files** | **43** (2 History/Taxonomy · 1 Compendium · 26 Case Studies · 13 Thematic/Craft/PM/Indie/Hybrid/AI/Scorecard · 1 Synthesis & Master Bibliography) |
+| **Total Compiled Words** | **205,860 words** (~686 academic pages at 300 words/page; 205,135 chapter words) |
 | **Surveyed Titles (Part II)** | **60 games** across all adventure subgenres (1976–2025) |
 | **Full Case Studies (Part III)** | **26 games** (Era 1–3: 6 each · Era 4: 8, 1984–2025) |
 | **Unique Verified Screenshots** | **103 files** (106 placements, pixel-inspected prior to captioning) |
-| **Mermaid Diagrams & Charts** | **52 diagrams** (26 Puzzle Dependency DAGs + 26 lineage, UX, audio, topology, craft, PM, hybrid & AI charts) |
-| **Unique Verified Cited URLs** | **1129 sources** (deduplicated & categorized in Chapter 42) |
+| **Mermaid Diagrams & Charts** | **54 diagrams** (26 Puzzle Dependency DAGs + 28 lineage, UX, audio, topology, craft, PM, hybrid, AI & scorecard charts) |
+| **Unique Verified Cited URLs** | **1131 sources** (deduplicated & categorized in Chapter 43) |
 
 ## Browsable Chapter Index
 
@@ -87,7 +87,8 @@ Every chapter is grounded in actively re-read primary and secondary sources: You
 - [Chapter 13: The Indie Adventure Developer's Path to Sustainable Success — From Zero Audience to Multi-Game Studio](./chapters/39_indie_developer_path_to_success.md) *(~5,653 words)*
 - [Chapter 14: Roguelike, Procedural & Time-Loop Point-and-Click Hybrids — Resolving the Information-Reset Paradox](./chapters/40_roguelike_and_procedural_adventure_hybrids.md) *(~5,013 words)*
 - [Chapter 15: AI Tools, Production Economics, Storefront Saturation & Shifting Consumer Craft Expectations](./chapters/41_ai_tools_landscape_and_consumer_expectations.md) *(~5,073 words)*
+- [Chapter 16: The Comparative Point-and-Click Evaluation Scorecard — Behaviorally Anchored Criteria, Subgenre Weights & Calibrated Benchmarks](./chapters/42_comparative_game_evaluation_scorecard.md) *(~5,127 words)*
 
 ### Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography
 
-- [Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography](./chapters/42_synthesis_rubric_and_master_bibliography.md) *(~9,922 words)*
+- [Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography](./chapters/43_synthesis_rubric_and_master_bibliography.md) *(~10,097 words)*

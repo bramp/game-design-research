@@ -7,7 +7,7 @@
   "coverage_window": "1976\u20132026",
   "surveyed_games": 60,
   "deep_dive_games": 26,
-  "unique_sources": 1129,
+  "unique_sources": 1131,
   "parts": [
     {
       "id": "part-i",
@@ -335,6 +335,13 @@
           "min_words": 2800,
           "min_urls": 15,
           "min_images": 0
+        },
+        {
+          "file": "42_comparative_game_evaluation_scorecard.md",
+          "title": "Chapter 16: The Comparative Point-and-Click Evaluation Scorecard \u2014 Behaviorally Anchored Criteria, Subgenre Weights & Calibrated Benchmarks",
+          "min_words": 3200,
+          "min_urls": 18,
+          "min_images": 0
         }
       ]
     },
@@ -343,7 +350,7 @@
       "title": "Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography",
       "chapters": [
         {
-          "file": "42_synthesis_rubric_and_master_bibliography.md",
+          "file": "43_synthesis_rubric_and_master_bibliography.md",
           "title": "Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography",
           "min_words": 1200,
           "min_urls": 150,

@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./40_roguelike_and_procedural_adventure_hybrids.md) | [Next →](./42_synthesis_rubric_and_master_bibliography.md)
+[← Topic Index](../README.md) | [← Previous](./40_roguelike_and_procedural_adventure_hybrids.md) | [Next →](./42_comparative_game_evaluation_scorecard.md)
 
 # Chapter 15: AI Tools, Production Economics, Storefront Saturation & Shifting Consumer Craft Expectations
 
@@ -264,4 +264,4 @@ With 89% of core Steam players checking AI disclosures and only 17% trusting com
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./40_roguelike_and_procedural_adventure_hybrids.md) | [Next →](./42_synthesis_rubric_and_master_bibliography.md)
+[← Topic Index](../README.md) | [← Previous](./40_roguelike_and_procedural_adventure_hybrids.md) | [Next →](./42_comparative_game_evaluation_scorecard.md)
