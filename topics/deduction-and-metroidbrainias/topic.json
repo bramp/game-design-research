@@ -1,0 +1,321 @@
+{
+  "slug": "deduction-and-metroidbrainias",
+  "category": "genre",
+  "title": "The Architecture of Detective, Deduction & Information-Gated Mystery Games / \"Metroidbrainias\" (1981–2026)",
+  "subtitle": "Historical Lineage, Clue Dependency & Verification Taxonomies, Walkthrough-Grounded Case Studies, Epistemic Craft, Product Profile Contrasts, and Senior PM Commercial Strategy",
+  "compiled_filename": "deduction_and_metroidbrainia_thesis.md",
+  "compiled_date": "2026-12-28",
+  "coverage_window": "1981–2026",
+  "surveyed_games": 56,
+  "deep_dive_games": 20,
+  "unique_sources": 971,
+  "parts": [
+    {
+      "id": "part-i",
+      "title": "Part I: Historical Lineage & Epistemic Mechanical Taxonomy (1981–2026)",
+      "chapters": [
+        {
+          "file": "01_history_of_genre.md",
+          "title": "Chapter 1: Historical Evolution of Detective, Deduction & Knowledge-Gated \"Metroidbrainia\" Games (1981–2026)",
+          "min_words": 3500,
+          "min_urls": 20,
+          "min_images": 2
+        },
+        {
+          "file": "02_mechanics_taxonomy.md",
+          "title": "Chapter 2: Taxonomy of Deduction, Verification Locks & Epistemic Progression Mechanics — What Worked, What Failed, and Why",
+          "min_words": 4000,
+          "min_urls": 20,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-ii",
+      "title": "Part II: Comprehensive Critical Game Survey (56 Landmark Titles)",
+      "chapters": [
+        {
+          "file": "03_critical_game_compendium.md",
+          "title": "Chapter 3: Critical Compendium of 56 Landmark Deduction, Archival, Linguistic & Metroidbrainia Games (1981–2026)",
+          "min_words": 9000,
+          "min_urls": 40,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-1",
+      "title": "Part III-A: Deep Dives — Era 1: Tabletop-to-Parser Forensics, Real-Time Clockwork & Environmental Epistemology (1981–1997)",
+      "chapters": [
+        {
+          "file": "04_consulting_detective_and_deadline.md",
+          "title": "Case Study 1: Sherlock Holmes: Consulting Detective (1981 / 1991) & Deadline (1982)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "05_colonels_bequest_laura_bow.md",
+          "title": "Case Study 2: The Colonel's Bequest (1989)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "06_riven_sequel_to_myst.md",
+          "title": "Case Study 3: Riven: The Sequel to Myst (1997 / 2024 Remake)",
+          "min_words": 3200,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "07_the_last_express.md",
+          "title": "Case Study 4: The Last Express (1997)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-2",
+      "title": "Part III-B: Deep Dives — Era 2: Contradiction Trials, Ruin Archaeology, Cryptographic Glyphs & Document Forensics (2001–2013)",
+      "chapters": [
+        {
+          "file": "08_phoenix_wright_ace_attorney.md",
+          "title": "Case Study 5: Phoenix Wright: Ace Attorney (2001 / 2005)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "09_la_mulana.md",
+          "title": "Case Study 6: La-Mulana (2005 / 2012 Remake)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "10_fez.md",
+          "title": "Case Study 7: Fez (2012)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "11_papers_please.md",
+          "title": "Case Study 8: Papers, Please (2013)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-3",
+      "title": "Part III-C: Deep Dives — Era 3: Archival Search, Non-Verbal Rule Induction, The Rule of Three & Solar-System Time Loops (2015–2020)",
+      "chapters": [
+        {
+          "file": "12_her_story.md",
+          "title": "Case Study 9: Her Story (2015)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "13_the_witness.md",
+          "title": "Case Study 10: The Witness (2016)",
+          "min_words": 3200,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "14_return_of_the_obra_dinn.md",
+          "title": "Case Study 11: Return of the Obra Dinn (2018)",
+          "min_words": 3600,
+          "min_urls": 12,
+          "min_images": 3
+        },
+        {
+          "file": "15_outer_wilds.md",
+          "title": "Case Study 12: Outer Wilds (2019) & Echoes of the Eye (2021)",
+          "min_words": 3600,
+          "min_urls": 12,
+          "min_images": 3
+        },
+        {
+          "file": "16_paradise_killer.md",
+          "title": "Case Study 13: Paradise Killer (2020)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-4",
+      "title": "Part III-D: Deep Dives — Era 4: Diegetic Manuals, Cloze Ledgers, Linguistic Decipherment, Procgen Noir & Roguelike Metroidbrainias (2022–2026)",
+      "chapters": [
+        {
+          "file": "17_tunic.md",
+          "title": "Case Study 14: Tunic (2022)",
+          "min_words": 3200,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "18_case_and_rise_of_the_golden_idol.md",
+          "title": "Case Study 15: The Case of the Golden Idol (2022) & The Rise of the Golden Idol (2024)",
+          "min_words": 3600,
+          "min_urls": 12,
+          "min_images": 3
+        },
+        {
+          "file": "19_chants_of_sennaar.md",
+          "title": "Case Study 16: Chants of Sennaar (2023)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "20_shadows_of_doubt.md",
+          "title": "Case Study 17: Shadows of Doubt (2023 / 2024)",
+          "min_words": 3200,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "21_lorelei_and_the_laser_eyes.md",
+          "title": "Case Study 18: Lorelei and the Laser Eyes (2024)",
+          "min_words": 3200,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "22_the_roottrees_are_dead.md",
+          "title": "Case Study 19: The Roottrees are Dead (2023 / 2025)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "23_blue_prince.md",
+          "title": "Case Study 20: Blue Prince (2025)",
+          "min_words": 3600,
+          "min_urls": 12,
+          "min_images": 3
+        }
+      ]
+    },
+    {
+      "id": "part-iv",
+      "title": "Part IV: Cross-Cutting Thematic Analysis, Epistemic Engineering, Product Profiles & Senior PM Commercial Strategy",
+      "chapters": [
+        {
+          "file": "24_clue_dependency_graphs_and_verification_locks.md",
+          "title": "Chapter 4: Clue Dependency Graphs, Epistemic Gating & Anti-Brute-Force Verification Locks",
+          "min_words": 3800,
+          "min_urls": 16,
+          "min_images": 2
+        },
+        {
+          "file": "25_spatial_epistemology_and_metroidbrainia_world_design.md",
+          "title": "Chapter 5: Spatial Epistemology & \"Metroidbrainia\" World Architecture — Hiding Gates in Plain Sight",
+          "min_words": 3400,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "26_art_styles_visual_forensics_and_affordance_budgets.md",
+          "title": "Chapter 6: Visual & Art Styles, Camera Projections, Forensic Clue Readability & Production Budgets",
+          "min_words": 3400,
+          "min_urls": 14,
+          "min_images": 3
+        },
+        {
+          "file": "27_ui_notebooks_rumor_maps_hints_and_onboarding.md",
+          "title": "Chapter 7: Deductive UI, Diegetic Notebooks, Rumor Graphs, Non-Spoiling Hint Tiers & Onboarding",
+          "min_words": 3400,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "28_platforms_input_ergonomics_and_couch_codetective_ux.md",
+          "title": "Chapter 8: Target Platforms, Input Ergonomics & \"Couch Co-Detective\" Play (PC, Steam Deck, Console, Mobile/Tablet)",
+          "min_words": 3000,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "29_writing_red_herrings_linguistic_puzzles_and_localization.md",
+          "title": "Chapter 9: Narrative Craft, Fair-Play Clues, Red Herrings, Constructed Languages & Localization Traps",
+          "min_words": 3200,
+          "min_urls": 14,
+          "min_images": 0
+        },
+        {
+          "file": "30_audio_forensics_leitmotifs_and_acoustic_clues.md",
+          "title": "Chapter 10: Audio Architecture — Acoustic Forensics, Epiphany Stingers, Temporal Leitmotifs & VO Economics",
+          "min_words": 3000,
+          "min_urls": 14,
+          "min_images": 0
+        },
+        {
+          "file": "31_procedural_vs_authored_mysteries_and_hybrid_replayability.md",
+          "title": "Chapter 11: Procedural vs. Authored Mystery Ceilings, Roguelike Hybrids & The Information-Reset Paradox",
+          "min_words": 3600,
+          "min_urls": 16,
+          "min_images": 2
+        },
+        {
+          "file": "32_engines_graph_tooling_automated_solvers_and_ai_governance.md",
+          "title": "Chapter 12: Engine & Tooling Stack, Automated Clue-Graph Solvers, Blind Playtest Ops & 2026 AI Governance",
+          "min_words": 3200,
+          "min_urls": 14,
+          "min_images": 0
+        },
+        {
+          "file": "33_contrasting_candidate_product_profiles.md",
+          "title": "Chapter 13: Contrasting Candidate Product Profiles — Five Strategic Blueprints Across Micro, Lean Boutique & AA Budgets",
+          "min_words": 4000,
+          "min_urls": 16,
+          "min_images": 0
+        },
+        {
+          "file": "34_small_indie_profile_execution_playbooks.md",
+          "title": "Chapter 14: Small-Indie Execution Playbooks by Product Profile (1–6 Devs, $50K–$650K) — Scope Cuts, Traps & 90-Day Vertical Slices",
+          "min_words": 4500,
+          "min_urls": 18,
+          "min_images": 0
+        },
+        {
+          "file": "35_commercial_strategy_streamer_virality_and_demo_design.md",
+          "title": "Chapter 15: Commercial Strategy, Market Benchmarks, Spoiler-Resistant Streamer Marketing & Mystery Demo Design",
+          "min_words": 4400,
+          "min_urls": 22,
+          "min_images": 0
+        },
+        {
+          "file": "36_comparative_game_evaluation_scorecard.md",
+          "title": "Chapter 16: The Comparative Deduction & Metroidbrainia Evaluation Scorecard — Behaviorally Anchored Criteria, Subgenre Weights & Calibrated Benchmarks",
+          "min_words": 3600,
+          "min_urls": 16,
+          "min_images": 0
+        }
+      ]
+    },
+    {
+      "id": "part-v",
+      "title": "Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography",
+      "chapters": [
+        {
+          "file": "37_synthesis_rubric_and_master_bibliography.md",
+          "title": "Part V: Executive Synthesis, 25-Point Senior PM Greenlight Rubric & Master Consolidated Bibliography",
+          "min_words": 2500,
+          "min_urls": 200,
+          "min_images": 0
+        }
+      ]
+    }
+  ]
+}

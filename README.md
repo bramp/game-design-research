@@ -21,6 +21,7 @@ Cross-genre commercial strategy, global convention & showcase ROI, creator outre
 | **Point-and-Click Adventure Games** | 1976–2026 | 43 chapters · 205,860 words · 60 surveyed games · 26 case studies · 103 screenshots · 54 Mermaid diagrams · 1131 sources | [Pages](https://bramp.net/game-design-research/point-and-click/) · [Scorecard](https://bramp.net/game-design-research/point-and-click/scorecard.html) · [GitHub](topics/point-and-click/README.md) | [`point_and_click_adventure_thesis.md`](topics/point-and-click/point_and_click_adventure_thesis.md) |
 | **Top-Down, Isometric & Arcade Racing Games** | 1974–2026 | 34 chapters · 289,183 words · 60 surveyed games · 18 case studies · 73 embedded screenshots (92 files) · 54 Mermaid diagrams · 1284 sources | [Pages](https://bramp.net/game-design-research/top-down-racing/) · [GitHub](topics/top-down-racing/README.md) | [`top_down_racing_thesis.md`](topics/top-down-racing/top_down_racing_thesis.md) |
 | **Top-Down Action-Tactics & Squad Shoot 'Em Ups** | 1985–2026 | 32 chapters · 154,559 words · 48 surveyed games · 16 case studies · 61 screenshots · 31 Mermaid diagrams · 916 sources | [Pages](https://bramp.net/game-design-research/squad-tactics-shmup/) · [GitHub](topics/squad-tactics-shmup/README.md) | [`squad_tactics_shmup_thesis.md`](topics/squad-tactics-shmup/squad_tactics_shmup_thesis.md) |
+| **Detective, Deduction & Information-Gated Mystery Games ("Metroidbrainias")** | 1981–2026 | 37 chapters · 185,842 words · 56 surveyed games · 20 case studies · 76 embedded screenshots (86 files) · 49 Mermaid diagrams · 971 sources | [Pages](https://bramp.net/game-design-research/deduction-and-metroidbrainias/) · [GitHub](topics/deduction-and-metroidbrainias/README.md) | [`deduction_and_metroidbrainia_thesis.md`](topics/deduction-and-metroidbrainias/deduction_and_metroidbrainia_thesis.md) |
 
 ## Methodology
 
@@ -43,6 +44,14 @@ game-design-research/
 │   ├── build_topic.py           # Compiles chapter files into a single-file monograph
 │   └── fetch_screenshots.py     # Steam / Wikipedia / YouTube thumbnail harvester
 └── topics/
+    ├── deduction-and-metroidbrainias/
+    │   ├── README.md            # Topic overview & browsable chapter index
+    │   ├── PROMPT.md            # Archived research brief & interview decisions
+    │   ├── topic.json           # Declarative chapter manifest (category: genre)
+    │   ├── chapters/            # 37 individual chapters (GitHub & Pages previews)
+    │   ├── screenshots/         # 86 harvested screenshots (76 unique embedded)
+    │   ├── screenshots_manifest.json
+    │   └── deduction_and_metroidbrainia_thesis.md
     ├── indie-marketing-publishing/
     │   ├── README.md            # Cross-genre playbook overview & chapter index
     │   ├── topic.json           # Declarative chapter manifest (category: general)

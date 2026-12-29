@@ -1,0 +1,845 @@
+{
+  "riven_1997": {
+    "title": "Riven (1997)",
+    "images": [
+      {
+        "filename": "riven_1997_01.jpg",
+        "path": "screenshots/riven_1997_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63610/df1ad2620e38413ad1c2a40abaa58881ba97d254/ss_df1ad2620e38413ad1c2a40abaa58881ba97d254.1920x1080.jpg?t=1796081586",
+        "store_url": "https://store.steampowered.com/app/63610/",
+        "bytes": 603382
+      },
+      {
+        "filename": "riven_1997_02.jpg",
+        "path": "screenshots/riven_1997_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63610/3e8039362f2bd3c515a97debf231badab27faacb/ss_3e8039362f2bd3c515a97debf231badab27faacb.1920x1080.jpg?t=1796081586",
+        "store_url": "https://store.steampowered.com/app/63610/",
+        "bytes": 676163
+      },
+      {
+        "filename": "riven_1997_03.jpg",
+        "path": "screenshots/riven_1997_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63610/45d45e6dc1c448070cd4bd00dab9bfc070d18b4e/ss_45d45e6dc1c448070cd4bd00dab9bfc070d18b4e.1920x1080.jpg?t=1796081586",
+        "store_url": "https://store.steampowered.com/app/63610/",
+        "bytes": 492569
+      }
+    ]
+  },
+  "riven_2024": {
+    "title": "Riven (2024 Remake)",
+    "images": [
+      {
+        "filename": "riven_2024_01.jpg",
+        "path": "screenshots/riven_2024_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1712350/664ec5dc228a2e5bbef6868d5875356130d6c0d6/ss_664ec5dc228a2e5bbef6868d5875356130d6c0d6.1920x1080.jpg?t=1796064774",
+        "store_url": "https://store.steampowered.com/app/1712350/",
+        "bytes": 565562
+      },
+      {
+        "filename": "riven_2024_02.jpg",
+        "path": "screenshots/riven_2024_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1712350/8cdb28438e081a72e8bc8f8b94855c2f94ab814b/ss_8cdb28438e081a72e8bc8f8b94855c2f94ab814b.1920x1080.jpg?t=1796064774",
+        "store_url": "https://store.steampowered.com/app/1712350/",
+        "bytes": 502299
+      }
+    ]
+  },
+  "last_express": {
+    "title": "The Last Express",
+    "images": [
+      {
+        "filename": "last_express_01.jpg",
+        "path": "screenshots/last_express_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252710/ss_23e476dbe9989d3d6b7316048368e1a32621e9b7.1920x1080.jpg?t=1758875450",
+        "store_url": "https://store.steampowered.com/app/252710/",
+        "bytes": 328298
+      },
+      {
+        "filename": "last_express_02.jpg",
+        "path": "screenshots/last_express_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252710/ss_7cff7f485e40e15e7c246d00fca400489e94e5bb.1920x1080.jpg?t=1758875450",
+        "store_url": "https://store.steampowered.com/app/252710/",
+        "bytes": 378712
+      },
+      {
+        "filename": "last_express_03.jpg",
+        "path": "screenshots/last_express_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252710/ss_ad8ca2bc691367f6445b48a5ed39c723a8cc670f.1920x1080.jpg?t=1758875450",
+        "store_url": "https://store.steampowered.com/app/252710/",
+        "bytes": 355382
+      }
+    ]
+  },
+  "ace_attorney": {
+    "title": "Phoenix Wright: Ace Attorney Trilogy",
+    "images": [
+      {
+        "filename": "ace_attorney_01.jpg",
+        "path": "screenshots/ace_attorney_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/ss_4d25ad6f263d48f04550c8ed0d4e787e5a1b6080.1920x1080.jpg?t=1768866317",
+        "store_url": "https://store.steampowered.com/app/787480/",
+        "bytes": 364047
+      },
+      {
+        "filename": "ace_attorney_02.jpg",
+        "path": "screenshots/ace_attorney_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/2748d236a13441d7fa6a423c1d40ffa522a4974b/ss_2748d236a13441d7fa6a423c1d40ffa522a4974b.1920x1080.jpg?t=1768866317",
+        "store_url": "https://store.steampowered.com/app/787480/",
+        "bytes": 391127
+      },
+      {
+        "filename": "ace_attorney_03.jpg",
+        "path": "screenshots/ace_attorney_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/9527117b8dcee01625bfc27e0842ad4ac160513f/ss_9527117b8dcee01625bfc27e0842ad4ac160513f.1920x1080.jpg?t=1768866317",
+        "store_url": "https://store.steampowered.com/app/787480/",
+        "bytes": 489936
+      }
+    ]
+  },
+  "la_mulana": {
+    "title": "La-Mulana",
+    "images": [
+      {
+        "filename": "la_mulana_01.jpg",
+        "path": "screenshots/la_mulana_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230700/ss_88e9183828945a5c1b8ca093366e9a141257ad61.1920x1080.jpg?t=1749102745",
+        "store_url": "https://store.steampowered.com/app/230700/",
+        "bytes": 351652
+      },
+      {
+        "filename": "la_mulana_02.jpg",
+        "path": "screenshots/la_mulana_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230700/ss_feb23ff21ed05048bb1d4ee6832ed6cde0a1e89e.1920x1080.jpg?t=1749102745",
+        "store_url": "https://store.steampowered.com/app/230700/",
+        "bytes": 477748
+      },
+      {
+        "filename": "la_mulana_03.jpg",
+        "path": "screenshots/la_mulana_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230700/ss_5bf7d81574ce212a01b5fd6e52b9dbf1e198df6e.1920x1080.jpg?t=1749102745",
+        "store_url": "https://store.steampowered.com/app/230700/",
+        "bytes": 315827
+      }
+    ]
+  },
+  "fez": {
+    "title": "Fez",
+    "images": [
+      {
+        "filename": "fez_01.jpg",
+        "path": "screenshots/fez_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224760/ss_f9ecd9ef063e380c38350bf97a234ac8fb20e738.1920x1080.jpg?t=1572375251",
+        "store_url": "https://store.steampowered.com/app/224760/",
+        "bytes": 209672
+      },
+      {
+        "filename": "fez_02.jpg",
+        "path": "screenshots/fez_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224760/ss_a05f4ff26d34ed2ab90bc9b70eb0f086b45e7131.1920x1080.jpg?t=1572375251",
+        "store_url": "https://store.steampowered.com/app/224760/",
+        "bytes": 156408
+      },
+      {
+        "filename": "fez_03.jpg",
+        "path": "screenshots/fez_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224760/ss_e7c7c0258f48c5a7635840102a5a3574a910c794.1920x1080.jpg?t=1572375251",
+        "store_url": "https://store.steampowered.com/app/224760/",
+        "bytes": 237623
+      }
+    ]
+  },
+  "papers_please": {
+    "title": "Papers, Please",
+    "images": [
+      {
+        "filename": "papers_please_01.jpg",
+        "path": "screenshots/papers_please_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_4cd77e3ef5b147b011a5cf8f96b8bcbcd79b3e15.1920x1080.jpg?t=1678266428",
+        "store_url": "https://store.steampowered.com/app/239030/",
+        "bytes": 46820
+      },
+      {
+        "filename": "papers_please_02.jpg",
+        "path": "screenshots/papers_please_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_cbff6dd781b30221f0a2308abf7f5bc16a63e3aa.1920x1080.jpg?t=1678266428",
+        "store_url": "https://store.steampowered.com/app/239030/",
+        "bytes": 162334
+      },
+      {
+        "filename": "papers_please_03.jpg",
+        "path": "screenshots/papers_please_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_258b2748953e547c5dbde6362a80ae6246fd2b60.1920x1080.jpg?t=1678266428",
+        "store_url": "https://store.steampowered.com/app/239030/",
+        "bytes": 155252
+      }
+    ]
+  },
+  "her_story": {
+    "title": "Her Story",
+    "images": [
+      {
+        "filename": "her_story_01.jpg",
+        "path": "screenshots/her_story_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_47f0e58df778d9f10b3df40ddce8bba8e592b1fb.1920x1080.jpg?t=1684962832",
+        "store_url": "https://store.steampowered.com/app/368370/",
+        "bytes": 279840
+      },
+      {
+        "filename": "her_story_02.jpg",
+        "path": "screenshots/her_story_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_9a5538329a233de7c86e14e331c3894a942b1693.1920x1080.jpg?t=1684962832",
+        "store_url": "https://store.steampowered.com/app/368370/",
+        "bytes": 264446
+      },
+      {
+        "filename": "her_story_03.jpg",
+        "path": "screenshots/her_story_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_ace1c258138f39bf3eacbe7a976f765134289cd6.1920x1080.jpg?t=1684962832",
+        "store_url": "https://store.steampowered.com/app/368370/",
+        "bytes": 251229
+      }
+    ]
+  },
+  "the_witness": {
+    "title": "The Witness",
+    "images": [
+      {
+        "filename": "the_witness_01.jpg",
+        "path": "screenshots/the_witness_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_9c73ac83c8acfb69db6166f239fdba2ffa099b32.1920x1080.jpg?t=1720810823",
+        "store_url": "https://store.steampowered.com/app/210970/",
+        "bytes": 824059
+      },
+      {
+        "filename": "the_witness_02.jpg",
+        "path": "screenshots/the_witness_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_583fdbf6aa66a179d60a2261bab7b10c102e36e8.1920x1080.jpg?t=1720810823",
+        "store_url": "https://store.steampowered.com/app/210970/",
+        "bytes": 289574
+      },
+      {
+        "filename": "the_witness_03.jpg",
+        "path": "screenshots/the_witness_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_fabb0939200a1f2bbb40b775c8e07645f21dc44a.1920x1080.jpg?t=1720810823",
+        "store_url": "https://store.steampowered.com/app/210970/",
+        "bytes": 391816
+      }
+    ]
+  },
+  "obra_dinn": {
+    "title": "Return of the Obra Dinn",
+    "images": [
+      {
+        "filename": "obra_dinn_01.jpg",
+        "path": "screenshots/obra_dinn_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_7dd3476ace2170e134141e487f9491d4c9d094f3.1920x1080.jpg?t=1686697594",
+        "store_url": "https://store.steampowered.com/app/653530/",
+        "bytes": 156570
+      },
+      {
+        "filename": "obra_dinn_02.jpg",
+        "path": "screenshots/obra_dinn_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_7a8824f581b399abc52f598966b339fada982349.1920x1080.jpg?t=1686697594",
+        "store_url": "https://store.steampowered.com/app/653530/",
+        "bytes": 802638
+      },
+      {
+        "filename": "obra_dinn_03.jpg",
+        "path": "screenshots/obra_dinn_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_80149ba9e106d3c4bfe717e280806bc0daa6c5b7.1920x1080.jpg?t=1686697594",
+        "store_url": "https://store.steampowered.com/app/653530/",
+        "bytes": 864427
+      },
+      {
+        "filename": "obra_dinn_04.jpg",
+        "path": "screenshots/obra_dinn_04.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_88997e8171694fca5c15d4f2a7e1b131ae0f53d6.1920x1080.jpg?t=1686697594",
+        "store_url": "https://store.steampowered.com/app/653530/",
+        "bytes": 411451
+      }
+    ]
+  },
+  "outer_wilds": {
+    "title": "Outer Wilds",
+    "images": [
+      {
+        "filename": "outer_wilds_01.jpg",
+        "path": "screenshots/outer_wilds_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_ec95a283483f0438be40d033f08b9d956e748d54.1920x1080.jpg?t=1785424341",
+        "store_url": "https://store.steampowered.com/app/753640/",
+        "bytes": 406320
+      },
+      {
+        "filename": "outer_wilds_02.jpg",
+        "path": "screenshots/outer_wilds_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_09f0fa8d9b8d7da1408cf4e03303d896cbd9be18.1920x1080.jpg?t=1785424341",
+        "store_url": "https://store.steampowered.com/app/753640/",
+        "bytes": 286291
+      },
+      {
+        "filename": "outer_wilds_03.jpg",
+        "path": "screenshots/outer_wilds_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_8683942f8d09eec32daeebe94867287424968f97.1920x1080.jpg?t=1785424341",
+        "store_url": "https://store.steampowered.com/app/753640/",
+        "bytes": 375845
+      },
+      {
+        "filename": "outer_wilds_04.jpg",
+        "path": "screenshots/outer_wilds_04.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_fe4a6504c49efa6e7cb9ecda7aeddb6f7451a2cc.1920x1080.jpg?t=1785424341",
+        "store_url": "https://store.steampowered.com/app/753640/",
+        "bytes": 395977
+      }
+    ]
+  },
+  "paradise_killer": {
+    "title": "Paradise Killer",
+    "images": [
+      {
+        "filename": "paradise_killer_01.jpg",
+        "path": "screenshots/paradise_killer_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1160220/ss_d9c9c4f0939b2d40a1d02f4fc3e2bf9c6b42a558.1920x1080.jpg?t=1776963586",
+        "store_url": "https://store.steampowered.com/app/1160220/",
+        "bytes": 384676
+      },
+      {
+        "filename": "paradise_killer_02.jpg",
+        "path": "screenshots/paradise_killer_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1160220/ss_43f5ce36cf13e80934496b7cb3b288d296dcad05.1920x1080.jpg?t=1776963586",
+        "store_url": "https://store.steampowered.com/app/1160220/",
+        "bytes": 599373
+      },
+      {
+        "filename": "paradise_killer_03.jpg",
+        "path": "screenshots/paradise_killer_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1160220/ss_6c2486c6b31956cdedfe3ecc44cf2d59d0746389.1920x1080.jpg?t=1776963586",
+        "store_url": "https://store.steampowered.com/app/1160220/",
+        "bytes": 327699
+      }
+    ]
+  },
+  "tunic": {
+    "title": "Tunic",
+    "images": [
+      {
+        "filename": "tunic_01.jpg",
+        "path": "screenshots/tunic_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/ss_9c0184ba83022786f74f4a70ebae5c47d2a3c35c.1920x1080.jpg?t=1783359656",
+        "store_url": "https://store.steampowered.com/app/553420/",
+        "bytes": 474030
+      },
+      {
+        "filename": "tunic_02.jpg",
+        "path": "screenshots/tunic_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/ss_a19c43feb20d7c6aeda4e0bf6abb6e9ca10c3974.1920x1080.jpg?t=1783359656",
+        "store_url": "https://store.steampowered.com/app/553420/",
+        "bytes": 364546
+      },
+      {
+        "filename": "tunic_03.jpg",
+        "path": "screenshots/tunic_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/ss_23f0a5af9c71cb3c407d1d12a889fbe184318b31.1920x1080.jpg?t=1783359656",
+        "store_url": "https://store.steampowered.com/app/553420/",
+        "bytes": 327108
+      }
+    ]
+  },
+  "case_golden_idol": {
+    "title": "The Case of the Golden Idol",
+    "images": [
+      {
+        "filename": "case_golden_idol_01.jpg",
+        "path": "screenshots/case_golden_idol_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677770/ss_ca307de7f24032327368d7d1718833331e481cc8.1920x1080.jpg?t=1796664144",
+        "store_url": "https://store.steampowered.com/app/1677770/",
+        "bytes": 510505
+      },
+      {
+        "filename": "case_golden_idol_02.jpg",
+        "path": "screenshots/case_golden_idol_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677770/ss_b6c206b00af1a50e0fab259e8ad23449ce76c4ad.1920x1080.jpg?t=1796664144",
+        "store_url": "https://store.steampowered.com/app/1677770/",
+        "bytes": 405366
+      },
+      {
+        "filename": "case_golden_idol_03.jpg",
+        "path": "screenshots/case_golden_idol_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677770/ss_468b69b6b489e564e0a1f87674f01f01ce4cee86.1920x1080.jpg?t=1796664144",
+        "store_url": "https://store.steampowered.com/app/1677770/",
+        "bytes": 409336
+      }
+    ]
+  },
+  "rise_golden_idol": {
+    "title": "The Rise of the Golden Idol",
+    "images": [
+      {
+        "filename": "rise_golden_idol_01.jpg",
+        "path": "screenshots/rise_golden_idol_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716400/ss_e3c94629916bc649ac1cb635179562d762b56efa.1920x1080.jpg?t=1782893698",
+        "store_url": "https://store.steampowered.com/app/2716400/",
+        "bytes": 323271
+      },
+      {
+        "filename": "rise_golden_idol_02.jpg",
+        "path": "screenshots/rise_golden_idol_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716400/ss_3a7905e708ba13ff9ea92bf39650a30e6e3605cb.1920x1080.jpg?t=1782893698",
+        "store_url": "https://store.steampowered.com/app/2716400/",
+        "bytes": 416082
+      }
+    ]
+  },
+  "chants_of_sennaar": {
+    "title": "Chants of Sennaar",
+    "images": [
+      {
+        "filename": "chants_of_sennaar_01.jpg",
+        "path": "screenshots/chants_of_sennaar_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/ss_0461966d2cf288b631165c5e1e00399483bb52c7.1920x1080.jpg?t=1797432275",
+        "store_url": "https://store.steampowered.com/app/1931770/",
+        "bytes": 523077
+      },
+      {
+        "filename": "chants_of_sennaar_02.jpg",
+        "path": "screenshots/chants_of_sennaar_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/ss_d194cfba045634d86c99aec5ed7ecbf7270cb8a2.1920x1080.jpg?t=1797432275",
+        "store_url": "https://store.steampowered.com/app/1931770/",
+        "bytes": 387487
+      },
+      {
+        "filename": "chants_of_sennaar_03.jpg",
+        "path": "screenshots/chants_of_sennaar_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/ss_fedaaa90f91644a69a9ff8dfbc7739c18d7cca8a.1920x1080.jpg?t=1797432275",
+        "store_url": "https://store.steampowered.com/app/1931770/",
+        "bytes": 988626
+      }
+    ]
+  },
+  "shadows_of_doubt": {
+    "title": "Shadows of Doubt",
+    "images": [
+      {
+        "filename": "shadows_of_doubt_01.jpg",
+        "path": "screenshots/shadows_of_doubt_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/986130/ss_ca595338d1dcb9ae46601ef917bbe38ade9119c4.1920x1080.jpg?t=1797259029",
+        "store_url": "https://store.steampowered.com/app/986130/",
+        "bytes": 668085
+      },
+      {
+        "filename": "shadows_of_doubt_02.jpg",
+        "path": "screenshots/shadows_of_doubt_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/986130/ss_370787d0cae29638e7d55c325ed699d5b12df7ad.1920x1080.jpg?t=1797259029",
+        "store_url": "https://store.steampowered.com/app/986130/",
+        "bytes": 624648
+      },
+      {
+        "filename": "shadows_of_doubt_03.jpg",
+        "path": "screenshots/shadows_of_doubt_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/986130/ss_4b966e43584fc40adada6bc6e2296958b2b8200e.1920x1080.jpg?t=1797259029",
+        "store_url": "https://store.steampowered.com/app/986130/",
+        "bytes": 619784
+      }
+    ]
+  },
+  "lorelei_laser_eyes": {
+    "title": "Lorelei and the Laser Eyes",
+    "images": [
+      {
+        "filename": "lorelei_laser_eyes_01.jpg",
+        "path": "screenshots/lorelei_laser_eyes_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_86f62a07410301ecd069518695cfca290c185785.1920x1080.jpg?t=1759241374",
+        "store_url": "https://store.steampowered.com/app/2008920/",
+        "bytes": 291396
+      },
+      {
+        "filename": "lorelei_laser_eyes_02.jpg",
+        "path": "screenshots/lorelei_laser_eyes_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_5fb55deabca4eb6e739dbc7349d22aa812f19345.1920x1080.jpg?t=1759241374",
+        "store_url": "https://store.steampowered.com/app/2008920/",
+        "bytes": 293018
+      },
+      {
+        "filename": "lorelei_laser_eyes_03.jpg",
+        "path": "screenshots/lorelei_laser_eyes_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_73125f5b55ba8fdb2f8c5c4f35d3b23ad0be7573.1920x1080.jpg?t=1759241374",
+        "store_url": "https://store.steampowered.com/app/2008920/",
+        "bytes": 311128
+      }
+    ]
+  },
+  "roottrees_are_dead": {
+    "title": "The Roottrees are Dead",
+    "images": [
+      {
+        "filename": "roottrees_are_dead_01.jpg",
+        "path": "screenshots/roottrees_are_dead_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2754380/ss_fbdc2236369583a9123f2bcfc1bba1e915c62d02.1920x1080.jpg?t=1794329063",
+        "store_url": "https://store.steampowered.com/app/2754380/",
+        "bytes": 333540
+      },
+      {
+        "filename": "roottrees_are_dead_02.jpg",
+        "path": "screenshots/roottrees_are_dead_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2754380/ss_6caf606c6def8bbb20d980a01523e454ff21f37b.1920x1080.jpg?t=1794329063",
+        "store_url": "https://store.steampowered.com/app/2754380/",
+        "bytes": 361581
+      },
+      {
+        "filename": "roottrees_are_dead_03.jpg",
+        "path": "screenshots/roottrees_are_dead_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2754380/ss_46af3f849ea88cf01fa7c84772bdb0deba96e951.1920x1080.jpg?t=1794329063",
+        "store_url": "https://store.steampowered.com/app/2754380/",
+        "bytes": 450212
+      }
+    ]
+  },
+  "blue_prince": {
+    "title": "Blue Prince",
+    "images": [
+      {
+        "filename": "blue_prince_01.jpg",
+        "path": "screenshots/blue_prince_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/ss_7f4511e2454604568f545436f36674451fed6353.1920x1080.jpg?t=1794319403",
+        "store_url": "https://store.steampowered.com/app/1569580/",
+        "bytes": 492244
+      },
+      {
+        "filename": "blue_prince_02.jpg",
+        "path": "screenshots/blue_prince_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/ss_03c1b51c07cb85a30470ae5a652ab9a31eb77479.1920x1080.jpg?t=1794319403",
+        "store_url": "https://store.steampowered.com/app/1569580/",
+        "bytes": 561405
+      },
+      {
+        "filename": "blue_prince_03.jpg",
+        "path": "screenshots/blue_prince_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/ss_2d231fd2f1caf3023631afe24d1dc8d2088f1728.1920x1080.jpg?t=1794319403",
+        "store_url": "https://store.steampowered.com/app/1569580/",
+        "bytes": 482998
+      },
+      {
+        "filename": "blue_prince_04.jpg",
+        "path": "screenshots/blue_prince_04.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/ss_d6e0d0317c1014d4ad3d8d7e12acf6f0f983daee.1920x1080.jpg?t=1794319403",
+        "store_url": "https://store.steampowered.com/app/1569580/",
+        "bytes": 365487
+      }
+    ]
+  },
+  "myst": {
+    "title": "Myst",
+    "images": [
+      {
+        "filename": "myst_01.jpg",
+        "path": "screenshots/myst_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63660/a1a1236417d422db9ab6b38ab5bd79a310214728/ss_a1a1236417d422db9ab6b38ab5bd79a310214728.1920x1080.jpg?t=1773701726",
+        "store_url": "https://store.steampowered.com/app/63660/",
+        "bytes": 271052
+      },
+      {
+        "filename": "myst_02.jpg",
+        "path": "screenshots/myst_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63660/1639039d4fc6acc239a77edda84724192f304ecc/ss_1639039d4fc6acc239a77edda84724192f304ecc.1920x1080.jpg?t=1773701726",
+        "store_url": "https://store.steampowered.com/app/63660/",
+        "bytes": 550346
+      }
+    ]
+  },
+  "heavens_vault": {
+    "title": "Heaven's Vault",
+    "images": [
+      {
+        "filename": "heavens_vault_01.jpg",
+        "path": "screenshots/heavens_vault_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774201/ss_48675af862282e17122a978c938d45fcf0513f67.1920x1080.jpg?t=1736524066",
+        "store_url": "https://store.steampowered.com/app/774201/",
+        "bytes": 308241
+      },
+      {
+        "filename": "heavens_vault_02.jpg",
+        "path": "screenshots/heavens_vault_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774201/ss_8d8e8bd522ff15f77a4c7271346c2ce65e42bd1d.1920x1080.jpg?t=1736524066",
+        "store_url": "https://store.steampowered.com/app/774201/",
+        "bytes": 265046
+      }
+    ]
+  },
+  "hypnospace_outlaw": {
+    "title": "Hypnospace Outlaw",
+    "images": [
+      {
+        "filename": "hypnospace_outlaw_01.jpg",
+        "path": "screenshots/hypnospace_outlaw_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844590/ss_44f6eede111648bf9db886631307533c85a3fdee.1920x1080.jpg?t=1755257643",
+        "store_url": "https://store.steampowered.com/app/844590/",
+        "bytes": 157468
+      },
+      {
+        "filename": "hypnospace_outlaw_02.jpg",
+        "path": "screenshots/hypnospace_outlaw_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844590/ss_016924aa299b663bf6a54f92376720b7163ef60d.1920x1080.jpg?t=1755257643",
+        "store_url": "https://store.steampowered.com/app/844590/",
+        "bytes": 453720
+      }
+    ]
+  },
+  "animal_well": {
+    "title": "Animal Well",
+    "images": [
+      {
+        "filename": "animal_well_01.jpg",
+        "path": "screenshots/animal_well_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/ss_87a9f2941e114a2bb834db6350ccbedc1ade794d.1920x1080.jpg?t=1788379439",
+        "store_url": "https://store.steampowered.com/app/813230/",
+        "bytes": 445532
+      },
+      {
+        "filename": "animal_well_02.jpg",
+        "path": "screenshots/animal_well_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/ss_28291d66dbfce3ba9da6d7bcc8dfa55ba234d66b.1920x1080.jpg?t=1788379439",
+        "store_url": "https://store.steampowered.com/app/813230/",
+        "bytes": 579724
+      }
+    ]
+  },
+  "duck_detective": {
+    "title": "Duck Detective: The Secret Salami",
+    "images": [
+      {
+        "filename": "duck_detective_01.jpg",
+        "path": "screenshots/duck_detective_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2637990/ss_27259680f19e3c978691ff12408b1254ce39821c.1920x1080.jpg?t=1796229357",
+        "store_url": "https://store.steampowered.com/app/2637990/",
+        "bytes": 358822
+      },
+      {
+        "filename": "duck_detective_02.jpg",
+        "path": "screenshots/duck_detective_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2637990/ss_05e7b4aece1f697fb40b4103fa3904d1a57d56b4.1920x1080.jpg?t=1796229357",
+        "store_url": "https://store.steampowered.com/app/2637990/",
+        "bytes": 407766
+      }
+    ]
+  },
+  "unheard": {
+    "title": "Unheard - Voices of Crime",
+    "images": [
+      {
+        "filename": "unheard_01.jpg",
+        "path": "screenshots/unheard_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_9c4721d6775f0d3fb4cbe12e3c634cbaa2b27ba8.1920x1080.jpg?t=1728551840",
+        "store_url": "https://store.steampowered.com/app/942970/",
+        "bytes": 225502
+      },
+      {
+        "filename": "unheard_02.jpg",
+        "path": "screenshots/unheard_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_2504f4c95fab685c6a3be468a96b37988840df4c.1920x1080.jpg?t=1728551840",
+        "store_url": "https://store.steampowered.com/app/942970/",
+        "bytes": 627445
+      }
+    ]
+  },
+  "overboard": {
+    "title": "Overboard!",
+    "images": [
+      {
+        "filename": "overboard_01.jpg",
+        "path": "screenshots/overboard_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1546920/ss_cd060d7a463f78e707173e18370f54adb55ef181.1920x1080.jpg?t=1741784169",
+        "store_url": "https://store.steampowered.com/app/1546920/",
+        "bytes": 330810
+      },
+      {
+        "filename": "overboard_02.jpg",
+        "path": "screenshots/overboard_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1546920/ss_e8ffc6cd1311a5978504a5145788ac449802fbf8.1920x1080.jpg?t=1741784169",
+        "store_url": "https://store.steampowered.com/app/1546920/",
+        "bytes": 240866
+      }
+    ]
+  },
+  "ghost_trick": {
+    "title": "Ghost Trick: Phantom Detective",
+    "images": [
+      {
+        "filename": "ghost_trick_01.jpg",
+        "path": "screenshots/ghost_trick_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967430/ss_0d9a02d8e24e3fb05b1fda410cbb7d9470eb21e3.1920x1080.jpg?t=1787717141",
+        "store_url": "https://store.steampowered.com/app/1967430/",
+        "bytes": 409560
+      },
+      {
+        "filename": "ghost_trick_02.jpg",
+        "path": "screenshots/ghost_trick_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967430/ss_2108100054bedf8e2889c7c0093c830569bc1e6a.1920x1080.jpg?t=1787717141",
+        "store_url": "https://store.steampowered.com/app/1967430/",
+        "bytes": 436423
+      }
+    ]
+  },
+  "colonels_bequest": {
+    "title": "The Colonel's Bequest",
+    "images": [
+      {
+        "filename": "colonels_bequest_yt_yY0t8Wp28c8.jpg",
+        "path": "screenshots/colonels_bequest_yt_yY0t8Wp28c8.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/yY0t8Wp28c8/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=yY0t8Wp28c8",
+        "bytes": 128173
+      },
+      {
+        "filename": "colonels_bequest_gog_01.jpg",
+        "path": "screenshots/colonels_bequest_gog_01.jpg",
+        "source": "gog",
+        "source_url": "https://images-4.gog-statics.com/93578bb911b14950da4607ede87497fbe1d6c56ccdc5365df574b4b8e4862d69_ggvgl_2x.jpg",
+        "store_url": "https://www.gog.com/en/game/the_colonels_bequest",
+        "bytes": 46586
+      },
+      {
+        "filename": "colonels_bequest_gog_02.jpg",
+        "path": "screenshots/colonels_bequest_gog_02.jpg",
+        "source": "gog",
+        "source_url": "https://images-3.gog-statics.com/a03171dc16a9462cd332c203918f15372169bd0a0510e2ed7ecac6ed4a3ab577_ggvgl_2x.jpg",
+        "store_url": "https://www.gog.com/en/game/the_colonels_bequest",
+        "bytes": 54724
+      },
+      {
+        "filename": "colonels_bequest_gog_03.jpg",
+        "path": "screenshots/colonels_bequest_gog_03.jpg",
+        "source": "gog",
+        "source_url": "https://images-1.gog-statics.com/c6c6703ca1e34bfffbc5ba43fd2c397070c8c345c459d08b1acf8bfb321d73bb_ggvgl_2x.jpg",
+        "store_url": "https://www.gog.com/en/game/the_colonels_bequest",
+        "bytes": 49246
+      }
+    ]
+  },
+  "deadline": {
+    "title": "deadline",
+    "images": [
+      {
+        "filename": "deadline_yt_1sIgNezgsFs.jpg",
+        "path": "screenshots/deadline_yt_1sIgNezgsFs.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/1sIgNezgsFs/sddefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=1sIgNezgsFs",
+        "bytes": 43724
+      },
+      {
+        "filename": "deadline_yt_QZRMPvgk2qY.jpg",
+        "path": "screenshots/deadline_yt_QZRMPvgk2qY.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/QZRMPvgk2qY/sddefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=QZRMPvgk2qY",
+        "bytes": 29804
+      }
+    ]
+  },
+  "consulting_detective": {
+    "title": "consulting_detective",
+    "images": [
+      {
+        "filename": "consulting_detective_yt_Fh2clLt9YFQ.jpg",
+        "path": "screenshots/consulting_detective_yt_Fh2clLt9YFQ.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/Fh2clLt9YFQ/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=Fh2clLt9YFQ",
+        "bytes": 23279
+      },
+      {
+        "filename": "consulting_detective_yt_rxDnaYqn2_Y.jpg",
+        "path": "screenshots/consulting_detective_yt_rxDnaYqn2_Y.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/rxDnaYqn2_Y/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=rxDnaYqn2_Y",
+        "bytes": 163817
+      },
+      {
+        "filename": "consulting_detective_yt_5msdkxoxeiA.jpg",
+        "path": "screenshots/consulting_detective_yt_5msdkxoxeiA.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/5msdkxoxeiA/sddefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=5msdkxoxeiA",
+        "bytes": 72895
+      }
+    ]
+  }
+}

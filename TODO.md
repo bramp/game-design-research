@@ -5,7 +5,7 @@ Backlog of proposed chapters, standalone business/product monographs, interactiv
 Current published baseline:
 
 - **General Strategy & Publishing Playbook (1):** [Indie Game Marketing, Conventions & Publishing Playbook](topics/indie-marketing-publishing/README.md) (22 chapters · 2016–2026)
-- **Genre Design & Review Monographs (3):** [Point-and-Click Adventure Games](topics/point-and-click/README.md) (43 chapters · 1976–2026) · [Top-Down, Isometric & Arcade Racing Games](topics/top-down-racing/README.md) (34 chapters · 1974–2026) · [Top-Down Action-Tactics & Squad Shoot 'Em Ups](topics/squad-tactics-shmup/README.md) (32 chapters · 1985–2026)
+- **Genre Design & Review Monographs (4):** [Point-and-Click Adventure Games](topics/point-and-click/README.md) (43 chapters · 1976–2026) · [Top-Down, Isometric & Arcade Racing Games](topics/top-down-racing/README.md) (34 chapters · 1974–2026) · [Top-Down Action-Tactics & Squad Shoot 'Em Ups](topics/squad-tactics-shmup/README.md) (32 chapters · 1985–2026) · [Detective, Deduction & Information-Gated Mystery Games ("Metroidbrainias")](topics/deduction-and-metroidbrainias/README.md) (37 chapters · 1981–2026)
 
 ---
 
@@ -198,8 +198,8 @@ Future deep-dive monographs matching the repository's signature DNA: **40–50 y
   - *Core craft & mechanical questions:* Maze vs. fixed-lane topology, wave pacing and economy snowballing, tower/weapon role differentiation, auto-battler/horde-survival escalation curves, and performance engineering at 1,000+ active entities.
   - *Senior PM commercial angle:* Clear split between micro-budget \$3–\$7 impulse hits (*Vampire Survivors* / *Brotato* lane) and high-tail evergreen strategy/TD franchises (*Bloons TD 6*, *Thronefall*) with low localization costs.
 
-- [ ] **7. Detective, Deduction & Information-Gated Mystery Games / "Metroidbrainias" (1981–2026)**
-  - *Proposed slug:* `topics/deduction-and-metroidbrainias/` · *Coverage:* 1981–2026
+- [x] **7. Detective, Deduction & Information-Gated Mystery Games / "Metroidbrainias" (1981–2026)** — *Published in* [topics/deduction-and-metroidbrainias/](topics/deduction-and-metroidbrainias/README.md) *(37 chapters · 185,842 words · 56 surveyed games · 20 case studies · 971 sources)*.
+  - *Slug:* `topics/deduction-and-metroidbrainias/` · *Coverage:* 1981–2026
   - *Landmark case-study candidates:* *Sherlock Holmes Consulting Detective*, *Phoenix Wright: Ace Attorney*, *Ghost Trick* → *Papers, Please*, *Return of the Obra Dinn*, *Outer Wilds*, *The Case of the Golden Idol*, *Shadows of Doubt*, *Blue Prince*.
   - *Core craft & mechanical questions:* Clue dependency graphs, knowledge-gating vs. item-gating, preventing brute-force guessing (verification locks like *Obra Dinn*'s "Rule of Three"), fair vs. obtuse deduction, and procedural mystery generation limits.
   - *Senior PM commercial angle:* Direct spiritual successor to [Point-and-Click Adventure Games](topics/point-and-click/README.md) — critical acclaim halo, spoiler-resistant "watch my favorite streamer solve it" word-of-mouth, zero-replayability pricing discipline, and demo design challenges.
@@ -238,10 +238,10 @@ Future deep-dive monographs matching the repository's signature DNA: **40–50 y
 
 ### Suggested Next Genre Priority Order
 
-1. **Deduction & "Metroidbrainias" (#7)** — closest natural bridge from [Point-and-Click Adventure Games](topics/point-and-click/README.md) with booming 2019–2026 indie momentum.
-2. **Turn-Based Squad Tactics & Strategy-RPGs (#2)** — directly complements [Top-Down Action-Tactics & Squad Shoot 'Em Ups](topics/squad-tactics-shmup/README.md) across the real-time vs. turn-based divide.
-3. **Roguelike Deckbuilders & Synergy Engines (#5)** — highest-leverage modern solo/small-team commercial blueprint in the catalog.
-4. **Management, Tycoon & Colony / God Sims (#1)** — captures the classic Bullfrog/MicroProse/Amiga-era heritage alongside Steam's strongest long-tail revenue lane.
+- ~~Deduction & "Metroidbrainias" (#7)~~ — *Published* ([topics/deduction-and-metroidbrainias/](topics/deduction-and-metroidbrainias/README.md)).
+1. **Turn-Based Squad Tactics & Strategy-RPGs (#2)** — directly complements [Top-Down Action-Tactics & Squad Shoot 'Em Ups](topics/squad-tactics-shmup/README.md) across the real-time vs. turn-based divide.
+2. **Roguelike Deckbuilders & Synergy Engines (#5)** — highest-leverage modern solo/small-team commercial blueprint in the catalog.
+3. **Management, Tycoon & Colony / God Sims (#1)** — captures the classic Bullfrog/MicroProse/Amiga-era heritage alongside Steam's strongest long-tail revenue lane.
 
 ---
 

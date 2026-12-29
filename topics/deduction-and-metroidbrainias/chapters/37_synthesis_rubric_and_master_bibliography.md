@@ -1,0 +1,1072 @@
+[← Topic Index](../README.md) | [← Previous](./36_comparative_game_evaluation_scorecard.md)
+
+# Part V: Executive Synthesis, 25-Point Senior PM Greenlight Rubric & Master Consolidated Bibliography
+
+## Executive Design & Commercial Synthesis
+
+Synthesizing forty-five years of deduction and knowledge-gated game history (Chapter 1), seven core epistemic verification architectures (Chapter 2), **56 surveyed landmark titles** across six evolutionary branches (Chapter 3), **20 walkthrough-grounded case studies** balanced 50/50 between forensic clue-verification mysteries and spatial/linguistic/rule-discovery "Metroidbrainias" (Part III, Eras 1–4), and **13 cross-cutting craft, epistemic-engineering, product-profile, small-indie execution, streamer-marketing, demo-design, and comparative-scorecard chapters** (Part IV) yields **seven overarching structural laws** governing detective, deduction, and information-gated mystery games in 2026:
+
+1. **The Verification Lock Is the Core Game Mechanic—Not the Crime Plot.** From *Deadline* (1982) and *The Colonel's Bequest* (1989) through *Phoenix Wright: Ace Attorney* (2001), *Return of the Obra Dinn* (2018), *The Case of the Golden Idol* (2022), *Chants of Sennaar* (2023), and *The Roottrees are Dead* (2025), great deduction games separate themselves from passive visual novels by demanding **falsifiable player hypotheses** guarded against blind brute-force guessing. Lucas Pope's batched **Rule of Three**, Color Gray's **`<= 2` wrong-slot near-miss indicator**, Rundisc's **illustrative glyph-triad lock**, and *Lorelei and the Laser Eyes*' **randomized per-save cipher seeds** preserve the dopamine of genuine inference while preventing trial-and-error tedium (Chapters 2, 4, 14, 15, 16, 18, 19, and 22).
+2. **Epistemic Progression ("Metroidbrainias") Trades Asset Burn for Design Precision.** Replacing physical keys and double-jumps with **player comprehension** lets minute-one gates hide in plain sight across *Riven* (1997 / 2024), *Fez* (2012), *The Witness* (2016), *Outer Wilds* (2019), *Tunic* (2022), *Animal Well* (2024), and *Blue Prince* (2025). Yet that economy amplifies design fragility: a single ambiguous glyph, unfair pixel occlusion, or colorblind-only signal (*The Witness*'s Bunker/audio panels; *Blue Prince*'s pre-Patch 1.7 color sensitivity) halts progression completely because players cannot grind stats or farm gear to bypass a broken deduction (Chapters 1, 5, 6, 10, 13, 14, 16, and 23).
+3. **Clue Redundancy, Diegetic Rumor Tracking & Non-Spoiling Hints Prevent Alt-Tab Churn.** Adopting Justin Alexander's **Three Clue Rule** across convergent hypergraphs eliminates single-point moon-logic bottlenecks. On top of robust clue graphs, persistent epistemic memory tools—*Outer Wilds*' **Ship's Log Rumor Mode** with `"There's more to explore here"` markers, *Lorelei*'s **Photographic Memory** ledger, *Roottrees*' **dial-up periodical archive**, and *Tunic*'s **in-world 56-page manual**—shift player frustration away from rote stenography toward active synthesis while slashing mid-campaign wiki-spoiling churn (Chapters 4, 7, 15, 17, 21, and 22).
+4. **Localization, Accessibility & Forensic Readability Are Architectural—Not Post-Alpha Polishing.** Cloze-slot deduction sentences collapse under SVO-to-SOV word-order shifts in Japanese and German; grammatical gender in French or Russian leaks culprit identities unintentionally (*Golden Idol*'s documented diary trap); CJK bitmap fonts require higher pixel budgets and Han-unification hygiene; and uncaptioned pitch puzzles (*The Witness*'s Jungle, *Unheard*'s subtitle-friction reviews) lock out deaf and hard-of-hearing players. Encoding language-agnostic tuple schemas (`actor_id`, `action_id`, `target_id`), redundant visual twins for audio/color cues, and Steam Deck `1280×800` legibility from Month 1 eliminates late-stage refactoring disasters (Chapters 6, 8, 9, and 10).
+5. **Procedural Murders Hit an Authored-Intent Ceiling—Hybrid Drafting Solves Replayability Better.** *Shadows of Doubt* (2023 / 2024) proved that systemic voxel-noir sandboxes generate electric *first-case* detective fantasies yet inevitably reveal template-driven motive ceilings and document-linking friction after several hours. By contrast, **Authored Core + Variable Layer** hybrids—*Lorelei*'s per-save randomized codes and *Blue Prince*'s **45-tile (`9×5`) roguelike room drafting** layered over fixed late-game mysteries—unlock 40–100+ hour replay tails and streamable variance without sacrificing handcrafted emotional payoff (Chapters 11, 20, 21, and 23).
+6. **Fresh Brains Are a Non-Renewable Resource Requiring Formal Solvers & Staged Playtests.** You can blind-test a mystery **once per human mind**. Combining automated BFS hypergraph / Answer Set Programming (`Clingo`) reachability solvers with **five staggered cohorts of zero-context blind testers**—and separating automated clue-state tests from human inference friction—catches soft-locks, sequence-breaks, and ambiguous clues before public launch without exhausting your tester pool. Meanwhile, 2026 Generative AI governance rewards transparent human craft: Valve's updated **January 2026 Steamworks AI disclosure policy** and *The Roottrees are Dead*'s breakout **2025 Godot remake** (replacing all 2023 Midjourney art with Henning Ludvigsen's ~70 human illustrations) demonstrate both commercial upside and fair-play necessity over hallucinatory LLM-NPC detectives (Chapters 12, 19, and 22).
+7. **Zero-Replayability Economics Reward Compact Product Profiles & Spoiler-Resistant Virality.** Pure puzzle/point-and-click Steam survivorship remains brutally thin (2025 VG Insights data: **0.34% Puzzle / 0.18% Point & Click** clearing 1,000 reviews), and classic linear mysteries face acute `"watch it on YouTube instead of buying"` risk. The modern winners invert that curse into a **"watch my favorite streamer solve it" second-hand discovery flywheel**—amplified by *Blue Prince*'s roguelike framing, *Lorelei*'s randomized codes, disciplined spoiler etiquette, standalone Prologue/Case-Zero demos, \$14.99–\$29.99 prestige pricing, episodic DLC tails (*Golden Idol*, *Roottrees*), and strategic subscription/mobile buyouts (Game Pass, PS Plus Extra, Netflix Games). For **1–6 person teams (\$50K–\$650K)**, **Profile A (Cloze-Slot Tableau)**, **Profile B (OS/Archival Search)**, and **Lean Boutique Profile C (Focused Metroidbrainia)** offer the strongest risk-adjusted breakeven trajectories (Chapters 13, 14, 15, and 16).
+
+---
+
+## 25-Point Senior PM Greenlight Rubric
+
+Score each dimension **0 (Missing / Red Flag)**, **1 (Partial / Needs Rework)**, or **2 (Validated / Production-Ready)** at Gate 0 (Paper Concept), Gate 1 (Single-Case / Single-Zone Vertical Slice), and Gate 3 (Alpha Content Lock). **Maximum Score: 50 points** (multiply by 2 for 0–100 normalized comparison alongside Chapter 16's BARS *Craft* Scorecard). Recommended thresholds: **≥ 40 (80%)** Greenlight Full Production · **30–39 (60%–78%)** Conditional / Re-Scope · **< 30 (< 60%)** Hold, Pivot, or Kill.
+
+| # | Pillar | Greenlight Criterion (Score 2 = Validated / Production-Ready) | Primary Chapter |
+| :-: | :--- | :--- | :--- |
+| 1 | **Product Profile Lock** | Explicitly commits to one of Profiles A–E (or a vetted hybrid wedge such as A+B or A+C) matched to studio DNA—no muddled scope creep. | Ch. 13, Ch. 14 |
+| 2 | **Budget-to-Burn Fit** | Cash budget (Micro \$50K–\$150K, Lean Boutique \$200K–\$650K, or publisher-backed AA \$1.5M–\$4M) matches authored case/room count and art pipeline. | Ch. 13, Ch. 14 |
+| 3 | **Conservative Breakeven Math** | Models Steam net cash yield at ~\$0.365 per \$1.00 MSRP (stress-tested ±25%), clearly separating `Disclosed Actual`, `Third-Party Estimate`, and `Illustrative Model`. | Ch. 13, Ch. 15 |
+| 4 | **No Single-Point Funding Risk** | Runway does not hinge solely on a cold Kickstarter, a single Steam Next Fest slot (post-2026 calendar volatility), or an unguaranteed subscription buyout. | Ch. 14, Ch. 15 |
+| 5 | **Engine, DSL & Porting Fit** | Stack (Unity, Godot 4, UE5, `ink`/Yarn, custom web) verified for console porting, text rendering, save serialization, and localization tooling. | Ch. 12 |
+| 6 | **Three Clue Rule Redundancy** | Every critical deduction step possesses **>= 3 independent clues** or convergent hypergraph paths—zero single-clue moon-logic chokepoints. | Ch. 2, Ch. 4, Ch. 9 |
+| 7 | **Anti-Brute-Force Lock Math** | Verification lock (Rule of Three, multi-slot threshold, glyph triad, contradiction press) mathematically defeats random guessing without punishing fair mistakes. | Ch. 2, Ch. 4 |
+| 8 | **Clue & Knowledge Soft-Lock Safety** | Automated BFS hypergraph or ASP (`Clingo`) solver verifies zero unreachable nodes, zero circular clues, and zero permanent missed-window soft-locks. | Ch. 4, Ch. 12 |
+| 9 | **Fair-Play Epistemic Contract** | Every mystery respects interactive Knox/Van Dine principles: culprit, rules, and mechanisms are introduced before final accusation; zero un-telegraphed deus ex machina. | Ch. 9 |
+| 10 | **Red-Herring Discipline** | Red herrings enrich world-building or optional secret layers without causing late-game signal fatigue or falsely accusing players with deceptive affordances. | Ch. 4, Ch. 9 |
+| 11 | **Spatial / Archival Readability** | Landmarks, sightlines, lighting, or clean OS search taxonomies separate forensic signal from background noise with zero pixel-hunting. | Ch. 5, Ch. 6 |
+| 12 | **Onion-Layer Depth & Pacing** | Clear Layer 1 accessible completion target (with clean credits payoff) separated from optional Layer 2/3 mastery or meta-puzzles. | Ch. 5, Ch. 11 |
+| 13 | **Diegetic Memory & Tracking UI** | Persistent Rumor Map, Photographic Memory, corkboard, or auto-collected archive eliminates tedious real-life transcription without auto-solving inferences. | Ch. 7 |
+| 14 | **Progressive Non-Spoiling Hints** | Opt-in tiered hint architecture (`Nudge → Direction → Solution` or `"more to explore here"` markers) keeps players off spoiler-heavy wikis. | Ch. 7 |
+| 15 | **Dual-Input & Steam Deck Readability** | Controller focus traversal, mouse zoom/pan, and `1280×800` handheld typography verified comfortable across 90-minute reading sessions. | Ch. 8 |
+| 16 | **Couch Co-Detective Ergonomics** | Supports second-screen collaboration cleanly (pauseable dioramas, readable across a living room, toggleable timers, optional notebook/export snapshots). | Ch. 8 |
+| 17 | **Colorblind & Deaf/HoH Twins** | Zero sole-channel color, pitch, or spatial-audio gates; redundant shapes/symbols, speaker-tagged captions, and visual waveform twins ship at 1.0. | Ch. 6, Ch. 10 |
+| 18 | **Epiphany Audio & VO Tier Discipline** | Distinct confirmation stingers and leitmotif cues reinforce breakthroughs; VO tier (silent/blips vs. key lines vs. full cast) fits budget and script lock. | Ch. 10 |
+| 19 | **Localization & Gender-Leak Hygiene** | Cloze sentences use reorderable tuple schemas (SVO/SOV safe), gendered pronouns/nouns audited against culprit leaks, and CJK fonts sized legibly. | Ch. 9 |
+| 20 | **Procedural / Hybrid Ceiling Check** | If procedural/roguelike: fixed authored secrets or small-batch seeds carry narrative meaning; RNG mitigation prevents frustrating dead runs. | Ch. 11 |
+| 21 | **Fresh-Brain Playtest Pipeline** | Budgets 5 staggered zero-context blind cohorts with think-aloud video captures, measuring unprompted epiphany rate and zero-hint completion. | Ch. 12, Ch. 14 |
+| 22 | **2026 AI Governance & IP Provenance** | Human-authored art/writing/clues (no hallucinatory runtime LLM accusation breaks); full compliance with Valve's Jan 2026 Steamworks AI disclosure rules. | Ch. 12 |
+| 23 | **Spoiler-Safe Demo Strategy** | Standalone Prologue / Case Zero, bounded first-zone slice, or capped sandbox proves the *aha!* loop in 20–45 minutes without spoiling endgame twists. | Ch. 15 |
+| 24 | **Streamer & Second-Purchase Flywheel** | Built-in Streamer Mode (hide sensitive text/codes), optional randomized seed codes, crisp spoiler etiquette note, and clip-able *aha!* / fail moments. | Ch. 15 |
+| 25 | **Pricing, Refund & Tail Architecture** | Launch MSRP (\$14.99–\$29.99) passes Steam's 2-hour refund/value test; DLC/expansion, bundle, or subscription-window plan protects post-Month-3 tail revenue. | Ch. 13, Ch. 15 |
+
+---
+
+## Gate-by-Gate Production Operationalization Guide
+
+A Senior PM or solo founder should deploy this monograph as an active stage-gate workbook rather than a passive shelf document:
+
+- **Gate 0 — Paper Concept & Profile Selection:** Read Chapters 1, 2, 13, 14, and 15 alongside 2–3 structurally analogous Part III case studies (e.g., *Obra Dinn* and *Golden Idol* for Profile A; *Her Story* and *Roottrees* for Profile B; *Outer Wilds*, *Tunic*, *Chants of Sennaar*, or *Lorelei* for Profile C; *Blue Prince* for Profile D; *Shadows of Doubt* for Profile E). Lock **one** primary product profile, run the 100-point capability-fit scorecard (Ch. 14), and build a **paper-only clue DAG** validated against the Three Clue Rule before writing engine code.
+- **Gate 1 — Single-Case / Single-Zone Vertical Slice (Day 90):** Implement one self-contained mystery or knowledge-gated zone using your final verification lock, diegetic logbook, and confirmation audio stinger. Run **Cohort 1–2 blind playtests** (zero external nudges) and score the playable build independently with Chapter 16's **100-Point BARS Comparative Evaluation Scorecard** — checking specifically for brute-force leaks, Steam Deck legibility, and spontaneous player epiphanies.
+- **Gates 2–4 — Full Authoring, Formal Verification & Alpha Lock:** Stand up the Chapter 12 automated solver pipeline (BFS hypergraph + `Clingo` ASP uniqueness check + 10K-seed fuzzer if hybrid RNG), lock all scripts prior to VO casting and pseudo-localization (SVO/SOV Cloze reordering + gendered-pronoun audit), verify colorblind and deaf/HoH redundant twins, and reserve **Cohorts 3–5 fresh-brain playtesters** for Beta/Release Candidate tuning.
+- **Launch & Post-Launch Tail:** Execute Chapter 15's spoiler-resistant GTM playbook (cross-linking [The Indie Game Marketing, Conventions & Publishing Playbook](../../indie-marketing-publishing/README.md) for general Steam store, festival, and contract execution): ship a standalone spoiler-safe demo, coordinate tiered creator embargoes with clear chat-backseating guidelines, publish transparent Steamworks AI disclosures, and layer episodic DLC or subscription windows once core review sentiment clears `"Very Positive"`.
+
+---
+
+## Master Consolidated Bibliography & Source Index
+
+Every URL below was extracted and deduplicated programmatically across **Chapters 01–36** (**859 unique chapter-cited URLs**) plus the verified screenshot provenance manifest (**971 total unique URLs including static asset provenance**).
+
+### A. YouTube Walkthroughs, Longplays & Video Corpus (109)
+
+- **`[R001]`** youtube.com/watch?v=-a4ZFbmd35w *(Ch. 17)* — <https://www.youtube.com/watch?v=-a4ZFbmd35w>
+- **`[R002]`** 0-BuYY4arX8 *(Ch. 13)* — <https://www.youtube.com/watch?v=0-BuYY4arX8>
+- **`[R003]`** youtube.com/watch?v=0B9Zs5coIl8 *(Ch. 18)* — <https://www.youtube.com/watch?v=0B9Zs5coIl8>
+- **`[R004]`** youtube.com/watch?v=0jLXcdWAYEg *(Ch. 19)* — <https://www.youtube.com/watch?v=0jLXcdWAYEg>
+- **`[R005]`** youtube.com/watch?v=0v9yhz7CWYE *(Ch. 20)* — <https://www.youtube.com/watch?v=0v9yhz7CWYE>
+- **`[R006]`** Watch on YouTube *(Ch. 04)* — <https://www.youtube.com/watch?v=1sIgNezgsFs>
+- **`[R007]`** YouTube, GMTK *(Ch. 25)* — <https://www.youtube.com/watch?v=2zK8ItePe3Y>
+- **`[R008]`** 3056U9ZBG7U *(Ch. 15)* — <https://www.youtube.com/watch?v=3056U9ZBG7U>
+- **`[R009]`** youtube.com/watch?v=3_-2LUUOctc *(Ch. 19)* — <https://www.youtube.com/watch?v=3_-2LUUOctc>
+- **`[R010]`** youtube.com/watch?v=3BoawzumZYQ *(Ch. 18)* — <https://www.youtube.com/watch?v=3BoawzumZYQ>
+- **`[R011]`** Watch on YouTube *(Ch. 07)* — <https://www.youtube.com/watch?v=3TsFrGhjPDs>
+- **`[R012]`** youtube.com/watch?v=4orLpY4D61M *(Ch. 17)* — <https://www.youtube.com/watch?v=4orLpY4D61M>
+- **`[R013]`** Watch on YouTube *(Ch. 04)* — <https://www.youtube.com/watch?v=5msdkxoxeiA>
+- **`[R014]`** youtube.com/watch?v=5P5CbQ3-5ec *(Ch. 17)* — <https://www.youtube.com/watch?v=5P5CbQ3-5ec>
+- **`[R015]`** 6Jk5oMq2reo *(Ch. 16)* — <https://www.youtube.com/watch?v=6Jk5oMq2reo>
+- **`[R016]`** watch?v=6SIRp2R0tRI *(Ch. 23)* — <https://www.youtube.com/watch?v=6SIRp2R0tRI>
+- **`[R017]`** 6VFtoq7s7l8 *(Ch. 14)* — <https://www.youtube.com/watch?v=6VFtoq7s7l8>
+- **`[R018]`** watch?v=7kX5jeBMWjE *(Ch. 23)* — <https://www.youtube.com/watch?v=7kX5jeBMWjE>
+- **`[R019]`** watch?v=7MSWxZkU6hg *(Ch. 22)* — <https://www.youtube.com/watch?v=7MSWxZkU6hg>
+- **`[R020]`** 7OOrngJRXw8 *(Ch. 15)* — <https://www.youtube.com/watch?v=7OOrngJRXw8>
+- **`[R021]`** youtube.com/watch?v=7tJYkJwGOts *(Ch. 17)* — <https://www.youtube.com/watch?v=7tJYkJwGOts>
+- **`[R022]`** youtube.com/watch?v=8-Vc-qsA-SE *(Ch. 20)* — <https://www.youtube.com/watch?v=8-Vc-qsA-SE>
+- **`[R023]`** watch?v=81Ca2ZlkOUc *(Ch. 23)* — <https://www.youtube.com/watch?v=81Ca2ZlkOUc>
+- **`[R024]`** youtube.com/watch?v=_GFcM44ah2U *(Ch. 19)* — <https://www.youtube.com/watch?v=_GFcM44ah2U>
+- **`[R025]`** YouTube OST, 2016b *(Ch. 30)* — <https://www.youtube.com/watch?v=A7925mKCtCI>
+- **`[R026]`** Rise Launch Trailer, 2024 *(Ch. 28)* — <https://www.youtube.com/watch?v=acA9mv3QcoY>
+- **`[R027]`** Watch on YouTube *(Ch. 07)* — <https://www.youtube.com/watch?v=AmU3A5iJnfg>
+- **`[R028]`** Ay1a4ydlwjQ *(Ch. 15)* — <https://www.youtube.com/watch?v=Ay1a4ydlwjQ>
+- **`[R029]`** Bw_cjlq66tQ *(Ch. 09)* — <https://www.youtube.com/watch?v=Bw_cjlq66tQ>
+- **`[R030]`** BWj_lVHEXpw *(Ch. 13)* — <https://www.youtube.com/watch?v=BWj_lVHEXpw>
+- **`[R031]`** youtube.com/watch?v=c8ZBb-5lMuw *(Ch. 18)* — <https://www.youtube.com/watch?v=c8ZBb-5lMuw>
+- **`[R032]`** Watch on YouTube *(Ch. 06)* — <https://www.youtube.com/watch?v=CBaqkL98nMA>
+- **`[R033]`** youtube.com/watch?v=cUGldD6BB_c *(Ch. 19)* — <https://www.youtube.com/watch?v=cUGldD6BB_c>
+- **`[R034]`** Watch on YouTube *(Ch. 06)* — <https://www.youtube.com/watch?v=DD5mt1IvKi0>
+- **`[R035]`** Mark Brown / AdvX, 2018 *(Ch. 24)* — <https://www.youtube.com/watch?v=DDq5q-mOJy0>
+- **`[R036]`** DH44fpKO9Vg *(Ch. 14)* — <https://www.youtube.com/watch?v=DH44fpKO9Vg>
+- **`[R037]`** watch?v=dJ0S-rv8aSM *(Ch. 21)* — <https://www.youtube.com/watch?v=dJ0S-rv8aSM>
+- **`[R038]`** Watch on YouTube *(Ch. 04)* — <https://www.youtube.com/watch?v=dQcw8_z-JPc>
+- **`[R039]`** youtube.com/watch?v=DxlvPny1D8U *(Ch. 18)* — <https://www.youtube.com/watch?v=DxlvPny1D8U>
+- **`[R040]`** eH85dtO_eB8 *(Ch. 09)* — <https://www.youtube.com/watch?v=eH85dtO_eB8>
+- **`[R041]`** watch?v=es18V3JFO5Q *(Ch. 23)* — <https://www.youtube.com/watch?v=es18V3JFO5Q>
+- **`[R042]`** EvsTQho_sfY *(Ch. 15)* — <https://www.youtube.com/watch?v=EvsTQho_sfY>
+- **`[R043]`** Watch on YouTube *(Ch. 04)* — <https://www.youtube.com/watch?v=Fh2clLt9YFQ>
+- **`[R044]`** fP_TkqX3v_U *(Ch. 16)* — <https://www.youtube.com/watch?v=fP_TkqX3v_U>
+- **`[R045]`** FUc1uX3cAGk *(Ch. 11)* — <https://www.youtube.com/watch?v=FUc1uX3cAGk>
+- **`[R046]`** g_hD1a6xXB4 *(Ch. 09)* — <https://www.youtube.com/watch?v=g_hD1a6xXB4>
+- **`[R047]`** watch?v=GDJsyV-3RgY *(Ch. 21)* — <https://www.youtube.com/watch?v=GDJsyV-3RgY>
+- **`[R048]`** GeA55U65LKg *(Ch. 08)* — <https://www.youtube.com/watch?v=GeA55U65LKg>
+- **`[R049]`** youtube.com/watch?v=GhghwWxBXpg *(Ch. 19)* — <https://www.youtube.com/watch?v=GhghwWxBXpg>
+- **`[R050]`** gp3xsXQ1qpM *(Ch. 08)* — <https://www.youtube.com/watch?v=gp3xsXQ1qpM>
+- **`[R051]`** GVW114m4NDg *(Ch. 11)* — <https://www.youtube.com/watch?v=GVW114m4NDg>
+- **`[R052]`** watch?v=gYoEulW9hXA *(Ch. 23)* — <https://www.youtube.com/watch?v=gYoEulW9hXA>
+- **`[R053]`** Watch on YouTube *(Ch. 06)* — <https://www.youtube.com/watch?v=Hd62Nhf-zRw>
+- **`[R054]`** hm9XRDlNDK4 *(Ch. 10)* — <https://www.youtube.com/watch?v=hm9XRDlNDK4>
+- **`[R055]`** IGN 10-Minute Walkthrough *(Ch. 15)* — <https://www.youtube.com/watch?v=huL_TawYrMs>
+- **`[R056]`** HXsyFRPSR70 *(Ch. 11)* — <https://www.youtube.com/watch?v=HXsyFRPSR70>
+- **`[R057]`** youtube.com/watch?v=IxP48Axg6iw *(Ch. 19)* — <https://www.youtube.com/watch?v=IxP48Axg6iw>
+- **`[R058]`** youtube.com/watch?v=Iy0Bt6Q0Fqo *(Ch. 20)* — <https://www.youtube.com/watch?v=Iy0Bt6Q0Fqo>
+- **`[R059]`** jDE7721vJ3k *(Ch. 11)* — <https://www.youtube.com/watch?v=jDE7721vJ3k>
+- **`[R060]`** JdOASzj2XjY *(Ch. 09)* — <https://www.youtube.com/watch?v=JdOASzj2XjY>
+- **`[R061]`** Jr6UXCtvI2s *(Ch. 10)* — <https://www.youtube.com/watch?v=Jr6UXCtvI2s>
+- **`[R062]`** JWW0dLJyprY *(Ch. 08)* — <https://www.youtube.com/watch?v=JWW0dLJyprY>
+- **`[R063]`** youtube.com/watch?v=JXdkl3iAkLo *(Ch. 20)* — <https://www.youtube.com/watch?v=JXdkl3iAkLo>
+- **`[R064]`** watch?v=keXdGoGOlEQ *(Ch. 21)* — <https://www.youtube.com/watch?v=keXdGoGOlEQ>
+- **`[R065]`** YouTube Steam Deck Gameplay, 2024 *(Ch. 28)* — <https://www.youtube.com/watch?v=KlVdVVybIiI>
+- **`[R066]`** watch?v=KsYrCj5qfZo *(Ch. 21)* — <https://www.youtube.com/watch?v=KsYrCj5qfZo>
+- **`[R067]`** Watch on YouTube *(Ch. 07)* — <https://www.youtube.com/watch?v=L0dLiSQmxfA>
+- **`[R068]`** Mxk9zTIBCIc *(Ch. 12)* — <https://www.youtube.com/watch?v=Mxk9zTIBCIc>
+- **`[R069]`** nL4ZXZlOBJk *(Ch. 16)* — <https://www.youtube.com/watch?v=nL4ZXZlOBJk>
+- **`[R070]`** watch?v=nOQ_gDMjuCk *(Ch. 22)* — <https://www.youtube.com/watch?v=nOQ_gDMjuCk>
+- **`[R071]`** YouTube 100% Guide *(Ch. 13)* — <https://www.youtube.com/watch?v=nXqBLYuvFyk>
+- **`[R072]`** watch?v=O7cnVQ3xVjA *(Ch. 21)* — <https://www.youtube.com/watch?v=O7cnVQ3xVjA>
+- **`[R073]`** Ars Technica / YouTube, 2019 *(Ch. 29)* — <https://www.youtube.com/watch?v=OMi6xgdSbMA>
+- **`[R074]`** youtube.com/watch?v=oX3EExoh9nI *(Ch. 18)* — <https://www.youtube.com/watch?v=oX3EExoh9nI>
+- **`[R075]`** OXwNP3jKNvc *(Ch. 12)* — <https://www.youtube.com/watch?v=OXwNP3jKNvc>
+- **`[R076]`** PmlBt9zp8wY *(Ch. 12)* — <https://www.youtube.com/watch?v=PmlBt9zp8wY>
+- **`[R077]`** Watch on YouTube *(Ch. 06)* — <https://www.youtube.com/watch?v=pxnJJ3tPf6I>
+- **`[R078]`** QaGu9tGCNbI *(Ch. 15)* — <https://www.youtube.com/watch?v=QaGu9tGCNbI>
+- **`[R079]`** youtube.com/watch?v=QBciwad78vw *(Ch. 19)* — <https://www.youtube.com/watch?v=QBciwad78vw>
+- **`[R080]`** youtube.com/watch?v=qJQ_6omGaW0 *(Ch. 17)* — <https://www.youtube.com/watch?v=qJQ_6omGaW0>
+- **`[R081]`** QV75yzPlxuY *(Ch. 15)* — <https://www.youtube.com/watch?v=QV75yzPlxuY>
+- **`[R082]`** Watch on YouTube *(Ch. 04)* — <https://www.youtube.com/watch?v=QZRMPvgk2qY>
+- **`[R083]`** QzWxQBNqVxQ *(Ch. 08)* — <https://www.youtube.com/watch?v=QzWxQBNqVxQ>
+- **`[R084]`** rDSrYiheVow *(Ch. 13)* — <https://www.youtube.com/watch?v=rDSrYiheVow>
+- **`[R085]`** Watch on YouTube *(Ch. 06)* — <https://www.youtube.com/watch?v=RMIMIC41SO4>
+- **`[R086]`** youtube.com/watch?v=rQi9TyuVyvQ *(Ch. 18)* — <https://www.youtube.com/watch?v=rQi9TyuVyvQ>
+- **`[R087]`** Watch on YouTube *(Ch. 04)* — <https://www.youtube.com/watch?v=rxDnaYqn2_Y>
+- **`[R088]`** youtube.com/watch?v=RY3-nLS5j0Y *(Ch. 20)* — <https://www.youtube.com/watch?v=RY3-nLS5j0Y>
+- **`[R089]`** youtube.com/watch?v=TwvbvIOfh5g *(Ch. 20)* — <https://www.youtube.com/watch?v=TwvbvIOfh5g>
+- **`[R090]`** justonegamr Playthrough *(Ch. 16)* — <https://www.youtube.com/watch?v=u1fg5VlKpkk>
+- **`[R091]`** UIQIcOlCxas *(Ch. 10)* — <https://www.youtube.com/watch?v=UIQIcOlCxas>
+- **`[R092]`** youtube.com/watch?v=utNfs2k_8kE *(Ch. 17)* — <https://www.youtube.com/watch?v=utNfs2k_8kE>
+- **`[R093]`** UuHe8vTJ-eY *(Ch. 14)* — <https://www.youtube.com/watch?v=UuHe8vTJ-eY>
+- **`[R094]`** uXmwCY6AdHo *(Ch. 12)* — <https://www.youtube.com/watch?v=uXmwCY6AdHo>
+- **`[R095]`** uXrvgHwVKEo *(Ch. 13)* — <https://www.youtube.com/watch?v=uXrvgHwVKEo>
+- **`[R096]`** GMTK Video Essay *(Ch. 14)* — <https://www.youtube.com/watch?v=V0qxLrFycrc>
+- **`[R097]`** V1iWPQZs_ds *(Ch. 14)* — <https://www.youtube.com/watch?v=V1iWPQZs_ds>
+- **`[R098]`** Watch on YouTube *(Ch. 06)* — <https://www.youtube.com/watch?v=VUNL9B3-YCM>
+- **`[R099]`** youtube.com/watch?v=WbsneU8DVPw *(Ch. 18)* — <https://www.youtube.com/watch?v=WbsneU8DVPw>
+- **`[R100]`** WIrxh8wyPEQ *(Ch. 12)* — <https://www.youtube.com/watch?v=WIrxh8wyPEQ>
+- **`[R101]`** watch?v=WU9YlO__7Qk *(Ch. 22)* — <https://www.youtube.com/watch?v=WU9YlO__7Qk>
+- **`[R102]`** watch?v=X3oMChGNIeM *(Ch. 23)* — <https://www.youtube.com/watch?v=X3oMChGNIeM>
+- **`[R103]`** YouTube OST (2016a). Objection! 2001 — Phoenix Wright: Ace Attorney OST. *(Ch. 30)* — <https://www.youtube.com/watch?v=xA1ba3EErd0>
+- **`[R104]`** watch?v=YjI9JkbKVyg *(Ch. 22)* — <https://www.youtube.com/watch?v=YjI9JkbKVyg>
+- **`[R105]`** watch?v=yR-A-K0eupg *(Ch. 22)* — <https://www.youtube.com/watch?v=yR-A-K0eupg>
+- **`[R106]`** yuEZJSzeUEk *(Ch. 09)* — <https://www.youtube.com/watch?v=yuEZJSzeUEk>
+- **`[R107]`** Watch on YouTube *(Ch. 05)* — <https://www.youtube.com/watch?v=yY0t8Wp28c8>
+- **`[R108]`** z-s80KWpqsg *(Ch. 16)* — <https://www.youtube.com/watch?v=z-s80KWpqsg>
+- **`[R109]`** Game Camp 2024 Talk *(Ch. 15)* — <https://www.youtube.com/watch?v=z_wFM7eDvd0>
+
+### B. Developer Postmortems, Blogs, Engine Docs & Academic / Technical Research (152)
+
+- **`[R110]`** 80 Level, 2023 *(Ch. 11)* — <https://80.lv/articles/papers-please-celebrates-its-10th-birthday>
+- **`[R111]`** Smith et al., 2013 *(Ch. 32)* — <https://adamsmith.as/papers/fdg2013_shortcuts.pdf>
+- **`[R112]`** Smith & Mateas, 2011 *(Ch. 31, 32)* — <https://adamsmith.as/papers/tciaig-asp4pcg.pdf>
+- **`[R113]`** Adrian Hon, 2023 *(Ch. 18)* — <https://adrianhon.substack.com/p/golden-idol-mysteries-the-spider>
+- **`[R114]`** Liapis, A., et al. (2016). Murder Mystery Generation from Open Data. ICCC. *(Ch. 31)* — <https://antoniosliapis.com/papers/murder_mystery_generation_from_open_data.pdf>
+- **`[R115]`** arXiv:2310.01378 (2023). On Grid Graph Reachability and Puzzle Games. *(Ch. 32)* — <https://arxiv.org/abs/2310.01378>
+- **`[R116]`** arXiv:2004.01768, 2020 *(Ch. 29, 30, 31)* — <https://arxiv.org/html/2004.01768v1>
+- **`[R117]`** arXiv:2109.08293, 2021 *(Ch. 32)* — <https://arxiv.org/html/2109.08293v1>
+- **`[R118]`** Febucci Dev Interview, 2026 *(Ch. 26, 27, 34, 35)* — <https://blog.febucci.com/2026/11/behind-the-scenes-chat-happy-broccoli-games-about-duck-detective/>
+- **`[R119]`** PlayStation Blog, 2021 *(Ch. 29)* — <https://blog.playstation.com/2021/06/30/inside-capcoms-localization-of-the-great-ace-attorney-chronicles/>
+- **`[R120]`** Negative Space, 2022 *(Ch. 04)* — <https://bluerenga.blog/2022/04/07/deadline-clues-in-negative-space/>
+- **`[R121]`** Just One More Thing, 2022 *(Ch. 04)* — <https://bluerenga.blog/2022/04/09/deadline-just-one-more-thing/>
+- **`[R122]`** Renga in Blue Archive *(Ch. 04)* — <https://bluerenga.blog/tag/deadline/?order=ASC>
+- **`[R123]`** BruceS (2023). The Ronald Knox "Ten Commandments of Detection" (1928). Medium. *(Ch. 29)* — <https://bruces.medium.com/the-ronald-knox-ten-commandments-of-detection-1928-52c968c36ccb>
+- **`[R124]`** Jefferies DevBlog 1, 2018 *(Ch. 31)* — <https://colepowered.com/shadows-of-doubt-a-detective-management-game/>
+- **`[R125]`** Jefferies DevBlog 10, 2018 *(Ch. 31)* — <https://colepowered.com/shadows-of-doubt-devblog-10-gameplay-loop/>
+- **`[R126]`** ColePowered — DevBlog 30, 2023 *(Ch. 20)* — <https://colepowered.com/shadows-of-doubt-devblog-30-the-top-shadows-of-doubt-development-challenges-part-i/>
+- **`[R127]`** ColePowered — DevBlog 36, 2023 *(Ch. 20)* — <https://colepowered.com/shadows-of-doubt-devblog-36-a-roadmap-update/>
+- **`[R128]`** ColePowered — DevBlog 46, 2024 *(Ch. 20)* — <https://colepowered.com/shadows-of-doubt-devblog-46/>
+- **`[R129]`** Evans & Short, 2014 *(Ch. 31)* — <https://cs.uky.edu/~sgware/reading/papers/evans2014versu.pdf>
+- **`[R130]`** Unity Discussions, 2019 *(Ch. 29)* — <https://discussions.unity.com/t/korean-japanese-and-chinese-localization-issues/740099?page=3>
+- **`[R131]`** dukope.com *(Ch. 11)* — <https://dukope.com/>
+- **`[R132]`** Pope Devlog #00, 2014 *(Ch. 14, 26)* — <https://dukope.com/devlogs/obra-dinn/tig-00/>
+- **`[R133]`** Pope, L. (2017a). Return of the Obra Dinn — TIGSource Devlog (August 2017). *(Ch. 01, 02, 03, 24, 26, 27, 29, 30, 32)* — <https://dukope.com/devlogs/obra-dinn/tig-30/>
+- **`[R134]`** Pope Devlog #732, 2017 *(Ch. 14, 26, 32)* — <https://dukope.com/devlogs/obra-dinn/tig-32/>
+- **`[R135]`** Pope, 2018 *(Ch. 30)* — <https://dukope.com/devlogs/obra-dinn/tig-33/>
+- **`[R136]`** dukope Devlog #34 *(Ch. 14)* — <https://dukope.com/devlogs/obra-dinn/tig-34/>
+- **`[R137]`** Pope Devlog #36, 2018 *(Ch. 24)* — <https://dukope.com/devlogs/obra-dinn/tig-36/>
+- **`[R138]`** dukope Devlogs Index *(Ch. 11)* — <https://dukope.com/devlogs/papers-please/>
+- **`[R139]`** dukope Localizing Part 1, 2014 *(Ch. 11)* — <https://dukope.com/devlogs/papers-please/localizing-1/>
+- **`[R140]`** Cramming 'Papers, Please' Onto Phones, 2022 *(Ch. 11)* — <https://dukope.com/devlogs/papers-please/mobile/>
+- **`[R141]`** dukope TIGSource #0 *(Ch. 11)* — <https://dukope.com/devlogs/papers-please/tig-00/>
+- **`[R142]`** TIGSource #1 *(Ch. 11)* — <https://dukope.com/devlogs/papers-please/tig-01/>
+- **`[R143]`** TIGSource #5 *(Ch. 11)* — <https://dukope.com/devlogs/papers-please/tig-05/>
+- **`[R144]`** Ryan et al., 2016 *(Ch. 31)* — <https://eis.ucsc.edu/papers/ryanEtAl_BadNewsCHI2016.pdf>
+- **`[R145]`** Emily Short, 2015 *(Ch. 12)* — <https://emshort.blog/2015/06/24/her-story-sam-barlow/>
+- **`[R146]`** Wikipedia, 2026 *(Ch. 01, 02, 03, 11)* — <https://en.wikipedia.org/wiki/Papers,_Please>
+- **`[R147]`** Guide and Walkthrough *(Ch. 11)* — <https://gamefaqs.gamespot.com/pc/713440-papers-please/faqs/67997>
+- **`[R148]`** GDC Sparking Curiosity *(Ch. 15)* — <https://gdconf.com/article/attend-gdc-and-learn-how-outer-wilds-nailed-curiosity-driven-game-design/>
+- **`[R149]`** GDConf, 2019 *(Ch. 32)* — <https://gdconf.com/article/see-the-4d-level-design-of-outer-wilds-deconstructed-at-gdc-2020/>
+- **`[R150]`** Godot Proposal #3766, 2022 *(Ch. 29)* — <https://github.com/godotengine/godot-proposals/issues/3766>
+- **`[R151]`** Godot Issue #96838, 2024 *(Ch. 29)* — <https://github.com/godotengine/godot/issues/96838>
+- **`[R152]`** Sizov, Y. (2026). tutorial-gui-of-golden-idol (Godot 4 GUI Recreation). GitHub. *(Ch. 32)* — <https://github.com/YuriSizov/tutorial-gui-of-golden-idol/blob/main/TUTORIAL.md>
+- **`[R153]`** gmtk.substack.com (the-secret-to-designing-mysterious) *(Ch. 02)* — <https://gmtk.substack.com/p/the-secret-to-designing-mysterious>
+- **`[R154]`** GMTK, 2023 *(Ch. 02)* — <https://gmtk.substack.com/p/what-makes-a-great-detective-game>
+- **`[R155]`** Godot Engine Showcase (2022). The Case of the Golden Idol. *(Ch. 32)* — <https://godotengine.org/showcase/case-of-the-golden-idol/>
+- **`[R156]`** Intermittent Mechanism, 2020 *(Ch. 12)* — <https://intermittentmechanism.blog/2020/04/06/her-story-complete-transcript/>
+- **`[R157]`** kelseybeachum.com *(Ch. 15)* — <http://kelseybeachum.com/about>
+- **`[R158]`** Kelsey Beachum GDC 2021 PDF *(Ch. 25, 32)* — <https://media.gdcvault.com/GDC+2021/beachum_gdc_2021(1>
+- **`[R159]`** GDC Vault Paper, 2025 *(Ch. 17, 25, 27, 28)* — <https://media.gdcvault.com/gdc2025/GNR/Papers/BEN+YU+-+TUNIC+Game+Narrative+Review+SUBMISSION.pdf>
+- **`[R160]`** Medium / Deciphering Her Story, 2015 *(Ch. 26)* — <https://medium.com/@adrianchm/deciphering-her-story-b4544a75a7b2>
+- **`[R161]`** Medium Interview, 2025 *(Ch. 01, 02, 32)* — <https://medium.com/@cordialkobold/interview-with-alex-beachum-creative-director-of-outer-wilds-a01bb9631e20>
+- **`[R162]`** Zuish.Font *(Ch. 10)* — <http://normanzb.github.io/zuish/>
+- **`[R163]`** Horswill, 2022 *(Ch. 31)* — <https://ojs.aaai.org/index.php/AIIDE/article/download/21969/21738/26021>
+- **`[R164]`** AIIDE / AAAI, 2016 *(Ch. 31)* — <https://ojs.aaai.org/index.php/AIIDE/article/view/12896>
+- **`[R165]`** Only Solitaire Herald, 2022 *(Ch. 05)* — <https://onlysolitaire.substack.com/p/game-review-the-colonels-bequest>
+- **`[R166]`** OpenReview / Clue2Closure, 2026 *(Ch. 22)* — <https://openreview.net/forum?id=lHA96xkJST>
+- **`[R167]`** Bills (rent, food, heat, medicine & alternation math) *(Ch. 11)* — <https://papersplease.fandom.com/wiki/Bills>
+- **`[R168]`** Citation (penalty progression & exact strings) *(Ch. 11)* — <https://papersplease.fandom.com/wiki/Citation>
+- **`[R169]`** Official Bulletin (Days 1–31 + Endless) *(Ch. 11)* — <https://papersplease.fandom.com/wiki/Official_Bulletin>
+- **`[R170]`** Simogo (2022). Lorelei and the Laser Eyes Announcement. *(Ch. 31)* — <https://simogo.com/2022/06/28/lorelei-and-the-laser-eyes/>
+- **`[R171]`** Simogo Official Page, 2024 *(Ch. 21, 26, 33, 34, 35, 36)* — <https://simogo.com/work/loreleiandthelasereyes/>
+- **`[R172]`** Simogo (2025). Lorelei and the Laser Eyes Notebook. *(Ch. 31)* — <https://simogo.com/work/loreleiandthelasereyes/latle-notebook/>
+- **`[R173]`** Steam Community (2023). The Case of the Golden Idol — All feedback thread. *(Ch. 30)* — <https://steamcommunity.com/app/1677770/discussions/0/3035977035310617298/?l=japanese&ctp=5>
+- **`[R174]`** Steam Community, 2023 *(Ch. 29)* — <https://steamcommunity.com/app/1677770/discussions/0/599649197566815676/?l=schinese>
+- **`[R175]`** Steam Community (2024). The Case of the Golden Idol — Redux UI Negative Reviews. *(Ch. 29)* — <https://steamcommunity.com/app/1677770/negativereviews/?browsefilter=toprated>
+- **`[R176]`** Steam Community, The Witness, 2016 *(Ch. 28)* — <https://steamcommunity.com/app/210970/discussions/0/458606877334938259/>
+- **`[R177]`** Steam Discussions, 2025 *(Ch. 34, 35)* — <https://steamcommunity.com/app/2714620/discussions/0/594023852480158277/>
+- **`[R178]`** Steam Community, 2025 *(Ch. 32)* — <https://steamcommunity.com/app/2754380/discussions/0/597405077977825531/>
+- **`[R179]`** Steam Discussions, 2025 *(Ch. 22)* — <https://steamcommunity.com/app/2754380/discussions/0/734749878368911382/?l=italian>
+- **`[R180]`** Steam Discussions, 2025 *(Ch. 22)* — <https://steamcommunity.com/app/2754380/discussions/0/734749878368946278/?l=dutch>
+- **`[R181]`** Steam Community, Obra Dinn Deck Text, 2022–2024 *(Ch. 28)* — <https://steamcommunity.com/app/653530/discussions/0/5254037276324785654/>
+- **`[R182]`** Steam Community, Outer Wilds, 2024 *(Ch. 28)* — <https://steamcommunity.com/app/753640/discussions/0/4628105688914122732/>
+- **`[R183]`** Steam Announcements, 2025–2026 *(Ch. 20)* — <https://steamcommunity.com/app/986130/announcements/?l=english>
+- **`[R184]`** Steam Discussion — Bugs, 2023–2024 *(Ch. 20)* — <https://steamcommunity.com/app/986130/discussions/0/3828665107791116037/?l=danish&ctp=62>
+- **`[R185]`** Steam Discussion — Linking, 2023 *(Ch. 20)* — <https://steamcommunity.com/app/986130/discussions/0/3829792183360200238/>
+- **`[R186]`** The Ultimate Guide to FEZ *(Ch. 10)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=211057759>
+- **`[R187]`** Achievements, Endings & Rules Guide *(Ch. 11)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=2539652296>
+- **`[R188]`** Steam Community, 2022 *(Ch. 17)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=2798319684>
+- **`[R189]`** Steam Guide, 2023 *(Ch. 20)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=2970105564>
+- **`[R190]`** Steam Guide, 2023 *(Ch. 18)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3100279123>
+- **`[R191]`** Steam Achievement Guide, 2024 *(Ch. 21)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3255977312>
+- **`[R192]`** Steam Guide 3275444200 *(Ch. 06)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3275444200>
+- **`[R193]`** Steam Post-Game Guide, 2025 *(Ch. 23)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3477468815>
+- **`[R194]`** Steam Notes, 2025 *(Ch. 23)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3488951318>
+- **`[R195]`** Steam Walkthrough, 2025 *(Ch. 22)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3558922881>
+- **`[R196]`** Steam Guide, 2015 *(Ch. 09)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=377234096>
+- **`[R197]`** Steam Guide 468583264 *(Ch. 12)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=468583264>
+- **`[R198]`** Steam Clip Index Guide *(Ch. 12)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=935369819>
+- **`[R199]`** A Guide for the Dimensionally Challenged *(Ch. 10)* — <https://steamcommunity.com/sharedfiles/filedetails/?l=brazilian&id=170893761>
+- **`[R200]`** Steam Community Guide, 2022 *(Ch. 24, 27)* — <https://steamcommunity.com/sharedfiles/filedetails/?l=italian&id=2874703304>
+- **`[R201]`** AppID 239030 *(Ch. 11)* — <https://store.steampowered.com/app/239030/Papers_Please/>
+- **`[R202]`** The Alexandrian, 2008 *(Ch. 24)* — <https://thealexandrian.net/wordpress/1101/roleplaying-games/three-clue-rule-part-3-the-three-clue-rule>
+- **`[R203]`** The Alexandrian, 2008b *(Ch. 24)* — <https://thealexandrian.net/wordpress/1105/roleplaying-games/three-clue-rule-part-4-corollaries>
+- **`[R204]`** Alexander, J. (2008). Three Clue Rule. The Alexandrian. *(Ch. 24, 29, 34, 36)* — <https://thealexandrian.net/wordpress/1118/roleplaying-games/three-clue-rule>
+- **`[R205]`** The Alexandrian, 2023 *(Ch. 24)* — <https://thealexandrian.net/wordpress/50095/roleplaying-games/running-mysteries-the-two-types-of-leads>
+- **`[R206]`** The Alexandrian, 2010 *(Ch. 24)* — <https://thealexandrian.net/wordpress/7985/roleplaying-games/node-based-scenario-design-part-3-inverting-the-three-clue-rule>
+- **`[R207]`** Thinky Games, 2024 *(Ch. 25)* — <https://thinkygames.com/features/interview-how-animal-well-is-using-secrets-and-mysteries-to-be-a-different-kind-of-metroidvania/>
+- **`[R208]`** Thinky Games, 2025 *(Ch. 01, 02, 23, 31)* — <https://thinkygames.com/features/interview-how-myst-riven-and-tabletop-games-built-the-foundation-of-blue-prince/>
+- **`[R209]`** Thinky Games, 2025 *(Ch. 01, 02, 25)* — <https://thinkygames.com/features/metroidbrainia-an-in-depth-exploration-of-knowledge-gated-games/>
+- **`[R210]`** Thinky Games — Heaven's Vault, 2023 *(Ch. 19)* — <https://thinkygames.com/games/heavens-vault/>
+- **`[R211]`** Thinky Games, 2024 *(Ch. 18)* — <https://thinkygames.com/games/the-rise-of-the-golden-idol/>
+- **`[R212]`** TV Tropes *(Ch. 11)* — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/PapersPlease>
+- **`[R213]`** Samuel, B. (2015). Bad News Project Overview. *(Ch. 31)* — <http://www.ben-samuel.com/projects/bad-news/>
+- **`[R214]`** Engadget, 2023 *(Ch. 11)* — <https://www.engadget.com/indie-favorite-papers-please-has-sold-5-million-copies-171537016.html>
+- **`[R215]`** The Digital Antiquarian, 2012 *(Ch. 01, 03, 04)* — <https://www.filfre.net/2012/07/deadline/>
+- **`[R216]`** The Digital Antiquarian, 2012 *(Ch. 04, 05)* — <https://www.filfre.net/2012/07/playing-deadline-part-1/>
+- **`[R217]`** The Digital Antiquarian, 2012 *(Ch. 04)* — <https://www.filfre.net/2012/07/playing-deadline-part-2/>
+- **`[R218]`** The Digital Antiquarian, 2012 *(Ch. 04)* — <https://www.filfre.net/2012/07/playing-deadline-part-3/>
+- **`[R219]`** The Digital Antiquarian, 2012 *(Ch. 04)* — <https://www.filfre.net/2012/07/playing-deadline-part-4/>
+- **`[R220]`** The Digital Antiquarian, 2013 *(Ch. 01, 04)* — <https://www.filfre.net/2013/03/the-witness/>
+- **`[R221]`** The Digital Antiquarian, 2015 *(Ch. 04)* — <https://www.filfre.net/2015/11/border-zone/>
+- **`[R222]`** 2016 *(Ch. 07)* — <https://www.filfre.net/2016/10/how-jordan-mechner-made-a-different-sort-of-interactive-movie-or-the-virtues-of-restraint/>
+- **`[R223]`** The Digital Antiquarian, 2017 *(Ch. 04)* — <https://www.filfre.net/2017/10/a-full-motion-video-consulting-detective/>
+- **`[R224]`** The Digital Antiquarian, 2020 *(Ch. 01, 02, 03)* — <https://www.filfre.net/2020/02/myst-or-the-drawbacks-to-success/>
+- **`[R225]`** The Digital Antiquarian, 2020 *(Ch. 01, 03)* — <https://www.filfre.net/2020/07/under-a-killing-moon/>
+- **`[R226]`** The Digital Antiquarian, 2023 *(Ch. 01, 03, 07)* — <https://www.filfre.net/2023/10/the-last-express/>
+- **`[R227]`** The Digital Antiquarian, 2024 *(Ch. 01, 06)* — <https://www.filfre.net/2024/05/riven/>
+- **`[R228]`** The Digital Antiquarian, 2025 *(Ch. 01, 03, 05)* — <https://www.filfre.net/2025/06/its-1999-and-i-feel-fine/>
+- **`[R229]`** Game Developer, Art of Pentiment, 2023 *(Ch. 26)* — <https://www.gamedeveloper.com/art/deep-dive-the-art-of-pentiment>
+- **`[R230]`** Game Developer (2019). Behind the hauntingly beautiful music of Outer Wilds. *(Ch. 30)* — <https://www.gamedeveloper.com/audio/behind-the-hauntingly-beautiful-music-of-i-outer-wilds-i->
+- **`[R231]`** Game Developer, 2012 *(Ch. 07)* — <https://www.gamedeveloper.com/audio/the-10-best-games-of-2012>
+- **`[R232]`** Game Developer, 2020 *(Ch. 15)* — <https://www.gamedeveloper.com/business/-i-outer-wilds-i-and-i-disco-elysium-i-win-big-at-bafta-games-awards>
+- **`[R233]`** Game Developer, 2016 *(Ch. 01, 03, 13)* — <https://www.gamedeveloper.com/business/-i-the-witness-i-has-grossed-over-5-million-selling-100k-in-a-week>
+- **`[R234]`** Game Developer, 2022 *(Ch. 02, 24, 29, 32, 33, 34, 36)* — <https://www.gamedeveloper.com/business/-the-case-of-the-golden-idol-i-used-frequent-testing-to-improve-its-mystery-solving>
+- **`[R235]`** Game Developer — Renewal, 2024 *(Ch. 19)* — <https://www.gamedeveloper.com/business/focus-entertainment-and-chants-of-sennaar-dev-rundisc-renew-partnership>
+- **`[R236]`** Game Developer, 2023 *(Ch. 11)* — <https://www.gamedeveloper.com/business/papers-please-has-sold-5-million-copies-in-a-decade>
+- **`[R237]`** Game Developer, 2019 *(Ch. 34, 36)* — <https://www.gamedeveloper.com/business/road-to-the-igf-lucas-pope-s-i-return-of-the-obra-dinn-i->
+- **`[R238]`** Game Developer, 2026 *(Ch. 35)* — <https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements>
+- **`[R239]`** Game Developer, 2019 *(Ch. 14)* — <https://www.gamedeveloper.com/business/why-lucas-pope-didn-t-market-i-return-of-the-obra-dinn-i->
+- **`[R240]`** Game Developer, 2014 *(Ch. 01, 02, 25)* — <https://www.gamedeveloper.com/design/-i-the-witness-i-modeling-epiphany>
+- **`[R241]`** Game Developer, 2022 *(Ch. 01, 02, 03)* — <https://www.gamedeveloper.com/design/case-of-the-golden-idol>
+- **`[R242]`** Game Developer — Deep Dive, 2023 *(Ch. 19)* — <https://www.gamedeveloper.com/design/deep-dive-the-visual-tapestry-of-i-chants-of-sennaar-i->
+- **`[R243]`** Game Developer, 2019 *(Ch. 01, 02, 03, 29, 31, 32)* — <https://www.gamedeveloper.com/design/how-inkle-developed-its-own-ancient-language-for-i-heaven-s-vault-i->
+- **`[R244]`** Game Developer, Supraland *(Ch. 25)* — <https://www.gamedeveloper.com/design/how-supraland-s-puzzles-are-different>
+- **`[R245]`** Game Developer, 2020 *(Ch. 09)* — <https://www.gamedeveloper.com/design/how-to-create-an-action-game-as-taught-by-action-game-professionals-2---takumi-naramura-la-mulana->
+- **`[R246]`** Game Developer — IGF, 2024 *(Ch. 19, 29, 30, 32, 33, 34)* — <https://www.gamedeveloper.com/design/immersing-players-in-the-culture-of-a-people-with-language-puzzler-chants-of-sennaar>
+- **`[R247]`** Game Developer, 2019 *(Ch. 25)* — <https://www.gamedeveloper.com/design/live-die-repeat-how-i-outer-wilds-i-piques-curiosity-in-an-ambivalent-solar-system>
+- **`[R248]`** Game Developer, 2018 *(Ch. 09)* — <https://www.gamedeveloper.com/design/meet-the-pioneering-japanese-indie-behind-i-la-mulana-i->
+- **`[R249]`** Game Developer, 2022 *(Ch. 29)* — <https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment>
+- **`[R250]`** Game Developer, 2019 *(Ch. 33, 34)* — <https://www.gamedeveloper.com/design/watch-lucas-pope-discuss-the-making-of-i-return-of-the-obra-dinn-i->
+- **`[R251]`** Game Developer, 2024 *(Ch. 01, 03)* — <https://www.gamedeveloper.com/design/why-animal-well-s-home-brewed-engine-was-key-to-its-success>
+- **`[R252]`** Game Developer, 2026 *(Ch. 35)* — <https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements>
+- **`[R253]`** Ludvigsen, H. (2025). The Roottrees are Dead — Illustration Portfolio. *(Ch. 22, 32)* — <https://www.henningludvigsen.com/index.php/project/the-roottrees-are-dead/>
+- **`[R254]`** Lingoblog, 2024a *(Ch. 29, 30)* — <https://www.lingoblog.dk/en/conlangs-computer-games-part-2-the-reconstruction-of-babel/>
+- **`[R255]`** Lingoblog, 2024b *(Ch. 29)* — <https://www.lingoblog.dk/en/conlangs-computer-games-part-4-what-does-the-fox-say/>
+- **`[R256]`** Mobius Digital, 2019 *(Ch. 25, 27, 28)* — <https://www.mobiusdigitalgames.com/news/get-your-sleeping-bag-ready>
+- **`[R257]`** PS4Blog Review, 2023 *(Ch. 24, 26)* — <https://www.ps4blog.net/2023/09/playstation-5-chants-of-sennaar-review/>
+- **`[R258]`** PS4Blog, 2026 *(Ch. 21)* — <https://www.ps4blog.net/2026/09/nintendo-switch-2-lorelei-and-the-laser-eyes-review/>
+- **`[R259]`** Rock Paper Shotgun (2019). Ace Attorney shares its best localisation puns. *(Ch. 29)* — <https://www.rockpapershotgun.com/ace-attorneys-localisation-team-shares-a-peek-behind-the-wordplay-curtain>
+- **`[R260]`** Rock Paper Shotgun, 2022 *(Ch. 27)* — <https://www.rockpapershotgun.com/dont-worry-youll-be-able-to-read-pentiments-dialogue-without-being-a-manuscript-expert>
+- **`[R261]`** Rock Paper Shotgun, 2014 *(Ch. 31)* — <https://www.rockpapershotgun.com/noir-syndrome-is-a-procedurally-generated-murder-mystery>
+
+### C. Written Walkthroughs, Clue Guides, Wikis & Historical Archives (174)
+
+- **`[R262]`** von Karma *(Ch. 08)* — <https://aceattorney.fandom.com/wiki/Manfred_von_Karma>
+- **`[R263]`** Ace Attorney Wiki — Samurai *(Ch. 08)* — <https://aceattorney.fandom.com/wiki/Turnabout_Samurai>
+- **`[R264]`** Ace Attorney Wiki — Sisters *(Ch. 08)* — <https://aceattorney.fandom.com/wiki/Turnabout_Sisters_-_Transcript_-_Part_4>
+- **`[R265]`** Ace Attorney Wiki — Unstable Jar *(Ch. 08)* — <https://aceattorney.fandom.com/wiki/Unstable_Jar>
+- **`[R266]`** Agatha Christie Wiki, 2026 *(Ch. 01)* — <https://agathachristie.fandom.com/wiki/The_%E2%80%9CRules%E2%80%9D_of_Detective_Fiction>
+- **`[R267]`** Blue Prince Wiki (2026). Erajan — Grammar & Constructed Language Reference. *(Ch. 23, 29)* — <https://blue-prince.fandom.com/wiki/Erajan>
+- **`[R268]`** Fandom Upgrade Disk, 2025 *(Ch. 23)* — <https://blue-prince.fandom.com/wiki/Upgrade_Disk>
+- **`[R269]`** Fextralife Progression, 2026 *(Ch. 23)* — <https://blueprince.wiki.fextralife.com/Progression>
+- **`[R270]`** Fextralife Rooms, 2026 *(Ch. 23)* — <https://blueprince.wiki.fextralife.com/Rooms>
+- **`[R271]`** Capcom Database, 2026 *(Ch. 08)* — <https://capcom.fandom.com/wiki/Phoenix_Wright:_Ace_Attorney>
+- **`[R272]`** D'ni Wiki *(Ch. 06)* — <https://dni.fandom.com/wiki/Riven:_The_Sequel_to_Myst>
+- **`[R273]`** Wikibooks 1-3 *(Ch. 08)* — <https://en.wikibooks.org/wiki/Phoenix_Wright:_Ace_Attorney/Episode_3:_Turnabout_Samurai/Day_4_-_Trial>
+- **`[R274]`** Wikibooks 1-4 *(Ch. 08)* — <https://en.wikibooks.org/wiki/Phoenix_Wright:_Ace_Attorney/Episode_4:_Turnabout_Goodbyes/Day_4_-_Trial>
+- **`[R275]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/A_Monster%27s_Expedition>
+- **`[R276]`** Wikipedia — Series, 2026 *(Ch. 01, 03, 08)* — <https://en.wikipedia.org/wiki/Ace_Attorney>
+- **`[R277]`** Wikipedia Adam Saltsman *(Ch. 33, 35)* — <https://en.wikipedia.org/wiki/Adam_Saltsman>
+- **`[R278]`** Wikipedia, 2026 *(Ch. 02, 03)* — <https://en.wikipedia.org/wiki/Among_Us>
+- **`[R279]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Animal_Well>
+- **`[R280]`** Wikipedia, 2026 *(Ch. 01, 03)* — <https://en.wikipedia.org/wiki/Blade_Runner_(1997_video_game>
+- **`[R281]`** Wikipedia, 2026 *(Ch. 02, 03)* — <https://en.wikipedia.org/wiki/Blood_on_the_Clocktower>
+- **`[R282]`** Wikipedia (2026a). Blue Prince. *(Ch. 01, 03, 23, 25, 26, 29)* — <https://en.wikipedia.org/wiki/Blue_Prince>
+- **`[R283]`** Wikipedia, Category: Netflix games *(Ch. 28)* — <https://en.wikipedia.org/wiki/Category:Netflix_games>
+- **`[R284]`** Wikipedia, 2026 *(Ch. 01, 02, 03, 19)* — <https://en.wikipedia.org/wiki/Chants_of_Sennaar>
+- **`[R285]`** Wikipedia, 2026 *(Ch. 02, 03)* — <https://en.wikipedia.org/wiki/Contradiction:_Spot_the_Liar!>
+- **`[R286]`** Wikipedia, 2026 *(Ch. 01, 03)* — <https://en.wikipedia.org/wiki/Cruise_for_a_Corpse>
+- **`[R287]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Cyber_Manhunt>
+- **`[R288]`** Wikipedia, 2026 *(Ch. 01, 03)* — <https://en.wikipedia.org/wiki/D%C3%A9j%C3%A0_Vu_(video_game>
+- **`[R289]`** Wikipedia, 2026 *(Ch. 01, 03)* — <https://en.wikipedia.org/wiki/Danganronpa>
+- **`[R290]`** Wikipedia, 2026 *(Ch. 01, 02, 03)* — <https://en.wikipedia.org/wiki/Danganronpa:_Trigger_Happy_Havoc>
+- **`[R291]`** Wikipedia, 2026 *(Ch. 01, 03)* — <https://en.wikipedia.org/wiki/Deadline_(1982_video_game>
+- **`[R292]`** Development of Fez *(Ch. 10)* — <https://en.wikipedia.org/wiki/Development_of_Fez>
+- **`[R293]`** en.wikipedia.org *(Ch. 01, 02, 03, 33, 34)* — <https://en.wikipedia.org/wiki/Duck_Detective:_The_Secret_Salami>
+- **`[R294]`** Fez (video game) *(Ch. 01, 03, 10, 25, 28)* — <https://en.wikipedia.org/wiki/Fez_(video_game>
+- **`[R295]`** Wikipedia, 2026 *(Ch. 01, 03)* — <https://en.wikipedia.org/wiki/Ghost_Trick:_Phantom_Detective>
+- **`[R296]`** Wikipedia, 2026 *(Ch. 01)* — <https://en.wikipedia.org/wiki/Golden_Age_of_Detective_Fiction>
+- **`[R297]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Heaven%27s_Vault>
+- **`[R298]`** Wikipedia, Her Story *(Ch. 02, 12, 24, 26, 27, 35, 36)* — <https://en.wikipedia.org/wiki/Her_Story_(video_game>
+- **`[R299]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Hotel_Dusk:_Room_215>
+- **`[R300]`** Wikipedia, 2026 *(Ch. 01, 02, 03)* — <https://en.wikipedia.org/wiki/Hypnospace_Outlaw>
+- **`[R301]`** Immortality, Wikipedia *(Ch. 01, 02, 03, 12, 33, 35)* — <https://en.wikipedia.org/wiki/Immortality_(video_game>
+- **`[R302]`** Wikipedia, InvisiClues *(Ch. 27)* — <https://en.wikipedia.org/wiki/InvisiClues>
+- **`[R303]`** Wikipedia, 2026 *(Ch. 01, 03)* — <https://en.wikipedia.org/wiki/L.A._Noire>
+- **`[R304]`** Wikipedia, 2026 *(Ch. 01, 03, 09)* — <https://en.wikipedia.org/wiki/La-Mulana>
+- **`[R305]`** Wikipedia, 2026 *(Ch. 01, 03)* — <https://en.wikipedia.org/wiki/List_of_best-selling_PC_games>
+- **`[R306]`** List of Commercial Failures *(Ch. 07)* — <https://en.wikipedia.org/wiki/List_of_commercial_failures_in_video_and_arcade_games>
+- **`[R307]`** Wikipedia Lorelei *(Ch. 01, 02, 03, 21, 35)* — <https://en.wikipedia.org/wiki/Lorelei_and_the_Laser_Eyes>
+- **`[R308]`** Wikipedia, 2026 *(Ch. 01, 03)* — <https://en.wikipedia.org/wiki/Myst_(series>
+- **`[R309]`** Wikipedia, 2026 *(Ch. 01, 03)* — <https://en.wikipedia.org/wiki/No_Case_Should_Remain_Unsolved>
+- **`[R310]`** Wikipedia, 2026 *(Ch. 01, 03)* — <https://en.wikipedia.org/wiki/Orwell_(video_game>
+- **`[R311]`** Wikipedia Outer Wilds *(Ch. 01, 02, 03, 15, 33, 35, 36)* — <https://en.wikipedia.org/wiki/Outer_Wilds>
+- **`[R312]`** Wikipedia, Overboard! *(Ch. 03, 28)* — <https://en.wikipedia.org/wiki/Overboard!_(2021_video_game>
+- **`[R313]`** Wikipedia, 2026 *(Ch. 16)* — <https://en.wikipedia.org/wiki/Paradise_Killer>
+- **`[R314]`** Wikipedia (2026b). Pentiment (video game). *(Ch. 01, 02, 03, 29)* — <https://en.wikipedia.org/wiki/Pentiment_(video_game>
+- **`[R315]`** Phil Fish *(Ch. 10)* — <https://en.wikipedia.org/wiki/Phil_Fish>
+- **`[R316]`** Wikipedia, 2026 *(Ch. 01, 02, 03, 08)* — <https://en.wikipedia.org/wiki/Phoenix_Wright:_Ace_Attorney>
+- **`[R317]`** Wikipedia, Return of the Obra Dinn *(Ch. 01, 03, 14, 24, 26, 33, 35, 36)* — <https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn>
+- **`[R318]`** Wikipedia, Richard Vander Wende *(Ch. 25)* — <https://en.wikipedia.org/wiki/Richard_Vander_Wende>
+- **`[R319]`** Wikipedia, Riven *(Ch. 01, 03, 06, 25, 26, 28, 35)* — <https://en.wikipedia.org/wiki/Riven>
+- **`[R320]`** Wikipedia, Ronald Knox *(Ch. 24)* — <https://en.wikipedia.org/wiki/Ronald_Knox>
+- **`[R321]`** Sam Barlow, Wikipedia *(Ch. 12)* — <https://en.wikipedia.org/wiki/Sam_Barlow_(game_designer>
+- **`[R322]`** Wikipedia, 2026 *(Ch. 01, 03, 20)* — <https://en.wikipedia.org/wiki/Shadows_of_Doubt>
+- **`[R323]`** Wikipedia, 2026 *(Ch. 01, 03, 04)* — <https://en.wikipedia.org/wiki/Sherlock_Holmes:_Consulting_Detective>
+- **`[R324]`** Wikipedia, 2026 *(Ch. 01, 03, 04)* — <https://en.wikipedia.org/wiki/Sherlock_Holmes:_Consulting_Detective_(gamebook>
+- **`[R325]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Sherlock_Holmes:_Crimes_%26_Punishments>
+- **`[R326]`** Wikipedia, 2026 *(Ch. 01)* — <https://en.wikipedia.org/wiki/Sierra_Creative_Interpreter>
+- **`[R327]`** Simogo, 2026 *(Ch. 21)* — <https://en.wikipedia.org/wiki/Simogo>
+- **`[R328]`** Wikipedia, 2026 *(Ch. 02, 03)* — <https://en.wikipedia.org/wiki/SpyParty>
+- **`[R329]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Strange_Horticulture>
+- **`[R330]`** Wikipedia, 2026 *(Ch. 01, 03)* — <https://en.wikipedia.org/wiki/Tangle_Tower>
+- **`[R331]`** Telling Lies, Wikipedia *(Ch. 03, 12)* — <https://en.wikipedia.org/wiki/Telling_Lies_(video_game>
+- **`[R332]`** Wikipedia, Case of the Golden Idol *(Ch. 01, 02, 03, 18, 26, 28, 33, 34, 36)* — <https://en.wikipedia.org/wiki/The_Case_of_the_Golden_Idol>
+- **`[R333]`** The Colonel's Bequest *(Ch. 01, 03, 05)* — <https://en.wikipedia.org/wiki/The_Colonel%27s_Bequest>
+- **`[R334]`** Wikipedia, 2026 *(Ch. 05)* — <https://en.wikipedia.org/wiki/The_Dagger_of_Amon_Ra>
+- **`[R335]`** Wikipedia, 2026 *(Ch. 01, 03)* — <https://en.wikipedia.org/wiki/The_Great_Ace_Attorney_Chronicles>
+- **`[R336]`** The Last Express *(Ch. 01, 03, 07)* — <https://en.wikipedia.org/wiki/The_Last_Express>
+- **`[R337]`** Wikipedia — Galious *(Ch. 09)* — <https://en.wikipedia.org/wiki/The_Maze_of_Galious>
+- **`[R338]`** Wikipedia — Rise, 2026 *(Ch. 01, 03, 18)* — <https://en.wikipedia.org/wiki/The_Rise_of_the_Golden_Idol>
+- **`[R339]`** Wikipedia (2026). The Roottrees are Dead. *(Ch. 01, 02, 03, 22, 32)* — <https://en.wikipedia.org/wiki/The_Roottrees_are_Dead>
+- **`[R340]`** Wikipedia, The Witness *(Ch. 01, 13, 25, 27, 28, 33, 35, 36)* — <https://en.wikipedia.org/wiki/The_Witness_(2016_video_game>
+- **`[R341]`** Wikipedia, 2026 *(Ch. 01, 02, 03)* — <https://en.wikipedia.org/wiki/Toki_Tori_2>
+- **`[R342]`** en.wikipedia.org *(Ch. 01, 02, 03, 17, 33, 34, 35, 36)* — <https://en.wikipedia.org/wiki/Tunic_(video_game>
+- **`[R343]`** Wikipedia, 2026 *(Ch. 01, 03)* — <https://en.wikipedia.org/wiki/Under_a_Killing_Moon>
+- **`[R344]`** Wikipedia, Universal Hint System *(Ch. 27)* — <https://en.wikipedia.org/wiki/Universal_Hint_System>
+- **`[R345]`** Wikipedia, 2026 *(Ch. 01, 03)* — <https://en.wikipedia.org/wiki/Void_Stranger>
+- **`[R346]`** Wikipedia, 2026 *(Ch. 01, 03)* — <https://en.wikipedia.org/wiki/Where_in_the_World_Is_Carmen_Sandiego%3F_(1985_video_game>
+- **`[R347]`** Clock Tower Wiki *(Ch. 10)* — <https://fez.fandom.com/wiki/Clock_Tower>
+- **`[R348]`** Zuish Language *(Ch. 10)* — <https://fez.fandom.com/wiki/Zuish_Language>
+- **`[R349]`** fisicx.com, 2024 *(Ch. 06)* — <https://fisicx.com/riven2024/index.html>
+- **`[R350]`** gameaccessibilityguidelines.com *(Ch. 36)* — <https://gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-fixed-colour-alone/>
+- **`[R351]`** gameaccessibilityguidelines.com *(Ch. 34, 36)* — <https://gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-sounds-alone/>
+- **`[R352]`** Scribd Walkthrough / GameFAQs *(Ch. 08)* — <https://gamefaqs.gamespot.com/ds/925589-phoenix-wright-ace-attorney/faqs/47084>
+- **`[R353]`** GameFAQs FAQ 71925 *(Ch. 12)* — <https://gamefaqs.gamespot.com/pc/162562-her-story/faqs/71925>
+- **`[R354]`** Djibriel, 2012 *(Ch. 07)* — <https://gamefaqs.gamespot.com/pc/198971-the-last-express/faqs/61183>
+- **`[R355]`** II. A Bitter Cold *(Ch. 14)* — <https://gamefaqs.gamespot.com/pc/248186-return-of-the-obra-dinn/faqs/80340/ii-a-bitter-cold>
+- **`[R356]`** X. The End *(Ch. 14)* — <https://gamefaqs.gamespot.com/pc/248186-return-of-the-obra-dinn/faqs/80340/x-the-end>
+- **`[R357]`** GameFAQs, 2005 *(Ch. 06)* — <https://gamefaqs.gamespot.com/pc/36592-riven-the-sequel-to-myst/faqs/36207>
+- **`[R358]`** GameFAQs, 2001 *(Ch. 05)* — <https://gamefaqs.gamespot.com/pc/565069-the-colonels-bequest-a-laura-bow-mystery/faqs/12834>
+- **`[R359]`** GameFAQs, 2023 *(Ch. 05)* — <https://gamefaqs.gamespot.com/pc/565069-the-colonels-bequest-a-laura-bow-mystery/faqs/80919>
+- **`[R360]`** GameFAQs, 2012 *(Ch. 04)* — <https://gamefaqs.gamespot.com/pc/582330-sherlock-holmes-consulting-detective-volume-i/faqs/65416>
+- **`[R361]`** GameFAQs (2026). The Witness Walkthrough — 11: Jungle. *(Ch. 30)* — <https://gamefaqs.gamespot.com/pc/969704-the-witness/faqs/82392/11-jungle>
+- **`[R362]`** GameFAQs, 2026 *(Ch. 21)* — <https://gamefaqs.gamespot.com/switch/371741-lorelei-and-the-laser-eyes/faqs/81373/outside-areas>
+- **`[R363]`** GameFAQs, 2026 *(Ch. 21)* — <https://gamefaqs.gamespot.com/switch/371741-lorelei-and-the-laser-eyes/faqs/81373/the-maze-men>
+- **`[R364]`** GameFAQs, 2014 *(Ch. 09)* — <https://gamefaqs.gamespot.com/wii/972053-la-mulana/faqs/68941>
+- **`[R365]`** Into Indie Games, 2023 *(Ch. 19)* — <https://intoindiegames.com/features/chants-of-sennaar-behind-the-games-myths-and-languages/>
+- **`[R366]`** Background Objects *(Ch. 09)* — <https://lamulana-remake.fandom.com/wiki/Background_objects>
+- **`[R367]`** Sub-Bosses Wiki *(Ch. 09)* — <https://lamulana-remake.fandom.com/wiki/Category:Sub-Bosses>
+- **`[R368]`** Chamber of Birth *(Ch. 09)* — <https://lamulana-remake.fandom.com/wiki/Chamber_of_Birth>
+- **`[R369]`** Dimensional Corridor Wiki *(Ch. 09)* — <https://lamulana-remake.fandom.com/wiki/Dimensional_Corridor>
+- **`[R370]`** E-mails Wiki *(Ch. 09)* — <https://lamulana-remake.fandom.com/wiki/E-mails>
+- **`[R371]`** Gate of Illusion Wiki *(Ch. 09)* — <https://lamulana-remake.fandom.com/wiki/Gate_of_Illusion>
+- **`[R372]`** Hell Temple *(Ch. 09)* — <https://lamulana-remake.fandom.com/wiki/Hell_Temple>
+- **`[R373]`** Mantras Wiki, 2026 *(Ch. 09)* — <https://lamulana-remake.fandom.com/wiki/Mantras>
+- **`[R374]`** Medicine of the Mind *(Ch. 09)* — <https://lamulana-remake.fandom.com/wiki/Medicine_of_the_Mind>
+- **`[R375]`** Software (reader.exe, bunemon.exe, torude.exe, mirai.exe) *(Ch. 09)* — <https://lamulana-remake.fandom.com/wiki/Software>
+- **`[R376]`** Tower of the Goddess *(Ch. 09)* — <https://lamulana-remake.fandom.com/wiki/Tower_of_the_Goddess>
+- **`[R377]`** Usable Items *(Ch. 09)* — <https://lamulana-remake.fandom.com/wiki/Usable_Items>
+- **`[R378]`** Last Express Timeline *(Ch. 07)* — <https://lastexpress.fandom.com/wiki/The_Last_Express_Timeline>
+- **`[R379]`** Laura Bow Omnipedia *(Ch. 05)* — <https://laurabow.fandom.com/wiki/Lillian_Prune>
+- **`[R380]`** Bargain Wiki *(Ch. 14)* — <https://obradinn.fandom.com/wiki/Bargain>
+- **`[R381]`** Obra Dinn Story Wiki *(Ch. 14)* — <https://obradinn.fandom.com/wiki/Story_summary>
+- **`[R382]`** Wei Lee Wiki *(Ch. 14)* — <https://obradinn.fandom.com/wiki/Wei_Lee>
+- **`[R383]`** William Hoscut Wiki *(Ch. 14)* — <https://obradinn.fandom.com/wiki/William_Hoscut>
+- **`[R384]`** Abandoned Temple Wiki *(Ch. 15)* — <https://outerwilds.fandom.com/wiki/Abandoned_Temple>
+- **`[R385]`** Ash Twin Project Wiki *(Ch. 15)* — <https://outerwilds.fandom.com/wiki/Ash_Twin_Project>
+- **`[R386]`** Forbidden Archives Wiki *(Ch. 15)* — <https://outerwilds.fandom.com/wiki/Forbidden_Archives>
+- **`[R387]`** Hidden Gorge Wiki *(Ch. 15)* — <https://outerwilds.fandom.com/wiki/Hidden_Gorge>
+- **`[R388]`** Quantum Moon Wiki *(Ch. 15)* — <https://outerwilds.fandom.com/wiki/Quantum_Moon>
+- **`[R389]`** Simulation Wiki *(Ch. 15)* — <https://outerwilds.fandom.com/wiki/Simulation>
+- **`[R390]`** Slide Reels Wiki *(Ch. 15)* — <https://outerwilds.fandom.com/wiki/Slide_Reels>
+- **`[R391]`** Crime To End All Crimes Wiki *(Ch. 16)* — <https://paradisekiller.fandom.com/wiki/Crime_To_End_All_Crimes>
+- **`[R392]`** Crimson Acid Wiki *(Ch. 16)* — <https://paradisekiller.fandom.com/wiki/Crimson_Acid>
+- **`[R393]`** Murder of Grace Bloodlines Wiki *(Ch. 16)* — <https://paradisekiller.fandom.com/wiki/Murder_of_Grace_Bloodlines>
+- **`[R394]`** One Last Kiss Wiki *(Ch. 16)* — <https://paradisekiller.fandom.com/wiki/One_Last_Kiss>
+- **`[R395]`** The Mystery Of The Dead Killer Demon *(Ch. 16)* — <https://paradisekiller.fandom.com/wiki/The_Mystery_Of_The_Dead_Killer_Demon>
+- **`[R396]`** Postmode, 2025 *(Ch. 23)* — <https://postmode.org/blue-prince-guides-hub-closed-exhibit-admin-keys-microchips-secret-garden-solutions/>
+- **`[R397]`** 2024 *(Ch. 06)* — <https://progameguides.com/riven/riven-2024-walkthrough-100-all-achievements-endings/>
+- **`[R398]`** Puzzlebyrinth, 2026 *(Ch. 21)* — <https://puzzlebyrinth.com/en/articles/designer-flesser>
+- **`[R399]`** Puzzlebyrinth, 2026 *(Ch. 23)* — <https://puzzlebyrinth.com/en/articles/designer-ros>
+- **`[R400]`** Puzzlebyrinth, 2026a *(Ch. 30)* — <https://puzzlebyrinth.com/en/articles/ost-outer-wilds>
+- **`[R401]`** Fandom — Cases, 2026 *(Ch. 20)* — <https://shadows-of-doubt.fandom.com/wiki/Cases>
+- **`[R402]`** Fandom — City, 2026 *(Ch. 20)* — <https://shadows-of-doubt.fandom.com/wiki/City>
+- **`[R403]`** StrategyWiki, 2024 *(Ch. 08)* — <https://strategywiki.org/wiki/Phoenix_Wright:_Ace_Attorney/Episode_1:_The_First_Turnabout>
+- **`[R404]`** StrategyWiki, 2026 *(Ch. 08)* — <https://strategywiki.org/wiki/Phoenix_Wright:_Ace_Attorney/Episode_1:_The_First_Turnabout/Day_1_-_Trial>
+- **`[R405]`** StrategyWiki, 2026 *(Ch. 08)* — <https://strategywiki.org/wiki/Phoenix_Wright:_Ace_Attorney/Episode_3:_Turnabout_Samurai/Day_4_-_Trial>
+- **`[R406]`** StrategyWiki, 2026 *(Ch. 08)* — <https://strategywiki.org/wiki/Phoenix_Wright:_Ace_Attorney/Episode_4:_Turnabout_Goodbyes/Day_4_-_Trial>
+- **`[R407]`** StrategyWiki, 2023 *(Ch. 18)* — <https://strategywiki.org/wiki/The_Case_of_the_Golden_Idol/The_Dramatic_Departure_of_an_Outsider>
+- **`[R408]`** Fandom — Case, 2026 *(Ch. 18)* — <https://the-case-of-the-golden-idol.fandom.com/wiki/The_Case_of_the_Golden_Idol>
+- **`[R409]`** Fandom — Rise, 2026 *(Ch. 18)* — <https://the-case-of-the-golden-idol.fandom.com/wiki/The_Rise_of_the_Golden_Idol>
+- **`[R410]`** Monastery Wiki *(Ch. 13)* — <https://thewitness.fandom.com/wiki/Monastery>
+- **`[R411]`** Shady Trees Wiki *(Ch. 13)* — <https://thewitness.fandom.com/wiki/Shady_Trees>
+- **`[R412]`** The Witness Wiki *(Ch. 13)* — <https://thewitness.fandom.com/wiki/Walkthroughs>
+- **`[R413]`** Tunic Fandom, 2026 *(Ch. 17)* — <https://tunic.fandom.com/wiki/Tunic_Script>
+- **`[R414]`** Tunic Wiki — Codes, 2026 *(Ch. 17)* — <https://tunic.wiki/books/secrets/page/codes>
+- **`[R415]`** Tunic Wiki — Golden Path, 2026 *(Ch. 17)* — <https://tunic.wiki/books/secrets/page/the-golden-path>
+- **`[R416]`** Tunic Wiki — Trunic, 2026 *(Ch. 17)* — <https://tunic.wiki/books/secrets/page/trunic>
+- **`[R417]`** NightmareFuel/Riven *(Ch. 06)* — <https://tvtropes.org/pmwiki/pmwiki.php/NightmareFuel/Riven>
+- **`[R418]`** TV Tropes Recap *(Ch. 08)* — <https://tvtropes.org/pmwiki/pmwiki.php/Recap/PhoenixWrightAceAttorney>
+- **`[R419]`** TV Tropes *(Ch. 07)* — <https://tvtropes.org/pmwiki/pmwiki.php/Recap/TheLastExpress>
+- **`[R420]`** TV Tropes, 2026 *(Ch. 23)* — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/BluePrince>
+- **`[R421]`** TV Tropes *(Ch. 09)* — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/LaMulana>
+- **`[R422]`** TV Tropes *(Ch. 05)* — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/LauraBow>
+- **`[R423]`** TV Tropes, 2026 *(Ch. 18)* — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheCaseOfTheGoldenIdol>
+- **`[R424]`** TV Tropes, 2026 *(Ch. 22)* — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheRoottreesAreDead>
+- **`[R425]`** TV Tropes, 2026 *(Ch. 08)* — <https://tvtropes.org/pmwiki/pmwiki.php/VisualNovel/PhoenixWrightAceAttorney>
+- **`[R426]`** Colonel's Bequest Misc *(Ch. 05)* — <https://wiki.sierrahelp.com/index.php/Colonel%27s_Bequest_Misc>
+- **`[R427]`** Fisicx Walkthrough *(Ch. 36)* — <https://www.fisicx.com/riven/walkthrough.htm>
+- **`[R428]`** GameSpew, 2024 *(Ch. 21, 27, 31)* — <https://www.gamespew.com/2024/05/lorelei-and-the-laser-eyes-guide/>
+- **`[R429]`** GameSpew (2024b). The Operator walkthrough. *(Ch. 29, 30)* — <https://www.gamespew.com/2024/07/the-operator-walkthrough/>
+- **`[R430]`** TrueAchievements, 2019 *(Ch. 08)* — <https://www.trueachievements.com/a269011/rise-from-the-ashes-achievement>
+- **`[R431]`** TrueAchievements, 2022 *(Ch. 17)* — <https://www.trueachievements.com/a355781/regal-weasel-achievement>
+- **`[R432]`** TrueAchievements Walkthrough *(Ch. 12)* — <https://www.trueachievements.com/game/Her-Story/walkthrough>
+- **`[R433]`** TrueAchievements, 2019 *(Ch. 08)* — <https://www.trueachievements.com/game/Phoenix-Wright-Ace-Attorney-Trilogy/walkthrough/7>
+- **`[R434]`** uhs-hints.com *(Ch. 27)* — <https://www.uhs-hints.com/>
+- **`[R435]`** Wikidata, 2025 *(Ch. 11)* — <https://www.wikidata.org/wiki/Q14565978>
+
+### D. Critical Reviews, Journalism, Interviews & Awards (317)
+
+- **`[R436]`** Adventure Game Hotspot, 2024 *(Ch. 03)* — <https://adventuregamehotspot.com/review/2765/murders-on-the-yangtze-river>
+- **`[R437]`** Adventure Game Hotspot, 2025 *(Ch. 03)* — <https://adventuregamehotspot.com/review/5725/the-sance-of-blake-manor>
+- **`[R438]`** Adventure Game Hotspot (2023). Scene Investigators review. *(Ch. 31)* — <https://adventuregamehotspot.com/review/673/scene-investigators>
+- **`[R439]`** Adventure Game Hotspot, 2026 *(Ch. 27, 28)* — <https://adventuregamehotspot.com/review/7110/lorelei-and-the-laser-eyes>
+- **`[R440]`** Game Page *(Ch. 07)* — <https://adventuregamers.com/games/the-last-express>
+- **`[R441]`** ai-game.dev, 2026 *(Ch. 32)* — <https://ai-game.dev/blog/steam-ai-generated-content-disclosure>
+- **`[R442]`** Amber Foxx Mysteries (2015). Knox's Ten Commandments & Van Dine's Twenty Rules. *(Ch. 29)* — <https://amberfoxxmysteries.com/tag/van-dines-twenty-rules-for-mysteries/>
+- **`[R443]`** Audiomack / OST Notes, 2026 *(Ch. 30)* — <https://audiomack.com/micobuddyboi/song/pursuit-cornered-phoenix-wright-ace-attorney>
+- **`[R444]`** Automaton Media, 2024 *(Ch. 03)* — <https://automaton-media.com/en/news/overwhelmed-by-never-ending-demands-from-players-the-solo-developer-behind-hit-indie-horror-homicipher-is-bringing-an-end-to-updates/>
+- **`[R445]`** Dec 2023 *(Ch. 07)* — <https://automaton-media.com/en/reviews/20231208-23849/>
+- **`[R446]`** Pandemonium Institute, 2026 *(Ch. 02, 03)* — <https://bloodontheclocktower.com/pages/about-us>
+- **`[R447]`** Bloody Disgusting, 2021 *(Ch. 26)* — <https://bloody-disgusting.com/video-games/3670996/interview-sam-barlow/>
+- **`[R448]`** Boiling Steam, 2024 *(Ch. 28)* — <https://boilingsteam.com/shadows-of-doubt/>
+- **`[R449]`** Bonus Action, 2025 *(Ch. 23)* — <https://bonus-action.com/guides/blue-prince-complete-walkthrough/>
+- **`[R450]`** Bonus Action, 2024 *(Ch. 21)* — <https://bonus-action.com/guides/lorelei-and-the-laser-eyes-walkthrough/>
+- **`[R451]`** Bonus Action, 2024 *(Ch. 18)* — <https://bonus-action.com/guides/the-rise-of-the-golden-idol-walkthrough/>
+- **`[R452]`** Boss Rush Network, 2024 *(Ch. 03)* — <https://bossrush.net/2024/11/game-review-homicipher/>
+- **`[R453]`** Dias, B. (2016). Improv, a JavaScript library for generative text. *(Ch. 31)* — <https://brunodias.dev/2016/01/27/improv.html>
+- **`[R454]`** Bullet Haven, 2024 *(Ch. 18)* — <https://bullethaven.com/review/the-rise-of-the-golden-idol>
+- **`[R455]`** But Why Tho?, 2024 *(Ch. 18)* — <https://butwhytho.net/2024/11/the-rise-of-the-golden-idol-pc-review/>
+- **`[R456]`** EXAG / CEUR-WS, 2018 *(Ch. 31)* — <https://ceur-ws.org/Vol-2282/EXAG_113.pdf>
+- **`[R457]`** CtrlAltNoob, 2025 *(Ch. 25)* — <https://ctrlaltnoob.com/tag/blue-prince/>
+- **`[R458]`** Infocom Hints Archive *(Ch. 04)* — <https://dfabulich.github.io/infocom-hints-html/deadline.html>
+- **`[R459]`** Gamefa English, 2025 *(Ch. 25)* — <https://en.gamefa.com/3015/metroidbrainia-games/>
+- **`[R460]`** Wiktionary, Metroidbrainia *(Ch. 01, 25)* — <https://en.wiktionary.org/wiki/Metroidbrainia>
+- **`[R461]`** Ward, R. (2025). Building The Roottrees are Dead. Evil Trout Inc. *(Ch. 30, 32)* — <https://eviltrout.com/blog/2025-01-27-building-the-roottrees/>
+- **`[R462]`** EX NIHILO, 2021 *(Ch. 02, 03)* — <https://exnihilomagazine.com/among-us-story-business/>
+- **`[R463]`** Fyros AI, 2026 *(Ch. 32)* — <https://fyrosgamesstudio.com/ai/vaudeville-ai-detective-game-review>
+- **`[R464]`** GameCola, 2013 *(Ch. 04)* — <https://gamecola.net/2013/01/mummys-curse-sherlock-holmes-consulting-detective-ipad/>
+- **`[R465]`** GameDevAIHub, 2026 *(Ch. 32)* — <https://gamedevaihub.com/steam-ai-disclosure-guide/>
+- **`[R466]`** GameDev Superpowers (2023). How TUNIC hid a language in its sounds. *(Ch. 29, 30)* — <https://gamedevsuperpowers.com/case-studies/the-tunic-audio-talk/>
+- **`[R467]`** Duck Det. GameSensor *(Ch. 35)* — <https://gamesensor.info/app/2637990>
+- **`[R468]`** Sennaar GameSensor *(Ch. 19, 35)* — <https://gamesensor.info/news/chants_of_sennaar>
+- **`[R469]`** GameSensor, 2023 *(Ch. 20)* — <https://gamesensor.info/news/shadows_of_doubt_early_access>
+- **`[R470]`** Game World Observer, 2024 *(Ch. 18)* — <https://gameworldobserver.com/2024/02/28/balatro-profitable-1-hour-gross-revenue-over-1-million>
+- **`[R471]`** Arqade, 2012 *(Ch. 10)* — <https://gaming.stackexchange.com/questions/65271/what-do-the-percentages-mean-in-the-overall-leaderboards>
+- **`[R472]`** YugaTech, 2025 *(Ch. 09)* — <https://gaming.yugatech.com/compare/la-mulana-vs-senuas-saga-hellblade-ii/>
+- **`[R473]`** GamingTrend, 2025 *(Ch. 33, 35)* — <https://gamingtrend.com/news/blue-prince-to-launch-on-ps5-and-xbox/>
+- **`[R474]`** GamingTrend, 2022 *(Ch. 03)* — <https://gamingtrend.com/reviews/pentiment-review-a-clear-picture/>
+- **`[R475]`** GamingTrend, 2026 *(Ch. 03)* — <https://gamingtrend.com/reviews/the-seance-of-blake-manor-review/>
+- **`[R476]`** Gemelog — Hub, 2025 *(Ch. 19)* — <https://gemelog.jp/en/games/chants-of-sennaar/>
+- **`[R477]`** Gemelog — Language Rules, 2025 *(Ch. 19)* — <https://gemelog.jp/en/games/chants-of-sennaar/language-rules/>
+- **`[R478]`** GodisaGeek, 2024 *(Ch. 06)* — <https://godisageek.com/2024/06/riven-2024-complete-walkthrough-part-9/>
+- **`[R479]`** Golden Age of Detective Fiction, 2022 *(Ch. 29)* — <https://goldenageofdetectivefiction.com/2022/12/23/s-s-van-dines-rules-for-a-fair-play-mystery/>
+- **`[R480]`** golmac.org, 2021 *(Ch. 04)* — <https://golmac.org/quantum-detective-deadline-and-the-many-worlds-interpretation/>
+- **`[R481]`** Smith et al., 2012 *(Ch. 32)* — <https://grail.cs.washington.edu/wp-content/uploads/2015/08/smith2012acs.pdf>
+- **`[R482]`** Grumpy Gamer, 2015 *(Ch. 34)* — <https://grumpygamer.com/puzzle_dependency_charts/>
+- **`[R483]`** Grumpy Gamer, 1989 *(Ch. 34)* — <https://grumpygamer.com/why_adventure_games_suck/>
+- **`[R484]`** Hard Drive, 2025 *(Ch. 22)* — <https://hard-drive.net/game-night-unravel-decades-of-family-drama-in-the-roottrees-are-dead/>
+- **`[R485]`** HowLongToBeat, 2026 *(Ch. 21)* — <https://howlongtobeat.com/game/109862/reviews/latest/1>
+- **`[R486]`** HowLongToBeat, 2026 *(Ch. 03)* — <https://howlongtobeat.com/game/64684/reviews/latest/1>
+- **`[R487]`** HowLongToBeat Reviews, Hypnospace *(Ch. 27, 28)* — <https://howlongtobeat.com/game/65593/reviews/latest/1>
+- **`[R488]`** HowLongToBeat, 2026 *(Ch. 03)* — <https://howlongtobeat.com/game/93626/reviews/latest/1>
+- **`[R489]`** IndieMakerList / Witness *(Ch. 33, 35)* — <https://indiemakerlist.com/p/jonathan-blow/>
+- **`[R490]`** json-schema.org *(Ch. 36)* — <https://json-schema.org/draft/2020-12/schema>
+- **`[R491]`** FUZ Reflections, 2020 *(Ch. 10)* — <https://jusiv.me/blog/fuz-reflections/>
+- **`[R492]`** kaizengameworks.com *(Ch. 16)* — <https://kaizengameworks.com/portfolio-items/paradise-killer/>
+- **`[R493]`** Kotaku (2026). Blue Prince Color-Blind Accessibility Update Coverage. *(Ch. 31, 34, 36)* — <https://kotaku.com/blue-prince-color-blind-accessibility-2000691703>
+- **`[R494]`** Kotaku, 2016 *(Ch. 13)* — <https://kotaku.com/colorblind-and-hearing-impaired-players-wont-be-able-to-1755459642>
+- **`[R495]`** LadiesGamers, 2025 *(Ch. 22)* — <https://ladiesgamers.com/the-roottrees-are-dead-review/>
+- **`[R496]`** Legal Moves Law Firm, 2026 *(Ch. 32)* — <https://legalmoveslawfirm.com/steam-ai-policy/>
+- **`[R497]`** Legends of Localization, 2019 *(Ch. 29)* — <https://legendsoflocalization.com/articles/localization-roundup-10/>
+- **`[R498]`** OAPEN Landmark Video Games *(Ch. 06)* — <https://library.oapen.org/bitstream/handle/20.500.12657/24017/1006116.pdf?sequence=1&isAllowed=y>
+- **`[R499]`** LoreHub (2026). Best Narrative Design Tools in 2026. *(Ch. 32)* — <https://lorehub.app/best-narrative-design-tools>
+- **`[R500]`** Lospec Macintosh Palette *(Ch. 14)* — <https://lospec.com/palette-list/obra-dinn-macintosh>
+- **`[R501]`** MobileGamer.biz, 2024 *(Ch. 35)* — <https://mobilegamer.biz/inside-apple-arcade-axed-games-declining-payouts-disillusioned-studios-and-an-uncertain-future/>
+- **`[R502]`** lastexpress-hintbook.pdf *(Ch. 07)* — <https://mocagh.org/broderbund/lastexpress-hintbook.pdf>
+- **`[R503]`** lastexpress-manual.pdf *(Ch. 07)* — <https://mocagh.org/broderbund/lastexpress-manual.pdf>
+- **`[R504]`** Myst Journey (2026a). Riven Hint Guide. *(Ch. 30)* — <https://mystjourney.com/riven/hints/>
+- **`[R505]`** Myst Journey (2026b). Riven Complete Walkthrough. *(Ch. 30, 36)* — <https://mystjourney.com/riven/walkthrough/>
+- **`[R506]`** Mythstead (2026). Ink vs Yarn Spinner: Same Scene, Engines and Localization. *(Ch. 32)* — <https://mythstead.com/blog/yarn-spinner-vs-twine-vs-ink>
+- **`[R507]`** NarrativeFlow (2025). Twine vs Yarn Spinner vs Ink vs NarrativeFlow. *(Ch. 32)* — <https://narrativeflow.dev/blog/twine-vs-yarn-spinner-vs-ink-vs-narrativeflow-which-branching-dialogue-tool-is-right-for-your-game/>
+- **`[R508]`** Nerdy But Flirty (2014). Review: Noir Syndrome — Earn Your Detective Badge. *(Ch. 31)* — <https://nerdybutflirty.com/2014/06/10/review-noir-syndrome-earn-your-detective-badge/>
+- **`[R509]`** New Atlas, 2012 *(Ch. 09)* — <https://newatlas.com/top-15-wii-games/24841/>
+- **`[R510]`** Capcom USA, 2014 *(Ch. 08)* — <https://news.capcomusa.com/zeroobjections/blog/2014/10/31/ace-attorney-trilogy---surprising-tidbits-you-never-knew>
+- **`[R511]`** Noisy Pixel, 2020 *(Ch. 09)* — <https://noisypixel.net/la-mulana-1-2-switch-ps4/>
+- **`[R512]`** IGN Nordic *(Ch. 14)* — <https://nordic.ign.com/the-return-of-the-obra-dinn/19952/every-color-palette-in-return-of-the-obra-dinn>
+- **`[R513]`** note.com, 2024 *(Ch. 29)* — <https://note.com/44me/n/nebb70fe7209f?hl=en>
+- **`[R514]`** note.com / Hinamina, 2026 *(Ch. 24)* — <https://note.com/hinamina_ai/n/n2bd5bdd40a46?hl=en>
+- **`[R515]`** note.com / Planetary Gear, 2026 *(Ch. 24, 26)* — <https://note.com/planetary_gear/n/nd75f0dd32f06?hl=en>
+- **`[R516]`** note.com / Planetary Gear, 2026 *(Ch. 24)* — <https://note.com/planetary_gear/n/nf7af0733a2fd?hl=en>
+- **`[R517]`** OpenCritic, 2024 *(Ch. 20)* — <https://opencritic.com/game/14865/shadows-of-doubt/reviews>
+- **`[R518]`** Sennaar OpenCritic *(Ch. 35)* — <https://opencritic.com/game/15460/chants-of-sennaar>
+- **`[R519]`** OpenCritic, 2026 *(Ch. 03)* — <https://opencritic.com/game/17026/the-operator/charts>
+- **`[R520]`** OpenCritic, 2025 *(Ch. 23)* — <https://opencritic.com/news/15029/blue-prince-is-one-of-2025-s-best-rated-games-so-far>
+- **`[R521]`** Otherworlds Market Essay, 2026 *(Ch. 24, 26, 27)* — <https://otherworldsmarket.com/blogs/news/chants-of-sennaar-before-the-words-make-sense>
+- **`[R522]`** Puzzlebyrinth (2020). Murder by Numbers Review. *(Ch. 29, 31)* — <https://puzzlebyrinth.com/en/reviews/murder-by-numbers>
+- **`[R523]`** Puzzlebyrinth (2026a). Overboard! Review. *(Ch. 29)* — <https://puzzlebyrinth.com/en/reviews/overboard>
+- **`[R524]`** Puzzlebyrinth (2026a). Scene Investigators Review. *(Ch. 31)* — <https://puzzlebyrinth.com/en/reviews/scene-investigators>
+- **`[R525]`** Puzzlebyrinth (2026b). Unheard - Voices of Crime Review. *(Ch. 29, 30, 31)* — <https://puzzlebyrinth.com/en/reviews/unheard-voices-of-crime>
+- **`[R526]`** Room Escape Artist, 2024 *(Ch. 27)* — <https://roomescapeartist.com/2024/11/08/lorelei-laser-eyes-review/>
+- **`[R527]`** Lindeman, D. (2018). Puzzle Level Generation with Answer Set Programming. GVSU. *(Ch. 31)* — <https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1318&context=cistechlib>
+- **`[R528]`** IGN (2015). Her Story Review. *(Ch. 29)* — <https://sea.ign.com/her-story/90563/her-story-review>
+- **`[R529]`** IGN Southeast Asia (2022). What Is Obsidian's Pentiment?. *(Ch. 29)* — <https://sea.ign.com/interview/186517/what-is-obsidians-pentiment>
+- **`[R530]`** Sensonym, 2026 *(Ch. 28)* — <https://sensonym.com/blog/cozy-mystery-games>
+- **`[R531]`** LauraBow1Walkthrough.html *(Ch. 05)* — <https://sierrahelp.com/Walkthroughs/LauraBow1Walkthrough.html>
+- **`[R532]`** Start Menu Review, 2024 *(Ch. 26)* — <https://startmenu.ie/home/review-shadows-of-doubt>
+- **`[R533]`** Golden Idol Rev Calc *(Ch. 35)* — <https://steam-revenue-calculator.com/app/1677770/the-case-of-the-golden-idol>
+- **`[R534]`** Steam Revenue Calculator, 2026 *(Ch. 01, 03, 33, 35)* — <https://steam-revenue-calculator.com/app/1931770/chants-of-sennaar>
+- **`[R535]`** Steam Revenue Calc *(Ch. 14, 35)* — <https://steam-revenue-calculator.com/app/653530/return-of-the-obra-dinn>
+- **`[R536]`** Outer Wilds Rev Calc *(Ch. 35)* — <https://steam-revenue-calculator.com/app/753640/outer-wilds>
+- **`[R537]`** Steam Revenue Calculator, 2026 *(Ch. 08)* — <https://steam-revenue-calculator.com/app/787480/phoenix-wright:-ace-attorney-trilogy>
+- **`[R538]`** Steam Revenue Calculator, 2026 *(Ch. 01, 03)* — <https://steam-revenue-calculator.com/app/813230/animal-well>
+- **`[R539]`** Hypnospace Rev Calc *(Ch. 35)* — <https://steam-revenue-calculator.com/app/844590/hypnospace-outlaw>
+- **`[R540]`** Shadows Rev Calc *(Ch. 35)* — <https://steam-revenue-calculator.com/app/986130/shadows-of-doubt>
+- **`[R541]`** EG7 Q2 2026 Transcript, 2026 *(Ch. 33, 34, 35)* — <https://stockanalysis.com/quote/sto/EG7/transcripts/541495-q2-2026/>
+- **`[R542]`** Stories in Play, 2020 *(Ch. 14)* — <https://storiesinplay.com/2020/05/11/the-return-of-the-obra-dinn/>
+- **`[R543]`** Taiji Accessibility Blog *(Ch. 13)* — <https://taiji-game.com/category/accessibility/>
+- **`[R544]`** TechRaptor, 2022 *(Ch. 25)* — <https://techraptor.net/gaming/guides/tunic-glyph-tower-guide>
+- **`[R545]`** TechRaptor, 2019 *(Ch. 29)* — <https://techraptor.net/gaming/news/return-of-obra-dinn-developer-discusses-challenges-of-localization>
+- **`[R546]`** The Witness Blog, 2016 *(Ch. 13)* — <https://the-witness.net/news/2016/02/fun-sales-fakts/>
+- **`[R547]`** 2021 *(Ch. 16)* — <https://theeliteinstitute.net/2021/04/30/paradise-killer/>
+- **`[R548]`** The Escape Roomer, 2025 *(Ch. 26)* — <https://theescaperoomer.com/color-gray-games-the-case-of-the-golden-idol-review/>
+- **`[R549]`** Versu (2013). How Versu Works — Technical Documentation. *(Ch. 31)* — <https://versu.com/about/how-versu-works/>
+- **`[R550]`** Video Chums, 2024 *(Ch. 21)* — <https://videochums.com/article/lorelei-and-the-laser-eyes-a-step-by-step-guide>
+- **`[R551]`** VGRL / The Verge, 2025 *(Ch. 22)* — <https://videogameresearchlibrary.com/how-the-roottrees-are-dead-ditched-ai-and-became-a-hit-the-verge-2025/>
+- **`[R552]`** The Virtual Moose, 2024 *(Ch. 03)* — <https://virtualmoose.org/2024/11/12/game-review-deja-vu-a-nightmares-comes-true-1985/>
+- **`[R553]`** Voice of VAF (2026). How Much Does a Voice Actor Cost for an Indie Game?. *(Ch. 30)* — <https://voiceofvaf.com/voice-acting-rates/>
+- **`[R554]`** WASDuk, 2022 *(Ch. 27)* — <https://wasduk.com/sherlock-holmes-crimes-punishments-review/>
+- **`[R555]`** WayTooManyGames (2022). Review — The Case of the Golden Idol. *(Ch. 30)* — <https://waytoomany.games/2022/10/30/review-the-case-of-the-golden-idol/>
+- **`[R556]`** WayTooManyGames, 2024 *(Ch. 26, 28)* — <https://waytoomany.games/2024/05/30/review-lorelei-and-the-laser-eyes/>
+- **`[R557]`** Phenixx Gaming, 2025 *(Ch. 20)* — <https://web.phenixxgaming.com/2025/09/22/shadows-of-doubt-adds-modifiers-including-rat-detective/>
+- **`[R558]`** WNHub / GameDiscoverCo, 2024 *(Ch. 33, 34, 35)* — <https://wnhub.io/news/investment/item-45140>
+- **`[R559]`** Capcom Dev Blog, 2021 *(Ch. 29)* — <https://www.ace-attorney.com/great1-2/us/blog/blog2.html>
+- **`[R560]`** Adventure Classic Gaming, 2011 *(Ch. 01, 03)* — <http://www.adventureclassicgaming.com/index.php/site/reviews/506/>
+- **`[R561]`** Zucconi, A. (2018). Shader Showcase Saturday #11: Return of the Obra Dinn. *(Ch. 26, 32)* — <https://www.alanzucconi.com/2018/10/24/shader-showcase-saturday-11/>
+- **`[R562]`** Analog Stick Gaming, 2024 *(Ch. 20)* — <https://www.analogstickgaming.com/news/2024/9/26/detective-sim-shadows-of-doubt-launches-into-10-with-new-content-available-today-on-ps5-xbox-series-xs-amp-pc>
+- **`[R563]`** BAFTA 2020 *(Ch. 15)* — <https://www.awn.com/news/outer-wilds-takes-best-game-game-design-and-original-property-2020-bafta-game-awards>
+- **`[R564]`** Black Gate Review, 2020 *(Ch. 14)* — <https://www.blackgate.com/2020/01/31/mystery-that-surrounds-everything-the-return-of-the-obra-dinn-by-lucas-pope/>
+- **`[R565]`** CGMagOnline, 2024 *(Ch. 33, 34, 36)* — <https://www.cgmagonline.com/review/game/shadows-of-doubt-console-review/>
+- **`[R566]`** July 2024 *(Ch. 06)* — <https://www.chalgyr.com/2024/07/riven-pc-steam-review.html>
+- **`[R567]`** Choicest Games, 2020 *(Ch. 05)* — <https://www.choicestgames.com/2020/06/the-colonels-bequest-review.html>
+- **`[R568]`** Choicest Games, 2026 *(Ch. 08)* — <https://www.choicestgames.com/2026/10/phoenix-wright-ace-attorney-trilogy.html>
+- **`[R569]`** CritiqalHit, 2024 *(Ch. 06)* — <https://www.critiqalhit.com/riven-remake-review/>
+- **`[R570]`** dCode — Fez Alphabet *(Ch. 10)* — <https://www.dcode.fr/fez-alphabet>
+- **`[R571]`** DLCompare, 2026 *(Ch. 33, 34, 36)* — <https://www.dlcompare.com/games/100014538/buy-shadows-of-doubt-steam-key>
+- **`[R572]`** DualShockers, 2015 *(Ch. 12)* — <https://www.dualshockers.com/her-story-creator-reveals-title-sold-over-100000-copies-since-launch/>
+- **`[R573]`** DualShockers, 2024 *(Ch. 34, 35, 36)* — <https://www.dualshockers.com/lorelei-and-the-laser-eyes-simon-flesser-interview/>
+- **`[R574]`** Engadget, 2023 *(Ch. 21)* — <https://www.engadget.com/simogo-tries-to-explain-the-mysteries-of-lorelei-and-the-laser-eyes-161941692.html>
+- **`[R575]`** Eurogamer, 2020 *(Ch. 01, 03)* — <https://www.eurogamer.net/a-monsters-expedition-review-true-charm-through-puzzle-perfection>
+- **`[R576]`** Eurogamer — Switch, 2023 *(Ch. 18)* — <https://www.eurogamer.net/acclaimed-puzzler-the-case-of-the-golden-idol-coming-to-nintendo-switch>
+- **`[R577]`** Eurogamer, 2023 *(Ch. 21)* — <https://www.eurogamer.net/annapurna-published-puzzler-lorelei-and-the-laser-eyes-features-a-broken-world-and-a-big-secret>
+- **`[R578]`** Eurogamer, 2023 *(Ch. 19)* — <https://www.eurogamer.net/chants-of-sennaar-review>
+- **`[R579]`** Eurogamer, 2024 *(Ch. 21)* — <https://www.eurogamer.net/lorelei-and-the-laser-eyes-review>
+- **`[R580]`** Eurogamer, 2024 *(Ch. 20)* — <https://www.eurogamer.net/procedurally-generated-detective-sim-shadows-of-doubt-leaves-early-access-in-september>
+- **`[R581]`** Eurogamer, 2024 *(Ch. 21)* — <https://www.eurogamer.net/sayonara-wild-hearts-studios-lorelei-and-the-laser-eyes-out-in-may>
+- **`[R582]`** Eurogamer — Redux, 2024 *(Ch. 18)* — <https://www.eurogamer.net/the-case-of-the-golden-idol-redux-announced-free-update-for-existing-owners>
+- **`[R583]`** Eurogamer, 2026 *(Ch. 35)* — <https://www.eurogamer.net/xbox-game-pass-games-list-this-month-price-6400>
+- **`[R584]`** FriezerBurnt Analysis *(Ch. 16)* — <https://www.friezerburnt.com/disambiguate-facts-and-truth-paradise-killer/>
+- **`[R585]`** Compton et al., 2015 *(Ch. 31)* — <https://www.galaxykate.com/pdfs/ComptonKybartasMateas15-Tracery%20An%20Author-Focused%20Generative%20Text%20Tool.pdf>
+- **`[R586]`** Compton, K. (2014). Tracery — INT 2014 Presentation Deck. *(Ch. 31)* — <https://www.galaxykate.com/pdfs/tracery-int2014-presentation.pdf>
+- **`[R587]`** GameGeniusLab, 2026 *(Ch. 35)* — <https://www.gamegeniuslab.com/steam-next-fest-october-2026/>
+- **`[R588]`** GamesIndustry.biz, 2025 *(Ch. 33, 34, 35)* — <https://www.gamesindustry.biz/blue-prince-developer-on-defining-genres-steam-next-fests-impact-and-the-influence-of-vagrant-story>
+- **`[R589]`** GamesIndustry.biz, 2023 *(Ch. 19)* — <https://www.gamesindustry.biz/finding-power-in-language-with-chants-of-sennaar>
+- **`[R590]`** Batchelor, 2022 *(Ch. 31)* — <https://www.gamesindustry.biz/making-a-true-detective-game-in-shadows-of-doubt>
+- **`[R591]`** Making Weirdness Work, 2020 *(Ch. 16)* — <https://www.gamesindustry.biz/making-weirdness-work-the-sun-drenched-horror-of-paradise-killer>
+- **`[R592]`** GamesIndustry.biz, 2026 *(Ch. 35)* — <https://www.gamesindustry.biz/premium-mobile-games-are-back-with-releases-up-77-in-2025>
+- **`[R593]`** GamesIndustry.biz, 2020 *(Ch. 15)* — <https://www.gamesindustry.biz/the-outer-wilds-wins-best-game-original-ip-and-design-at-2020-bafta-game-awards>
+- **`[R594]`** GamesIndustry.biz, 2016 *(Ch. 13)* — <https://www.gamesindustry.biz/witness-sells-over-100-000-copies-in-first-week>
+- **`[R595]`** GameSpew (2024a). The Operator review. *(Ch. 30)* — <https://www.gamespew.com/2024/07/the-operator-review/>
+- **`[R596]`** GameSpot, 2025 *(Ch. 23)* — <https://www.gamespot.com/articles/the-new-highest-rated-game-of-2025-is-one-you-might-not-know/1100-6530673/>
+- **`[R597]`** GameSpot, 2016 *(Ch. 13)* — <https://www.gamespot.com/articles/the-witness-is-even-harder-for-color-blind-and-hea/1100-6434232/>
+- **`[R598]`** GameSpot, 2025 *(Ch. 08)* — <https://www.gamespot.com/gallery/capcoms-best-selling-game-franchises-of-all-time-and-whats-next-for-each/2900-6294/>
+- **`[R599]`** GameSpot *(Ch. 07)* — <https://www.gamespot.com/games/the-last-express/reviews/>
+- **`[R600]`** GameSpot Review, 2024 *(Ch. 26)* — <https://www.gamespot.com/reviews/lorelei-and-the-laser-eyes-review-a-mastery-of-illusions/1900-6418228/>
+- **`[R601]`** Walkthrough Solutions Guide p.18 *(Ch. 13)* — <https://www.gamesradar.com/the-witness-walkthrough-puzzle-solutions-guide/18/>
+- **`[R602]`** The Good Old Days, 2019 *(Ch. 05)* — <https://www.goodolddays.net/en/game/The-Colonels-Bequest/>
+- **`[R603]`** IGN Netflix Games Playlist *(Ch. 28)* — <https://www.ign.com/playlist/rufatzeyn/lists/netflix-games>
+- **`[R604]`** IGN Sigils, 2025 *(Ch. 23)* — <https://www.ign.com/wikis/blue-prince/Complete_the_Sigils_Walkthrough>
+- **`[R605]`** IGN Tips, 2025 *(Ch. 23)* — <https://www.ign.com/wikis/blue-prince/Essential_Tips_and_Tricks>
+- **`[R606]`** IGN Castle Cipher, 2025 *(Ch. 23)* — <https://www.ign.com/wikis/blue-prince/How_to_Solve_the_Castle_Cipher>
+- **`[R607]`** IGN Cheats & Secrets *(Ch. 12)* — <https://www.ign.com/wikis/her-story/Cheats_and_Secrets>
+- **`[R608]`** IGN Walkthrough *(Ch. 12)* — <https://www.ign.com/wikis/her-story/Walkthrough>
+- **`[R609]`** Citizen Apartments Wiki *(Ch. 16)* — <https://www.ign.com/wikis/paradise-killer/Citizen_Apartments>
+- **`[R610]`** Doctor Doom Jazz's Yacht *(Ch. 16)* — <https://www.ign.com/wikis/paradise-killer/Doctor_Doom_Jazz%27s_Yacht>
+- **`[R611]`** Shin U'thk Jiggath (Shinji) *(Ch. 16)* — <https://www.ign.com/wikis/paradise-killer/Shin_U%27thk_Jiggath_(Shinji>
+- **`[R612]`** Syndicate Graveyard Wiki *(Ch. 16)* — <https://www.ign.com/wikis/paradise-killer/Syndicate_Graveyard>
+- **`[R613]`** IGN Trial Guide *(Ch. 16)* — <https://www.ign.com/wikis/paradise-killer/The_Trial>
+- **`[R614]`** Easy to Miss Puzzles *(Ch. 13)* — <https://www.ign.com/wikis/the-witness/Easy_to_Miss_Puzzles>
+- **`[R615]`** IGN (2016). The Witness Guide — Jungle. *(Ch. 30)* — <https://www.ign.com/wikis/the-witness/Jungle>
+- **`[R616]`** IGN Shady Trees *(Ch. 13)* — <https://www.ign.com/wikis/the-witness/Shady_Trees>
+- **`[R617]`** IGN — Endings, 2022 *(Ch. 17)* — <https://www.ign.com/wikis/tunic/Endings_Explained>
+- **`[R618]`** IGN — Hero's Graves, 2022 *(Ch. 17)* — <https://www.ign.com/wikis/tunic/Hero%27s_Grave_Locations>
+- **`[R619]`** IGN — Mountain Door, 2022 *(Ch. 17)* — <https://www.ign.com/wikis/tunic/The_Mountain_Door_and_the_Holy_Cross_Guide>
+- **`[R620]`** The Independent, 2013 *(Ch. 24)* — <https://www.independent.co.uk/arts-entertainment/books/features/invisible-ink-no-160-ronald-knox-8497999.html>
+- **`[R621]`** IndieLoupe, 2025 *(Ch. 22)* — <https://www.indieloupe.com/reviews/the-roottrees-are-dead>
+- **`[R622]`** tle-screenplay.pdf *(Ch. 07)* — <https://www.jordanmechner.com/downloads/library/tle-screenplay.pdf>
+- **`[R623]`** Just Adventure *(Ch. 05)* — <https://www.justadventure.com/walkthrough/colonels-bequest-2/>
+- **`[R624]`** Walkthrough *(Ch. 14)* — <https://www.justadventure.com/walkthrough/return-of-the-obra-dinn/>
+- **`[R625]`** Just Adventure (2026). Riven Walkthrough by Steve Metzler, part 1 of 5. *(Ch. 30)* — <https://www.justadventure.com/walkthrough/riven-3/>
+- **`[R626]`** Just Adventure Walkthrough *(Ch. 07)* — <https://www.justadventure.com/walkthrough/the-last-express-cheats/>
+- **`[R627]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/company/obsidian-entertainment/>
+- **`[R628]`** Metacritic, 2026 *(Ch. 01, 03)* — <https://www.metacritic.com/company/sam-barlow/>
+- **`[R629]`** Metacritic, 2026 *(Ch. 01, 03, 23)* — <https://www.metacritic.com/game/blue-prince/>
+- **`[R630]`** Sennaar Metacritic *(Ch. 35, 36)* — <https://www.metacritic.com/game/chants-of-sennaar/>
+- **`[R631]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/cyber-manhunt-2-new-world-the-hacking-simulator/>
+- **`[R632]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/duck-detective-the-secret-salami/>
+- **`[R633]`** Metacritic, 2026 *(Ch. 01, 03)* — <https://www.metacritic.com/game/ghost-trick-phantom-detective/critic-reviews/?platform=pc>
+- **`[R634]`** Metacritic, 2026 *(Ch. 01, 03)* — <https://www.metacritic.com/game/hotel-dusk-room-215/>
+- **`[R635]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/immortality/>
+- **`[R636]`** Metacritic, 2020 *(Ch. 09)* — <https://www.metacritic.com/game/la-mulana-1-and-2-hidden-treasures-edition/>
+- **`[R637]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/no-case-should-remain-unsolved/>
+- **`[R638]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/orwell-keeping-an-eye-on-you/user-reviews/>
+- **`[R639]`** Metacritic DLC *(Ch. 15)* — <https://www.metacritic.com/game/outer-wilds-echoes-of-the-eye/critic-reviews/?platform=undefined>
+- **`[R640]`** Metacritic, 2026 *(Ch. 01, 03)* — <https://www.metacritic.com/game/overboard-2021/>
+- **`[R641]`** Metacritic, 2026 *(Ch. 01, 02, 03)* — <https://www.metacritic.com/game/paradise-killer/critic-reviews/?platform=nintendo-switch>
+- **`[R642]`** Metacritic, 2026 *(Ch. 01, 03, 08)* — <https://www.metacritic.com/game/phoenix-wright-ace-attorney-trilogy/>
+- **`[R643]`** Metacritic (2023). Scene Investigators Reviews. *(Ch. 31)* — <https://www.metacritic.com/game/scene-investigators/?ftag=MCD-06-10aaa1f>
+- **`[R644]`** Metacritic, 2026 *(Ch. 01, 03)* — <https://www.metacritic.com/game/strange-horticulture/>
+- **`[R645]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/taiji/>
+- **`[R646]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/tangle-tower/>
+- **`[R647]`** Metacritic, 2026 *(Ch. 01, 02, 03)* — <https://www.metacritic.com/game/the-operator/>
+- **`[R648]`** Metacritic, 2026 *(Ch. 01, 03, 22)* — <https://www.metacritic.com/game/the-roottrees-are-dead/>
+- **`[R649]`** Metacritic, 2026 *(Ch. 01, 03)* — <https://www.metacritic.com/game/the-seance-of-blake-manor/>
+- **`[R650]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/toki-tori-2/critic-reviews/?platform=switch>
+- **`[R651]`** MOCAGH Hintbook *(Ch. 06)* — <https://www.mocagh.org/miscgame/riven-hintbook.pdf?ref=blog.woojinkim.org>
+- **`[R652]`** MysteryMaker (2026). How to Write a Murder Mystery: From Plot to Playable Game. *(Ch. 29)* — <https://www.mysterymaker.party/blog/how-to-write-a-murder-mystery/>
+- **`[R653]`** Article *(Ch. 07)* — <https://www.neperos.com/article/tb9bnhd94cde707b>
+- **`[R654]`** Nintendo Life, 2024 *(Ch. 18)* — <https://www.nintendolife.com/companies/playstack>
+- **`[R655]`** Nintendo Life, 2025 *(Ch. 21, 31)* — <https://www.nintendolife.com/features/a-puzzle-should-be-structured-like-a-good-joke-the-influences-and-craft-behind-lorelei-and-the-laser-eyes>
+- **`[R656]`** Nintendo Life, 2024 *(Ch. 25)* — <https://www.nintendolife.com/features/i-avoided-almost-all-the-existing-tropes-peeling-back-the-layers-of-animal-well>
+- **`[R657]`** Nintendo Life, 2024 *(Ch. 35)* — <https://www.nintendolife.com/news/2024/02/outer-wilds-physical-collectors-edition-looks-out-of-this-world-pre-orders-open-tomorrow>
+- **`[R658]`** Nintendo Life, 2022 *(Ch. 17)* — <https://www.nintendolife.com/reviews/switch-eshop/tunic>
+- **`[R659]`** Nintendo World Report, 2007 *(Ch. 03)* — <http://www.nintendoworldreport.com/review/12809/hotel-dusk-room-215-nintendo-ds>
+- **`[R660]`** Nintendo World Report, 2019 *(Ch. 03, 27)* — <http://www.nintendoworldreport.com/review/52031/tangle-tower-switch-review>
+- **`[R661]`** Nintendo World Report, 2026 *(Ch. 03)* — <http://www.nintendoworldreport.com/review/77923/the-seance-of-blake-manor-switch-2-review>
+- **`[R662]`** Opium Pulses (2023). Vaudeville Review. *(Ch. 32)* — <https://www.opiumpulses.com/article/791/vaudeville-review>
+- **`[R663]`** PC Gamer, 2024 *(Ch. 06)* — <https://www.pcgamer.com/games/adventure/riven-remake-review/>
+- **`[R664]`** PC Gamer Preview, 2024 *(Ch. 06)* — <https://www.pcgamer.com/games/adventure/the-riven-remake-with-new-content-and-vr-support-in-unreal-engine-5-promises-an-homage-to-its-roots-and-a-leap-into-the-future/>
+- **`[R665]`** PC Gamer 2024 Top Scores *(Ch. 06)* — <https://www.pcgamer.com/games/pc-gamers-highest-review-scores-of-2024/>
+- **`[R666]`** PC Gamer, 2025b *(Ch. 26)* — <https://www.pcgamer.com/games/puzzle/blue-prince-is-the-result-of-8-years-of-development-fuelled-my-imagination-and-creativity-not-ai-says-publisher/>
+- **`[R667]`** PC Gamer, 2025 *(Ch. 25)* — <https://www.pcgamer.com/games/puzzle/blue-prince-review/>
+- **`[R668]`** PC Gamer, 2026 *(Ch. 23)* — <https://www.pcgamer.com/games/puzzle/blue-prince-the-best-game-of-2025-dont-check-our-goty-just-trust-me-is-on-sale-on-steam-for-under-usd20-for-the-first-time/>
+- **`[R669]`** PC Gamer, 2026 *(Ch. 25, 26, 28)* — <https://www.pcgamer.com/games/puzzle/blue-prince-tips/>
+- **`[R670]`** PC Gamer, 2025 *(Ch. 26)* — <https://www.pcgamer.com/games/puzzle/blue-prince-was-made-possible-by-creators-magic-the-gathering-fan-site-now-you-know-why-i-had-to-put-up-a-lot-of-ads/>
+- **`[R671]`** PC Gamer, 2025b *(Ch. 25)* — <https://www.pcgamer.com/games/puzzle/i-will-probably-never-fully-acknowledge-whether-or-not-everything-has-been-solved-says-blue-prince-creator-there-are-certainly-mysteries-still-in-the-game/>
+- **`[R672]`** PC Gamer, 2025 *(Ch. 22)* — <https://www.pcgamer.com/games/puzzle/the-roottrees-are-dead-review/>
+- **`[R673]`** PC Gamer, 2022 *(Ch. 27)* — <https://www.pcgamer.com/how-pentiments-hand-crafted-fonts-give-pen-and-ink-a-voice/>
+- **`[R674]`** PC Gamer DLC, 2021 *(Ch. 15)* — <https://www.pcgamer.com/in-a-fraught-year-outer-wilds-echoes-of-the-eye-reminds-you-what-matters-most/>
+- **`[R675]`** PC Gamer, 2018 *(Ch. 09)* — <https://www.pcgamer.com/la-mulana-2-appears-on-steam-set-for-release-this-summer/>
+- **`[R676]`** PC Gamer, 2023 *(Ch. 34, 35)* — <https://www.pcgamer.com/the-most-interesting-game-ive-played-this-week-is-an-indie-puzzle-adventure-about-a-giant-tower-filled-with-people-i-cant-understand/>
+- **`[R677]`** PC Gamer, 2023 *(Ch. 26)* — <https://www.pcgamer.com/this-procgen-cyberpunk-detective-game-is-like-an-endless-deus-ex-and-it-could-become-a-stone-cold-classic/>
+- **`[R678]`** PCGamesN, 2024 *(Ch. 28)* — <https://www.pcgamesn.com/the-case-of-the-golden-idol/redux-update-announced>
+- **`[R679]`** Shaker et al., 2016 *(Ch. 31)* — <https://www.pcgbook.com/chapter08.pdf>
+- **`[R680]`** Pentadact, 2015 *(Ch. 12)* — <https://www.pentadact.com/2015-06-27-what-works-and-why-nonlinear-storytelling-in-her-story/>
+- **`[R681]`** Playstack, 2025 *(Ch. 18)* — <https://www.playstack.com/news/mortalshell2-announcement/>
+- **`[R682]`** PlayStationTrophies, 2016 *(Ch. 09)* — <https://www.playstationtrophies.org/forum/topic/274756-la-mulana-ex-roadmap-amp-trophy-guide/>
+- **`[R683]`** PlayStationTrophies, 2023 *(Ch. 19)* — <https://www.playstationtrophies.org/game/chants-of-sennaar/guide/>
+- **`[R684]`** PocketGamer.biz, 2015 *(Ch. 01, 03, 26, 27, 28)* — <https://www.pocketgamer.biz/making-of-her-story/>
+- **`[R685]`** Pocket Gamer, 2015 *(Ch. 12)* — <https://www.pocketgamer.com/her-story/her-story-earned-almost-half-its-sales-on-ios-says-creator/>
+- **`[R686]`** Pocket Tactics, 2023 *(Ch. 34)* — <https://www.pockettactics.com/chants-of-sennaar/interview>
+- **`[R687]`** Predygames, 2024 *(Ch. 19)* — <https://www.predygames.com/en/media/articles/steam-language-deciphering-comparison/>
+- **`[R688]`** ProtonDB, Rise of the Golden Idol *(Ch. 28)* — <https://www.protondb.com/app/2716400>
+- **`[R689]`** ProtonDB, Roottrees *(Ch. 28)* — <https://www.protondb.com/app/2754380>
+- **`[R690]`** Push Square, 2023 *(Ch. 24)* — <https://www.pushsquare.com/reviews/ps4/chants-of-sennaar>
+- **`[R691]`** Reddit Missing Letter, 2025 *(Ch. 23)* — <https://www.reddit.com/r/BluePrince/comments/1k6nc6v/havent_seen_anyone_mention_this/>
+- **`[R692]`** Reddit Atelier Discussion, 2025 *(Ch. 23)* — <https://www.reddit.com/r/BluePrince/comments/1kfcb7i/massive_endgamepostgame_spoilers_discussion_of/>
+- **`[R693]`** Reddit Missing Letter, 2025 *(Ch. 23)* — <https://www.reddit.com/r/BluePrince/comments/1kx2imm/where_is_the_8th_letter_massive_plot_and_game/>
+- **`[R694]`** r/BluePrince, 2025 *(Ch. 32)* — <https://www.reddit.com/r/BluePrince/comments/1op9efa/dogubomb_developer_tonda_ros_holds_a_seminar_on/>
+- **`[R695]`** r/BluePrince, 2026 *(Ch. 35)* — <https://www.reddit.com/r/BluePrince/comments/1w5pepv/looking_for_streameryoutubers_that_have_a/>
+- **`[R696]`** r/Fez — Late-Game Hints, 2024 *(Ch. 10)* — <https://www.reddit.com/r/Fez/comments/1arx2tu/first_timer_late_in_the_game_and_i_think_i_need_a/>
+- **`[R697]`** r/Fez iOS Issues, 2017 *(Ch. 10)* — <https://www.reddit.com/r/Fez/comments/7lewtz/fez_on_ios_issues/>
+- **`[R698]`** r/Fez (2021). Comprehensive Fez unsolved mysteries post. *(Ch. 29)* — <https://www.reddit.com/r/Fez/comments/nvsbrm/comprehensive_fez_unsolved_mysteries_post/>
+- **`[R699]`** r/Fez — Candles Theory, 2021 *(Ch. 10)* — <https://www.reddit.com/r/Fez/comments/nyrpl3/black_monolith_candles_solution_theory/>
+- **`[R700]`** r/Fez — Hexahedron Poster Theory, 2021 *(Ch. 10)* — <https://www.reddit.com/r/Fez/comments/ol3gfo/possible_monolith_solution_using_hexahedron_poster/>
+- **`[R701]`** Kaizen Reddit AMA, 2024 *(Ch. 16)* — <https://www.reddit.com/r/Games/comments/1f83cl3/ama_we_are_kaizen_game_works_developers_of/>
+- **`[R702]`** Reddit Review Thread, 2024 *(Ch. 01, 03)* — <https://www.reddit.com/r/Games/comments/1frf9gr/shadows_of_doubt_review_thread/>
+- **`[R703]`** r/Games, 2025 *(Ch. 28)* — <https://www.reddit.com/r/Games/comments/1j957jg/netflixs_first_gaming_boss_exits_following_2024/>
+- **`[R704]`** r/Games, The Witness Review Thread, 2016 *(Ch. 28)* — <https://www.reddit.com/r/Games/comments/42ls5x/the_witness_review_thread/>
+- **`[R705]`** r/Games, Noclip discussion *(Ch. 25)* — <https://www.reddit.com/r/Games/comments/630eip/the_witness_noclip_documentary/>
+- **`[R706]`** r/Games, 2019 *(Ch. 35)* — <https://www.reddit.com/r/Games/comments/eikk8c/the_making_of_outer_wilds_documentary/>
+- **`[R707]`** r/godot (2026). Subsetting CJK fonts in a Godot mobile game. *(Ch. 29)* — <https://www.reddit.com/r/godot/comments/1xgqw0n/subsetting_cjk_fonts_in_a_godot_mobile_game_ios/>
+- **`[R708]`** r/LoreleiAndLaserEyes (2025). Are the room number puzzles randomized?. *(Ch. 31)* — <https://www.reddit.com/r/LoreleiAndLaserEyes/comments/1lr9qc4/are_the_room_number_puzzles_randomized/>
+- **`[R709]`** r/myst, 2024 *(Ch. 27)* — <https://www.reddit.com/r/myst/comments/1da3toa/rivens_return_got_me_thinking_about_uhs_files/>
+- **`[R710]`** r/NintendoSwitch, 2026 *(Ch. 28)* — <https://www.reddit.com/r/NintendoSwitch/comments/1u9be6a/couch_coop_to_play_with_the_wife/>
+- **`[R711]`** r/outerwilds, 2024 *(Ch. 25)* — <https://www.reddit.com/r/outerwilds/comments/1f2kxam/i_know_we_all_love_the_game_but_whats_one/>
+- **`[R712]`** r/outerwilds, 2025 *(Ch. 27)* — <https://www.reddit.com/r/outerwilds/comments/1ijcq5s/im_genuiely_so_lost/>
+- **`[R713]`** r/outerwilds, 2025 *(Ch. 25)* — <https://www.reddit.com/r/outerwilds/comments/1pyzjxu/beating_the_game_by_accident_is_it_possible/>
+- **`[R714]`** r/outerwilds, 2026 *(Ch. 27)* — <https://www.reddit.com/r/outerwilds/comments/1u1lcjb/i_dont_really_get_the_hype_about_the_game/>
+- **`[R715]`** r/outerwilds, 2026 *(Ch. 35)* — <https://www.reddit.com/r/outerwilds/comments/1uyw4z2/streaming_my_first_ever_blind_playthrough_of/>
+- **`[R716]`** r/outerwilds, 2021 *(Ch. 27)* — <https://www.reddit.com/r/outerwilds/comments/q545up/my_biggest_problem_with_echoes_of_the_eye/>
+- **`[R717]`** r/outerwilds (2022). I noticed I'm Pavlov conditioned to End Times sound. *(Ch. 30)* — <https://www.reddit.com/r/outerwilds/comments/zgdnf7/i_noticed_im_pavlov_conditioned_to_end_times_sound/>
+- **`[R718]`** Reddit PuzzleGames, 2025 *(Ch. 22)* — <https://www.reddit.com/r/puzzlevideogames/comments/1i4yj0i/spoilers_the_roottrees_are_dead_clues_i_dont_get/>
+- **`[R719]`** r/SteamDeck, 2023 *(Ch. 28)* — <https://www.reddit.com/r/SteamDeck/comments/12y2mtb/is_anyone_playing_shadows_of_doubt_on_the_deck/>
+- **`[R720]`** r/TheWitness, 2016 *(Ch. 28)* — <https://www.reddit.com/r/TheWitness/comments/42ue9d/nausea_and_motion_sickness/>
+- **`[R721]`** r/TheWitness, PS4 v1.02, 2016 *(Ch. 28)* — <https://www.reddit.com/r/TheWitness/comments/4dnajp/the_witness_version_102_is_downloading_on_my_ps4/>
+- **`[R722]`** r/TheWitness, 2017 *(Ch. 28)* — <https://www.reddit.com/r/TheWitness/comments/5y5eql/making_me_super_motion_sick_any_solution/>
+- **`[R723]`** r/TheWitness (2019). My thoughts on the audio puzzles / accessibility issues. *(Ch. 30)* — <https://www.reddit.com/r/TheWitness/comments/e4av0l/my_thoughts_on_the_audio_puzzlesaccessibility/>
+- **`[R724]`** Retro Refurbs, 2021 *(Ch. 05)* — <https://www.retrorefurbs.com/10-of-the-best-sierra-adventures/>
+- **`[R725]`** RPGFan GOTY, 2020 *(Ch. 16)* — <https://www.rpgfan.com/feature/rpgfan-games-of-the-year-2020-editors-awards-alana-hagues/>
+- **`[R726]`** RPGFan, 2025 *(Ch. 03)* — <https://www.rpgfan.com/review/expelled-an-overboard-game/>
+- **`[R727]`** RPGFan, 2022 *(Ch. 02, 03)* — <https://www.rpgfan.com/review/overboard/>
+- **`[R728]`** RPGFan, 2024 *(Ch. 18)* — <https://www.rpgfan.com/review/the-rise-of-the-golden-idol/>
+- **`[R729]`** RPGFan, 2025 *(Ch. 03)* — <https://www.rpgfan.com/review/the-seance-of-blake-manor/>
+- **`[R730]`** RPG Site, 2025 *(Ch. 08)* — <https://www.rpgsite.net/news/18979-phoenix-wright-ace-attorney-trilogy-major-update-download-new-languages-episode-selection-music-player-ps4-switch-xbox-pc-steam>
+- **`[R731]`** Russell Troxel, 2021 *(Ch. 28)* — <https://www.russelltroxel.com/writing/2021/6/13/overboard-review>
+- **`[R732]`** Saving Content, 2024 *(Ch. 18)* — <https://www.savingcontent.com/2024/11/12/sequel-to-the-case-of-the-golden-idol-with-the-rise-of-the-golden-idol-is-out-now/>
+- **`[R733]`** Self Similar, 2026 *(Ch. 24)* — <https://www.selfsimilar.org/tag/fmv-games/>
+- **`[R734]`** Siliconera, 2019 *(Ch. 08)* — <https://www.siliconera.com/ace-attorney-series-writer-shu-takumi-on-the-trials-tribulations-of-writing-a-trilogy/>
+- **`[R735]`** Speed City Sisters in Crime, 1928 *(Ch. 24, 29)* — <https://www.speedcitysistersincrime.org/ss-van-dine---twenty-rules-for-writing-detective-stories.html>
+- **`[R736]`** SUPERJUMP Magazine (2022). Crafting Pentiment's Medieval Narrative. *(Ch. 29)* — <https://www.superjumpmagazine.com/crafting-pentiments-medieval-narrative/>
+- **`[R737]`** Thanks For Playing, 2025 *(Ch. 23)* — <https://www.thanksforplaying.live/post/blue-prince-review-a-brilliant-puzzle-box-of-mystery-madness-and-rng-mayhem>
+- **`[R738]`** Official Site, 2024 *(Ch. 18)* — <https://www.thegoldenidol.com/the-rise-of-the-golden-idol/>
+- **`[R739]`** The Guardian, 2021 *(Ch. 28)* — <https://www.theguardian.com/games/2021/jun/09/overboard-review-inkle>
+- **`[R740]`** The Guardian, 2022 *(Ch. 26)* — <https://www.theguardian.com/games/2022/oct/17/immortality-video-game-murder-mystery-hollywood-films-sam-barlow->
+- **`[R741]`** TheSixthAxis, 2015 *(Ch. 27)* — <https://www.thesixthaxis.com/2015/03/10/weview-sherlock-holmes-crimes-punishments/>
+- **`[R742]`** TheXboxHub, 2023 *(Ch. 03)* — <https://www.thexboxhub.com/strange-horticulture-review/>
+- **`[R743]`** Time Extension, 2025 *(Ch. 08)* — <https://www.timeextension.com/features/best-of-2025-they-were-pretty-sure-it-was-not-going-to-do-well-how-phoenix-wright-ace-attorney-was-brought-to-the-west>
+- **`[R744]`** VG247, 2019 *(Ch. 25)* — <https://www.vg247.com/from-student-project-to-backpacking-in-space-the-story-behind-the-mystery-sci-fi-outer-wilds>
+- **`[R745]`** VG247, 2016 *(Ch. 13)* — <https://www.vg247.com/inaccessible-what-i-should-have-said-in-my-review-of-the-witness>
+- **`[R746]`** VICE, 2022 *(Ch. 25)* — <https://www.vice.com/en/article/the-delicate-balancing-act-of-making-a-video-game-built-on-secrets/>
+- **`[R747]`** VICE, 2024 *(Ch. 26, 27)* — <https://www.vice.com/en/article/the-rise-of-the-golden-idol-will-sweep-the-game-awards/>
+- **`[R748]`** VGC, 2026 *(Ch. 32)* — <https://www.videogameschronicle.com/news/valve-has-significantly-rewritten-steams-rules-for-how-developers-much-disclose-ai-use/>
+- **`[R749]`** Video Games Good, 2023 *(Ch. 25)* — <https://www.videogamesgood.com/post/billy-basso-beautiful-pixel-platformer-animal-well-pax-west-2023-hands-on-interview>
+- **`[R750]`** Voice Crafters (2026). GVAA Rate Guide 2026: Voice Over Rates & Costs. *(Ch. 30)* — <https://www.voicecrafters.com/industry-standard-voice-over-rates/>
+- **`[R751]`** Webby Awards (2020). Outer Wilds — Collaborate Monday. *(Ch. 32)* — <https://www.webbyawards.com/collaborate-monday/outer-wilds/>
+- **`[R752]`** Challenge Achievement *(Ch. 13)* — <https://www.xboxachievements.com/game/the-witness/achievement/121860-challenge.html>
+
+### E. Storefronts, Telemetry, Market Benchmarks & Commercial Reports (133)
+
+- **`[R753]`** Sensor Tower / VGI *(Ch. 14)* — <https://app.sensortower.com/vgi/game/return-of-the-obra-dinn>
+- **`[R754]`** Sensor Tower VGI, 2026 *(Ch. 20)* — <https://app.sensortower.com/vgi/game/shadows-of-doubt>
+- **`[R755]`** Sensor Tower/VGI, 2026 *(Ch. 33, 35)* — <https://app.sensortower.com/vgi/game/the-case-of-the-golden-idol>
+- **`[R756]`** The Operator VGI *(Ch. 35)* — <https://app.sensortower.com/vgi/game/the-operator>
+- **`[R757]`** Sensor Tower VGI, 2026 *(Ch. 17)* — <https://app.sensortower.com/vgi/game/tunic>
+- **`[R758]`** Gamalytic, 2026 *(Ch. 23)* — <https://gamalytic.com/game/1569580>
+- **`[R759]`** Gamalytic — Case, 2026 *(Ch. 18, 33, 35)* — <https://gamalytic.com/game/1677770>
+- **`[R760]`** Gamalytic, 2026 *(Ch. 19)* — <https://gamalytic.com/game/1931770>
+- **`[R761]`** Duck Det. Gamalytic *(Ch. 35)* — <https://gamalytic.com/game/2637990?utm_source=SteamDB>
+- **`[R762]`** Roottrees Gamalytic *(Ch. 22, 35)* — <https://gamalytic.com/game/2754380>
+- **`[R763]`** Gamalytic, 2026 *(Ch. 17)* — <https://gamalytic.com/game/553420>
+- **`[R764]`** Shadows Gamalytic *(Ch. 20, 33, 34, 35)* — <https://gamalytic.com/game/986130>
+- **`[R765]`** GamerMonkey, 2026 *(Ch. 23)* — <https://gamermonkey.com/reviews/blue-prince.html>
+- **`[R766]`** HTMAG / Valve Q&A, 2022 *(Ch. 35)* — <https://howtomarketagame.com/2022/03/15/what-valve-says-about-steam-in-2022/>
+- **`[R767]`** How To Market A Game, 2025 *(Ch. 22, 33, 34, 35, 36)* — <https://howtomarketagame.com/2025/04/28/how-an-itch-io-game-became-a-million-dollar-hit-the-roottrees-are-dead/>
+- **`[R768]`** How To Market A Game, 2026 *(Ch. 33, 34, 35)* — <https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/>
+- **`[R769]`** howtomarketagame.com *(Ch. 34, 35)* — <https://howtomarketagame.com/2026/05/14/2026-q1-games/>
+- **`[R770]`** inkle (2021). Overboard! on itch.io. *(Ch. 29, 32)* — <https://inkle.itch.io/overboard>
+- **`[R771]`** IsThereAnyDeal, 2026 *(Ch. 33, 35)* — <https://isthereanydeal.com/game/chants-of-sennaar/info/>
+- **`[R772]`** Golden Idol ITAD *(Ch. 35)* — <https://isthereanydeal.com/game/the-case-of-the-golden-idol/info/>
+- **`[R773]`** IsThereAnyDeal, 2026 *(Ch. 22)* — <https://isthereanydeal.com/game/the-roottrees-are-dead/info/>
+- **`[R774]`** jjohnstongames itch.io, 2025 *(Ch. 22, 32)* — <https://jjohnstongames.itch.io/the-roottrees-are-dead>
+- **`[R775]`** itch.io Comments, 2026 *(Ch. 24)* — <https://jjohnstongames.itch.io/the-roottrees-are-dead/comments?after=316>
+- **`[R776]`** Blue Prince Markan *(Ch. 35)* — <https://markan.games/games/1569580-blue-prince/>
+- **`[R777]`** Markan, 2026 *(Ch. 06)* — <https://markan.games/games/1712350-riven/>
+- **`[R778]`** Roottrees Markan *(Ch. 35)* — <https://markan.games/games/2754380-the-roottrees-are-dead/>
+- **`[R779]`** NAVA — National Association of Voice Actors (2026). Rates (GVAA & SAG-AFTRA). *(Ch. 30)* — <https://navavoices.org/rates/>
+- **`[R780]`** Xbox Wire, 2021 *(Ch. 27)* — <https://news.xbox.com/en-us/2021/11/16/six-tips-to-help-you-be-a-better-detective-in-sherlock-holmes-chapter-one/>
+- **`[R781]`** Xbox Wire, 2023 *(Ch. 19)* — <https://news.xbox.com/en-us/2023/09/05/chants-of-sennaar-languages/>
+- **`[R782]`** Xbox Wire, 2026 *(Ch. 35)* — <https://news.xbox.com/en-us/2026/12/10/the-fall-of-sil-myrrha-revealed/>
+- **`[R783]`** newsletter.gamediscover.co *(Ch. 33)* — <https://newsletter.gamediscover.co/p/game-refunds-and-the-hidden-costs>
+- **`[R784]`** Steamworks Documentation (2026). Content Survey. *(Ch. 32)* — <https://partner.steamgames.com/doc/gettingstarted/contentsurvey>
+- **`[R785]`** PureNintendo (2026). Review: Clue: Murder by Death (Nintendo Switch). *(Ch. 31)* — <https://purenintendo.com/review-clue-murder-by-death-nintendo-switch/>
+- **`[R786]`** Golden Idol Raijin *(Ch. 35)* — <https://raijin.gg/app/1677770/The_Case_of_the_Golden_Idol>
+- **`[R787]`** Raijin *(Ch. 14)* — <https://raijin.gg/app/653530/Return_of_the_Obra_Dinn>
+- **`[R788]`** Shadows Raijin *(Ch. 20, 35)* — <https://raijin.gg/app/986130/Shadows_of_Doubt>
+- **`[R789]`** Blue Prince SteamDB *(Ch. 23, 35)* — <https://steamdb.info/app/1569580/charts/>
+- **`[R790]`** SteamDB — Case, 2026 *(Ch. 18)* — <https://steamdb.info/app/1677770/charts/>
+- **`[R791]`** SteamDB, 2026 *(Ch. 21)* — <https://steamdb.info/app/2008920/charts/>
+- **`[R792]`** Charts & Deck Verified *(Ch. 11)* — <https://steamdb.info/app/239030/charts/>
+- **`[R793]`** app/252710 *(Ch. 07)* — <https://steamdb.info/app/252710/>
+- **`[R794]`** SteamDB — Rise, 2026 *(Ch. 18)* — <https://steamdb.info/app/2716400/>
+- **`[R795]`** Roottrees SteamDB *(Ch. 22, 35)* — <https://steamdb.info/app/2754380/charts/>
+- **`[R796]`** SteamDB, 2026 *(Ch. 17)* — <https://steamdb.info/app/553420/charts/>
+- **`[R797]`** Obra Dinn SteamDB *(Ch. 35)* — <https://steamdb.info/app/653530/charts/>
+- **`[R798]`** Outer Wilds SteamDB *(Ch. 33, 35)* — <https://steamdb.info/app/753640/charts/>
+- **`[R799]`** Hypnospace SteamDB *(Ch. 35)* — <https://steamdb.info/app/844590/charts/>
+- **`[R800]`** SteamDB, 2026 *(Ch. 20)* — <https://steamdb.info/app/986130/charts/>
+- **`[R801]`** Steam, 2026 *(Ch. 03)* — <https://store.steampowered.com/app/1052990/A_Monsters_Expedition/>
+- **`[R802]`** Paradise Killer store page *(Manifest)* — <https://store.steampowered.com/app/1160220/>
+- **`[R803]`** AppID 1160220 *(Ch. 16)* — <https://store.steampowered.com/app/1160220/Paradise_Killer/>
+- **`[R804]`** Steam, 2026 *(Ch. 03)* — <https://store.steampowered.com/app/1216710/Cyber_Manhunt/>
+- **`[R805]`** Immortality (1350200) *(Ch. 12)* — <https://store.steampowered.com/app/1350200/?cc=tr>
+- **`[R806]`** Overboard! store page *(Manifest)* — <https://store.steampowered.com/app/1546920/>
+- **`[R807]`** Overboard! Steam *(Ch. 35)* — <https://store.steampowered.com/app/1546920/Overboard/>
+- **`[R808]`** Blue Prince store page *(Manifest)* — <https://store.steampowered.com/app/1569580/>
+- **`[R809]`** Steam Store, 2026 *(Ch. 23, 35)* — <https://store.steampowered.com/app/1569580/Blue_Prince/>
+- **`[R810]`** The Case of the Golden Idol store page *(Manifest)* — <https://store.steampowered.com/app/1677770/>
+- **`[R811]`** Steam (2024a). The Case of the Golden Idol Store Page. *(Ch. 18, 28, 29)* — <https://store.steampowered.com/app/1677770/The_Case_of_the_Golden_Idol/>
+- **`[R812]`** Riven (2024 Remake) store page *(Manifest)* — <https://store.steampowered.com/app/1712350/>
+- **`[R813]`** store.steampowered.com *(Ch. 06, 34, 35, 36)* — <https://store.steampowered.com/app/1712350/Riven/>
+- **`[R814]`** Steam, 2026 *(Ch. 01, 03)* — <https://store.steampowered.com/app/1746030/Murders_on_the_Yangtze_River/>
+- **`[R815]`** Steam, 2026 *(Ch. 03)* — <https://store.steampowered.com/app/1771980/The_Operator/>
+- **`[R816]`** Chants of Sennaar store page *(Manifest)* — <https://store.steampowered.com/app/1931770/>
+- **`[R817]`** store.steampowered.com *(Ch. 19, 33, 35)* — <https://store.steampowered.com/app/1931770/Chants_of_Sennaar/>
+- **`[R818]`** Ghost Trick: Phantom Detective store page *(Manifest)* — <https://store.steampowered.com/app/1967430/>
+- **`[R819]`** Lorelei and the Laser Eyes store page *(Manifest)* — <https://store.steampowered.com/app/2008920/>
+- **`[R820]`** Steam Store, 2026 *(Ch. 21, 35)* — <https://store.steampowered.com/app/2008920/Lorelei_and_the_Laser_Eyes/>
+- **`[R821]`** The Witness store page *(Manifest)* — <https://store.steampowered.com/app/210970/>
+- **`[R822]`** AppID 210970 *(Ch. 13)* — <https://store.steampowered.com/app/210970/The_Witness/>
+- **`[R823]`** Steam, 2026 *(Ch. 03)* — <https://store.steampowered.com/app/2121980/Void_Stranger/>
+- **`[R824]`** Steam (2026). Vaudeville Store Page. *(Ch. 32)* — <https://store.steampowered.com/app/2240920/Vaudeville/>
+- **`[R825]`** Steam AppID 224760 *(Ch. 10)* — <https://store.steampowered.com/app/224760/>
+- **`[R826]`** Steam, 2026 *(Ch. 01, 02, 03)* — <https://store.steampowered.com/app/2302660/Homicipher/>
+- **`[R827]`** La-Mulana store page *(Manifest)* — <https://store.steampowered.com/app/230700/>
+- **`[R828]`** Steam, 2026 *(Ch. 09)* — <https://store.steampowered.com/app/230700/LaMulana/>
+- **`[R829]`** Papers, Please store page *(Manifest)* — <https://store.steampowered.com/app/239030/>
+- **`[R830]`** The Last Express store page *(Manifest)* — <https://store.steampowered.com/app/252710/>
+- **`[R831]`** Steam *(Ch. 07)* — <https://store.steampowered.com/app/252710/The_Last_Express_Gold_Edition/>
+- **`[R832]`** Duck Detective: The Secret Salami store page *(Manifest)* — <https://store.steampowered.com/app/2637990/>
+- **`[R833]`** Duck Det. 2 Steam *(Ch. 35)* — <https://store.steampowered.com/app/2714620/Duck_Detective_The_Ghost_of_Glamping/>
+- **`[R834]`** The Rise of the Golden Idol store page *(Manifest)* — <https://store.steampowered.com/app/2716400/>
+- **`[R835]`** Steam — Rise, 2026 *(Ch. 18, 35)* — <https://store.steampowered.com/app/2716400/The_Rise_of_the_Golden_Idol/>
+- **`[R836]`** The Roottrees are Dead store page *(Manifest)* — <https://store.steampowered.com/app/2754380/>
+- **`[R837]`** Steam (2025). The Roottrees are Dead Store Page. *(Ch. 22, 28, 32)* — <https://store.steampowered.com/app/2754380/The_Roottrees_are_Dead/>
+- **`[R838]`** Steam (2023). Noir Syndrome Store Page. *(Ch. 31)* — <https://store.steampowered.com/app/299780/Noir_Syndrome/>
+- **`[R839]`** Steam Store, 2025 *(Ch. 35)* — <https://store.steampowered.com/app/3333860/The_Rise_of_the_Golden_Idol_Detective_Pass/>
+- **`[R840]`** Her Story store page *(Manifest)* — <https://store.steampowered.com/app/368370/>
+- **`[R841]`** Her Story (368370) *(Ch. 12, 35)* — <https://store.steampowered.com/app/368370/Her_Story/>
+- **`[R842]`** Steam, 2015 *(Ch. 04)* — <https://store.steampowered.com/app/374010/Sherlock_Holmes_Consulting_Detective_The_Case_of_the_Mummys_Curse/>
+- **`[R843]`** Steam, 2026 *(Ch. 03)* — <https://store.steampowered.com/app/432370/Sethian/>
+- **`[R844]`** Tunic store page *(Manifest)* — <https://store.steampowered.com/app/553420/>
+- **`[R845]`** Steam Store, 2026 *(Ch. 01, 17, 35)* — <https://store.steampowered.com/app/553420/TUNIC/>
+- **`[R846]`** Steam *(Ch. 06)* — <https://store.steampowered.com/app/63610/>
+- **`[R847]`** Myst store page *(Manifest)* — <https://store.steampowered.com/app/63660/>
+- **`[R848]`** Return of the Obra Dinn store page *(Manifest)* — <https://store.steampowered.com/app/653530/>
+- **`[R849]`** AppID 653530 *(Ch. 01, 14)* — <https://store.steampowered.com/app/653530/Return_of_the_Obra_Dinn/>
+- **`[R850]`** Outer Wilds store page *(Manifest)* — <https://store.steampowered.com/app/753640/>
+- **`[R851]`** AppID 753640 *(Ch. 15)* — <https://store.steampowered.com/app/753640/Outer_Wilds/>
+- **`[R852]`** Heaven's Vault store page *(Manifest)* — <https://store.steampowered.com/app/774201/>
+- **`[R853]`** Phoenix Wright: Ace Attorney Trilogy store page *(Manifest)* — <https://store.steampowered.com/app/787480/>
+- **`[R854]`** Steam, 2026 *(Ch. 08)* — <https://store.steampowered.com/app/787480/Phoenix_Wright_Ace_Attorney_Trilogy/>
+- **`[R855]`** Animal Well store page *(Manifest)* — <https://store.steampowered.com/app/813230/>
+- **`[R856]`** Hypnospace Outlaw store page *(Manifest)* — <https://store.steampowered.com/app/844590/>
+- **`[R857]`** Unheard - Voices of Crime store page *(Manifest)* — <https://store.steampowered.com/app/942970/>
+- **`[R858]`** Steam (2026). Unheard - Voices of Crime Store Page. *(Ch. 01, 02, 03, 30)* — <https://store.steampowered.com/app/942970/Unheard_Voices_of_Crime/>
+- **`[R859]`** Shadows of Doubt store page *(Manifest)* — <https://store.steampowered.com/app/986130/>
+- **`[R860]`** Shadows Steam *(Ch. 35)* — <https://store.steampowered.com/app/986130/Shadows_of_Doubt/>
+- **`[R861]`** store.steampowered.com *(Ch. 33, 34, 36)* — <https://store.steampowered.com/news/app/1569580/view/686378575516926242>
+- **`[R862]`** Steam News, Redux Update, 2024 *(Ch. 26, 27, 28)* — <https://store.steampowered.com/news/app/1677770/view/7291982050852709350>
+- **`[R863]`** store.steampowered.com *(Ch. 35)* — <https://store.steampowered.com/news/app/1931770/view/3647386889311057180>
+- **`[R864]`** Steam News — Mobile, 2026 *(Ch. 18)* — <https://store.steampowered.com/news/app/2716400/view/515234183000358939>
+- **`[R865]`** Steam News, 2024 *(Ch. 29)* — <https://store.steampowered.com/news/app/2716400/view/519700372313342152>
+- **`[R866]`** Steamworks (2024). AI Content on Steam. *(Ch. 32)* — <https://store.steampowered.com/news/group/4145017/view/3862463747997849618>
+- **`[R867]`** store.steampowered.com *(Ch. 35)* — <https://store.steampowered.com/news/group/4145017/view/696530069632320391>
+- **`[R868]`** Voice Acting Club (2025). Indie Rate Guide. *(Ch. 30)* — <https://voiceactingclub.com/rates/>
+- **`[R869]`** Blue Prince Deku Deals *(Ch. 33, 35)* — <https://www.dekudeals.com/items/blue-prince>
+- **`[R870]`** Lorelei Deku Deals *(Ch. 35)* — <https://www.dekudeals.com/items/lorelei-and-the-laser-eyes-switch>
+- **`[R871]`** Overboard! Deku Deals *(Ch. 35)* — <https://www.dekudeals.com/items/overboard>
+- **`[R872]`** Tunic Deku Deals *(Ch. 35)* — <https://www.dekudeals.com/items/tunic>
+- **`[R873]`** GamesPress, 2026 *(Ch. 35)* — <https://www.gamespress.com/Golden-Idol-Saga-releasing-on-27th-August-to-Nintendo-Switch-in-physic>
+- **`[R874]`** Games Press, 2023 *(Ch. 20)* — <https://www.gamespress.com/Immersive-Detective-Sim-Shadows-of-Doubt-Launches-April-24th-on-Steam->
+- **`[R875]`** GamesPress, 2025 *(Ch. 23)* — <https://www.gamespress.com/Raw-Furys-Blue-Prince-to-Launch-on-PlayStation-5-and-Xbox-Series-XS>
+- **`[R876]`** GamesPress, 2025 *(Ch. 28)* — <https://www.gamespress.com/Snapbreak-partners-with-Happy-Broccoli-to-Bring-the-Acclaimed-Duck-Det>
+- **`[R877]`** GOG.com *(Ch. 05)* — <https://www.gog.com/en/game/the_colonels_bequest>
+- **`[R878]`** GOGDB, 2026 *(Ch. 17)* — <https://www.gogdb.org/product/1716751705/releasenotes>
+- **`[R879]`** PRWeb, 2025 *(Ch. 22)* — <https://www.prweb.com/releases/fully-remastered-and-expanded-the-roottrees-are-dead-arrives-on-steam-january-15-2025-302342940.html>
+- **`[R880]`** Pure Xbox, 2022 *(Ch. 17)* — <https://www.purexbox.com/news/2022/03/surprise-tunic-is-available-today-with-xbox-game-pass>
+- **`[R881]`** SteamPageAnalyzer, 2026 *(Ch. 35)* — <https://www.steampageanalyzer.com/blog/do-steam-demos-increase-sales>
+- **`[R882]`** SteamPageAnalyzer, 2026 *(Ch. 35)* — <https://www.steampageanalyzer.com/blog/median-steam-game-2026>
+- **`[R883]`** Roottrees Analyzer *(Ch. 35)* — <https://www.steampageanalyzer.com/games/2754380>
+- **`[R884]`** Trapster, 2026 *(Ch. 33, 35)* — <https://www.trapster.gg/blog/how-much-do-indie-games-make>
+- **`[R885]`** Trapster, 2025 *(Ch. 33, 34, 35)* — <https://www.trapster.gg/blog/how-to-market-a-puzzle-game>
+
+### F. Verified Screenshot Provenance Assets (Steam / GOG / YouTube Thumbnails) (86)
+
+- **`[R886]`** deadline (youtube_thumbnail) *(Manifest)* — <https://i.ytimg.com/vi/1sIgNezgsFs/sddefault.jpg>
+- **`[R887]`** consulting_detective (youtube_thumbnail) *(Manifest)* — <https://i.ytimg.com/vi/5msdkxoxeiA/sddefault.jpg>
+- **`[R888]`** consulting_detective (youtube_thumbnail) *(Manifest)* — <https://i.ytimg.com/vi/Fh2clLt9YFQ/hqdefault.jpg>
+- **`[R889]`** deadline (youtube_thumbnail) *(Manifest)* — <https://i.ytimg.com/vi/QZRMPvgk2qY/sddefault.jpg>
+- **`[R890]`** consulting_detective (youtube_thumbnail) *(Manifest)* — <https://i.ytimg.com/vi/rxDnaYqn2_Y/maxresdefault.jpg>
+- **`[R891]`** The Colonel's Bequest (youtube_thumbnail) *(Manifest)* — <https://i.ytimg.com/vi/yY0t8Wp28c8/maxresdefault.jpg>
+- **`[R892]`** The Colonel's Bequest (gog) *(Manifest)* — <https://images-1.gog-statics.com/c6c6703ca1e34bfffbc5ba43fd2c397070c8c345c459d08b1acf8bfb321d73bb_ggvgl_2x.jpg>
+- **`[R893]`** The Colonel's Bequest (gog) *(Manifest)* — <https://images-3.gog-statics.com/a03171dc16a9462cd332c203918f15372169bd0a0510e2ed7ecac6ed4a3ab577_ggvgl_2x.jpg>
+- **`[R894]`** The Colonel's Bequest (gog) *(Manifest)* — <https://images-4.gog-statics.com/93578bb911b14950da4607ede87497fbe1d6c56ccdc5365df574b4b8e4862d69_ggvgl_2x.jpg>
+- **`[R895]`** Paradise Killer (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1160220/ss_43f5ce36cf13e80934496b7cb3b288d296dcad05.1920x1080.jpg?t=1776963586>
+- **`[R896]`** Paradise Killer (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1160220/ss_6c2486c6b31956cdedfe3ecc44cf2d59d0746389.1920x1080.jpg?t=1776963586>
+- **`[R897]`** Paradise Killer (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1160220/ss_d9c9c4f0939b2d40a1d02f4fc3e2bf9c6b42a558.1920x1080.jpg?t=1776963586>
+- **`[R898]`** Overboard! (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1546920/ss_cd060d7a463f78e707173e18370f54adb55ef181.1920x1080.jpg?t=1741784169>
+- **`[R899]`** Overboard! (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1546920/ss_e8ffc6cd1311a5978504a5145788ac449802fbf8.1920x1080.jpg?t=1741784169>
+- **`[R900]`** Blue Prince (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/ss_03c1b51c07cb85a30470ae5a652ab9a31eb77479.1920x1080.jpg?t=1794319403>
+- **`[R901]`** Blue Prince (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/ss_2d231fd2f1caf3023631afe24d1dc8d2088f1728.1920x1080.jpg?t=1794319403>
+- **`[R902]`** Blue Prince (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/ss_7f4511e2454604568f545436f36674451fed6353.1920x1080.jpg?t=1794319403>
+- **`[R903]`** Blue Prince (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/ss_d6e0d0317c1014d4ad3d8d7e12acf6f0f983daee.1920x1080.jpg?t=1794319403>
+- **`[R904]`** The Case of the Golden Idol (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677770/ss_468b69b6b489e564e0a1f87674f01f01ce4cee86.1920x1080.jpg?t=1796664144>
+- **`[R905]`** The Case of the Golden Idol (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677770/ss_b6c206b00af1a50e0fab259e8ad23449ce76c4ad.1920x1080.jpg?t=1796664144>
+- **`[R906]`** The Case of the Golden Idol (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677770/ss_ca307de7f24032327368d7d1718833331e481cc8.1920x1080.jpg?t=1796664144>
+- **`[R907]`** Riven (2024 Remake) (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1712350/664ec5dc228a2e5bbef6868d5875356130d6c0d6/ss_664ec5dc228a2e5bbef6868d5875356130d6c0d6.1920x1080.jpg?t=1796064774>
+- **`[R908]`** Riven (2024 Remake) (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1712350/8cdb28438e081a72e8bc8f8b94855c2f94ab814b/ss_8cdb28438e081a72e8bc8f8b94855c2f94ab814b.1920x1080.jpg?t=1796064774>
+- **`[R909]`** Chants of Sennaar (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/ss_0461966d2cf288b631165c5e1e00399483bb52c7.1920x1080.jpg?t=1797432275>
+- **`[R910]`** Chants of Sennaar (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/ss_d194cfba045634d86c99aec5ed7ecbf7270cb8a2.1920x1080.jpg?t=1797432275>
+- **`[R911]`** Chants of Sennaar (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/ss_fedaaa90f91644a69a9ff8dfbc7739c18d7cca8a.1920x1080.jpg?t=1797432275>
+- **`[R912]`** Ghost Trick: Phantom Detective (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967430/ss_0d9a02d8e24e3fb05b1fda410cbb7d9470eb21e3.1920x1080.jpg?t=1787717141>
+- **`[R913]`** Ghost Trick: Phantom Detective (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967430/ss_2108100054bedf8e2889c7c0093c830569bc1e6a.1920x1080.jpg?t=1787717141>
+- **`[R914]`** Lorelei and the Laser Eyes (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_5fb55deabca4eb6e739dbc7349d22aa812f19345.1920x1080.jpg?t=1759241374>
+- **`[R915]`** Lorelei and the Laser Eyes (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_73125f5b55ba8fdb2f8c5c4f35d3b23ad0be7573.1920x1080.jpg?t=1759241374>
+- **`[R916]`** Lorelei and the Laser Eyes (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008920/ss_86f62a07410301ecd069518695cfca290c185785.1920x1080.jpg?t=1759241374>
+- **`[R917]`** The Witness (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_583fdbf6aa66a179d60a2261bab7b10c102e36e8.1920x1080.jpg?t=1720810823>
+- **`[R918]`** The Witness (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_9c73ac83c8acfb69db6166f239fdba2ffa099b32.1920x1080.jpg?t=1720810823>
+- **`[R919]`** The Witness (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_fabb0939200a1f2bbb40b775c8e07645f21dc44a.1920x1080.jpg?t=1720810823>
+- **`[R920]`** Fez (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224760/ss_a05f4ff26d34ed2ab90bc9b70eb0f086b45e7131.1920x1080.jpg?t=1572375251>
+- **`[R921]`** Fez (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224760/ss_e7c7c0258f48c5a7635840102a5a3574a910c794.1920x1080.jpg?t=1572375251>
+- **`[R922]`** Fez (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224760/ss_f9ecd9ef063e380c38350bf97a234ac8fb20e738.1920x1080.jpg?t=1572375251>
+- **`[R923]`** La-Mulana (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230700/ss_5bf7d81574ce212a01b5fd6e52b9dbf1e198df6e.1920x1080.jpg?t=1749102745>
+- **`[R924]`** La-Mulana (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230700/ss_88e9183828945a5c1b8ca093366e9a141257ad61.1920x1080.jpg?t=1749102745>
+- **`[R925]`** La-Mulana (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230700/ss_feb23ff21ed05048bb1d4ee6832ed6cde0a1e89e.1920x1080.jpg?t=1749102745>
+- **`[R926]`** Papers, Please (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_258b2748953e547c5dbde6362a80ae6246fd2b60.1920x1080.jpg?t=1678266428>
+- **`[R927]`** Papers, Please (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_4cd77e3ef5b147b011a5cf8f96b8bcbcd79b3e15.1920x1080.jpg?t=1678266428>
+- **`[R928]`** Papers, Please (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_cbff6dd781b30221f0a2308abf7f5bc16a63e3aa.1920x1080.jpg?t=1678266428>
+- **`[R929]`** The Last Express (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252710/ss_23e476dbe9989d3d6b7316048368e1a32621e9b7.1920x1080.jpg?t=1758875450>
+- **`[R930]`** The Last Express (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252710/ss_7cff7f485e40e15e7c246d00fca400489e94e5bb.1920x1080.jpg?t=1758875450>
+- **`[R931]`** The Last Express (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252710/ss_ad8ca2bc691367f6445b48a5ed39c723a8cc670f.1920x1080.jpg?t=1758875450>
+- **`[R932]`** Duck Detective: The Secret Salami (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2637990/ss_05e7b4aece1f697fb40b4103fa3904d1a57d56b4.1920x1080.jpg?t=1796229357>
+- **`[R933]`** Duck Detective: The Secret Salami (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2637990/ss_27259680f19e3c978691ff12408b1254ce39821c.1920x1080.jpg?t=1796229357>
+- **`[R934]`** The Rise of the Golden Idol (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716400/ss_3a7905e708ba13ff9ea92bf39650a30e6e3605cb.1920x1080.jpg?t=1782893698>
+- **`[R935]`** The Rise of the Golden Idol (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716400/ss_e3c94629916bc649ac1cb635179562d762b56efa.1920x1080.jpg?t=1782893698>
+- **`[R936]`** The Roottrees are Dead (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2754380/ss_46af3f849ea88cf01fa7c84772bdb0deba96e951.1920x1080.jpg?t=1794329063>
+- **`[R937]`** The Roottrees are Dead (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2754380/ss_6caf606c6def8bbb20d980a01523e454ff21f37b.1920x1080.jpg?t=1794329063>
+- **`[R938]`** The Roottrees are Dead (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2754380/ss_fbdc2236369583a9123f2bcfc1bba1e915c62d02.1920x1080.jpg?t=1794329063>
+- **`[R939]`** Her Story (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_47f0e58df778d9f10b3df40ddce8bba8e592b1fb.1920x1080.jpg?t=1684962832>
+- **`[R940]`** Her Story (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_9a5538329a233de7c86e14e331c3894a942b1693.1920x1080.jpg?t=1684962832>
+- **`[R941]`** Her Story (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_ace1c258138f39bf3eacbe7a976f765134289cd6.1920x1080.jpg?t=1684962832>
+- **`[R942]`** Tunic (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/ss_23f0a5af9c71cb3c407d1d12a889fbe184318b31.1920x1080.jpg?t=1783359656>
+- **`[R943]`** Tunic (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/ss_9c0184ba83022786f74f4a70ebae5c47d2a3c35c.1920x1080.jpg?t=1783359656>
+- **`[R944]`** Tunic (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/ss_a19c43feb20d7c6aeda4e0bf6abb6e9ca10c3974.1920x1080.jpg?t=1783359656>
+- **`[R945]`** Riven (1997) (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63610/3e8039362f2bd3c515a97debf231badab27faacb/ss_3e8039362f2bd3c515a97debf231badab27faacb.1920x1080.jpg?t=1796081586>
+- **`[R946]`** Riven (1997) (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63610/45d45e6dc1c448070cd4bd00dab9bfc070d18b4e/ss_45d45e6dc1c448070cd4bd00dab9bfc070d18b4e.1920x1080.jpg?t=1796081586>
+- **`[R947]`** Riven (1997) (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63610/df1ad2620e38413ad1c2a40abaa58881ba97d254/ss_df1ad2620e38413ad1c2a40abaa58881ba97d254.1920x1080.jpg?t=1796081586>
+- **`[R948]`** Myst (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63660/1639039d4fc6acc239a77edda84724192f304ecc/ss_1639039d4fc6acc239a77edda84724192f304ecc.1920x1080.jpg?t=1773701726>
+- **`[R949]`** Myst (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63660/a1a1236417d422db9ab6b38ab5bd79a310214728/ss_a1a1236417d422db9ab6b38ab5bd79a310214728.1920x1080.jpg?t=1773701726>
+- **`[R950]`** Return of the Obra Dinn (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_7a8824f581b399abc52f598966b339fada982349.1920x1080.jpg?t=1686697594>
+- **`[R951]`** Return of the Obra Dinn (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_7dd3476ace2170e134141e487f9491d4c9d094f3.1920x1080.jpg?t=1686697594>
+- **`[R952]`** Return of the Obra Dinn (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_80149ba9e106d3c4bfe717e280806bc0daa6c5b7.1920x1080.jpg?t=1686697594>
+- **`[R953]`** Return of the Obra Dinn (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_88997e8171694fca5c15d4f2a7e1b131ae0f53d6.1920x1080.jpg?t=1686697594>
+- **`[R954]`** Outer Wilds (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_09f0fa8d9b8d7da1408cf4e03303d896cbd9be18.1920x1080.jpg?t=1785424341>
+- **`[R955]`** Outer Wilds (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_8683942f8d09eec32daeebe94867287424968f97.1920x1080.jpg?t=1785424341>
+- **`[R956]`** Outer Wilds (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_ec95a283483f0438be40d033f08b9d956e748d54.1920x1080.jpg?t=1785424341>
+- **`[R957]`** Outer Wilds (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_fe4a6504c49efa6e7cb9ecda7aeddb6f7451a2cc.1920x1080.jpg?t=1785424341>
+- **`[R958]`** Heaven's Vault (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774201/ss_48675af862282e17122a978c938d45fcf0513f67.1920x1080.jpg?t=1736524066>
+- **`[R959]`** Heaven's Vault (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774201/ss_8d8e8bd522ff15f77a4c7271346c2ce65e42bd1d.1920x1080.jpg?t=1736524066>
+- **`[R960]`** Phoenix Wright: Ace Attorney Trilogy (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/2748d236a13441d7fa6a423c1d40ffa522a4974b/ss_2748d236a13441d7fa6a423c1d40ffa522a4974b.1920x1080.jpg?t=1768866317>
+- **`[R961]`** Phoenix Wright: Ace Attorney Trilogy (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/9527117b8dcee01625bfc27e0842ad4ac160513f/ss_9527117b8dcee01625bfc27e0842ad4ac160513f.1920x1080.jpg?t=1768866317>
+- **`[R962]`** Phoenix Wright: Ace Attorney Trilogy (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/ss_4d25ad6f263d48f04550c8ed0d4e787e5a1b6080.1920x1080.jpg?t=1768866317>
+- **`[R963]`** Animal Well (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/ss_28291d66dbfce3ba9da6d7bcc8dfa55ba234d66b.1920x1080.jpg?t=1788379439>
+- **`[R964]`** Animal Well (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/ss_87a9f2941e114a2bb834db6350ccbedc1ade794d.1920x1080.jpg?t=1788379439>
+- **`[R965]`** Hypnospace Outlaw (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844590/ss_016924aa299b663bf6a54f92376720b7163ef60d.1920x1080.jpg?t=1755257643>
+- **`[R966]`** Hypnospace Outlaw (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844590/ss_44f6eede111648bf9db886631307533c85a3fdee.1920x1080.jpg?t=1755257643>
+- **`[R967]`** Unheard - Voices of Crime (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_2504f4c95fab685c6a3be468a96b37988840df4c.1920x1080.jpg?t=1728551840>
+- **`[R968]`** Unheard - Voices of Crime (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942970/ss_9c4721d6775f0d3fb4cbe12e3c634cbaa2b27ba8.1920x1080.jpg?t=1728551840>
+- **`[R969]`** Shadows of Doubt (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/986130/ss_370787d0cae29638e7d55c325ed699d5b12df7ad.1920x1080.jpg?t=1797259029>
+- **`[R970]`** Shadows of Doubt (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/986130/ss_4b966e43584fc40adada6bc6e2296958b2b8200e.1920x1080.jpg?t=1797259029>
+- **`[R971]`** Shadows of Doubt (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/986130/ss_ca595338d1dcb9ae46601ef917bbe38ade9119c4.1920x1080.jpg?t=1797259029>
+
+---
+
+## Colophon & Compilation Summary
+
+- **Monograph Slug:** `deduction-and-metroidbrainias` (`"category": "genre"`)
+- **Coverage Window:** 1981–2026 (including pre-history tabletop roots from 1928–1981 where relevant in Chapter 1)
+- **Total Chapters:** **37** (2 Part I History/Taxonomy · 1 Part II 56-Game Compendium · 20 Part III Case Studies [10 Forensic / 10 Metroidbrainia, 11-Section Anatomy] · 13 Part IV Craft, Engineering, Profiles, GTM & BARS Scorecard · 1 Part V Synthesis, 25-Pt Rubric & Master Bibliography)
+- **Chapters 01–36 Words:** **174,170 words** (~580.6 pages @ 300 words/page; see compiled root file for full Part V total)
+- **Unique Embedded Local Screenshots:** **76** files (pixel-inspected prior to captioning; provenance in `screenshots_manifest.json`)
+- **Mermaid Diagrams & Charts:** **49**
+- **Unique Cited Chapter URLs:** **859** (**971** including static screenshot asset URLs)
+- **Cross-Referenced Companion Monographs:** [Point-and-Click Adventure Games](../../point-and-click/README.md) (classic inventory-combinatorics lineage) · [Indie Game Marketing, Conventions & Publishing Playbook](../../indie-marketing-publishing/README.md) (cross-genre discovery, festivals, contracts & pricing)
+
+---
+
+[← Topic Index](../README.md) | [← Previous](./36_comparative_game_evaluation_scorecard.md)
