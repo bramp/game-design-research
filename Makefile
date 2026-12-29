@@ -11,7 +11,7 @@ format:
 	@true
 
 format-check:
-	@python3 -c "import pathlib, sys; exts={'.md','.json','.py','.yml','.yaml'}; skip={'.git','__pycache__','_site'}; bad=[str(p) for p in sorted(pathlib.Path('.').rglob('*')) if p.is_file() and not skip.intersection(p.parts) and p.suffix in exts and b'\r\n' in p.read_bytes()]; sys.exit('CRLF line endings in: ' + ', '.join(bad) if bad else 0)"
+	python3 scripts/validate_repo.py --format-check
 
 analyze: validate audit
 

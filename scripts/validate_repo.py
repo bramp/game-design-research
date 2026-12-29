@@ -11,9 +11,9 @@ Checks:
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
-import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -179,7 +179,42 @@ def check_json(path: Path) -> list[str]:
     return errs
 
 
+def check_line_endings() -> tuple[int, list[str]]:
+    exts = {".md", ".json", ".py", ".yml", ".yaml"}
+    skip = {".git", "__pycache__", "_site"}
+    count = 0
+    errs: list[str] = []
+    for p in sorted(REPO_ROOT.rglob("*")):
+        if not p.is_file() or p.suffix.lower() not in exts:
+            continue
+        if skip.intersection(p.relative_to(REPO_ROOT).parts):
+            continue
+        count += 1
+        if b"\r\n" in p.read_bytes():
+            errs.append(f"{p.relative_to(REPO_ROOT)}: contains CRLF line endings")
+    return count, errs
+
+
 def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--format-check",
+        action="store_true",
+        help="Check LF line endings across Markdown, JSON, Python, and YAML files.",
+    )
+    args = parser.parse_args()
+
+    if args.format_check:
+        file_count, errors = check_line_endings()
+        print(f"Checked LF line endings across {file_count} files.")
+        if errors:
+            print(f"FAILED with {len(errors)} error(s):")
+            for e in errors[:50]:
+                print(f"  - {e}")
+            return 1
+        print("PASS: all checked files use LF line endings.")
+        return 0
+
     md_files = iter_files((".md",))
     json_files = iter_files((".json",))
     py_files = iter_files((".py",))
