@@ -2,6 +2,15 @@
 
 A curated collection of deep, objective, source-cited research monographs analyzing video game genres—covering historical evolution, mechanical taxonomies, walkthrough-grounded case studies, thematic craft, tooling pipelines, and Senior Product Manager commercial strategy.
 
+by Andrew Brampton ([bramp.net](https://bramp.net)) (c) 2026
+
+[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/bramp)
+
+[![Test](https://github.com/bramp/game-design-research/actions/workflows/test.yml/badge.svg)](https://github.com/bramp/game-design-research/actions/workflows/test.yml)
+[![Deploy Research Site to GitHub Pages](https://github.com/bramp/game-design-research/actions/workflows/pages.yml/badge.svg)](https://github.com/bramp/game-design-research/actions/workflows/pages.yml)
+
+---
+
 Read online via **[GitHub Pages](https://bramp.net/game-design-research/)** — complete with collapsible navigation, Mermaid diagrams, LaTeX math, full-text search, dark mode, and screenshot lightbox zoom.
 
 ## Published Monographs

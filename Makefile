@@ -1,4 +1,28 @@
-.PHONY: validate audit build site
+# Game Design Research Makefile
+
+.PHONY: all install format format-check analyze test test-ci fix upgrade validate audit build site clean
+
+all: format-check analyze test
+
+install:
+	@true
+
+format:
+	@true
+
+format-check:
+	python3 scripts/validate_repo.py --format-check
+
+analyze: validate audit
+
+test: site
+
+test-ci: format-check analyze test
+
+fix: format
+
+upgrade:
+	@echo "Workflow action SHAs in .github/workflows are updated weekly by Dependabot."
 
 validate:
 	python3 scripts/validate_repo.py
@@ -11,3 +35,6 @@ build:
 
 site:
 	python3 scripts/build_site.py --out _site --verify
+
+clean:
+	rm -rf _site
