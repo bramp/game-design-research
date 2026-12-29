@@ -68,11 +68,11 @@ def check_workflows() -> tuple[int, list[str]]:
             job_blocks = re.split(r"(?m)^  ([a-zA-Z0-9_-]+):\s*$", jobs_part)
             for idx in range(1, len(job_blocks), 2):
                 jname, jbody = job_blocks[idx], job_blocks[idx + 1]
-                if "timeout-minutes:" not in jbody:
+                if "timeout-minutes:" not in jbody and not re.search(r"(?m)^    uses:\s*\./", jbody):
                     errs.append(f"{rel}: job '{jname}' missing timeout-minutes:")
         for ln_no, line in enumerate(text.splitlines(), 1):
             st = line.strip()
-            if st.startswith("uses:") or st.startswith("- uses:"):
+            if (st.startswith("uses:") or st.startswith("- uses:")) and not re.search(r"uses:\s*\./", st):
                 if not sha_pin_re.search(line):
                     errs.append(f"{rel}:{ln_no}: action not pinned to 40-char SHA with # vX.Y.Z comment -> {st}")
         # Check run: blocks for untrusted github.event.* interpolation

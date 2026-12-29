@@ -2519,6 +2519,16 @@ SVG_SUN = '<svg class="icon-sun" style="display:none" width="16" height="16" vie
 SVG_GH = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></svg>'
 
 THEME_INIT_SCRIPT = "<script>(function(){try{var s=localStorage.getItem('gdr-theme');var t=(s==='dark'||s==='light')?s:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>"
+GA4_MEASUREMENT_ID = "G-8L223FGX0D"
+GA4_CONTENT_GROUP = "game-design-research"
+GA4_HEAD_SNIPPET = f"""<!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id={GA4_MEASUREMENT_ID}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {{ dataLayer.push(arguments); }}
+    gtag('js', new Date());
+    gtag('config', '{GA4_MEASUREMENT_ID}', {{ content_group: '{GA4_CONTENT_GROUP}' }});
+  </script>"""
 
 
 def page_shell(
@@ -2583,6 +2593,7 @@ if (window.__rerenderMermaid) window.__rerenderMermaid();
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@500;600;700&display=swap">
   <link rel="stylesheet" href="{rel_root}assets/style.css">
   {katex_head}
+  {GA4_HEAD_SNIPPET}
 </head>
 <body data-topic="{html.escape(topic_slug, quote=True)}" data-search-index="{html.escape(search_index_rel, quote=True)}" data-site-base="{html.escape(site_base_rel, quote=True)}">
   <div id="progress-bar" aria-hidden="true"></div>
@@ -3546,6 +3557,10 @@ def verify_site(out_dir: Path) -> int:
                 errs.append(f"{rel}: missing topic-hero banner")
             if 'class="chapter-card-media"' not in text:
                 errs.append(f"{rel}: missing illustrated chapter-card-media")
+        if f"googletagmanager.com/gtag/js?id={GA4_MEASUREMENT_ID}" not in text:
+            errs.append(f"{rel}: missing GA4 gtag.js snippet ({GA4_MEASUREMENT_ID})")
+        if f"gtag('config', '{GA4_MEASUREMENT_ID}', {{ content_group: '{GA4_CONTENT_GROUP}' }})" not in text:
+            errs.append(f"{rel}: missing GA4 config call for {GA4_MEASUREMENT_ID} ({GA4_CONTENT_GROUP})")
         body_no_code = code_strip_re.sub("", attr_strip_re.sub("", text))
         if r"\$" in body_no_code:
             idx = body_no_code.index(r"\$")
