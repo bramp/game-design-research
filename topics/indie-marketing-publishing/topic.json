@@ -5,15 +5,15 @@
   "title": "The Indie Game Marketing, Conventions & Publishing Playbook (2016–2026)",
   "subtitle": "Empirical Storefront Discovery, Global Convention & Showcase ROI, Publisher Contract Economics, Campaign Case Studies, and the Small-Team Go-To-Market Playbook",
   "compiled_filename": "indie_marketing_and_publishing_playbook.md",
-  "compiled_date": "2026-12-28",
+  "compiled_date": "2026-12-29",
   "coverage_window": "2016–2026",
-  "surveyed_games": 45,
+  "surveyed_games": 60,
   "deep_dive_games": 12,
   "stat_labels": {
     "surveyed_games": "Benchmarked Campaigns & Venues",
     "deep_dive_games": "GTM & Postmortem Case Studies"
   },
-  "unique_sources": 721,
+  "unique_sources": 1039,
   "parts": [
     {
       "id": "part-i",
@@ -146,38 +146,86 @@
     },
     {
       "id": "part-v",
-      "title": "Part V: Empirical Campaign Case Studies & Cautionary Commercial Postmortems",
+      "title": "Part V: Lifecycle Economics, Crowdfunding, Global Markets, Multi-Platform Porting & IP Expansion",
       "chapters": [
         {
-          "file": "16_case_study_balatro_and_demo_streamer_flywheels.md",
+          "file": "16_crowdfunding_pledge_managers_and_community_funding.md",
+          "title": "Chapter 16: Crowdfunding, Pledge Managers & Community Funding — Kickstarter, BackerKit, Gamefound, Patreon & Physical Fulfillment Math",
+          "min_words": 4200,
+          "min_urls": 22,
+          "min_images": 2
+        },
+        {
+          "file": "17_early_access_vs_straight_to_1_0_economics.md",
+          "title": "Chapter 17: Early Access vs. Straight-to-1.0 Lifecycle Economics — Genre Fit Matrices, Visibility Choreography, Pricing Ramps & The 1.0 Multiplier",
+          "min_words": 4200,
+          "min_urls": 22,
+          "min_images": 2
+        },
+        {
+          "file": "18_regional_market_playbooks_china_apac_and_ppp.md",
+          "title": "Chapter 18: Regional Market Playbooks — China (Steam Global vs. ISBN, Bilibili, Xiaoheihe, RedNote), Japan, Korea & PPP Pricing Arbitrage",
+          "min_words": 4200,
+          "min_urls": 22,
+          "min_images": 2
+        },
+        {
+          "file": "19_console_porting_certification_handhelds_and_physical.md",
+          "title": "Chapter 19: Console Porting, Certification, Handhelds & Physical Editions — Lotcheck/TRC/XR Traps, Steam Deck, Switch 2 & Collector-Run P&Ls",
+          "min_words": 4200,
+          "min_urls": 22,
+          "min_images": 2
+        },
+        {
+          "file": "20_post_launch_tail_live_ops_ugc_and_review_recovery.md",
+          "title": "Chapter 20: Post-Launch Tail Operations, Premium Live-Ops, UGC/Modding Flywheels & 'Mixed'-to-'Very Positive' Review Recovery",
+          "min_words": 4200,
+          "min_urls": 22,
+          "min_images": 2
+        },
+        {
+          "file": "21_ip_licensing_crossovers_merch_and_transmedia.md",
+          "title": "Chapter 21: IP Licensing, Zero-Dollar Indie Crossovers, Merchandising & Transmedia — Royalty Stacks, Friends of Jimbo, Makeship & OST Economics",
+          "min_words": 4200,
+          "min_urls": 22,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-vi",
+      "title": "Part VI: Empirical Campaign Case Studies & Cautionary Commercial Postmortems",
+      "chapters": [
+        {
+          "file": "22_case_study_balatro_and_demo_streamer_flywheels.md",
           "title": "Case Study 1: Balatro (2024) & Slay the Spire (2019) — Iterative Demo Loops, Streamer Contagion & Global Multi-Platform Tails",
           "min_words": 3200,
           "min_urls": 14,
           "min_images": 2
         },
         {
-          "file": "17_case_study_manor_lords_and_hooded_horse_model.md",
+          "file": "23_case_study_manor_lords_and_hooded_horse_model.md",
           "title": "Case Study 2: Manor Lords (2024) & Against the Storm (2023) — Multi-Year Wishlist Compounding & No-Recoup Strategy Publishing",
           "min_words": 3200,
           "min_urls": 14,
           "min_images": 2
         },
         {
-          "file": "18_case_study_animal_well_and_curated_prestige.md",
+          "file": "24_case_study_animal_well_and_curated_prestige.md",
           "title": "Case Study 3: Animal Well (2024) & Hollow Knight (2017) — Curated Prestige, Creator-Led Publishing & Community Secret-Hunting",
           "min_words": 3000,
           "min_urls": 14,
           "min_images": 2
         },
         {
-          "file": "19_case_study_lethal_company_mouthwashing_and_viral_hooks.md",
+          "file": "25_case_study_lethal_company_mouthwashing_and_viral_hooks.md",
           "title": "Case Study 4: Lethal Company (2023), Mouthwashing (2024) & Vampire Survivors (2022) — Zero-Press Clip Virality, Fan-Art Fandoms & Price Accessibility",
           "min_words": 3200,
           "min_urls": 15,
           "min_images": 3
         },
         {
-          "file": "20_cautionary_postmortems_what_goes_wrong.md",
+          "file": "26_cautionary_postmortems_what_goes_wrong.md",
           "title": "Case Study 5: Cautionary Postmortems — Brigador's Relaunch Rescue, Mimimi's Budget Ceiling, Publisher Restructurings & Convention Money Pits",
           "min_words": 3400,
           "min_urls": 16,
@@ -186,19 +234,19 @@
       ]
     },
     {
-      "id": "part-vi",
-      "title": "Part VI: The Small Indie Team Commercial Playbook, 25-Point GTM Rubric & Master Bibliography",
+      "id": "part-vii",
+      "title": "Part VII: The Small Indie Team Commercial Playbook, 25-Point GTM Rubric & Master Bibliography",
       "chapters": [
         {
-          "file": "21_small_indie_team_commercial_playbook.md",
-          "title": "Chapter 16: The Small Indie Team Playbook (1–5 Devs, $0–$50K Budget) — 24-Month Go-To-Market Roadmap, Weekly Time Budget & Launch Operations",
+          "file": "27_small_indie_team_commercial_playbook.md",
+          "title": "Chapter 22: The Small Indie Team Playbook (1–5 Devs, $0–$50K Budget) — 24-Month Go-To-Market Roadmap, Weekly Time Budget & Launch Operations",
           "min_words": 4600,
           "min_urls": 18,
           "min_images": 0
         },
         {
-          "file": "22_synthesis_gtm_rubric_and_master_bibliography.md",
-          "title": "Part VI: Executive Synthesis, 25-Point Commercial & GTM Readiness Rubric & Master Consolidated Bibliography",
+          "file": "28_synthesis_gtm_rubric_and_master_bibliography.md",
+          "title": "Part VII: Executive Synthesis, 25-Point Commercial & GTM Readiness Rubric & Master Consolidated Bibliography",
           "min_words": 3000,
           "min_urls": 160,
           "min_images": 0

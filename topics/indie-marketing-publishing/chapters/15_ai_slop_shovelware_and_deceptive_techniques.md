@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./14_revenue_models_iap_ads_dlc_and_webshops.md) | [Next →](./16_case_study_balatro_and_demo_streamer_flywheels.md)
+[← Topic Index](../README.md) | [← Previous](./14_revenue_models_iap_ads_dlc_and_webshops.md) | [Next →](./16_crowdfunding_pledge_managers_and_community_funding.md)
 
 # Chapter 15: The Economics of AI Slop, Shovelware Mills & Deceptive Techniques — Quantity-Spam P&Ls, Storefront Loopholes, Dark Patterns & Platform Crackdowns
 
@@ -350,4 +350,4 @@ With Valve's build-review pipeline stretching to **12 business days** in late 20
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./14_revenue_models_iap_ads_dlc_and_webshops.md) | [Next →](./16_case_study_balatro_and_demo_streamer_flywheels.md)
+[← Topic Index](../README.md) | [← Previous](./14_revenue_models_iap_ads_dlc_and_webshops.md) | [Next →](./16_crowdfunding_pledge_managers_and_community_funding.md)

@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./16_case_study_balatro_and_demo_streamer_flywheels.md) | [Next →](./18_case_study_animal_well_and_curated_prestige.md)
+[← Topic Index](../README.md) | [← Previous](./22_case_study_balatro_and_demo_streamer_flywheels.md) | [Next →](./24_case_study_animal_well_and_curated_prestige.md)
 
 # Case Study 2: Manor Lords (2024) & Against the Storm (2023) — Multi-Year Wishlist Compounding & No-Recoup Strategy Publishing
 
@@ -226,4 +226,4 @@ Even *Manor Lords*'s historic 4M-unit run exposes a warning for solo creators: *
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./16_case_study_balatro_and_demo_streamer_flywheels.md) | [Next →](./18_case_study_animal_well_and_curated_prestige.md)
+[← Topic Index](../README.md) | [← Previous](./22_case_study_balatro_and_demo_streamer_flywheels.md) | [Next →](./24_case_study_animal_well_and_curated_prestige.md)

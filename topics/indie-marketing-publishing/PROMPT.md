@@ -21,6 +21,19 @@ Use [general_playbook.md](../../prompts/general_playbook.md) and [new_chapter.md
   - **Part V — Empirical Campaign Case Studies & Cautionary Postmortems (5 chapters):** *Balatro* & *Slay the Spire* · *Manor Lords* & *Against the Storm* · *ANIMAL WELL* & *Hollow Knight* · *Lethal Company*, *Mouthwashing* & *Vampire Survivors* · Cautionary postmortems (*Brigador* relaunch rescue, *Mimimi* budget ceiling, *Humble Games* / *Annapurna Interactive* / *Private Division* restructurings & convention money pits).
   - **Part VI — Small-Team Playbook, Rubric & Master Bibliography (2 chapters):** 1–5 dev, \$0–\$50K 24-month GTM roadmap, 4–6 hr/week marketing rhythm, launch-day runbook, go/no-go gates & **4 copyable operational templates** · 12 Empirical Laws, 25-point (100-point) Commercial & GTM Readiness Rubric & 720+ deduplicated categorized Master Bibliography.
 
-## 2. Original Verbatim Prompt (Optional Slot)
+## 2. Part V Expansion (+6 Chapters, December 29, 2026)
+
+- **Trigger & Backlog Source:** Executed all 6 chapters listed in Part I of [TODO.md](../../TODO.md) following [new_chapter.md](../../prompts/new_chapter.md) and [general_playbook.md](../../prompts/general_playbook.md).
+- **Structural Placement:** Added dedicated **Part V: Lifecycle Economics, Crowdfunding, Global Markets, Multi-Platform Porting & IP Expansion** (files `16`–`21`) between Part IV and Case Studies. Renumbered existing files `16`–`22` → `22`–`28` via `git mv`, shifting Case Studies to **Part VI** and Small-Team Playbook (`Chapter 22`) + Synthesis/Master Bibliography to **Part VII**.
+- **Verification Cutoff:** **December 29, 2026** (incorporating Aug 2025 US *de minimis* repeal & Feb 20, 2026 SCOTUS *Learning Resources v. Trump* tariff ruling, Patreon Aug 2025 10% tier, Gamefound Indiegogo acquisition, Steam Feb 2025 inactive EA banner & Feb 2026 Personal Calendar, Aug 2025 split-language review scores, Sep 29, 2026 algorithmic deal shift, NPPA Jan–Nov 2026 ISBN counts, `#PolishOurPrices`, Dec 2026 W4/Godot console donation, Xbox retail dev-kit pivot, Switch 2 Jun 2025 → Dec 2026 ecosystem, and *Iron Lung* / *Downfall* / *Castlevania: Belmont's Curse* 2026 disclosures).
+- **New Chapters (Flagship Depth, 2+ Pixel-Inspected Screenshots & 3 Mermaid Diagrams Each):**
+  - `16_crowdfunding_pledge_managers_and_community_funding.md` — Kickstarter, BackerKit, Gamefound, Patreon/Ko-fi, physical fulfillment/tariff P&Ls & equity crowdfunding pitfalls.
+  - `17_early_access_vs_straight_to_1_0_economics.md` — Steamworks EA rules, genre fit matrix, 1.0 multiplier, 30-day price-increase cooldown trap & 24-mo cashflow models.
+  - `18_regional_market_playbooks_china_apac_and_ppp.md` — Steam Global vs. ISBN, Bilibili/Heybox/Douyin/RedNote, CJK review-bomb forensics, Japan/Korea partners & PPP/PLN pricing.
+  - `19_console_porting_certification_handhelds_and_physical.md` — Sim-ship vs. staggered, Godot/W4 porting, Lotcheck/TRC/XR, Steam Deck & Switch 2, physical collector-run P&Ls & rating fees.
+  - `20_post_launch_tail_live_ops_ugc_and_review_recovery.md` — Update Visibility Rounds, stacked beats, Update-vs-Sequel EV, Steam Workshop/`mod.io`/Thunderstore & `"Mixed"`-to-`"Very Positive"` rescue.
+  - `21_ip_licensing_crossovers_merch_and_transmedia.md` — Inbound royalty stacks (GW/*Castlevania*), `$0` indie crossovers (*Friends of Jimbo*), Makeship/Fangamer/Bandcamp/OST, tabletop/film options.
+
+## 3. Original Verbatim Prompt (Optional Slot)
 
 <!-- Paste original verbatim user prompt(s) here if archiving from outside this VM. -->

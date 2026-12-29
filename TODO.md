@@ -4,17 +4,17 @@ Backlog of proposed chapters, standalone business/product monographs, interactiv
 
 Current published baseline:
 
-- **General Strategy & Publishing Playbook (1):** [Indie Game Marketing, Conventions & Publishing Playbook](topics/indie-marketing-publishing/README.md) (22 chapters · 2016–2026)
+- **General Strategy & Publishing Playbook (1):** [Indie Game Marketing, Conventions & Publishing Playbook](topics/indie-marketing-publishing/README.md) (28 chapters · 2016–2026)
 - **Genre Design & Review Monographs (4):** [Point-and-Click Adventure Games](topics/point-and-click/README.md) (43 chapters · 1976–2026) · [Top-Down, Isometric & Arcade Racing Games](topics/top-down-racing/README.md) (34 chapters · 1974–2026) · [Top-Down Action-Tactics & Squad Shoot 'Em Ups](topics/squad-tactics-shmup/README.md) (32 chapters · 1985–2026) · [Detective, Deduction & Information-Gated Mystery Games ("Metroidbrainias")](topics/deduction-and-metroidbrainias/README.md) (37 chapters · 1981–2026)
 
 ---
 
 ## Part I — New Chapters for `indie-marketing-publishing`
 
-Additions to round out the 22-chapter [Indie Game Marketing, Conventions & Publishing Playbook](topics/indie-marketing-publishing/README.md) across crowdfunding, launch-lifecycle strategy, regional markets, console porting, post-launch operations, and IP/merchandising.
+All six planned additions have been published in **Part V: Lifecycle Economics, Crowdfunding, Global Markets, Multi-Platform Porting & IP Expansion**, expanding the [Indie Game Marketing, Conventions & Publishing Playbook](topics/indie-marketing-publishing/README.md) from 22 to 28 chapters (with downstream Case Studies and Playbook/Bibliography shifted to Parts VI–VII via `git mv`):
 
-- [ ] **Crowdfunding, Pledge Managers & Community Funding (Kickstarter, BackerKit, Patreon)**
-  - *Target placement:* Part IV (Publishing Models, Contract Waterfalls, Monetization Architecture, Pricing & Storefront Integrity) — alongside Ch. 11–12.
+- [x] **[Crowdfunding, Pledge Managers & Community Funding (Kickstarter, BackerKit, Patreon)](topics/indie-marketing-publishing/chapters/16_crowdfunding_pledge_managers_and_community_funding.md)** *(Published as Chapter 16 — 10,127 words, 61 verified URLs)*
+  - *Target placement:* Part V (Chapter 16, between Part IV Integrity and Early Access).
   - *Core thesis:* Why "cold" video game Kickstarters routinely stall in 2026, and how funded studios treat crowdfunding as a pre-warmed validation/marketing beat rather than pure discovery.
   - *Sub-topics & metrics to research:*
     - Pre-launch list sizing and the 60%+ Day-1 momentum rule (email/Discord conversion benchmarks to Day-1 backers).
@@ -23,8 +23,8 @@ Additions to round out the 22-chapter [Indie Game Marketing, Conventions & Publi
     - Pledge manager upsells (BackerKit, Gamefound), late-pledge tails, and Patreon/recurring community funding models.
     - Equity crowdfunding and fan-investment pitfalls (governance overhead, disclosure duties, secondary liquidity realities).
 
-- [ ] **Early Access vs. Straight-to-1.0 Lifecycle Economics**
-  - *Target placement:* Part I (expanding the existing overview in [Chapter 2](topics/indie-marketing-publishing/chapters/02_storefront_algorithms_and_steam_funnel.md)) or Part IV alongside Ch. 13–14.
+- [x] **[Early Access vs. Straight-to-1.0 Lifecycle Economics](topics/indie-marketing-publishing/chapters/17_early_access_vs_straight_to_1_0_economics.md)** *(Published as Chapter 17 — 10,256 words, 50 verified URLs)*
+  - *Target placement:* Part V (Chapter 17, expanding the existing overview in [Chapter 2](topics/indie-marketing-publishing/chapters/02_storefront_algorithms_and_steam_funnel.md)).
   - *Core thesis:* Choosing between Early Access and a 1.0 launch is a genre- and cashflow-level decision; using EA merely to patch an unfinished narrative game destroys peak algorithmic momentum.
   - *Sub-topics & metrics to research:*
     - Genre fit matrix: systemic games that compound in EA (sims, roguelikes, tactics, colony builders) vs. genres that die in EA (linear narrative, mystery, pure puzzle).
@@ -32,8 +32,8 @@ Additions to round out the 22-chapter [Indie Game Marketing, Conventions & Publi
     - EA-to-1.0 pricing ramps (honest grandfathering, regional adjustments, discount cooldown choreography).
     - Empirical reality of the "1.0 launch multiplier" — review-velocity thresholds, wishlist conversion deltas, and recovery stories vs. stalled EA graveyards.
 
-- [ ] **Regional Market Playbooks — China, Japan, Korea & PPP Markets**
-  - *Target placement:* Part III (Channels) or Part IV (expanding the localization section in [Chapter 13](topics/indie-marketing-publishing/chapters/13_pricing_discounting_localization_and_platforms.md)).
+- [x] **[Regional Market Playbooks — China, Japan, Korea & PPP Markets](topics/indie-marketing-publishing/chapters/18_regional_market_playbooks_china_apac_and_ppp.md)** *(Published as Chapter 18 — 10,142 words, 59 verified URLs)*
+  - *Target placement:* Part V (Chapter 18, expanding the localization section in [Chapter 13](topics/indie-marketing-publishing/chapters/13_pricing_discounting_localization_and_platforms.md)).
   - *Core thesis:* Simplified Chinese frequently represents 25%–50%+ of breakout Steam indie unit volume, yet Western studios routinely under-index on Chinese/APAC creators, compliance realities, and cultural/pricing norms.
   - *Sub-topics & metrics to research:*
     - Steam Global vs. Steam China (*版号* / ISBN licensing realities, publisher requirements, grey-area operational risks).
@@ -42,8 +42,8 @@ Additions to round out the 22-chapter [Indie Game Marketing, Conventions & Publi
     - Japan & Korea boutique publishing and PR partners (e.g., PLAYISM, Kakehashi Games, Shueisha Games) and physical/event tie-ins.
     - Purchasing Power Parity (PPP) regional pricing curves, Valve suggested pricing updates, and VPN/key-arbitrage mitigation.
 
-- [ ] **Console Porting, Certification, Handhelds (Steam Deck / Switch 2) & Physical Collector Runs**
-  - *Target placement:* Part IV (expanding console and storefront economics from [Chapter 13](topics/indie-marketing-publishing/chapters/13_pricing_discounting_localization_and_platforms.md)).
+- [x] **[Console Porting, Certification, Handhelds (Steam Deck / Switch 2) & Physical Collector Runs](topics/indie-marketing-publishing/chapters/19_console_porting_certification_handhelds_and_physical.md)** *(Published as Chapter 19 — 11,020 words, 60 verified URLs)*
+  - *Target placement:* Part V (Chapter 19, expanding console and storefront economics from [Chapter 13](topics/indie-marketing-publishing/chapters/13_pricing_discounting_localization_and_platforms.md)).
   - *Core thesis:* Multi-platform expansion can double lifetime net revenue or wipe out a small studio's profits through poorly timed port contracts, cert delays, and unsold physical inventory.
   - *Sub-topics & metrics to research:*
     - Work-for-hire porting budgets (\$15K–\$80K per platform depending on engine, middleware, and multiplayer) vs. rev-share/MG porting houses.
@@ -52,8 +52,8 @@ Additions to round out the 22-chapter [Indie Game Marketing, Conventions & Publi
     - Steam Deck Verified / Playable badge conversion lift, UI text-scale ergonomics, and Switch 2 handheld-hybrid launch dynamics.
     - Physical collector editions (Limited Run Games, Fangamer, iam8bit): minimum order quantities (MOQs), royalty splits, retail vs. D2C margins, and ESRB/PEGI/CERO rating fees.
 
-- [ ] **Post-Launch Tail Operations, Live-Ops for Premium Games, UGC/Modding & Review Recovery**
-  - *Target placement:* Part VI (alongside Ch. 16 small-team execution) or new Part IV lifecycle chapter.
+- [x] **[Post-Launch Tail Operations, Live-Ops for Premium Games, UGC/Modding & Review Recovery](topics/indie-marketing-publishing/chapters/20_post_launch_tail_live_ops_ugc_and_review_recovery.md)** *(Published as Chapter 20 — 11,138 words, 58 verified URLs)*
+  - *Target placement:* Part V (Chapter 20, alongside Part VII Small-Team Playbook [Chapter 22](topics/indie-marketing-publishing/chapters/27_small_indie_team_commercial_playbook.md)).
   - *Core thesis:* Most profitable indie catalogs earn the majority of their cumulative units after Month 3; disciplined tail operations turn a modest launch into a durable studio annuity.
   - *Sub-topics & metrics to research:*
     - Multi-year Steam tail management: using Update Visibility Rounds effectively without burning them on minor hotfixes.
@@ -61,8 +61,8 @@ Additions to round out the 22-chapter [Indie Game Marketing, Conventions & Publi
     - UGC and modding flywheels: Steam Workshop and `mod.io` integration costs vs. long-tail retention and creator-content multipliers.
     - Review recovery playbooks: diagnosing and rescuing a `"Mixed"` launch score back to `"Very Positive"` (triage, patch notes communication, dev transparency, expectations reset).
 
-- [ ] **IP Licensing, Indie-to-Indie Crossovers, Merch & Transmedia**
-  - *Target placement:* Part IV (expanding secondary revenue streams introduced in [Chapter 14](topics/indie-marketing-publishing/chapters/14_revenue_models_iap_ads_dlc_and_webshops.md)).
+- [x] **[IP Licensing, Indie-to-Indie Crossovers, Merch & Transmedia](topics/indie-marketing-publishing/chapters/21_ip_licensing_crossovers_merch_and_transmedia.md)** *(Published as Chapter 21 — 5,729 words, 64 verified URLs)*
+  - *Target placement:* Part V (Chapter 21, expanding secondary revenue streams introduced in [Chapter 14](topics/indie-marketing-publishing/chapters/14_revenue_models_iap_ads_dlc_and_webshops.md)).
   - *Core thesis:* External IP borrows instant awareness at the cost of margin and creative speed, whereas zero-dollar indie-to-indie crossovers trade audiences symmetrically with minimal legal friction.
   - *Sub-topics & metrics to research:*
     - External IP licensing (e.g., Games Workshop, tabletop/literary licenses): minimum guarantees (MGs), royalty stacks on top of platform cuts, approval bottlenecks, and rights-expiration delisting risks.

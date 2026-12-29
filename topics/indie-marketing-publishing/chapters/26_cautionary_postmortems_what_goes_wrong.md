@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./19_case_study_lethal_company_mouthwashing_and_viral_hooks.md) | [Next →](./21_small_indie_team_commercial_playbook.md)
+[← Topic Index](../README.md) | [← Previous](./25_case_study_lethal_company_mouthwashing_and_viral_hooks.md) | [Next →](./27_small_indie_team_commercial_playbook.md)
 
 # Case Study 5: Cautionary Postmortems — Brigador's Relaunch Rescue, Mimimi's Budget Ceiling, Publisher Restructurings & Convention Money Pits
 
@@ -228,4 +228,4 @@ Before locking your launch date, booth deposit, or publishing contract, run thes
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./19_case_study_lethal_company_mouthwashing_and_viral_hooks.md) | [Next →](./21_small_indie_team_commercial_playbook.md)
+[← Topic Index](../README.md) | [← Previous](./25_case_study_lethal_company_mouthwashing_and_viral_hooks.md) | [Next →](./27_small_indie_team_commercial_playbook.md)

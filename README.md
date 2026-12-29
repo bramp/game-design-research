@@ -12,7 +12,7 @@ Cross-genre commercial strategy, global convention & showcase ROI, creator outre
 
 | Topic | Coverage | Scope | Read Online | Compiled Edition |
 | :--- | :---: | :--- | :--- | :--- |
-| **Indie Game Marketing, Conventions & Publishing Playbook** | 2016–2026 | 22 chapters · 125,784 words · 45 benchmarked campaigns & venues · 12 case studies & postmortems · 38 embedded screenshots (40 files) · 42 Mermaid diagrams · 721 sources | [Pages](https://bramp.net/game-design-research/indie-marketing-publishing/) · [GitHub](topics/indie-marketing-publishing/README.md) | [`indie_marketing_and_publishing_playbook.md`](topics/indie-marketing-publishing/indie_marketing_and_publishing_playbook.md) |
+| **Indie Game Marketing, Conventions & Publishing Playbook** | 2016–2026 | 28 chapters · 188,966 words · 60 benchmarked campaigns & venues · 12 case studies & postmortems · 50 embedded screenshots (64 files) · 60 Mermaid diagrams · 1,039 sources | [Pages](https://bramp.net/game-design-research/indie-marketing-publishing/) · [GitHub](topics/indie-marketing-publishing/README.md) | [`indie_marketing_and_publishing_playbook.md`](topics/indie-marketing-publishing/indie_marketing_and_publishing_playbook.md) |
 
 ### Genre Design & Review Monographs
 
@@ -55,8 +55,8 @@ game-design-research/
     ├── indie-marketing-publishing/
     │   ├── README.md            # Cross-genre playbook overview & chapter index
     │   ├── topic.json           # Declarative chapter manifest (category: general)
-    │   ├── chapters/            # 22 individual chapters (GitHub & Pages previews)
-    │   ├── screenshots/         # 40 harvested screenshots (38 unique embedded)
+    │   ├── chapters/            # 28 individual chapters (GitHub & Pages previews)
+    │   ├── screenshots/         # 64 harvested screenshots (50 unique embedded)
     │   ├── screenshots_manifest.json
     │   └── indie_marketing_and_publishing_playbook.md
     ├── point-and-click/

@@ -1,6 +1,6 @@
-[← Topic Index](../README.md) | [← Previous](./20_cautionary_postmortems_what_goes_wrong.md) | [Next →](./22_synthesis_gtm_rubric_and_master_bibliography.md)
+[← Topic Index](../README.md) | [← Previous](./26_cautionary_postmortems_what_goes_wrong.md) | [Next →](./28_synthesis_gtm_rubric_and_master_bibliography.md)
 
-# Chapter 16: The Small Indie Team Playbook (1–5 Devs, \$0–\$50K Budget) — 24-Month Go-To-Market Roadmap, Weekly Time Budget & Launch Operations
+# Chapter 22: The Small Indie Team Playbook (1–5 Devs, \$0–\$50K Budget) — 24-Month Go-To-Market Roadmap, Weekly Time Budget & Launch Operations
 
 > **Provenance & Epistemic Scope Note:** This chapter is designed as a tear-out operational manual for 1–5 person indie studios operating without a dedicated marketing hire. All external platform rules, review lead times, discount cooldowns, fee structures, and survey benchmarks are tagged **`Disclosed Actual`** (official Valve documentation, studio disclosures, or vendor published rate cards) or **`Third-Party Estimate`** (industry surveys and market-tracking analyses). All worked dollar budgets, weekly time allocations, breakeven projections, and scoring templates are explicitly tagged **`Illustrative Model`** so teams can swap in their own headcount, burn rate, and local contractor quotes without confusing planning assumptions with guaranteed market outcomes.
 
@@ -587,4 +587,4 @@ No single indie game should be financed in a way that turns a median commercial 
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./20_cautionary_postmortems_what_goes_wrong.md) | [Next →](./22_synthesis_gtm_rubric_and_master_bibliography.md)
+[← Topic Index](../README.md) | [← Previous](./26_cautionary_postmortems_what_goes_wrong.md) | [Next →](./28_synthesis_gtm_rubric_and_master_bibliography.md)

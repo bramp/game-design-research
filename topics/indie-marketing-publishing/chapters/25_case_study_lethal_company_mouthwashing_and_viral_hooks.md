@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./18_case_study_animal_well_and_curated_prestige.md) | [Next →](./20_cautionary_postmortems_what_goes_wrong.md)
+[← Topic Index](../README.md) | [← Previous](./24_case_study_animal_well_and_curated_prestige.md) | [Next →](./26_cautionary_postmortems_what_goes_wrong.md)
 
 # Case Study 4: Lethal Company (2023), Mouthwashing (2024) & Vampire Survivors (2022) — Zero-Press Clip Virality, Fan-Art Fandoms & Price Accessibility
 
@@ -216,4 +216,4 @@ For every *Lethal Company*, *Mouthwashing*, or *Vampire Survivors*, **hundreds o
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./18_case_study_animal_well_and_curated_prestige.md) | [Next →](./20_cautionary_postmortems_what_goes_wrong.md)
+[← Topic Index](../README.md) | [← Previous](./24_case_study_animal_well_and_curated_prestige.md) | [Next →](./26_cautionary_postmortems_what_goes_wrong.md)

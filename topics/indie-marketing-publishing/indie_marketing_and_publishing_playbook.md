@@ -1,6 +1,6 @@
 # The Indie Game Marketing, Conventions & Publishing Playbook (2016–2026): Empirical Storefront Discovery, Global Convention & Showcase ROI, Publisher Contract Economics, Campaign Case Studies, and the Small-Team Go-To-Market Playbook
 
-**Coverage Window:** 2016–2026 · **Compiled Date:** 2026-12-28
+**Coverage Window:** 2016–2026 · **Compiled Date:** 2026-12-29
 
 ## Master Table of Contents
 
@@ -23,19 +23,26 @@
   - [Chapter 13: Pricing Psychology, Discounting Ladders, Peer Steam Bundles, Localization ROI, Consoles & Subscription Economics](#chapter-13-pricing-psychology-discounting-ladders-peer-steam-bundles-localization-roi-consoles-subscription-economics)
   - [Chapter 14: Revenue Sources & Monetization Architecture — Upfront Premium vs. In-App Purchases, In-Game Ads, DLC/Supporter Packs, Webshops & Secondary Streams](#chapter-14-revenue-sources-monetization-architecture-upfront-premium-vs-in-app-purchases-in-game-ads-dlcsupporter-packs-webshops-secondary-streams)
   - [Chapter 15: The Economics of AI Slop, Shovelware Mills & Deceptive Techniques — Quantity-Spam P&Ls, Storefront Loopholes, Dark Patterns & Platform Crackdowns](#chapter-15-the-economics-of-ai-slop-shovelware-mills-deceptive-techniques-quantity-spam-pls-storefront-loopholes-dark-patterns-platform-crackdowns)
-- [Part V: Empirical Campaign Case Studies & Cautionary Commercial Postmortems](#part-v-empirical-campaign-case-studies-cautionary-commercial-postmortems)
+- [Part V: Lifecycle Economics, Crowdfunding, Global Markets, Multi-Platform Porting & IP Expansion](#part-v-lifecycle-economics-crowdfunding-global-markets-multi-platform-porting-ip-expansion)
+  - [Chapter 16: Crowdfunding, Pledge Managers & Community Funding — Kickstarter, BackerKit, Gamefound, Patreon & Physical Fulfillment Math](#chapter-16-crowdfunding-pledge-managers-community-funding-kickstarter-backerkit-gamefound-patreon-physical-fulfillment-math)
+  - [Chapter 17: Early Access vs. Straight-to-1.0 Lifecycle Economics — Genre Fit Matrices, Visibility Choreography, Pricing Ramps & The 1.0 Multiplier](#chapter-17-early-access-vs-straight-to-10-lifecycle-economics-genre-fit-matrices-visibility-choreography-pricing-ramps-the-10-multiplier)
+  - [Chapter 18: Regional Market Playbooks — China (Steam Global vs. ISBN, Bilibili, Xiaoheihe, RedNote), Japan, Korea & PPP Pricing Arbitrage](#chapter-18-regional-market-playbooks-china-steam-global-vs-isbn-bilibili-xiaoheihe-rednote-japan-korea-ppp-pricing-arbitrage)
+  - [Chapter 19: Console Porting, Certification, Handhelds & Physical Editions — Lotcheck/TRC/XR Traps, Steam Deck, Switch 2 & Collector-Run P&Ls](#chapter-19-console-porting-certification-handhelds-physical-editions-lotchecktrcxr-traps-steam-deck-switch-2-collector-run-pls)
+  - [Chapter 20: Post-Launch Tail Operations, Premium Live-Ops, UGC/Modding Flywheels & 'Mixed'-to-'Very Positive' Review Recovery](#chapter-20-post-launch-tail-operations-premium-live-ops-ugcmodding-flywheels-mixed-to-very-positive-review-recovery)
+  - [Chapter 21: IP Licensing, Zero-Dollar Indie Crossovers, Merchandising & Transmedia — Royalty Stacks, Friends of Jimbo, Makeship & OST Economics](#chapter-21-ip-licensing-zero-dollar-indie-crossovers-merchandising-transmedia-royalty-stacks-friends-of-jimbo-makeship-ost-economics)
+- [Part VI: Empirical Campaign Case Studies & Cautionary Commercial Postmortems](#part-vi-empirical-campaign-case-studies-cautionary-commercial-postmortems)
   - [Case Study 1: Balatro (2024) & Slay the Spire (2019) — Iterative Demo Loops, Streamer Contagion & Global Multi-Platform Tails](#case-study-1-balatro-2024-slay-the-spire-2019-iterative-demo-loops-streamer-contagion-global-multi-platform-tails)
   - [Case Study 2: Manor Lords (2024) & Against the Storm (2023) — Multi-Year Wishlist Compounding & No-Recoup Strategy Publishing](#case-study-2-manor-lords-2024-against-the-storm-2023-multi-year-wishlist-compounding-no-recoup-strategy-publishing)
   - [Case Study 3: Animal Well (2024) & Hollow Knight (2017) — Curated Prestige, Creator-Led Publishing & Community Secret-Hunting](#case-study-3-animal-well-2024-hollow-knight-2017-curated-prestige-creator-led-publishing-community-secret-hunting)
   - [Case Study 4: Lethal Company (2023), Mouthwashing (2024) & Vampire Survivors (2022) — Zero-Press Clip Virality, Fan-Art Fandoms & Price Accessibility](#case-study-4-lethal-company-2023-mouthwashing-2024-vampire-survivors-2022-zero-press-clip-virality-fan-art-fandoms-price-accessibility)
   - [Case Study 5: Cautionary Postmortems — Brigador's Relaunch Rescue, Mimimi's Budget Ceiling, Publisher Restructurings & Convention Money Pits](#case-study-5-cautionary-postmortems-brigadors-relaunch-rescue-mimimis-budget-ceiling-publisher-restructurings-convention-money-pits)
-- [Part VI: The Small Indie Team Commercial Playbook, 25-Point GTM Rubric & Master Bibliography](#part-vi-the-small-indie-team-commercial-playbook-25-point-gtm-rubric-master-bibliography)
-  - [Chapter 16: The Small Indie Team Playbook (1–5 Devs, \$0–\$50K Budget) — 24-Month Go-To-Market Roadmap, Weekly Time Budget & Launch Operations](#chapter-16-the-small-indie-team-playbook-15-devs-050k-budget-24-month-go-to-market-roadmap-weekly-time-budget-launch-operations)
-  - [Part VI: Executive Synthesis, 25-Point Commercial & GTM Readiness Rubric & Master Consolidated Bibliography](#part-vi-executive-synthesis-25-point-commercial-gtm-readiness-rubric-master-consolidated-bibliography)
+- [Part VII: The Small Indie Team Commercial Playbook, 25-Point GTM Rubric & Master Bibliography](#part-vii-the-small-indie-team-commercial-playbook-25-point-gtm-rubric-master-bibliography)
+  - [Chapter 22: The Small Indie Team Playbook (1–5 Devs, \$0–\$50K Budget) — 24-Month Go-To-Market Roadmap, Weekly Time Budget & Launch Operations](#chapter-22-the-small-indie-team-playbook-15-devs-050k-budget-24-month-go-to-market-roadmap-weekly-time-budget-launch-operations)
+  - [Part VII: Executive Synthesis, 25-Point Commercial & GTM Readiness Rubric & Master Consolidated Bibliography](#part-vii-executive-synthesis-25-point-commercial-gtm-readiness-rubric-master-consolidated-bibliography)
 
 ---
 
-*Unique URLs referenced across chapters: 721*
+*Unique URLs referenced across chapters: 1039*
 
 ---
 ## Part I: Empirical Foundations of Game Discovery & Storefront Algorithms
@@ -3433,7 +3440,7 @@ For years, subscription advocates argued that Game Pass *boosts* buy-to-play sal
    - *The Epic Free-to-Keep Halo*: Court disclosures during the 2021 *Epic v. Apple* trial revealed Epic paid fixed lump-sum buyouts for weekly free giveaways (varying widely from tens of thousands for small indies to millions for AA/AAA titles) ([Engadget, 2021](https://www.engadget.com/epic-apple-app-store-trial-023401781.html); [Kotaku, 2021](https://kotaku.com/heres-what-epic-paid-to-give-away-all-those-free-games-1846815064)). Remarkably, Epic's **2025 Year in Review** disclosed **662 million free games claimed** across 100 offers and reported a **40% lift in Steam concurrent players** during a title's free week on Epic (`Disclosed Platform Metric`) ([Epic Games Store 2025 Year in Review](https://store.epicgames.com/news/epic-games-store-2025-year-in-review?lang=en-US))—making late-tail giveaways a viable sequel-awareness launchpad right before announcing *Game 2*!
    - *Humble Choice Caveat*: Placing a game into Humble Choice floods grey-market key resellers with cheap Steam keys for 6–12 months afterward; **only** take Humble Choice *after* your game has already crossed the **-50% to -66%** discount rung (typically 18–36 months post-launch).
 
-With publishing models (Chapter 11), contract waterfalls (Chapter 12), and pricing/localization/platform distribution (Chapter 13) mapped end to end, **Part V** tests every framework in the real world—starting with **Case Study 1: *Balatro* and *Slay the Spire***.
+With publishing models (Chapter 11), contract waterfalls (Chapter 12), and pricing/localization/platform distribution (Chapter 13) mapped end to end—followed by monetization architecture (Chapter 14) and storefront integrity (Chapter 15)—**Part V** expands into crowdfunding, Early Access vs. 1.0 lifecycle economics, APAC/China & PPP playbooks, console/handheld/physical porting, post-launch tail & review recovery, and IP/crossovers/merch, before **Part VI** tests every framework in the real world starting with **Case Study 1: *Balatro* and *Slay the Spire***.
 
 ---
 
@@ -4238,7 +4245,2752 @@ With Valve's build-review pipeline stretching to **12 business days** in late 20
 
 ---
 
-## Part V: Empirical Campaign Case Studies & Cautionary Commercial Postmortems
+## Part V: Lifecycle Economics, Crowdfunding, Global Markets, Multi-Platform Porting & IP Expansion
+
+### Chapter 16: Crowdfunding, Pledge Managers & Community Funding — Kickstarter, BackerKit, Gamefound, Patreon & Physical Fulfillment Math
+
+Every year, hundreds of independent studios treat Kickstarter as a venture fund of last resort: their savings hit two months of runway, publisher pitches stall, and someone suggests *"let's launch a crowdfunding campaign to raise \$150,000 and prove demand."* That instinct is roughly a decade out of date. In 2026, **video game crowdfunding is a demand-multiplication and community-marketing beat, not a cold capital-formation market**. The entire Kickstarter video game category disburses roughly **\$26 million per year** across ~443 funded games—an annual output equal to roughly **two weeks of Steam releases** ([ICO Partners, 2026](https://medium.com/icopartners/kickstarter-video-games-in-2025-90f15c2fd7bd); [GameDiscoverCo, 2026](https://newsletter.gamediscover.co/p/what-worked-for-video-game-crowdfunding); [Trapster, 2026](https://www.trapster.gg/blog/kickstarter-for-games)). Worse, headline totals mask brutal gross-to-net leakage: dropped pledges, platform and payment fees, physical manufacturing, post-2025 US import tariffs following the repeal of the \$800 *de minimis* exemption, and year-end cash-basis income tax traps routinely strip **40%–60%+** off a physical-heavy campaign before a single dollar reaches software development.
+
+This chapter replaces crowdfunding folklore with audited 2016–2026 unit economics. Section 16.1 maps the structural divergence between tabletop and video game crowdfunding alongside benchmark case studies from *Hollow Knight* to *Mina the Hollower*. Section 16.2 derives pre-launch list sizing, the 48-hour algorithmic velocity rule, and Steamworks' binding 30-day key restrictions. Section 16.3 runs a verified **\$100,000 gross-raise waterfall** (`Digital-Only` vs. `Physical-Heavy`), including the December income-tax trap and post-2025 tariff sensitivity matrix. Section 16.4 audits the 2025–2026 pledge-manager and platform shakeup (Kickstarter's native Pledge Manager, BackerKit, Gamefound's acquisition of Indiegogo), recurring devlog funding (Patreon's August 2025 10% reset, iOS's 30% fee, Ko-fi, Buy Me a Coffee), and backer design-tier creep. Section 16.5 examines equity crowdfunding's cautionary arc—from Fig's shutdown to SEC Regulation Crowdfunding compliance costs and cap-table risk—and Section 16.6 closes with copyable Senior PM Go/No-Go and Reward-Tier Margin worksheets.
+
+> **Currency Note (Verified Through December 29, 2026):** Crowdfunding infrastructure changed dramatically during 2025–2026. Kickstarter launched its native **Tariff Manager** (April 2025), **Pledge Manager** and **Pledge Over Time** (May 2025), default EU/UK VAT collection (August 2025, opt-out added April 2026), and backer self-serve add-ons plus a Shopify integration (2026). **Gamefound acquired Indiegogo** on July 24, 2025, retiring flexible funding on October 16, 2025. The US ended its **\$800 duty-free *de minimis* exemption globally on August 29, 2025**; the US Supreme Court invalidated IEEPA-based sweeping tariffs on February 20, 2026, though statutory tariffs and customs-entry requirements remain. **Patreon** moved new creators after August 4, 2025 onto a flat **10%** platform fee and forced legacy billing migration by November 1, 2026. Always re-verify processor rates, VAT rules, and HTS tariff codes prior to launch.
+
+> **Epistemic Labeling Note:** Every financial figure, fee rate, conversion benchmark, or worked calculation in this chapter is tagged as **`Disclosed Actual`** (official platform docs, SEC filings, court decisions, or first-party studio disclosures), **`Third-Party Estimate`** (industry trackers such as ICO Partners, BoardGameGeek trackers, CPA/agency benchmarks, or academic datasets), or **`Illustrative Model`** (explicitly parameterized P&L scenarios verified mathematically for studio decision-making).
+
+---
+
+#### 16.1 Macro Trajectory of Video Game vs. Tabletop Crowdfunding (2016–2026)
+
+Small indie teams frequently read headline crowdfunding news—*"Games on Kickstarter hit \$270 million!"* or *"80% success rate!"*—and assume video games enjoy tabletop economics. They do not. Mixing tabletop and video games inside Kickstarter's single "Games" top-level category creates one of the most expensive statistical illusions in indie publishing.
+
+##### The Two-Market Split Inside Kickstarter "Games"
+
+Over Kickstarter's full history through January 2026, **Games** remained the platform's largest category at **\$2.85B** out of **\$9.42B** cumulative pledges (30.3% share), alongside a **42.74%** overall platform-wide project success rate (`Disclosed Actual`, [TCF / Kickstarter Stats, Nov 2026](https://www.tcf.team/blog/indiegogo-vs-kickstarter)). Inside Games, however, **tabletop overwhelmingly dominates**: in 2024, tabletop projects absorbed **83%** of all Games pledges—**\$220M** across **5,314** funded campaigns out of **6,646** launched, delivering a record **80% tabletop success rate** (`Disclosed Actual`, [Kickstarter Blog, Feb 2025](https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/)). Mega-launches reinforced that gap in 2024–2026: Brandon Sanderson's *Cosmere RPG* raised **\$15.1M+** (55,106 backers), and *The Official Cyberpunk Trading Card Game* topped **\$28M** in early 2026 (`Disclosed Actual`, [Kickstarter Blog, Feb 2025](https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/); [Kickstarter Blog, May 2026](https://updates.kickstarter.com/video-games-are-leveling-up-on-kickstarter/)).
+
+Video games occupy a far smaller, steadier, and more polarized lane:
+
+| Year / Segment | Funded Campaigns | Gross Pledged (USD) | Avg. Per Funded Campaign | Success Rate & Notes | Evidence Type & Source |
+| :--- | :---: | :---: | :---: | :--- | :--- |
+| **Video Games (2016)** | 407 | **\$16.0M** | ~\$39,300 *(rep. \$39K)* | Post-2015 baseline after initial Kickstarter boom cooled | `Third-Party Estimate` ([GameDiscoverCo / ICO, Feb 2026](https://newsletter.gamediscover.co/p/what-worked-for-video-game-crowdfunding)) |
+| **Video Games (2023, implied)** | ~405\* | ~**\$20.3M**\* | ~\$50,100\* | Back-calculated from Kickstarter's disclosed 2024 YoY gains (+9% count, +28% \$) | `Third-Party Estimate` (derived from [Kickstarter Blog, Feb 2025](https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/)) |
+| **Video Games (2024)** | **441** *(ICO: 463)* | **\$26.0M** | ~\$58,957 *(KS count)* | Best year since 2015; 62 campaigns raised \$100K+ (ICO count) | `Disclosed Actual` / `Third-Party Estimate` ([Kickstarter Blog, Feb 2025](https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/); [ICO Partners, Feb 2026](https://medium.com/icopartners/kickstarter-video-games-in-2025-90f15c2fd7bd)) |
+| **Video Games (2025)** | **443** | ~**\$26.0M** | ~**\$58,000** | 55 games ≥\$100K; **11 games ≥\$500K** (highest count since 2015, >2× 2024) | `Third-Party Estimate` ([ICO Partners, Feb 2026](https://medium.com/icopartners/kickstarter-video-games-in-2025-90f15c2fd7bd); [GameDiscoverCo, Feb 2026](https://newsletter.gamediscover.co/p/what-worked-for-video-game-crowdfunding)) |
+| **Video Games (Q1–May 2026)** | In progress | Pacing ahead | — | **"Strongest Q1 in 13 years"**; 4 campaigns ≥\$500K, 2 ≥\$1M by May 4 | `Disclosed Actual` ([Kickstarter Blog, May 2026](https://updates.kickstarter.com/video-games-are-leveling-up-on-kickstarter/)) |
+| **Video Games (2009–Hist. Rate)** | Historical cohort | — | — | **~32%** avg. success rate; **0 of 15** asking \$2.5M+ succeeded | `Third-Party Estimate` ([CompaniesHistory / Narwhal.ax, Oct 2026](https://www.companieshistory.com/crowdfunding-success-rate/)) |
+| **Tabletop Games (2024)** | **5,314** | **\$220.0M** | ~\$41,400 | **80%** success rate (6,646 launched); **83%** of all Games pledges | `Disclosed Actual` ([Kickstarter Blog, Feb 2025](https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/)) |
+| **Board Games Only (2025)** | 1,021 | \$173.0M | ~\$169,442 | **84%** success rate (vs. \$185M in 2024); excludes TTRPGs/cards | `Third-Party Estimate` ([CompaniesHistory / BGG Tracker, Oct 2026](https://www.companieshistory.com/crowdfunding-success-rate/)) |
+
+*\*Note: 2023 video game figures are arithmetic back-calculations from Kickstarter's official February 2025 disclosure that 2024 represented "+28% pledged" and "+9% successful campaigns" year-over-year. Kickstarter discontinued its live public per-category stats table; its legacy stats URL now redirects to annual summaries without standalone video game failure rates ([Trapster, Nov 2026](https://www.trapster.gg/blog/kickstarter-for-games)).*
+
+```mermaid
+xychart-beta
+    title "Kickstarter Funded Gross Pledges: Video Games vs Tabletop (USD Millions)"
+    x-axis ["VG 2016", "VG 2023 Est", "VG 2024", "VG 2025", "Tabletop 2024"]
+    y-axis "Gross Pledged (USD Millions)" 0 --> 240
+    bar [16, 20.3, 26, 26, 220]
+```
+
+*Sources: `Third-Party Estimate` for VG 2016 & VG 2025 ([GameDiscoverCo / ICO, 2026](https://newsletter.gamediscover.co/p/what-worked-for-video-game-crowdfunding)); derived `Est.` for VG 2023 and `Disclosed Actual` for VG 2024 & Tabletop 2024 ([Kickstarter Blog, 2025](https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/)). Tabletop's 2024 total (\$220M) is **8.5× larger** than video games' entire annual total (\$26M).*
+
+Why does this gap exist? **Tabletop buyers treat Kickstarter as a primary retail channel for physical collector editions** with proven publisher track records (*Terraria: The Board Game*, *Root* expansions, *Discworld RPG*), whereas video game buyers already have **Steam**, Early Access, demos, and regional sales with instant delivery and a two-hour refund guarantee. Furthermore, **power-law skew hollows out the video game mean**: in 2025, just **11 campaigns exceeding \$500,000**—*Elestrals Awakened* (**\$1.4M**), *Autonomica* (**\$1M**), *Animation VERSUS* (**\$1M**), *Starfinder: Afterlight* (**\$937K**), *Ahoy* (**\$860K**), *STARS REACH* (**\$817K**), *POSTAL 2 Redux Founder's Edition* (**\$645K**), *The Sinking City 2* (**\$607K**), *DungeonBox* (**\$594K**), *Windstorm: The Legend of Khiimori* (**\$560K**), and *Diesel Knights* (**\$526K**)—captured roughly **\$8.95M (~34% of the entire category's ~\$26M)** (`Third-Party Estimate`, [ICO Partners, Feb 2026](https://medium.com/icopartners/kickstarter-video-games-in-2025-90f15c2fd7bd)). Strip out those top 11 outliers, and the remaining **432 funded video games averaged only ~\$39,477 gross**—before fees, failed payments, taxes, or fulfillment—while the **median** funded indie raise sits far lower.
+
+##### Benchmark Video Game Campaigns: Seed Capital vs. Brand Multipliers
+
+The table below contrasts landmark campaigns across 2013–2025 so Senior PMs can distinguish **repeatable indie realities** from **franchise/IP outliers and survivorship bias**:
+
+| Title (Year) | Initial Goal | Final KS Raised | Backers | Avg. Pledge | Goal Multiple | Structural Lesson & Evidence Type |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| ***Shovel Knight*** (2013) | \$75,000 | **\$311,502** *(+\$17K PayPal)* | ~14,749 | ~\$21.12 | 4.15× | Underfunded full budget; devs worked final months unpaid; **took 6.7 yrs** (to Dec 2019) to finish stretch-goal campaigns (`Disclosed Actual`, [Wikipedia, 2026](https://en.wikipedia.org/wiki/Shovel_Knight)). |
+| ***Mighty No. 9*** (2013) | \$900,000 | **\$3,845,170** *(+\$186K PayPal)* | 67,226 | \$57.20 | 4.27× | Legendary director IP surge; multi-console stretch-goal sprawl (Wii U/3DS/Vita/PS4/X1), PR friction, weak reception; Comcept shut down in 2026 (`Disclosed Actual`, [Kickstarter FAQ](https://www.kickstarter.com/projects/mightyno9/mighty-no-9/faqs); [Wikipedia, 2026](https://en.wikipedia.org/wiki/Mighty_No._9)). |
+| ***Hollow Knight*** (2014) | AU\$35,000 | **AU\$57,138** *(~US\$46.7K)* | 2,158 | AU\$26.48 | 1.63× | Barely crossed line late; **supplemented by savings + undisclosed Indie Fund**; Hornet goal spun into *Silksong* (Sep 2025, >7M copies) (`Disclosed Actual`, [Kickstarter](https://www.kickstarter.com/projects/11662585/hollow-knight); [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/famous-indie-game-development-budgets)). |
+| ***Bloodstained: Ritual of the Night*** (2015) | \$500,000 | **\$5,545,991** | 64,867 | ~\$85.49 | 11.09× | Demand-proof campaign enabling 505 Games publishing deal; **\$5M roguelike stretch goal canceled in 2020** (`Disclosed Actual`, [ArtPlay, 2015](https://artplay.co.jp/en/news/bloodstained-kickstarter-result/); [PC Games Insider, 2020](https://www.pcgamesinsider.biz/news/70616/bloodstained-ritual-of-the-night-bails-on-5m-kickstarter-stretch-goal-pledge/)). |
+| ***Sea of Stars*** (2020) | CA\$133,000 | **CA\$1,628,126** | 25,589 | CA\$63.63 | 12.24× | Studio pedigree (*The Messenger*, TGA Best Debut) + Yasunori Mitsuda; funded in 7 hours; *Throes of the Watchmaker* DLC shipped free (`Disclosed Actual`, [MobileSyrup, 2020](https://mobilesyrup.com/2020/04/20/quebec-city-sabotage-sea-of-stars-canada-kickstarter/); [BackerTracker](https://www.backerkit.com/projects/sabotagestudio/sea-of-stars)). |
+| ***Coral Island*** (2021) | \$70,000 | **\$1,639,368** | 36,374 | \$45.07 | 23.42× | Funded in 36 hrs; unlocked **all 15 stretch goals** (multiplayer, Switch, merfolk); **victim of \$4K fake Indiegogo clone** (`Disclosed Actual`, [Kickstarter](https://www.kickstarter.com/projects/coralisland/coral-island-reimagining-the-farm-sim-game); [IGN SEA, 2021](https://sea.ign.com/sea-indie-games/169685/news/indiegogo-scammers-making-money-off-ofindonesian-farming-simulator-coral-island)). |
+| ***Mina the Hollower*** (2022) | \$311,503 | **\$1,239,584** | 21,439 | \$57.82 | 3.98× | Franchise halo (*Shovel Knight* devs) self-funding majority; **delayed repeatedly from Dec 2023 est. into 2026** alongside 2024 layoffs (`Disclosed Actual`, [Kickstarter](https://www.kickstarter.com/projects/yachtclubgames/mina-the-hollower); [Game World Observer, Dec 2025](https://gameworldobserver.com/2025/12/02/the-future-of-the-creators-of-shovel-knight-is-uncertain-and-depends-on-the-success-of-their-next-game)). |
+| ***Foolish Mortals*** (2022)\* | £12,000 | **£48,652** | ~713+ *(core tier)* | — | 4.05× | Finishing-fund campaign (voice acting/localization) by ex-Imagineer duo; funded <24 hrs; **universal stretch goals**; shipped Nov 2025 (`Disclosed Actual`, [Wikipedia](https://en.wikipedia.org/wiki/Foolish_Mortals); [Steam News, Oct 2022](https://store.steampowered.com/news/app/1848440/view/3287089315693513102)). |
+| ***Crescent County*** (2025) | ~£45K *(implied)* | ~**£95,000** | — | — | >2.0× | Modern indie blueprint: gameplay GIFs + dev sketches; signed afterward by **Kinetic Publishing** (`Disclosed Actual`, [GamesIndustry.biz, Sep 2026](https://www.gamesindustry.biz/crowdfunding-is-fundamentally-a-marketing-and-a-community-exercise-what-developers-need-to-know-about-funding-a-game-with-kickstarter-in-2026)). |
+
+*\*Note: Inklingwood Studios' official Steam News announcement and Adventure Game Hotspot interview confirm Foolish Mortals ran its Kickstarter in October 2022 (secondary summaries occasionally misdate the campaign to 2023).*
+
+![Steam store screenshot of Sea of Stars showing pixel-art turn-based combat in a snow-covered cavern](./screenshots/sea_of_stars_01.jpg)
+
+> Steam store screenshot of **Sea of Stars** (AppID `1244090`, Sabotage Studio; commercial release edition rather than the 2020 Kickstarter prototype build). Three party members—Garl (brown hair, wooden shield), Zale (blond hair, curved blade, active command menu showing `ATTACK`, `SKILLS`, `COMBO`, `ITEMS`, `SWAP`), and Valere (blue ponytail, moon staff)—stand on a frozen lane facing two teal stone-and-ice golems framed by snow-laden pines and blue-veined cavern rock. The timed-hit `Attack` banner sits overhead, the upper golem displays the signature `PWR 100%` lock-breaking meter with sword/hammer icons and a `3`-turn timer, and the bottom-left HUD tracks `COMBO MAX` alongside `HP`/`MP` bars (`76/16`, `92/15`, `76/16`). Sabotage Studio's CA\$1,628,126 Kickstarter capitalized on *Shovel Knight*-level studio pedigree (*The Messenger*) plus guest composer Yasunori Mitsuda, converting a CA\$133,000 goal into a 12.24× flagship campaign whose final stretch goal (*Throes of the Watchmaker*) shipped later as free DLC ([MobileSyrup, 2020](https://mobilesyrup.com/2020/04/20/quebec-city-sabotage-sea-of-stars-canada-kickstarter/)).
+
+![Steam store screenshot of Coral Island showing an isometric autumn farmstead with barn, coop, livestock, and crop plots](./screenshots/coral_island_01.jpg)
+
+> Steam store screenshot of **Coral Island** (AppID `1158160`, Stairway Games; post-Kickstarter commercial release build showing the mature cozy-sim art pipeline rather than early 2021 campaign vertical-slice footage). The bright isometric autumn scene frames a fenced yellow barn (brown and spotted cows inside), a white coop with chickens, chicks, and a duck, a seasonal bench decorated with a pumpkin and skeleton, and the player character in blue overalls hugging a smiling bell-collared cow in the dirt courtyard. Below lie mango trees beside tall grass and a potted chomping plant, plus neat crop plots of pink flowers, blue blooms, tomatoes, corn, and watermelons centered on carved statues. *Coral Island*'s \$1,639,368 raise (36,374 backers, 23.42× its \$70,000 goal) exemplifies how instantly legible cozy-sim visuals fuel viral stretch-goal cascades—while also illustrating brand-clone risk when scammers raised >\$4,000 copying its campaign assets on Indiegogo ([IGN SEA, 2021](https://sea.ign.com/sea-indie-games/169685/news/indiegogo-scammers-making-money-off-ofindonesian-farming-simulator-coral-island)).
+
+##### Why Cold Video Game Campaigns Fail in 2026
+
+In 2012, *Elite: Dangerous* could raise over £1.5M pitching concept art and reputation. By 2026, four structural shifts punish cold campaigns ([GamesIndustry.biz, Sep 2026](https://www.gamesindustry.biz/crowdfunding-is-fundamentally-a-marketing-and-a-community-exercise-what-developers-need-to-know-about-funding-a-game-with-kickstarter-in-2026)):
+
+1. **The "Nearly Complete" Production Bar:** As ICO Partners CEO Thomas Bidaux summarizes, backers now expect *"release-quality footage, and it is even better if you can offer a demo."* You cannot turn to Kickstarter because cash ran dry before vertical slice; reaching Kickstarter-readiness *itself* requires vertical-slice funding.
+2. **Pre-Built Audience Requirement:** Kickstarter Head of Games Asher McClennahan reports that the platform contributes roughly **30%** of backings organically—*"for every seven backers that you bring to the platform, Kickstarter will naturally bring you three to four"* (`Disclosed Actual`, [Trapster / The Game Business, Nov 2026](https://www.trapster.gg/blog/kickstarter-for-games)). Zero external audience multiplied by 1.43× is still zero.
+3. **High-Tier Fraud & Phantom Pledges:** Skyhook Games (*Lawn Mowing Simulator 2*) was hit twice by scammer accounts making massive fake pledges that were later removed—dropping the campaign **below its funding goal in the final 24 hours** after sitting "funded" for three weeks, requiring a rare one-week Kickstarter extension to survive ([GamesIndustry.biz, Sep 2026](https://www.gamesindustry.biz/crowdfunding-is-fundamentally-a-marketing-and-a-community-exercise-what-developers-need-to-know-about-funding-a-game-with-kickstarter-in-2026)).
+4. **Delivery Skepticism & Alternative Platforms:** Years of delayed or abandoned digital Kickstarters—combined with the frictionless alternative of **Steam Early Access** (instant playability, Valve refund safety)—push casual buyers to click *"Wishlist on Steam"* rather than lock up \$25 for two to four years. Note that Kickstarter's **generative AI disclosure rules** (also enforced by Indiegogo) add further scrutiny; audiences actively reward visible human process such as rough concept sketches and devlog WIPs, as *Crescent County* demonstrated ([GamesIndustry.biz, Sep 2026](https://www.gamesindustry.biz/crowdfunding-is-fundamentally-a-marketing-and-a-community-exercise-what-developers-need-to-know-about-funding-a-game-with-kickstarter-in-2026); [TCF, Nov 2026](https://www.tcf.team/blog/indiegogo-vs-kickstarter)).
+
+---
+
+#### 16.2 Pre-Launch List Sizing, the 48-Hour Velocity Rule & Goal Calibration
+
+On Kickstarter, the **campaign is decided before you click Launch**. Once live, a video game page primarily amplifies kinetic energy accumulated over the preceding **3–6 months** of pre-launch audience building.
+
+##### Pre-Launch Conversion Benchmarks by Channel Warmth
+
+Not all "followers" convert equally. Treating 10,000 TikTok followers like 10,000 Kickstarter pre-launch watchers—or paying an agency for low-intent bot accounts—guarantees a flat Day 1. The matrix below synthesizes published platform, agency, and community benchmarks:
+
+| Pre-Launch Audience Channel | Typical Full-Campaign Conversion | Expected First 48-Hr Conversion | Empirical Basis / Caveat | Evidence Type & Source |
+| :--- | :---: | :---: | :--- | :--- |
+| **Cold / General Email List** | **1%–3%** *(up to 5%)* | ~0.5%–2% | Unwarmed newsletter or sweepstakes leads; low crowdfunding literacy | `Third-Party Estimate` ([Scale Up Lab, Sep 2026](https://www.thescaleuplab.com/blog/kickstarter-strategy-guide)) |
+| **Warm High-Quality Email List** | **3%–5%** | ~2%–4% | BackerKit estimates ~**5%** of a high-quality list backs; LaunchBoom quotes **3%–5%** | `Disclosed Actual` (Vendor Guide) ([BackerKit Help, Dec 2026](https://help.backerkit.com/article/649-frequently-asked-questions); [Samit Patel, Dec 2026](https://samitpatel.net/kickstarter-first-48-hours/)) |
+| **Discord / Active Community** | **2%–8%** *(niche-dependent)* | ~1%–5% | Varies wildly: passive lurkers (~1%–2%) vs. active playtesters/tool users (see *Ahoy!*) | `Illustrative Model` (triangulated from [ICO Partners, 2026](https://medium.com/icopartners/kickstarter-video-games-in-2025-90f15c2fd7bd)) |
+| **Kickstarter "Notify Me" Followers** | **~15%–28%** *(~25.4% Gaming avg)* | **~10%–15%** *(~12% base)* | Highest-intent organic channel: already holds KS account + card. First-timers ~24%, repeat ~28% *(community raw dataset; discount to 10%–12% conservatively for Day 1–2)* | `Third-Party Estimate` ([Reddit / KS Dataset, Jan 2025](https://www.reddit.com/r/kickstarter/comments/1i6x81y/are_there_strong_statistics_around_followers_of/); [Trapster, Nov 2026](https://www.trapster.gg/blog/kickstarter-for-games)) |
+| **\$1 VIP Deposit Reservation List** | **15%–30%** *(up to 40%–50%)* | **15%–30%** *(90% of list backs in 48h)* | Paid-ad funnel (*LaunchBoom* model: \$1.50–\$5/email lead, 5%–15% take \$1 deposit). **Caution:** high CAC works mainly on **\$80–\$200+ physical/tabletop tiers**, rarely \$20 digital games! | `Third-Party Estimate` (Vendor-Reported) ([Scale Up Lab, Sep 2026](https://www.thescaleuplab.com/blog/kickstarter-strategy-guide); [Samit Patel, Dec 2026](https://samitpatel.net/kickstarter-first-48-hours/)) |
+
+Real 2025 campaigns confirm the **Coming Soon follower rule**—with one instructive caveat. *Autonomica* launched with **10,000+ Kickstarter followers** and closed past **12,000 backers** (**\$1M** raised), while Ironward CEO Hrvoje Horvatek sets **500 real followers** as the absolute floor before launching any small campaign (`Disclosed Actual` / `Third-Party Estimate`, [Trapster, Nov 2026](https://www.trapster.gg/blog/kickstarter-for-games); [GamesIndustry.biz, Sep 2026](https://www.gamesindustry.biz/crowdfunding-is-fundamentally-a-marketing-and-a-community-exercise-what-developers-need-to-know-about-funding-a-game-with-kickstarter-in-2026)). Conversely, *Ahoy!* raised **\$860K** from only **351 KS followers**—not by luck, but because it mobilized a dedicated off-platform niche community ([ICO Partners, Feb 2026](https://medium.com/icopartners/kickstarter-video-games-in-2025-90f15c2fd7bd)). Similarly, *Teamcrafter* raised **€85K** by porting an existing *Final Fantasy XIV* crafting-tool userbase ([Trapster, Nov 2026](https://www.trapster.gg/blog/kickstarter-for-games)).
+
+##### The 48-Hour Algorithmic Velocity Threshold
+
+Early momentum matters for three compounding reasons: **social proof** (strangers hesitate to back a project stalled at 4%), **press/creator pickup** (journalists cover *"Funded in 7 hours!"* rather than *"Begging for \$12K"*), and **platform discovery ranking** (Kickstarter's ranking formula is proprietary, but agencies consistently observe early velocity lifting browse visibility).
+
+- **Historical Thresholds:** Kickstarter's own early disclosures (reported by *TechCrunch* in 2011–2012) showed **43%** of all projects funded overall, **82%** of projects reaching **20%** of goal funded, and **90%** of projects reaching **30%** of goal funded (`Disclosed Actual` historical, [Samit Patel, Dec 2026](https://samitpatel.net/kickstarter-first-48-hours/)). Treat those figures as **correlation, not magic**: reaching 30% fast signals you brought an audience. Academic studies echo that pattern—Ethan Mollick (2014, *n* = 48,526 projects) documented bimodal "narrow success / wide failure" outcomes, while Crosetto & Regner (2018) observed information cascades in the first **10%** and final **25%** of a campaign ([Samit Patel, Dec 2026](https://samitpatel.net/kickstarter-first-48-hours/)).
+- **Is 48-Hour Funding Mandatory?** No. A reader audit of 100 live funded tabletop projects cited by Stonemaier Games found **64 funded within 48 hours and 36 afterward** (`Third-Party Estimate`, [Samit Patel, Dec 2026](https://samitpatel.net/kickstarter-first-48-hours/)). Still, aiming to clear **30%–60% of your funding goal inside the first 48 hours** dramatically improves expected outcome and enables Kickstarter's native **48-hour closing reminder email** to convert fence-sitters in the final stretch.
+
+##### Worked Pre-Launch List Sizing Table (Target: 40% of Goal in First 48 Hours)
+
+Use the formula `Required List = (Goal × 0.40) / (Avg. Pledge × 48-Hr Conversion Rate)` (`Illustrative Model`, verified via `verify_ch16.py`):
+
+| Funding Goal | Avg. Pledge | 40% Day 1–2 Target | Backers Needed (48h) | Warm Email Only (`4%`) | KS Pre-Launch Followers (`12%`) | \$1 VIP Deposit List (`20%`) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **\$25,000** | \$40 *(digital)* | \$10,000 | 250 | 6,250 | **2,083** | 1,250 |
+| **\$25,000** | \$80 *(mixed/phys.)* | \$10,000 | 125 | 3,125 | **1,042** | 625 |
+| **\$50,000** | \$40 *(digital)* | \$20,000 | 500 | 12,500 | **4,167** | 2,500 |
+| **\$50,000** | \$80 *(mixed/phys.)* | \$20,000 | 250 | 6,250 | **2,083** | 1,250 |
+| **\$100,000** | \$40 *(digital)* | \$40,000 | 1,000 | 25,000 | **8,333** | 5,000 |
+| **\$100,000** | \$80 *(mixed/phys.)* | \$40,000 | 500 | 12,500 | **4,167** | 2,500 |
+| **\$250,000** | \$40 *(digital)* | \$100,000 | 2,500 | 62,500 | **20,833** | 12,500 |
+| **\$250,000** | \$80 *(mixed/phys.)* | \$100,000 | 1,250 | 31,250 | **10,417** | 6,250 |
+
+Look closely at the **\$100,000 digital** row: clearing 40% in 48 hours takes **~8,333 authentic Kickstarter followers**—or **25,000 email subscribers**. Paid Meta ads at \$1.50–\$5.00 per email lead ([Scale Up Lab, Sep 2026](https://www.thescaleuplab.com/blog/kickstarter-strategy-guide)) would burn **\$37,500–\$125,000** just acquiring that email list, destroying ROI unless your average pledge is **\$100+** or organic reach drives the bulk of sign-ups. That is why BackerKit's own Performance Marketing service **refuses live campaigns under \$50,000 organically raised**, explicitly warning that paid ads below that threshold risk leaving creators in marketing debt (`Disclosed Actual`, [BackerKit Help, Dec 2026](https://help.backerkit.com/article/649-frequently-asked-questions)).
+
+##### Goal Calibration: "Seed / Dev Fund" vs. "Finishing Fund / Marketing Beat"
+
+Because Kickstarter is strictly **all-or-nothing**, goal calibration creates a treacherous ethical and financial tension:
+
+- **True Full-Dev Budget Goal (High Failure Risk):** Asking for \$350,000 to fund a 3-person team for 24 months requires ~29,000 KS followers at \$40 avg—virtually impossible without prior IP. Most honest full-budget goals stall below 30% and die.
+- **Finishing Fund / Vertical-Slice Marketing Beat (Lower Goal, Higher Leverage):** Studios like Inklingwood (*Foolish Mortals*, £12K for voice acting/localization), Team Cherry (*Hollow Knight*, AU\$35K for contractors alongside savings + Indie Fund), and Electric Saint (*Crescent County*, ~£95K followed by a **Kinetic Publishing** signing) set goals for **incremental scope**—VO, porting, music, or final runway—*after* core production is already de-risked. The campaign's real ROI is **Steam wishlists + publisher validation**: *The Witch's Bakery* reportedly jumped from **10,000 to 37,000 Steam wishlists (+270%)** during its Kickstarter run (`Disclosed Actual` self-report, [Trapster, Nov 2026](https://www.trapster.gg/blog/kickstarter-for-games)).
+- **The "Under-Funded Goal" Trap:** As indie director Daniel Milo warns, *"funded in 35 seconds"* culture tempts teams to set targets far below deliverable cost—trapping them with **\$40K in obligations to finish a \$250K game** ([GamesIndustry.biz, Sep 2026](https://www.gamesindustry.biz/crowdfunding-is-fundamentally-a-marketing-and-a-community-exercise-what-developers-need-to-know-about-funding-a-game-with-kickstarter-in-2026)). **Hard Rule:** Never set your goal below the bare minimum required to ship *if you raised exactly 100%* (after subtracting 15% for fees/drops and reserving Year-1 taxes).
+
+##### Steamworks Crowdfunding Rules (The Rules Most Indie Teams Miss)
+
+Valve imposes strict Steam Key rules on crowdfunded PC games—violating them can get your key request **rejected**, stranding thousands of backers (`Disclosed Actual`, [Steamworks Keys Documentation](https://partner.steamgames.com/doc/features/keys)):
+
+1. **30-Day Campaign Maximum:** Steam keys may *only* fulfill backers of **"time-limited crowdfunding campaigns,"** explicitly capped at **30 days**. Even though Kickstarter permits 60-day campaigns, a 31–60-day video game campaign forfeits standard Steamworks crowdfunding key eligibility!
+2. **No Pre-Launch "Late Pledge" Steam Keys:** Valve explicitly states *"Steam keys are not intended to be used for ongoing crowdfunding ('slacker backer' or Late Pledge campaigns) prior to your game's availability for purchase on Steam."* Do not sell perpetual Steam keys via BackerKit/Kickstarter Late Pledges before release day without Valve written clearance.
+3. **Confirmed AppID First:** You may **not** promise Steam keys or display Steam logos until onboarded as a Steamworks partner with an AppID (first-time developers must also wait three weeks after AppID creation before requesting keys).
+4. **2,500 Beta Key Cap:** `Release State Override` (alpha/beta) keys are generally **capped at 2,500 total** and may *never* be sold standalone—use free **Steam Playtest** for larger closed betas (and never charge for Playtest keys). Default Release keys (5,000 initial soft cap, larger batches reviewed case-by-case) unlock at launch.
+5. **Backer Reviews Do NOT Count:** Steam reviews posted via redeemed Steam keys are visible to shoppers, **but excluded from your official Steam review score percentage and threshold** (`10 / 50 / 500` paid reviews for algorithmic visibility; [Trapster, Nov 2026](https://www.trapster.gg/blog/kickstarter-for-games)). Your 2,000 most loyal fans will *not* carry your launch-day review badge—you still need paying Steam launch buyers!
+
+```mermaid
+flowchart TD
+    Prep["Pre-Launch: 3 to 6 Months"] --> Steam["Live Steam Page + Playable Demo + KS Coming Soon Page"]
+    Steam --> Gate{"KS Followers: 500 to 8,000+ (Scaled to Goal)?"}
+    Gate -->|"No (Under 30% Day-1 Capacity)"| Delay["Delay Launch: Build Demo, Creators & Organic List"]
+    Gate -->|"Yes"| Launch["Launch Max 30-Day KS (Steam Key Rule), Tue 7-10 AM ET"]
+    Launch --> Vel{"Hit 30% to 60% Inside First 48 Hours?"}
+    Vel -->|"Yes"| Flywheel["KS Organic (+30% Share) + Press + Wishlist Halo"]
+    Vel -->|"No"| Rescue["Mid-Campaign Updates, Creator Demo Keys, Flash Tiers"]
+    Flywheel --> Close["Campaign Closes: 7-Day Card Retry + 14-Day Payout"]
+    Rescue --> Close
+    Close --> PM["Pledge Manager: Surveys, Add-Ons, VAT, Tariffs (No Pre-Launch Steam Key Sales)"]
+    PM --> Ship["Ship Game + Fulfill Physical Waves + Convert Non-Backer Steam Wishlists"]
+```
+
+---
+
+#### 16.3 Gross-to-Net Crowdfunding Waterfall, Tax Traps & Physical Fulfillment Risk
+
+A **\$100,000** green funding bar on Kickstarter is **never** \$100,000 in development runway. Even a purely digital game loses nearly **20%** before taxes—and a physical-heavy collector's edition easily loses **55%–80%+** once BOM, freight, 3PL pick/pack, post-2025 US tariffs, and cash-basis tax timing collide.
+
+##### Published Fee Stack & Payout Mechanics
+
+- **Kickstarter Platform Fee:** **5%** of total collected funds on successfully funded campaigns (0% if goal missed), plus **5%** on Late Pledges and Pledge Manager charges (`Disclosed Actual`, [Kickstarter Fees](https://www.kickstarter.com/help/fees); [Kickstarter Legal §7](https://legal.kickstarter.com/)).
+- **Stripe Payment Processing (US):** **3% + \$0.30** per pledge (`$10+`), or discounted micropledge fee **5% + \$0.08** for pledges under `$10` (`Disclosed Actual`, [Kickstarter Fees](https://www.kickstarter.com/help/fees)). International cards, FX conversion, and non-US entities push effective processing closer to **4%–5%** (Kickstarter guides quote **3%–5%** overall).
+- **Dropped / Errored Pledges:** BackerKit estimates **1%–5%** of pledges fail collection due to expired cards, bank fraud flags, or maxed limits; creators frequently see **3%–8%** (and occasionally up to 10%) initially error before recovery ([BackerKit Failed Payments Guide](https://blog.backerkit.com/guides/post-campaign-guide/dealing-with-failed-payments/)). Kickstarter emails errored backers every 48 hours for **7 days**, retries once, then permanently drops unresolved pledges. (Failed payments *do not* revoke "funded" status even if collected funds dip below 100%.)
+- **Payout Timing:** Kickstarter initiates a single lump-sum payout **14 days** after the deadline, taking **3–14 additional business days** to clear (~3–4 weeks cash gap). Late Pledges collect immediately and pay out on a **7-day cycle starting Day 21** ([Trapster, Nov 2026](https://www.trapster.gg/blog/kickstarter-for-games); [TCF, Nov 2026](https://www.tcf.team/blog/indiegogo-vs-kickstarter)). Note: **Indiegogo** (post-Oct 2025) pays weekly but **holds back 5% for 180 days** in most cases!
+
+##### Worked \$100,000 Gross Raise Waterfall: Digital-Only vs. Physical-Heavy
+
+All figures below are **`Illustrative Model`** outputs verified by Python calculation script (`verify_ch16.py`), applying published Kickstarter US fees (`5%` + `3% + $0.30`), BackerKit's published tiered campaign fee (`2.00%` up to \$50K + `1.85%` from \$50K–\$100K on collected funds), and conservative **5% dropped pledges**:
+
+| Waterfall Line Item | Digital-Only (`2,500 × $40`) | % of Gross | Physical-Heavy (`1,000 × $100`) | % of Gross | Key Assumption / Notes |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Gross Headline Pledges** | **\$100,000.00** | **100.0%** | **\$100,000.00** | **100.0%** | Displayed green progress bar total |
+| Less: Dropped / Errored Pledges (5.0%) | -\$5,000.00 | -5.0% | -\$5,000.00 | -5.0% | Digital: 2,375 collected; Physical: 950 collected |
+| **Collected Gross Pledges** | **\$95,000.00** | **95.0%** | **\$95,000.00** | **95.0%** | Basis for platform fee & Stripe capture |
+| Less: Kickstarter Platform Fee (5.0%) | -\$4,750.00 | -4.8% | -\$4,750.00 | -4.8% | `Disclosed Actual` rate |
+| Less: Stripe US Processing (`3% + $0.30`) | -\$3,562.50 | -3.6% | -\$3,135.00 | -3.1% | Digital: 3.75% of collected; Phys: 3.30% *(FX adds ~1%+)* |
+| **Kickstarter Wire Deposit (Pre-Tax)** | **\$86,687.50** | **86.7%** | **\$87,115.00** | **87.1%** | Actual cash arriving ~3–4 wks post-deadline |
+| Less: Campaign Creation & Marketing | -\$5,000.00 | -5.0% | -\$7,000.00 | -7.0% | Trailer, GIFs, mockups, prototypes, ad test |
+| Less: Pledge Manager Base Campaign Fee | \$0.00 | 0.0% | -\$1,832.50 | -1.8% | Digital: KS Native; Phys: BackerKit (`$50K×2% + $45K×1.85%`) |
+| Less: Physical BOM (`1,000 × $18.00`) | \$0.00 | 0.0% | -\$18,000.00 | -18.0% | Collector box, artbook, pin, poster + 5.3% spare buffer |
+| Less: Ocean Freight & Brokerage | \$0.00 | 0.0% | -\$4,500.00 | -4.5% | `$4.50/unit` factory-to-regional hub estimate |
+| Less: US Import Tariff (20% blended BOM) | \$0.00 | 0.0% | -\$2,160.00 | -2.2% | 600 US-bound units × \$18 BOM × 20% post-2025 base |
+| Less: Unrecovered 3PL / Ship Subsidy Gap | \$0.00 | 0.0% | -\$6,175.00 | -6.2% | 950 × `$6.50` (`$18.50` actual vs. `$12.00` charged) |
+| Less: VAT/IOSS Admin & Damaged Reships | \$0.00 | 0.0% | -\$1,500.00 | -1.5% | Missing IOSS, lost parcels, box crush replacements |
+| Less: Backer Support & Survey Admin | -\$1,000.00 | -1.0% | -\$3,000.00 | -3.0% | Address changes, customs tickets, key support |
+| **PRE-TAX DEV RUNWAY AVAILABLE** | **\$80,687.50** | **80.7%** | **\$42,947.50** | **42.9%** | **Digital yields +\$37,740 (+88% more) runway!** |
+| *Cash-Basis Year-1 Taxable (Dec Collect)* | *\$81,687.50* | *81.7%* | *\$78,282.50* | *78.3%* | *Assuming Jan–Dec Y2 dev/COGS not yet spent!* |
+| Less: Dec 31 Tax Reserve (`25%` eff. corp/pass-thru) | -\$20,421.88 | -20.4% | -\$19,570.62 | -19.6% | Reserve needed if **cash-basis** without deferral |
+| **Cash Remaining in Year 1 After 25% Tax** | **\$60,265.62** | **60.3%** | **\$23,376.88** | **23.4%** | **Drops to \$15,548.62 at 35% sole-prop/SE tax!** |
+
+*(Stress Check: If international cards lift Stripe fees from 3.75% to 5.0% blended processing and dropped pledges hit 8%, the Digital-Only wire deposit drops to **\$82,800**, leaving **\$76,800** pre-tax runway; Physical-Heavy carries far greater downside tail risk, modeled below. Note also that the table excludes optional post-campaign shipping revenue separately collected inside the Pledge Manager—any gap between charged and actual postage sits in the `$6.50/backer` unrecovered line.)*
+
+```mermaid
+xychart-beta
+    title "USD 100,000 Gross Raise Remaining Cash: Digital-Only vs Physical-Heavy"
+    x-axis ["Gross", "Collected", "KS Wire", "Pre-Tax Runway", "After 25% Dec Tax"]
+    y-axis "USD Remaining" 0 --> 105000
+    bar [100000, 95000, 86688, 80688, 60266]
+    bar [100000, 95000, 87115, 42948, 23377]
+```
+
+*Left bars: `Digital-Only` (`2,500 × $40`). Right bars: `Physical-Heavy` (`1,000 × $100`, 20% US tariff base + `$6.50/backer` unrecovered shipping gap). Values rounded to nearest dollar from `verify_ch16.py` (`Illustrative Model`).*
+
+##### The Calendar-Year Corporate Income Tax Trap
+
+Many first-time developers wrongly assume Kickstarter pledges are "donations" or "grants" exempt from tax. In US tax law, **reward-based crowdfunding where backers receive a game or perk is advance sales revenue—ordinary business income** (`Disclosed Actual` tax rule, [Blue Cloud CPA, Dec 2026](https://bluecloudcpa.com/guides/small-business-crowdfunding-kickstarter-income-tax)). Worse, payment processors issue **Form `1099-K`** reporting **gross** processed pledges *before* fees or refunds whenever payments exceed **\$20,000 across more than 200 transactions** (so you must report gross receipts and deduct returns/allowances plus platform fees separately to avoid automated IRS mismatch notices).
+
+Here is how the **December timing trap** kills cash-basis indie studios ([Joe Starzyk CPA](https://starzykcpa.com/kickstarter-tax-issues-is-it-taxable/); [Blue Cloud CPA, Dec 2026](https://bluecloudcpa.com/guides/small-business-crowdfunding-kickstarter-income-tax)):
+- If your campaign wires **\$87,115** into your bank account in **December Year 1**, you have only paid immediate platform/marketing/PM fees—you have *not yet* paid Year-2 salaries, contractor invoices, or manufacturing COGS (note also that physical inventory purchased in Year 1 and shipped in Year 2 generally cannot be deducted until Year 2 under small-business inventory rules!).
+- Under **cash-basis accounting**, you show **\$78,283–\$81,688 of taxable profit** on December 31—triggering a **\$19,571–\$20,422** tax bill at 25% (or **33%–40%**, **\$27K–\$29K+**, for a US sole proprietor hit with 15.3% self-employment tax; Blue Cloud CPA notes a comparable hypothetical sole-prop owes **\$25,881** on \$70K taxable!)—followed by a huge **paper loss in Year 2** when you actually build and ship the game.
+- **Three Mitigations:** (1) **Launch Q1–Q2 (January–April)** so funds arrive early in the tax year and get offset by 8–11 months of same-year payroll, contractors, and marketing; (2) elect **accrual-basis accounting** with an **IRC § 451(c) / Treas. Reg. § 1.451-8 advance-payment deferral** (defers recognition to delivery or one tax year later—requires a CPA before filing!); and (3) **never** spend 100% of a Q4 payout before confirming your entity's federal/state/VAT tax reserve.
+
+##### Physical Fulfillment Traps: Freight, VAT/IOSS & the 2025–2026 Tariff Shock
+
+Before 2025, indie teams treated physical rewards (art books, plushies, collector's boxes) as charming fan service. In 2025–2026, three structural shocks turned unhedged physical tiers into **studio-ending liabilities**:
+
+1. **The Death of \$800 *De Minimis* & Tariff Whiplash:** For a decade (2015–2025), individual parcels valued under **\$800** entered the US duty-free (*de minimis* shipments surged from 134M in 2015 to **1.36B in 2024**). On **May 2, 2025**, China and Hong Kong lost *de minimis*; on **August 29, 2025**, it was **repealed globally** (made indefinite by CBP in June 2026 and permanently removed by statute starting July 2027), requiring formal or informal customs entries and duties on every single US-bound parcel—plus flat postal penalties of \$80–\$200/item on postal routes (`Disclosed Actual`, [Adam Webb, Sep 2026](https://adamwebb.pro/blog/kickstarter-us-tariffs/); [Fulfillrite, Jul 2026](https://fulfillrite.com/blog/usa-tariffs-what-ecommerce-kickstarter-brands-must-know/)). During 2025, US tariff rates **changed 20 times**, peaking at **145%** on Chinese-origin goods ([Kickstarter Tariff Guide, Feb 2026](https://updates.kickstarter.com/how-to-reduce-tariff-costs-tips-for-kickstarter-creators/)). On **February 20, 2026**, the US Supreme Court ruled **6–3** in *Learning Resources, Inc. v. Trump* that sweeping IEEPA tariffs were unlawful (`Disclosed Actual`, [SCOTUS Opinion, Feb 2026](https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf)), invalidating roughly half of import taxes—yet *de minimis* remains dead and statutory tariffs (Sections 301/232/Trade Act) remain live.
+2. **Real Publisher Casualties:** *Stonemaier Games* paid nearly **\$300,000** in tariffs and faced **\$1.5M** in pending bills before absorbing them rather than billing fans (`Disclosed Actual`, [Stonemaier Games, Apr 2025](https://stonemaiergames.com/we-are-suing-the-president/); [Wargamer, Feb 2026](https://www.wargamer.com/board-games/supreme-court-tariffs)). *Greater Than Games* (*Spirit Island*) and *Final Frontier Games* (three unfulfilled Kickstarters worth **~\$1.4M**) shut down operations in April 2025 citing tariffs, while *CMON* froze new game development. Even pre-tariff freight shocks destroy studios: *Elf Creek Games* suffered a **\$226,000** freight bill in 2022 (>4× estimate).
+3. **Origin Beats Postage & VAT/IOSS Double-Billing:** US Customs assesses duties by **country of origin and HTS code**, *not* shipping origin—importing Chinese-made artbooks to the UK first triggers UK import VAT *and still* triggers China-origin US tariffs ([Adam Webb, Sep 2026](https://adamwebb.pro/blog/kickstarter-us-tariffs/)). Always bulk-import **DDP** (Delivered Duty Paid) to a US 3PL warehouse (assessed on *manufacturing cost*, not retail value!) rather than single-parcel shipping—and in Europe, **always** pass Kickstarter's **IOSS** number electronically on shipments where Kickstarter collected EU VAT (default since August 2025), or couriers will double-charge VAT at the door and trigger mass refusals.
+
+##### Physical-Heavy Sensitivity Matrix: Tariff Rate × Unrecovered Shipping Gap
+
+Starting from the `$100,000` `Physical-Heavy` campaign (`$51,282.50` remaining *before* US tariffs and unrecovered shipping/3PL subsidies; `Illustrative Model`, verified via `verify_ch16.py`):
+
+| US Tariff Rate on 600 × \$18 BOM | Tariff Bill (USD) | \$0.00 / backer Ship Gap | +\$6.50 / backer *(Base)* | +\$12.00 / backer *(Spike)* | +\$18.00 / backer *(Crisis)* |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **0%** *(Pre-May 2025 de minimis era)* | \$0 | \$51,282 | \$45,108 | \$39,882 | \$34,182 |
+| **20%** *(Blended 2026 Base)* | \$2,160 | \$49,122 | **\$42,948** | \$37,722 | \$32,022 |
+| **40%** *(Elevated China Eff. Rate)* | \$4,320 | \$46,962 | \$40,788 | \$35,562 | \$29,862 |
+| **145%** *(April 2025 Peak Shock)* | \$15,660 | \$35,622 | \$29,448 | \$24,222 | **\$18,522** |
+
+> **Takeaway:** In the worst historical 2025 stress cell (145% tariff + \$18 freight/3PL overshoot), **81.5% of a \$100,000 gross raise evaporates**—leaving just **\$18,522** pre-tax to develop the actual video game. Senior PM rule for physical merch: **partner with zero-inventory print/merch specialists** (*Fangamer*, *Makeship*, *Limited Run Games*, as noted in Chapter 14) after funding rather than self-manufacturing collector boxes during your first campaign.
+
+---
+
+#### 16.4 Pledge Managers, Late Pledges, Recurring Devlogs & Design-Tier Creep
+
+Between 2024 and 2026, the post-campaign ecosystem consolidated violently: **Kickstarter** absorbed pledge management, **Gamefound** bought **Indiegogo** (July 24, 2025), and **BackerKit** repositioned as an end-to-end launch platform.
+
+##### 2026 Platform & Pledge Manager Comparison
+
+| Platform / Tool | Core Crowdfunding Fee | External Pledge Manager Fee | Post-Campaign / Payment Features (Dec 2026) | Notable Strategic Trade-Off |
+| :--- | :--- | :--- | :--- | :--- |
+| **Kickstarter** *(Native Late Pledges + PM)* | **5%** + **3% + \$0.30** US *(5% + \$0.08 <\$10)* | **\$0 base fee**; **5% + 3% + \$0.30** on PM add-ons/ship/late pledges | Native **Pledge Manager** (May 2025), **Tariff Manager** (US-only, Apr 2025), **Pledge Over Time** (3 inst., \$125+ US), **EU/UK VAT** default (Aug 2025; opt-out Apr 2026), **Shopify app** & self-serve add-ons (2026) | Largest audience (**26M+ backers**, 3,464 live campaigns Oct 2026); 25 creator countries; no PayPal; **no reserve hold** (`Disclosed Actual`, [Kickstarter PM, Aug 2026](https://updates.kickstarter.com/built-with-creators-how-kickstarters-pledge-manager-has-grown-since-launch/); [TCF, Nov 2026](https://www.tcf.team/blog/indiegogo-vs-kickstarter)) |
+| **BackerKit** *(Crowdfunding + PM)* | **5%** + **2.9% + \$0.30** US *(PM campaign fee waived; **5%** on PM txns)* | **2.00%→1.10%** tiered campaign fee\* + **3.5%** PM txn fee + Stripe | Claims **"15% more raised on average"** via add-ons/pre-orders; 90% in-house support; **\$99** Launch email fee (free if native); failed-payment recovery surveys | Best-in-class support & multi-SKU ops, **expensive for low post-campaign video game volume** (`Disclosed Actual`, [BackerKit PM Pricing](https://www.backerkit.com/pricing/pledge_manager); [BackerKit Pricing](https://www.backerkit.com/pricing)) |
+| **Gamefound / Indiegogo** *(Unified Stack)* | **5%** + **3% + \$0.20** *(Adyen on IGG post-Oct 2025)* | **\$0 base fee**; **5% + 3% + \$0.20** per collected txn | **Stretch Pay** (2–10 installments), **19 payment methods** (iDEAL, BLIK, Klarna), **Stable Pledge** (full refund if shipping >+10%); IGG **37 countries** & goal-free **Express** (Feb 2026) | IGG retired flexible funding **Oct 16, 2025**, holds **5% reserve for 180 days**, and **paused EU VAT Aug 4, 2026**; tiny live volume vs. KS (224 vs. 3,464) (`Disclosed Actual`, [Gamefound Fees, Aug 2026](https://help.gamefound.com/article/284-fees-for-projects-funded-on-gamefound); [Gamefound Blog, Jul 2025](https://gamefound.com/en/blog/post/gamefound-acquires-indiegogo); [TCF, Nov 2026](https://www.tcf.team/blog/indiegogo-vs-kickstarter)) |
+| **PledgeBox** *(External PM Only)* | N/A | **\$0 base fee**; **3%** on upsells/survey charges + Stripe | Free surveys for address/SKU capture; add-on/pre-order storefront; lower barrier for small creators | Cheaper fee floor than BackerKit on small campaigns; weaker organic marketplace discovery than KS/Gamefound (`Disclosed Actual`, [PledgeBox, Dec 2025](https://www.pledgebox.com/post/crowdfunding-for-video-games)) |
+
+*\*BackerKit tiered external campaign fee (published April 1, 2021): `2.00%` up to \$50K, `1.85%` (\$50K–\$100K), `1.70%` (\$100K–\$250K), `1.55%` (\$250K–\$500K), `1.40%` (\$500K–\$1M), `1.25%` (\$1M–\$2.5M), `1.10%` (\$2.5M+); capped at `$5/backer` if average pledge exceeds `$250`.*
+
+##### Worked Pledge Manager Fee Trap: \$100K Base + \$30K Post-Campaign Volume
+
+Suppose a **\$100,000** Kickstarter video game collects **\$20,000** in post-campaign add-ons/late pledges (**+20% lift**, inside the agency **10%–25%** benchmark and near BackerKit's **15%** average) plus **\$10,000** in collected shipping (**\$30,000 total**, **500 transactions** at \$60 avg; `Illustrative Model`, verified via `verify_ch16.py`):
+
+| Pledge Manager Option | Base Campaign Fee | Post-Campaign % Fee + Processing | Total PM Cost (USD) | % of \$30K Post-Camp |
+| :--- | :---: | :---: | :---: | :---: |
+| **PledgeBox** *(3% on \$20K upsells only)* | \$0.00 | \$600 + \$1,020 Stripe (`2.9%+$0.30`) | **\$1,620.00** | 5.40% |
+| **PledgeBox** *(3% on all \$30K collected)* | \$0.00 | \$900 + \$1,020 Stripe (`2.9%+$0.30`) | **\$1,920.00** | 6.40% |
+| **Gamefound Native** *(if launched on GF)* | \$0.00 | \$1,500 (`5%`) + \$1,000 (`3%+$0.20`) | **\$2,500.00** | 8.33% |
+| **BackerKit Native** *(if launched on BK)* | \$0.00 | \$1,500 (`5%`) + \$1,020 Stripe | **\$2,520.00** | 8.40% |
+| **Kickstarter Native PM** *(KS-launched)* | \$0.00 | \$1,500 (`5%`) + \$1,050 (`3%+$0.30`) | **\$2,550.00** | 8.50% |
+| **BackerKit External PM** *(KS-launched)* | **\$1,925.00**\* | \$1,050 (`3.5%`) + \$1,020 Stripe | **\$3,995.00** | **13.32%** |
+
+*\*Assessed on \$100K gross (`$50K×2.00% + $50K×1.85%`); on \$95K collected it drops slightly to \$1,832.50 (total \$3,902.50).*
+
+**Key Senior PM Insight:** On pure fees, **BackerKit External PM costs \$1,445 *more* than Kickstarter Native PM** at \$30K post-campaign volume—and only **breaks even once post-campaign volume exceeds \$120,312.50** on a \$100K base (`$1,925 ÷ (8.0% - 6.4%)`)! For most digital/light-physical indie games, **Kickstarter Native PM** (keeping backers inside one login with built-in EU/UK VAT + Tariff Manager) or **PledgeBox** wins cleanly on cost, unless you need BackerKit's dedicated backer support queue, custom failed-pledge recovery, or complex multi-wave SKU logic.
+
+##### Recurring Community Funding: Patreon, Ko-fi & Buy Me a Coffee (2026 Economics)
+
+Unlike Kickstarter's one-shot spike, recurring platforms monetize monthly devlogs, alpha builds, or art packs. However, **2025–2026 fee hikes and Apple's iOS cut fundamentally altered take-home math**:
+
+- **Patreon's August 4, 2025 Reset & iOS Trap:** New pages published after August 4, 2025 pay a flat **10% platform fee** + `2.9% + $0.30` US card processing + `2.5%` FX + `$0.25` direct deposit (`Disclosed Actual`, [Patreon Fees Overview, Nov 2026](https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview)). Legacy creators (5% Founders / 8% Pro / 11% Merch) keep old rates **only** if never unpublished—even briefly! All legacy billing migrated to subscription billing by **November 1, 2026**. Worse, eligible purchases inside **Patreon's iOS app incur Apple's 30% App Store fee** *plus* Patreon's 10% platform fee (no Stripe fee) and a **75-day payout hold** ([Patreon iOS Docs, Nov 2026](https://support.patreon.com/hc/en-us/articles/27991664769677-How-iOS-in-app-purchases-work-on-Patreon); [Built by Foundry, Sep 2026](https://www.builtbyfoundry.io/blog/patreon-vs-ko-fi-2026-same-1000-month-189-or-101)). Always direct fans to **web checkout** (or enable Patreon's default iOS markup option so iOS buyers absorb Apple's cut!).
+- **Ko-fi's Quiet Default Change:** New creators start on **Standard (5% on everything including tips)** to unlock supporter-only posts; switching off Standard (**Free**) restores **0% on one-off tips** but removes gated posts! **Ko-fi Gold (`$12/mo`, annual retired)** removes the 5% fee across all revenue—**breaking even at \$240/month**—but subscribe *before* opening memberships, as pre-Gold Stripe memberships stay locked at 5% and Standard must be manually toggled off ([Built by Foundry, Sep 2026](https://www.builtbyfoundry.io/blog/patreon-vs-ko-fi-2026-same-1000-month-189-or-101)).
+- **Buy Me a Coffee (BMC):** Flat **5%** platform fee + Stripe `2.9% + $0.30` + `0.5%` subscription surcharge + `0.5%` payout surcharge (no monthly plan to eliminate the 5%; [Built by Foundry, Dec 2026](https://www.builtbyfoundry.io/blog/ko-fi-vs-buy-me-a-coffee-2026-899-or-853-same-1000-month)).
+
+| Platform Plan | Monthly Scenario: `200 × $5 = $1,000/mo` *(Net / %)* | Monthly Scenario: `500 × $10 = $5,000/mo` *(Net / %)* | Key Operational Note |
+| :--- | :---: | :---: | :--- |
+| **Ko-fi Gold** (`$12/mo` + Stripe) | **\$899.00** *(89.9%)* | **\$4,693.00** *(93.9%)* | Best margin above \$240/mo; you handle VAT/disputes |
+| **Ko-fi Standard** (`5%` + Stripe) | **\$861.00** *(86.1%)* | **\$4,455.00** *(89.1%)* | Lowest friction <\$240/mo with gated devlogs |
+| **Buy Me a Coffee** (`5%`+Stripe+`1%` add'l) | **\$851.00** *(85.1%)* | **\$4,405.00** *(88.1%)* | Clean UX; no fee-waiver tier |
+| **Patreon Legacy Pro** (`8%`+proc+`$0.25`) | **\$830.75** *(83.1%)* | **\$4,304.75** *(86.1%)* | Pre-Aug 4, 2025 accounts only; **never unpublish!** |
+| **Patreon Standard** (`10%`+proc+`$0.25`) | **\$810.75** *(81.1%)* | **\$4,204.75** *(84.1%)* | Smart declined-card retries, VAT handling, video host |
+| **Patreon iOS (if absorbed)**\* | **\$600–\$630** *(60%–63%)* | **\$3,000–\$3,150** *(60%–63%)* | **\$370–\$400/mo** lost per \$1K unless marked up on iOS! |
+
+*\*Range reflects whether Patreon's 10% applies to gross (`$600`) or post-Apple net (`$630`); Patreon's fee table notes creators should leave markup enabled by default (`Illustrative Model`, verified via `verify_ch16.py`; matches [Built by Foundry, Sep 2026](https://www.builtbyfoundry.io/blog/patreon-vs-ko-fi-2026-same-1000-month-189-or-101) to the cent on web rates).*
+
+**Strategic Reality Check for Indies:** Recurring devlog platforms work superbly for **long-tail cult solo/duo studios**—most famously *Bay 12 Games* (*Dwarf Fortress*), which launched Patreon in 2015 and compounded community patronage to **~\$165,000/yr in 2022 (~`$975,000` over a decade)** before its Steam release exploded past **\$7.2 million** in weeks (`Disclosed Actual`, [Game Developer, 2023](https://www.gamedeveloper.com/business/bay-12-games-has-earned-over-7-2-million-since-launching-dwarf-fortress)). For a standard 12-to-24-month indie PC game, however, monthly patrons expect *monthly playable builds and devlogs*, turning engineering time into community content production for typically **\$300–\$2,000/month**—far better deployed as a zero-expectation **Ko-fi tip link** while concentrating development on a Steam launch.
+
+##### Backer "Design-Tier Creep" & Stretch-Goal Forensics
+
+The silent killer of funded video game campaigns is **under-priced scope disguised as rewards**:
+
+- **Custom Backer Content Traps:** Selling *"Design a boss / NPC / questline for \$500–\$2,500"* sounds like pure margin, yet each custom character requires concept art, backer email approvals (often months of back-and-forth), animation rigging, narrative integration, localization, and QA—easily costing **\$2,000–\$10,000+ in loaded studio hours**. Even Team Cherry's 2014 *Hollow Knight* backer character *Steel Assassin Sharpe* was cut from the original game and only scheduled for *Silksong*'s free *Steelslayer* expansion announced **December 23, 2026—12 years later** (`Disclosed Actual`, [Wikipedia, Dec 2026](https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong)).
+- **Stretch-Goal Debt:** *Shovel Knight* spent **nearly six years post-launch** (to December 2019) delivering three boss campaigns and *Showdown*. *Bloodstained* canceled its **\$5M roguelike dungeon** stretch goal in 2020 ([PC Games Insider, 2020](https://www.pcgamesinsider.biz/news/70616/bloodstained-ritual-of-the-night-bails-on-5m-kickstarter-stretch-goal-pledge/)). *Mighty No. 9* committed to 8+ platforms (PC, PS3/PS4, X360/X1, Wii U, 3DS, Vita) that fractured engineering across porting partners. Indie RPG *Witchmarsh* became a cautionary decade-long delay trying to honor **12 bespoke playable investigators** with branching dialogue ([Witchmarsh BackerKit Updates](https://witchmarsh.backerkit.com/hosted_preorders/project_updates)).
+- **The Senior PM Fix — Universal, Low-Engineering Stretch Goals:** Follow *Foolish Mortals*' principle ([Indie Bandits, 2023](https://indiebandits.com/2023/06/12/how-to-run-a-successful-kickstarter/)): **only offer stretch goals that benefit 100% of backers** (not single-language localizations) and cost **fixed, predictable contractor cash**—extra soundtrack tracks, voice-acted lines, cosmetic palettes, photo mode, or museum galleries—*never* new game modes, multiplayer netcode, or additional console ports until you have signed quotes covering **2× the engineering estimate**. Cap high-tier "creative input" rewards strictly to **naming pools, portrait frames, pet skins, or flavor-text gravestones** with explicit studio veto clauses and submission deadlines.
+
+---
+
+#### 16.5 Equity Crowdfunding & Fan-Investment Pitfalls (Fig, Republic & SEC Reg CF)
+
+Whenever reward crowdfunding feels too small, founders ask: *"What if we just sell shares or revenue share directly to fans?"* Empirical history answers bluntly: **for 99% of 1–5 person indie studios, equity crowdfunding is strictly worse than reward crowdfunding, publisher deals, or grants.**
+
+##### Fig's Rise, Republic Acquisition & Shutdown (2015–2023)
+
+Launched in August 2015 by former Double Fine COO Justin Bailey, **Fig** pioneered hybrid reward + unaccredited securities investing via SEC Regulation A+ "Fig Gaming Shares" tied to single-game revenue shares. Its golden-era roster looked dazzling: *Outer Wilds* (**220%** investor return), *Phoenix Point* (**255%**), and *Kingdoms & Castles* (**300%**), averaging **118%** returns across early payouts (`Disclosed Actual` company claims, [GamesIndustry.biz, Apr 2020](https://www.gamesindustry.biz/republic-acquires-fig)). Yet structural cracks appeared fast:
+
+- **M&A Conflict:** When Microsoft acquired Double Fine, *Psychonauts 2*'s ongoing sales-linked payouts converted into a one-time fixed buyout; when Embracer Group acquired Gearbox, Gearbox dropped reserved Fig investments ([PC Gamer, May 2023](https://www.pcgamer.com/crowdfunding-website-fig-is-no-more/)).
+- **Platform Pivot & Liquidation:** **Republic acquired Fig in April 2020**, redirecting it toward broader startup/hardware offerings—most notoriously the *Intellivision Amico* microconsole (whose SEC Reg A+ offering sought up to **\$13.76M** with **\$201,000** in estimated offering expenses alone; [SEC EDGAR Filing](https://www.sec.gov/Archives/edgar/data/1658966/000121390020032092/ea128494-1aa7_figpublishing.htm)). On **May 28, 2023**, Republic **permanently shut down the Fig website**, absorbing residual obligations into Republic ([PC Gamer, May 2023](https://www.pcgamer.com/crowdfunding-website-fig-is-no-more/)). No dedicated, scaled video game equity crowdfunding platform has replaced it as of December 2026.
+
+##### US SEC Regulation Crowdfunding (Reg CF): Legal & Accounting Realities (2026)
+
+Issuing securities to US retail fans generally requires **SEC Regulation Crowdfunding (Reg CF)**—an expensive, heavily regulated capital-markets process (`Disclosed Actual`, [SEC Reg CF Issuer Guide](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/regulation-crowdfunding-guidance-issuers)):
+
+- **Eligibility & Caps:** **US-organized entities only** (non-US indies must form a US parent C-Corp); **\$5,000,000** 12-month rolling max; must run exclusively through **one** SEC/FINRA-registered portal (Wefunder, StartEngine, Republic). Non-accredited investors face annual limits (`greater of $2,500 or 5%` if income/net worth `<$124K`; `10%` capped at `$124K` otherwise).
+- **3-Tier Financial Statement Regime:** `≤$124,000`: officer-certified financials + tax returns. `$124,001–$618,000`: **independent CPA review** (commonly **\$7,500–\$15,000** for two years of GAAP financials). `>$618,000`: **CPA audit** (**\$25,000–\$60,000+**), *except* first-time Reg CF issuers raising up to **\$1,235,000** may use CPA-reviewed statements ([SEC Reg CF Issuer Guide](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/regulation-crowdfunding-guidance-issuers); [Beancount Guide, May 2026](https://beancount.io/blog/2026/05/18/regulation-crowdfunding-section-4a6-startups-raise-5-million-public-form-c-sec-funding-portals-safe-notes-bookkeeping-guide)).
+- **Ongoing Compliance & Ad Restrictions:** Must file **`Form C`** on EDGAR, **`Form C-U`** progress updates, and annual **`Form C-AR`** within **120 days** of fiscal year-end until filing 1 report with `<300` holders of record or 3 reports with `≤$10M` assets (`Form C-TR` exit). Rule 204 strictly restricts advertising offering terms outside portal links—violating it creates **investor rescission liability**.
+
+##### Worked \$250,000 Raise Comparison: Reg CF vs. Digital Kickstarter
+
+Comparing a **\$250,000** headline raise across **Wefunder**, **StartEngine**, and a **Digital Kickstarter** (`Illustrative Model`, verified via `verify_ch16.py`; platform fee actuals from [Crowdfunded Wealth, Oct 2026](https://www.crowdfundedwealth.com/reviews/wefunder-review) and [Angel Investors Network, Jun 2026](https://angelinvestorsnetwork.com/capital-raising/startengine-review-2026-equity-crowdfunding-platform)):
+
+| Metric (\$250,000 Gross Raise) | Wefunder (Reg CF) | StartEngine (Reg CF) | Digital Kickstarter (`$50` avg) |
+| :--- | :---: | :---: | :---: |
+| Platform Commission + Setup | \$19,750 *(`7.9%` cash)* | \$31,250 *(`8.5%` mid of `7–10%` + `$10K`)* | \$11,875 *(`5%` on \$237.5K coll.)* |
+| Payment Processing / Dropped Pledges | Investor pays `2%–5.5%` | Investor pays `3.5%` (cap \$700) | -\$12,500 drop; -\$8,550 Stripe |
+| Legal / Form C + CPA Review (Yr 1) | -\$25,000 *(`$15K` legal + `$10K` CPA)* | -\$25,000 *(`$15K` legal + `$10K` CPA)* | \$0 (marketing -\$10K; supp. -\$2.5K) |
+| **Year-1 Net Cash Before Income Tax** | **\$205,250** *(82.1%)* | **\$193,750** *(77.5%)* | **\$204,575** *(81.8%)* |
+| 3-Yr Ongoing Admin / Transfer Agent | -\$3,000 *(`$1K/yr` max)* | -\$10,500 *(`$3.5K/yr` est.)* | \$0 |
+| **3-Year Net Cash Before Income Tax** | **\$202,250** *(80.9%)* | **\$183,250** *(73.3%)* | **\$204,575** *(81.8%)* |
+| **Equity Dilution & Tax Status** | **Dilutes studio** (+ no tax on cap. contrib.) | **Dilutes studio + `2%` warrant!** (+ cap. contrib.) | **0% equity diluted** *(ordinary taxable income!)* |
+
+*Note the subtle tax trade-off: **equity Reg CF proceeds are non-taxable capital contributions**, whereas Kickstarter rewards are **ordinary taxable income** ([Blue Cloud CPA, Dec 2026](https://bluecloudcpa.com/guides/small-business-crowdfunding-kickstarter-income-tax)). Even so, a break-even indie studio burning \$204K on development payroll/contractors in the same tax year neutralizes most corporate income tax—keeping 100% ownership **and** banking 4,750 paying pre-launch fans!*
+
+##### Cap-Table Pollution & Secondary Illiquidity
+
+Two final traps kill equity crowdfunding for growth-oriented studios ([GrowthTurbine, May 2026](https://growthturbine.com/blogs/venture-capital-vs-equity-crowdfunding-cap-table-dilution); [Angel Investors Network, Jun 2026](https://angelinvestorsnetwork.com/capital-raising/startengine-review-2026-equity-crowdfunding-platform)):
+
+1. **Cap-Table Pollution Killing Publishers & M&A:** Placing 500–2,000 retail shareholders directly onto your common-stock ledger scares off institutional VCs, strategic acquirers, and corporate publishers—chasing down hundreds of retail signatures for charter amendments or asset sales is operationally crippling, and crossing **2,000 holders of record** (or 500 non-accredited) risks **Exchange Act §12(g) public reporting**! Even if using an **Investment Company Act Rule 3a-9 SPV** (single-line LLC co-issuer; [SEC Reg CF Issuer Guide](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/regulation-crowdfunding-guidance-issuers)), founders still absorb annual Form C-AR filings, K-1 admin, and perpetual investor-relations drag from fans who check quarterly reports like day traders.
+2. **Brutal Secondary Illiquidity:** Reg CF shares carry a **12-month statutory resale lockup**. Even on *StartEngine Secondary* ATS, round-trip transaction fees hit **8.5%** (`3.5%` buyer + `5%` seller), trades clear in **30+ days** with no execution guarantee, and historical portfolio exit rates sit around **1.2%** (`Third-Party Estimate`, [Angel Investors Network, Jun 2026](https://angelinvestorsnetwork.com/capital-raising/startengine-review-2026-equity-crowdfunding-platform)). Selling illiquid startup equity in a hit-driven single-game studio to unsophisticated fans invites intense community backlash whenever a project misses schedule or pivots.
+
+**Quick Capital-Routing Key** (choosing the lowest-friction funding rail by stage):
+- **Pre-vertical-slice runway:** Self-fund, grants, or micro-funds (skip both Kickstarter and Reg CF).
+- **Multi-year cult solo sim or mod tool:** Ko-fi Gold or web-first Patreon (avoid Apple's 30% iOS fee).
+- **Playable vertical slice + 1,000–8,000+ followers:** 30-day digital-first Kickstarter (finishing fund + Steam wishlist halo).
+- **Hardware or collector merch SKU:** Post-launch *Fangamer*, *Makeship*, or *Limited Run Games* licensing (avoid tariff exposure).
+- **\$500K–\$2M+ full development budget:** Publisher, angel, or Early Access (skip Reg CF cap-table pollution).
+
+---
+
+#### 16.6 Senior PM Execution Tools: Crowdfunding Go/No-Go Scorecard & Reward-Tier Margin Worksheet
+
+##### Tool 1: 12-Criterion Crowdfunding Go/No-Go Scorecard (60 Points)
+
+Score each item honestly **0–5** (`0` = absent / critical blocker; `3` = partial; `5` = verified with evidence) **60 days before opening your pre-launch page**:
+
+| # | Gate Criterion | 0 Points (Stop Sign) | 3 Points (Borderline) | 5 Points (Launch-Ready) | Score |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| 1 | **Playable Build & GIFs** | Concept art / CGI only | Short gameplay clip, no demo | Release-quality vertical slice + public demo | /5 |
+| 2 | **Pre-Launch List Capacity** | <500 total followers | Covers 15%–29% Day-1 goal | Covers **≥40%** Day-1 goal (e.g., 12% KS follow) | /5 |
+| 3 | **Steam Page & AppID** | No Steam page yet | Live page, <2K wishlists | Confirmed AppID + ≥5K–10K wishlists | /5 |
+| 4 | **Campaign Duration Lock** | Planned 45–60 days | Unsure | **≤30 days** (Steamworks key compliance) | /5 |
+| 5 | **Goal Calibration** | Full dream dev budget | Stretch-dependent survival | Ships cleanly at **100% funded** (after cuts) | /5 |
+| 6 | **Fee & Drop-Off Buffer** | Models 100% of green bar | Deducts 8% KS+Stripe only | Models **5% drop + 5% KS + 3.5%–5% FX** | /5 |
+| 7 | **Physical Fulfillment Hygiene** | Custom factory boxes, raw guess | Flat shipping table quoted | **Digital-only** OR DDP/3PL quotes + tariff pad | /5 |
+| 8 | **Calendar-Year Tax Plan** | Dec launch, cash-basis, no CPA | Aware, informal reserve | **Q1–Q2 launch** OR accrual/§451(c) CPA review | /5 |
+| 9 | **Reward & Tier Scope Cap** | Open-ended NPC/boss promises | Capped tiers, no veto text | Strict cosmetic/name pools + studio veto | /5 |
+| 10 | **Stretch-Goal Discipline** | Ports/netcode at +\$20K | Mixed tiers, loose quotes | **Universal**, low-risk, 2× cost-buffered | /5 |
+| 11 | **Creator / Press Readiness** | Cold launch, no outreach | 5–10 small contacts | Demo keys sent 2–4 wks pre-launch + press kit | /5 |
+| 12 | **Anti-Scam & Admin Plan** | Uncapped \$10K joke tier | Basic FAQ | Tier caps (prevents *Lawn Mowing Sim 2* drop) + Steam review plan | /5 |
+
+**Decision Thresholds:** **`48–60` = Green Light** (proceed to launch checklist); **`36–47` = Conditional Hold** (delay 60–90 days to grow followers, strip physical SKUs, or lock CPA/demo); **`0–35` = Red Light / Pivot** (skip Kickstarter; route effort to Steam Next Fest, Early Access, publisher pitching, or cultural grants).
+
+##### Tool 2: Copyable Reward-Tier Unit-Margin & Scope-Risk Worksheet
+
+Use this worksheet (`Illustrative Model` rows populated for an indie action-RPG; replace numbers with factory quotes before locking tiers—remember **tiers become permanently locked once a single backer pledges**!):
+
+| Tier Name | Price | Format | BOM / Direct Cost | Freight + Tariff (20% US Base) | Ship Gap *(Actual − Charged)* | KS+Stripe+PM *(US 8%+\$0.30)* | Dev Hrs *(Loaded @ \$50/hr)* | **Net Margin (\$ / %)** | Hard Cap | Risk |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| *Supporter (Credits)* | \$10 | Digital | \$0.00 | \$0.00 | \$0.00 | \$1.10 | 0.02 hr (\$1) | **\$7.90** *(79%)* | None | Low |
+| *Core Game Key* | \$25 | Digital | \$0.00 | \$0.00 | \$0.00 | \$2.30 | 0.00 hr (\$0) | **\$22.70** *(91%)* | None | Low |
+| *Deluxe Digital (OST+Art)* | \$45 | Digital | \$0.00 | \$0.00 | \$0.00 | \$3.90 | 0.00 hr (\$0) | **\$41.10** *(91%)* | None | Low |
+| *Pet / Gravestone Name* | \$150 | Digital | \$0.00 | \$0.00 | \$0.00 | \$12.30 | 0.50 hr (\$25) | **\$112.70** *(75%)* | 50 | Low |
+| *Collector Box (Self-Mfg)* | \$100 | Physical | \$18.00 | \$6.66 | \$6.50 | \$10.30\* | 0.50 hr (\$25) | **\$33.54** *(34%)*\* | 1,000 | **HIGH** |
+| *Custom Boss NPC* | \$1,000 | Digital | \$0.00 | \$0.00 | \$0.00 | \$80.30 | **40+ hr (\$2,000)** | **-\$1,080.30** *(-108%!)* | 0 *(CUT)* | **FATAL** |
+| `[Your Tier]` | `$___` | `Dig/Phys` | `$___` | `$___` | `$___` | `$___` | `___ hr` | `$___ (___%)` | `___` | `L/M/H` |
+
+*\*Note: Self-manufactured `$100` Collector Box assumes `$4.50` freight + `60% US × $18 × 20% = $2.16` blended tariff (`$6.66`), plus `$8.30` US KS/Stripe and `$2.00` BackerKit 2.00% base fee (`$10.30`)—earning only **\$33.54** margin per unit (before any dropped-pledge share) and **turning negative** under a 145% tariff spike + freight overshoot! Always compare against licensing a zero-inventory partner post-launch.*
+
+##### Tool 3: Seven Non-Negotiable Launch & Post-Campaign Control Gates
+
+1. **Build the Audience First, Launch Second:** Never open Kickstarter hoping platform browse traffic saves a cold page—verify **≥30%–40% Day-1 goal coverage** from real KS followers or niche community channels before locking launch day.
+2. **Respect Steam's 30-Day & Review Rules:** Run **≤30 days**, hold a confirmed AppID before referencing Steam keys, cap `Release State Override` betas at ≤2,500 keys (use Steam Playtest above that), and **never** sell pre-release Steam keys in ongoing Late Pledges.
+3. **Default to Digital-Only (or Post-Launch Merch Partners):** Defer collector boxes, plushies, and vinyl to zero-inventory specialists (*Makeship*, *Fangamer*, *Limited Run Games*) until *after* product-market fit—unless your studio hires a dedicated logistics broker quoting DDP bulk freight and HTS tariffs.
+4. **Separate Shipping, VAT & Tariffs in the Pledge Manager:** Reward prices lock permanently upon backing; collect exact zone shipping, IOSS/EU/UK VAT, and US tariff surcharges (via Kickstarter Tariff Manager or BackerKit) post-campaign—and pass IOSS numbers electronically to prevent double-VAT courier holds.
+5. **Kill December Launches & Cash-Basis Surprises:** Run Q1–Q2 campaigns when possible so Year-1 payroll/development expenses offset advance-sales income; engage a CPA regarding **IRC § 451(c)** accrual deferral before spending campaign proceeds.
+6. **Price Pledge Managers by Breakeven, Not Brand:** Audit BackerKit's tiered campaign fee against **Kickstarter Native PM** (remember the **\$120K+ post-campaign breakeven** on a \$100K raise) and **PledgeBox** before migrating backers off-platform.
+7. **Reject Equity Crowdfunding for Core Indie Production:** Unless building a multi-game US C-Corp platform play with \$500K+ raised via a Rule 3a-9 SPV and dedicated securities counsel, stay completely off Reg CF—keep **100% of your cap table clean** for future publishers, strategic partners, and Game #2.
+
+---
+
+#### References
+
+- [Adam Webb — Kickstarter US Tariffs: What Creators Actually Pay in 2026 (Sep 29, 2026)](https://adamwebb.pro/blog/kickstarter-us-tariffs/)
+- [Angel Investors Network — StartEngine Review 2026: Honest Assessment for Investors (Jun 29, 2026)](https://angelinvestorsnetwork.com/capital-raising/startengine-review-2026-equity-crowdfunding-platform)
+- [ArtPlay — Bloodstained Kickstarter Ends at \$5.5M, All Goals Unlocked (Jun 13, 2015)](https://artplay.co.jp/en/news/bloodstained-kickstarter-result/)
+- [BackerKit — Crowdfunding Platform Plans & Pricing](https://www.backerkit.com/pricing)
+- [BackerKit — Pledge Manager Pricing Calculator](https://www.backerkit.com/pricing/pledge_manager)
+- [BackerKit Blog — Chapter 1: Dealing with Failed Payments](https://blog.backerkit.com/guides/post-campaign-guide/dealing-with-failed-payments/)
+- [BackerKit Help — Frequently Asked Questions (Dec 23, 2026)](https://help.backerkit.com/article/649-frequently-asked-questions)
+- [BackerTracker — Sea of Stars Kickstarter Record](https://www.backerkit.com/projects/sabotagestudio/sea-of-stars)
+- [Beancount — Regulation Crowdfunding: CPA Review & Audit Costs (May 18, 2026)](https://beancount.io/blog/2026/05/18/regulation-crowdfunding-section-4a6-startups-raise-5-million-public-form-c-sec-funding-portals-safe-notes-bookkeeping-guide)
+- [Blue Cloud CPA — Crowdfunding and Kickstarter Income: When It's Taxable (Dec 8, 2026)](https://bluecloudcpa.com/guides/small-business-crowdfunding-kickstarter-income-tax)
+- [Built by Foundry — Ko-fi vs Buy Me a Coffee 2026 Fees (Dec 6, 2026)](https://www.builtbyfoundry.io/blog/ko-fi-vs-buy-me-a-coffee-2026-899-or-853-same-1000-month)
+- [Built by Foundry — Patreon vs Ko-fi in 2026: \$189 or \$101 (Sep 30, 2026)](https://www.builtbyfoundry.io/blog/patreon-vs-ko-fi-2026-same-1000-month-189-or-101)
+- [CompaniesHistory — Crowdfunding Success Rate Statistics (Oct 16, 2026)](https://www.companieshistory.com/crowdfunding-success-rate/)
+- [Crowdfunded Wealth — Wefunder Review 2026: Fees and 2,912 Form C Filings (Oct 11, 2026)](https://www.crowdfundedwealth.com/reviews/wefunder-review)
+- [Fulfillrite — USA Tariffs: What Ecommerce & Kickstarter Brands Must Know (Jul 23, 2026)](https://fulfillrite.com/blog/usa-tariffs-what-ecommerce-kickstarter-brands-must-know/)
+- [Game Developer — Bay 12 Games Has Earned Over \$7.2M Since Launching Dwarf Fortress (2023)](https://www.gamedeveloper.com/business/bay-12-games-has-earned-over-7-2-million-since-launching-dwarf-fortress)
+- [GameDiscoverCo — What Worked for Video Game Crowdfunding in 2025? (Feb 10, 2026)](https://newsletter.gamediscover.co/p/what-worked-for-video-game-crowdfunding)
+- [Gamefound Blog — Gamefound Acquires Indiegogo (Jul 24, 2025)](https://gamefound.com/en/blog/post/gamefound-acquires-indiegogo)
+- [Gamefound Knowledge Base — Fees (Aug 10, 2026)](https://help.gamefound.com/article/284-fees-for-projects-funded-on-gamefound)
+- [GamesIndustry.biz — "Crowdfunding Is Fundamentally a Marketing and a Community Exercise" (Sep 25, 2026)](https://www.gamesindustry.biz/crowdfunding-is-fundamentally-a-marketing-and-a-community-exercise-what-developers-need-to-know-about-funding-a-game-with-kickstarter-in-2026)
+- [GamesIndustry.biz — Republic Acquires Fig (Apr 17, 2020)](https://www.gamesindustry.biz/republic-acquires-fig)
+- [Game World Observer — The Future of the Creators of Shovel Knight Depends on Mina the Hollower (Dec 2, 2025)](https://gameworldobserver.com/2025/12/02/the-future-of-the-creators-of-shovel-knight-is-uncertain-and-depends-on-the-success-of-their-next-game)
+- [GrowthTurbine — Venture Capital vs. Equity Crowdfunding: Cap Table & Dilution (May 20, 2026)](https://growthturbine.com/blogs/venture-capital-vs-equity-crowdfunding-cap-table-dilution)
+- [ICO Partners — Kickstarter & Video Games in 2025 (Feb 5, 2026)](https://medium.com/icopartners/kickstarter-video-games-in-2025-90f15c2fd7bd)
+- [IGN SEA — Fake Indiegogo Page for 'Coral Island' Collects Over US\$4,000 (Mar 12, 2021)](https://sea.ign.com/sea-indie-games/169685/news/indiegogo-scammers-making-money-off-ofindonesian-farming-simulator-coral-island)
+- [Indie Bandits — How to Run a Successful Kickstarter According to Indie Devs (Jun 12, 2023)](https://indiebandits.com/2023/06/12/how-to-run-a-successful-kickstarter/)
+- [Joe Starzyk CPA — Kickstarter Tax Issues: Is It Taxable?](https://starzykcpa.com/kickstarter-tax-issues-is-it-taxable/)
+- [Kickstarter — Coral Island Campaign Page](https://www.kickstarter.com/projects/coralisland/coral-island-reimagining-the-farm-sim-game)
+- [Kickstarter — Fees: United States](https://www.kickstarter.com/help/fees)
+- [Kickstarter — Hollow Knight Campaign Page](https://www.kickstarter.com/projects/11662585/hollow-knight)
+- [Kickstarter — Legal Center / Section 7 Fees](https://legal.kickstarter.com/)
+- [Kickstarter — Mighty No. 9 FAQ Page](https://www.kickstarter.com/projects/mightyno9/mighty-no-9/faqs)
+- [Kickstarter — Mina the Hollower Campaign Page](https://www.kickstarter.com/projects/yachtclubgames/mina-the-hollower)
+- [Kickstarter Blog — 2024 Was a Big Year for Games on Kickstarter (Feb 5, 2025)](https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/)
+- [Kickstarter Blog — Built With Creators: How Kickstarter's Pledge Manager Has Grown (Aug 18, 2026)](https://updates.kickstarter.com/built-with-creators-how-kickstarters-pledge-manager-has-grown-since-launch/)
+- [Kickstarter Blog — How To Reduce Tariff Costs: Tips for Kickstarter Creators (Feb 22, 2026)](https://updates.kickstarter.com/how-to-reduce-tariff-costs-tips-for-kickstarter-creators/)
+- [Kickstarter Blog — Video Games Are Leveling Up on Kickstarter (May 4, 2026)](https://updates.kickstarter.com/video-games-are-leveling-up-on-kickstarter/)
+- [MobileSyrup — Sabotage Wraps Sea of Stars Kickstarter (Apr 20, 2020)](https://mobilesyrup.com/2020/04/20/quebec-city-sabotage-sea-of-stars-canada-kickstarter/)
+- [Patreon Help Center — Creator Fees Overview (Nov 24, 2026)](https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview)
+- [Patreon Help Center — How iOS In-App Purchases Work on Patreon (Nov 9, 2026)](https://support.patreon.com/hc/en-us/articles/27991664769677-How-iOS-in-app-purchases-work-on-Patreon)
+- [PC Gamer — Crowdfunding Website Fig Is No More (May 29, 2023)](https://www.pcgamer.com/crowdfunding-website-fig-is-no-more/)
+- [PC Games Insider — Bloodstained Bails on \$5M Kickstarter Stretch Goal (Mar 4, 2020)](https://www.pcgamesinsider.biz/news/70616/bloodstained-ritual-of-the-night-bails-on-5m-kickstarter-stretch-goal-pledge/)
+- [PledgeBox — Crowdfunding for Video Games: Launch and Master Campaign (Dec 1, 2025)](https://www.pledgebox.com/post/crowdfunding-for-video-games)
+- [Reddit r/kickstarter — Pre-Launch Follower Conversion Dataset Discussion (Jan 22, 2025)](https://www.reddit.com/r/kickstarter/comments/1i6x81y/are_there_strong_statistics_around_followers_of/)
+- [Samit Patel — The First 48 Hours on Kickstarter: What Early Funding Predicts (Dec 22, 2026)](https://samitpatel.net/kickstarter-first-48-hours/)
+- [Scale Up Lab — Kickstarter Strategy Guide: Plan, Launch & Grow in 2026 (Sep 21, 2026)](https://www.thescaleuplab.com/blog/kickstarter-strategy-guide)
+- [SEC EDGAR — Fig Publishing, Inc. Form 1-A/A (Intellivision Amico Offering)](https://www.sec.gov/Archives/edgar/data/1658966/000121390020032092/ea128494-1aa7_figpublishing.htm)
+- [SEC.gov — Regulation Crowdfunding: Guidance for Issuers (Oct 16, 2024)](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/regulation-crowdfunding-guidance-issuers)
+- [Steam News — Foolish Mortals Kickstarter Live (Oct 8, 2022)](https://store.steampowered.com/news/app/1848440/view/3287089315693513102)
+- [Steam Page Analyzer — Famous Indie Game Development Budgets: Hollow Knight (Jun 25, 2026)](https://www.steampageanalyzer.com/blog/famous-indie-game-development-budgets)
+- [Steamworks Documentation — Steam Keys (Crowdfunding Rules)](https://partner.steamgames.com/doc/features/keys)
+- [Stonemaier Games — We Are Suing the Executive Branch (Apr 21, 2025)](https://stonemaiergames.com/we-are-suing-the-president/)
+- [Supreme Court of the United States — Learning Resources, Inc. v. Trump, 607 U.S. (Feb 20, 2026)](https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf)
+- [TCF — Indiegogo vs Kickstarter in 2026: Fees, Rules & Differences (Nov 1, 2026)](https://www.tcf.team/blog/indiegogo-vs-kickstarter)
+- [Trapster — Kickstarter for Video Games in 2026: Real Numbers and a Plan (Nov 16, 2026)](https://www.trapster.gg/blog/kickstarter-for-games)
+- [Wargamer — Supreme Court Tariff Ruling Brings Board Game Creators Relief (Feb 23, 2026)](https://www.wargamer.com/board-games/supreme-court-tariffs)
+- [Wikipedia — Foolish Mortals](https://en.wikipedia.org/wiki/Foolish_Mortals)
+- [Wikipedia — Hollow Knight: Silksong](https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong)
+- [Wikipedia — Mighty No. 9](https://en.wikipedia.org/wiki/Mighty_No._9)
+- [Wikipedia — Shovel Knight](https://en.wikipedia.org/wiki/Shovel_Knight)
+- [Witchmarsh — BackerKit Project Updates](https://witchmarsh.backerkit.com/hosted_preorders/project_updates)
+
+
+---
+
+### Chapter 17: Early Access vs. Straight-to-1.0 Lifecycle Economics — Genre Fit Matrices, Visibility Choreography, Pricing Ramps & The 1.0 Multiplier
+
+Deciding whether to launch on Steam in **Early Access (EA)** or hold until a **Straight-to-1.0** full release is not a scheduling preference—it is a one-way architectural commitment that reshapes your funding curve, algorithmic visibility budget, Steam Next Fest eligibility, review trajectory, pricing power, and community operations for the next two to five years. For small independent studios (1–5 developers with finite runway), few go-to-market errors are more expensive than entering Early Access for the wrong reason: running out of cash on a linear narrative game and expecting Steam players to finance completion, treating EA as a consequence-free "soft beta," or raising base price a week before 1.0 and accidentally locking out the launch discount.
+
+This chapter dissects Early Access versus Straight-to-1.0 economics through **December 29, 2026**. It audits Valve's official Steamworks rulebook—including the **February 2025 inactive Early Access warning banner** and the **February 2026 planned 1.0 date / Personal Calendar** rollout—builds an empirical **Genre × Early Access Fit Matrix**, quantifies the **1.0 Launch Multiplier** (and why four out of five graduates earn *less* at 1.0 than in EA month one), details the **30-day price-increase discount cooldown** trap, and compares **Python-verified 24-month lifecycle cashflow models** across systemic and linear games.
+
+> **Epistemic Labeling Note:** Throughout this chapter, figures are explicitly tagged as **`Disclosed Actual`** (first-party studio/publisher announcements, Valve Steamworks documentation, or official GDC disclosures), **`Third-Party Estimate`** (empirical catalog studies and analytics panels such as *GameDiscoverCo*, *Gamer of Passion*, *How To Market A Game*, *SteamDB*, *Gamalytic*, *Steam Page Analyzer*, and *Newzoo*), or **`Illustrative Model`** (explicitly parameterized studio P&L scenarios verified in Python for decision analysis). All platform rules and market events are verified current as of **December 29, 2026**.
+
+---
+
+#### 17.1 Official Steamworks Early Access Architecture & 2024–2026 Storefront Realities
+
+Steam Early Access launched on March 20, 2013, with 12 titles ([Jumbo Jelly, 2026](https://jumbojelly.com/glossary/early-access/)). Thirteen years later, it is a mainstream commercial lane—not an experimental corner of PC gaming. According to Valve's GDC 2025 Early Access presentation (`Disclosed Actual`, as reported by [WN Hub, 2025](https://wnhub.io/news/stores-and-publishing/item-47434) and [Playio, 2026](https://blog.playio.co/steam-early-access-guide)), **over 14,000 games** carry the Early Access designation (note that Valve's figure likely includes announced-but-unreleased Coming Soon EA pages; live purchasable snapshots count roughly **12,320** active EA store pages as of September 2026 per [Gamer of Passion, 2026](https://gamerofpassion.com/steam-early-access-study/)), **2,897 new games** launched into Early Access in 2024 alone (~14% of new Steam releases, historically hovering between 13% and 19%), and **28% of 2024's top-grossing new releases** began in Early Access.
+
+Yet the gap between *how developers imagine Early Access works* and *what Valve's documentation actually permits* has widened into a systemic hazard. Even Pocketpair's communications and publishing lead John Buckley (whose studio shipped *Palworld* into EA in January 2024 and graduated to 1.0 in July 2026) warned *GamesRadar+* in September 2026 that *"Early Access, essentially, has lost its meaning. People just buy an early access game like they buy a normal game and treat it like that's the game,"* adding that the most frequent abuse is *"We'll release it now because we need money"* ([GamesRadar+, 2026](https://www.gamesradar.com/games/survival/palworld-lead-worries-steam-early-access-has-lost-its-meaning-players-treat-it-like-a-normal-game-and-the-program-has-been-abused-for-a-lot-of-reasons/)).
+
+##### Valve's Official "What Early Access Is Not" Contract
+
+Valve's Steamworks Early Access documentation (`Disclosed Actual`, [Steamworks Early Access, 2026](https://partner.steamgames.com/doc/store/earlyaccess)) draws three bright legal and commercial boundaries before listing seven mandatory compliance rules:
+
+1. **Not Crowdfunding:** Valve states verbatim: *"Early Access is not a way to crowdfund development of your product. You should not use Early Access solely to fund development."* If your studio cannot finish the game when EA units sell far below forecast, Early Access converts a business shortfall into permanent reputational liability. (For true pre-sales development financing, see Chapter 16.)
+2. **Not Pre-Purchase:** Every buyer must receive a playable alpha or beta build worth its asking price *on day one*. Tech demos and concept prototypes belong in a private **Steam Playtest** (which can be paused or taken down) or an invite-only beta—never behind a paid Early Access Buy button.
+3. **Not "Advance Access":** Valve distinguishes Steam Early Access from **Advance Access** ([Steamworks Advance Access, 2026](https://partner.steamgames.com/doc/store/advancedaccess)), which other platforms confusingly call "early access"—a 3-to-7-day head start sold as a Deluxe-edition pre-purchase perk on an already finished game.
+
+Beyond those three exclusions, Valve enforces **seven mandatory operational rules** ([Steamworks Early Access, 2026](https://partner.steamgames.com/doc/store/earlyaccess)):
+
+| Rule # | Steamworks Requirement | Operational Trap / Consequence |
+| :---: | :--- | :--- |
+| **1** | Display Steam EA branding, current-state summary, EA FAQ link, and Q&A copy on **all third-party Steam-key storefronts** | Selling EA Steam keys on Humble, Fanatical, or a studio webshop without EA labeling violates distribution terms. |
+| **2** | **No specific promises** about future events, completion dates, or guaranteed features | Promising "Act 3 ships December 2027" in store copy violates Valve policy and fuels refund/review-bomb backlash when scope slips. |
+| **3** | EA must be available for sale on Steam **no later than** anywhere else | Prevents running paid EA on Epic/itch.io/direct website first while leaving Steam in Coming Soon (historic 2019–2020 exclusives like *Hades* and *Satisfactory* predated or negotiated around separate launch arrangements). |
+| **4** | Steam EA price **must not exceed** any other store or website | Blocks offering "cheaper direct supporter keys" that undercut Steam's EA list price. |
+| **5** | Disclose **known issues** upfront everywhere—especially save-breaking updates | Silent save wipes trigger severe review spikes (see Section 17.4). |
+| **6** | Require a **playable game** plus a **gameplay video trailer** | Concept art trailers without real gameplay fail review; unfinished concepts belong in Playtest. |
+| **7** | **Do not launch EA if finished** (only final bug testing remaining) | Abusing EA purely for "a second launch" violates rules and forfeits Next Fest / pre-launch polish upside. |
+
+##### The 2025–2026 Transparency Overhaul: Three Storefront Shifts
+
+Between February 2025 and October 2026, Valve introduced three structural changes that permanently alter Early Access risk management (`Disclosed Actual`):
+
+- **Automated 12-Month "Inactive Early Access" Warning Banner (February 2025):** Spotted by SteamDB and confirmed directly to *PC Gamer* by Valve on February 6, 2025 ([PC Gamer, 2025](https://www.pcgamer.com/software/platforms/steam-now-warns-you-if-that-early-access-game-youre-eyeing-up-has-been-abandoned-by-its-devs/); [Forbes, 2025](https://www.forbes.com/sites/jasonevangelho/2025/02/05/valve-warns-millions-of-steam-users-about-abandoned-games/)), Steam now pins a highlighted staleness notice directly above the Developer Questionnaire stating how many months or years have elapsed since the last update—and warning shoppers that *"The information and timeline described by the developers here may no longer be up to date."* Crucially, the notice triggers when **either** condition is met ([Steamworks Early Access, 2026](https://partner.steamgames.com/doc/store/earlyaccess)):
+  1. More than **12 months** have elapsed since a build was assigned to the **`default` branch** in Steamworks; **or**
+  2. More than **12 months** have elapsed since the developer posted an official **"update" type event** (*Major Update*, *Regular Update*, or *Patch Notes*).
+  - **The Beta-Branch Blind Spot:** Updates pushed solely to experimental/beta branches or YouTube devlogs do *not* reset the clock. *PC Gamer* highlighted *Heartbound* receiving beta-branch fixes four days prior while still displaying an *"over 13 months ago"* warning to casual store browsers ([PC Gamer, 2025](https://www.pcgamer.com/software/platforms/steam-now-warns-you-if-that-early-access-game-youre-eyeing-up-has-been-abandoned-by-its-devs/)). Small teams executing massive engine rewrites must ship periodic QoL/compatibility builds to `default` paired with Patch Notes events—or risk looking dead.
+- **Official Planned 1.0 Date Display & Personal Calendar (February–October 2026):** In February 2026, Valve added a dedicated **planned 1.0 release date / window picker** to the Steamworks Early Access tab, displaying the target graduation directly on the store page and feeding it into the **Steam Personal Calendar** (which exited Steam Labs on October 23, 2026) ([GamingOnLinux, 2026](https://www.gamingonlinux.com/2026/02/steam-early-access-games-can-now-have-a-planned-release-date-listed/); [PCGamesN, 2026](https://www.pcgamesn.com/steam/1-0-release-feature-for-early-access-games); [Trapster, 2026](https://www.trapster.gg/blog/best-time-to-release-a-game)). Valve warned developers candidly: *"Just because this feature exists, does not mean you should or must use it... use this date display only... when you have a very high degree of confidence."* Setting a date locks community expectations publicly—leaving it blank until scope is frozen is safer than slipping twice.
+- **Popular Upcoming Rework (June 2026):** Valve updated *Popular Upcoming* to *"better capture the most anticipated releases of the coming month,"* steering smaller/niche games toward the personalized *Personal Calendar* ([Trapster, 2026](https://www.trapster.gg/blog/best-time-to-release-a-game)). Combined, these shifts raise the visibility bar at both ends of the EA funnel while exposing stagnant EA projects to instant shopper rejection.
+
+```mermaid
+flowchart LR
+    CS["Coming Soon Page (min 14 days)"] --> PT["Steam Playtest / Free Demo (reversible)"]
+    PT --> NF["Steam Next Fest (ONE-SHOT before any release)"]
+    NF -->|"Path A: Straight-to-1.0"| V1S["Full Release 1.0 (full homepage visibility)"]
+    NF -->|"Path B: Early Access"| EA["EA Launch (EA tab + WL email, NO Next Fest later)"]
+    EA --> LOOP["Active Dev Loop (default branch + Update Events)"]
+    LOOP -->|"Gap > 12 mo"| WARN["Automated Staleness Warning Banner"]
+    WARN -->|"Push default build + Patch Notes"| LOOP
+    LOOP -->|"Feature Complete"| V1G["1.0 Graduation (IRREVERSIBLE, removes EA badge)"]
+    LOOP -->|"Discontinue (Option 1)"| NOEA["Valve Removes EA Tag (NO 1.0 visibility boost)"]
+    LOOP -->|"Discontinue (Option 2)"| DEL["Delisted From Steam (refund risk, no republish)"]
+```
+
+##### Empirical Graduation Rates, Abandonment & Time-in-EA Benchmarks (2026 Reconciliation)
+
+Internet folklore routinely claims *"75% of Early Access games are abandoned"*—a zombie statistic traced to a November 2014 EEDAR count taken when Steam Early Access was only 20 months old ([Gamer of Passion, 2026](https://gamerofpassion.com/steam-early-access-study/)). The most comprehensive public audit to date—*Gamer of Passion*'s **23,247-game Steam Early Access study** (store snapshot September 26, 2026, reconciled directly against Valve GDC 2025 disclosures, EEDAR 2014/2016, and *GameDiscoverCo* 2025; `Third-Party Estimate`)—reveals a much sharper, review-stratified reality:
+
+| EA Cohort / Review Tier (2013–2023 Entrants, `n = 14,597`) | Games | Reached 1.0 Full Release | Still in EA (Updated `<12 mo`) | Still in EA (Flagged `12+ mo` No Update) | Removed From Sale in EA (Min.) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Under 10 Reviews** | 4,456 | **30.8%** | 3.7% | **59.0%** | 6.5% |
+| **10–99 Reviews** | 5,540 | **51.7%** | 4.2% | **36.2%** | 7.9% |
+| **100–999 Reviews** | 2,977 | **67.1%** | 7.1% | **18.8%** | 7.0% |
+| **1,000+ Reviews** | 1,624 | **78.8%** | 11.1% | **6.4%** | 3.6% |
+| **All Reviewed (`10+` Reviews, Headline Cohort)** | **10,141** | **61%** | **6%** | **26%** | **7%** |
+| **All Entrants (Including `<10` Reviews)** | **14,597** | **51%** | — | — | — |
+
+*(Source: [Gamer of Passion, Oct/Dec 2026](https://gamerofpassion.com/steam-early-access-study/), Steam public snapshot Sept 26, 2026; `Third-Party Estimate`. Note that 404 of the 6,144 graduates—4% of the 10,141 cohort—were later removed from sale post-1.0, and removed counts are lower bounds due to snapshot gaps.)*
+
+Four empirical findings from this dataset directly govern studio planning:
+
+1. **The Storefront Looks Worse Than Outcomes—Because Winners Graduate Out:** On September 26, 2026, **6,989 of 12,320** active EA store pages (56.7% overall; **77%** of the 9,063 games in EA for 1+ year; **53%** of those with 10+ reviews) displayed Steam's 12-month staleness warning! That number alarms players because successful games *leave* the EA shelf while stalled games remain parked there indefinitely—and **more than 80%** of flagged titles are still being sold for money.
+2. **Commercial Traction Drives Graduation—Not Vice Versa:** Nearly **79%** of EA games with 1,000+ reviews reach 1.0, versus **31%** under 10 reviews. (Note: this is bidirectional, since graduation itself adds reviews, yet early sales clearly fund finishing.) Crucially, *How To Market A Game*'s 2023 VG Insights finding that *"90% of the 2016 class never shipped 1.0"* appears to have been an artifact of VG Insights tracking 1.0 dates reliably only from mid-2019 onward; *Gamer of Passion* reconciled 2019–2022 classes within ~1 percentage point while placing 2016 graduation at **55.0%** ([Gamer of Passion, 2026](https://gamerofpassion.com/steam-early-access-study/); [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-early-access-graduation)).
+3. **Duration & The Three-Year Decay Cliff:** Median EA duration for 2013–2020 reviewed graduates (within five years) was **315 days** (~10.5 months; IQR 140–642 days), with **84%** finishing within three years. Larger commercial games stay longer: for 2025 graduates selling 5,000+ early copies, *GameDiscoverCo* recorded a **437-day median** (mean **643 days**; [Playio, 2026](https://blog.playio.co/steam-early-access-guide)), matching *Gamer of Passion*'s **438-day median** for top-month-review 2025 graduates. If a game fails to ship 1.0 after **3 years**, only **20.7%** reach 1.0 over the next five years (falling to **13.5%** after 4 years and **9.3%** after 5 years—exceptions like *Valheim* at 5.6 years, *Caves of Qud* at 9.4 years, and *7 Days to Die* at 10.6 years notwithstanding).
+4. **The Chronic Time-Estimate Lie:** Among **5,294** active EA games (10+ reviews) with a readable store-page duration estimate, **~70%** promised "one year or less"—and by September 26, 2026, **71%** had already broken their own estimate ([Gamer of Passion, 2026](https://gamerofpassion.com/steam-early-access-study/)).
+
+> **Bottom Line for Small Teams:** Remember Valve's **discontinuation options** ([Steamworks Early Access, 2026](https://partner.steamgames.com/doc/store/earlyaccess)) if funding dies before 1.0: (1) if the game is playable and well-received, Valve can strip the EA tag *without* triggering 1.0 launch visibility (irreversible); or (2) delist the game permanently—forfeiting future republishing and risking forced refunds. Never launch EA assuming you can quietly "rewind" to Coming Soon; Steam explicitly forbids it ([Steamworks Release Options, 2026](https://partner.steamgames.com/doc/store/types)).
+
+---
+
+#### 17.2 Genre × Early Access Fit Matrix: Compounding Systems vs. Spoiler-Bound Stories
+
+As *GameDiscoverCo* observed in its May 2026 graduate analysis (summarized in [Playio, 2026](https://blog.playio.co/steam-early-access-guide)), **the surprise of a first-time playthrough only happens once**. Systemic games multiply in value every time a developer adds a biome, playable class, relic, or automation tier, turning existing EA buyers into returning evangelists who pull friends in. Content-bound, spoiler-sensitive games *cannibalize* their own climax when released incomplete: streamers broadcast Act 1, viewers move on permanently, and reviewers punish the unfinished ending.
+
+Empirical recovery odds reinforce the same divide. In Chris Zukowski's February 2025 scrape of Steam Early Access games (`Third-Party Estimate`, [How To Market A Game, 2025](https://howtomarketagame.com/2025/02/10/how-likely-are-you-to-overcome-a-failed-launch-so-youre-telling-me-theres-a-chance/)), **Open World Survival Craft** titles achieved a **24.47%** rate of reaching 1,000 reviews (23 games in his recovery cohort window), versus **6.71%** for **Roguelike Deckbuilders**, **5.43%** for **Management**, and **3.76%** for general **Simulation**. Zukowski's blunt December 2024 rule remains valid in late 2026: *"Do not do Early Access if you are making a linear game where once someone plays it, they don't want to play it again. And no, adding a level editor or a speedrunning leaderboard will not make enough people want to replay it"* ([How To Market A Game, 2024](https://howtomarketagame.com/2024/12/31/7-things-i-learned-about-steam-in-2024/)).
+
+##### Cross-Genre Early Access Suitability Matrix (2026 Benchmarks)
+
+| Genre / Subgenre | EA Fit Rating | Structural Reason (Replay vs. Exhaustion) | Verified Anchor Cases (EA → 1.0 Timeline & Scale) | Recommended Release Path |
+| :--- | :---: | :--- | :--- | :--- |
+| **Open-World Survival-Crafting** | **Tier S (Ideal)** | Infinite sandbox loop, server co-op virality, modular biome expansion, massive creator longevity. | ***Valheim*** (Feb 2021 → Sep 2026; **5.6 yrs**, **17M+ units** `Disclosed Actual`/reported); ***Palworld*** (Jan 2024 → Jul 2026; **2.5 yrs**); ***Subnautica*** (Dec 2014 → Jan 2018; **5.23M paid** `Disclosed Actual`, [GamesIndustry.biz, 2020](https://www.gamesindustry.biz/subnautica-has-sold-over-5m-copies)); ***Subnautica 2*** (EA May 2026; **2M units in 12 hrs**, **467K** Steam CCU `Disclosed Actual`/press, [Gematsu, 2026](https://www.gematsu.com/2026/05/subnautica-2-early-access-sales-top-two-million-in-12-hours)). | **Early Access** (once core gather-build-survive loop holds 10+ hrs). |
+| **Factory, Automation & Colony/City Sims** | **Tier S (Ideal)** | Combinatorial replayability, balance-sensitive math, community mod/blueprint ecosystems, low spoiler decay. | ***Satisfactory*** (Epic Mar 2019 / Steam Jun 2020 → Sep 2024; **5.5M EA**, **8M / \$185M+** post-1.0 `Third-Party Estimate`/investor); ***Against the Storm*** (Nov 2022 → Dec 2023; **1M+** Mar 2024, **1.5M+** Apr 2025 `Disclosed Actual`); ***Timberborn*** (Sep 2021 → Mar 2026; **4.5 yrs**); ***Factorio*** (Feb 2016 → Aug 2020; **4.4 yrs**). | **Early Access** (with experimental branch + regular systems patches). |
+| **Action Roguelites & Roguelike Deckbuilders** | **Tier S / A** | Run-based structure means players replay 50–200 hrs while new gods, cards, weapons, and bosses drop—high balance ROI. | ***Hades*** (Dec 2019 Steam → Sep 2020; **700K EA + 300K in 3 days** at 1.0); ***Hades II*** (May 2024 → Sep 2025; **16.6 mos**); ***Slay the Spire*** (Nov 2017 → Jan 2019; **200→400→200** launch days → **1.5M** by Mar 2019 `Disclosed Actual`); ***Slay the Spire 2*** (EA Mar 5, 2026; **\$24.99**, *PC Gamer* Best EA 2026). | **Early Access** (requires tight day-one game feel + telemetry balancing). |
+| **Co-Op Sandbox Horror / "Friendslop" & Crime Sims** | **Tier A (High Viral Fit)** | Cheap social chaos, TikTok/Twitch clip generation, low polish expectation if group voice/physics work day one. | ***Schedule I*** (EA Mar 24, 2025; **\$19.99**, **459,075** peak CCU Apr 6, 2025, [SteamDB, 2026](https://steamdb.info/app/3164500/charts/), est. **\$60M–\$125M+** gross `Third-Party Estimate`); ***Lethal Company*** (EA Oct 2023; **240,817** peak CCU); ***Escape the Backrooms*** (EA 2022 → 1.0 2025; **6M LTD** est., **+189%** 1.0 spike). | **Early Access** or **Cheap 1.0** (don't delay virality for years of art polish). |
+| **CRPGs & Modular Act-Based RPGs** | **Tier B (Studio-Trust Only)** | Extreme dialogue/branching cost means EA Act 1 acts as an expensive focus test—risks re-recording voice actors and player fatigue. | ***Baldur's Gate 3*** (Oct 2020 → Aug 2023; **2.5M EA** @ **\$59.99**, temporarily dipped `<75%` Steam reviews before surging to **15M+** / **20M+** by end 2025 `Disclosed Actual`/press). | **Straight-to-1.0** for indies; EA only if studio has prior IP + 2+ yrs runway. |
+| **Competitive Multiplayer / F2P Arena** | **Tier C (High Risk)** | Small indie queues starve quickly; `<1 hr` free-to-play reviewers punish unfinished depth against 5-to-8-year incumbent live services. | Cautionary: *Kingshunt* (F2P EA brawler suffered `<1 hr` negative review flood + update grindstone, [GameDiscoverCo, 2023](https://newsletter.gamediscover.co/p/the-state-of-quest-2-vr-games-2023)). | **Closed/Open Playtests** → **Full 1.0** with creator/server-launch surge. |
+| **Linear Narrative, Interactive Fiction & Visual Novels** | **Tier F (Avoid)** | Zero replay loop; cliffhanger endings earn *"unfinished"* negative reviews; creators burn the plot permanently during Act 1. | Cautionary hybrid: ***We Happy Few*** (2016 EA clash between procedural survival & linear story; pulled *off sale* Jan 2018 to finish story in private before Aug 2018 1.0!). | **Free Act-1 Demo → Next Fest → Straight-to-1.0.** |
+| **Deduction Mysteries, Short Puzzle & Cinematic Action** | **Tier F (Avoid)** | One-time "aha" discovery breaks completely if solved early online; 3-to-8-hr runtime offers no EA update hook. | Genre norm: *Outer Wilds*, *Return of the Obra Dinn*, and short puzzle hits preserve full spoiler embargo until 1.0 review embargo lifts (see our *Narrative & Adventure* and *Puzzle* monographs). | **Closed QA Playtest → Demo → Straight-to-1.0.** |
+
+##### Pixel-Grounded Case Comparisons: Two Archetypal Early Access Engines
+
+![Hades II isometric action-roguelite combat clearing in Erebus, Steam store screenshot](./screenshots/hades_ii_01.jpg)
+
+*Figure 17.1: **Hades II** (Supergiant Games — Steam Early Access May 6, 2024; Version 1.0 released September 25, 2025; Steam store screenshot, clean gameplay capture with no HUD overlay). Shown mid-combat inside a moonlit indigo-and-violet woodland clearing (Erebus): Melinoë sweeps a luminous cyan-and-magenta crescent blade slash that triggers two bright impact flashes against spectral foes, flanked by a dead tree draped in glowing magenta vines at center, a robed glowing-eyed enemy upper-left, pale claw-armed shades upper-right, and small green ghostly wisps rising from murky water at lower-right. Even during Early Access, Supergiant shipped visual polish and responsive run-to-run combat indistinguishable from a finished 1.0 indie—allowing the studio to hold **\$29.99** flat from EA day one through 1.0 ([RageQuit.gg, 2026](https://ragequit.gg/steam-charts/hades-ii/); [Supergiant Games, 2025](https://www.supergiantgames.com/blog/hades2-coming-sep25/)), ship three headline Major Updates (*Olympic*, *Warsong*, *Unseen*), and achieve **94 Metacritic (PC) / 95 (NS2) / 98 (NS)** and **99% OpenCritic recommend** ([Wikipedia, 2026](https://en.wikipedia.org/wiki/Hades_II)). Note also the sole blemish—criticism of the 1.0 true ending, which Supergiant patched with expanded scenes a month post-launch—proving that even tier-one studios keep narrative *conclusions* gated until 1.0.*
+
+![Satisfactory sprawling alien-planet factory showcase by Community Contributor Let's Game It Out, Steam store screenshot](./screenshots/satisfactory_01.jpg)
+
+*Figure 17.2: **Satisfactory** (Coffee Stain Studios — Epic Games Store Early Access March 19, 2019; Steam Early Access June 8, 2020; Version 1.0 released September 10, 2024; console release November 4, 2025; Steam store screenshot). Under a vivid magenta alien sky, a towering inverted-cone tornado of stacked conveyor belts rises from the center of a chaotic mega-factory surrounded by rows of billowing nuclear cooling towers, a pale sky-manta gliding overhead at upper-right, and foreground belts carrying glowing yellow-green rods and ore. Crucially, the upper-right overlay badge reads **`Community Contributor / Let's Game It Out`**, demonstrating *why* systemic factory sandboxes compound during multi-year Early Access: every major update inspires creators to break the physics and share absurd, viral screenshots that act as evergreen acquisition engines. By February 2024 (pre-1.0), Satisfactory had sold **5.5 million copies** (`Disclosed Actual`, [Game World Observer, 2024](https://gameworldobserver.com/2024/09/11/satisfactory-peaks-at-over-100k-ccu-launch)); at 1.0 it surged to **186,158 all-time peak Steam CCU** (`96.20%` positive, [SteamDB, 2026](https://steamdb.info/tag/1695/)) and reached **8 million copies / \$185M+ revenue** by October 2025 (`Third-Party Estimate`, [GAMES.GG, 2025](https://games.gg/news/coffee-stain-hits-700-million-in-sales/)), with its first paid DLC (*Core Values*) announced September 29, 2026 ([Wikipedia, 2026](https://en.wikipedia.org/wiki/Satisfactory)).*
+
+##### Two Cautionary Anti-Patterns: *We Happy Few* and *Kerbal Space Program 2*
+
+1. **The Genre-Mismatch Pivot — *We Happy Few* (2016–2018):** Compulsion Games launched its dystopian survival-procedural hybrid into Early Access and Xbox Game Preview in July 2016. Almost immediately, players asked *"Where is the story?"*—and when narrative director Alex Epstein replied that three interwoven linear stories were coming, community skepticism toward EA vaporware forced a painful retreat. Compulsion acknowledged *"you can't begin to balance a game until you know what all the systems are"* and *"we could not be fine-tuning the game if we were trying to manage a community of people, too"*—ultimately **pulling *We Happy Few* off sale in January 2018** before returning for its full August 2018 release after re-cutting ~15% of cinematics and adding ~40 audio flashbacks to stitch linear narrative beats onto procedural terrain ([PC Games Insider, 2018](https://www.pcgamesinsider.biz/interviews-and-opinion/67469/how-compulsion-developed-we-happy-few-on-early-access/); [Game Developer, 2018](https://www.gamedeveloper.com/design/how-early-access-shaped-the-narrative-structure-of-i-we-happy-few-i-)). *(Note: pulling an EA game off sale is even harder today under Valve's modern rules prohibiting "rewind to Coming Soon.")*
+2. **The Over-Promised Sequel & Publisher Abandonment — *Kerbal Space Program 2* (2023–2026):** Intercept Games and Private Division launched *KSP2* into EA on February 24, 2023, missing core pillars (science/exploration, colonies, interstellar travel, multiplayer) promised on a multi-year roadmap while suffering severe launch bugs and performance issues. Even after a well-received December 2023 *"For Science!"* update, Take-Two shut down Intercept Games (layoffs June 28, 2024) and later sold the Private Division label to Haveli Investments in November 2024 ([Wikipedia, 2026](https://en.wikipedia.org/wiki/Kerbal_Space_Program_2)). Its last update landed in **June 2024**—triggering Steam's automated *"over two years"* staleness warning banner alongside Mostly Negative reviews, permanently scarring a beloved franchise ([Gamer of Passion, 2026](https://gamerofpassion.com/steam-early-access-study/)). Even AAA publisher backing does not immunize EA from abandonment risk.
+
+---
+
+#### 17.3 Algorithmic Visibility Splitting & The Empirical "1.0 Launch Multiplier"
+
+The single most dangerous myth in indie publishing is: **"Early Access is our soft launch; 1.0 is our *real* launch."** The exact opposite is true empirically—both in Valve's storefront mechanics and in multi-year sales data.
+
+##### Steamworks Visibility Surface Audit: EA Launch vs. 1.0 Transition
+
+Cross-referencing Steamworks' official Visibility, Early Access, and Update Visibility Rounds documentation (`Disclosed Actual`, [Steamworks Visibility, 2026](https://partner.steamgames.com/doc/marketing/visibility); [Steamworks Update Rounds, 2026](https://partner.steamgames.com/doc/marketing/visibility/update_rounds); [Playio, 2026](https://blog.playio.co/steam-early-access-guide)) clarifies exactly which levers split across the two launches and which fire **only once**:
+
+| Visibility / Storefront Surface | Early Access Launch | 1.0 Graduation ("Released") | Strategic Implication |
+| :--- | :--- | :--- | :--- |
+| **Steam Next Fest** | **Eligible beforehand** (1× lifetime shot while unreleased) | **INELIGIBLE** (EA counts as already released) | *Never* skip Next Fest before EA thinking you can save it for 1.0. |
+| **Baseline Queue / Release Lists** | `"All New Releases"` tab inside the **Early Access section** only | Full **New Releases Queue** + homepage `"All New Releases"` list | 1.0 adds real baseline impressions, *if* players aren't already owners. |
+| **Homepage `New & Trending`** | **Excluded** from homepage `New & Trending` (EA-page tab only) | **Eligible** for homepage `New & Trending` (velocity-gated) | EA must rely on wishlists, creators, and `Top Sellers` revenue rank. |
+| **Wishlist Notification Email** | Fires to **all pre-EA wishlisters** | Fires again **only to remaining / new non-owner wishlisters** | Buyers auto-drop off wishlists; 1.0 email size = EA-era WL growth + holdouts! |
+| **Update Visibility Rounds** | Available 2 weeks post-EA launch | **SHARED pool of 5 starting rounds** (30 days or 1M impressions each) | Burning all 5 rounds in EA leaves **0** for post-1.0 DLC / major patches! *(Seasonal sales eat round days without showing!)* |
+| **Steam Personal Calendar** | Standard Coming Soon pre-EA eligibility | Official planned 1.0 date display (added Feb 2026) | Set date **60+ days** out for calendar page, **3+ weeks** for front page when confident. |
+| **Review Score & Label** | Carries `"Early Access Review"` tag; **no reset at 1.0** | Reviews carry over permanently; `Recent (30-day)` splits from `All-Time` (45+ days post-launch) | An EA buyer who updates their review post-1.0 strips the EA flag; low EA score haunts 1.0 forever. |
+| **Launch Discount** | Available (configured pre-launch) | Available **unless** base price rose within **previous 30 days** | Violating the 30-day cooldown silently kills your 1.0 discount (Section 17.4). |
+| **Reversibility** | Cannot return to `Coming Soon` | Cannot return to `Early Access` | Two one-way doors. |
+
+> **Operational Horror Story — Always Audit Your 1.0 Wishlist Email on Day +1:** In December 2024, *Planet Centauri* exited Early Access with **138,675 wishlists** and sold only **581 copies in five days**. In September 2025, Valve confirmed a rare platform bug had silently failed to send launch wishlist emails to *"less than 100"* releases since 2015—*Planet Centauri* included—and offered a compensatory Daily Deal ([Jumbo Jelly, 2026](https://jumbojelly.com/early-access-to-1-0-save-compatibility/); [Playio, 2026](https://blog.playio.co/steam-early-access-guide)). Check your Steamworks Traffic Breakdown for `"Email / Wishlist Notification"` impressions within **24 hours** of flipping the 1.0 switch!
+
+##### Empirical 1.0 Launch Multipliers (2025–2026 Graduate Cohorts)
+
+For two consecutive years, *GameDiscoverCo* tracked every Steam Early Access graduate that had sold **5,000+ copies** (or earned \$10K+ if free) in its first 30 days of EA (`Third-Party Estimate`, [GameDiscoverCo Dec 2025](https://newsletter.gamediscover.co/p/the-state-of-steam-early-access-graduates); [GameDiscoverCo May 2026](https://newsletter.gamediscover.co/p/what-happened-to-early-access-graduates); [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-early-access-graduation)):
+
+- **2025 Cohort (`n = 225` graduates):** Only **20% (45 games)** earned more gross revenue in their first 30 days at 1.0 than in their first 30 days of Early Access. The **median 1.0 launch month brought in ~40% (`0.40×`)** of the median EA launch month. *(By comparison, GameDiscoverCo's older 2015–2023 three-month unit-sales benchmark placed median 1.0 units around `0.70×` EA units—and Newzoo's Sept 2025 report found games spending **4–9 months** in EA, peaking near **6 months**, captured the strongest post-1.0 new-player growth; [Playio, 2026](https://blog.playio.co/steam-early-access-guide).)*
+- **2026 Cohort (`n = 91` graduates through May 19, 2026):** Only **21%** beat their EA launch month—virtually identical. Median EA duration was ~15 months.
+
+As Simon Carless concluded ([Game World Observer, 2025](https://gameworldobserver.com/2025/12/10/according-to-gamediscoverco-most-games-on-steam-earn-less-after-leaving-early-access-than-they-do-at-launch)): *"The concept that a slow launch can be 'redeemed by a 1.0 release' is increasingly out of step with reality. Your 1.0 debut is really another notification to wishlisters and marketing 'beat'... perhaps over-rated as a state change in Steam."*
+
+```mermaid
+xychart-beta
+    title "Empirical 1.0 vs. EA Month-1 Gross Revenue Ratio (2025 Graduates)"
+    x-axis ["Supermarket Sim", "Backpack Battles", "Slime Rancher 2", "2025 Median", "2015-23 Unit Med", "News Tower", "Mars First Log.", "Escape Backrooms"]
+    y-axis "Ratio (1.0 M1 / EA M1)" 0 --> 3.2
+    bar [0.05, 0.13, 0.15, 0.40, 0.70, 2.38, 2.81, 2.89]
+```
+
+*(Data notes — `Third-Party Estimate` from [GameDiscoverCo, Dec 2025](https://newsletter.gamediscover.co/p/the-state-of-steam-early-access-graduates) and [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-early-access-graduation): Supermarket Simulator M1 EA grossed \$10.7M, 1.0 fell -95% [0.05×]; Backpack Battles M1 EA \$6.7M → 1.0 \$850K [-87%, 0.13×, post-1.0 = 13% of 1.35M units]; Slime Rancher 2 hit 11K CCU at 1.0 vs 22K EA, rev -85% [0.15×]; 2015–23 benchmark measures 3-month **units** [0.70×]; News Tower M1 EA \$350K → +138% rev [2.38×, ~170K units]; Mars First Logistics M1 EA ~\$300K → +181% rev [2.81×, 150K total]; Escape the Backrooms M1 EA ~\$500K → +189% rev [2.89×, driven by evergreen 6M-copy momentum].)*
+
+Look at what cleanly separates the **bottom 80%** from the **top 20%**:
+
+1. **Explosive Day-One EA Consumes Demand Upfront:** When a viral EA hit (*Supermarket Simulator*, *Backpack Battles*, *Slime Rancher 2*) captures millions of buyers and runs repeated 20%–40% EA discounts, *everyone who wanted the game already owns it*. Even when **CCU rebounds** from returning EA owners, **new-buyer revenue drops 85%–95%**—never confuse CCU spikes with cash velocity!
+2. **Modest EA + Compounding Wishlists + New Market Unlock Wins 1.0:** *News Tower* entered EA quietly (\$350K M1) and re-viralized at its November 18, 2025 1.0 launch ([Wikipedia, 2026](https://en.wikipedia.org/wiki/News_Tower)). *Mars First Logistics* added broad **multi-language localization** alongside its September 25, 2025 1.0 update ([Steam News, 2025](https://store.steampowered.com/news/app/1532200/view/532110628895064194)), unlocking unaddressed non-English markets where Steam shows localized builds natively. *Hades* sold 700K in EA then 300K in 3 days at 1.0 (`~0.43×` cumulative EA in one weekend)—but it was Supergiant's fourth title with an Overwhelmingly Positive reputation and simultaneous Nintendo Switch launch.
+
+##### Why Stalled `<70% Mixed` EA Launches Almost Never Recover
+
+Two brutal statistical walls crush teams hoping *"1.0 will save our Mixed EA launch"*:
+
+- **The `<100 Reviews` Velocity Cliff:** Scraping all Steam EA-to-1.0 transitions, Chris Zukowski found that games earning **fewer than 100 reviews in EA Month 1** have only a **~5% chance** of hitting 1,000 reviews in the month after 1.0 ([How To Market A Game, Feb 2025](https://howtomarketagame.com/2025/02/10/how-likely-are-you-to-overcome-a-failed-launch-so-youre-telling-me-theres-a-chance/)). Across *all* Steam launches (EA and 1.0 combined), failing to hit 100 reviews in M1 yields a **0.2%** chance of ever reaching 1,000 reviews—and in 2024, only **28 games (`0.156%` of releases)** recovered from `<150` M1 reviews to `500+` reviews a year later ([How To Market A Game, Feb 2026](https://howtomarketagame.com/2026/02/12/only-28-games-recovered-from-a-bad-launch-in-2024-what-do-they-have-in-common/)).
+- **The Unfinished-Game Review Penalty & Survivorship Bias:** Zukowski's Early Access analysis shows games **still in EA** average **69% positive** (below the critical 70% *Mostly Positive* threshold!) vs. **72%** for normal launches and **75%** for graduated 1.0s; among 100+-review games, EA still trails **78% vs. 82%** ([Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-early-access-graduation)). *Jumbo Jelly*'s September 2026 index found EA launches drew a median **11.1%** of early reviews mentioning bugs versus **5.9%** for full releases—and **33 of 37** tracked 2026 graduations actually lost review points during their first two weeks of 1.0 if patch stability slipped ([Jumbo Jelly, 2026](https://jumbojelly.com/early-access-to-1-0-save-compatibility/)).
+- **Correcting the Survivorship-Bias Chart:** Naive blogs cite median gross revenues (100+-review games, 2019+) of **\$43.5K (Normal Launch) vs. \$62.8K (EA Launch) vs. \$77.0K (1.0 Graduate)** (`Third-Party Estimate`, [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-early-access-graduation)) as proof that EA beats Straight-to-1.0 by 77%. **That comparison is methodologically poisoned by survivorship bias:** the three bars compare *one* survival filter (100+ reviews) against *two* and *three* stacked filters (100+ reviews *and* surviving 1+ years *and* electing to graduate). Do not budget off the \$77K survivor bar.
+
+---
+
+#### 17.4 Update Cadence Engineering, Roadmap Hygiene & EA-to-1.0 Pricing Ramps
+
+Once you cross the EA threshold, you are operating a **live product with a finite reserve of goodwill and Steamworks Update Visibility Rounds**. Successful studios align three operational systems: **predictable update cadence**, **anti-date-lock roadmaps**, and **cooldown-safe pricing ramps**.
+
+##### Three-Layer Update Cadence & Studio Benchmarks
+
+Small teams burn out when they treat *every* patch as a marketing event—or vanish for nine months chasing a mega-update and trip Steam's 12-month banner. The durable architecture uses three distinct layers:
+
+1. **Hotfixes (24–72 hrs post-issue):** Crashes, progression softlocks, save corruption (`Patch Notes` event; *zero* Visibility Round spent).
+2. **Devlogs / Minor Patches (Every 2–4 weeks):** Balance tweaks, QoL, transparent progress previews (`Regular Update` or community announcement; builds visible momentum without promising ship dates).
+3. **Major Content Updates (Every 2–4 months):** New biome, faction, class, or systemic rework—*this* is where you spend **1 of your 5 shared Update Visibility Rounds** (target splitting **2–3 during EA** and reserving **2–3 for 1.0 + Year-2 DLC**, never overlapping major seasonal sales that consume round days off the front page; [Steamworks Update Rounds, 2026](https://partner.steamgames.com/doc/marketing/visibility/update_rounds)).
+
+| Studio / Title | Team Profile | EA Duration | Update Cadence Strategy | Pricing Ramp Strategy | Verified Outcome |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| ***Slay the Spire*** (Mega Crit) | 2 co-founders + contractor audio | **14 mos** (Nov 2017 → Jan 2019) | **Weekly** balance/card/relic patches (intense 2-person feedback loop) | Lower EA → raised near 1.0 (multiple documented hikes) | 200→400→200 EA days → **1.5M+ copies** by Mar 2019 ([GamesBeat, 2025](https://gamesbeat.com/slay-the-spire-passes-1-5-million-copies-sold/)). |
+| ***Against the Storm*** (Eremite / Hooded Horse) | 6-person Polish team | **13 mos** (Nov 2022 → Dec 2023) | **29 biweekly** content updates ([Steam News, 2023](https://store.steampowered.com/news/app/1336490/view/3877099642468454845)) | **\$19.99 → \$29.99** *once* mid-EA (Apr 27, 2023 after -25% sale; [Eremite, 2023](https://eremitegames.com/sentinels-of-the-forest-update/)) | **95% OP**, **1M+** Mar 2024, **1.5M+** Apr 2025 ([Games Press, 2025](https://www.gamespress.com/Against-the-Storm-DLC-Bats)). |
+| ***Hades II*** (Supergiant Games) | ~20–25 veteran team | **16.6 mos** (May 2024 → Sep 2025) | **Quarterly** Major Updates (*Olympic*, *Warsong*, *Unseen*) + point patches | **Held \$29.99 flat** EA → 1.0 ([RageQuit.gg, 2026](https://ragequit.gg/steam-charts/hades-ii/)) | **94–98 Metacritic**, 99% OpenCritic; Apr 2026 PS5/Xbox launch. |
+| ***Timberborn*** (Mechanistry) | Growing indie sim team | **4.5 yrs** (Sep 2021 → Mar 2026) | Major themed updates (experimental branch first, then stable) | **\$24.99 → \$34.99** mid-EA (Oct 24, 2024 after -20% sale; 16+ mos pre-1.0) | **96% OP** (41,977+ reviews as of Oct 2026; [Overbaked, 2026](https://overbaked.studio/blog/games-like-frostpunk-but-easier/)). |
+| ***Satisfactory*** (Coffee Stain) | AA internal studio | **5.5 yrs** total (4.3 yrs Steam) | Major numbered **Updates 1–8** (6–12 mo mega-beats) + iconic dev vlogs | **\$29.99 → \$39.99** *two mos pre-1.0* (post-July 11, 2024 Summer Sale; [PCGamesN, 2024](https://www.pcgamesn.com/satisfactory/price-increase)) | **186,158** peak CCU; **8M / \$185M+** rev by Oct 2025. |
+| ***Valheim*** (Iron Gate) | Started 5 devs, expanded | **5.6 yrs** (Feb 2021 → Sep 2026) | Slow, large biome drops (*Mistlands*, *Ashlands*, *Deep North*) | **\$19.99 → \$29.99** (+50%) *at* Sep 9, 2026 1.0 after Summer Sale warning ([BigGo, 2026](https://finance.biggo.com/news/fdda6fe1-35cd-4142-a22a-eb8af5950ce7)) | **17M+ units**, simultaneous PS5 / Switch 2 crossplay launch. |
+| ***Baldur's Gate 3*** (Larian) | 400+ AA/AAA indie | **2.8 yrs** (Oct 2020 → Aug 2023) | Large *Panel From Hell* Act 1 systemic patches | **Held \$59.99 flat** EA → 1.0 (zero EA discounts!) | **2.5M EA** → **20M+** by end 2025 ([Wikipedia, 2026](https://en.wikipedia.org/wiki/Baldur%27s_Gate_3)). |
+
+*Lesson for 1–5 person teams:* Do **not** blindly copy *Slay the Spire*'s weekly pace or *Against the Storm*'s 29-update biweekly sprint unless your architecture is decoupled and content-modular. Notice Eremite *stopped* biweekly updates immediately upon hitting 1.0 to avoid permanent burnout. For most tiny teams, **monthly minor patches + quarterly Major Updates** maximizes signal-to-effort.
+
+##### Save Compatibility & Roadmap Hygiene
+
+Save wipes during 1.0 graduation are silent review-score killers. In *Jumbo Jelly*'s October 2026 audit of **nine prominent 2022–2026 EA graduates**, **5 of 9** loaded old saves, **1** preserved bases/items while resetting the story, **1** required a fresh save for 1.0 content, and **2** broke old saves outright—and **4 of the 9** shipped save-fix patches within 14 days of launch ([Jumbo Jelly, 2026](https://jumbojelly.com/early-access-to-1-0-save-compatibility/)). Two low-cost safeguards prevent backlash: (1) preserve a **legacy Steam beta branch** holding the final pre-1.0 build (used by *Xenonauts 2* and *V Rising*) so players can finish old campaigns; and (2) test **Steam Cloud Auto-Cloud** conflicts on a second machine, since old synced files can reappear after local wipes (as Larian warned before *Baldur's Gate 3* 1.0).
+
+On **roadmaps**, Valve offers a dedicated store-page **Roadmap** section above the written description recommending images **at least `1600px` wide**—and explicitly cautions studios *"to err on the side of making less concrete promises instead of making promises that you have to go back and change"* ([Steamworks Roadmaps, 2026](https://partner.steamgames.com/doc/store/roadmap)). Avoid hard calendar dates (e.g., *"Multiplayer — May 15"*) in favor of **Now / Next / Exploring** buckets or completion bars. Remember: **71%** of EA pages with readable timelines are already overdue!
+
+##### The 30-Day Price-Increase Discount Cooldown Trap
+
+Raising your price from EA to 1.0 sounds effortless—until Valve's **30-day discount cooldown** ambushes your launch week (`Disclosed Actual`, [Steamworks Discounting, 2026](https://partner.steamgames.com/doc/marketing/discounts); [Steamworks Seasonal Sales, 2026](https://partner.steamgames.com/doc/marketing/discounts/seasonalsales)):
+
+> *"A product cannot be discounted for 30 days following a price increase in any currency. There are no exceptions to this rule... If you increase your price within 30 days of your transition from Early Access to fully released, your launch discount will not apply."*
+
+Even **a \$0.01 bump in a single minor currency** locks out your global 1.0 launch discount and blocks seasonal-sale entry for 30 days! Coffee Stain ran straight into this constraint before *Satisfactory* 1.0: community manager Snutt Treptow admitted in June 2024, *"We wanted to time the change with the 1.0 release and it's a bit of a bummer that we have to do it now... unfortunately there are some rules in place on Steam and EGS regarding price changes that in our case made it so we needed to do it beforehand"* ([PCGamesN, 2024](https://www.pcgamesn.com/satisfactory/price-increase))—forcing Coffee Stain to jump **\$29.99 → \$39.99** after the July 11, 2024 Summer Sale, two full months ahead of 1.0.
+
+Valve's Discounting docs explicitly lay out **three legal orderings** (plus the fatal T-7d trap). Below is our Python-verified comparison per **1,000 base-case launch-week buyer equivalents** on a **\$19.99 EA → \$24.99 1.0** ramp (`Illustrative Model`, US MSRP basis, `NET_FACTOR = 0.59892`, modeled conversion indices reflecting **≥20% wishlist-discount email** triggers vs. zero-discount sticker friction):
+
+| Sequencing Option | Pricing & Discount Steps | Effective 1.0 Price | Modeled Launch Units (vs. 1,000 Base) | Launch Gross (`US MSRP`) | Launch Net-to-Studio (`59.89%`) | Strategic Best Fit |
+| :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| **Option 1: Hold + Launch Disc → Raise Post-Sale** | Hold **\$19.99** at 1.0 with `-20%` launch discount; raise to **\$24.99** **30+ days after** launch sale ends. | **\$15.99** | 1,000 (`1.00×`) | \$15,992 | \$9,578 | Maximizing wishlist conversion volume at 1.0; stacks *"last chance at EA price + sale"* urgency. |
+| **Option 2: Raise at 1.0, Skip Discount** | Raise **\$19.99 → \$24.99** at 1.0 release; **0% launch discount** (blocked 30 days). | **\$24.99** | 680 (`0.68×`) | \$16,993 | \$10,178 | Mega-hits with overwhelming demand (*Valheim* Sep 2026) proving EA buyers saved 33%+. |
+| **Option 3: Raise `T-35d` + 1.0 Launch Disc** | Run `-25%` "Last Chance EA" sale ending `T-30d`; raise **\$19.99 → \$24.99** immediately (two 30d cooldowns overlap!); ship 1.0 with `-20%` discount! | **\$19.99** | 900 (`0.90×`) | **\$17,993** | **\$10,776** | **Optimal revenue balance** when 1.0 date is locked 60+ days out (*Satisfactory*, *Against the Storm* model). |
+| **TRAP: Raise `T-7d` (Accidental Lockout)** | Raise **\$19.99 → \$24.99** a week pre-1.0; launch discount **silently blocked**; no honest last-chance sale! | **\$24.99** | 580 (`0.58×`) | \$14,494 | \$8,681 | **Worst of all worlds**—loses `-20%` wishlist email nudge *and* angers holdouts. |
+
+*(Model note: `Illustrative Model` assuming illustrative demand elasticities—Opt 1 at 1.00× base units, Opt 2 at 0.68× due to higher sticker price and missing `-20%` badge, Opt 3 at 0.90× keeping `-20%` badge while anchoring against \$24.99, Trap at 0.58× adding backlash drag. Exact elasticities vary by genre; actual prices verified in Valve's official `Bass Ain't Bitin' 2` Example 3 in [Steamworks Discounting, 2026](https://partner.steamgames.com/doc/marketing/discounts). Note also: never run a **permanent discount** during EA—Valve explicitly bans it.)*
+
+```mermaid
+sequenceDiagram
+    participant Dev as Studio (Steamworks)
+    participant Store as Steam Storefront / Cooldown
+    participant Players as Wishlisters & EA Owners
+
+    Note over Dev,Players: Option 3 Recommended Sequence (Raise Price Before 1.0 + Launch Discount)
+    Dev->>Players: T-50d: Announce 1.0 window + final EA-price sale (no hidden hike!)
+    Dev->>Store: T-44d to T-30d: Run 14-day Final EA Discount
+    Dev->>Store: T-30d: Sale ends, raise base price (e.g. USD 19.99 to USD 24.99)
+    Note over Store: Custom-discount 30d + Price-increase 30d cooldowns OVERLAP
+    Dev->>Players: T-14d: Creator/press keys + save-migration FAQ + legacy beta branch
+    Store-->>Dev: T-1d: Both 30-day cooldowns expire cleanly
+    Dev->>Store: T-0: Publish 1.0 build, remove EA badge, apply 20% Launch Discount
+    Store->>Players: T-0: Automatic 1.0 Wishlist Email + Homepage New & Trending shot
+    Dev->>Store: T+1d: Audit Traffic Breakdown for Wishlist Email impressions (email bug check!)
+    Dev->>Players: T+1d to T+14d: Rapid hotfixes + patch notes citing review feedback
+```
+
+---
+
+#### 17.5 Python-Verified 24-Month Lifecycle Cashflow Models (`Illustrative Model`)
+
+To turn qualitative strategy into CFO-ready decisions, every table below is generated and verified by a standalone Python simulation (`verify_ch17.py`). All scenarios share identical **lean 3-person indie economics** (`Illustrative Model`):
+
+- **Baseline Team Burn:** **\$18,000 / month** (\$6,000/person/month loaded bootstrapped cost; baseline 24-month cost = \$432,000 before launch/live-ops deltas).
+- **Starting Cash Reserve (Month 1, Playable Alpha Complete):** **\$150,000** (covers 8.33 months of zero-revenue burn).
+- **Global Blended Realized Price Factor (`PPP_BLEND`):** **`0.78×`** US MSRP (capturing regional PPP pricing—see Chapter 18).
+- **Steam Gross-to-Net Payout Factor (`NET_FACTOR`):** `(1 - 0.08 refunds) × (1 - 0.07 VAT/FX/withholding) × (1 - 0.30 Valve cut)` = **`0.59892` (~59.9%)** net cash to studio. *(Check: \$24.99 full price nets **\$11.67/unit** globally; \$24.99 at blended -15% nets **\$9.92/unit**; \$19.99 full nets **\$9.34/unit**.)*
+- **EA Operating Overhead:** **+\$1,500/month** during live EA months (community moderation, patch QA, save-compatibility regression) plus **\$4,000 per launch beat** (EA + 1.0 = \$8,000 vs. \$6,000 consolidated Straight-to-1.0 marketing push).
+
+##### Model A — Systemic Replayable Roguelite / Colony Sim (\$19.99 EA → \$24.99 1.0)
+
+Four scenarios starting from identical playable-alpha status at Month 1. Path **A1** enters Early Access at Month 4 (`8,500` M1 units at `-15%` off \$19.99 = **\$112,654 gross / \$67,471 net**), runs three Major Updates (M7, M10, M13), raises base price **\$19.99 → \$24.99** in Month 15 (30+ days pre-1.0 via Option 3!), and ships **1.0 at Month 16** (`-20%` launch discount = \$19.99 US MSRP). Path **A2** stays heads-down until Month 16 and launches Straight-to-1.0 (`15,500` M1 units consolidated).
+
+| Scenario (24-Month Horizon) | Total Units | 24-Mo Gross (`USD`) | Net-to-Studio (`59.89%`) | Total Cost | 24-Mo Profit / (Loss) | Min Cash (Trough) | External Funding Gap | 24-Mo ROI |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **A1-Base:** EA → 1.0 (**`0.40×` M16** median) | 36,110 | \$536,922 | \$321,574 | \$456,500 | (\$134,926) | **+\$15,074** | **\$0** | -29.6% |
+| **A1-Breakout:** EA → 1.0 (**`1.60×` M16** top 20%) | 50,994 | \$776,900 | **\$465,301** | \$456,500 | **+\$8,801** | **+\$39,967** | **\$0** | **+1.9%** |
+| **A1-Stalled:** EA **`<70% Mixed`** → 1.0 (`0.46×` own) | 4,875 | \$70,370 | \$42,146 | \$456,500 | (**\$414,354**) | (-\$264,354) | **\$264,354** | -90.8% |
+| **A2:** Straight-to-1.0 at M16 (Single Launch) | 33,650 | \$550,167 | **\$329,506** | \$438,000 | (\$108,494) | (-\$120,000) | **\$120,000** | -24.8% |
+
+**Phase-by-Phase Cashflow Decomposition (`A1-Base` vs. `A2` Straight-to-1.0):**
+
+| Phase | `A1-Base` Units | `A1-Base` Net Rev | `A1-Base` Cost | `A1-Base` Ending Cash | `A2` Units | `A2` Net Rev | `A2` Cost | `A2` Ending Cash |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **M1–M3:** Vertical Slice / Next Fest | 0 | \$0 | \$54,000 | \$96,000 | 0 | \$0 | \$54,000 | \$96,000 |
+| **M4:** EA Launch (`A1`) / Dev (`A2`) | 8,500 | \$67,471 | \$22,000 | **\$141,471** | 0 | \$0 | \$18,000 | \$78,000 |
+| **M5–M14:** 3 Major Updates (`A1`) / Dev (`A2`) | 13,000 | \$108,093 | \$195,000 | \$54,564 | 0 | \$0 | \$180,000 | (-\$102,000) |
+| **M15:** 30d Price-Hike Cooldown (`A1`) | 420 | \$4,903 | \$19,500 | **\$39,967** | 0 | \$0 | \$18,000 | (**-\$120,000**) |
+| **M16:** 1.0 Launch (`0.40×` vs. Consolidated) | 2,890 | \$26,991 | \$22,000 | \$44,958 | 15,500 | \$144,761 | \$24,000 | \$761 |
+| **M17–M24:** Year-2 Long Tail (`-25%` sales) | 11,300 | \$114,116 | \$144,000 | **+\$15,074** | 18,150 | \$184,745 | \$144,000 | **+\$41,506** |
+
+Look closely at the **executive-level insight buried in those two tables**:
+- **`A2` (Straight-to-1.0) wins on raw 24-month accounting profit by \$26,432 (and +\$7,933 net revenue)** because it consolidates hype into one larger \$24.99 launch and avoids \$18,500 of EA live-ops/double-launch drag.
+- **Yet `A1-Base` (EA → 1.0 at the disappointing `0.40×` median!) saves \$120,000 in peak external financing!** `A2` burns through the studio's \$150,000 reserve in **Month 9** (\$150K / \$18K = 8.33 mos) and requires **\$120,000 of bridge debt or publisher advance**—if financed via a publisher taking 40% net rev share post-recoup, `A2`'s long-term studio equity gets hammered! Meanwhile `A1-Base` never dips below **+\$15,074** in cash.
+- **Conversely, `A1-Breakout` (`1.60×` M16) delivers `1.41×` A2's net revenue (+\$135,794 net delta)** and hits full cash breakeven inside 24 months (versus ~**46,004 units** required for A1 breakeven or **44,139 units** for A2 at \$24.99 blended -15%).
+- **And `A1-Stalled` proves Valve's warning:** launching a broken systemic game at `<70% Mixed` leaves a **-\$264,354 hole**—\$144K *worse* than never shipping EA at all!
+
+**1.0 Launch Multiplier Sensitivity Table (`M16` Units & Cash at \$24.99, `-20%` Launch Discount, EA M4 Gross = \$112,654):**
+
+| 1.0 / EA M1 Gross Ratio | Empirical Benchmark Cohort | Required M16 Units | M16 Gross (`USD`) | M16 Net-to-Studio | Strategic Interpretation |
+| :---: | :--- | :---: | :---: | :---: | :--- |
+| **`0.4×`** | **2025 *GameDiscoverCo* Median** | 2,890 | \$45,066 | \$26,991 | Realistic baseline budget assumption; do *not* bank on more. |
+| **`0.7×`** | 2015–2023 3-Mo Unit Median | 5,057 | \$78,858 | \$47,229 | Healthy, steady wishlist accumulation with clean pricing ramp. |
+| **`1.0×`** | Top ~20%–21% Threshold | 7,224 | \$112,649 | \$67,468 | EA launch matched; strong non-owner wishlist pool + creator beat. |
+| **`1.6×`** | Expanding-Audience Breakout | 11,559 | \$180,248 | \$107,954 | New localization / console parity / viral mid-EA re-discovery. |
+| **`2.8×`** | Extreme Outlier (*Mars First* / *Backrooms*) | 20,228 | \$315,431 | \$188,918 | Rare top-decile surge; never model baseline runway around this. |
+
+##### Model B — Linear Narrative / Deduction Mystery Game (\$19.99 Target Price)
+
+Now compare the *exact same 3-person studio* building a 6-hour story-driven mystery (\$150,000 cash reserve, \$18,000/mo burn):
+- **Path B1 (Premature EA):** Ships Act 1 (2.5 hrs) into EA at Month 4 (\$14.99, `-10%` launch discount), forfeits Steam Next Fest, gets **66% Mixed** reviews (*"too short, cliffhanger, spoiled by YouTubers"*), trickles through M5–M11 (+\$1,200/mo live-ops cost), and drops 1.0 at Month 12 (\$19.99, `-15%`).
+- **Path B2 (Free Demo → Next Fest → Straight-to-1.0):** Releases a spoiler-free 45-minute demo at M6 (+\$1.5K), runs **Steam Next Fest** at M9 (+\$1.5K), and ships polished 1.0 at M12 (+\$5K marketing push) with **92% Very Positive** reviews and intact plot secrecy.
+
+| Scenario (24-Month Horizon) | Total Units | M12 1.0 Gross | 24-Mo Gross (`USD`) | Net-to-Studio (`59.89%`) | Total Cost | 24-Mo Profit / (Loss) | Min Cash / Gap |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **B1:** Premature EA (Act 1 M4 → 1.0 M12) | 7,730 | \$18,555 *(0.50× EA)* | \$90,567 | \$54,242 | \$446,400 | (**\$392,158**) | **-\$242,158** |
+| **B2:** Free Demo → Next Fest → 1.0 M12 | **26,950** | **\$145,787** | **\$364,078** | **\$218,054** | \$440,000 | (**\$221,946**) | **-\$71,946** |
+| **Delta (`B2 − B1`)** | **+19,220** | **+\$127,232** | **+\$273,511** | **+\$163,811 (`4.02×`!)** | -\$6,400 | **+\$170,211** | **\$170,211 less gap** |
+
+*(Note: Even B2's solid 26,950-unit 24-month outcome does not fully recoup \$440,000 within 24 months—at **\$9.34** net/unit full price, breakeven requires **~47,117 units**! That sobering reality reinforces Chapter 16's lesson: linear narrative games spending >\$300K should pair **Demo → Next Fest → Straight-to-1.0** with **grants, publisher co-funding, or scoped-down budgets**—never premature Early Access, which turns a manageable shortfall into a **-\$392,158 wipeout**.)*
+
+---
+
+#### 17.6 Copyable Operational Templates: Decision Gate & High-Trust EA Q&A Box
+
+##### Template 1: Early Access vs. Straight-to-1.0 Strategic Decision Gate
+
+Score each criterion `0`, `1`, or `2` (**maximum 20 points**). **Any `HARD VETO` forces Straight-to-1.0 (with Playtest/Demo + Next Fest)** regardless of total score.
+
+| # | Evaluation Criterion | `0` (Straight-to-1.0) | `1` (Borderline) | `2` (Early Access Fit) | Hard Veto? |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| 1 | **Core Loop Replayability** | Linear 3–10 hr once-and-done story/mystery | Short campaign + weak challenge mode | Systemic/procedural loop players replay 30–100+ hrs | **Yes (0 = Veto)** |
+| 2 | **Spoiler Vulnerability** | Ending/twist *is* the product value | Mild lore reveals | Mechanics/builds/sandbox dominate; story minimal or deferred | **Yes (0 = Veto)** |
+| 3 | **Day-1 Playable Value** | Tech demo / `<2 hrs` content | 2–4 hrs rough slice | Polished **6–15+ hr** loop worth the EA price *today* | **Yes (0 = Veto)** |
+| 4 | **Survival Runway Floor** | Cannot finish 1.0 without strong EA sales | 6–9 mos post-EA runway | **12+ mos runway** even if EA sells only 25% of forecast | **Yes (0 = Veto)** |
+| 5 | **Design Feedback Leverage** | Content-locked; only QA bugs remain | Minor balance tuning | Economy, balance, synergies & build variety genuinely improve via live telemetry | No |
+| 6 | **Pre-EA Wishlist Readiness** | `<2,000` wishlists (cold launch) | `2,000–6,999` wishlists | **`7,000+` wishlists** + verified creator interest *(Next Fest already booked/run!)* | No |
+| 7 | **Update Operations Capacity** | Team lacks patch/community bandwidth | Ad-hoc patches only | Committed owner + cadence (**monthly minor / quarterly Major** + `<72 hr` hotfix) | No |
+| 8 | **Save-Migration Architecture** | Fragile serialized world state | Manual reset acceptable | Versioned save schema + legacy Steam beta branch plan | No |
+| 9 | **1.0 Localization / Port Upside** | English-only, PC-only forever | Partial localization | Multi-language / console parity planned to *re-expand* audience at 1.0 | No |
+| 10 | **Pricing & Round Discipline** | Unclear price target / zero sale plan | Planned mid-EA bump | Explicit EA→1.0 price strategy respecting **30d cooldown** & **2–3 saved Visibility Rounds** | No |
+
+- **Scoring Rule:** **`16–20` (zero vetoes)** → Strong **Early Access** candidate. **`11–15` (zero vetoes)** → Default to **Playtest + Demo + Next Fest → Re-evaluate**. **`0–10` OR any Hard Veto** → **Straight-to-1.0**.
+
+##### Template 2: High-Trust Steam Early Access Q&A Box (Valve-Compliant)
+
+Replace every `[bracketed]` field with honest, conservative language. Notice zero hard dates, zero guaranteed future features, explicit save-wipe transparency, and clear pricing-ramp intent—complying strictly with Valve's Rules 1–7 ([Steamworks Early Access, 2026](https://partner.steamgames.com/doc/store/earlyaccess)).
+
+```markdown
+# Why Early Access?
+"[GAME TITLE] is built around interconnected [genre/system] mechanics where real player
+decisions expose balance synergies, pacing bottlenecks, and edge cases faster than any
+internal QA team can. Launching in Early Access lets us shape [2–3 specific systems,
+e.g., endgame progression, economy balance, and faction variety] directly alongside our
+community—while delivering a fun, playable core loop from day one."
+
+# Approximately how long will this game be in Early Access?
+"We currently estimate remaining in Early Access for roughly [12–18] months, depending on
+the scope of community-requested refinements and balance iterations. We will update this
+estimate here and in our Steam News posts as major milestones ship—and will only display
+an official 1.0 release date once final scope is locked and tested."
+
+# How is the full version planned to differ from the Early Access version?
+"We plan to build toward Version 1.0 by expanding content volume, polish, and endgame
+depth. Planned additions—subject to adjustment based on player feedback—include:
+- [Content Pillar 1, e.g., 2 additional biomes / maps]
+- [Content Pillar 2, e.g., 1 new playable class / faction + balancing pass]
+- [Content Pillar 3, e.g., full endgame resolution, achievements, Steam Deck optimization]
+- Additional localizations ([target languages]) and quality-of-life refinements.
+Note: Priorities may shift during development; please purchase [GAME TITLE] based on what
+is playable today rather than planned future features."
+
+# What is the current state of the Early Access version?
+"As of [Month Year / Build v0.X], the game includes:
+- [Exact playable scope: X hours of core loop, Y biomes/levels, Z classes/items, co-op status]
+- Known limitations: [honestly list missing features, placeholder art/audio, temp languages]
+- Save compatibility: [Explicitly state whether updates may reset saves/progression, and
+  confirm whether legacy beta branches will be maintained to preserve old runs.]
+We review and update this section after every Major Update."
+
+# Will the game be priced differently during and after Early Access?
+"We [plan to raise the base price gradually as major content pillars ship / plan to raise
+the price once ahead of Version 1.0 / expect to hold the current price through 1.0]. Any
+price increase will be announced at least 14–30 days in advance on Steam News so everyone
+has fair notice (and an opportunity to buy at the lower price) before the change takes effect.
+Players who purchase during Early Access receive all updates through Version 1.0 at no extra cost."
+
+# How are you planning on involving the Community in your development process?
+"We read every thread in the Steam Discussions Hub and run feedback channels in our Discord
+server ([link]). Our committed rhythm is rapid hotfixes for critical bugs, regular devlogs
+or patch notes at least [monthly], and larger Major Updates roughly [every quarter], with
+experimental builds available on Steam's opt-in beta branch before rolling out to default."
+```
+
+##### Template 3: T-35 to T+14 Version 1.0 Graduation Checklist
+
+1. **T-60 Days:** Lock 1.0 scope; *only now* optionally set the official planned 1.0 date in Steamworks (feeds Personal Calendar); verify 2–3 Update Visibility Rounds remain unspent; check Steam seasonal-sale blackout dates.
+2. **T-50 Days:** Announce final EA-price sale + exact upcoming price increase (if using Option 3).
+3. **T-30 Days:** End final EA discount; apply base-price increase across *all* currencies simultaneously (starts overlapping 30-day custom-discount + price-increase cooldowns). Freeze base prices until 1.0!
+4. **T-14 Days:** Upload Release Candidate to opt-in beta; run **save-migration tests across every EA save version + Steam Cloud second-PC test**; configure a **Legacy Pre-1.0 Beta Branch** if any saves break; send embargoed creator/press keys with a *"What Changed Since EA Launch"* 1-page visual diff.
+5. **T-1 Day:** Confirm both 30-day cooldowns have cleared; verify 1.0 Launch Discount (`-15%` to `-20%`) is armed in Steamworks Release Options; refresh store screenshots, capsule, trailer, and remove stale EA phrasing from description.
+6. **T-0 (Launch Day):** Flip to `"Released"`, publish celebratory 1.0 announcement + clear *"Thank you to EA backers"* + *"What's new for returning players"* callouts.
+7. **T+24 Hours (Critical Audit):** Open **Steamworks → Marketing & Visibility → Traffic Breakdown** and verify **Wishlist Launch Email** impressions spiked (guarding against the *Planet Centauri* silent-email bug!). Monitor `Recent` reviews, crash logs, and save-load threads hourly through T+72 hours.
+
+---
+
+#### References
+
+1. **Valve Corporation (2026).** *Early Access — Steamworks Documentation* (`Disclosed Actual`: non-crowdfunding rules, 7 mandates, 12-month default-branch / update-event staleness notice, pricing options, discontinuation options). [https://partner.steamgames.com/doc/store/earlyaccess](https://partner.steamgames.com/doc/store/earlyaccess)
+2. **Valve Corporation (2026).** *Advance Access (Beta) — Steamworks Documentation* (`Disclosed Actual`: distinction vs. Steam Early Access). [https://partner.steamgames.com/doc/store/advancedaccess](https://partner.steamgames.com/doc/store/advancedaccess)
+3. **Valve Corporation (2026).** *Discounting — Steamworks Documentation* (`Disclosed Actual`: 30-day price-increase cooldown & Example 3 EA-to-1.0 pricing sequence). [https://partner.steamgames.com/doc/marketing/discounts](https://partner.steamgames.com/doc/marketing/discounts)
+4. **Valve Corporation (2026).** *Seasonal Sales — Steamworks Documentation* (`Disclosed Actual`: cooldown interactions with seasonal sales). [https://partner.steamgames.com/doc/marketing/discounts/seasonalsales](https://partner.steamgames.com/doc/marketing/discounts/seasonalsales)
+5. **Valve Corporation (2026).** *Visibility on Steam — Steamworks Documentation* (`Disclosed Actual`: EA vs. Full Release visibility surfaces). [https://partner.steamgames.com/doc/marketing/visibility](https://partner.steamgames.com/doc/marketing/visibility)
+6. **Valve Corporation (2026).** *Update Visibility Rounds — Steamworks Documentation* (`Disclosed Actual`: 5 shared rounds, 30 days / 1M impressions cap, seasonal sale blackout behavior). [https://partner.steamgames.com/doc/marketing/visibility/update_rounds](https://partner.steamgames.com/doc/marketing/visibility/update_rounds)
+7. **Valve Corporation (2026).** *Roadmaps — Steamworks Documentation* (`Disclosed Actual`: 1600px roadmap spec & avoiding concrete promises). [https://partner.steamgames.com/doc/store/roadmap](https://partner.steamgames.com/doc/store/roadmap)
+8. **Valve Corporation (2026).** *Release Options — Steamworks Documentation* (`Disclosed Actual`: 2-week Coming Soon requirement & EA→1.0 transition lock). [https://partner.steamgames.com/doc/store/types](https://partner.steamgames.com/doc/store/types)
+9. **Wolens, Joshua — PC Gamer (Feb 5–6, 2025).** *Steam now warns you if that early access game you're eyeing up has been abandoned by its devs* (Valve confirmation + *Heartbound* beta-branch blind spot). [https://www.pcgamer.com/software/platforms/steam-now-warns-you-if-that-early-access-game-youre-eyeing-up-has-been-abandoned-by-its-devs/](https://www.pcgamer.com/software/platforms/steam-now-warns-you-if-that-early-access-game-youre-eyeing-up-has-been-abandoned-by-its-devs/)
+10. **Evangelho, Jason — Forbes (Feb 5, 2025).** *Valve Warns Millions Of Steam Users About Abandoned Games*. [https://www.forbes.com/sites/jasonevangelho/2025/02/05/valve-warns-millions-of-steam-users-about-abandoned-games/](https://www.forbes.com/sites/jasonevangelho/2025/02/05/valve-warns-millions-of-steam-users-about-abandoned-games/)
+11. **Dawe, Liam — GamingOnLinux (Feb 9, 2026).** *Steam Early Access games can now have a planned release date listed*. [https://www.gamingonlinux.com/2026/02/steam-early-access-games-can-now-have-a-planned-release-date-listed/](https://www.gamingonlinux.com/2026/02/steam-early-access-games-can-now-have-a-planned-release-date-listed/)
+12. **PCGamesN (Feb 9, 2026).** *Valve's latest Steam feature lets devs list 1.0 release dates, but only if they have "a very high degree of confidence"*. [https://www.pcgamesn.com/steam/1-0-release-feature-for-early-access-games](https://www.pcgamesn.com/steam/1-0-release-feature-for-early-access-games)
+13. **Trapster (Nov 17, 2026).** *Best Time to Release a Game on Steam* (June 2026 *Popular Upcoming* rework & Oct 23, 2026 Personal Calendar launch). [https://www.trapster.gg/blog/best-time-to-release-a-game](https://www.trapster.gg/blog/best-time-to-release-a-game)
+14. **Gamer of Passion (Oct 9, 2026; updated Dec 24, 2026).** *Do Early Access Games Ever Get Finished? 23,000 Steam Games* (`Third-Party Estimate`: Sept 26, 2026 snapshot, 61%/51% graduation, 6,989 flagged, 71% overdue estimates, 315d/438d medians, EEDAR/GDC/HTMAG reconciliation). [https://gamerofpassion.com/steam-early-access-study/](https://gamerofpassion.com/steam-early-access-study/)
+15. **WN Hub (Mar 27, 2025).** *More than half of the games on Steam have been in early access for less than a year* (Valve GDC 2025 summary: 14,000+ EA, 13–19% share, 28% top-grossing 2024 releases). [https://wnhub.io/news/stores-and-publishing/item-47434](https://wnhub.io/news/stores-and-publishing/item-47434)
+16. **Playio Blog (Dec 11, 2026).** *Steam Early Access in 2026: When to Use It, Valve's Rules and Required Questions, Pricing, Running Updates and Reviews, and What the 1.0 Launch Really Delivers* (2,897 new EA games in 2024, Newzoo 4–9 mo finding, May 2026 GDC/GDC-summary synthesis). [https://blog.playio.co/steam-early-access-guide](https://blog.playio.co/steam-early-access-guide)
+17. **Steam Page Analyzer (Aug 10, 2026).** *Steam Early Access to 1.0 Launch: Sales and Review Data (2026)* (GameDiscoverCo 20%/21% & 40% median, Zukowski 69% vs 72% vs 75% reviews, survivorship-bias chart, *Hades* 700K+300K). [https://www.steampageanalyzer.com/blog/steam-early-access-graduation](https://www.steampageanalyzer.com/blog/steam-early-access-graduation)
+18. **Carless, Simon — GameDiscoverCo (Dec 9, 2025).** *The state of Steam Early Access 'graduates' in 2025* (225 graduates, 437d median, *Supermarket Simulator*, *Backpack Battles*, *Slime Rancher 2*, *News Tower*, *Mars First Logistics*, *Escape the Backrooms*). [https://newsletter.gamediscover.co/p/the-state-of-steam-early-access-graduates](https://newsletter.gamediscover.co/p/the-state-of-steam-early-access-graduates)
+19. **Carless, Simon — GameDiscoverCo (May 19, 2026).** *What happened to Early Access graduates in 2026 so far?* (2026 cohort: 21% beat EA launch). [https://newsletter.gamediscover.co/p/what-happened-to-early-access-graduates](https://newsletter.gamediscover.co/p/what-happened-to-early-access-graduates)
+20. **Game World Observer (Dec 10, 2025).** *According to GameDiscoverCo, most games on Steam earn less after leaving Early Access than they do at launch*. [https://gameworldobserver.com/2025/12/10/according-to-gamediscoverco-most-games-on-steam-earn-less-after-leaving-early-access-than-they-do-at-launch](https://gameworldobserver.com/2025/12/10/according-to-gamediscoverco-most-games-on-steam-earn-less-after-leaving-early-access-than-they-do-at-launch)
+21. **Carless, Simon — GameDiscoverCo (Mar 29, 2023).** *Kingshunt F2P Early Access postmortem notes*. [https://newsletter.gamediscover.co/p/the-state-of-quest-2-vr-games-2023](https://newsletter.gamediscover.co/p/the-state-of-quest-2-vr-games-2023)
+22. **Zukowski, Chris — How To Market A Game (Dec 31, 2024).** *7 things I learned about Steam in 2024* (when not to do Early Access). [https://howtomarketagame.com/2024/12/31/7-things-i-learned-about-steam-in-2024/](https://howtomarketagame.com/2024/12/31/7-things-i-learned-about-steam-in-2024/)
+23. **Zukowski, Chris — How To Market A Game (Feb 10, 2025).** *How likely are you to overcome a failed launch? That low? So you're telling me there's a chance!* (`<100` EA M1 reviews ≈ 5% chance of 1,000 M1 1.0 reviews; genre recovery rates). [https://howtomarketagame.com/2025/02/10/how-likely-are-you-to-overcome-a-failed-launch-so-youre-telling-me-theres-a-chance/](https://howtomarketagame.com/2025/02/10/how-likely-are-you-to-overcome-a-failed-launch-so-youre-telling-me-theres-a-chance/)
+24. **Zukowski, Chris — How To Market A Game (Feb 12, 2026).** *Only 28 games recovered from a bad launch in 2024, what do they have in common?* (`0.156%` weak-launch recovery). [https://howtomarketagame.com/2026/02/12/only-28-games-recovered-from-a-bad-launch-in-2024-what-do-they-have-in-common/](https://howtomarketagame.com/2026/02/12/only-28-games-recovered-from-a-bad-launch-in-2024-what-do-they-have-in-common/)
+25. **Jumbo Jelly (Oct 31, 2026).** *Early Access to 1.0: what 9 games did with old saves* (*Planet Centauri* 138,675 WL email bug, 9-game save wipe audit, 11.1% vs. 5.9% bug-mention review index, 33/37 2026 graduations review-point dip). [https://jumbojelly.com/early-access-to-1-0-save-compatibility/](https://jumbojelly.com/early-access-to-1-0-save-compatibility/)
+26. **Jumbo Jelly (Dec 23, 2026).** *Steam Early Access: what it is and the 12-month rule* (March 20, 2013 launch with 12 games). [https://jumbojelly.com/glossary/early-access/](https://jumbojelly.com/glossary/early-access/)
+27. **GamesRadar+ (Sep 9, 2026).** *Palworld lead worries Steam early access has "lost its meaning": players treat it like "a normal game" and the program has been "abused for a lot of reasons"*. [https://www.gamesradar.com/games/survival/palworld-lead-worries-steam-early-access-has-lost-its-meaning-players-treat-it-like-a-normal-game-and-the-program-has-been-abused-for-a-lot-of-reasons/](https://www.gamesradar.com/games/survival/palworld-lead-worries-steam-early-access-has-lost-its-meaning-players-treat-it-like-a-normal-game-and-the-program-has-been-abused-for-a-lot-of-reasons/)
+28. **Supergiant Games (Sep 12, 2025).** *Hades II v1.0 Coming September 25, 2025!*. [https://www.supergiantgames.com/blog/hades2-coming-sep25/](https://www.supergiantgames.com/blog/hades2-coming-sep25/)
+29. **Wikipedia (2026).** *Hades II* (May 2024 EA, Sep 25, 2025 1.0, Metacritic 94/95/98, OpenCritic 99%, ending revision, Apr 2026 PS5/Xbox). [https://en.wikipedia.org/wiki/Hades_II](https://en.wikipedia.org/wiki/Hades_II)
+30. **RageQuit.gg (Dec 15, 2026).** *Hades II Player Count and Price History* (\$29.99 price, May 6, 2024 soundtrack release). [https://ragequit.gg/steam-charts/hades-ii/](https://ragequit.gg/steam-charts/hades-ii/)
+31. **Wikipedia (2026).** *Satisfactory* (Mar 19, 2019 Epic EA, 5.5M pre-1.0, Sep 10, 2024 1.0, Nov 4, 2025 consoles, *Core Values* DLC Sept 2026). [https://en.wikipedia.org/wiki/Satisfactory](https://en.wikipedia.org/wiki/Satisfactory)
+32. **PCGamesN (Jun 30, 2024).** *Satisfactory is about to go up in price, but you can grab it cheap now* (\$29.99 → \$39.99 pre-1.0 Steam/EGS rule explanation). [https://www.pcgamesn.com/satisfactory/price-increase](https://www.pcgamesn.com/satisfactory/price-increase)
+33. **Game World Observer (Sep 11, 2024).** *Satisfactory peaks at over 100k concurrent players after its 1.0 launch* (5.5M Feb 2024 milestone). [https://gameworldobserver.com/2024/09/11/satisfactory-peaks-at-over-100k-ccu-launch](https://gameworldobserver.com/2024/09/11/satisfactory-peaks-at-over-100k-ccu-launch)
+34. **SteamDB (2026).** *Open World Games on Steam* (*Satisfactory* 186,158 peak CCU / 96.20% rating; *Factorio* / *Subnautica* charts). [https://steamdb.info/tag/1695/](https://steamdb.info/tag/1695/)
+35. **GAMES.GG (Oct 31, 2025).** *Coffee Stain Hits \$700 Million in Sales* (*Satisfactory* 8M copies, \$185M+ post-1.0). [https://games.gg/news/coffee-stain-hits-700-million-in-sales/](https://games.gg/news/coffee-stain-hits-700-million-in-sales/)
+36. **Eremite Games / Steam News (Dec 8, 2023).** *Against the Storm 1.0 Available Now!* (29 biweekly content updates). [https://store.steampowered.com/news/app/1336490/view/3877099642468454845](https://store.steampowered.com/news/app/1336490/view/3877099642468454845)
+37. **Eremite Games (Apr 13, 2023).** *Sentinels of the Forest Update* (single \$19.99 → \$29.99 mid-EA price increase notice). [https://eremitegames.com/sentinels-of-the-forest-update/](https://eremitegames.com/sentinels-of-the-forest-update/)
+38. **Games Press / Hooded Horse (Apr 4, 2025).** *Against the Storm teases next DLC with new species reveal* (1.5M copies milestone). [https://www.gamespress.com/Against-the-Storm-DLC-Bats](https://www.gamespress.com/Against-the-Storm-DLC-Bats)
+39. **Overbaked Studio (Dec 7, 2026).** *Games Like Frostpunk but Easier* (*Timberborn* Mar 12, 2026 1.0, \$34.99, 96% OP / 41,977 reviews). [https://overbaked.studio/blog/games-like-frostpunk-but-easier/](https://overbaked.studio/blog/games-like-frostpunk-but-easier/)
+40. **BigGo Finance (Sep 9, 2026).** *Valheim Launches 1.0 With Massive Arctic Biome After 17 Million Sales* (\$19.99 → \$29.99 +50%, PS5/Switch 2 crossplay). [https://finance.biggo.com/news/fdda6fe1-35cd-4142-a22a-eb8af5950ce7](https://finance.biggo.com/news/fdda6fe1-35cd-4142-a22a-eb8af5950ce7)
+41. **GamesBeat (Jun 20, 2025).** *Slay the Spire passes 1.5 million copies sold* (GDC postmortem: 200/400/200 EA launch days). [https://gamesbeat.com/slay-the-spire-passes-1-5-million-copies-sold/](https://gamesbeat.com/slay-the-spire-passes-1-5-million-copies-sold/)
+42. **GamesIndustry.biz (Jan 14, 2020).** *Subnautica has sold over 5m copies* (5.23M paid copies disclosed by Charlie Cleveland). [https://www.gamesindustry.biz/subnautica-has-sold-over-5m-copies](https://www.gamesindustry.biz/subnautica-has-sold-over-5m-copies)
+43. **Gematsu (May 15, 2026).** *Subnautica 2 Early Access sales top two million in 12 hours* (467K+ Steam CCU). [https://www.gematsu.com/2026/05/subnautica-2-early-access-sales-top-two-million-in-12-hours](https://www.gematsu.com/2026/05/subnautica-2-early-access-sales-top-two-million-in-12-hours)
+44. **SteamDB (2026).** *Schedule I Steam Charts* (459,075 all-time peak CCU on Apr 6, 2025; \$19.99 MSRP). [https://steamdb.info/app/3164500/charts/](https://steamdb.info/app/3164500/charts/)
+45. **Wikipedia (2026).** *Baldur's Gate 3* (2.5M EA, `<75%` EA dip, 15M+ / 20M+ by end 2025). [https://en.wikipedia.org/wiki/Baldur%27s_Gate_3](https://en.wikipedia.org/wiki/Baldur%27s_Gate_3)
+46. **Wikipedia (2026).** *News Tower* (Feb 13, 2024 EA → Nov 18, 2025 1.0) & **Steam News** *Mars First Logistics 1.0* (Sep 25, 2025). [https://en.wikipedia.org/wiki/News_Tower](https://en.wikipedia.org/wiki/News_Tower) | [https://store.steampowered.com/news/app/1532200/view/532110628895064194](https://store.steampowered.com/news/app/1532200/view/532110628895064194)
+47. **PC Games Insider (Jul 20, 2018) & Game Developer (Oct 8, 2018).** *How Compulsion developed We Happy Few on Early Access*. [https://www.pcgamesinsider.biz/interviews-and-opinion/67469/how-compulsion-developed-we-happy-few-on-early-access/](https://www.pcgamesinsider.biz/interviews-and-opinion/67469/how-compulsion-developed-we-happy-few-on-early-access/) | [https://www.gamedeveloper.com/design/how-early-access-shaped-the-narrative-structure-of-i-we-happy-few-i-](https://www.gamedeveloper.com/design/how-early-access-shaped-the-narrative-structure-of-i-we-happy-few-i-)
+48. **Wikipedia (2026).** *Kerbal Space Program 2* (Feb 24, 2023 EA, Intercept Games closed Jun 2024, last update Jun 2024). [https://en.wikipedia.org/wiki/Kerbal_Space_Program_2](https://en.wikipedia.org/wiki/Kerbal_Space_Program_2)
+
+
+---
+
+### Chapter 18: Regional Market Playbooks — China (Steam Global vs. ISBN, Bilibili, Xiaoheihe, RedNote), Japan, Korea & PPP Pricing Arbitrage
+
+If Chapter 13 mapped the global baseline for pricing ladders and localization ROI, and Chapter 17 analyzed *when* to ship (`Early Access` vs. `1.0`), this chapter answers the decisive geographic question for independent PC and console studios: ***which non-English markets actually move the P&L needle, how do you operate inside ecosystems that do not use YouTube, Discord, or Google, and how do you price across 37 Steam currencies without triggering either review bombs or gray-market arbitrage?***
+
+Too many 1-to-5-person Western indie teams treat "international" as an afterthought—ticking `FIGS` (French, Italian, German, Spanish) out of 1990s box-retail habit, clicking "Accept" on Valve's default regional pricing table, and mailing English press releases to Tokyo. That reflex leaves the highest-margin growth pools on the table while actively inviting catastrophic launch-week blowback. On Steam's full-year 2024 internal account data disclosed at GDC 2025, **Simplified Chinese edged out English as the platform's #1 primary client language (`33.7%` vs. `33.5%`)**, and more than **60% of Steam users** browse in a language other than English ([App2Top / Valve GDC 2025, 2025](https://app2top.com/news/valve-chinese-has-become-the-most-popular-language-on-steam-279058.html); [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-page-localization-guide)). Simultaneously, China's domestic licensing gate issued **only `95` imported game ISBNs in all of 2025 (`5.36%` of `1,771` total approvals)** and just **`65` imported ISBNs from January through November 2026 (`3.29%` of `1,977` YTD approvals)** ([Niko Partners, Jan 2026](https://substack.nikopartners.com/p/chinas-nppa-approved-1771-video-games); [Niko Partners, Dec 2026](https://substack.nikopartners.com/p/china-approves-212-video-games-in)). Understanding the difference between **Steam Global** (open directly today) and **Steam China** (*蒸汽平台*, walled behind ISBN licensing), knowing why **RedNote (*Xiaohongshu*)** surged past `120M` gaming MAUs in 2025–2026, and catching Valve's March 2026 pricing matrix distortions (such as Poland's `PLN` sitting at **`118.6%`** of FX under the default Multi-Variable curve) is worth tens of thousands of dollars in net studio contribution on even a modest indie hit.
+
+> **Epistemic Labeling Note:** Every financial figure, fee, approval count, conversion benchmark, and worked calculation in this chapter is explicitly tagged as **`Disclosed Actual`** (official platform documentation, regulator filings, or first-party publisher/studio disclosures), **`Third-Party Estimate`** (market-intelligence trackers such as Niko Partners, *Famitsu*, KOCCA, SteamDB, Similarweb, GameSensor, or developer surveys), or **`Illustrative Model`** (explicitly parameterized studio P&L scenarios built for decision analysis).
+>
+> **Currency Note (Verified December 29, 2026):** Regulatory figures, Steam pricing tables, APAC storefront terms, and `#PolishOurPrices` comparisons reflect data verified through December 29, 2026—including Valve's **August 2025** rollout of language-specific Steam review scores, Valve's **March 2026** regional pricing matrix overhaul (adding FX and PPP methods alongside Multi-Variable), and **NPPA** licensing batches through **November 2026**. Verify current FX rates and Steamworks regional defaults before locking a launch price.
+
+---
+
+#### 18.1 Empirical Geography of Indie Demand (2024–2026): Language Share, Seasonality & Genre Skew
+
+Smart regional budgeting begins by separating **three metrics developers routinely conflate**: (1) Steam client language share, (2) noisy monthly Hardware Survey snapshots, and (3) actual buyer geography weighted by *English tolerance* and *purchasing power*.
+
+##### Valve's Full-Year Account Data vs. Monthly Hardware Survey Volatility
+
+At GDC 2025, Valve disclosed full-year 2024 primary-language settings across active Steam accounts—a far cleaner baseline than the opt-in monthly **Steam Hardware & Software Survey** ([Valve Steam Hardware Survey, 2026](https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam); [App2Top, 2025](https://app2top.com/news/valve-chinese-has-become-the-most-popular-language-on-steam-279058.html)). With Steam recording roughly **`132M` monthly active users** in 2025 (`Third-Party Estimate`, [LingoBright, 2026](https://www.lingobright.com/statistics/steam-language-statistics/)) and surging past **`43.5M` concurrent users** in October 2026 (`Third-Party Estimate`, [WN Hub, Dec 2026](https://wnhub.io/news/stores-and-publishing/item-53021)), the language mix looks dramatically different depending on *when* you sample it:
+
+| Client Language | Valve FY2024 Account Data (`Disclosed Actual` via GDC 2025) | Hardware Survey Jan 2026 (`Disclosed Actual` Snapshot) | Hardware Survey Jun 2026 (`Disclosed Actual` Snapshot) | Hardware Survey Nov 2026 (`Disclosed Actual` Snapshot) | Strategic Note |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Simplified Chinese (`ZH-CN`)** | **33.7%** | 23.86% | 24.2% | 21.90% | #1 in FY2024 (boosted by *Black Myth: Wukong*, `25M+` units in 6 mos); swings wildly around Lunar New Year. |
+| **English (`EN`)** | **33.5%** | 37.01% | 38.2% | 39.50% | Core high-ARPU market (US/UK/CA/AU/NZ) plus English-fluent European/global accounts. |
+| **Russian (`RU`)** | **8.2%** | 10.12% | 9.6% | 10.22% | Massive unit volume, low regional price tier (`32.6%–48.4%` of FX); high pirate-to-buyer conversion if localized. |
+| **Spanish (`ES` / LATAM)** | **4.6%** | 4.22% | 4.6% (+0.81% LATAM) | — | Neutral Spanish serves Spain + Latin America; strong wishlist lift per dollar. |
+| **Brazilian Portuguese (`PT-BR`)** | **2.8%** | 3.92% | 4.0% | — | Fast-growing Steam cohort; mid-to-high English tolerance (`66%` in VN survey). |
+| **German (`DE`)** | **2.5%** | 2.99% | 2.7% | — | **Language ≠ location**: Germany represents `~5.3%` of users (`Third-Party Estimate`) vs. `2.5%` client share. |
+| **Korean (`KO`)** | **2.2%** | 2.40% | 1.5% | — | Tiny share on paper, **lowest English tolerance (`22%`)** & strong ARPU (`71.1%` Nuanced). |
+| **French (`FR`)** | **2.1%** | 2.42% | 2.3% | — | Location share closely tracks language share; higher English fluency than CJK. |
+| **Japanese (`JA`)** | **1.7%** | 2.86% | 2.6% | — | **Premium-ARPU outlier**: `23%` English tolerance; outsized spend per player on PC & Switch. |
+| **Turkish (`TR`)** | **1.7%** | — | 1.3% | — | Low English fluency; dollarized into `MENA-USD` since Nov 2023. |
+| **Traditional Chinese (`ZH-TW`)** | **~1.0%** | — | 1.5% | — | Essential add-on for Taiwan/HK Switch eShop & anime/narrative PC niches. |
+
+*(Sources: [App2Top / Valve GDC 2025, 2025](https://app2top.com/news/valve-chinese-has-become-the-most-popular-language-on-steam-279058.html); [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-page-localization-guide); [IndiePump, Dec 2026](https://indiepump.com/steam-localization-languages/). Blank cells denote figures omitted from the cited monthly summary snippets.)*
+
+```mermaid
+xychart-beta
+    title "Simplified Chinese vs English Share on Steam Across Snapshots (%)"
+    x-axis ["FY2024 GDC", "Feb 2025 LNY", "Jan 2026", "Feb 2026 LNY", "Jun 2026", "Oct 2026", "Nov 2026"]
+    y-axis "Share (%)" 0 --> 60
+    bar [33.7, 50.06, 23.86, 54.60, 24.2, 21.98, 21.90]
+    line [33.5, 29.0, 37.01, 22.27, 38.2, 39.04, 39.50]
+```
+
+*Chart note: Bars = Simplified Chinese (`ZH-CN`); Line = English (`EN`). Sources: Valve GDC 2025 FY2024 account data ([App2Top, 2025](https://app2top.com/news/valve-chinese-has-become-the-most-popular-language-on-steam-279058.html)); monthly opt-in Hardware Survey snapshots ([LingoBright, 2026](https://www.lingobright.com/statistics/steam-language-statistics/); [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-page-localization-guide); [ShiftDelete, Nov 2026](https://shiftdelete.net/en/steam-hardware-survey); [IndiePump, Dec 2026](https://indiepump.com/steam-localization-languages/)).*
+
+**The Lunar New Year & Cybercafe Trap:** Never budget localization from a single monthly Steam Hardware Survey print. Every February, Lunar New Year holidays push tens of millions of casual East Asian players into internet cafes (frequently reimaged machines that disproportionately trigger Valve's opt-in survey prompt), briefly spiking `ZH-CN` to **`50.06%`** in February 2025 and **`54.60%`** in February 2026 (`+30.74` percentage points MoM) before snapping back to `21.98%` in October 2026 and `21.90%` in November 2026 ([LingoBright, 2026](https://www.lingobright.com/statistics/steam-language-statistics/); [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-page-localization-guide); [ShiftDelete, Nov 2026](https://shiftdelete.net/en/steam-hardware-survey)). Conversely, do not underestimate China because November's snapshot reads `21.90%`: **Valve's full-year internal account metric (`33.7%`)** measures persistent platform participation, and **Chinese account volume ≠ Chinese Steam spending**—nor does client language equal physical location. As GameDiscoverCo's Simon Carless emphasized, Germany makes up roughly `5.3%` of Steam users even though only `2.5%` run the client in German, whereas Mainland Chinese reviews can also include diaspora students and overseas accounts ([App2Top, 2025](https://app2top.com/news/valve-chinese-has-become-the-most-popular-language-on-steam-279058.html); [EightSix Games, 2026](https://eightsixgames.com/blog/steam-global-vs-steam-china)).
+
+##### Genre Skew: Why China Ranges from 4.6% to 64% of Indie Sales
+
+China's share of an indie game's units is **not** a uniform `30%`. Across published postmortems and EightSix Games' *China Steam Signals* index (`560` non-Chinese Steam releases tracked through December 2026; `Third-Party Estimate`), **median Simplified Chinese review share sits at `7%` for localized games versus `1%` without `ZH-CN` support** (`8.8%` aggregate review share across all `560` titles; [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics)). Yet genre-aligned systems games—**strategy, colony sims, factory automation, roguelites, deckbuilders, and survival craft**—regularly hit **25%–50%+** Chinese player share:
+
+| Game Title (Genre / Developer Origin) | Reported China / Asia Share | Commercial & Launch Context | Evidence Type | Source |
+| :--- | :--- | :--- | :--- | :--- |
+| ***Escape from Duckov*** *(Extraction / CN — Bilibili in-house)* | **~64% of players** | `1M+` copies in Week 1 off `400K` wishlists; launched at `RMB 58` (~\$8). | `Disclosed Actual` / Trade Report | [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics) |
+| ***We. The Refugees*** *(Narrative / Western)* | **46% of sales** | Credited to Chinese co-publisher Gamersky's local marketing. | `Disclosed Actual` | [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics) |
+| ***Slay the Spire 2*** *(Roguelite Deckbuilder / US)* | **~46% of players** | Hit by `~10,000` negative ZH-CN reviews in 24 hrs after EA balance patch (`56%` ZH-CN vs. `95%` EN) before Bilibili apology recovery. | `Third-Party Estimate` / Trade Report | [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics) |
+| ***Gods vs Horrors*** *(Indie Strategy / Western)* | **45% players / 27% rev.** | `65%` of reviews; **`25%` CN refund rate vs. `10%` RoW**; `69%` CN score vs. `94%` overall; ~\$6,000 loc spend. | `Disclosed Actual` | [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics) |
+| ***Against the Storm*** *(City Builder / Roguelite / PL)* | **≥32% Asia sales** | Shipped with **17 supported languages** (CN, JP, KR, TW combined ≥32%). | `Disclosed Actual` | [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-page-localization-guide) |
+| ***Balatro* & *Abiotic Factor*** *(Deckbuilder / Survival)* | **~20% of players each** | Playstack publisher disclosure illustrating solid mid-tier Western crossover without CN publisher takeover. | `Disclosed Actual` | [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics) |
+| ***Restrats*** *(Indie / Western)* | **4.6% of copies** | Full `ZH-CN` localization failed to overcome weak organic genre pull—proving loc multiplies *existing* demand. | `Disclosed Actual` | [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics) |
+| ***Nebulous: Fleet Command*** *(Hardcore Space Tactics / US)* | **2% of sales** | Launched **English-only** despite Asian streamer interest and fan mods. | `Disclosed Actual` | [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-page-localization-guide) |
+
+Notice the recurring commercial asymmetry in ***Gods vs Horrors*** and Chinese indie ***加把劲魔女*** (`60%` of copies, `40%` of revenue): **regional pricing (~50%–63% of US MSRP) plus elevated refund rates mean China's *revenue* share systematically lags its *player* and *review* share by 15–20 percentage points** ([EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics)). Treat *Dyson Sphere Program* (Youthcat Studio, published by Gamera Games) as the benchmark for **factory-sim synergy across East and West**: approved by the NPPA on September 21, 2020 and launching into Early Access simultaneously on Steam and WeGame on January 21, 2021, it sold **`200,000` copies in four days**, **`350,000` in Week 1**, **`1.7M` by September 2021**, and surpassed **`2M+` global copies** (`97%` positive Steam rating) ahead of its December 2023 *Rise of the Dark Fog* combat expansion (`Disclosed Actual`, [Wikipedia, 2026](https://en.wikipedia.org/wiki/Dyson_Sphere_Program); [Tokyo Game Show 2023 Program, 2023](https://expo.nikkeibp.co.jp/tgs/2023/en/program/official/); [Games Press, Dec 2023](https://www.gamespress.com/Dyson-Sphere-Programs-Major-Update-Rise-of-the-Dark-Fog-Now-Officially)).
+
+![Dyson Sphere Program planetary-surface combat screenshot showing industrial turrets firing diagonal blue energy beams toward incoming hostile aircraft around a central orbital relay tower](./screenshots/dyson_sphere_program_01.jpg)
+*Steam store screenshot of **Dyson Sphere Program** depicting its **Rise of the Dark Fog** combat update (December 2023) rather than the original January 2021 Early Access build. Rows of yellow-orange and white industrial defense turrets fire diagonal blue energy beams and munitions past a towering circular central relay structure against incoming hostile aircraft trailing cyan exhaust across a night sky. Published globally by Gamera Games with dual Steam and WeGame distribution, the factory sim illustrates how systems-heavy automation genres cross East–West language barriers at multi-million-unit scale.*
+
+##### Tier-1 & Tier-2 Localization ROI Rankings
+
+Valve's Steamworks documentation summarizes Steam localization economics in one memorable rule: ***"the less a language looks like English, the higher the expected return."*** That principle is borne out by the *Slay the Princess* pre-release English-tolerance survey (cited via GameDiscoverCo) alongside Hooded Horse's observed wishlist lifts (`Third-Party Estimate`, [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-page-localization-guide)):
+
+- **English Tolerance:** Brazil **`66%`**, Germany **`61%`**, China **`32%`**, Japan **`23%`**, South Korea **`22%`**.
+- **Hooded Horse Localization-Announcement Wishlist Lifts:** French/German **`+35%–40%`**, Spanish **`>50%`**, East Asian (`ZH-CN`, `JA`, `KO`) **`>90%`**.
+- **Page-Only vs. Full-Game Distinction:** Steam recognizes `110` languages on paper, but only **`31` have full storefront/client UI support** ([Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-page-localization-guide)). Translating a **500–1,000-word store page** runs **\$100–\$300 per language** (`Third-Party Estimate`) and should be done *at Coming Soon* (alongside localized app names for CJK search matching!). Full-game localization costs **\$500–\$2,000 per language** for text-light games versus **\$5,000–\$20,000+ per language** for text-heavy RPGs (and \$100K+ across ten languages for sprawling CRPGs). Remember Chris Zukowski's 2022 resting-week correlation: pages localized beyond English earned a median **`62` wishlists/week vs. `18`** for English-only (`~3.4×`, correlational, not guaranteed causation; [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-page-localization-guide)).
+
+| Priority Tier | Languages | Core ROI Logic | Typical Rate (`Third-Party Estimate`) |
+| :--- | :--- | :--- | :--- |
+| **Tier 1 (Do First)** | `ZH-CN`, `JA`, `KO` | Largest gated audiences (`68%–78%` refuse English-only); massive ARPU (`JA`/`KO`) & volume (`ZH-CN`). | `ZH-CN`: \$0.06–\$0.12/word; `JA`: `EUR 0.10–0.14`/word (~\$0.11–\$0.15) |
+| **Tier 2 (High Efficiency)** | `RU`, `PT-BR`, `ES` (Neutral), `TR` | Large unit volume, moderate English fluency, and lower per-word translation cost (`RU` at `EUR 0.06–0.09`/word). | \$0.06–\$0.10/word |
+| **Tier 3 (Cheap Completers)** | `DE`, `FR`, `ZH-TW`, `PL` | High Western English fluency (`DE` `61%`) reduces marginal lift; add `ZH-TW` specifically if launching on Switch or in Taiwan/HK. | \$0.06–\$0.14/word |
+
+*(Sources: [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-page-localization-guide); [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics). Note: EUR rate conversions approximate.)*
+
+---
+
+#### 18.2 China Storefront & Regulatory Architecture: Steam Global vs. Steam China (*蒸汽平台*), NPPA ISBN Mechanics & Geopolitical Red-Lines
+
+The single biggest misconception Western indie founders hold about China is believing they "need a Chinese publisher and an ISBN license to sell on Steam." **You do not—for a premium PC game on Steam Global.** Confusing Steam Global with *Steam China* (*蒸汽平台*) leads studios to surrender 50% of China revenue unnecessarily or freeze launches waiting 15 months for a license they have roughly a `3%` statistical chance of receiving.
+
+##### Steam Global vs. Steam China vs. Domestic Storefronts
+
+| Attribute | **Steam Global** *(International Client)* | **Steam China (*蒸汽平台*)** | **Domestic PC / Mobile Stores** *(WeGame, TapTap, OEMs, Mini-Games)* |
+| :--- | :--- | :--- | :--- |
+| **Operator & Access** | Valve directly; accessible in mainland China **without a VPN** for store/downloads (Community pages suffer intermittent/GFW blocks). | Operated by **Perfect World** (launched Feb 2021). Separate client, separate store, separate catalog. | Tencent (WeGame), XD Inc. (TapTap), Huawei/Xiaomi/OPPO/vivo, WeChat & Douyin mini-games. |
+| **Catalog Size (Dec 2025)** | **~118,000** games (`Third-Party Estimate`). | **~368** approved games (`Third-Party Estimate`, via Mighil). | Curated domestic/licensed catalogs (TapTap: `~45M` MAU, `0%` rev share; [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics)). |
+| **Government ISBN (*版号*)** | **Not required** to list and sell internationally. | **Mandatory** prior to release; filed by a licensed mainland publisher. | **Mandatory** for monetized IAP/paid releases; ad-monetized mini-games follow lighter tracks. |
+| **Payment Rails** | **Alipay, WeChat Pay**, UnionPay, Steam Wallet (`Disclosed Actual`, [Steam China Refunds, 2026](https://store.steampowered.com/steam_refunds_methods?cc=cn)). | Mainland RMB payments; publisher collects & remits net of taxes. | Mainland RMB wallets; **Android OEM stores take `50%`**, Apple CN **`30%`** (`15%` mini-apps since Nov 2025). |
+| **Build & Compliance** | Same global build + `ZH-CN` language pack. Patches ship instantly. | Separate censored build; **real-name verification & anti-addiction controls**; compliance review per major update. | Same strict NPPA content & minor-protection rules; mini-games pay `60%` cash + `10%` ad credit (WeChat) or up to `90%–99%` reduced-tier IAP (Douyin). |
+| **Time to Market** | **Weeks** (standard Steamworks release checklist). | **10–15 months** from complete filing (`Third-Party Estimate`, practitioner reports). | **10–18+ months** for foreign-developed ISBN titles; mainland servers required for multiplayer. |
+| **Primary Risk Profile** | Gray-area regulatory status (2017 Community block; Dec 2021 MIIT domain scare; sudden delisting if politically triggered). | Approval bottleneck, publisher dependency, design censorship, and **approval does not guarantee immunity** (*Monster Hunter: World* pulled from WeGame days after launch). | Brutal revenue waterfall (`10%–20%` developer take typical with Tencent/ByteDance mid-core deals; `2,400+` China App Store delistings YTD Nov 2026!). |
+
+*(Sources: [EightSix Games — Steam Global vs. Steam China, Oct 2026](https://eightsixgames.com/blog/steam-global-vs-steam-china); [EightSix Games — Market Stats, 2026](https://eightsixgames.com/china-games-market-statistics); [IGN, Feb 2021](https://www.ign.com/articles/steam-gets-official-launch-in-china-could-long-time-users-lose-their-games); [Game World Observer, Dec 2021](https://gameworldobserver.com/2021/12/27/what-actually-happened-to-steam-in-china-over-weekend); [Niko Partners, Dec 2026](https://substack.nikopartners.com/p/china-approves-212-video-games-in).)*
+
+Note one critical operational footnote on Steam Global payment methods: while Chinese residents pay seamlessly via **Alipay** and **WeChat Pay** (note: Steam's CN refund FAQ specifically flags that Alipay and WeChat purchases have non-original-method refund limitations, often reverting to Steam Wallet), the `steamcommunity.com` domain has experienced long-standing blocks since 2017, and brief December 2021 disruptions reminded developers that `steampowered.com` sits in an opaque regulatory gray zone ([IGN, 2021](https://www.ign.com/articles/steam-gets-official-launch-in-china-could-long-time-users-lose-their-games); [Game World Observer, 2021](https://gameworldobserver.com/2021/12/27/what-actually-happened-to-steam-in-china-over-weekend)). Never build a studio business plan assuming Steam Global has permanent legal immunity in mainland China—diversify across US/EU/JP/KR!
+
+```mermaid
+flowchart TD
+    A["Product Type Evaluation"] --> B{"Primary Platform & Mode?"}
+    B -->|"Premium Single-Player / Co-op PC Indie"| C["Launch on Steam Global FIRST"]
+    B -->|"Live-Service / Persistent Mainland Servers"| D["Need Licensed CN Publisher + ISBN"]
+    B -->|"Mobile F2P / Hybrid-Casual"| E["Chinese Mobile Publisher or WeChat/Douyin Mini-Game"]
+    C --> F["Native ZH-CN Store Page + Game + LQA + Fixed RMB Price"]
+    F --> G["Open Bilibili, Heybox, RedNote & QQ Group Directly"]
+    G --> H{"Breakout CN Demand (>20% units and >50K copies)?"}
+    H -->|"No"| I["Self-Publish Ongoing; Zero Rev Share Lost"]
+    H -->|"Yes + Vetted Partner Offers ISBN"| J["Separate Steam China / WeGame / Mobile Deal Only (KEEP Global AppID!)"]
+    D --> K["10-15 Mo NPPA Queue + 3.3% Import Share (YTD 2026)"]
+    E --> L["OEM 50% Cut vs TapTap 0% vs Mini-Game Ad Credits"]
+```
+
+##### NPPA *版号* (ISBN) Approvals Trajectory (2022–November 2026)
+
+China's National Press and Publication Administration (**NPPA**) resumed steady licensing after the 2021–2022 freeze, pushing *domestic* approvals to their highest pace since 2018. Yet **imported titles have *shrunk* sharply as a share of the queue**—confirming why Western indies cannot rely on an ISBN as a Day-1 launch path:
+
+| Year | Domestic Approvals | Imported Approvals | Total Approvals | Imported % of Total | Verification Source (`Disclosed Actual` / Tracker) |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **2022** | 468 | **44** | **512** | **8.59%** | Xinhua / Niko Partners via [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics) & [SCMP, Dec 2022](https://www.scmp.com/tech/policy/article/3204844/china-gaming-ban-beijing-issues-licences-44-imported-games-first-time-18-months-approvals-tencent) |
+| **2023** | 977 | **98** | **1,075** | **9.12%** | Xinhua / Niko Partners via [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics) |
+| **2024** | 1,306 | **110** | **1,416** | **7.77%** | Xinhua / Niko Partners via [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics) |
+| **2025** | 1,676 | **95** | **1,771** | **5.36%** | [Niko Partners, Jan 2026](https://substack.nikopartners.com/p/chinas-nppa-approved-1771-video-games); [Outlook Respawn, Dec 2025](https://respawn.outlookindia.com/gaming/gaming-news/china-approves-1771-games-in-2025-highest-since-2018) |
+| **2026 (Jan–Nov YTD)** | 1,912 | **65** | **1,977** | **3.29%** | [Niko Partners, Dec 10, 2026](https://substack.nikopartners.com/p/china-approves-212-video-games-in) *(10th batch; Dec pending)* |
+
+*(Note: Official NPPA filing fees are **RMB 0**, but practitioner guides estimate **RMB 50,000–100,000** [~\$7K–\$14K] in publisher service fees plus **RMB 30,000–80,000** [~\$4K–\$11K] in legal/notarization costs—excluding compliance rewrites and content cuts; `Third-Party Estimate`, [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics). Statutory review is **`80` working days**, yet end-to-end reality runs **10–15 months** across 1–3 rounds of modification notices. Notable November 2026 import approval: ustwo games' **Monument Valley 3**, published by XD Inc. ([Niko Partners, Dec 2026](https://substack.nikopartners.com/p/china-approves-212-video-games-in)). South Korean titles also benefited from FTA momentum, capturing more 2026 import slots than Japanese or US games per [Niko Partners, Dec 2026](https://substack.nikopartners.com/).)*
+
+##### Co-Publisher Structures, Tax Remittance & The AppID-Transfer Trap
+
+Every week, small Western studios receive cold emails from Shanghai or Shenzhen "Steam China co-publishers" offering local marketing, translation, and Heybox/Bilibili outreach in exchange for **`50%` of China Steam revenue** (`Third-Party Estimate`, [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics)). Apply cold arithmetic before signing:
+
+1. **The `2.01×–2.25×` Lift Hurdle (`Illustrative Model`):** In Section 18.6's worked \$19.99 model, self-publishing on Steam Global yields **\$44,817** net after a \$3,000 `ZH-CN` localization outlay (`7,500` CN units). Surrendering `50%` of Chinese Steam net to a co-publisher forces the partner to deliver **`2.01×` incremental units (`~14,065` total CN units)** just for the developer to *break even* versus self-publishing—or **`2.25×` incremental units** if routed through a mainland entity deducting **`10%` withholding tax (WHT)** on outbound royalties! Add **`6%` VAT** if the partner deducts VAT from gross rather than absorbing it ([EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics)).
+2. **Never Transfer Your Steamworks AppID:** Valve supports **task-specific user permissions** (marketing, localization, UTM reporting, financial viewing). A co-marketing or localization partner **never** needs AppID ownership transfer or your studio's master login ([EightSix Games, 2026](https://eightsixgames.com/blog/steam-global-vs-steam-china)). If you sign a *separate* ISBN license for Steam China or WeGame, keep your global Steamworks AppID strictly in your own name.
+
+##### Geopolitical & Content Red-Lines (Sudden Delisting Risk)
+
+No single indie cautionary tale illustrates China's geopolitical downside risk more starkly than Taipei-based **Red Candle Games**. In 2017, their martial-law horror game ***Detention*** hit Steam's global bestseller list. In February 2019, their follow-up ***Devotion*** drew massive launch buzz—until players spotted a background Daoist talisman (*fulu*) containing placeholder art comparing President Xi Jinping to Winnie the Pooh ([IGN, 2021](https://www.ign.com/articles/steam-gets-official-launch-in-china-could-long-time-users-lose-their-games); [Taiwan.md, Apr 2026](https://taiwan.md/en/technology/red-candle-games/)). Within days, Chinese reviews collapsed from positive to Mostly Negative, *Devotion* was pulled from Steam (and later dropped by GOG under community pressure; it remains absent from Steam in December 2026), and its Chinese publisher **Indievent had its business license revoked** ([IGN, 2021](https://www.ign.com/articles/steam-gets-official-launch-in-china-could-long-time-users-lose-their-games); [Chinese GameLoc, Mar 2026](https://chinesegameloc.com/blog/where-chinese-review-bombing-comes-from-10-games-that-got-hit-the-hardest)). Separate cases confirm the breadth of red-lines: *Coronavirus Attack* (2020) was geo-blocked from Steam Global in China ([IGN, 2021](https://www.ign.com/articles/steam-gets-official-launch-in-china-could-long-time-users-lose-their-games)), and 2025's *Wuchang: Fallen Feathers* faced furious nationalist accusations (*hanjian*) over its Qing-conquest historical framing ([Chinese GameLoc, Mar 2026](https://chinesegameloc.com/blog/where-chinese-review-bombing-comes-from-10-games-that-got-hit-the-hardest)).
+
+Yet Red Candle's recovery proves a vital strategic counterpoint: **avoiding real-world political triggers while leaning into universal craft preserves global upside even without China.** Returning in May 2024 with the self-published *Taopunk* action-platformer ***Nine Sols***, Red Candle bypassed mainland publishers entirely (and maintains its own direct-to-consumer webshop alongside Steam, PS5, Xbox/Game Pass, and Switch), crossing **`800,000+` copies sold** within 12 months (`95%+` Steam positive) and winning the **2025 Sony Indie Game Award** ([Taiwan.md, Apr 2026](https://taiwan.md/en/technology/red-candle-games/); [Red Candle Games Shop, 2026](https://shop.redcandlegames.com/projects/ninesols); [Wikipedia, 2026](https://en.wikipedia.org/wiki/Red_Candle_Games)).
+
+![Nine Sols 2D hand-drawn side-scrolling scene of Yi walking past animal-masked villagers and a tall green-masked figure before a carved stone deity statue and magenta trees](./screenshots/nine_sols_01.jpg)
+*Steam store screenshot of **Nine Sols** (Red Candle Games, 2024). Protagonist Yi (yellow-trimmed cloak, wide circular brass hat) traverses a stylized Taopunk village at dusk lined with villagers wearing teal-and-magenta ritual animal masks, a taller green-masked figure in dark indigo robes, a thatched shrine pavilion depicting solar-mountain murals, magenta blossoming trees, and a monumental stone cat-like deity statue draped in carved ribbons. Following **Devotion**'s 2019 Steam removal, Red Candle's pivot to mythological Asian fantasy and self-published direct-webshop resilience generated over 800,000 copies sold by May 2025.*
+
+---
+
+#### 18.3 The Chinese Creator & Social Discovery Stack (Beyond YouTube & Twitch)
+
+Because YouTube, Twitch, X/Twitter, Discord, and Google are blocked behind China's Great Firewall, copying your Western creator list into mainland outreach produces **zero** traction. Chinese PC gamers operate inside a tightly integrated domestic stack where discovery, community triage, reviews, and *checkout* occur on completely different apps:
+
+| Platform | Western Functional Equivalent | Core Mechanics & Scale (`Third-Party Estimate` / Official) | Best Indie Genre Fit | Indie Access & Cost Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| **Bilibili (`B站`)** | YouTube + Twitch + Indie Expo | Long-form **`UP主`** deep-dive VODs, scrolling **bullet-comments (`弹幕` / *danmu*)**, demo festivals, **Bilibili World (BW)** convention, plus game publishing (*Dead Cells*, *Escape from Duckov*; [36Kr, Jul 2026](https://eu.36kr.com/en/p/3905036594628224)). | Strategy, factory sim, roguelite, action, RPG, ACG/anime, narrative mysteries. | Foreign phone signup supported; **DM cap `~10/day`**; top-100 sponsored video `~RMB 100,000` (~\$14K, 2022 agency ref; [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics)). |
+| **Heybox / *Xiaoheihe* (`小黑盒`)** | SteamDB + Metacritic + r/GameDeals + Key Shop | Dominant **Steam-account-linked** PC gamer mobile app: playtime verification, encyclopedia/guides, user ratings, news feed, and **integrated flash key sales** ([Google Play — 小黑盒, 2026](https://play.google.com/store/apps/details?id=com.max.xiaoheihe&hl=en_US); [36Kr, Jul 2026](https://eu.36kr.com/en/p/3905036594628224)). | Nearly all Steam PC genres—especially hardcore, multiplayer, discounts, and chart-climbers. | **Mainland phone usually required** for dev/official accounts; one producer disclosed **`>70%` of CN sales** linked to Heybox users ([EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics)). |
+| **RedNote / *Xiaohongshu* (`小红书`)** | Pinterest + Instagram + Reddit Lifestyle | **Explosive 2025–2026 breakout:** official gaming community **`>120M` MAU**, `#I Make Games on Xiaohongshu` **`18.5B` views**, searches **`+70%` YoY**, posts **`+147%`**, livestream watch time **`+250%`**, `3,500` devs in Indie Game Developers Alliance, **RedLand** (`80,000+ m²`, `3.9B` exposures) ([36Kr, Jul 2026](https://eu.36kr.com/en/p/3905036594628224)). | **Cozy, life-sim, narrative/AVG, visual art, pet/cute, puzzle, female-skewing** (*Paper House*, *Dreamer Rookie*). | **Lowest production cost**: image-text devlogs & honest founder comics outperform polished corporate trailers! Organic traffic boosts available via Alliance. |
+| **Douyin (`抖音`)** | TikTok | Ultra-fast short-form clip velocity; algorithmic cold-start discovery; Douyin mini-games ecosystem. | Spectacle horror, slapstick co-op, physics chaos, micro-viral hooks. | Requires constant vertical video output; lower conversion depth for complex strategy unless paired with Heybox/Bilibili. |
+| **QQ Groups (`QQ群`)** | Discord | **The actual Chinese bug-report & community triage line** replacing blocked Discord. Players expect a 9-digit QQ group ID pasted right in the Steam news post or main menu. | Mandatory for **Early Access**, roguelite balance tuning, and multiplayer/co-op. | Moderate via bilingual mod/translator—never abandon a QQ group silently! |
+| **Weibo / WeChat** | X/Twitter + Newsletter | Official press repost-and-giveaway campaigns (Weibo); long-form official announcements & mini-games (WeChat). | Larger AA/indie follow-ups and publisher tie-ins. | Lower organic indie ROI than Bilibili + RedNote + Heybox on \$0–\$5K budgets. |
+
+*(Note: Traditional Chinese PC/console press and forums in Taiwan/Hong Kong run on separate channels—e.g., Bahamut, PTT, 4Gamers—and should **not** be conflated with mainland apps.)*
+
+##### Creator Outreach Reality & Local PR Agency Traps
+
+Before wiring **\$2,000–\$3,000/month** (`Third-Party Estimate`, Polish embassy 2024 guide via [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics)) to a boutique China PR retainer—or **`RMB 20,000–30,000/month`** (~\$2.8K–\$4.2K) for an in-house Mandarin marketer—note what EightSix Games reports about creator DMs on Bilibili: **reply rates swing from `<1%` (English copy-paste templates) to `40%` (sincere, game-specific Mandarin messages)**, while large creators only engage on **paid sponsorships** ([EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics)). Agency guides cited there put typical Chinese indie launch budgets **under `RMB 20,000` (<\$2,800)**, with `RMB 20,000–100,000` considered "high."
+
+**Three Common Local-PR Traps to Reject:**
+1. **Vanity View Guarantees:** Agencies selling "100,000 guaranteed Bilibili views" frequently dump keys or ad-boost irrelevant clip farms—resembling *Paper House* peer Huolongguo's warning in *36Kr* that off-target official traffic produced *"good metrics, basically zero conversion"* ([36Kr, Jul 2026](https://eu.36kr.com/en/p/3905036594628224)). Demand **Steam UTM links** and Heybox wishlist baselines measured *before* kickoff!
+2. **Opaque QQ/Bilibili Account Ownership:** Always register official studio Bilibili/RedNote accounts under *your* studio email/ownership where permitted, never solely inside an agency's holding account.
+3. **Ignoring Launch-Week Heybox Flash Sales & Bilibili Pre-Launch Rhythm:** Creator seeding must start **3–4 weeks pre-launch** so `UP主` embargoed VODs drop on Day 1 alongside your QQ group and localized Steam capsule. Notice also **Bilibili's rising role in both *Black Myth*-era livestreaming and indie breakouts**—*Probably Stolen* hit `29M` combined viewers across Douyu and Bilibili in November 2026 (`Third-Party Estimate`, [Niko Partners, Dec 2026](https://substack.nikopartners.com/)).
+
+---
+
+#### 18.4 Regional Review-Bomb Forensics & CJK LQA Hygiene
+
+In **August 2025**, Valve permanently reshaped regional reputation economics by introducing **language-specific Steam review scores** once a game crosses **`2,000` total reviews and `200` reviews in that language** (`Disclosed Actual` via GamingOnLinux; [EightSix Games, 2026](https://eightsixgames.com/blog/steam-global-vs-steam-china)). Before that change, a localization backlash dragged down a game's *single global score*; today, global players see English positivity separately, **but every prospective Chinese, Korean, or Japanese shopper sees their own language score front and center**—and on EightSix Games' December 2026 panel of `202` games with `50+` Chinese reviews, **`84%` scored lower in Simplified Chinese than overall, with a median gap of `-7` percentage points** ([EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics)).
+
+##### Empirical Review-Bomb Taxonomy (2019–2026)
+
+| Game & Year | Primary Trigger | Observed Damage | Root Cause & Recovery Lesson | Source |
+| :--- | :--- | :--- | :--- | :--- |
+| ***Hollow Knight: Silksong*** *(Sep 2025)* | **Translation register mismatch** | **`16,000+` ZH-CN reviews at `44%` positive (Mixed)** vs. **`82%` overall** (despite `562,814` Steam CCU!). | Translators imposed an archaic, overly flowery *"Wuxia novel"* style that mangled quest instructions & erased character voices. Team Cherry's Matthew Griffin posted a direct apology promising fixes within weeks. | [Eurogamer, Sep 2025](https://www.eurogamer.net/hollow-knight-silksong-is-being-review-bombed-in-china); [Chinese GameLoc, Mar 2026](https://chinesegameloc.com/blog/where-chinese-review-bombing-comes-from-10-games-that-got-hit-the-hardest) |
+| ***Stardew Valley* 1.6.5** *(2024)* | **Silent retranslation + bad font** | Major ZH-CN community backlash post-launch. | Replaced a beloved existing translation & crisp pixel font with an error-prone, unreadable update; new loc team dismissed criticism. **Recovery:** developer apologized and **reverted** the original translation. | [Chinese GameLoc, Mar 2026](https://chinesegameloc.com/blog/where-chinese-review-bombing-comes-from-10-games-that-got-hit-the-hardest) |
+| ***BZZZT*** *(Dec 2024)* | **Missing `ZH-CN` + public escalation** | Hundreds of minimal-playtime negative reviews. | Dev `KO.DLL` vented on X comparing "No Chinese = thumb down" reviews to blackmail and accidentally liked a joke suggesting *"Traditional Chinese only."* **Recovery:** Valve eventually applied its **"Off-Topic" filter**—never mock or lecture angry regional threads in public! | [Chinese GameLoc, Mar 2026](https://chinesegameloc.com/blog/where-chinese-review-bombing-comes-from-10-games-that-got-hit-the-hardest) |
+| ***Kingdom Come: Deliverance*** | **Machine-translation / zero context** | Sustained negative CJK reviews. | Literal errors (e.g., *"my girl"* translated as *"my daughter"*), inconsistent NPC names, untranslated quest lines. **Lesson:** never ship unreviewed LLM/MT CJK text! | [Chinese GameLoc, Mar 2026](https://chinesegameloc.com/blog/where-chinese-review-bombing-comes-from-10-games-that-got-hit-the-hardest) |
+| ***Slay the Spire 2*** *(2026)* | **Early Access balance patch** | **`~10,000` negative reviews in 24 hrs**; **`56%` ZH-CN vs. `95%` EN**. | Collective review protest is a standard feedback megaphone in China. **Recovery:** direct **Chinese-language statement on Bilibili** restored sentiment. | [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics) |
+| ***Helldivers 2*** *(2024)* | **Forced PSN account lock** | Severe CN refund & review wave. | Retroactively requiring PlayStation Network locked out mainland Chinese buyers (PSN unsupported locally). | [Chinese GameLoc, Mar 2026](https://chinesegameloc.com/blog/where-chinese-review-bombing-comes-from-10-games-that-got-hit-the-hardest) |
+| ***Baldur's Gate 3*** *(Dec 2024)* | **External TGA award + mistranslation** | Spillover bombing from non-buyers/fans. | *Black Myth: Wukong* losing GOTY plus a mistranslated snippet of Swen Vincke's speech sparked protest reviews on an unrelated title. | [Chinese GameLoc, Mar 2026](https://chinesegameloc.com/blog/where-chinese-review-bombing-comes-from-10-games-that-got-hit-the-hardest) |
+| ***This War of Mine* / *Hearts of Iron IV*** | **Geopolitical / historical sensitivity** | Catalog-wide bombing (incl. Paradox siblings). | 2022 Ukraine-benefit DLC (*TWoM*) and an alternate-history India map claiming Chinese territory (*HoI4* dev diary). | [Chinese GameLoc, Mar 2026](https://chinesegameloc.com/blog/where-chinese-review-bombing-comes-from-10-games-that-got-hit-the-hardest) |
+
+Notice how **missing-language hostility** works in two distinct flavors: (a) **broken promises** (leaving a `ZH-CN` checkbox ticked or promising a date and slipping), which *earns* negative reviews and refunds, and (b) **pure "No Chinese" pressure**, which hits even great games like *BZZZT*. Never promise a CJK release date you cannot lock in QA, never tick Steamworks language checkboxes for partial UI-only builds, and **never respond defensively in English**—negative waves peak on **launch days 3–6**, and calm, humble, native-language replies from the studio's own account consistently outperform PR silence ([EightSix Games, 2026](https://eightsixgames.com/blog/steam-global-vs-steam-china)).
+
+##### Pre-Launch CJK Technical & LQA Prevention Checklist
+
+1. **Glyph Atlases & Zero Tofu Boxes (`□□□`):** Standard Latin fonts lack 7,000+ common `GB2312` Simplified Chinese characters, `2,136+` Japanese *Jōyō* kanji, and `11,172` Hangul syllables. Bake fallback CJK atlases (or dynamic TextMeshPro SDF generation) and stress-test **player-typed inputs** (character names, chat, Steam nicknames). Note the licensing pitfall: **a commercial Chinese font can cost >\$10,000 (`Third-Party Estimate`)—use Adobe/Google's open-licensed `Source Han Sans` / `Noto Sans CJK` instead** ([EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics)).
+2. **Line-Breaking (*Kinsoku Shori*) & Pixel Font Readability:** Chinese and Japanese do not separate words with spaces. Naïve space-based wrappers clip text off-screen or orphan punctuation (`。`, `、`, `」`) at the start of a line. For pixel-art games, test at 1080p **and** 1280×800 Steam Deck resolution—never ship blurry downscaled 12px strokes (recall *Stardew Valley* 1.6.5!).
+3. **Concatenation Ban & Variable Reordering:** Never build strings like `"You found " + n + " " + item`—CJK word order and classifiers/counters (`个`, `枚`, `個`, `개`) break immediately. Use full indexed templates (`{0}`, `{1}`) with plural/counter awareness.
+4. **Separate `ZH-CN` vs. `ZH-TW` & Native Register Lock:** Simplified Chinese (*Mainland*) and Traditional Chinese (*Taiwan/HK*) differ in **vocabulary, idioms, and tone**, not merely character glyphs—automated OpenCC conversion is spotted in seconds. Supply a **tone bible & character glossary** so translators do *not* invent *Silksong*-style purple prose or rename lore terms inconsistently between base game and sequel.
+5. **Patch Parity:** Hold non-emergency patches until CJK strings are updated, or flag new strings visibly in beta—leaving mixed English/Chinese tooltips after a balance patch reliably triggers Day-7 review dips.
+
+---
+
+#### 18.5 Japan & South Korea Market Playbooks: Consoles, Rising Steam, Publishers, Press & Festivals
+
+While China dominates **unit volume**, **Japan and South Korea punch far above their Steam account share in *net revenue per unit*** because of **low English tolerance (`22%–23%`)**, **strong purchasing power**, and **healthy domestic press/event infrastructure** free of ISBN barriers.
+
+##### Japan: Console Heartland Meets High-ARPU Steam Adoption
+
+- **Market Scale & The Hardware Paradox:** According to Kadokawa's ***Famitsu Game Hakusho 2025***, Japan's overall game market reached **`¥2,396.1B` (\$16.2B)** in 2024, while **PC gaming hit `¥265.3B` (\$1.8B)** (`Third-Party Estimate`, [PC Gamer / Famitsu, Aug 2025](https://www.pcgamer.com/gaming-industry/new-report-suggests-that-there-are-3-million-fewer-pc-gamers-in-japan-than-10-years-ago-despite-the-market-having-at-least-tripled-in-size/)). CESA software-only data separately shows Japan's PC gaming sector **tripled between 2020 and 2024**, yet *Famitsu* surprisingly logged `14.52M` PC gamers in 2024 versus `17.49M` in 2014 (likely reflecting cheap browser-game migration to mobile plus **`+40%` pre-built PC price inflation** since 2019). The takeaway for indies: **smaller headcount, vastly higher spend per PC gamer**! Meanwhile, Switch/Switch 2 dominates Japanese living rooms and portable indie play—making **simultaneous Switch + Steam `JA` localization** one of the highest-ROI pairings in publishing (echoing Fellow Traveller's recommendation; [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-page-localization-guide)).
+- **Revenue Signal (With Selection Bias Caveat):** GameSensor estimates that in January–November 2026, Steam games *offering Japanese language support* captured **`~92%` of worldwide new-game revenue (~\$4.3B of ~\$4.7B)** despite being only **`40.5%` of releases** (`Third-Party Estimate`, [GameSensor, Dec 2026](https://gamesensor.info/reports/jp/2026/en)). Do *not* confuse that with Japan *alone* generating 92% of revenue—it reflects severe **selection bias** (virtually every well-funded global hit localizes into Japanese). Still, **Japanese players themselves expect native `JA` text, polite *keigo* store copy, and X/Twitter (`#indiegame` / `#インディーゲーム`) clip culture** before trusting an overseas indie.
+
+##### South Korea: P2W Fatigue Driving an Indie Breakout
+
+- **Empirical Shift:** Per the **Korea Creative Content Agency (`KOCCA`) *2025 Game White Paper*** cited by *The Elec*, overall Korean gaming participation fell from `74.4%` (2022) to **`50.2%` (2025)** amid fatigue with homogenized pay-to-win MMORPGs—yet **`23.3%` of Korean gamers played indie games in 2025** (especially ages 20–30), citing **"freshness of subject matter" (`55.7%`)** as the #1 draw (`Third-Party Estimate`, [The Elec, Apr 2026](https://www.thelec.net/news/articleView.html?idxno=6372)).
+- **The GRAC Rating Hurdle & STOVE Indie Advantage:** Unlike Steam Global's light touch, domestic commercial distribution in Korea requires Game Rating and Administration Committee (**GRAC**) classification—often costing `~KRW 1M` (~\$700) and over a month of paperwork. **Smilegate's STOVE Indie** (launched August 2019; **`~3,500` titles**, **`~330K` community MAU**) holds renewed 5-year **"Self-Classification Entity"** status from GRAC, charges a **`15%` platform commission** (half of Steam's `30%`), and runs *Indie Boost Lab* covering GRAC rating fees and localization support (`Disclosed Actual` / Trade Report, [The Elec, Apr 2026](https://www.thelec.net/news/articleView.html?idxno=6372)). Non-Korean studios should treat STOVE Indie as an *incremental secondary PC storefront* alongside Steam—never an exclusive substitute.
+
+##### Boutique APAC Indie Publishers & Localization/PR Partners
+
+| Partner (HQ) | Core Role & Strengths | Verified Proof Points / Track Record (`Disclosed Actual`) | Best Fit For |
+| :--- | :--- | :--- | :--- |
+| **PLAYISM** *(Tokyo, JP)* | Oldest indie publisher in Japan; global + JP console/PC publishing, **PLAYISM Game Show** digital events. | Published *Homura Hime* (TW), *Dyping Escape*, *Idol Manager*, Korean indie Somi titles; May 2026 showcase ([PLAYISM, 2026](https://playism.com/en/news/2026/0508/1699/); [Games Press, Apr 2026](https://www.gamespress.com/PLAYISM-Game-Show-Returns-May-10-with-World-Premieres-and-Catalog-Upda)). | Cult/quirky, horror, action, and narrative indies seeking JP+global reach. |
+| **Kakehashi Games** *(Tokyo, JP)* | Boutique East–West **JP localization, PR, & Switch/PS publishing bridge**; worldwide publisher since 2023. | **`300+` indie releases in Japan**, incl. ***Hollow Knight: Silksong***, ***Sea of Stars***, ***Dead Cells***, ***Eastward***, ***Enter the Gungeon***, ***Cairn*** ([gamescom, 2026](https://www.gamescom.global/en/exhibitor/kakehashi-games)). | Western indies wanting gold-standard Japanese LQA & press without selling global IP. |
+| **Shueisha Games** *(Tokyo, JP)* | Manga-giant subsidiary (*Shonen Jump* heritage); cross-media/art-forward global publishing. | High-profile narrative/stylized catalog, TGS presence, seasonal Steam sales ([Shueisha Games, 2026](https://shueisha-games.com/en/games/)). | Art-forward, story-rich AA/indie concepts with anime/manga crossover appeal. |
+| **Chorus Worldwide** *(Tokyo/Global)* | Pan-APAC indie publisher spanning Japan, SEA, Korea, and global console ports. | Catalog incl. *Read Only Memories: NEURODIVER* & Steam publisher sales ([Steam — Chorus Worldwide, 2026](https://store.steampowered.com/publisher/chorus)). | Narrative adventures, visual novels, cozy & console-ready indies. |
+| **room6** *(Kyoto, JP)* | Boutique Kyoto dev/publisher (*yokaze* atmospheric label); strong BitSummit network. | Curated emotional/pixel-art Steam & Switch indies ([Gematsu, 2026](https://www.gematsu.com/companies/room6); [Steam — room6, 2026](https://store.steampowered.com/publisher/room6)). | Compact atmospheric, cozy, and narrative gems. |
+| **Neowiz** *(Seongnam, KR)* | Major Korean PC/console pivot publisher backing indies + mid-core hits. | Published ***Skul***, ***SANABI***, ***Lies of P***, and 2025 breakout ***Shape of Dreams*** ([indiegame.com, Jan 2026](https://indiegame.com/en/archives/19385); [Steam — Shape of Dreams, 2026](https://store.steampowered.com/app/2444750/Shape_of_Dreams/)). | Action roguelites, soulslikes, and narrative 2D action scaling to AA. |
+| **Smilegate STOVE** *(Seongnam, KR)* | Dedicated Korean indie storefront (`15%` cut) + global indie publishing arm. | `3,500` catalog titles, GRAC Self-Classification, `Indie Boost Lab` ([The Elec, Apr 2026](https://www.thelec.net/news/articleView.html?idxno=6372)). | Non-exclusive KR storefront expansion + free GRAC rating support. |
+| **Gamera Games / IndieArk** *(Shanghai / Shenzhen, CN)* | Premier China/global indie publishers specializing in Steam Global, Bilibili/WePlay, and selective ISBN runs. | Gamera Games: *Dyson Sphere Program* (`2M+`), *Volcano Princess* (`600K+` in 2 mos), Tokyo office ([Games Press, Dec 2023](https://www.gamespress.com/Dyson-Sphere-Programs-Major-Update-Rise-of-the-Dark-Fog-Now-Officially)); IndieArk (Shenzhen) ([Nanjing Marketing Group, 2024](https://nanjingmarketinggroup.com/blog/guide-to-marketing-pc-games-in-china)). | Systems/strategy/sim indies whose China upside justifies shared rev-split after verifying deal math. |
+
+*(Cautionary Note: Watch Japanese indie warnings from late 2026 regarding predatory `90/10` publisher splits targeting young solo devs—always audit APAC contracts against Chapter 12's 12 red flags! [AUTOMATON WEST, Sep 2026](https://automaton-media.com/en/news/japanese-indie-devs-warn-each-other-about-unscrupulous-publishers-after-creator-reveals-9010-revenue-split-offer/).)*
+
+##### Essential APAC Press Outlets & Event Pipeline
+
+**Do not send English press releases to Japanese or Korean editors expecting coverage.** Translated, screenshot-rich **Japanese (`JA`) and Korean (`KO`) press kits** land disproportionately well with specialist editorial desks—in December 2026, small Japanese indie *The Second Reality Room* explicitly credited pickups across ***Famitsu.com***, ***4Gamer.net***, ***AUTOMATON***, and ***Denfaminico Gamer*** alongside its `38,000` Steam wishlists (`Disclosed Actual`, [Fine Inc. / Note, Dec 2026](https://note.com/finenet/n/na31170e19373?hl=en)):
+
+- **Japan Tier-1 Outlets:** ***4Gamer.net*** (`~3.5M` monthly visits Nov 2026, `89.65%` Japan traffic; `Third-Party Estimate`, [Similarweb, 2026](https://www.similarweb.com/website/4gamer.net/)), ***Famitsu.com*** (Kadokawa flagship—massive console & mainstream lift), ***AUTOMATON*** / ***AUTOMATON WEST*** (operated by Active Gaming Media; sharp Steam-indie taste—regularly surfaces overlooked overseas demos; [AUTOMATON WEST, 2026](https://automaton-media.com/en/news/)), and ***Denfaminico Gamer*** (*電ファミニコゲーマー*—long-form creator interviews & viral X/Twitter threads; [Wikipedia, 2026](https://en.wikipedia.org/wiki/Denfaminico_Gamer)).
+- **South Korea Tier-1 Outlets:** ***Inven*** / ***Inven Global*** (guides, community boards, esports & indie showcases; [Inven Global, 2026](https://www.invenglobal.com/)) and ***ThisIsGame*** (deep developer interviews & indie festival reporting; [ThisIsGame, 2026](https://www.thisisgame.com/)).
+- **Flagship Event Tie-Ins** *(cross-referencing Chapter 6 for booth travel/drayage budgets)*:
+  - **Tokyo Game Show (TGS) — `SELECTED INDIE 80`:** Expanded in 2026 to a record **5 days** (Sep 17–21, Makuhari Messe; `~300,000` expected visitors). Free exhibition for 80 curated indies (with the first 40 applicants gaining booth-selection priority starting TGS 2026), automatic **Sense of Wonder Night (SOWN)** entry (\$3,000 Grand Prix, \$500 category awards), and the newly launched **SI80 Excellence Awards** (`Disclosed Actual`, [TGS 2026 Official, 2026](https://events.nikkeibp.co.jp/tgs/2026/en/exhibitor/indie/)).
+  - **BitSummit (Kyoto):** Asia's premier curated indie showcase (`BitSummit PUNCH`, May 22–24, 2026 at Miyako Messe; KOCCA/BIGEM cross-border pavilions; [Steam News / Moldwasher, 2026](https://store.steampowered.com/news/app/3688130?l=norwegian&snr=1_5_9_)).
+  - **INDIE Live Expo:** The highest-ROI **\$0/low-cost digital APAC broadcast**, simulcast in **4 languages (`JA`, `ZH`, `EN`, `KR`)** with **`100M+` cumulative views** and **`3,100+` games introduced** (including its Dec 1, 2026 showcase of `150+` titles; `Disclosed Actual`, [INDIE Live Expo Official, 2026](https://indie.live-expo.games/en/)).
+  - **Busan Indie Connect Festival (`BIC`):** South Korea's flagship indie show (12th annual in 2026, founded 2015), paired with a dedicated Steam Sale event page ([Steam — BIC Festival 2026, 2026](https://store.steampowered.com/sale/bicfestival2026)).
+  - **WePlay Expo (Shanghai) & Taipei Game Show (Taipei):** Best on-ground community/publisher stops for Greater China (`WePlay` draws Western/Polish/Japanese delegations to test builds face-to-face with Chinese Steam buyers; [WePlay Expo, 2026](https://www.weplaymore.com/blog/5th)).
+
+---
+
+#### 18.6 Purchasing Power Parity (PPP) Pricing Curves, March 2026 Valve Matrix & Arbitrage Defense
+
+Regional pricing is where indie studios silently sabotage **20%–40% of international conversion**—either by leaving outdated tables untouched, overpricing middle-income players above US MSRP, or flooding unauthorized gray-market key sites with un-locked low-price Steam keys.
+
+##### Valve's March 2026 Regional Pricing Matrix Overhaul
+
+In **March 2026**, Valve updated Steam's suggested regional pricing **for the first time since October 2022**—breaking its own 2022 promise to refresh annually—across **`37` currencies and `4` regional USD groups**, and introduced **three selectable conversion methods** inside the Steamworks **Price Conversion Exploration Tool** ([SteamDB, Mar 31, 2026](https://steamdb.info/blog/valve-price-matrix-2026-update/); [Steamworks Pricing Explorer, 2026](https://partner.steamgames.com/pricing/explorer)):
+
+1. **Exchange Rate (`FX`):** Straightforward spot currency conversion. **Dangerous trap in emerging markets**: sets China at `¥422` for a \$59.99 game (`>2×` Chinese expectations!) and India at `₹5,399`.
+2. **Purchasing Power Parity (`PPP`):** Anchored strictly to public purchasing-power indices. Aggressive discounts—ideal starting anchor for **`ZH-CN`, `BRL`, `PLN`, `LATAM-USD`, and `MENA-USD`**, though steep for `EUR` (`42.99€` vs. `50.99€` FX).
+3. **Multi-Variable (`Nuanced`):** Valve's legacy default blending purchasing power, comparable entertainment prices, and FX. **Still severely distorted in specific currencies**, notably **Poland (`PLN`)** and **Euro (`EUR`)**!
+
+Here are **exact verified ratios** extracted from SteamDB's March 31, 2026 **\$59.99 reference table** (`Disclosed Actual` Valve suggestions; expressed as **% of pure FX** so you can scale cleanly to \$19.99 or \$14.99):
+
+| Currency / Region Group | `FX` (\$59.99 Tier) | `PPP` (`% of FX`) | `Nuanced` (`% of FX`) | `2022` Suggestion (`% of FX`) | Senior PM Action for a **\$19.99** Indie |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Euro (`EUR`)** | `50.99€` | `42.99€` (`84.3%`) | `61.99€` (`121.6%`) | `58.99€` (`115.7%`) | Do **not** blindly use Nuanced (`19.99€`–`20.99€` is standard consumer anchor, VAT-inclusive). |
+| **China (`CNY`)** | `¥422` | `¥216` (**`51.2%`**) | `¥200` (**`47.4%`**) | `¥198` (`46.9%`) | **Never use FX!** Target `¥68–¥80` (~\$9.50–\$11.50); hits fair-indie norm (`<¥100`). |
+| **Japan (`JPY`)** | `¥9,400` | `¥6,050` (`64.4%`) | `¥7,350` (`78.2%`) | `¥6,500` (`69.1%`) | Weak yen makes `¥2,000–¥2,400` (~\$13–\$15.50) sweet spot; avoid FX sticker shock. |
+| **South Korea (`KRW`)** | `₩86,500` | `₩49,000` (`56.6%`) | `₩61,500` (`71.1%`) | `₩63,000` (`72.8%`) | Target `₩19,500–₩22,000` (~\$13.50–\$15). |
+| **Taiwan (`TWD`)** | NT\$1,890 | NT\$842 (`44.6%`) | NT\$1,030 (`54.5%`) | NT\$898 (`47.5%`) | Keep parity near China/HK expectations (NT\$300–NT\$350). |
+| **Poland (`PLN`)** | **`214.99 zł`** | **`114.99 zł` (`53.5%`)** | **`254.99 zł` (`118.6%`)** | **`274.99 zł` (`127.9%`)** | **Manual override mandatory!** Set **`72.99–79.99 zł`**, *not* `91.99 zł`! |
+| **Brazil (`BRL`)** | R\$329.99 | R\$149.99 (`45.5%`) | R\$184.99 (`56.1%`) | R\$162.00 (`49.1%`) | Target R\$49.99–R\$59.99 (check piracy/conversion elasticity). |
+| **Russia (`RUB`)** | `4,750 ₽` | `1,550 ₽` (`32.6%`) | `2,300 ₽` (`48.4%`) | `1,900 ₽` (`40.0%`) | High unit / low ARPU; check compliance/payment limits first. |
+| **India (`INR`)** | `₹5,399` | `₹1,249` (`23.1%`) | `₹2,499` (`46.3%`) | `₹2,400` (`44.5%`) | Use `PPP`–`Nuanced` blend (`₹550–₹850`). |
+| **`LATAM-USD`** | \$59.99 | \$13.25 (`22.1%`) | \$28.25 (`47.1%`) | \$26.99 (`45.0%`) | **Manually enter** reduced USD (\$8.99–\$10.49) or it defaults to \$19.99! |
+| **`MENA-USD`** | \$59.99 | \$14.49 (`24.2%`) | \$28.25 (`47.1%`) | \$26.99 (`45.0%`) | **Manually enter** reduced USD (\$8.99–\$10.49) or it defaults to \$19.99! |
+| **`CIS-USD` / `SASIA-USD`** | \$59.99 | \$17.25 / \$12.75 (`28.8%` / `21.3%`) | \$28.25 (`47.1%`) | \$27.99 / \$19.99 | Set explicitly; prevents Kazakhstan/Ukraine/SEA sticker shocks. |
+
+*(Source: [SteamDB, Mar 31, 2026](https://steamdb.info/blog/valve-price-matrix-2026-update/); ratios computed directly from the published matrix values. Note: Valve's March 2026 \$1.99 example gave `CNY 15` FX / `7` PPP / `11` Nuanced; [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics). Note also **Chinese players expect China to sit among the cheapest regions globally** and punish *post-launch* price hikes swiftly.)*
+
+##### `LATAM-USD` & `MENA-USD` Dollarization + The `#PolishOurPrices` Backlash
+
+Two landmark regional-pricing events demonstrate why **"set and forget" destroys goodwill**:
+
+- **`LATAM-USD` & `MENA-USD` (November 20, 2023–2026):** Extreme currency volatility in Argentina (`ARS`) and Turkey (`TRY`) broke payment processing and turned both storefronts into global VPN arbitrage farms. On November 20, 2023, Valve retired both currencies, converting wallets to USD inside two reduced-price USD groups—**`LATAM-USD` (`13` countries** incl. Argentina, Bolivia, Ecuador, Paraguay, Venezuela, and Central America) and **`MENA-USD` (`14` countries** incl. Turkey, Egypt, Iraq, Jordan, Lebanon, Morocco, Tunisia, Sudan, etc.) ([Steam Support FAQ, 2023/2026](https://help.steampowered.com/en/faqs/view/2720-4EC7-B95A-1D2A)). **The silent foot-gun:** Valve warned that ***"If a developer does not set LATAM/MENA pricing... we will default to their regular USD pricing."*** Thousands of legacy indies never manually filled those two columns, effectively multiplying Argentine/Turkish prices overnight by up to 5×–10× and killing sales across `27` countries!
+- **`#PolishOurPrices` (`PLN`, October 2022–December 2026):** When Valve froze its October 2022 pricing table, `EUR/PLN` sat near `4.86`. As the zloty strengthened through 2024–2026 (down to **`~3.63 PLN/USD`** implied on December 28, 2026!), Poland became **one of the most expensive Steam countries on Earth**—surpassed under Valve's March 2026 default Multi-Variable method *only* by `GBP`, `EUR`, `NOK`, and `ILS` (even pricier than Switzerland, Japan, Canada, Australia, and South Korea!) ([`#PolishOurPrices`, Dec 2026](https://polishourprices.pl/for_publishers)). Real-world \$19.99 hits like ***Dave the Diver*** and ***Schedule I*** sat at **`91.99 zł`** (`+26.8%` over the **`72.55 zł`** FX equivalent and **`+139%`** over the **`38.49 zł`** PPP recommendation!). Similarly, ***Mouthwashing*** (\$12.99 → `59.99 zł`, `+27.2%` vs FX), ***Lethal Company*** (\$9.99 → `45.99 zł`, `+26.8%`), and ***Hollow Knight*** (\$14.99 → `67.99 zł`, `+25.0%`) stayed overpriced until manually fixed. Remember Valve's crucial rule cited by `#PolishOurPrices`: **the 30-day discount cooldown applies ONLY to price *increases*, not *decreases***—you can fix an overpriced `PLN` or `LATAM-USD` column today, even during a sale!
+
+##### Third-Party Key-Shop & Arbitrage Defense
+
+Gray-market resellers (`G2A`, `Kinguin`, etc.) erode indie margins through three vectors: stolen-card chargebacks, flipped streamer/press keys, and **geographic price arbitrage**—buying un-locked keys from lower-income authorized distributors (or `Kazakhstan`/`CIS` bundles) and reselling globally. Industry secondary estimates cited via VaultN/GameLook put **third-party keys at roughly `22%` of average Steam units** (`Third-Party Estimate`, [EightSix Games, 2026](https://eightsixgames.com/china-games-market-statistics)). Valve tightened its Steamworks key-request guidelines in February 2023 to crack down on low-cost key hawking ([GameDiscoverCo, Feb 2023](https://newsletter.gamediscover.co/p/valves-new-stance-on-steam-keys-what); [Steamworks Steam Keys Docs, 2026](https://partner.steamgames.com/doc/features/keys)).
+
+```mermaid
+flowchart LR
+    A["Set US Anchor Price ($19.99)"] --> B["Apply PPP / Nuanced Hybrid (CNY, JPY, KRW, PLN, BRL)"]
+    B --> C["Manually Fill LATAM-USD, MENA-USD, CIS-USD, SASIA-USD"]
+    C --> D["Audit vs FX: Flag Any Price >105% of USD FX (e.g. PLN)"]
+    D --> E{"Issuing 3rd-Party Keys?"}
+    E -->|"Retail / Heybox / Authorized Bundle"| F["Request Region-Locked Packages via Steamworks"]
+    E -->|"Press / Creator Seeding"| G["Track Batch IDs; Watermark & Limit to Vetted Emails"]
+    F --> H["Never Sell ROW Keys Below Local Steam Net"]
+    G --> I["Bi-Annual FX Audit (Lower Overpriced Regions Anytime)"]
+```
+
+**Operational Anti-Arbitrage Rules:** (1) Request **region-locked Steam key packages** (*RunAs* + *PurchaseRestricted*) whenever selling through Heybox, regional retail, or low-price Asian key partners ([Steam Support — Region Restrictions, 2026](https://help.steampowered.com/en/faqs/view/58D3-B80D-2943-3CC6)); (2) maintain **price parity**—do not give authorized third-party stores deeper permanent discounts than Steam; (3) never email batches of spare press keys to unverified `.ru`/`.cn`/Gmail curators; and (4) use Steam's **Key Request tagging** so you can pinpoint and revoke specific leaked promo batches *without* disabling legitimate keys.
+
+##### Worked Multi-Region Net-Revenue & Localization-ROI Model (\$19.99 Indie, `Illustrative Model`)
+
+To test whether localization pays back *after* regional PPP discounts, VAT/sales taxes, refunds, and Steam's `30%` cut, the parameterized model below tracks a **`25,000`-word** indie strategy/roguelite/sim priced at **\$19.99 US MSRP** across three launch scopes *(full launch-MSRP equivalent basis; multiply net by `0.80×` for a 20% blended Year-1 discount scenario)*.
+
+**Net Formula:** **Net = Units × Price_USD × (1 − refund_rate) × (1 − 0.10_tax) × (1 − 0.30_Valve)**
+
+*(Baseline `10%` tax/VAT proxy simplifies US tax-exclusive pricing vs. 10%–23% VAT-inclusive EU/APAC markets. Base refund rates: `8%` RoW, `6%` JP, `9%` RU, **`12%` CN** — stress-tested at **`25%` CN** per Gods vs Horrors. Pure localization + LQA + store-page budget: **ZH-CN = \$3,000**, **JA = \$4,450**, **KO = \$3,500**, **ZH-TW = \$2,100**, **RU = \$2,450**, **PT-BR = \$2,700**, **ES = \$2,700** → **\$20,900 total for 7 added languages**.)*
+
+###### Table 1: Base-Case Regional Breakdown (`Illustrative Model`)
+
+| Region Cohort | Realistic Price (USD Eq.) | Refund % | **Scenario A: EN-Only** *(Units / Net)* | **Scenario B: EN + `ZH-CN`** *(Units / Net)* | **Scenario C: Full 8-Lang** *(Units / Net)* |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **EN Core** *(US/UK/CA/AU/NZ)* | \$19.99 | 8% | 9,000 / \$104,276 | 9,000 / \$104,276 | 9,000 / \$104,276 |
+| **W. Europe / FIGS** *(non-ES; flat)* | \$19.50 | 8% | 4,200 / \$47,469 | 4,200 / \$47,469 | 4,200 / \$47,469 |
+| **Mainland China (`ZH-CN`)** | \$11.50 | 12% | 1,000 / \$6,376 | **7,500 / \$47,817** | **7,500 / \$47,817** |
+| **Japan (`JA`)** | \$15.00 | 6% | 300 / \$2,665 | 300 / \$2,665 | **2,600 / \$23,096** |
+| **South Korea (`KO`)** | \$14.50 | 8% | 250 / \$2,101 | 250 / \$2,101 | **1,900 / \$15,968** |
+| **Taiwan / HK (`ZH-TW`)\*** | \$11.00 | 8% | 180 / \$1,148 | 350 / \$2,231 | **1,100 / \$7,013** |
+| **Russia / CIS (`RU`)** | \$8.00 | 9% | 550 / \$2,523 | 550 / \$2,523 | **2,800 / \$12,842** |
+| **Brazil / LATAM (`PT-BR`)** | \$9.00 | 8% | 600 / \$3,130 | 600 / \$3,130 | **2,200 / \$11,476** |
+| **Spain / Other RoW (`ES`)** | \$12.00 | 8% | 920 / \$6,399 | 920 / \$6,399 | **1,800 / \$12,519** |
+| **TOTAL UNITS / GROSS / NET** | — | — | **17,000** / \$304,255 / **\$176,085** | **23,670** / \$380,875 / **\$218,611** | **33,100** / \$490,510 / **\$282,476** |
+| **Incremental Loc Spend / Net Profit vs. A** | — | — | **\$0** / — | **\$3,000** / **+\$39,525** *(14.18× MOIC)* | **\$20,900** / **+\$85,491** *(5.09× MOIC)* |
+
+*\*(Note: W. Europe/FIGS is held strictly constant at `4,200` units so every incremental lift maps 1-to-1 to a paid language; `ZH-TW` ticks from `180 → 350` in Scenario B via `ZH-CN` diaspora spillover. In Scenario B, China represents **`31.7%` of units** vs. **`21.9%` of net revenue**. In Scenario C, APAC combined accounts for **`39.6%` of units (`13,100`)** and **`33.2%` of net revenue (\$93,894)**—matching real-world PPP compression! Rounded regional rows may differ by \$1–\$2 from exact unrounded totals. Under a 20% blended Year-1 discount, incremental net drops to \$34,020 [B] and \$85,113 [C].)*
+
+###### Table 2: Standalone Breakeven Incremental Units per Added Language (`Illustrative Model`)
+
+| Language | Price (USD Eq.) | Studio Net / Unit | 25K-Word Cost (Trans + LQA + Page) | **Breakeven Incremental Units** |
+| :--- | :---: | :---: | :---: | :---: |
+| **`ZH-CN`** *(12% ref)* | \$11.50 | \$6.38 | \$3,000 | **471 units** |
+| **`ZH-CN`** *(25% stress ref)* | \$11.50 | \$5.43 | \$3,000 | **552 units** |
+| **`JA`** *(6% ref)* | \$15.00 | **\$8.88** | \$4,450 | **501 units** |
+| **`KO`** *(8% ref)* | \$14.50 | \$8.40 | \$3,500 | **416 units** |
+| **`ZH-TW`** *(8% ref; adapted)* | \$11.00 | \$6.38 | \$2,100 | **329 units** |
+| **`RU`** *(9% ref)* | \$8.00 | \$4.59 | \$2,450 | **534 units** |
+| **`PT-BR`** *(8% ref)* | \$9.00 | \$5.22 | \$2,700 | **518 units** |
+| **`ES`** *(8% ref)* | \$12.00 | \$6.96 | \$2,700 | **388 units** |
+
+###### Table 3: Sensitivity & Stress-Test Matrix (`Illustrative Model`)
+
+| Scenario Variant | Incremental Net vs. EN-Only | Total Added Cost | Net Profit After Cost | ROI % | Key Takeaway |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **B — Conservative** *(`0.4×` lift, 12% CN ref)* | \$17,010 | \$3,000 | +\$14,010 | `467.0%` | Even weak CN pull pays back **`ZH-CN`** ~5.7×! |
+| **B — Base Case** *(`1.0×` lift, 12% CN ref)* | \$42,525 | \$3,000 | +\$39,525 | `1,317.5%` | Highest marginal capital efficiency in indie publishing. |
+| **B — High-Refund Stress** *(`1.0×`, 25% CN ref)* | \$36,403 | \$3,000 | +\$33,403 | `1,113.4%` | Even *Gods vs Horrors*-level refunds leave `12×` MOIC. |
+| **B — Strategy Skew** *(`1.6×` lift, 12% CN ref)* | \$68,040 | \$3,000 | +\$65,040 | `2,168.0%` | Colony/factory/roguelite upside ceiling. |
+| **C — Conservative** *(`0.4×` lift, 12% CN ref)* | \$42,556 | \$20,900 | +\$21,656 | `103.6%` | Still profitable on 25K words—*barely*, if core hit flops. |
+| **C — Base + \$5K APAC PR** | \$106,391 | \$25,900 | +\$80,491 | `310.8%` | Modest JP/KR/CN seeding de-risks discovery. |
+| **C — Text-Heavy RPG** *(\$55K loc, `1.0×` lift)* | \$106,391 | \$55,000 | +\$51,391 | `93.4%` | If base game only sells 5K EN units, \$55K loc bankrupts you! |
+| **C — Strategy Skew** *(`1.6×` lift, 12% CN ref)* | \$170,226 | \$20,900 | +\$149,326 | `714.5%` | Unlocks multi-region tail compounding. |
+
+**Bottom Line:** Never spend \$21K–\$55K translating all 8 languages *speculatively* before proving wishlist velocity in your English core. Instead, **localize the Steam store page into 10 languages at Coming Soon (~\$1,500–\$2,500)**, gate **Tier-1 `ZH-CN` + `JA` + `KO` full game** on measured country wishlists (`≥5%–10%` of baseline or genre match), and expand into Tier-2 (`RU`/`PT-BR`/`ES`/`ZH-TW`) as launch revenue validates payback!
+
+---
+
+#### 18.7 Copyable Template: Regional Localization, APAC Outreach & PPP Pricing Sanity-Check
+
+Copy this checklist into your release tracker at **T-120 Days** before Steam launch (and re-run Phase 5 every 6 months post-launch):
+
+```markdown
+### Regional Launch, APAC Outreach & PPP Sanity-Check — [Game Title] (US MSRP: $__)
+
+#### Phase 1: Store-Page Demand Test (T-120+ Days — Before Full Loc Spend)
+- [ ] Export final English store copy (short desc, long desc, bullets; 500–1,000 words).
+- [ ] Translate store page + **localized app name** via human linguists into Tier 1 (`ZH-CN`, `JA`, `KO`)
+      + Tier 2 (`RU`, `PT-BR`, `ES`, `ZH-TW`) — verify only **31 full-support** Steam languages.
+- [ ] Record 2–3 quiet baseline weeks of regional Steamworks wishlists & page views.
+- [ ] Confirm **NO unsupported language checkboxes** are ticked (checkboxes = in-game promise).
+
+#### Phase 2: China Steam Global Stack (T-60 to T-21 Days)
+- [ ] Decision logged: **Steam Global Self-Pub** | **Co-Pub (verified ≥2.1× lift case)** | **ISBN Deferred**.
+- [ ] Confirm **AppID ownership remains 100% with studio** (task-specific permissions only).
+- [ ] Open studio **Bilibili** & **RedNote (Xiaohongshu)** accounts (+ **Heybox** dev profile if CN phone available).
+- [ ] Set up **QQ Group** ID for Chinese bug triage; link inside Steam news post + main menu.
+- [ ] Draft sincere, game-specific **Mandarin** DMs (≤10/day on Bilibili) for 30–60 mid-tier UP主;
+      attach **Steam UTM-tracked** links + Heybox baseline date.
+- [ ] Screen build for political/historical triggers (flags, borders, placeholder textures/talismans, forced PSN/third-party logins).
+
+#### Phase 3: CJK Technical & LQA Gate (T-30 Days)
+- [ ] Font atlas verified with **open-licensed `Source Han Sans` / `Noto Sans CJK`** (zero `□□□` tofu boxes on
+      UI, subtitles, achievements, and player-typed nicknames; legible at 1280×800 Steam Deck).
+- [ ] *Kinsoku shori* line-breaking & punctuation rules tested; zero mid-word/orphan-punctuation wraps.
+- [ ] Zero hard-coded string concatenation; indexed placeholders (`{0}`) + glossary/register bible locked.
+- [ ] Native speaker playtest of **first 60 minutes** + quest objectives in `ZH-CN`, `JA`, and `KO` (zero raw MT).
+- [ ] Confirm `ZH-CN` and `ZH-TW` are localized separately (never naive glyph-conversion scripts).
+
+#### Phase 4: Japan & Korea Press / Event Pipeline (T-90 to T-14 Days)
+- [ ] Translated **`JA` press kit + X/Twitter teaser clip** sent to *4Gamer*, *Famitsu*, *AUTOMATON*, *Denfaminico Gamer*.
+- [ ] Translated **`KO` press kit** sent to *Inven* & *ThisIsGame*; verify GRAC exemption / STOVE Indie `15%` option.
+- [ ] Calendar applications checked: **TGS Selected Indie 80** | **BitSummit** | **INDIE Live Expo** (4-lang free/digital) |
+      **BIC Festival** | **WePlay Expo** / **Taipei Game Show**.
+
+#### Phase 5: PPP Pricing & Anti-Arbitrage Audit (T-14 Days + Bi-Annual)
+- [ ] **DO NOT** blindly accept Valve's `FX` or `Nuanced` defaults. Verify each key region against current FX:
+      - `CNY`: Target ~50%–60% of USD (`<¥100` for indies); confirm China sits among cheapest regions.
+      - `PLN`: Override Nuanced (`~118%` FX trap) → align with **`FX` or lower** (remember: decreases have **no** 30-day cooldown!).
+      - `JPY` / `KRW` / `TWD` / `BRL`: Sanity-check against `PPP`–`Nuanced` band & local indie comps.
+      - `LATAM-USD` / `MENA-USD` / `CIS-USD` / `SASIA-USD`: **Confirm manually populated** (never left blank at US MSRP!).
+- [ ] Tag every third-party key batch in Steamworks; use **region-locked packages** for discounted regional retail/Heybox.
+- [ ] Confirm zero unauthorized ROW key drops below local Steam net price.
+
+#### Phase 6: Launch-Week Crisis & Review-Score SLA (Days 1–14)
+- [ ] Monitor **Language-Specific Steam Review Scores** (triggers at `2,000` total / `200` per language) daily.
+- [ ] Pre-approve **humble, native-language (`ZH-CN`/`JA`/`KO`) bug/patch acknowledgment template**—post on
+      Steam News + Bilibili + QQ Group within **24 hrs** of any Day 3–6 spike. Never argue in English on X!
+- [ ] Hold balance/content patches until CJK string parity is verified.
+```
+
+---
+
+#### References
+
+1. [App2Top — *Valve: Chinese has become the most popular language on Steam* (GDC 2025 FY2024 data, Mar 2025)](https://app2top.com/news/valve-chinese-has-become-the-most-popular-language-on-steam-279058.html)
+2. [Steam Page Analyzer — *Steam Store Page Localization: Which Languages Are Worth It* (Jun/Sep 2026)](https://www.steampageanalyzer.com/blog/steam-page-localization-guide)
+3. [LingoBright — *Steam Language Statistics 2026* (Mar 2026)](https://www.lingobright.com/statistics/steam-language-statistics/)
+4. [ShiftDelete — *Steam Hardware Survey October 2026* (Nov 2026)](https://shiftdelete.net/en/steam-hardware-survey)
+5. [IndiePump — *Steam Localization: Which Languages to Add First* (Nov 2026 Survey, Dec 2026)](https://indiepump.com/steam-localization-languages/)
+6. [Valve Corporation — *Steam Hardware & Software Survey* (2026)](https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam)
+7. [WN Hub — *Steam 2026 Summary: Concurrent Records & Supply* (Dec 2026)](https://wnhub.io/news/stores-and-publishing/item-53021)
+8. [EightSix Games — *China Games Market Statistics for PC and Mobile Developers (2026)* (Oct/Dec 2026)](https://eightsixgames.com/china-games-market-statistics)
+9. [EightSix Games — *Steam Global vs Steam China: A Developer's Guide* (Oct 2026)](https://eightsixgames.com/blog/steam-global-vs-steam-china)
+10. [Niko Partners — *China's NPPA approved 1,771 video games in 2025* (Jan 2026)](https://substack.nikopartners.com/p/chinas-nppa-approved-1771-video-games)
+11. [Niko Partners — *China approves 212 video games in November 2026* (Dec 10, 2026)](https://substack.nikopartners.com/p/china-approves-212-video-games-in)
+12. [Niko News by Niko Partners — *Substack Archive (FTA Korean licenses, Probably Stolen Bilibili/Douyu viewers)* (Dec 2026)](https://substack.nikopartners.com/)
+13. [Outlook Respawn — *China Approves 1,771 Games in 2025, Highest Since 2018* (Dec 2025)](https://respawn.outlookindia.com/gaming/gaming-news/china-approves-1771-games-in-2025-highest-since-2018)
+14. [South China Morning Post — *Beijing issues licences to 44 imported games* (Dec 2022)](https://www.scmp.com/tech/policy/article/3204844/china-gaming-ban-beijing-issues-licences-44-imported-games-first-time-18-months-approvals-tencent)
+15. [IGN — *Steam Finally Launches in China, But Concerns About Lost Games* (Feb 2021)](https://www.ign.com/articles/steam-gets-official-launch-in-china-could-long-time-users-lose-their-games)
+16. [Game World Observer — *What actually happened to Steam in China over weekend?* (Dec 2021)](https://gameworldobserver.com/2021/12/27/what-actually-happened-to-steam-in-china-over-weekend)
+17. [Steam Support — *Steam Refund Methods (Mainland China: Alipay & WeChat)* (2026)](https://store.steampowered.com/steam_refunds_methods?cc=cn)
+18. [36Kr Europe — *Why are all brands choosing Xiaohongshu for game promotion?* (Jul 2026)](https://eu.36kr.com/en/p/3905036594628224)
+19. [Google Play — *小黑盒 (Heybox / Xiaoheihe)* Official Listing (2026)](https://play.google.com/store/apps/details?id=com.max.xiaoheihe&hl=en_US)
+20. [Nanjing Marketing Group — *Guide to Marketing PC Games in China* (Oct 2024)](https://nanjingmarketinggroup.com/blog/guide-to-marketing-pc-games-in-china)
+21. [Wikipedia — *Dyson Sphere Program* (2026)](https://en.wikipedia.org/wiki/Dyson_Sphere_Program)
+22. [Tokyo Game Show 2023 Official Streaming — *Gamera Games Now (DSP 2M+ / Volcano Princess 600K+)* (2023)](https://expo.nikkeibp.co.jp/tgs/2023/en/program/official/)
+23. [Games Press — *Dyson Sphere Program's Major Update "Rise of the Dark Fog"* (Dec 2023)](https://www.gamespress.com/Dyson-Sphere-Programs-Major-Update-Rise-of-the-Dark-Fog-Now-Officially)
+24. [Taiwan.md — *Red Candle Games: A Taiwan Story That No Charm Could Stop* (Apr 2026)](https://taiwan.md/en/technology/red-candle-games/)
+25. [Red Candle Games — *Nine Sols Official Shop* (2026)](https://shop.redcandlegames.com/projects/ninesols)
+26. [Wikipedia — *Red Candle Games* (2026)](https://en.wikipedia.org/wiki/Red_Candle_Games)
+27. [Eurogamer — *Hollow Knight: Silksong is being review-bombed in China* (Sep 2025)](https://www.eurogamer.net/hollow-knight-silksong-is-being-review-bombed-in-china)
+28. [Chinese GameLoc — *Where Chinese Review Bombing Comes From: 10 Games That Got Hit the Hardest* (Mar 2026)](https://chinesegameloc.com/blog/where-chinese-review-bombing-comes-from-10-games-that-got-hit-the-hardest)
+29. [PC Gamer — *Famitsu Game Hakusho 2025: Japan PC Gaming Market & Population* (Aug 2025)](https://www.pcgamer.com/gaming-industry/new-report-suggests-that-there-are-3-million-fewer-pc-gamers-in-japan-than-10-years-ago-despite-the-market-having-at-least-tripled-in-size/)
+30. [GameSensor — *Steam 2026: Japanese Language Revenue Report* (Dec 2026)](https://gamesensor.info/reports/jp/2026/en)
+31. [The Elec — *Smilegate STOVE Emerges as Indie Game Hub With 3,500 Titles (KOCCA 2025 White Paper)* (Apr 2026)](https://www.thelec.net/news/articleView.html?idxno=6372)
+32. [PLAYISM — *PLAYISM GAME SHOW 2026.05.10* (May 2026)](https://playism.com/en/news/2026/0508/1699/)
+33. [Games Press — *PLAYISM Game Show Returns May 10* (Apr 2026)](https://www.gamespress.com/PLAYISM-Game-Show-Returns-May-10-with-World-Premieres-and-Catalog-Upda)
+34. [gamescom — *Kakehashi Games LLC Exhibitor Profile* (2026)](https://www.gamescom.global/en/exhibitor/kakehashi-games)
+35. [Shueisha Games — *Official Catalog* (2026)](https://shueisha-games.com/en/games/)
+36. [Steam — *Chorus Worldwide Publisher Page* (2026)](https://store.steampowered.com/publisher/chorus)
+37. [Gematsu — *room6 Company Profile* (2026)](https://www.gematsu.com/companies/room6)
+38. [Steam — *room6_games Publisher Page* (2026)](https://store.steampowered.com/publisher/room6)
+39. [indiegame.com — *2026 Outlook: K-Indie Games (Neowiz / Stove Indie)* (Jan 2026)](https://indiegame.com/en/archives/19385)
+40. [Steam — *Shape of Dreams (NEOWIZ)* (2026)](https://store.steampowered.com/app/2444750/Shape_of_Dreams/)
+41. [AUTOMATON WEST — *Japanese indie devs warn about 90/10 publisher splits* (Sep 2026)](https://automaton-media.com/en/news/japanese-indie-devs-warn-each-other-about-unscrupulous-publishers-after-creator-reveals-9010-revenue-split-offer/)
+42. [Fine Inc. / Note — *The Second Reality Room JP Press Coverage (Famitsu, 4Gamer, AUTOMATON, Denfami)* (Dec 2026)](https://note.com/finenet/n/na31170e19373?hl=en)
+43. [Similarweb — *4gamer.net Traffic Analytics (Nov 2026)* (2026)](https://www.similarweb.com/website/4gamer.net/)
+44. [AUTOMATON WEST — *News Archive* (2026)](https://automaton-media.com/en/news/)
+45. [Wikipedia — *Denfaminico Gamer* (2026)](https://en.wikipedia.org/wiki/Denfaminico_Gamer)
+46. [Inven Global — *Official Portal* (2026)](https://www.invenglobal.com/)
+47. [ThisIsGame — *Official Korean Gaming Portal* (2026)](https://www.thisisgame.com/)
+48. [Tokyo Game Show 2026 Official — *SELECTED INDIE 80, SI80 Excellence Awards & SOWN* (2026)](https://events.nikkeibp.co.jp/tgs/2026/en/exhibitor/indie/)
+49. [Steam News — *Moldwasher: BitSummit PUNCH 2026 & WePlay Expo* (2026)](https://store.steampowered.com/news/app/3688130?l=norwegian&snr=1_5_9_)
+50. [INDIE Live Expo — *Official 4-Language Broadcast Portal* (2026)](https://indie.live-expo.games/en/)
+51. [Steam — *BIC Festival 2026 (Busan Indie Connect)* (2026)](https://store.steampowered.com/sale/bicfestival2026)
+52. [WePlay Expo — *Shanghai Indie Showcase Overview* (2026)](https://www.weplaymore.com/blog/5th)
+53. [SteamDB — *Updated Steam pricing recommendations (2026)* (Mar 31, 2026)](https://steamdb.info/blog/valve-price-matrix-2026-update/)
+54. [Steamworks — *Price Conversion Exploration Tool* (2026)](https://partner.steamgames.com/pricing/explorer)
+55. [Steam Support — *New USD Pricing For Argentina and Turkey (LATAM-USD & MENA-USD)* (2023/2026)](https://help.steampowered.com/en/faqs/view/2720-4EC7-B95A-1D2A)
+56. [`#PolishOurPrices` — *Adjust your Steam prices for the Polish market!* (Dec 28, 2026)](https://polishourprices.pl/for_publishers)
+57. [GameDiscoverCo — *Valve's new stance on Steam keys: what to know?* (Feb 2023)](https://newsletter.gamediscover.co/p/valves-new-stance-on-steam-keys-what)
+58. [Steamworks Documentation — *Steam Keys* (2026)](https://partner.steamgames.com/doc/features/keys)
+59. [Steam Support — *Region Restrictions on Steam* (2026)](https://help.steampowered.com/en/faqs/view/58D3-B80D-2943-3CC6)
+
+
+---
+
+### Chapter 19: Console Porting, Certification, Handhelds & Physical Editions — Lotcheck/TRC/XR Traps, Steam Deck, Switch 2 & Collector-Run P&Ls
+
+For an independent studio with one to five developers, shipping on Steam is the easy part of multi-platform publishing. Every expansion beyond PC—PlayStation 5, Xbox Series X|S, Nintendo Switch, Nintendo Switch 2, Steam Deck, and boxed physical editions—shifts a team from an **open, instant-patch storefront** into **closed hardware ecosystems governed by NDAs, certification queues, physical bill-of-materials (BOM) risk, and multi-year partner contracts**. A port that earns a breakout "second launch" can double an indie studio's lifetime gross; a premature four-platform simultaneous release (`sim-ship`), a predatory 50/50 rev-share porting agreement, or an insolvent limited-print physical partner can drain runway, stall critical PC hotfixes, and lock away IP rights for years.
+
+This chapter equips small studios with an operational, financially grounded playbook for deciding *when* to port, *how* to finance and engineer builds across modern engines (including **Godot's December 2026 console-porting milestone**), *how* to pass **Nintendo Lotcheck**, **PlayStation TRC**, and **Xbox XR** without blowing launch windows, *how* to optimize for **Steam Deck** and **Nintendo Switch 2**, and *how* to underwrite **physical collector and retail runs** without falling into negative-margin cartridge math or counterparty defaults.
+
+> **Epistemic Labeling Note:** Every financial figure, market share, unit cost, fee, and worked calculation in this chapter is tagged as **`Disclosed Actual`** (official platform documentation, investor-relations filings, developer disclosures, or legal schedules), **`Third-Party Estimate`** (analyst trackers such as GameDiscoverCo, Gamalytic, AppMagic, IDC, or trade reporting), or **`Illustrative Model`** (explicitly parameterized P&L calculations verified via companion Python script).
+
+> **Currency Note (Verified Through December 29, 2026):** Console and handheld platform rules shifted materially across 2025–2026. Notable updates incorporated below include Nintendo's **May 1, 2025** revenue-weighted eShop chart overhaul, the **June 5, 2025** Nintendo Switch 2 launch (and **September 1, 2026** U.S. MSRP increase to **\$499.99**), Microsoft's **October 21, 2025** Xbox dev-kit price hike (**\$1,500 → \$2,000**) followed by its **December 2–3, 2026** move allowing **retail Xbox consoles as dev kits**, Valve's **November 2026** Steam pre-release build-review backlog (**up to 12 business days**), **W4 Games' December 4, 2026 donation** of its console-porting technology to the Godot Foundation, **PEGI's June 2026** interactive-risk overhaul, and Nintendo's **December 14, 2026** eShop anti-shovelware guidelines taking effect **January 6, 2027**.
+
+---
+
+#### 19.1 Launch Sequencing Economics: Sim-Ship vs. Staggered PC-First Expansion
+
+##### The 2026 Multi-Platform Supply Context
+
+Before modeling port ROI, anchor expectations in current storefront crowding and digital penetration. Across the **\$45.9B** global console market in 2025 (`Third-Party Estimate`, [SUPERJUMP / Global Games Market Report, 2026](https://www.superjumpmagazine.com/what-does-it-take-to-launch-a-console-game-in-2026/)), console storefronts remain **dramatically less crowded** than Steam—yet competition inside every store intensified sharply during 2026:
+
+| Platform / Storefront | 2026 Annual Releases (`YoY %`) | Digital Full-Game Share | Dominant Audience / Commercial Shape | Evidence Type & Source |
+| :--- | :---: | :---: | :--- | :--- |
+| **PC / Steam** | **34,917** (+~65% vs. 21,137 in 2025; 18,398 in 2024) | ~100% digital | Hit-driven + sub-\$10 co-op + deep backlog (**only 10%** of 2026 Replay playtime went to 2026 releases vs. **46%** to games 8+ years old). | `Third-Party Estimate` ([WindowsForum / GameDiscoverCo & SteamDB, Dec 2026](https://windowsforum.com/news/steam-releases-rose-65-in-2026-but-top-new-paid-games-earned-less-estimates-show.458025/)) |
+| **Nintendo Switch 1 / 2** | **3,977** (+27% YoY) | **54.6%** of software rev. (FY26, up from 53.5%) | Handheld/cozy/family hybrid; **12 of Western Top 20** paid eShop titles in 2026 were Nintendo first-party; heavy physical persistence. | `Third-Party Estimate` (releases) / `Disclosed Actual` (digital %) ([WindowsForum / GameDiscoverCo, Dec 2026](https://windowsforum.com/news/steam-releases-rose-65-in-2026-but-top-new-paid-games-earned-less-estimates-show.458025/); [SQ Magazine / Nintendo IR, Jul 2026](https://sqmagazine.co.uk/nintendo-statistics/)) |
+| **PlayStation 4 / PS5** | **1,830** (+36% YoY) | **78%** FY25 full-year (**85%** Q4 FY25) | Action/narrative/sports/AAA anchor; 2026 Top 20 paid floor rose to **1.5M players**; aggressive 2026 anti-trophy-spam purges (1,000+ ThiGames & ~700 Nostra Games removed). | `Third-Party Estimate` / `Disclosed Actual` (Sony digital %) ([WindowsForum / GameDiscoverCo, Dec 2026](https://windowsforum.com/news/steam-releases-rose-65-in-2026-but-top-new-paid-games-earned-less-estimates-show.458025/); [Credence Research / Sony IR, Nov 2026](https://www.credenceresearch.com/report/digital-game-distribution-platform-market)) |
+| **Xbox One / Series X\|S** | **1,335** (+49% YoY) | ~85%+ (digital-first hardware mix) | **5 of Top 10** paid titles in 2026 were U.S. sports; subscription gravity via Game Pass (**173 additions, 76 day-one** in 2026). | `Third-Party Estimate` ([WindowsForum / GameDiscoverCo, Dec 2026](https://windowsforum.com/news/steam-releases-rose-65-in-2026-but-top-new-paid-games-earned-less-estimates-show.458025/)) |
+
+Lower release counts do *not* automatically translate to easier indie sales. Consoles concentrate player spending inside **first-party franchises, annualized sports, and megahits** (*GTA VI*, *EA Sports FC*, *Call of Duty*, *Mario*, *Zelda*, *Pokémon*), leaving smaller share for cold-launched unknown indie IPs without PC proof-of-demand. Notice also **the Steam-vs.-Console discoverability inversion**: on Steam, algorithmic recommendations reward a breakout hook from an unknown team; on Switch, PlayStation, and Xbox, storefronts favor **existing brand awareness, curated directs/showcases, and post-PC word of mouth**.
+
+##### Empirical Console-to-Steam Revenue Ratios by Genre (2024–2026)
+
+Audited, studio-disclosed per-platform unit splits remain rare because first-party NDAs discourage public scorecards. Synthesizing disclosed milestones (*Dead Cells*, *Hollow Knight*, *Balatro*, *DAVE THE DIVER*) alongside trade estimates (`Third-Party Estimate`) yields **directional console-to-Steam revenue planning bands** rather than universal laws:
+
+| Genre / Archetype | Typical Console : Steam Gross Ratio *(Combined Consoles vs. 1.0× Steam)* | Strongest Console Lane | Why Consoles Over- or Under-Index vs. PC | Evidence Basis |
+| :--- | :---: | :--- | :--- | :--- |
+| **Metroidvania / 2D Action-Platformer** | **0.7× – 1.5×+** | **Switch / Switch 2** > PS5 > Xbox | Native gamepad feel, portable sessioning, Nintendo nostalgia halo; *Hollow Knight* & *Dead Cells* proved Switch leads console sales. | `Third-Party Estimate` anchored by `Disclosed Actual` milestones ([Game Informer, 2018](https://gameinformer.com/2018/06/30/hollow-knight-switch-sales-exceed-250000-in-first-two-weeks); [Game Developer, 2019](https://www.gamedeveloper.com/business/-i-dead-cells-i-has-passed-1-million-sales-and-switch-leads-the-way-on-consoles)) |
+| **Cozy Sim / Narrative / Life-Sim** | **0.6× – 1.4×** | **Switch / Switch 2** (52% female U.S. Switch ownership vs. 41% PS5) | Couch/bed portability and broader gender balance ([SQ Magazine / Circana PlayerPulse, 2026](https://sqmagazine.co.uk/nintendo-statistics/)); strong *Moonlight Peaks* (#10 Western eShop 2026) & *Stardew Valley* tailwind. | `Third-Party Estimate` / Circana panel ([SQ Magazine, 2026](https://sqmagazine.co.uk/nintendo-statistics/); [WindowsForum, 2026](https://windowsforum.com/news/steam-releases-rose-65-in-2026-but-top-new-paid-games-earned-less-estimates-show.458025/)) |
+| **Roguelike Deckbuilder / Arcade Run-Based** | **0.4× – 0.9×** | **Switch / Switch 2** + Mobile (overtaking Xbox/PS) | PC dominates discovery and mods, but pick-up-and-put-down loops drive strong Switch/mobile double-dipping (*Balatro*, *Slay the Spire*, *Brotato*). | `Third-Party Estimate` ([DataIntelo, 2025](https://dataintelo.com/report/roguelike-games-market); [Game World Observer, 2025](https://gameworldobserver.com/2025/01/21/balatro-another-1-5-million-copies-total-5m-units)) |
+| **Cinematic Action-RPG / Horror / "AA" Narrative** | **0.5× – 1.2×** | **PS5** > Switch 2 > Xbox | Living-room TV, Trophy hunting, and Sony store curation drive PS5 share; *DAVE THE DIVER* added massive console/mobile tail after Steam breakout. | `Third-Party Estimate` ([Game World Observer, 2026](https://gameworldobserver.com/2026/09/09/dave-the-diver-sold-10-million-copies)) |
+| **Colony Sim / 4X / Factory / Grand Strategy** | **0.1× – 0.35×** | **PC / Steam Deck** (consoles minor unless bespoke UI) | Mouse-precision UI, mod ecosystems (Steam Workshop), and long play sessions suppress controller-first conversion; only breakout titans (*Factorio*, *RimWorld*) justify ports. | `Third-Party Estimate` / genre pattern (`Illustrative Model` planning floor) |
+| **Sub-\$10 Viral Co-Op ("Friendslop")** | **0.1× – 0.4×** *(unless Game Pass)* | **PC / Steam** (or **Xbox Game Pass** buyout) | Relies on Discord voice, cheap impulse friction, and rapid clip-driven hotfixing; slower console patch queues hurt viral momentum. | `Third-Party Estimate` ([WindowsForum / GameDiscoverCo, Dec 2026](https://windowsforum.com/news/steam-releases-rose-65-in-2026-but-top-new-paid-games-earned-less-estimates-show.458025/)) |
+
+Treat every band above as a **pre-production underwriting filter**, not a promise: remember the power law. If a game grosses **\$12,000** on Steam (`Bronze` tier), even a generous **1.0×** console ratio yields **\$12,000** gross (~**\$7,300** net)—losing tens of thousands of dollars against a **\$25,000–\$80,000** console port bill. Console expansion amplifies **proven Steam product-market fit**; it almost never rescues an ignored PC launch.
+
+##### Why Simultaneous 4-Platform Launches (`Sim-Ship`) Break 1–5 Person Teams
+
+First-time founders routinely pitch *"Launching simultaneously on Steam, PS5, Xbox Series X|S, and Switch!"* as if day-and-date parity multiplies launch revenue. For teams under five people without an experienced publisher's release-management department, a 4-platform `sim-ship` introduces **four compounding operational taxes**:
+
+1. **The Release-Management Hour Multiplier (~10× Overhead):** Mart Gervacio—veteran of Nintendo QA, EA release management, and a decade running PlayStation submissions—estimates that setting up a self-published **Steam page requires ~60 hours**, whereas **each console platform adds ~200 hours** across separate submission portals, metadata forms, age-rating packs, SKUs, and localized assets (`Third-Party Estimate`, [IndieGameBusiness, Nov 2026](https://indiegamebusiness.com/game-launch-checklist-5-critical-mistakes/)). A 4-platform `sim-ship` forces **~660 hours** (~16.5 person-weeks) of pure store/submission administration—time stolen directly from game polish and marketing.
+2. **Lowest-Common-Denominator Content Lock:** As Spritz Consulting's October 2026 `sim-ship` planner documents, **the platform with the longest certification pipeline—almost always Nintendo—locks content for the entire project** ([Spritz Consulting, Oct 2026](https://spritzconsulting.com/resources/tools/simship-calculator.html)). Including bug-fix rounds across three typical cert submissions, teams must budget **4–6 weeks for Nintendo**, **3–4 weeks for PlayStation**, and **2–3 weeks for Xbox**—and Nintendo requires Switch eShop store pages to wait *until after* the build passes Lotcheck, adding **at least 10 working days** of post-cert store review (plus Nintendo traditionally locks launches to **Thursdays**!). Even on Steam, Valve warned on **November 3, 2026** that pre-release build reviews spiked from 3–5 business days to **up to 12 business days** due to submission volume ([Inven Global, Nov 2026](https://www.invenglobal.com/articles/28152/valve-says-steam-pre-release-reviews-now-take-up-to-12-business-days)).
+3. **Stalled Day-1 PC Hotfixing & Cross-Platform Parity Drag:** When an indie game launches on Steam alone and hits a progression-blocking crash at `T+2 hours`, the programmer patches and pushes a live depot within **30 minutes** (Steam documents no routine review gate for post-launch build updates to already-released games, per [Crela / Steamworks Docs, Dec 2026](https://crela.io/blog/what-stores-check-before-release)). Inside a `sim-ship`—especially with cross-play or shared saves—every hotfix must fork across console SDK branches, pass **24-hour to multi-day certification queues**, and synchronize rollout windows while Steam reviews burn downward in real time.
+4. **Unhedged Capital Risk Before Market Validation:** Locking **\$75K–\$200K** of cash or engineering runway into three console ports *before* verifying real Steam wishlist conversion, player retention, and review sentiment violates basic startup capital discipline.
+
+```mermaid
+flowchart TD
+    A["Decision Gate: Multi-Platform Launch Architecture"] --> B{"Funded Publisher OR Proven Hit Sequel?"}
+    B -- "Yes (e.g., Balatro w/ Playstack)" --> C["Managed Sim-Ship (PC + Consoles Day 1)"]
+    C --> C1["Content Lock T-8 to T-12 Weeks (Switch Drives)"]
+    C1 --> C2["Dedicated Release Manager + External Port Team"]
+    C2 --> C3["Risk: High Upfront Cost, Zero-Margin Day-1 Cert Slip"]
+
+    B -- "No (1-5 Dev Self-Published Team)" --> D["Wave 1: PC / Steam + Steam Deck Verified (T=0)"]
+    D --> D1["Rapid Post-Launch Hotfixes (Minutes, Not Days)"]
+    D1 --> E{"Validation Gate (T+30 to T+90 Days): Gross > USD 150K & >= 80% Reviews?"}
+    E -- "No" --> F["STOP: Skip Consoles, Salvage Tail & Start Game #2"]
+    E -- "Yes" --> G["Wave 2: Staggered Consoles (T+6 to T+12 Mo)"]
+    G --> G1["Switch / Switch 2 + PS5 (+ Xbox if Game Pass / Fit)"]
+    G1 --> G2["Second-Launch PR Beat: Directs, Reviews, Double-Dip"]
+    G2 --> H["Wave 3: Physical Deluxe & Mobile (T+12 to T+24 Mo)"]
+```
+
+##### Empirical Staggered-Wave Case Studies (*DAVE THE DIVER*, *TUNIC*, *Balatro*, *Hollow Knight*)
+
+Four landmark games demonstrate both sides of the sequencing decision—and clarify *why* the lone sim-ship success (*Balatro*) still relied on external publishing and porting firepower rather than solo DIY engineering:
+
+| Title | Launch Cadence & Sequencing | Disclosed / Estimated Sales Outcome | Strategic Lesson |
+| :--- | :--- | :--- | :--- |
+| ***DAVE THE DIVER*** *(Mintrocket / Nexon)* | **PC EA** Oct 2022 → **PC 1.0** Jun 2023 → **Switch** Oct 2023 (`T+4 mo`) → **PS4/PS5** Apr 2024 (`T+10 mo`) → **Switch 2 & Xbox** Nov 2025 → **iOS/Android** Sep 2026. | **1M** in 10 days (PC); **3M** Jan 2024; **5M** Nov 2024; **10M+** cumulative by Aug 2026 (`Disclosed Actual`). Up to **~7.2M** units / ~\$100M est. from Steam (`Third-Party Estimate`, [Game World Observer, Sep 2026](https://gameworldobserver.com/2026/09/09/dave-the-diver-sold-10-million-copies)). | Textbook staggered expansion: each port, paid DLC (*In the Jungle*, 1M+ sold), and Switch 2 Edition triggered fresh trailers, platform featuring, and double-dip hype over a 4-year arc ([Wikipedia, 2026](https://en.wikipedia.org/wiki/Dave_the_Diver)). |
+| ***TUNIC*** *(Isometricorp / Finji)* | **PC, Mac & Xbox** Mar 16, 2022 (Day-1 Game Pass) → **Switch, PS4 & PS5** Sep 27, 2022 (`T+6 mo`, w/ 22nd Century Toys) → **Fangamer Deluxe Physical** (\$45 MSRP). | Metacritic **88**; BAFTA Artistic Achievement & Debut Game winner; evergreen collector retail footprint across Switch/PS4/Xbox (`Disclosed Actual`, [Wikipedia, 2026](https://en.wikipedia.org/wiki/Tunic_(video_game)); [Fangamer, 2026](https://www.fangamer.com/products/tunic-deluxe-edition-game)). | Staggered `T+6 mo` Nintendo Direct announcement turned PlayStation/Switch arrival into a second global PR beat—while outsourcing ports kept the tiny core team focused. |
+| ***Hollow Knight*** *(Team Cherry)* | **PC/Mac/Linux** Feb 24, 2017 → **Switch** Jun 12, 2018 (`T+16 mo`) → **PS4/Xbox One** Sep 25, 2018 (`T+19 mo`) → **Switch 2 Edition** Feb 5, 2026. | **1M** PC copies in 15 months; **>250,000 Switch copies in first 2 weeks** (`Disclosed Actual`, [Game Informer, Jun 2018](https://gameinformer.com/2018/06/30/hollow-knight-switch-sales-exceed-250000-in-first-two-weeks)); ~15M lifetime reported by Aug 2025; Switch Metacritic **90** vs. PC **87**. | Delaying Switch until PC hit 1M units + E3 shadow-drop delivered **25% of PC's 15-month total in 14 days**, proving mature, patched games command higher review scores and explosive console launches. |
+| ***Balatro*** *(LocalThunk / Playstack)* | **Sim-ship PC + Switch + PS4/5 + Xbox** Feb 20, 2024 → **macOS** Mar 1, 2024 → **iOS/Android** Sep 26, 2024 (`T+7 mo`) → **Switch 2** Feb 25, 2026. | **250K** in 3 days; **1M** month 1; **3.5M** Dec 11, 2024; **5M+** Jan 2025 (`Disclosed Actual`, [Game World Observer, Jan 2025](https://gameworldobserver.com/2025/01/21/balatro-another-1-5-million-copies-total-5m-units)); **\$9.3M+** net mobile est. by Jan 2025 (`Third-Party Estimate`). | The **exception that proves the rule**: solo dev LocalThunk *outsourced* console porting, music, and publishing to Playstack—yet *still* staggered mobile by 7 months and Switch 2 by 2 years ([Wikipedia, 2026](https://en.wikipedia.org/wiki/Balatro)). |
+
+![DAVE THE DIVER Steam store screenshot showing the pixel-art diver descending mid-frame down a sunlit blue-water canyon flanked by 3D coral rock walls, yellow fish, and drifting translucent jellyfish](./screenshots/dave_the_diver_01.jpg)
+
+*Figure 19.1: **DAVE THE DIVER** (Steam store screenshot — PC/Windows original edition). Mintrocket's clean, high-contrast 2D-pixel-on-3D-environment readability translates cleanly across desktop monitors, Steam Deck, Switch, and Switch 2 without micro-text clutter—helping sustain a four-year staggered expansion from Steam (June 2023) through Switch, PlayStation, Switch 2, Xbox, and mobile to **10M+ disclosed copies** ([Game World Observer, Sep 2026](https://gameworldobserver.com/2026/09/09/dave-the-diver-sold-10-million-copies)).*
+
+![TUNIC Steam store screenshot showing the isometric low-poly fox protagonist holding a sword and shield in a sunlit grassy cove surrounded by purple conifers, terracotta-striped cliffs, spiky shrubs, stone stairs, and blue water with cyan shoreline foam](./screenshots/tunic_01.jpg)
+
+*Figure 19.2: **TUNIC** (Steam store screenshot — PC/Windows original edition). Isometric low-poly clarity, wordless iconography, and a physical in-game instruction manual made **TUNIC** an ideal candidate for both staggered console arrival (`T+6 months` via Switch/PS4/PS5) and Fangamer's **\$45** Deluxe Edition boxed release complete with staple-bound printed manuals and foldout map ([Fangamer, 2026](https://www.fangamer.com/products/tunic-deluxe-edition-game)).*
+
+---
+
+#### 19.2 Console Porting Budgets, Engine Constraints & Deal Structures
+
+##### Realistic Porting Budgets & Outsourcing Supply (2026)
+
+Porting is **specialized senior systems engineering**, not a "File → Export to Console" toggle. According to **Game Dev Outsourcing's November 2026 market guide** (`Third-Party Estimate`, [Game Dev Outsourcing, Nov 2026](https://www.gamedevoutsourcing.com/blog/game-porting-outsourcing-guide)), underlying hourly billing rates driving fixed-bid quotes sit at **\$60–\$120/hr** (mid-level engineer), **\$120–\$250/hr** (senior platform specialist), and **\$25–\$80/hr** (QA/certification testing). Crucially, studio supply is *inverted* relative to demand: across the directory's **442 outsourcing studios** (August 2026 snapshot), **317 supported PC**, **223 Xbox**, **222 PlayStation**, and only **135 supported Nintendo Switch**—meaning **the hardest console port also has the shallowest bench of experienced vendors**.
+
+| Port Scope / Complexity | Typical Cost Band *(Per Platform Family)* | Typical Calendar Duration *(Incl. Cert)* | Key Cost Drivers | Evidence Type & Source |
+| :--- | :---: | :---: | :--- | :--- |
+| **Simple 2D Indie** *(clean Unity / GameMaker, controller-ready, single-player)* | **\$15,000 – \$40,000** | 6–10 weeks eng. + 3–6 weeks cert | Straightforward UI scaling; minimal memory pressure; small cert surface. | `Third-Party Estimate` (iLogos / GDO: [Game Dev Outsourcing, 2026](https://www.gamedevoutsourcing.com/blog/game-porting-outsourcing-guide)) |
+| **Moderate 2D/3D Indie** *(custom shaders, Steamworks deps, localization)* | **\$40,000 – \$80,000** | 3–6 months total | Save/input refactoring, shader optimization (esp. Switch 1), audio/analytics middleware replacements. | `Third-Party Estimate` ([Game Dev Outsourcing, 2026](https://www.gamedevoutsourcing.com/blog/game-porting-outsourcing-guide); [IndieGameBusiness, 2026](https://indiegamebusiness.com/game-launch-checklist-5-critical-mistakes/)) |
+| **Heavy / Mid-Size 3D Unity or UE5** *(Switch 1 optimization or multiplayer)* | **\$100,000 – \$150,000+** | 4–9 months total | Draw-call reduction, LOD rebuilds, cross-play matchmaking, lobby/voice compliance, dedicated QA. | `Third-Party Estimate` ([Game Dev Outsourcing, 2026](https://www.gamedevoutsourcing.com/blog/game-porting-outsourcing-guide)) |
+| **Multi-Console Bundle / Custom Engine** *(3 families + online)* | **\$250,000 – \$350,000+** | 6–12+ months | Platform abstraction layer written from scratch; simultaneous cert loops (Devoted/iLogos). | `Third-Party Estimate` ([Game Dev Outsourcing, 2026](https://www.gamedevoutsourcing.com/blog/game-porting-outsourcing-guide)) |
+
+*Practical shortcut:* Request a **paid technical assessment** (\$2,000–\$5,000, `Illustrative Model`) before accepting any fixed bid. Verify (1) named shipped credits on the *exact* target console (Switch experience beats Xbox experience), (2) existing dev-kit ownership, (3) **written ownership of failed-cert fixes**, and (4) post-launch firmware-patch SLAs.
+
+##### Engine-by-Engine Console Porting Matrix (Late 2026)
+
+Your engine choice in Week 1 silently dictates whether you pay **\$2,310/yr** in tooling or fund an external middleware rewrite:
+
+| Engine | Official Console Tooling & Licensing (Dec 2026) | Switch 2 Readiness | Critical Indie Porting Friction | Active Ecosystem Partners |
+| :--- | :--- | :--- | :--- | :--- |
+| **Unity** *(Unity 6.3 LTS)* | Native Switch / PS / Xbox build modules included with **Unity Pro** (**\$2,310/yr/seat** after Jan 2025/2026 hikes; Personal free under \$200K trailing 12-mo finances; runtime fee cancelled Sep 12, 2024). (`Disclosed Actual` via [Voyager, Nov 2026](https://voyager.so/blog/godot-vs-unity)). | Supported via Nintendo-verified Unity plug-in (*Survival Kids* built internally by Unity, per [GamesIndustry.biz, Jun 2025](https://www.gamesindustry.biz/where-are-the-switch-2-indie-games)). | Paid Asset Store packages lacking console source code; IL2CPP stripping bugs; memory ceilings on Switch 1. | Broadest bench of indie porting houses (Sickhead Games, Seaven Studio, 22nd Century Toys, Kokku, etc.). |
+| **Unreal Engine 5** | Free console SDK/source access after platform-holder approval + Epic console-access request form (`Disclosed Actual` via [GodotLearning, Dec 2026](https://godotlearning.com/blog/godot-vs-unity-vs-unreal)). | Full UE5 tech stack supported on Switch 2 (far easier than Switch 1 per Tanglewood CTO, [GamesIndustry.biz, Jun 2025](https://www.gamesindustry.biz/where-are-the-switch-2-indie-games)). | Shader-compilation hitches, large package footprints, Lumen/Nanite scaling budgets on handheld hardware. | Devoted Studios, Panic Button, Room 8 Group, Making Port, Sumo Digital. |
+| **GameMaker** | Commercial console export tier after NDA platform confirmation. | Active (used by launch title *Deltarune*); GameMaker verifies Nintendo dev-kit status directly before unlocking Switch 2 menus ([GamesIndustry.biz, Jun 2025](https://www.gamesindustry.biz/where-are-the-switch-2-indie-games)). | 2D specialization limits 3D work; GML extensions/third-party DLLs require native rewrites. | YoYo-certified indie porters, Sickhead Games, MP2 Games. |
+| **Godot** *(4.x)* | **Major Dec 2026 Shift:** No built-in public console exports (NDA SDKs conflict with MIT open-source). Historically required private self-builds, **W4 Games middleware** (**\$800/yr/platform** Starter for ≤30 staff & <\$300K rev/funding as of Nov 2026; listed Godot 4.4–4.6), or porting houses ([Voyager, Nov 2026](https://voyager.so/blog/godot-vs-unity)). **On December 4, 2026, W4 Games donated its commercial console-porting technology (source, tooling, infrastructure) to the Godot Foundation**—MIT-licensed templates rolling out **free to console-licensed developers in 2027** (PS5 & Xbox Series X\|S first; Switch in progress!) ([Godot Foundation, Dec 4, 2026](https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/); [GamesIndustry.biz, Dec 4, 2026](https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation)). | Still gated by Nintendo dev-kit access & 2027 Foundation rollout; note Microsoft's June 2026 **`XBOX Godot Sample`** targets **Xbox on PC only**, *not* Xbox Series X\|S consoles ([ai-game.dev, Dec 8, 2026](https://ai-game.dev/blog/godot-console-porting-free)). | Donated W4 tooling removes *software license fees*, **not** NDA approval, dev-kit acquisition, TCR/XR/Lotcheck compliance engineering, or C#/.NET AOT quirks. | Official Godot directory lists **W4 Games**, **RAWRLAB Games** (middleware), plus porting houses **Lone Wolf Technology**, **Pineapple Works**, **Sickhead Games**, **Seaven Studio**, **Tuanisapps**, **Alchemy Games**, **Piktiv**, and **mazette!** ([Godot Engine Consoles, Dec 2026](https://godotengine.org/consoles/)). |
+
+*Why the December 4, 2026 Godot news matters:* Removing W4's licensing fee eliminates an annual recurring toll for licensed studios—turning Godot from a "console-risky" engine into a near-parity contender starting in **2027**—but small teams shipping *before* late 2027 must still budget for a paid porting house (or W4 enterprise support) to handle NDA builds and certification.
+
+##### Dev-Kit Acquisition Costs & Lead Times (2026 Reality)
+
+Even when your code is ready, **hardware access gates production**. Expect strict NDA agreements, corporate-entity verification (LLCs/corporations, not solo hobbyists in most regions), and shipping lead times of **4–16+ weeks** (`Third-Party Estimate`, [GameDev.net / Juego Studios, Dec 2026](https://gamedev.net/blogs/entry/2298886-a-studio-field-guide-to-porting-devkits-certificat/)).
+
+- **Nintendo Switch 1 & Switch 2:** Switch 1 dev kits remained famously affordable (commonly cited around ~\$450 under NDA, `Third-Party Estimate`), making Nintendo the easiest historical first kit. **Switch 2 reversed that accessibility during 2025–2026**: Nintendo strictly rationed hardware, prioritizing projects that *needed* Switch 2 power rather than Switch 1 back-compat ports, leaving publishers like Fellow Traveller (*Citizen Sleeper 2*) and studios at Gamescom 2025 unable to obtain kits ([GamesIndustry.biz, Jun 2025](https://www.gamesindustry.biz/where-are-the-switch-2-indie-games); [Nintendo Life, Aug 2025](https://www.nintendolife.com/news/2025/08/developers-reportedly-still-struggling-to-get-switch-2-dev-kits)). Apply **6–12 months before** target console work begins, and assume Switch 1 backward compatibility is your near-term bridge if denied.
+- **PlayStation 5:** Standard NDA Partner onboarding plus dev-kit pricing historically around ~\$2,500 per unit (multi-kit QA setups and test kits raise totals to **\$2,000–\$10,000+** per studio across platforms, `Third-Party Estimate`, [Juego Studios, Mar 2026](https://www.juegostudio.com/blog/video-game-console-development-blueprint)).
+- **Xbox Series X|S (The December 2026 Pivot):** On **October 21, 2025**, Microsoft shocked indies by hiking its official Xbox Development Kit (XDK) **+33% from \$1,500 to \$2,000**, citing "macroeconomic developments" (`Disclosed Actual` via developer memo, [GamesIndustry.biz, Oct 21, 2025](https://www.gamesindustry.biz/new-report-claims-xbox-has-increased-costs-of-its-development-kits-to-2000-a-33-price-hike)). Just over a year later—on **December 2–3, 2026**—Xbox CEO Asha Sharma announced a major indie course correction: allowing **retail Xbox consoles to act as dev kits (saving \$2,000)**, cutting concept approval from **up to 14 days to 1 day**, opening **PlayFab Foundation Mode free** for Xbox titles, enabling **10,000-player uncertified private playtests**, and introducing simplified Achievement/Gamerscore policies ([PC Guide, Dec 3, 2026](https://www.pcguide.com/news/xbox-is-letting-game-devs-use-retail-consoles-as-dev-kits-saving-them-2000-as-it-aims-to-simplify-the-process/)).
+
+##### Deal Structures: Work-for-Hire vs. Rev-Share / MG Porting Publishers
+
+Before signing a "zero upfront cost" porting-publisher deal, benchmark it against empirical market terms. **Voyer Law's 2017–2025 dataset of 100+ indie publishing agreements** (`Disclosed Actual` anonymized legal sample, [Trapster / GameDev Reports, Nov 2026](https://www.trapster.gg/blog/publisher-vs-self-publishing)) draws a stark line between **console-only deals** and **full-advance publishing deals**:
+
+| Contract Term | Full Advance Deals *(All Platforms)* | Console-Only Porting Deals | Red Flag Threshold |
+| :--- | :---: | :---: | :--- |
+| **Developer Revenue Share (Mean / Median)** | 58.2% / **50.0%** | 63.1% / **60.0%** | **<50%** (or 50/50 *in perpetuity* after small <\$50K port cost!) |
+| **Developer Retains IP** | **96.4%** | **100%** | Any IP assignment or "co-ownership" for a port |
+| **Advance / Cost Recoup** | 93.9% recoupable (median advance \$300K) | Usually 100% of port cost recouped first | **>100% recoup markup** (e.g., 115% overhead like older Raw Fury templates, [GameDiscoverCo, 2020](https://newsletter.gamediscover.co/p/what-makes-for-a-good-game-publishing)) |
+| **Publisher Sequel Rights / ROFR** | **63.49%** | **25.0%** | Sequel lock-up or **cross-collateralization** with Steam/Game #2 |
+| **Developer Audit Rights** | **83.3%** | **69.3%** | Missing annual audit clause or 10+ year / auto-renewing term (49.2% auto-renew!) |
+
+**Three Structural Traps in Console Porting Deals:**
+1. **Perpetual 50/50 Split for a \$50K Port:** Paying a publisher **50% of console net revenue forever** just to front a \$50,000 port is **far more expensive than debt or self-funding** once your game clears even modest volume (proven mathematically below). If you *must* take a porting partner without cash, negotiate either a **royalty step-down** (e.g., 50/50 until 2× port cost recouped → **70/30 or 80/20** to developer thereafter) or a **fixed-term sunset** (3–5 years).
+2. **Cross-Collateralization (`Cross-Recoup`):** Never allow a console porting publisher to recoup console port overruns, QA fails, or marketing spend against **Steam, mobile, DLC, or physical revenue**—or across a second game. Keep recoup strictly **platform-ringfenced**.
+3. **Hidden Marketing / Storefront Bundle Deductions:** Watch clauses letting the publisher charge *uncapped, unapproved* "internal marketing, QA, and PR overhead" into the recoup bucket before royalties start. Require **pre-approved written caps** and **80/20 recoup splits** where possible (20% flowing to the developer from Unit 1 to sustain operations).
+
+##### Worked Model A: Console Port Breakeven & Take-Home Comparison (`Illustrative Model`)
+
+Assuming digital console stores retain **30%**, with **10% blended VAT/sales-tax/regional price adjustment** and **3% refunds/chargebacks** (stricter console refund rules yield lower return rates than Steam's ~8%–9%), the effective **net receipt ratio is 61.11% of gross MSRP** (`0.90 × 0.97 × 0.70`, verified in `verify_ch19.py`).
+
+###### Table A1 — Single-Platform Breakeven Units (`Illustrative Model`)
+
+| Retail MSRP | Net Receipt / Unit *(61.11%)* | \$25,000 WFH Breakeven | \$50,000 WFH Breakeven | \$80,000 WFH Breakeven | \$50,000 MG Recoup Threshold *(50/50 Split)* |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **\$19.99** | **\$12.22** | 2,047 units | 4,094 units | 6,549 units | 4,094 units *(dev earns \$0 below this)* |
+| **\$24.99** | **\$15.27** | 1,638 units | 3,275 units | 5,239 units | 3,275 units *(dev earns \$0 below this)* |
+| **\$29.99** | **\$18.33** | 1,365 units | 2,729 units | 4,366 units | 2,729 units *(dev earns \$0 below this)* |
+
+*Source: `Illustrative Model`, computed in `verify_ch19.py`. Excludes post-launch patch retainers and internal founder opportunity cost.*
+
+###### Table A2 — Developer Cumulative Net Take-Home at \$24.99 MSRP (`Illustrative Model`)
+
+| Console Units Sold | Total Console Net Rev. *(Pre-Port)* | Self-Funded WFH **(\$50K Cost, 100%)** | **50/50 Rev-Share** *(\$50K Recoup)* | **50/50 + \$25K Mktg** *(\$75K Recoup)* | **60/40 No-Advance** *(Dev Funds \$0)* |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **2,000** | \$30,543 | **-\$19,457** | \$0 | \$0 | \$18,326 |
+| **3,275** | \$50,014 | **+\$14** | \$7 | \$0 | \$30,008 |
+| **5,000** | \$76,357 | **+\$26,357** | \$13,178 | \$678 | \$45,814 |
+| **10,000** | \$152,714 | **+\$102,714** | \$51,357 | \$38,857 | \$91,628 |
+| **25,000** | \$381,785 | **+\$331,785** | \$165,892 | \$153,392 | \$229,071 |
+| **50,000** | \$763,569 | **+\$713,569** | \$356,785 | \$344,285 | \$458,142 |
+| **100,000** | \$1,527,139 | **+\$1,477,139** | \$738,569 | \$726,069 | \$916,283 |
+
+*Key Financial Takeaways (`verify_ch19.py`):*
+- **The Crossover Is Brutally Low:** Self-funded WFH (\$50K) **beats a 50/50 MG (\$50K recoup) on every single unit above breakeven (3,275 units)**—and beats a **50/50 deal carrying \$25K in extra recoupable marketing (\$75K total)** above just **1,638 units** (\$25,000 net revenue)! Even against Voyer Law's friendlier **60/40 no-advance** console median, self-funded WFH (\$50K) wins above **8,186 units** (\$125,000 net revenue).
+- **The Cost of Giving Up 50% on a Moderate Hit:** At **50,000 console units @ \$24.99**, self-funded WFH nets **\$713,569** vs. **\$356,785** under a 50/50 MG deal—a **\$356,785 wealth transfer** to finance a \$50,000 invoice! Across a 3-platform **\$150,000** WFH bundle (9,823 combined breakeven units), selling 50,000 combined units nets **\$613,569** vs. **\$306,785** under a 50/50 MG (**\$306,785** forfeited).
+- **Sensitivity Check at 25,000 Units:** At **\$19.99**, WFH (\$50K) nets **\$255,397** vs. **\$127,699** (50/50 MG); at **\$29.99**, WFH (\$50K) nets **\$408,172** vs. **\$204,086** (50/50 MG).
+
+```mermaid
+xychart-beta
+    title "Developer Net Take-Home (USD Thousands) at USD 24.99 MSRP by Deal Structure"
+    x-axis ["5K units", "10K units", "25K units", "50K units"]
+    y-axis "Developer Net (USD K)" 0 --> 750
+    bar [26, 103, 332, 714]
+    bar [13, 51, 166, 357]
+    bar [1, 39, 153, 344]
+```
+
+*Chart note: Bars left-to-right at each volume tier compare **Self-Funded WFH \$50K** (bar 1), **50/50 MG \$50K Recoup** (bar 2), and **50/50 MG + \$25K Recoupable Marketing** (bar 3), rounded to nearest USD 1,000 from `verify_ch19.py` (`Illustrative Model`).*
+
+---
+
+#### 19.3 Surviving First-Party Certification: Lotcheck, TRC & XR Traps
+
+Unlike Steam's lightweight build check, consoles enforce **pass/fail binary compliance rulebooks**—confidential documents unlocked under NDA: **Nintendo Lotcheck**, **Sony PlayStation Technical Requirements Checklist (TRC)**, and **Microsoft Xbox Requirements (XR)** ([Lynxbyte Games, Nov 2026](https://www.lynxbytegames.com/glossary/technical-requirements-checklist-for-game-porting)). One missed requirement triggers a full rejection, sending the build back to the end of the queue. Integrating compliance QA early reduces rework costs by an estimated **6×–10×** versus fixing defects at submission (`Third-Party Estimate`, [SUPERJUMP, Jun 2026](https://www.superjumpmagazine.com/what-does-it-take-to-launch-a-console-game-in-2026/)).
+
+##### Certification Timelines & Review SLAs (2026)
+
+| Platform | Rulebook | Official / Single-Pass Review Window | Realistic End-to-End Plan *(Incl. 1–2 Failures / 3 Rounds)* | Patch Submission Turnaround | Store Page Constraint & Notes |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Xbox Series X\|S** | **XR** *(Conditions for Resubmission = CFR)* | **4 business days** digital base; **5 days** disc; **48 hrs** Fastlane (`Disclosed Actual`, [Microsoft Learn, Nov 2026](https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-guide)) | **2–3 weeks** (3 rounds) to **~1 month+** (`Third-Party Estimate`, [Spritz Consulting, Oct 2026](https://spritzconsulting.com/resources/tools/simship-calculator.html)) | **2 business days** (`24 hrs` Fastlane) (`Disclosed Actual`, [Microsoft Learn, Nov 2026](https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-guide)) | Coming-soon page can go live pre-cert. **Paid Optional Submissions** (5-day SLA) let you preview CFRs/SRIs in `CERT.DEBUG` before Final. |
+| **PlayStation 5** | **TRC** | **~1 week** *(est. single pass)* ([Making Port, Nov 2026](https://makingport.com/certification-timelines-for-game-porting-what-to-expect/)) | **3–4 weeks** (3 rounds) to **~1+ month** ([Spritz Consulting, Oct 2026](https://spritzconsulting.com/resources/tools/simship-calculator.html); [IndieGameBusiness, Nov 2026](https://indiegamebusiness.com/game-launch-checklist-5-critical-mistakes/)) | **~1–5 business days** (expedited paths exist; longer if TRC regressions hit) | Coming-soon page independent; late-December holiday cert freezes typical. |
+| **Nintendo Switch / Switch 2** | **Lotcheck** | **~2 weeks** *(est. single pass)* ([Making Port, Nov 2026](https://makingport.com/certification-timelines-for-game-porting-what-to-expect/)) | **4–6 weeks** (3 rounds) to **2–3 months** w/ failure ([Spritz Consulting, Oct 2026](https://spritzconsulting.com/resources/tools/simship-calculator.html); [IndieGameBusiness, Nov 2026](https://indiegamebusiness.com/game-launch-checklist-5-critical-mistakes/)) | **~5–10+ business days** (queue-dependent; stricter regional checks) | **Strictest gate:** eShop page submits **only AFTER Lotcheck passes** (+≥10 working days review); launches lock to **Thursdays**. |
+| **PC / Steam** | Steam Build Review | **3–5 business days** nominal; **up to 12 business days** in Nov 2026 backlog (`Disclosed Actual`, [Inven Global, Nov 2026](https://www.invenglobal.com/articles/28152/valve-says-steam-pre-release-reviews-now-take-up-to-12-business-days)) | **1–2.5 weeks** (initial pre-release only) | **Instant / minutes** *(no documented review gate post-release)* ([Crela, Dec 2026](https://crela.io/blog/what-stores-check-before-release)) | Coming-soon page must stay public ≥14 days before launch; Valve tightened checklist Nov 2026 to cut re-reviews. |
+
+*Inside Microsoft's Retail Test Bench:* Microsoft's public documentation illustrates how brutally systematic console cert really is—testing retail consoles across **5 simultaneous matrices** mixing `720p`/`1080p`/`4K`, `24`/`30`/`36-bit` color, **HDR toggling after 4 hours**, **1–4 wireless controllers**, **Instant-On vs. Energy-Saving power modes**, **Internal vs. USB HDD storage**, non-English system languages, **Game Pass Core vs. non-Core accounts**, and **opposite-to-default game settings** ([Microsoft Learn, Nov 2026](https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-guide)). Failures classify into **CFR** (Condition for Resubmission — automatic fail), **SRI** (Standard Reporting Issue — fix in future patch), and **ION** (Issue of Note — informational).
+
+##### The 7 Highest-Frequency Lotcheck / TRC / XR Failure Categories
+
+Drawing on [Making Port's 10 Pitfalls](https://makingport.com/the-top-10-certification-pitfalls-in-console-porting-and-how-to-avoid-them/), [IndieGameBusiness (Mart Gervacio)](https://indiegamebusiness.com/game-launch-checklist-5-critical-mistakes/), [Game Dev Outsourcing](https://www.gamedevoutsourcing.com/blog/game-porting-outsourcing-guide), and [Microsoft Learn](https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-guide), nearly every first-time indie rejection stems from seven recurring defects:
+
+1. **Wrong Platform Terminology & Button Glyphs (#1 Failure):** Mart Gervacio identifies *cross-platform button prompts*—e.g., an Xbox `A` glyph inside a PlayStation build, a PC `"Press Esc"` string inside a Nintendo Switch build, or writing `"Press X key"` instead of the branded Sony `□` / `×` icon—as the **single most frequent rejection cause** ([IndieGameBusiness, 2026](https://indiegamebusiness.com/game-launch-checklist-5-critical-mistakes/); [Making Port, 2026](https://makingport.com/the-top-10-certification-pitfalls-in-console-porting-and-how-to-avoid-them/)). Even *loading-screen tips, credits, and localized tutorials* trigger fails.
+2. **Account Sign-Out & Controller Hot-Swap Edge Cases:** Pulling batteries or turning off Controller 1 mid-boss fight, switching active OS user profiles from the Home menu, or plugging in a second Joy-Con/DualSense during gameplay must **immediately pause gameplay and display a clean reconnect prompt**—never dropping to a frozen screen, accepting input from an unowned profile, or leaking Player 1's save into Player 2's account.
+3. **Save-Data Budgets, Excessive Disk I/O & Atomic Power-Loss Resilience:** Desktop games write `save.json` directly on every frame or trigger. Consoles enforce strict **per-title save-size quotas**, **flash-wear write-rate limits**, and **simulated power-loss pulls mid-save** ([IndieGameBusiness, 2026](https://indiegamebusiness.com/game-launch-checklist-5-critical-mistakes/); [Making Port, 2026](https://makingport.com/the-top-10-certification-pitfalls-in-console-porting-and-how-to-avoid-them/)). Write to a temporary buffer, flush atomically with checksum verification, keep a rolling backup slot, and handle **insufficient free storage** with clear platform-approved dialogs instead of silent corruption.
+4. **Suspend/Resume, Sleep Mode & Out-of-Memory (OOM) Leaks:** Hitting the Home/Sleep button during an FMV cutscene, boss transition, or online lobby—and waking the console 10 minutes or 4 hours later—must preserve audio sync, restore rendering without black frames, gracefully drop dead network sockets, and survive memory spikes (e.g., **background OS overlays + screenshot capture**) without crashing.
+5. **Trophy / Achievement, DLC & Network Error Edge Cases:** Every console achievement/trophy must unlock reliably **offline and online**, remain unblocked across save reloads, sync properly if a **PlayStation Platinum / Gamerscore** trigger fires during a crash, and handle **unplugged Ethernet / airplane mode** cleanly without excessive polling or unhandled timeouts ([Making Port, 2026](https://makingport.com/the-top-10-certification-pitfalls-in-console-porting-and-how-to-avoid-them/)).
+6. **Metadata, Age-Rating Labels, Official Art & Product Code Mismatches:** Submitting placeholder screenshots, mismatched regional SKU/Title IDs, wrong **IARC / PEGI / ESRB** descriptors, or store copy promising features absent from the build fails ingestion *before QA even boots the game*. (And never forget time-zone checks—Gervacio cites catastrophic accidental free releases and \$1M–\$6M AAA mistakes caused by manual store toggles! [IndieGameBusiness, 2026](https://indiegamebusiness.com/game-launch-checklist-5-critical-mistakes/)).
+7. **Functional Softlocks, Progression Blockers & Localized Font Truncation:** Hardlocks, clipped German/Russian UI strings spilling past safe zones, broken right-to-left or CJK glyph fallbacks, and low-contrast UI at 720p handheld resolution trigger immediate resubmissions.
+
+```mermaid
+flowchart LR
+    P1["1. Platform Abstraction (Input Glyphs, Save Layer, Safe Zones)"] --> P2["2. Ratings & Store Prep (IARC Digital / Long-Form Physical)"]
+    P2 --> P3["3. Internal Compliance QA (Power-Loss, Disconnect, Sleep, OOM)"]
+    P3 --> P4{"First-Party Cert Gate (XR / TRC / Lotcheck)"}
+    P4 -- "Fail / CFR" --> P5["Fix Defects + Regression + Resubmit (+1 to 3 Weeks)"]
+    P5 --> P4
+    P4 -- "Pass / RFC" --> P6["4. Digital Store Approval (Switch eShop: +10 Biz Days Post-Lotcheck)"]
+    P6 --> P7["5. Launch + Patch Queue (Steam: Instant vs. Console: 1-10 Days)"]
+    P6 --> P8["5b. Physical RTM (Gold Disc / Cart Test Build + Manufacturing)"]
+```
+
+##### The Post-Launch Patch Cadence Trap
+
+Shipping a port does not end certification. Every bugfix, balance tweak, or DLC update enters the **same console certification pipeline**—typically **24 hours–2 days on Xbox**, **1–5 days on PlayStation**, and **5–10+ days on Nintendo**—forcing studios to **batch** changes rather than micro-patching daily as on Steam. If your game offers **cross-platform multiplayer or cloud cross-saves**, a Steam hotfix that increments a network protocol version **locks console players out** until Nintendo catches up! Isolate server-compatible content tweaks from breaking protocol updates, and **never commit to simultaneous cross-play patch dates** on public Discord announcements until all builds pass cert.
+
+---
+
+#### 19.4 Handheld Ecosystems: Steam Deck & Nintendo Switch 2
+
+Handheld gaming split into two distinct strategic lanes in 2025–2026: **Valve's PC-native Steam Deck / SteamOS family** (zero porting fee, instant updates) and **Nintendo's Switch 2 hybrid transition** (massive audience scale, gated dev kits, evolving anti-shovelware rules).
+
+##### Steam Deck & SteamOS / Steam Machine Compatibility
+
+By February 2025, **IDC estimated 3.7M–4M Steam Deck units sold** (`Third-Party Estimate`, [Wikipedia / IDC, 2026](https://en.wikipedia.org/wiki/Steam_Deck)); Valve subsequently **discontinued the remaining 256 GB LCD model around December 20, 2025**, experienced temporary stockouts across LCD and OLED SKUs in **February 2026** (with OLED restocks later in 2026 alongside announced Steam Machine/SteamOS hardware expansion), and extended Deck verification into a unified **Steam Deck & Steam Machine Compatibility Review** (`Disclosed Actual`, [Valve Steamworks Docs, 2026](https://partner.steamgames.com/doc/steamdeck/compat); [Dataintelo, 2026](https://dataintelo.com/report/handheld-consoles-market)). Critically, **any game Verified on Steam Deck is guaranteed Verified on Steam Machine**—turning Deck QA into a single-effort multiplier across living-room SteamOS hardware and third-party SteamOS handhelds.
+
+Valve assigns four public badges (**`Verified`**, **`Playable`**, **`Unsupported`**, **`Unknown`**) based on **four core pillars plus Steam Deck-specific display tests** ([Valve Steamworks Docs, 2026](https://partner.steamgames.com/doc/steamdeck/compat)):
+
+1. **Input (Controller, Glyphs & Text):** Full out-of-the-box access via Steam Deck's physical controls under the default config (no menu tweaking); **matching on-screen glyphs** (Deck, Steam Controller, or Xbox—*never* mouse/keyboard glyphs when using gamepad; Valve recommends `SteamInput`); and **built-in or Steamworks API on-screen keyboard** for any text entry.
+2. **Performance:** Default shipped config must deliver a playable frame rate—**≥30 fps at `1280×800` on Steam Deck** (and **≥30 fps at `1080p` on Steam Machine**).
+3. **Seamlessness:** **No OS/GPU compatibility warnings** (`"Unsupported Linux distribution"`), and **no mandatory mouse/touch launchers** (launchers must be fully controller-navigable—Valve strongly advises removing them altogether).
+4. **Proton Requirements:** Windows builds run through Valve's Proton layer (native Linux is tested first if present, falling back to whichever passes better). Blocking failures—usually **unsupported kernel anti-cheat** or **proprietary media/video codecs**—trigger `Unsupported` until resolved.
+5. **Steam Deck Display Requirements** *(Deck-specific)*: Support native **`1280×800`** (preferred) or **`1280×720`**, and keep the **smallest UI font character ≥9 px tall at `1280×800`** (Valve strongly recommends **≥12 px** readable at 12 in / 30 cm!).
+
+**Empirical Indie Halo:** *Verified* status does not guarantee sales, **but indie games dominate Valve's Top Played Steam Deck charts** far above their raw Steam revenue share. Valve's live *Steam Deck Top Played (Past Year)* rankings feature indies right beside AAA titans—led by ***Slay the Spire 2*, *Stardew Valley*, *Hades II*, *The Binding of Isaac: Rebirth*, *Balatro*, *Hollow Knight: Silksong*, and *DAVE THE DIVER*** (`Disclosed Actual`, [Steam Deck Top Played Charts, Dec 2026](https://store.steampowered.com/charts/steamdecktopplayed/pastyear)). Achieving `Verified` *before* PC launch costs **\$0 in platform fees**, requires **one ~\$550–\$680 retail Deck** (or partner kit), and unlocks Deck storefront carousel filtering—often doubling as **80% of the UX/gamepad prep** you will later need for Switch 2!
+
+##### Nintendo Switch 2: June 2025 Launch Through December 2026
+
+Nintendo launched **Switch 2** globally on **June 5, 2025** at **\$449.99 U.S.** (€469.99 / ¥49,980 Japan-only SKU / ¥69,980 multilingual)—and subsequently raised the **U.S. MSRP by \$50 to \$499.99 on September 1, 2026** amid tariff/component pressure (`Disclosed Actual`, [SQ Magazine / Nintendo IR, Jul 2026](https://sqmagazine.co.uk/nintendo-statistics/); [The Shortcut, Dec 2026](https://www.theshortcut.com/p/nintendo-switch-2-price)).
+
+| Nintendo Ecosystem Metric | Value (Latest Verified) | As-Of Date | Evidence Type & Source |
+| :--- | :---: | :---: | :--- |
+| **Switch 2 Opening 4-Day Sales** | **>3.5M units** (fastest Nintendo launch ever) | Jun 2025 | `Disclosed Actual` ([SQ Magazine / Nintendo IR, 2026](https://sqmagazine.co.uk/nintendo-statistics/)) |
+| **Switch 2 Cumulative Hardware (FY26)** | **19.86M units** (outpacing PS5's ~22 mo to reach same mark) | Mar 31, 2026 | `Disclosed Actual` ([SQ Magazine / Nintendo IR, 2026](https://sqmagazine.co.uk/nintendo-statistics/)) |
+| **Switch 2 Cumulative Hardware (Q2 FY27)** | **26.35M units** *(H1 FY27: 6.49M, -37.4% YoY vs. launch wave; FY27 forecast held at 16.5M)* | Sep 30, 2026 | `Disclosed Actual` ([Medium / Nintendo IR & Gematsu, Dec 2026](https://medium.datadriveninvestor.com/from-13-6-million-to-157-million-nintendos-comeback-232d61de48fb)) |
+| **Switch 2 Software Units** | **48.71M** (FY26) → **73.21M** cumulative | Sep 30, 2026 | `Disclosed Actual` ([SQ Magazine, 2026](https://sqmagazine.co.uk/nintendo-statistics/); [Medium / Nintendo IR, Dec 2026](https://medium.datadriveninvestor.com/from-13-6-million-to-157-million-nintendos-comeback-232d61de48fb)) |
+| **Original Switch Installed Base** | **155.92M** (Mar 2026) → **157.20M** (passed DS record!) | Sep 30, 2026 | `Disclosed Actual` ([Medium / Nintendo IR, Dec 2026](https://medium.datadriveninvestor.com/from-13-6-million-to-157-million-nintendos-comeback-232d61de48fb)) |
+| **Nintendo Account Graph & Digital Share** | **400M** accounts / **128M** annual playing users / **54.6%** digital rev. | FY26 | `Disclosed Actual` ([SQ Magazine / Nintendo IR, 2026](https://sqmagazine.co.uk/nintendo-statistics/)) |
+| **Core Hardware Spec Target** | **7.9-in `1080p` LCD** (up to 120 Hz, HDR10, VRR); docked up to **4K/60 Hz**; 256 GB internal; Joy-Con 2 mouse mode | Launch | `Disclosed Actual` ([Wikipedia / Nintendo, 2026](https://en.wikipedia.org/wiki/Nintendo_Switch_2)) |
+
+**Three Structural Shifts Indie Developers Face on Switch 2:**
+
+1. **Backward Compatibility vs. `Switch 2 Edition` Upgrade Paths:** Rather than forcing a hard break, Nintendo built comprehensive Switch 1 backward compatibility plus **`Handheld Boost Mode`** (forcing docked resolution profiles up to `1080p` on compatible Switch 1 games). Studios releasing dedicated native enhancements follow one of three commercial paths ([Nintendo Life, Oct 30, 2026](https://www.nintendolife.com/guides/all-nintendo-switch-2-edition-games-upgrade-packs-and-free-performance-updates)):
+   - **Free Switch 2 Performance Update** (best goodwill, boosts long-tail conversions—e.g., *No Man's Sky*, *BALL x PIT*, *High On Life*).
+   - **Paid `Switch 2 Edition` Upgrade Pack** (lets Switch 1 owners upgrade digitally for **\$2.59–\$19.99** while selling full-price Switch 2 Edition SKUs to new buyers—e.g., *Zelda BotW/TotK* **\$9.99**, *Kirby + Star-Crossed World* **\$19.99**, *Animal Crossing* **\$4.99**, *Fantasy Life i* **\$2.59**; major indie adopters include ***Hades II*, *DAVE THE DIVER*, *Hollow Knight*, *Hollow Knight: Silksong*, *Brotato*, *Stardew Valley*, *Factorio*, *Citizen Sleeper 1 & 2*, *Caves of Qud*, *Minishoot' Adventures*, and *Dispatch***).
+   - **Separate Full-Price Release** (risks fan backlash when no upgrade path exists, e.g., *Sonic X Shadow Generations*).
+   *Senior PM recommendation:* Ship a **free native Switch 2 patch** for pure resolution/FPS unlocks (re-triggering wishlist/press coverage); charge **\$4.99–\$9.99** *only* when shipping meaningful Switch 2-exclusive content or Joy-Con 2 mouse-mode gameplay.
+2. **Stiffer AAA Competition & Game-Key Card Friction:** Unlike the 2017 Switch—whose weaker hardware sheltered indies from current-gen AAA ports—Switch 2 runs **UE5, *Cyberpunk 2077: Ultimate Edition*, *Street Fighter 6*, and *Elden Ring: Tarnished Edition*** ([GamesIndustry.biz, Jun 2025](https://www.gamesindustry.biz/where-are-the-switch-2-indie-games)), squeezing mid-tier indie impulse spend. Simultaneously, **high 64 GB NAND cartridge costs** drove widespread publisher adoption of **Game-Key Cards** (physical cards holding no game data, only a license key triggering a download), provoking sharp collector backlash—see Section 19.5 for the unit economics.
+3. **Two Consecutive eShop Storefront Policy Overhauls (2025 → 2027):**
+   - **May 1, 2025 — Revenue-Weighted eShop Charts:** Nintendo quietly replaced its **48-hour unit-sold** chart formula with **72-hour *revenue generated*** ([VGC, May 1, 2025](https://www.videogameschronicle.com/news/nintendo-has-changed-its-eshop-charts-in-an-apparent-move-to-hide-shovelware/)). A \$1 shovelware title now must sell **60 copies** to match a single \$60 game. *Critical indie side effect:* **steep 70%–90% discounts on great \$9.99–\$14.99 indies no longer catapult titles into the Top Sellers chart** the way they did from 2018–2024—favoring full-priced launches and **\$19.99–\$29.99** indie positioning.
+   - **January 6, 2027 — Nintendo eShop Quality & Anti-Shovelware Guidelines:** Posted to the Developer Portal on **December 14, 2026** (surfaced by Simon Carless / *Game Developer*), Nintendo's new rules apply to **both new and existing Switch / Switch 2 eShop content starting January 6, 2027** ([Nintendo Life, Dec 14, 2026](https://www.nintendolife.com/news/2026/12/nintendo-publishes-new-guidelines-to-crack-down-on-low-effort-eslop); [Eurogamer, Dec 14, 2026](https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware)). Prohibited categories include: (1) substantial asset repetition/inconsistency; (2) limited features/repetitive controls lacking meaningful experience; (3) substantially reused assets/pages across the same publisher; (4) significant unresolved bugs or technical issues; (5) imitating another game/franchise or trading on its name recognition; (6) marketing misrepresenting gameplay; (7) confusing/manipulative titles or descriptions; and (8) repeated patterns of mass production without creative development or QA. **Remedies extend from temporary/permanent discoverability limits to *delisting and Nintendo Developer Portal account deletion***. Treat store copy, key art, screenshots, and QA pass hygiene on Switch as existential compliance—not casual marketing.
+
+---
+
+#### 19.5 Physical Collector & Retail Editions: Labels, BOM, Ratings & Counterparty Risk
+
+For digital-first indies crossing **100,000+ PC/console copies** (or cultivating passionate collector niches like metroidvanias, shmups, cozy sims, and retro RPGs), physical editions deliver **prestige, giftability, retail shelf impressions, and high-ticket superfan monetization**—*if* structured with ironclad partner contracts and accurate BOM math. For unproven titles, physical runs are **capital traps**.
+
+##### Taxonomy of Physical Partners (2026)
+
+| Partner Category | Notable Active Labels | Business Model & MOQ | Key Strengths | Key Caveats / Risks |
+| :--- | :--- | :--- | :--- | :--- |
+| **Open Pre-Order / Numbered D2C Boutiques** *(Limited-Print)* | **Limited Run Games**, **Super Rare Games**, **iam8bit**, **Red Art Games** | **Open pre-order** (3–4 week window → print to demand + small buffer) or **capped numbered runs** (`2,000–5,000` units). Buyer pays D2C shipping. | Zero inventory risk for dev; high gross MSRP (\$34.99–\$49.99 std, \$65–\$100+ CE); passionate collector email lists. | Pre-order wait times can stretch **5–12+ months** (Collector's Editions lag most); limited-print fatigue in 2025–2026; mixed QC critiques at high-volume labels ([Seafoam Gaming, Jan 2026](https://seafoamgaming.com/2026/01/03/its-2026-and-limited-run-games-quality-control-is-hopeless/)). **Super Rare** typically prints *before* selling (fast dispatch!). |
+| **Deluxe Craft & Evergreen D2C + Retail** | **Fangamer** | Ready-to-ship evergreen stock + retail distribution (e.g., Best Buy, GameStop, EU/JP warehouses). | Highest collector trust; premium tactile extras (**manual, map, stickers** like *TUNIC* **\$45** Deluxe, *Hollow Knight*, *Undertale*, *Stardew Valley*); no FOMO scarcity ([Fangamer, 2026](https://www.fangamer.com/products/tunic-deluxe-edition-game)). | Selective curation—generally signs **proven indie hits** with merch/plush/vinyl ecosystem upside. |
+| **Traditional Retail Distribution & Co-Publishing** | **PM Studios**, **Meridiem Games** *(EU)*, **Skybound Games**, **Serenity Forge**, **ININ / Clear River** | Wholesale distribution (`5,000–25,000+` unit runs) into Best Buy, Target, GameStop, Amazon, EU/UK chains. | Mass retail discovery, gift buyers, higher unit ceiling; **PM Studios** actively champions **full on-cart Switch 2 physicals** over Game-Key Cards ([Nintendo Life, Dec 28, 2026](https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards)). | Wholesale takes **~45%–50% off MSRP** + return/price-protection reserves + trade co-op fees; multi-region ratings required. |
+| **Pivoting / Distressed Hybrid Labels** *(Caution)* | **Strictly Limited Games** *(pivoting)*, **First Press Games**, **Dispatch Games** *(defunct/failed)* | Open pre-order reliant on overseas manufacturing queues. | Niche shmup/retro audience reach. | **Severe counterparty/fulfillment risk**—see detailed warnings below. |
+
+##### Cartridge vs. Blu-ray BOM, MOQs & The Switch 2 Media Cliff
+
+Standard minimum order quantities (MOQs) typically range from **`1,000–3,000` units** for boutique Switch 1 / PS5 runs up to **`5,000+` units** for mass retail launches (`Third-Party Estimate`). Note the structural divergence between optical discs and flash cartridges: on **Switch 1**, indie 4 GB/8 GB cartridges keep total BOM around **\$10.25–\$11.50/unit** (cart + case + sleeve + wrap). On **Switch 2**, **NAND flash supply pressures** pushed full **64 GB Game Cards** to an estimated **\$17–\$20/unit**—roughly **double** PlayStation/Xbox discs (**~\$9/unit**) and far above **Game-Key Cards (~\$10/unit)**, according to Stephen Totilo's *Game File* report covered by *Nintendo Life* (`Third-Party Estimate` / trade report, [Nintendo Life, Dec 4, 2026](https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce)). Nintendo President Shuntaro Furukawa acknowledged in investor Q&A that *"Packaged software also uses memory in game cards, so rising component prices are affecting them as well"* (`Disclosed Actual`, [Nintendo Life, Dec 4, 2026](https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce)).
+
+###### Switch 2 vs. PS5 Retail Unit Contribution Before Fixed Costs (`Illustrative Model`, `verify_ch19.py`)
+
+Assumes **52% wholesale invoice** (48% trade discount) less **10% return/markdown reserve** = **46.8% net wholesale realization** (\$1.35/unit inbound freight/DC deducted):
+
+| Retail MSRP *(Net Wholesale)* | PS5 / Xbox Disc *(\$9.00 media)* | Switch 2 Game-Key Card *(\$10.00 media)* | Switch 2 Full 64GB Cart — Low *(\$17.00)* | Switch 2 Full 64GB Cart — High *(\$20.00)* |
+| :---: | :---: | :---: | :---: | :---: |
+| **\$29.99** *(\$14.04 net WS)* | **+\$3.69** (26.3%) | **+\$2.69** (19.1%) | **-\$4.31** (-30.7%) | **-\$7.31** (-52.1%) |
+| **\$39.99** *(\$18.72 net WS)* | **+\$8.37** (44.7%) | **+\$7.37** (39.4%) | **+\$0.37** (2.0%) | **-\$2.63** (-14.1%) |
+| **\$49.99** *(\$23.40 net WS)* | **+\$13.05** (55.8%) | **+\$12.05** (51.5%) | **+\$5.05** (21.6%) | **+\$2.05** (8.7%) |
+| **\$69.99** *(\$32.76 net WS)* | **+\$22.41** (68.4%) | **+\$21.41** (65.3%) | **+\$14.41** (44.0%) | **+\$11.41** (34.8%) |
+
+*That single table explains real-world 2026 pricing:* why **PM Studios** priced physical full-cart Switch 2 editions of *Dispatch* and *Avatar Legends: The Fighting Game*—and third parties priced *Hades II* and *Yooka-Replaylee*—at **\$49.99 physical vs. \$29.99 digital**! At **\$29.99–\$39.99** retail, a 64 GB full Switch 2 cart destroys margin unless smaller lower-cost cartridge capacities (widely reported as under development) scale or you sell D2C without a 48% trade discount ([Nintendo Life, Dec 28, 2026](https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards)).
+
+##### Physical vs. Digital Age-Rating Fee Trap (IARC vs. ESRB / PEGI / USK / CERO)
+
+**Digital-only console games pay \$0 for global age ratings** on PlayStation Store, Nintendo eShop, Microsoft Store, Epic Games Store, and Google Play via the **International Age Rating Coalition (IARC)** questionnaire—platform holders absorb the fee ([Global Ratings / IARC, 2026](https://globalratings.com/); [ITMediaLaw, Dec 20, 2026](https://itmedialaw.com/en/blog/usk-iarc-age-ratings-before-store-release)). **The moment you press a physical cartridge or Blu-ray disc, IARC *no longer applies*.** You trigger mandatory, per-territory, often per-platform **traditional board reviews**:
+
+| Rating Board / Territory | Digital Console Cost (IARC) | Physical Retail Cost / Structure | Notable Rules & 2025–2026 Shifts | Evidence Type & Source |
+| :--- | :---: | :--- | :--- | :--- |
+| **ESRB** *(North America)* | **\$0** *(free via IARC)* | **\$3,000 Value Tier** Long Form (<\$1M dev budget within 90 days of digital rating); higher standard tiers historically **\$4,000–\$12,500+** | Enforced for **all retail/boutique physical SKUs** since Aug 2017; directly forced cancellation of *Ruiner* physical (+35% COGS). | `Disclosed Actual` / trade reporting ([ESRB, 2026](https://www.esrb.org/ratings/ratings-process/); [Game Developer, Nov 2017](https://www.gamedeveloper.com/business/publishers-argue-mandated-esrb-ratings-puts-physical-indie-releases-at-risk)) |
+| **PEGI** *(35+ European Nations, excl. Germany)* | **\$0** *(free via IARC)* | **~€1,000–€2,100+** primary platform + **50%** additional SKUs *(budget ~\$2,200–\$2,500 est. per release)* | **June 2026 Overhaul:** *"Interactive risk categories"* now set **PEGI 16 min for loot boxes/paid random items**, **PEGI 12** for time-limited offers, **PEGI 18** for NFTs or unmoderated chat lacking block/report. *(Follows Feb 2025 *Balatro* reclassification.)* | `Third-Party Estimate` (fees) / `Disclosed Actual` (June 2026 rules) ([Reed Smith, Mar 2026](https://www.reedsmith.com/articles/pegi-launches-interactive-risk-categories-overhauls-age-ratings-for-loot-boxes-in-game-spending-and-communication-features/); [Game Developer, 2015](https://www.gamedeveloper.com/business/how-paying-for-content-ratings-is-hurting-devs-who-release-in-europe)) |
+| **USK** *(Germany)* | **\$0** *(IARC recognized Apr 25, 2025 by German states under §14a JuSchG)* | **Starts at €1,500 per platform + VAT** *(fee schedule in force since Jan 1, 2025; expedited higher)* | Physical boxes must carry oversized **1,200 mm²** USK badge on front cover; non-compliant German retail faces up to **€50,000** fines. | `Disclosed Actual` ([ITMediaLaw, Dec 20, 2026](https://itmedialaw.com/en/blog/usk-iarc-age-ratings-before-store-release)) |
+| **CERO** *(Japan)* | Free IARC / Nintendo eShop exception paths | **Undisclosed per-title fee** *(historically higher for non-members; regular member fee ¥200K entry + ¥100K/yr)* | Mandatory for physical console releases in Japan; covers all disc/cart data *and* printed inserts; stricter violence/sexual expression bans. | `Third-Party Estimate` / secondary documentation |
+
+*Budget rule:* A **multi-region (NA + EU + DE) physical Switch 1 release** carries roughly **\$7,000+ in non-refundable fixed age-rating fees** *before* pressing a single cartridge—amortizing to **\$2.33/unit on a 3,000-unit run** (or **\$1.40/unit on 5,000 units**). Regionalizing only to ESRB (NA) cuts fixed rating costs roughly in half for niche D2C collector runs (Switch 1/2 games are region-free!).
+
+##### Worked Model B: Physical Collector-Run P&L Waterfall (`Illustrative Model`, `verify_ch19.py`)
+
+Compare the **same game at \$39.99 MSRP** across a **3,000-unit D2C Boutique Switch 1 Run** (buyer pays outbound shipping separately) versus a **5,000-unit Traditional Retail Switch 1 Run** (48% trade discount, 10% returns reserve, multi-region ratings, \$5,000 trade co-op). Print/BOM, inbound freight, and ratings are **sunk for 100% of manufactured units**!
+
+| P&L Line Item *(USD, Switch 1)* | **Scenario A: D2C Boutique** *(3,000 mfg @ \$39.99, 100% ST)* | **D2C Boutique** *(90% ST = 2,700 sold)* | **Scenario B: Traditional Retail** *(5,000 mfg @ \$39.99, 100% ST)* | **Traditional Retail** *(90% ST = 4,500 sold)* | **Traditional Retail** *(70% ST = 3,500 sold)* |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Retail MSRP Value** | \$119,970 | \$107,973 | \$199,950 | \$179,955 | \$139,965 |
+| *Less: Trade Discount (48%)* | — | — | -\$95,976 | -\$86,378 | -\$67,183 |
+| *Less: Returns / Markdown Res. (10% WS)* | — | — | -\$10,397 | -\$9,358 | -\$7,278 |
+| **Net Realizable Revenue** | **\$119,970** | **\$107,973** | **\$93,577** | **\$84,219** | **\$65,504** |
+| **Print / Cart / Case BOM** *(sunk)* | -\$34,500 *(\$11.50/u)* | -\$34,500 | -\$51,250 *(\$10.25/u)* | -\$51,250 | -\$51,250 |
+| **Inbound Freight / Pallets / DC** *(sunk)* | -\$4,500 *(\$1.50/u)* | -\$4,500 | -\$6,750 *(\$1.35/u)* | -\$6,750 | -\$6,750 |
+| **Fixed Ratings, SKU Prep & Co-Op** | -\$4,500 *(ESRB+prep)* | -\$4,500 | -\$13,500 *(3 boards+prep+co-op)* | -\$13,500 | -\$13,500 |
+| **Payment Processing (3.2%) + Pick/Pack (\$2.25/sold)** | -\$10,589 | -\$9,530 | — *(bundled in wholesale)* | — | — |
+| **Total Net Profit Pool** *(Margin)* | **+\$65,881** *(54.9%)* | **+\$54,943** *(50.9%)* | **+\$22,077** *(23.6% WS)* | **+\$12,719** *(15.1% WS)* | **-\$5,996** *(-9.2% WS)* |
+| **Developer Payout @ 50% Net Split** | **\$32,940** *(\$10.98/u)* | **\$27,471** *(\$10.17/u)* | **\$11,038** | **\$6,359** | **\$0** *(partner loss)* |
+| **Alt: Dev @ 30% Net (D2C) / 20% Net WS (Retail)** | **\$19,764** *(\$6.59/u)* | **\$16,483** *(\$6.10/u)* | **\$18,715** *(no inv. risk)* | **\$16,844** *(no inv. risk)* | **\$13,101** *(no inv. risk)* |
+| **Cash Breakeven Threshold** | **1,194 units (39.8%)** | — | **3,821 units (76.4%)** | — | — |
+
+*(Note: D2C 70% sell-through [2,100 sold] still generates **+\$33,067** net profit pool / **\$16,533** to developer at 50% split—verified in `verify_ch19.py`.)*
+
+**Why D2C Boutique Crushes Retail on Small Runs:** Despite selling **40% fewer units**, a 3,000-unit D2C run at **90% sell-through** generates **4.3× the total profit pool** (**\$54,943** vs. **\$12,719**) of a 5,000-unit retail run—because capturing full MSRP instead of 46.8% net wholesale keeps **~2.1× more revenue per unit**! Conversely, in **traditional retail**, breaking even requires **76.4% sell-through**—a razor-thin margin where a **30% unsold remainder flips the run into a -\$5,996 loss**. **Lesson:** On retail deals, *push for a net-wholesale royalty (e.g., 15%–20% of net wholesale with zero inventory risk)* rather than a net-profit split.
+
+##### Counterparty, Fulfillment & Reputation Warnings
+
+**Pre-order cash creates an acute moral-hazard risk**: undercapitalized limited-print publishers collect 100% of buyer cash upfront—before manufacturing—tempting struggling operators to **fund older unfulfilled backlogs using newer games' pre-orders** ("rolling queue" insolvency). Even when the *publisher* defaults, **buyers blame your game's brand**:
+
+- **First Press Games** *(Critical Caution)*: Multiple indie developers (including *Chained Echoes* creator Matthias Linda, *Project Blue*, and *Goodboy Galaxy* teams) and customers publicly reported **3+ year unfulfilled Switch pre-orders, unanswered refund requests, and disputed royalty payments**—culminating in contract termination/lawsuit escalation around *Chained Echoes*' delayed Switch release (`Disclosed Actual` dispute / public statements, [Seafoam Gaming, May 2024](https://seafoamgaming.com/2024/05/30/slawomir-mionskowski-stole-your-money-first-press-games-ghosts-more-refund-requests-developers/); [First Press Games Update Page, 2026](https://firstpressgames.com/blogs/news/update-regarding-shippping-of-our-switch-games)).
+- **Dispatch Games** *(Historical Default)*: Infamously left Switch physical pre-orders (*Radirgy Swag*, *Game Tengoku CruisinMix Special*) in **multi-year communication blackouts**, eventually ceasing operations/filing bankruptcy with unfulfilled orders and *Radirgy Swag* delisted from Western eShop ([Nintendo Life, May 2020](https://www.nintendolife.com/news/2020/05/feature_delays_and_customer_communication_blackouts_-_whats_going_on_with_dispatch_games)).
+- **Strictly Limited Games** *(Severe Delay Warning)*: In **February 2025**, *Nintendo Life* documented **2–3 year Switch delays** (*Ray'z Arcade Chronology*, *Dezatopia & Mecha Ritz*, *Steel Empire Chronicles*). SLG acknowledged 2023–2024 resource shortfalls, slashed new announcements from **15–20/year down to 3 in 2024**, launched a ready-to-ship `"Speed Run"` pilot (*Iron Meat*), and pledged to clear its backlog by end of 2025—yet customer complaints over unshipped 2023–2024 orders continued into late 2026 ([Nintendo Life, Feb 26, 2025](https://www.nintendolife.com/features/strictly-limited-responds-to-switch-delays-and-discontent-and-details-an-ambitious-target)).
+- **Scale & QC Fatigue Even at Survivors:** Even market leader **Limited Run Games** faces persistent quality-control and Collector's Edition turnaround critiques, while newer entrant **Rock-It Games** quietly canceled *Spooky's HD* after opening pre-orders ([Seafoam Gaming, Jan 3, 2026](https://seafoamgaming.com/2026/01/03/its-2026-and-limited-run-games-quality-control-is-hopeless/)).
+
+**Six Mandatory Contract Clauses Before Signing Any Physical Deal:**
+1. **Ring-Fenced Pre-Order Escrow / Deposit Account:** Manufacturer POs for *your* run must be funded from *your* title's pre-order proceeds, never commingled with prior titles' queues.
+2. **Milestone-Gated Manufacture-By Drop-Dead Date:** Automatic **right to terminate + refund customers + revert physical rights** if manufacturing purchase orders aren't submitted within **90 days** of pre-order close or shipped within **9 months**.
+3. **Final-Build Content & Patch SKU Parity:** Ensure the physical SKU shares the *same* Title ID / patch pipeline as the digital eShop/PSN build so buyers never get permanently stranded on an unpatchable orphan SKU.
+4. **Non-Exclusive / Limited-Term Rights (2–3 Years Max):** Retain rights to print reprints or future *Definitive/Switch 2 Editions* with another partner after the initial run sells out.
+5. **Pre-Paid Minimum Guarantee (MG) at Signing:** Reputable partners (Fangamer, Super Rare, PM Studios, iam8bit) pay meaningful upfront MGs or press **prior to opening pre-orders**—transferring solvency risk off your studio.
+6. **Direct Factory & Sales-Ledger Verification:** Quarterly royalty statements, independent audit rights, and written confirmation of ESRB/PEGI/USK submission receipts.
+
+---
+
+#### 19.6 Copyable Console & Physical Porting Breakeven Matrix & Cert Pre-Flight Checklist
+
+Copy this four-part operational template into your studio wiki or Notion workspace **before signing any porting bid, dev-kit request, or physical publishing LOI**.
+
+##### A. Console Port Go / No-Go & Breakeven Matrix
+
+```markdown
+## Console Port Underwriting Worksheet — [GAME TITLE]
+
+- **Steam Baseline (T+30 to T+90 Days):**
+  - Steam Gross Revenue (USD): $________
+  - Steam Review Score & Count: ____% across ____ reviews
+  - Steam Deck Status: [ ] Verified  [ ] Playable  [ ] Unsupported
+  - Gate Check: Steam Gross >= $150,000 AND Review Score >= 80%? [ ] YES  [ ] NO (Hold/Skip)
+
+- **Port Scope & Target Wave:**
+  - Target Platform(s): [ ] Switch 1 (BC)  [ ] Switch 2 Native  [ ] PS5  [ ] Xbox Series X|S
+  - Engine & Version: __________  (Godot? Check 2027 Foundation rollout vs. paid partner)
+  - Middleware Audit (Console-licensed?): Audio ______ | Net ______ | Anti-Cheat ______ | Analytics ______
+  - Port Model: [ ] Self-Funded WFH  [ ] No-Advance Rev-Share  [ ] MG Rev-Share  [ ] In-House
+
+- **Unit Economics (Effective Net Receipt Ratio = 61.1% Digital Baseline):**
+  - Target MSRP: $________   -->  Est. Net Receipt / Unit: $________
+  - Total Fixed Port Budget (Bid + QA + Dev Kits + Cert Buffer): $________
+  - Breakeven Units = CEIL(Fixed Budget / Net Receipt per Unit): ________ units
+  - Required Console-to-Steam Ratio vs. Actual Steam Units Sold: ____%  (Realistic for genre? [ ] Y [ ] N)
+  - Deal Trap Check (If MG/Rev-Share):
+    - Dev share post-recoup >= 60%? [ ] Y  [ ] N
+    - Step-down after 2x recoup included? [ ] Y  [ ] N
+    - Zero cross-recoup w/ Steam / DLC / Sequel? [ ] Y  [ ] N
+    - Fixed cap on recoupable marketing spend? [ ] Y  [ ] N
+    - 100% IP retained & term <= 5 yrs (no auto-renew)? [ ] Y  [ ] N
+```
+
+##### B. Physical Edition Decision & P&L Quick-Check
+
+```markdown
+## Physical Edition Worksheet — [GAME TITLE]
+
+- Format: [ ] D2C Boutique (3,000 MOQ)  [ ] Retail Wholesale (5,000+ MOQ)  [ ] Switch 2 Full Cart (64GB)  [ ] Switch 2 GKC
+- Target Retail MSRP: $________  (Switch 2 full cart warning: avoid <$49.99 retail wholesale!)
+- Estimated Net Realizable Revenue / Unit:
+  - D2C: MSRP * 0.968 (card fees) - $2.25 mailer = $________ / unit
+  - Retail: MSRP * 0.52 (wholesale) * 0.90 (returns res.) = $________ / unit
+- Fixed Upfront Costs:
+  - ESRB Long Form ($3,000 Value Tier): $________
+  - PEGI Physical (~$2,400 est.): $________
+  - USK Physical (€1,500 + VAT/platform): $________
+  - CERO / SKU Prep / Trade Co-op: $________
+- Variable Sunk BOM (Media + Case + Inserts + Freight/Unit) * MOQ: $________ * ________ = $________
+- Breakeven Units: ________  (D2C target <= 45% MOQ | Retail target <= 70% MOQ)
+- Counterparty Gate:
+  - Verified last 5 shipped titles delivered within 9 months? [ ] Y  [ ] N
+  - Zero unpaid-developer/multi-year-queue reports? [ ] Y  [ ] N
+  - Ring-fenced escrow + 9-month drop-dead reversion clause? [ ] Y  [ ] N
+  - Shared digital/physical Title ID for patches? [ ] Y  [ ] N
+```
+
+##### C. 25-Item Lotcheck / TRC / XR / Steam Deck / Switch 2 Pre-Flight Checklist
+
+- **Input, Glyphs & Terminology (Items 1–5)**
+  1. [ ] Zero cross-platform glyphs anywhere (UI, tutorials, loading screens, credits, localized strings)
+  2. [ ] Branded Sony/Xbox/Nintendo icon sheets + exact platform terminology guides validated per locale
+  3. [ ] Controller disconnect mid-gameplay triggers pause + clean reconnect overlay on all active slots
+  4. [ ] Multi-controller / Joy-Con grip swap, split Joy-Con, and Player 2 hot-join handled cleanly
+  5. [ ] Text entry invokes native OS/Steamworks virtual keyboard (no hardware keyboard trap)
+- **Accounts, Saves & Storage (Items 6–10)**
+  6. [ ] Active user sign-out / profile switch returns cleanly to title without leaking saves or crashing
+  7. [ ] Atomic save writes (temp file + checksum + rolling backup) tested against **hard power-loss mid-save**
+  8. [ ] Autosave frequency respects platform flash-write / I/O budgets (no per-frame disk writes)
+  9. [ ] Save-data quota verified + graceful out-of-storage dialog tested on near-full internal & USB drives
+  10. [ ] Cloud save sync conflicts handled safely (including offline play → reconnect)
+- **System States, Performance & Stability (Items 11–15)**
+  11. [ ] Suspend/Resume (Sleep/Home button) tested for 10 min & 4 hr intervals during cutscenes, loads, and combat
+  12. [ ] Full playthrough completed on **retail-mode / lowest-spec target** (e.g., Xbox Series S, Switch 1 handheld, Deck 800p)
+  13. [ ] Zero OOM crashes with background OS overlay, video recording, or screenshot capture spam
+  14. [ ] Network errors (airplane mode / unplugged Ethernet / server 500) produce retry UI—never infinite hangs
+  15. [ ] Trophies / Achievements fire offline & online, survive restarts, and match backend IDs 1:1
+- **Steam Deck & Handheld UX (Items 16–19)**
+  16. [ ] Native `1280×800` (Deck preferred) / `1280×720` supported cleanly without black-bar cropping
+  17. [ ] Smallest UI font **≥9 px** (aim **≥12 px**) legible at 12 in / 30 cm on 7–7.9 in screens
+  18. [ ] Default config hits **≥30 fps** at `800p` (Deck) / `1080p` (Steam Machine) with zero OS warnings or launchers
+  19. [ ] Proton compatibility tested (video codecs, middleware, anti-cheat) — no `Unsupported` flags
+- **Storefront, Compliance & Anti-Shovelware Hygiene (Items 20–25)**
+  20. [ ] IARC questionnaire completed for digital (free); Long-Form ratings locked for physical SKUs
+  21. [ ] Store page screenshots/trailers accurately depict shipped gameplay (**Jan 6, 2027 Nintendo eShop rule!**)
+  22. [ ] Unique titles, descriptions & store art (zero franchise imitation or mass-production reuse)
+  23. [ ] Localized strings checked for truncation/overflow across EFIGS, German (long!), Russian, and CJK
+  24. [ ] Release timestamp, UTC/local time zone, MSRP, and discount flags double-checked by **two humans**
+  25. [ ] Content lock scheduled **6–10 weeks pre-launch** for Switch (incl. post-Lotcheck 10-day eShop review + Thursday slot)
+
+---
+
+#### References
+
+1. **ai-game.dev** (2026, Dec 8). *Godot Console Porting Goes Free: What the W4 Games Donation Means for Your Game*. https://ai-game.dev/blog/godot-console-porting-free
+2. **Crela** (2026, Dec 9). *What Steam, itch.io and Microsoft check at launch*. https://crela.io/blog/what-stores-check-before-release
+3. **Credence Research** (2026, Nov 16). *Digital Game Distribution Platform Market Size, Share, Growth and Forecast* (citing Sony FY25 digital share). https://www.credenceresearch.com/report/digital-game-distribution-platform-market
+4. **Dataintelo** (2025, Sep 30). *Roguelike Games Market Size, Share & Forecast 2026–2034*. https://dataintelo.com/report/roguelike-games-market
+5. **Dataintelo** (2026). *Handheld Consoles Market Size, Share & Forecast Report 2025 to 2033*. https://dataintelo.com/report/handheld-consoles-market
+6. **ESRB** (2026). *ESRB Ratings Process for Physical and Digital Video Games*. https://www.esrb.org/ratings/ratings-process/
+7. **Eurogamer** (2026, Dec 14). *Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games*. https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware
+8. **Fangamer** (2026). *TUNIC Deluxe Edition — Product Listing*. https://www.fangamer.com/products/tunic-deluxe-edition-game
+9. **First Press Games** (2026). *Switch Games Assembling/Shipping Update*. https://firstpressgames.com/blogs/news/update-regarding-shippping-of-our-switch-games
+10. **Game Developer** (2015, Sep 15). *How paying for content ratings is hurting devs who release in Europe*. https://www.gamedeveloper.com/business/how-paying-for-content-ratings-is-hurting-devs-who-release-in-europe
+11. **Game Developer** (2017, Nov 8). *Publishers argue mandated ESRB ratings puts physical indie releases at risk*. https://www.gamedeveloper.com/business/publishers-argue-mandated-esrb-ratings-puts-physical-indie-releases-at-risk
+12. **Game Developer** (2019, Mar 25). *Dead Cells has passed 1 million sales, and Switch leads the way on consoles*. https://www.gamedeveloper.com/business/-i-dead-cells-i-has-passed-1-million-sales-and-switch-leads-the-way-on-consoles
+13. **Game Dev Outsourcing** (2026, Nov 2). *Game Porting Outsourcing: What It Costs and How to Vet a Studio*. https://www.gamedevoutsourcing.com/blog/game-porting-outsourcing-guide
+14. **GameDev.net / Juego Studios** (2026, Dec 23). *A Studio Field Guide to Porting: Devkits, Certification, and the Checks to Run Before You Start*. https://gamedev.net/blogs/entry/2298886-a-studio-field-guide-to-porting-devkits-certificat/
+15. **GameDiscoverCo** (2020, Dec 27). *What makes for a good game publishing contract?* https://newsletter.gamediscover.co/p/what-makes-for-a-good-game-publishing
+16. **Game Informer** (2018, Jun 30). *Hollow Knight Switch Sales Exceed 250,000 In First Two Weeks*. https://gameinformer.com/2018/06/30/hollow-knight-switch-sales-exceed-250000-in-first-two-weeks
+17. **Game World Observer** (2025, Jan 21). *Balatro sold another 1.5 million units in last month, crossing 5 million in less than year*. https://gameworldobserver.com/2025/01/21/balatro-another-1-5-million-copies-total-5m-units
+18. **Game World Observer** (2026, Sep 9). *Dave the Diver sold 10 million copies*. https://gameworldobserver.com/2026/09/09/dave-the-diver-sold-10-million-copies
+19. **GamesIndustry.biz** (2025, Jun 20). *Where are the Switch 2 indie games?* https://www.gamesindustry.biz/where-are-the-switch-2-indie-games
+20. **GamesIndustry.biz** (2025, Oct 21). *New report claims Xbox has increased costs of its development kits to \$2000, a 33% price hike*. https://www.gamesindustry.biz/new-report-claims-xbox-has-increased-costs-of-its-development-kits-to-2000-a-33-price-hike
+21. **GamesIndustry.biz** (2026, Dec 4). *Godot partner firm W4 Games donates commercial console porting technology to Godot Foundation*. https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation
+22. **Global Ratings / IARC** (2026). *International Age Rating Coalition*. https://globalratings.com/
+23. **Godot Engine** (2026, Dec 4). *Godot Foundation receives donation of console porting technology from W4 Games*. https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/
+24. **Godot Engine** (2026). *Console Support in Godot*. https://godotengine.org/consoles/
+25. **GodotLearning** (2026, Dec 11). *Godot vs Unity vs Unreal (2026): Which Engine to Pick*. https://godotlearning.com/blog/godot-vs-unity-vs-unreal
+26. **IndieGameBusiness** (2026, Nov 2). *Game Launch Checklist: 5 Critical Mistakes That Can Cost Your Indie Game Millions* (Mart Gervacio interview). https://indiegamebusiness.com/game-launch-checklist-5-critical-mistakes/
+27. **Inven Global** (2026, Nov 4). *Valve says Steam pre-release reviews now take up to 12 business days*. https://www.invenglobal.com/articles/28152/valve-says-steam-pre-release-reviews-now-take-up-to-12-business-days
+28. **ITMediaLaw** (2026, Dec 20). *USK and IARC: Age Ratings Before Your Store Release*. https://itmedialaw.com/en/blog/usk-iarc-age-ratings-before-store-release
+29. **Juego Studios** (2026, Mar 22). *Video Game Console Development Blueprint 2026*. https://www.juegostudio.com/blog/video-game-console-development-blueprint
+30. **Lynxbyte Games** (2026, Nov 16). *Technical Requirements Checklist (TRC) for Console Ports*. https://www.lynxbytegames.com/glossary/technical-requirements-checklist-for-game-porting
+31. **Making Port** (2026). *The Top 10 Certification Pitfalls in Console Porting (And How to Avoid Them)*. https://makingport.com/the-top-10-certification-pitfalls-in-console-porting-and-how-to-avoid-them/
+32. **Making Port** (2026, Nov 22). *Certification Timelines for Game Porting: What to Expect*. https://makingport.com/certification-timelines-for-game-porting-what-to-expect/
+33. **Medium / DataDrivenInvestor** (2026, Dec 23). *From 13.6 Million to 157 Million: Nintendo's Comeback* (Nintendo IR Q2 FY27 summary). https://medium.datadriveninvestor.com/from-13-6-million-to-157-million-nintendos-comeback-232d61de48fb
+34. **Microsoft Learn** (2026, Nov 20). *Certification step-by-step guide — Game Publishing Guide*. https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-guide
+35. **Nintendo Life** (2020, May 25). *Feature: Delays And Customer Communication Blackouts — What's Going On With Dispatch Games?* https://www.nintendolife.com/news/2020/05/feature_delays_and_customer_communication_blackouts_-_whats_going_on_with_dispatch_games
+36. **Nintendo Life** (2025, Feb 26). *Feature: Strictly Limited Responds To Switch Delays And Discontent, And Details An Ambitious Target*. https://www.nintendolife.com/features/strictly-limited-responds-to-switch-delays-and-discontent-and-details-an-ambitious-target
+37. **Nintendo Life** (2025, Aug 25). *Developers Reportedly Still Struggling To Get Switch 2 Dev Kits*. https://www.nintendolife.com/news/2025/08/developers-reportedly-still-struggling-to-get-switch-2-dev-kits
+38. **Nintendo Life** (2026, Oct 30). *All Nintendo Switch 2 Edition Games, Upgrade Packs, And Free Performance Updates*. https://www.nintendolife.com/guides/all-nintendo-switch-2-edition-games-upgrade-packs-and-free-performance-updates
+39. **Nintendo Life** (2026, Dec 4). *Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce* (citing *Game File*). https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce
+40. **Nintendo Life** (2026, Dec 14). *Nintendo Publishes New Guidelines To Crack Down On Low-Effort 'eSlop'*. https://www.nintendolife.com/news/2026/12/nintendo-publishes-new-guidelines-to-crack-down-on-low-effort-eslop
+41. **Nintendo Life** (2026, Dec 28). *Switch 2 Game Publisher PM Studios Says It's Convinced "A Lot" Of Its Partners To Avoid Game-Key Cards*. https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards
+42. **PC Guide** (2026, Dec 3). *Xbox is letting game devs use retail consoles as dev kits, saving them \$2,000 as it aims to simplify the process*. https://www.pcguide.com/news/xbox-is-letting-game-devs-use-retail-consoles-as-dev-kits-saving-them-2000-as-it-aims-to-simplify-the-process/
+43. **Reed Smith LLP** (2026, Mar 23). *PEGI launches "interactive risk categories"; overhauls age ratings for loot boxes, in-game spending, and communication features*. https://www.reedsmith.com/articles/pegi-launches-interactive-risk-categories-overhauls-age-ratings-for-loot-boxes-in-game-spending-and-communication-features/
+44. **Seafoam Gaming** (2024, May 30). *First Press Games Ghosts more Refund Requests/Developers*. https://seafoamgaming.com/2024/05/30/slawomir-mionskowski-stole-your-money-first-press-games-ghosts-more-refund-requests-developers/
+45. **Seafoam Gaming** (2026, Jan 3). *It's 2026, and Limited Run Games' Quality Control is Hopeless*. https://seafoamgaming.com/2026/01/03/its-2026-and-limited-run-games-quality-control-is-hopeless/
+46. **Spritz Consulting** (2026, Oct 23). *Simship & Console Cert Schedule Planner*. https://spritzconsulting.com/resources/tools/simship-calculator.html
+47. **SQ Magazine** (2026, Jul 13). *Nintendo Statistics 2026: Switch 2 Sales, Revenue and Market Share*. https://sqmagazine.co.uk/nintendo-statistics/
+48. **SUPERJUMP** (2026, Jun 15). *What Does It Take to Launch a Console Game in 2026?* https://www.superjumpmagazine.com/what-does-it-take-to-launch-a-console-game-in-2026/
+49. **The Shortcut** (2026, Dec 17). *Nintendo Switch 2 price: here's how much the console costs*. https://www.theshortcut.com/p/nintendo-switch-2-price
+50. **Trapster** (2026, Nov 16). *Publisher vs Self Publishing an Indie Game: Deal Data* (summarizing Voyer Law 2017–2025 sample). https://www.trapster.gg/blog/publisher-vs-self-publishing
+51. **Valve Corporation** (2026). *Steam Deck and Steam Machine Compatibility Review (Steamworks Documentation)*. https://partner.steamgames.com/doc/steamdeck/compat
+52. **Valve Corporation** (2026). *Steam Deck Top Played — Past Year*. https://store.steampowered.com/charts/steamdecktopplayed/pastyear
+53. **VGC** (2025, May 1). *Nintendo has changed its eShop charts in an apparent move to hide shovelware*. https://www.videogameschronicle.com/news/nintendo-has-changed-its-eshop-charts-in-an-apparent-move-to-hide-shovelware/
+54. **Voyager** (2026, Nov 20). *Godot vs Unity (2026): Which Engine to Choose*. https://voyager.so/blog/godot-vs-unity
+55. **Wikipedia** (2026). *Balatro*. https://en.wikipedia.org/wiki/Balatro
+56. **Wikipedia** (2026). *Dave the Diver*. https://en.wikipedia.org/wiki/Dave_the_Diver
+57. **Wikipedia** (2026). *Nintendo Switch 2*. https://en.wikipedia.org/wiki/Nintendo_Switch_2
+58. **Wikipedia** (2026). *Steam Deck*. https://en.wikipedia.org/wiki/Steam_Deck
+59. **Wikipedia** (2026). *Tunic (video game)*. https://en.wikipedia.org/wiki/Tunic_(video_game)
+60. **WindowsForum** (2026, Dec 22). *Steam Releases Rose 65% in 2026, but Top New Paid Games Earned Less, Estimates Show* (GameDiscoverCo & SteamDB annual summary). https://windowsforum.com/news/steam-releases-rose-65-in-2026-but-top-new-paid-games-earned-less-estimates-show.458025/
+
+
+---
+
+### Chapter 20: Post-Launch Tail Operations, Premium Live-Ops, UGC/Modding Flywheels & 'Mixed'-to-'Very Positive' Review Recovery
+
+Shipping `v1.0` does not conclude a commercial game's life cycle—it flips the studio from **pre-launch demand creation** to **post-launch capital allocation**. Most small teams misread that transition in one of two costly directions. Either they abandon a promising launch 30 days after release—forfeiting 40%–60% of cumulative lifetime margin by ignoring Steam's update, wishlist, bundle, and seasonal-sale mechanics—or they fall into the **sunk-cost rescue trap**, burning 12 months of runway pouring free content updates into a base game that players already declined during launch week.
+
+This chapter equips 1-to-5-person indie studios with an empirical operating manual for Years 1–5 after launch. It maps how Steam's long tail actually compresses and behaves in 2026 (including Valve's September 29, 2026 move to retire curated Daily, Midweek, and Weekend Deal calendars), codifies official **Update Visibility Rounds** rules and the **4-Signal Stacked Update Playbook**, separates sustainable **premium live-ops** from runaway scope creep via two Python-verified financial and expected-value models, evaluates **UGC and modding flywheels** (`Steam Workshop`, `mod.io`, `Thunderstore`, and lightweight Lua/JSON APIs) with security guardrails drawn from 2023–2026 malware incidents, and closes with a mathematically grounded **`Mixed`-to-`Very Positive` review recovery playbook**, a 24-month calendar, and a 14-day rescue runbook.
+
+> **Epistemic Labeling Note:** Every commercial figure, fee, conversion benchmark, multiplier, and worked scenario in this chapter is explicitly tagged as **`Disclosed Actual`** (first-party studio disclosures or official platform documentation), **`Third-Party Estimate`** (industry studies such as GameDiscoverCo, How To Market A Game, `a327ex`, SteamDB, or analyst panels), or **`Illustrative Model`** (explicitly parameterized P&L and expected-value scenarios verified via script). All prose currency figures reflect USD unless noted.
+
+> **Currency Note (Verified Through December 29, 2026):** Steam's commercial tail shifted twice in 2025–2026. First, on **August 18, 2025**, Valve activated **language-specific user review scores** by default for games with over 2,000 public reviews and 200+ in a given language ([Steam News, 2025](https://store.steampowered.com/news/app/593110/view/500579345320904529)). Second, on **September 29, 2026**, Valve paused scheduling new curated **Daily, Midweek, and Weekend Deals** ahead of an **early-2027 transition** toward dynamic, personalized recommendations in the Discounts & Events section ([Steamworks Development, 2026](https://store.steampowered.com/news/group/4145017/view/676258795703240951)). Strategies built on 2021–2024 folklore ("just email Valve for a Daily Deal," or assuming one global review badge) are now obsolete.
+
+---
+
+#### 20.1 Empirical Anatomy of the Indie Long Tail (Years 1–5) & the 2026 Algorithmic Deal Shift
+
+A studio cannot budget post-launch operations without realistic base rates for how revenue decays after Week 1. Across five years of longitudinal Steam surveys, **GameDiscoverCo** has measured one clear structural trend: **the Steam long tail is real, but rising release volume is steadily compressing it** (`Third-Party Estimate`).
+
+##### Steam Cumulative Revenue Multipliers Relative to Week 1 (2020–2026)
+
+| Survey Cohort / Benchmark | Year 1 / Week 1 | Year 2 / Week 1 | Implied Year 2 Incremental Share of W1 | Key Structural Finding / Caveat | Evidence Type | Source |
+| :--- | :---: | :---: | :---: | :--- | :--- | :--- |
+| **2020 Survey (Non-EA Titles)** | **4.00×** | **6.06×** | +2.06× | Early smaller cohort; lower store crowding than 2024–2026. | `Third-Party Estimate` | [GameDiscoverCo, 2020](https://newsletter.gamediscover.co/p/data-deep-dive-whats-the-long-tail) |
+| **2021 Survey (All Cohort Median)** | **3.05×** | **4.20×** | +1.15× | \$30+ titles held ~3.0× Y1 median; wide variance across genres. | `Third-Party Estimate` | [GameDiscoverCo, 2021](https://newsletter.gamediscover.co/p/steam-the-state-of-long-tail-revenue) |
+| **2024 Survey (Median Cohort)** | **3.16×** | — | — | Post-pandemic stabilization before 2024–2025 supply surge. | `Third-Party Estimate` | [GameDiscoverCo, 2024](https://newsletter.gamediscover.co/p/revealed-the-state-of-steam-wishlist) |
+| **2025 Study (2023 Releases, >1,000 W1 Units)** | **2.69×** | — | — | First clear evidence that release supply outpaced catalog lift. | `Third-Party Estimate` | [GameDev Reports / GameDiscoverCo, 2026](https://gamedevreports.substack.com/p/gamediscoverco-the-long-tail-of-steam) |
+| **2026 Survey (Overall Median)** | **2.46×** | **2.99×** | +0.53× | **~20% shorter Y1 tail vs. 2021**; ~\$1M W1 ≈ ~\$3M by end of Y2. | `Third-Party Estimate` | [GameDev Reports / GameDiscoverCo, 2026](https://gamedevreports.substack.com/p/gamediscoverco-the-long-tail-of-steam) |
+| **2026 Co-op Tag Subset (Online Co-op, etc.)** | **3.53×** | — | — | **+43% longer Y1 tail** vs. 2026 overall median; social pull loops persist. | `Third-Party Estimate` | [GameDiscoverCo, 2026](https://newsletter.gamediscover.co/p/what-long-tail-should-you-expect) |
+
+Two empirical caveats sharpen how Senior PMs read that table:
+
+1. **Supply Outgrew Platform Revenue:** Independent catalog tracking by `a327ex` counted Steam recorded releases roughly doubling from **10,181 in 2021 to 20,253 in 2025** (`Third-Party Estimate`, matching How To Market A Game's ~20,282 tally), while the **top 5% of releases captured 93.1% of filtered reviews** ([`a327ex`, 2026](https://a327ex.com/logs/steam-market-research-7)). Although Steam platform gross nearly doubled over the same period, per-title attention diluted—explaining why the median Year 1 multiplier slid from `3.05×` (2021) to `2.46×` (2026), and Year 2 cumulative compressed from `4.20×` to `2.99×`. In plain arithmetic, **~82% of a typical game's two-year gross now arrives in Year 1**, and **Year 2 contributes only ~18%**—unless the studio manufactures active tail beats via updates, social co-op loops, DLC, or modding.
+2. **Years 3–5 Rarely Beat Year 1 Without a Structural Event:** In `a327ex`'s September 2026 analysis of 42 non-overlapping late-lifetime comparisons, only **one game (*V-Rally 4*)** logged more reviews in its latest full year than in Year 1 ([`a327ex`, 2026](https://a327ex.com/logs/steam-market-research-7)). Typical survivors display **"persistent small streams"** (e.g., *Madness Cubed*: 101 Year 1 reviews, 83 in its latest year) rather than spontaneous revivals—confirming that **passive tail operations harvest demand you already built; they rarely resurrect dead launches**.
+
+```mermaid
+xychart-beta
+    title "Steam Cumulative Gross Multiplier Relative to Week 1 (2020-2026)"
+    x-axis ["2020 (Non-EA)", "2021 Median", "2024 Median", "2025 (2023 >1K)", "2026 Median", "2026 Co-op Tag"]
+    y-axis "Cumulative Revenue Multiple (x Week 1)" 0 --> 6.5
+    bar [4.00, 3.05, 3.16, 2.69, 2.46, 3.53]
+    line [6.06, 4.20, 3.16, 2.69, 2.99, 3.53]
+```
+
+*(Data note: Bars plot Year 1 / Week 1 multipliers; the line plots Year 2 / Week 1 multipliers where reported, holding flat at the Year 1 figure for cohorts lacking a published Year 2 multiple—2024, 2025, and the 2026 Co-op subset. `Third-Party Estimate` via GameDiscoverCo 2020–2026 cohorts.)*
+
+##### Four Always-On Rules That Govern Catalog Discounts & Wishlist Notifications
+
+Every post-launch calendar must be engineered around Valve's exact hard-coded Steamworks rules—not outdated blog posts citing "28-day cooldowns" (retired January 1, 2023):
+
+| Steamworks Mechanic | Exact Current Rule (Verified Dec 2026) | Operational Trap Small Teams Hit | Evidence Type | Source |
+| :--- | :--- | :--- | :--- | :--- |
+| **Wishlist Email / Push Trigger** | Fires for **any discount ≥20%** lasting **>8 hours**, applying to the **lowest-priced base package**. | Running a 15% discount (zero email!) or discounting only a \$29.99 Deluxe pack while leaving a \$19.99 Standard pack at full price. | `Disclosed Actual` | [Steamworks Wishlists Docs](https://partner.steamgames.com/doc/marketing/wishlist) |
+| **Wishlist Email Cooldown** | Same user cannot receive wishlist emails for the same AppID more than once every **2 weeks** (extended during peak seasonal traffic). | Stacking a custom sale immediately before a major launch/DLC email or mis-timing a demo button push (manual, within 2 weeks of demo launch). | `Disclosed Actual` | [Steamworks Wishlists Docs](https://partner.steamgames.com/doc/marketing/wishlist) |
+| **Custom Discount Cooldown** | **30 days** from the *end* of one discount to the *start* of the next; tracked **per product** (base game, DLC, OST run separate clocks). | Confusing the retired 28-day rule with 30 days, or scheduling a genre fest too close to a major update beat. | `Disclosed Actual` | [Steam News, 2022](https://store.steampowered.com/news/group/4145017/view/3396303599636871314); [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-discount-rules-2026) |
+| **Four Major Seasonal Sales** | **Spring, Summer, Autumn, Winter** are **exempt** from the 30-day *discount* cooldown (e.g., 2026 ran Mar 19–26, Jun 25–Jul 9, Oct 1–8, Dec 17–Jan 4, 2027). | Assuming exemption covers *all* blockers—it does **not** waive the 30-day post-release or post-price-increase lockouts! | `Disclosed Actual` | [Steamworks Seasonal Sales Docs](https://partner.steamgames.com/doc/marketing/discounts/seasonalsales); [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-discount-rules-2026) |
+| **Discount Floor / Caps / Price Lock** | Custom: **10%–95%** (1–14 days). Launch discount: **≤40%** (7–14 days, set pre-release). **30-day lockout** after release (EA and 1.0 separately) or **any-currency price increase**. | Tweaking regional prices in one minor currency 20 days before the Winter Sale and getting locked out of the entire event. | `Disclosed Actual` | [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-discount-rules-2026) |
+
+*(Note: Official Steamworks docs list **Spring Sale 2027: March 18–25, 2027** and **Summer Sale 2027: June 24–July 8, 2027**—always anchor your calendar to those four ungated spikes first, then fit 2–3 custom stacked beats into the quiet Jan–Feb, Apr–May, and Sep–Oct gaps.)*
+
+##### September 29, 2026: The End of Curated Daily, Midweek & Weekend Deals
+
+Before late 2026, indie publishers treated Valve's curated **Discounts & Events** slots as the crown jewel of post-launch catalog management. After Valve expanded Daily Deals from four to six homepage slots in February 2025—generating **8.2 million Daily Deal buyers (+125%)**, **10M+ impressions per slot**, and **\$10,000–\$2,000,000** in promotional revenue (`Disclosed Actual`, [GamesRadar, 2026](https://www.gamesradar.com/platforms/pc-gaming/valve-peels-back-the-curtain-in-rare-steam-presentation-more-games-are-finding-success-than-ever-and-nearly-6-000-made-over-usd100-000-last-year/); [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-featuring-explained))—receiving a Daily Deal invite (typically requiring tens of thousands of dollars/month in momentum; Chris Zukowski's 2024 tally found **1,161 featured games** with a median **2,135 reviews** earning **~\$20,000–\$30,000** typical deal-day gross, `Third-Party Estimate`) could turn a quiet month into six months of baseline sales, as *The Matriarch* demonstrated when selling **6,677 units in 48 hours** at 60% off versus **1,130 units** the entire prior month (`Disclosed Actual` developer report via [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-featuring-explained)).
+
+On **September 29, 2026**, Valve permanently dismantled that lottery. In *Upcoming Changes to the Discounts & Events Section on Steam*, Valve announced it had **paused scheduling new curated placements**—**Weekend Deals** (96h, previously hundreds of thousands in recent revenue), **Midweek Deals** (72h), and **Daily Deals** (24h; invites no longer sent and the Support ticket request path retired)—and plans to **cease using a curated calendar in early 2027** ([Steamworks Development, 2026](https://store.steampowered.com/news/group/4145017/view/676258795703240951); [GameDiscoverCo, 2026](https://newsletter.gamediscover.co/p/no-more-universal-daily-deals-on)). Existing scheduled slots are honored.
+
+Why? In live tests replacing curated spots with dynamic, personalized recommendations, Valve reported showing **10× more games to customers per day** in that section, driving *"meaningful increases in store page visits, wishlists, and cart additions"* ([Steamworks Development, 2026](https://store.steampowered.com/news/group/4145017/view/676258795703240951)). For 1-to-5-person studios, the strategic consequence is enormous:
+
+- **No More Binary Mega-Spike—More Meritocratic Micro-Spikes:** Instead of praying for one universal homepage banner where 90% of viewers dislike your genre, mid-tier games with crisp **store tags**, strong **player-value conversion**, and steady **revenue velocity** enter personalized discount carousels for their exact buyer cohort.
+- **Self-Serve Surfaces Become King:** Three controllable levers survive unscathed: (1) **four ungated Seasonal Sales**, (2) **Special Offers / Weeklong Deals** algorithmic carousels, and (3) your **annual self-serve Developer, Publisher, or Franchise Sale Page** (one per calendar year per page type via a Steamworks ticket **≥3 weeks ahead**, requiring a Creator Home and catalog discount; note that *homepage* featuring for a sale page remains curated and uncertain post-September 2026) ([Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-featuring-explained)).
+
+---
+
+#### 20.2 Mastering Steam Update Visibility Rounds & 4-Signal Post-Launch Beat Stacking
+
+With universal Daily Deals paused, **Update Visibility Rounds** and **stacked event beats** are now the highest-leverage post-launch traffic tools an indie team fully controls. Official Steamworks documentation lays out strict mechanics that punish sloppy patch scheduling ([Steamworks Update Visibility Rounds Docs](https://partner.steamgames.com/doc/marketing/visibility/update_rounds)):
+
+##### Official Steamworks Update Visibility Rounds Rulebook (`Disclosed Actual`)
+
+- **Five Rounds to Start—Shared Across EA and 1.0:** Every Steam product begins with **exactly 5 Update Visibility Rounds**. Crucially, those five rounds are **shared between Early Access and full release**. If you burn all five during Early Access patching balancing tweaks, you arrive at `1.0` and Years 1–3 with **zero rounds left** (Valve notes additional rounds *"may be granted to products that are selling well,"* but never guarantees them).
+- **Duration & Impression Cap:** Each round runs on the Steam homepage (visible specifically to **existing library owners and wishlisters**) for **up to 30 days OR 1,000,000 homepage impressions—whichever comes first**.
+- **30-Day Announcement Freshness:** To launch a round (`Marketing & Visibility` → `Product Update Visibility Rounds` → `Start Update Round`), you must link a Steam Community announcement posted **within the last 30 days** alongside a short blurb. You cannot trigger rounds after your initial Launch Visibility finishes until a real announcement is live.
+- **The Seasonal-Sale Blackout Trap:** Update Visibility Rounds **do not display on the storefront during the four major Seasonal Sales** (Spring, Summer, Autumn, Winter), because Valve replaces the regular homepage update module with seasonal merchandising. **Critically, those blackout days STILL count toward your 30-day clock!** Starting a round 5 days before the 14-day Summer Sale throws away nearly half of the round's lifespan into thin air.
+
+##### Why Wasting a Round on a Bugfix Destroys Post-Launch ROI
+
+Think of each Update Visibility Round as a **free remarketing ad flight capped at 1M high-intent impressions**. Burning a round on `"Patch 1.0.4: Fixed typo in Chapter 2 & reduced CPU spikes"` wastes ~20% of your lifetime round allocation on a click-bait-free headline that generates almost zero re-installs, zero creator videos, and zero purchases—and if you run it **without a ≥20% discount**, wishlisters see a library banner without a price trigger.
+
+Reserve your 5 rounds strictly for **4-Signal Stacked Major Update Beats** executed inside **non-seasonal quiet windows** (late January–February, late April–May, late August–September, or early November):
+
+```mermaid
+flowchart TD
+    A["Prepare Named Free Update + Beta Branch (T-30 Days)"] --> B["Verify Cooldowns: 30d Discount, 30d Price Lock, Non-Seasonal Window"]
+    B --> C["Signal 1: Major Update Event + Steam Update Visibility Round (1M Impr / 30d)"]
+    B --> D["Signal 2: New Historical-Low Discount (20% to 35%+, >8h on Base Package)"]
+    B --> E["Signal 3: Complete-The-Set Peer Bundle + Optional Supporter Pack / DLC"]
+    B --> F["Signal 4: Creator Re-Outreach Wave + Steam Personal Calendar / Annual Sale Page"]
+    C --> G["Compounding Output: Wishlist Email Blast + Returning CCU + Revenue Velocity Spike"]
+    D --> G
+    E --> G
+    F --> G
+    G --> H["Algorithmic Lift: Personalized Discounts & Events, Specials Hub, Top Sellers"]
+```
+
+##### The Stacked Major Update Checklist (Execute All 4 Signals on Day 0)
+
+1. **Signal 1 — Named Free Content Update + Visibility Round:** Package 3–8 weeks of bugfixes, QoL polish, and *one marketable visual feature* (new biome, playable class, boss rush, co-op mode, Workshop launch) under a **themed update name** with a fresh 45-second trailer, updated capsule *artwork override* (if permitted), and a Steam `Major Update` event. Trigger **1 Update Visibility Round** at least 30 days clear of the next major Seasonal Sale.
+2. **Signal 2 — New Historical-Low Discount (≥20%):** Follow the **stairstep discount ladder** rather than skipping rungs—launch at `10%–15%`, first seasonal `20%–25%`, ~Month 6 `30%–40%`, ~Month 12 `50%`, Months 18–24 `60%–75%` (`Third-Party Estimate` framework, [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-discount-rules-2026)). Setting a **new historical low** (typically 5%–10% deeper than prior low) simultaneously trips Steam's **≥20% wishlist email blast** *and* external deal aggregators (SteamDB, IsThereAnyDeal, Reddit deal boards). Never raise regional prices inside the preceding 30 days.
+3. **Signal 3 — Complete-The-Set Peer Bundle + Add-On Monetization:** Pair the update with a **10%–15% Complete-The-Set bundle** alongside 1–2 complementary, similarly tagged indie titles (*see Chapter 13/14*) so buyers coming from the peer store discover your fresh patch—*and* surface your Soundtrack, Supporter Pack, or paid Expansion DLC inside the updated Buy-button stack. Remember Valve's **per-product cooldown**: if your base game was just on sale, you can legally launch a paid DLC or soundtrack discount on a staggered clock.
+4. **Signal 4 — Creator Re-Outreach (and Optional Annual Developer Sale Page):** Send **beta-branch keys 14–21 days prior** to creators who previously streamed your game *plus* 100–300 new genre-fit micro-creators, pitching the **new visual hook** rather than "we fixed bugs." Once per calendar year, stack your **self-serve Developer/Franchise Sale Page** (filed via ticket ≥3 weeks out) on top of your biggest annual update ([Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-featuring-explained)).
+
+> **Warning — Avoid the "Free-to-Keep" Gimmick Trap:** Desperate developers sometimes open a Steamworks support ticket to run a **100% Free-to-Keep promotion**. Chris Zukowski's 2026 study exposes why Valve itself warns against it: reviews left during Free-to-Keep **do not count toward your official Steam review score**, new freeloaders often tank *displayed* sentiment over playtime expectations, and you permanently destroy your historical-low price anchor ([How To Market A Game, Feb 2026](https://howtomarketagame.com/2026/02/12/only-28-games-recovered-from-a-bad-launch-in-2024-what-do-they-have-in-common/)). Among 2024 cohort titles that used it, *Rat Quest* logged **1,474 total reviews but only 17 paid**; *Caribbean Crashers* logged **1,337 total (only 37 paid)**; *WHAT THE PAK?!* logged **1,255 (only 48 paid)**; and *A Story About Farting* logged **1,044 (only 29 paid)** (`Third-Party Estimate`). Only consider a 100% giveaway *after* exhausting every discount rung (50% → 90%)—and only as a billboard funneling players directly into a **sequel's Steam wishlist**.
+
+---
+
+#### 20.3 Sustainable "Premium Live-Ops" for 1–5 Person Teams vs. the Sunk-Cost Trap
+
+Small teams hear "live-ops" and picture 80-person battle-pass factories shipping weekly skins and running dedicated anti-cheat servers. For a 1-to-5-person indie studio selling a **buy-to-play premium game**, real **Premium Live-Ops** looks radically lighter: high-leverage replayability hooks and **scope-bounded content beats** that create streaming moments without trapping the team in perpetual crunch.
+
+##### Low-Maintenance Premium Live-Ops Primitives (High ROI / Low Burn)
+
+| Primitive | Engineering Cost (1–5 Person Team) | Maintenance Burden | Commercial Job-to-Be-Done |
+| :--- | :--- | :--- | :--- |
+| **Daily / Weekly Seeded Runs + Leaderboards** | 1–2 weeks (Steamworks Leaderboards API + deterministic RNG seed) | Near zero (automated date hash) | Drives habitual D7/D30 check-ins, Discord screenshot sharing, and daily streamer routines (*Slay the Spire*, *Spelunky*). |
+| **Mutator / Challenge Modifiers ("Remix Modes")** | 1–3 weeks (re-parameterize existing enemies, hazards, or economy rules) | Low (data-driven presets) | Extends veteran playtime 20–50 hours with zero new art assets; perfect fuel for creator tournaments. |
+| **Seasonal Cosmetic Hooks (Toggleable)** | 1–2 weeks (hat swap, snow shader, Halloween palette) | Minimal (date flag + off toggle) | Gives players a nostalgic annual reason to relaunch during Steam's Autumn/Winter sales; zero balance risk. |
+| **Community Showcase / Contest Beats** | 4–8 hours/month (Discord, Steam News Hub spotlight) | Low (moderation-bound) | Turns power players into unpaid evangelists; feeds UGC collections and store-page social proof. |
+| **Hybrid Free Update → Paid DLC Spine** | 2–6 months (only *after* validating strong base-game retention!) | Moderate (regression QA + port parity) | Free patch rebuilds CCU and algorithmic velocity; optional Supporter Pack / Expansion monetizes superfans. |
+
+##### Four Benchmark Premium Live-Ops Case Studies (Verified Through 2026)
+
+| Title (Developer) | Commercial Scale & Milestones | Tail Architecture That Scaled | Crucial Takeaway for 1–5 Person Teams | Evidence Type | Sources |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| ***Terraria*** (Re-Logic, ~11 devs) | **70M+ copies** by May 2026 (~39.6M PC, 19.7M mobile, 10.7M console), up from 30M (2020) and 58.7M (Jul 2024). | Free marquee updates (*Journey's End* 1.4 in 2020; *Bigger & Boulder* 1.4.5 in Jan 2026), zero MTX, official `tModLoader` Workshop integration. Dropped "final update" framing in May 2026. | Works **only** when a tiny overhead base sits atop massive existing sales volume; Re-Logic funded 15 years of free updates purely from ongoing new-buyer inflow. | `Disclosed Actual` | [IGN, May 2026](https://www.ign.com/articles/terraria-marks-15-years-and-70-million-players-with-a-promise-to-continue-updates-beyond-146-and-crossplay-patch); [GamesRadar, May 2026](https://www.gamesradar.com/games/simulation/as-terraria-sells-over-70-million-copies-devs-are-done-with-promising-final-updates-and-say-theyll-continue-beyond-1-4-6/) |
+| ***Stardew Valley*** (ConcernedApe, solo + contractors) | **50M+ copies** by Feb 2026 (26M PC, 7.9M Switch), up from 10M (May 2020) and 41M (Dec 2024). | Free major updates (`1.6` reset Steam CCU records in 2024; `1.7` confirmed Sep 2025) alongside ~**30,000 NexusMods** entries and Switch 2 edition (Dec 2025). | **Portfolio tension warning:** Eric Barone openly admitted *Haunted Chocolatier* sat "getting dusty on the shelf" during `1.6`—an unaffordable luxury for studios *without* 41M copies banked. | `Disclosed Actual` | [Wikipedia / ConcernedApe, 2026](https://en.wikipedia.org/wiki/Stardew_Valley); [Game Informer, Sep 2026](https://gameinformer.com/feature/2026/09/07/the-supernatural-and-mysterious-nature-of-creativity) |
+| ***Deep Rock Galactic*** (Ghost Ship Games) | **10M+ copies** by Feb 2025 (**2.567M in 2023**, **1.9M+ in 2024**); SEK 800M (**\$71.8M**) rev by Sep 2023. **97%** Steam rating; 150.3K DAU / 1.02M MAU (2023). | Free seasonal content + permanent no-FOMO access + **optional cosmetic Supporter / DLC packs** (*Supporter Upgrade II* sold **33,583 copies on Day 1**). | Gold-standard **goodwill monetization**: never lock gameplay behind paid passes, let players fund updates voluntarily via cosmetics, then spin off *Survivor* & *Rogue Core* IP! | `Disclosed Actual` | [Gamereactor, Feb 2025](https://www.gamereactor.eu/deep-rock-galactic-is-now-a-10-million-seller-1492253/); [Game World Observer, Jan 2024](https://gameworldobserver.com/2024/01/12/deep-rock-galactic-sales-8-million-copies-ghost-ship-games); [App2top, Jan 2024](https://app2top.com/news/sales-of-deep-rock-galactic-exceeded-8-million-copies-261728.html) |
+| ***Cult of the Lamb*** (Massive Monster, ~18 devs) | **1M Week 1** (Aug 2022) → **4.5M** (Oct 2024) → **7M units** (Apr 2026). | **3+ years of free major updates** (*Relics of the Old Faith*, *Unholy Alliance* local co-op) paired with low-cost cosmetic packs, culminating in **full paid expansion *Woolhaven*** (Jan 22, 2026) and Switch 2 upgrade (Oct 2026). | Ideal indie graduation curve: use free updates + cosmetic packs to compound base sales to 5M, *then* harvest peak fandom with a \$15+ story expansion. | `Disclosed Actual` | [Gematsu, Dec 2025](https://www.gematsu.com/2025/12/cult-of-the-lamb-expansion-woolhaven-launches-january-22-2026); [Wikipedia, 2026](https://en.wikipedia.org/wiki/Cult_of_the_Lamb) |
+
+##### The Sunk-Cost Trap: Why *Most* Low-Traction Games Should Ship Game #2
+
+Survivorship bias makes *Terraria* and *No Man's Sky* dangerous role models. In reality, **prior traction predicts follow-up success better than polishing a weak debut**. Independent replication by `a327ex` across 2023–2025 Steam follow-ups found that developers who had *previously* shipped a **556-review game** achieved 556+ reviews on **45.8%** of their follow-ups (`288/629`), whereas developers whose earlier releases never cleared that line achieved it only **5.0%** of the time (`142/2,840`) (`Third-Party Estimate`, [`a327ex`, 2026](https://a327ex.com/logs/steam-market-research-7)). That 9× gap does **not** prove you should keep patching a flop—it proves you must *learn fast and ship cleaner bets*!
+
+Real-world indie devs learned this the hard way ([How To Market A Game, Nov 2025](https://howtomarketagame.com/2025/11/04/the-optimistic-case-that-indie-games-are-in-a-golden-age-right-now/)):
+- **Flanne** burned **five years** on tactical RPG *Spiritlink Tactics*, pivoted out of burnout to build *20 Minutes Till Dawn* in months, and surpassed *Spiritlink*'s lifetime wishlists in **two weeks** (12,000+ reviews).
+- **Maison Bap** spent **five years** iterating *BAPBAP* (converting it from battle royale to party game to stop live-server bleed), then built *YAPYAP* in under a year—immediately landing on Steam's Weekly Global Top Sellers.
+
+##### Worked Model 1: Year 1–3 Long-Tail Cashflow Comparison (`Illustrative Model`)
+
+To quantify when tail investment *pays* versus *bleeds cash*, consider a \$19.99 Steam premium indie game (\$15.00 blended realized base ASP after regional pricing and discounts; \$7.50 blended DLC ASP; **pre-tax Steam net payout factor = `0.92 × 0.70 = 64.4%`** accounting for an 8% refund rate and Valve's 30% share, excluding variable regional VAT and corporate tax). We compare:
+- **Abandoned at `v1.0`:** \$10,000 maintenance cost; passive seasonal sales only (`2.20×` Y1, `2.60×` Y2, `2.82×` Y3 cumulative—just under 2026 median `2.99×`).
+- **Disciplined Stacked Tail:** \$57,000 total post-launch cost (`8.5` person-months @ \$6,000 loaded opportunity cost = \$51,000 + \$6,000 loc/QA/creator cash); 2 named updates/yr, 5 Visibility Rounds in quiet windows, Day-1 OST/Supporter Pack (2.5% Y1 base revenue), 1 scoped Y2 DLC (10% attach on Y1+Y2 base units), Y3 tail (`3.10×` Y1, `4.15×` Y2, `4.75×` Y3 cumulative base).
+
+| Metric *(3-Year Cumulative, Pre-Tax)* | Solid Launch (\$100K W1) — Abandoned | Solid Launch (\$100K W1) — Stacked Tail | Weak Launch (\$8K W1) — Abandoned | Weak Launch (\$8K W1) — Stacked Tail |
+| :--- | :---: | :---: | :---: | :---: |
+| **Year 1 Base + Add-Ons Gross** | \$220,000 | \$310,000 + \$7,750 | \$17,600 | \$24,800 + \$620 |
+| **Year 2 Base + Add-Ons Gross** | \$40,000 | \$105,000 + \$20,750 | \$3,200 | \$8,400 + \$1,660 |
+| **Year 3 Base + Add-Ons Gross** | \$22,000 | \$60,000 + \$5,100 | \$1,760 | \$4,800 + \$408 |
+| **Total 3-Year Gross Revenue** | **\$282,000** (`2.82×` W1) | **\$508,600** (`5.09×` W1) | **\$22,560** (`2.82×` W1) | **\$40,688** (`5.09×` W1) |
+| **Net Steam Payout (`× 0.644`)** | \$181,608 | \$327,538 | \$14,529 | \$26,203 |
+| **Post-Launch Cost (Labor + Cash)** | \$10,000 | \$57,000 | \$10,000 | \$57,000 |
+| **Net Post-Launch Contribution** | **\$171,608** | **\$270,538** | **\$4,529** | **−\$30,797** |
+| **Incremental Gain vs. Abandoned** | Baseline | **+\$98,930 (`3.10×` ROI on \$47K)** | Baseline | **−\$35,326 (`0.25×` ROI on \$47K)** |
+
+*(Model verified via script `verify_ch20.py`; `Illustrative Model`. Solving `extra_cost / (total_mult_delta × 0.644)` yields an **exact breakeven threshold of \$32,207 Week 1 gross** for \$47,000 in incremental tail spend under these assumptions!)*
+
+##### Worked Model 2: 12-Month Update vs. Sequel Expected Value (EV) Decision Matrix (`Illustrative Model`)
+
+Now put a **3-person indie team** with **12 months of runway (\$180,000 burn at \$5,000/month/person)** in front of the hardest post-launch decision: *how do we allocate the next 12 months?* Using the same `0.644` pre-tax net factor and probability-weighted Low / Base / Breakout outcome distributions anchored to launch signals:
+
+| Launch Cohort of Game #1 | Path Option (Next 12 Months) | Outcome Distribution *(Prob, Incremental Gross)* | EV Gross | EV Net (`×0.644`) | EV Profit vs. \$180K Burn | P(Net ≥ Burn) | Recommended Action |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| **Low-Traction** (80 rev, \$15K W1, 68% Mixed, 1.1h play) | **A:** 12-mo Free Update Rescue | (80%, \$12K), (18%, \$60K), (2%, \$450K) | \$29,400 | \$18,934 | −\$161,066 | 2% | **AVOID** (Sunk-cost trap) |
+| **Low-Traction** | **B:** 12-mo Game #2 (Clean Slate) | (65%, \$25K), (28%, \$220K), (7%, \$1.1M) | \$154,850 | \$99,723 | −\$80,277 | 7% | Viable |
+| **Low-Traction** | **C:** 2-mo Bug/Review Patch + 10-mo G2 | (64%, \$30K), (29%, \$235K), (7%, \$1.12M) | **\$165,750** | **\$106,743** | **−\$73,257** | 7% | **BEST** (Protects studio rep) |
+| **Moderate Hit** (600 rev, \$100K W1, 84% VP, 4.2h play) | **A:** 12-mo Update + Paid DLC | (25%, \$90K), (55%, \$260K), (20%, \$750K) | \$315,500 | \$203,182 | +\$23,182 | 20% | Under-leveraged |
+| **Moderate Hit** | **B:** 12-mo Game #2 (Prior Hit) | (35%, \$60K), (45%, \$380K), (20%, \$1.4M) | \$472,000 | \$303,968 | +\$123,968 | 65% | Strong |
+| **Moderate Hit** | **C:** 3-mo DLC/Update + 9-mo G2 | (25%, \$110K), (52%, \$400K), (23%, \$1.3M) | **\$534,500** | **\$344,218** | **+\$164,218** | **75%** | **BEST** (Harvest + compound) |
+| **Breakout Hit** (2,500 rev, \$400K W1, 92% VP, 12h play) | **A:** 12-mo Live-Ops + Expansion | (10%, \$450K), (60%, \$1.1M), (30%, \$2.8M) | \$1,545,000 | \$994,980 | +\$814,980 | 100% | Excellent |
+| **Breakout Hit** | **B:** 12-mo Sequel (Abandon G1) | (20%, \$250K), (50%, \$900K), (30%, \$2.4M) | \$1,220,000 | \$785,680 | +\$605,680 | 80% | Premature abandonment |
+| **Breakout Hit** | **C:** 4-mo Expansion + 8-mo Pre-Prod G2 | (10%, \$500K), (55%, \$1.15M), (35%, \$2.6M) | **\$1,592,500** | **\$1,025,570** | **+\$845,570** | **100%** | **BEST** (Scale franchise) |
+
+*(Notice the universal rule: **Option C—a time-boxed stabilization/content beat paired with immediate transition to Game #2—dominates in every cohort**. The length of the beat simply scales with launch velocity: 2 months to clear reputational debt on a miss, 3 months to harvest a DLC on a moderate hit, and 4 months to lock down expansion cashflow on a breakout before seeding the sequel.)*
+
+---
+
+#### 20.4 UGC & Modding Flywheels — Steam Workshop, `mod.io`, Thunderstore & Lightweight Scripting
+
+Few post-launch investments compound a game's tail as powerfully—or divide studio opinions as sharply—as **official modding and user-generated content (UGC)**. In September 2025, **GameDiscoverCo and `mod.io`** published the largest public quantitative benchmark comparing UGC-enabled and non-UGC releases across **~1,200 Steam games grossing ≥\$1M in Month 1** (18% offered official UGC support via Workshop, `mod.io`, CurseForge, or first-party hubs) (`Third-Party Estimate`, [GameDiscoverCo, Sep 2025](https://newsletter.gamediscover.co/p/analysis-ugc-still-powers-sales-and); [GameDev Reports, Oct 2025](https://gamedevreports.substack.com/p/modio-and-gamediscoverco-the-impact)):
+
+- **+8% higher revenue in Year 1 → +31% higher revenue after Year 5.**
+- **+75% higher concurrent players (CCU) at Year 2 → +115% higher CCU at Year 5.**
+- **+105% higher total revenue per DLC**—refuting the persistent myth that free mods cannibalize paid expansions!
+- **Console gap remains wide:** Among ~1,000 console titles selling ≥100,000 units in Month 1, only **2% on PlayStation** and **3% on Xbox** shipped UGC support (`Third-Party Estimate`).
+
+> **Mandatory Causality Caveat:** Both GameDiscoverCo and `mod.io` explicitly warn that the **\$1M Month-1 threshold excludes most indies** and reflects *reverse causality and genre confounding*: systemic sandboxes, builders, and breakout hits naturally attract modders *and* enjoy longer tails. Treat official UGC as a **force multiplier for games already exhibiting emergent replayability**, not a bandage for a linear 4-hour narrative game.
+
+##### Comparing UGC Distribution Platforms (Verified Dec 2026)
+
+| Platform | Platforms Covered | Developer Hosting Fee / Monetization Economics | Integration Effort | Best Indie Fit & Caveats | Evidence Type | Sources |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Steam Workshop (`ISteamUGC`)** | Steam only (Windows/macOS/Linux/Deck) | **\$0 hosting/CDN**; free by default under SSA Sec. 6.B. *Ready-to-Use* vs. *Curated* (item store/paid split via App-Specific Terms). | **Moderate–High** (uploader + Steam Cloud preview quota + `GetSubscribedItems` + legal agreement check). | **Best default for PC/Steam-first indies.** Zero friction 1-click install; *cannot* serve PlayStation/Xbox/Switch. | `Disclosed Actual` | [Trapster / Steamworks Guide, Nov 2026](https://www.trapster.gg/blog/steam-workshop-for-developers) |
+| **`mod.io`** | PC, Steam, Epic, PlayStation, Xbox, Switch, VR, Mobile | Founder stated in 2022 it is **"entirely free" for indie/smaller titles** (custom enterprise SaaS for large studios). Optional **Marketplace** takes a **12% fee** (\$0.0012/VC); studios keep **18%–41%**, creators **20%–40%** (after 7%–30% platform store cuts + Thunes 5%+\$0.20 web fee). | **Low–Moderate** (Unity/Unreal plugins + C++ REST SDK; white-label in-game UI). | **Best for multi-platform console + PC UGC.** Check current commercial SaaS tier before signing; *note*: `mod.io` temporarily paused SDK/plugin repos under its *bug bounty* testing scope Dec 14, 2026 (service remains active). | `Disclosed Actual` | [GameDiscoverCo, 2022](https://newsletter.gamediscover.co/p/podcast-modios-scott-reismanis-on); [mod.io Support, May 2026](https://support.mod.io/hc/en-us/articles/9860419890191-What-is-the-revenue-split-between-creators-developers-and-other-actors); [mod.io Docs](https://docs.mod.io/monetization/how-it-works); [mod.io Bug Bounty, Dec 2026](https://mod.io/bugbounty) |
+| **Thunderstore** (Overwolf) | PC (Unity/BepInEx/MelonLoader ecosystem) | **\$0 developer cost**; Overwolf monetizes its desktop client via ads/partnerships; **no-Overwolf open-source alternatives** (`r2modman`, `Gale`) consume its API. | **Zero official SDK required** (community-driven BepInEx loaders + manifest dependency strings). | Ideal for **lean co-op Unity indies** (*Lethal Company*, *Risk of Rain 2*, *PEAK*) wanting one-click dependency resolution & modpack codes without writing a UI. | `Disclosed Actual` / Community | [Thunderstore](https://thunderstore.app/); [Modding Community, Sep 2026](https://moddingcommunity.com/blog/how-to-install-mods-in-peak) |
+| **Loose Files / Nexus Mods / GitHub** | PC (manual or Vortex/SMAPI/Lovely) | **\$0 developer cost**; Nexus serves modders via ads/premium subscriptions. | **Low** (document data folder + JSON/Lua loader). | Best **early litmus test** before committing engineering weeks to Workshop or `mod.io`; weak discovery inside consoles/Deck. | `Disclosed Actual` | [Game Informer, 2026](https://gameinformer.com/feature/2026/09/07/the-supernatural-and-mysterious-nature-of-creativity); [Lovely GitHub](https://github.com/ethangreen-dev/lovely-injector) |
+
+*(Historical note on paid mods: In April 2015, Valve and Bethesda piloted paid ready-to-use *Skyrim* Workshop mods split **25% creator / 30% Valve / 45% Bethesda**. A petition passed **133,000 signatures** in days, forcing Valve to refund buyers and retreat ([Trapster, 2026](https://www.trapster.gg/blog/steam-workshop-for-developers)). Lesson: **never flip an established free modding scene into a paid store overnight**; design paid UGC into the ecosystem on Day 1 alongside a generous free tier—or monetize via official DLC instead!)*
+
+##### Six Landmark UGC/Modding Flywheels (and What Each Teaches Small Teams)
+
+![RimWorld tropical river skirmish and colonist health inspector showing data-driven simulation depth](./screenshots/rimworld_01.jpg)
+*Figure 20.1: Steam store screenshot of **RimWorld** (Ludeon Studios) depicting a later post-1.0 build (note the `Quests`, `World`, and book/reading icons on the bottom toolbar). During a jungle-river colony raid (`3rd of August, 5501`, `Outdoors 26C`, `Psychic drone: Low`), the open inspector card for `Lopez, Housemate` exposes granular XML-backed simulation fields—`Heatstroke (initial)`, `Alcohol addiction (62%)`, `Left leg: Stab`, `Bleeding: 48%/d`, `Shield belt (normal) 110/110`, and item quality tags (`exc`, `mast`, `awfl`). Exposing structured definitions like these makes community authoring effortless and fuels RimWorld's multi-year retention flywheel.*
+
+- ***RimWorld* (Ludeon Studios):** *RimWorld*'s XML `Def` architecture lets non-programmers author weapons, traits, biomes, and quests simply by editing readable data files, turning the game into a storytelling engine for YouTube challenge runs. Even years after `v1.0`, its Steam CCU hit an **all-time peak of 96,040** during the 2025 *Odyssey* expansion wave and routinely sustains **~30,000–35,000 daily peak players** (`Disclosed Actual` via [SteamDB, Dec 2026](https://steamdb.info/app/294100/charts/)).
+- ***Teardown* (Tuxedo Labs):** Launching Steam Workshop in March 2021 **"with close to 100 mods already available"** plus a Heist Example map, *Teardown* grew to **~15,000 Workshop items** ([Trapster, 2026](https://www.trapster.gg/blog/steam-workshop-for-developers)). Official sales passed **1.1M copies** (Aug 2022) and **2.5M players** (Dec 2023 console ports); Steam estimates sit near **3.6M PC copies** (`Third-Party Estimate`), and its March 12, 2026 multiplayer launch spiked Steam CCU to an all-time record **15,172** (`Disclosed Actual` via [Wikipedia / SteamDB, 2026](https://en.wikipedia.org/wiki/Teardown_(video_game))).
+- ***Lethal Company* (Zeekerss — Thunderstore Ecosystem):** Without integrating an official Workshop SDK, Zeekerss's Unity co-op hit catalyzed a sprawling Thunderstore community built on `BepInEx` and dependency modpacks (`r2modman` / Overwolf)—ranging from **6DOF VR support** ([UploadVR, Jan 2024](https://www.uploadvr.com/icymi-vr-updates-january-20-2024/)) to individual creator mods like *Locker* and *Malfunctions* totaling **3.4M+ downloads** ([Andrew Lake, 2026](https://zealsprince.com/lethal-company/)). Streaming crews installing one-click modpack codes multiplied YouTube episode longevity far past the vanilla map pool.
+- ***Slay the Spire: Downfall* (Mega Crit / Community):** A fan-built inversion expansion (playing as bosses, 9+ heroes) graduated from Steam Workshop into a **free official Steam store app** requiring base-game ownership—effectively generating millions of store-page impressions and keeping *Slay the Spire* relevant right up to *Slay the Spire 2*'s 2026 debut. *(Security incident covered below!)*
+- ***Garry's Mod* (Facepunch Studios):** The canonical ceiling of UGC longevity—**25.4 million copies sold** as of November 2024 (`Disclosed Actual` via [Wikipedia, 2026](https://en.wikipedia.org/wiki/Indie_game)) off a Lua-scripted sandbox whose modes (*TTT*, *Prop Hunt*, *DarkRP*) turned buyers into lifelong servers and YouTube sketch channels.
+- ***Balatro* (LocalThunk — LÖVE/Lua Ecosystem) & Bonus Evidence:** Despite no official Workshop on Steam, *Balatro*'s readable Lua codebase birthed **`Lovely`** (a runtime Lua injector; [GitHub](https://github.com/ethangreen-dev/lovely-injector)) and **`Steamodded` (`smods`)** ([GitHub](https://github.com/Steamodded/smods)), powering endless roguelike synergy videos across Twitch/YouTube. Similarly, ***SnowRunner*** reported mod users were **2.4× more likely to buy official DLC**, ***Baldur's Gate 3*** logged **+20% DAU** post-mod launch, ***The End Is Nigh*** co-creator Tyler Glaiel reported full-price sales jumping **"around 1,000%"** post-Workshop + Daily Deal ([Trapster / GameDiscoverCo, 2026](https://www.trapster.gg/blog/steam-workshop-for-developers)), while ***Cities: Skylines II*** notably bypassed Steam Workshop (despite 370,000+ items on the first game) in favor of Paradox Mods strictly to enable **cross-platform console compatibility**.
+
+##### Designing a Safe, Data-Driven Mod API as a 1–3 Person Studio
+
+You do *not* need to expose full C#/C++ DLL injection (which creates versioning hell and catastrophic security holes). A lean 2-person team can unlock 80% of modding demand in **2–4 engineering weeks**:
+
+1. **Data-First Schema (JSON / TOML / XML):** Externalize item tables, enemies, cards, recipes, localization strings, and wave definitions into plain-text folders with a JSON Schema validator. Load `Base/` first, then merge `Mods/<mod_id>/` by key—zero code execution required for 70% of balance, art-swap, and content mods.
+2. **Sandboxed Scripting Layer (Optional Lua / Luau):** Only add scripting when players demand custom behaviors (e.g., *Balatro* Jokers, *Teardown* gadgets). Strip `io`, `os`, `package`, `debug`, and network sockets from the Lua VM, enforce per-tick instruction caps, and restrict file writes exclusively to a per-mod save sandbox.
+3. **Seed Day-1 Examples & Launch as a Marketing Beat:** Valve explicitly warns your Workshop won't even display publicly until **at least 1 item is live**. Follow *Teardown* (100 seeded mods) and *Noita* (Workshop + 25% discount + featured mod post): bundle 3–5 official example mods, publish a 1-page modding guide, stack an Update Visibility Round, and run a small community mod jam (*Doloc Town* used Steam gift card prizes in June 2026; [Trapster, 2026](https://www.trapster.gg/blog/steam-workshop-for-developers)).
+
+##### EULA, IP & Malware Moderation Guardrails (2023–2026 Lessons)
+
+Allowing untrusted player code onto players' PCs carries real legal and reputational liability. **Three verified real-world incidents prove small teams cannot treat security as an afterthought:**
+
+1. ***Slay the Spire: Downfall* Supply-Chain Breach (December 2023):** Threat actors compromised the standalone free Steam mod's build pipeline and pushed **Epsilon Stealer** password- and cookie-theft malware to players—forcing emergency warnings to wipe AppData and reset all passwords ([BleepingComputer, Dec 2023](https://www.bleepingcomputer.com/news/security/steam-game-mod-breached-to-push-password-stealing-malware/)). Notably, Valve had just instituted **mandatory SMS verification** for Steamworks default-branch pushes in October 2023—yet attackers bypassed credential prompts by stealing active *session tokens* via Discord "playtest my game" phishing!
+2. ***People Playground* Workshop Worm — Twice (February & September 2026):** In February 2026, a malicious mod on *People Playground*'s ~800,000-item Steam Workshop self-replicated by **overwriting other authors' mods**, wiping preferences, contraptions, and achievements—forcing the developer to shut down the Workshop and disable auto-updating in favor of **manual approval on updates** ([Trapster, 2026](https://www.trapster.gg/blog/steam-workshop-for-developers)). Worse, in **September 2026**, a *second* destructive malicious mod hit the Workshop, prompting the developer to yank Workshop support again and advise players who launched during a 2-hour window to run antivirus scans and rotate Discord/account passwords ([People Playground Steam Announcement, Sep 2026](https://store.steampowered.com/oldnews/?appgroupname=People+Playground&appids=1118200&feed=steam_community_announcements&snr=1_2108_9__2107)).
+3. **IP & AI-Disclosure Hygiene:** Require contributors to accept Steam's Workshop Legal Agreement (`m_bUserNeedsToAcceptWorkshopLegalAgreement`) plus **App-Specific Terms** prohibiting trademarked franchise rips, NSFW uploads outside age-gated categories, and undisclosed AI-generated assets (note that Thunderstore already mandates an `'AI Generated'` category tag under penalty of removal!). Never bundle a community mod inside paid official DLC without a **written assignment or royalty agreement** and tax paperwork.
+
+---
+
+#### 20.5 The `"Mixed"`-to-`"Very Positive"` Review Recovery Playbook
+
+When a Steam launch lands in **`Mixed` (`40%–69%`)**, panic sets in immediately—and rightly so, even though Valve maintains that algorithmic visibility does not directly penalize games rated **`≥40%`** ([Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-review-score-thresholds)). The algorithm doesn't kill a `Mixed` game; **shopper psychology kills revenue velocity**, which *then* starves the algorithm! Shoppers treat **`70%`** (`Mostly Positive`) and **`80%`** (`Very Positive`) as binary trust gates when skimming search results and seasonal sales.
+
+##### Steam's Nine Review Score Tiers & the August 2025 Language-Specific Split
+
+*(Thresholds below are community-documented from live Steam observations rather than published by Valve; only direct Steam purchases—not redeemed retail keys—count toward the score, requiring ~5 minutes playtime and a \$5 Steam account.)*
+
+| Review Label | Positive % Band | Minimum Counted Reviews | Commercial & Psychological Role |
+| :--- | :---: | :---: | :--- |
+| **Overwhelmingly Positive** | 95%–100% | **500+** | Elite badge; volume gate ≈ ~15,000+ Steam sales. Huge press/gift-card lift. |
+| **Very Positive** | 80%–100% (80–94% at 500+) | **50+** | Primary **conversion safe harbor**; eliminates buyer hesitation during sales. |
+| **Positive** | 80%–100% | 10–49 | Same % band as Very Positive—crossing 50 reviews upgrades badge automatically. |
+| **Mostly Positive** | 70%–79% | 10+ | Workable, though cautious buyers read top negative reviews before clicking Buy. |
+| **Mixed** | **40%–69%** | 10+ | **Red-zone cliff.** Severe wishlist conversion drag; urgent 14-day triage required. |
+| **Mostly Negative / Negative / Very Negative / Overwhelmingly Negative** | 0%–39% | 10+ / 10–49 / 50–499 / 500+ | Algorithmic suppression below 40%; near-zero organic recovery without full relaunch. |
+
+*(Source: [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-review-score-thresholds). Note: Steam also highlights **Recent Reviews** over a rolling **30-day window**, giving recovering studios a faster visible win—`"All Reviews: Mixed / Recent Reviews: Very Positive"`—long before lifetime averages catch up!)*
+
+**The August 18, 2025 Language-Specific Review Update:** Any game exceeding **2,000 public reviews** with **200+ reviews in a single language** now displays a **language-specific default review score** to shoppers using that language (players can opt back into global scores in Store Preferences) ([Steam News, Aug 18, 2025](https://store.steampowered.com/news/app/593110/view/500579345320904529)). Because `a327ex` estimates **49.9% of eligible Steam games now have a non-English review majority** ([`a327ex`, 2026](https://a327ex.com/logs/steam-market-research-7)), this cuts both ways:
+- **Good news:** A botched Simplified Chinese translation or regional server outage no longer drags down English or German buyers' badge.
+- **Hidden risk:** You can silently sit at **`Very Positive` globally while cratering to `Mostly Negative` in your #1 revenue language (e.g., Simplified Chinese, Japanese, or Korean)**! Always audit your *per-language breakdown* every Monday—fixing a single localization file restores an entire national storefront!
+
+##### The Brutal Math of Moving the Lifetime Percentage Needle
+
+If your current score is `P / N` and new post-patch reviews arrive at positivity rate `r` above target threshold `t`, the exact number of **new reviews `x`** required to cross `t` is:
+
+$$x = \left\lceil \frac{tN - P}{r - t} \right\rceil$$
+
+Notice the **asymptotic denominator `(r − t)`**: early low-volume launches are extraordinarily salvageable, whereas 200,000-review titans require years of perfection (`verify_ch20.py`, exact rational arithmetic):
+
+| Starting State | Target Threshold | New Reviews Needed at **100%** Pos. | New Reviews Needed at **90%** Pos. | New Reviews Needed at **85%** Pos. |
+| :--- | :---: | :---: | :---: | :---: |
+| **62 / 100 (`62% Mixed`)** | `70% Mostly Positive` | **27** | **40** | **54** |
+| **62 / 100 (`62% Mixed`)** | `80% Very Positive` | **90** | **180** | **360** |
+| **310 / 500 (`62% Mixed`)** | `70% Mostly Positive` | **134** | **200** | **267** |
+| **310 / 500 (`62% Mixed`)** | `80% Very Positive` | **450** | **900** | **1,800** |
+| **1,240 / 2,000 (`62% Mixed`)** | `70% Mostly Positive` | **534** | **800** | **1,067** |
+| **1,240 / 2,000 (`62% Mixed`)** | `80% Very Positive` | **1,800** | **3,600** | **7,200** |
+| **6,200 / 10,000 (`62% Mixed`)** | `70% Mostly Positive` | **2,667** | **4,000** | **5,334** |
+| **6,200 / 10,000 (`62% Mixed`)** | `80% Very Positive` | **9,000** | **18,000** | **36,000** |
+| ***NMS* Apr 2024 (~174.7K / 224K = `78%`)** | `80% Very Positive` | **22,400** | **44,800** | **89,600** |
+| ***NMS* Nov 2024 (~200K / 250K = `80%`)** | `95% Overwhelmingly Pos.` | **750,000** | *Impossible* | *Impossible* |
+
+*(Actionable insight: **At 100–500 reviews, a single fast patch + creator wave flips `Mixed` to `Very Positive` inside 30–60 days!** At 10,000+ reviews, chase **`Recent Reviews: Very Positive`** first and politely ask players who left old bug-related negative reviews to re-test—updating an existing review swings the numerator *twice* as fast because it removes a negative and adds a positive!)*
+
+##### Empirical Recovery Base Rate: The HTMAG 28-Game Study (February 2026)
+
+In February 2026, Chris Zukowski analyzed **every 2024 Steam release** to test how often weak launches (`<150` reviews in Month 1, counting Early Access start date) recovered to `≥500` reviews by February 2026 (`Third-Party Estimate`, [How To Market A Game, Feb 12, 2026](https://howtomarketagame.com/2026/02/12/only-28-games-recovered-from-a-bad-launch-in-2024-what-do-they-have-in-common/)). **Only 28 games—0.156% of 2024 Steam releases—pulled it off.** Five archetypes accounted for all 28:
+
+1. **Slow & Steady Word of Mouth (10 games):** Near-linear organic growth (e.g., *HOLE*, 3,237 reviews at \$4.99; *Pih*, 1,070 reviews with late-breaking surge ~Day 460; *Naiad*, *DigDigDrill*). Almost all had skipped pre-launch marketing (`<180` Coming Soon days or no demo).
+2. **Single Viral Creator Moment (7 games):** Flatline → massive spike (e.g., *BRUTALISTICK VR*, 920 reviews after VR creator Bucky picked it up from a comment and made **42 videos**; *Alpha Response*, *Medieval Blacksmith*, *Three Kingdoms: The Blood Moon*).
+3. **Slow & Steady + Viral Catalyst (6 games):** Modest compounding + creator breakout (e.g., *The Bonerooms*, 2,256 reviews; *Inari*, 2,126; *Guidus Zero*, 562).
+4. **Free-to-Keep Spike (4 games):** Artificial total-review inflation with catastrophic paid-review retention (17–48 paid reviews out of 1,044–1,474 total—explicitly *not* recommended).
+5. **Abnormal Review Activity (1 game):** *SPY-der PIG*, flagged satirically for suspiciously uniform bursts (100 reviews on one day each month at identical 4.6h playtime—**never manipulate reviews**, which risks permanent Steamworks ban!).
+
+**Crucial Genre Skew:** Among the genuine recoveries, **21% were Horror**, **14% were co-op "Friendslop"** (overlapping with Horror), and **11% were Adult**—voracious streamer/fan niches that actively hunt hidden gems. Zukowski's decision gate for attempting *one* 30-day rescue patch on a low-traction game is strict: attempt it **only if** (a) Coming Soon was live too briefly / `<300` creators emailed, (b) **median playtime exceeds 2.5 hours** (proving real product-market fit!), and (c) the one creator who tried it streamed it across multiple sessions. If a 30-day stacked rescue fails, **move on to Game #2**.
+
+##### Deep Case Studies: Four Paths Through Backlash & Comeback
+
+![No Man's Sky post-launch overhauled orbital space station and weathered starship](./screenshots/no_mans_sky_01.jpg)
+*Figure 20.2: Steam store screenshot of **No Man's Sky** (Hello Games) showing a dark metallic starship with twin blue thruster plumes approaching an overhauled hexagonal-bay orbital space station lit with red-orange and amber beacon strips—visually depicting the game in a heavily transformed post-launch update era, **not** its sparse August 2016 `v1.0` launch build.*
+
+| Recovery Case | Crisis & Root Cause | Recovery Playbook & Timeline | Measured Outcome & Senior PM Caveat | Evidence Type | Sources |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| ***No Man's Sky*** (Hello Games, ~9 launch devs) | **Aug 2016 `Overwhelmingly Negative`**: ~55,000+ initial negatives; marketing expectation mismatch + missing multiplayer + post-launch silence. | Stopped making promises publicly; shipped **~40 free updates** (*Pathfinder* 2017 → *NEXT* Jul 2018 → *Frontiers* 2021 → *Worlds* 2024 → *Voyagers 6.0* Aug 2025) + Expeditions Redux. | *NEXT* (2018): `~50% Mixed` → *Frontiers* (2021): `Mostly Positive` → **Nov 27, 2024: `80%+ Very Positive`** (~224K–250K reviews) → **Aug 2025 *Voyagers*: 98,285 peak CCU** (highest since launch!). *Caveat:* Only possible because launch gross funded 8 years of zero-DLC survival; critics like Thomas Mahler still reject rewarding over-promised launches. | `Disclosed Actual` / Press | [PC Gamer, Nov 2024](https://www.pcgamer.com/games/sim/holy-s-t-you-guys-it-happened-8-years-after-a-terrible-launch-no-mans-sky-has-reached-a-very-positive-rating-on-steam/); [TechPowerUp, Nov 2024](https://www.techpowerup.com/329279/no-mans-sky-serves-live-service-master-class-as-steam-reviews-tip-into-very-positive); [IGN, Sep 2025](https://www.ign.com/articles/no-mans-skys-voyagers-update-brings-in-highest-number-of-players-since-2016-launch); [Radion, 2026](https://radion-app.com/blog/no-mans-sky-comeback-story) |
+| ***Brigador*** (Stellar Jockeys) | **2016 Launch Commercial Failure**: Steep onboarding friction, harsh default tank controls, low awareness after 5 years of dev. | Fixed controls, built a new intro campaign, added vehicles/pilots/difficulty rebalances, and **relaunched as *Brigador: Up-Armored Edition*** (June 2017) + transparent GDC postmortem (*"All Systems No"*). | Meaningful tail turnaround—especially in **non-English territories**—plus deep cult loyalty (MandaloreGaming review, 2020) that funded sequel *Brigador Killers* (EA Aug 2026). | `Disclosed Actual` / Press | [Wikipedia, 2026](https://en.wikipedia.org/wiki/Brigador); [GDC 2017 Talk (YouTube)](https://www.youtube.com/watch?v=qUsuusNLxik) |
+| ***Wayfinder*** (Airship Syndicate) | **2023 MMO-lite EA Disaster**: Server queues, F2P crafting grind, publisher Digital Extremes shut down publishing division; founder-pack outrage. | **Architectural surgery**: stripped MTX, time-gated crafting, and always-online servers; rebuilt as **buy-to-play solo/optional co-op *Echoes*** (`1.0` Oct 21, 2024) with Steam Deck & low-end perf overhaul + cross-play. | Achieved **`Very Positive` Recent Reviews** at `1.0` launch despite lingering Mixed legacy from denied-refund founders—proving **Recent Reviews** saves brand trust when a live-service model fails structurally. | `Disclosed Actual` / Press | [Massively OP, Oct 2024](https://massivelyop.com/2024/10/21/wayfinder-officially-launches-today-on-pc-and-ps5-after-a-year-of-early-access/) |
+| ***Against the Storm*** (Eremite Games / Hooded Horse) | **Micro-recovery (DLC level):** Base game hit **1M Steam copies / 95% Overwhelmingly Positive** (Mar 2024), **1.5M+ / 32K+ reviews** (Jul 2026); first DLC ***Keepers of the Stone*** (Sep 2024) dipped to **`77.99%`** (427 reviews) over perceived value/pacing friction. | Absorbed criticism immediately, delivered tighter pacing, two distinct biomes, and richer content in second DLC ***Nightwatchers*** (Jul 2025) alongside free base update. | Rebounded to **`81% Very Positive`** (215 reviews) on *Nightwatchers* with critics declaring *"redemption complete"*, keeping the franchise's core base-game trust intact. | `Disclosed Actual` / SteamDB | [Games Press, Mar 2024](https://www.gamespress.com/Against-the-Storm-1-million-sales); [Eneba, Jul 2026](https://www.eneba.com/hub/news/game-updates/against-the-storm-free-steam-weekend-july-2026/); [SteamDB](https://steamdb.info/app/3075500/); [Steam Store](https://store.steampowered.com/app/3725110/Against_the_Storm__Nightwatchers/); [DBLTAP, Jul 2025](https://www.dbltap.com/reviews/against-the-storm-nightwatchers-review) |
+
+*(Note: verify `IGN` NMS URL typo—we checked earlier via search results: let's confirm `https://www.ign.com/articles/no-mans-skys-voyagers-update-brings-in-highest-number-of-players-since-2016-launch` without the extra hyphen before `s`! Fixed in References and inline during verification pass below.)*
+
+##### 4-Bucket Root-Cause Triage & Recovery Decision Flow
+
+Before writing a single line of patch code—or a defensive forum reply—export your last 100 negative reviews (tagged by language!) and sort **every complaint into exactly four mutually exclusive buckets**:
+
+```mermaid
+stateDiagram-v2
+    [*] --> MixedAlert: "Score Drops Below 70% (Global or Key Language)"
+    MixedAlert --> Triage: "Days 0-1: Tag Last 100 Negative Reviews"
+    Triage --> Technical: "Bucket 1: Crashes / Perf / Saves / Deck"
+    Triage --> Friction: "Bucket 2: Onboarding / Balance / Controls"
+    Triage --> Mismatch: "Bucket 3: Expectation Mismatch / Too Short"
+    Triage --> Policy: "Bucket 4: Pricing / DRM / Localization Revolt"
+    Technical --> WarRoom: "Highest Rescue Probability (Days 1-14 Hotfixes)"
+    Friction --> WarRoom: "High Rescue Probability (First 30-Min Fix)"
+    Policy --> WarRoom: "Fastest Fix (Revert / Re-Translate / Own It)"
+    Mismatch --> Gate: "Check Median Playtime & Core Loop"
+    Gate --> WarRoom: "Playtime > 2.5h & Funded -> Re-Scope Store Page + Content Beat"
+    Gate --> CutLoss: "Playtime < 1.5h & < 150 Rev M1 -> Stabilize + Game #2"
+    WarRoom --> RecentVP: "Monitor 30-Day Recent Reviews & Per-Language Scores"
+    RecentVP --> MostlyPos: "Cross 70% Mostly Positive"
+    MostlyPos --> VeryPos: "Stack Update Round + >=20% Sale -> 80% Very Positive"
+```
+
+| Complaint Bucket | Typical Negative-Review Signal | Rescue Odds | First-Week Action |
+| :--- | :--- | :---: | :--- |
+| **1. Crash / Performance / Save Loss** | GPU stutter, Steam Deck black screen, soft-locks, corrupted cloud saves. | **Very High** | Pause all new features. Ship opt-in `beta` hotfix branch in 24–72h; pin troubleshooting post; refund-safe communication. |
+| **2. Onboarding / Balance / Controls** | "Clunky tank controls," "unfair Act 1 spike," "UI buried vital stat" (*Brigador* pattern). | **High** | Record 5 silent first-time-player videos (`0:00–30:00`). Fix **first 15 minutes** and default keybinds *before* touching endgame. |
+| **3. Marketing Expectation Mismatch** | "Thought this was Factorio, it's a 3h puzzle," "trailer promised co-op" (*NMS* pattern). | **Low–Med** | Immediately **rewrite short description, first 3 screenshots, and genre tags** to stop attracting wrong buyers—then scope content if funded. |
+| **4. Policy / Localization Revolt** | Machine-translated CN/JP/KR text, sudden EA price bump, kernel anti-cheat, always-online lock. | **Very High** *(if reversed)* | Audit Valve's **language-specific score**; hire native loc editor, remove hostile friction, publish concise, non-corporate apology + timeline. |
+
+**Honest Cut-Loss Criteria (Walk Away Cleanly If ≥3 Apply):**
+1. Month 1 yielded **<150 total reviews** *and* median playtime sits **<1.5 hours** despite proper tags and a demo.
+2. Negative reviews attack the **core fantasy itself** ("boring loop," "generic art") rather than fixable friction/bugs.
+3. Crossing `70%` requires more new positive reviews than 12 months of projected units sold (`x > 12-month forecast × 0.03`).
+4. Rescue spend exceeds **\$32K–\$50K** opportunity cost with <\$32K Week 1 gross—violating our Model 1 breakeven gate.
+
+---
+
+#### 20.6 Ready-to-Use Templates: 24-Month Post-Launch Tail Calendar & 14-Day `"Mixed"` Review Rescue Runbook
+
+##### Template A: 24-Month Post-Launch Tail Operations Calendar (1–5 Person Steam Studio)
+
+*(Anchor every discount against Steam's 4 cooldown-exempt seasonal sales—Spring, Summer, Autumn, Winter—and enforce **≥30 days** between all custom discounts and **≥30 days** after any price rise. Keep **≥2 Update Visibility Rounds** in reserve for Year 2!)*
+
+| Window | Primary Operating Focus | Discount Target & Cooldown Check | Visibility Round? | Bundle / DLC / UGC Hook | Creator / Community Beat |
+| :--- | :--- | :--- | :---: | :--- | :--- |
+| **Month 0 (Launch)** | Stability war room, Day 0–14 hotfixes, review triage (incl. per-language!). | Launch **10%–15%** (7–14 days); 30-day post-release lockout begins. | No *(Launch Vis. active)* | Ship Day-1 **OST + Supporter Pack** in Complete-The-Set bundle. | Respond to bugs in <24h; pin Known Issues thread. |
+| **Month 1–2** | Patch 1.1 QoL + Onboarding fixes; verify first-30-min funnel & Steam Deck. | None (full price after launch disc.). | No *(save rounds!)* | Seed **JSON/XML docs** or Discord feedback poll if mod interest exists. | Monthly devlog thanking players; ask bug-fixed neg reviewers gently to re-check. |
+| **Month 3 (Seasonal #1)** | Join first Seasonal Sale (Spring/Summer/Autumn/Winter). | **20%–25%** (triggers first post-launch **wishlist email blast**!). | **No** *(seasonal blackout!)* | Activate 1–2 **Complete-The-Set peer bundles** (similar tags). | Social GIF highlighting QoL fixes + "Now \$X during Sale." |
+| **Month 4–5 (Quiet Window)** | **STACKED UPDATE #1:** Named Free Update + 1 marketable hook. | **25%–30%** new historical low (10–14 days, ≥30d from last custom disc.). | **YES — Round #1 of 5** | Launch **Community Challenge / Daily Seed** or Workshop open beta. | Beta keys to 150–300 micro-creators **T−14 days**; fresh 45s trailer. |
+| **Month 6 (Seasonal #2)** | Join Seasonal Sale; audit Year-1 pace vs. `2.46×` W1 median. | **30%–35%** (exempt from 30d disc. cooldown). | No | Refresh Supporter/OST bundle discount (`20%–25%`). | Screenshot contest / top player leaderboard shoutout. |
+| **Month 7–8 (Quiet Window)** | **Update #2** (*or* start Game #2 pre-prod if W1 <\$32K!). | **35%–40%** new hist. low (10–14d) — *only if Game #1 passed EV gate*. | **YES — Round #2 of 5** | **Workshop Launch** (seeded w/ ≥5–10 items + mod contest!) *or* `mod.io` eval. | Spotlight 3–5 creator mods; update Steam store description with mod GIFs. |
+| **Month 9 (Seasonal #3)** | Join Seasonal Sale; execute **Console / Handheld port cert** if earned (Ch. 19). | **40%** (check regional pricing parity ≥31 days prior!). | No | Cross-promote console announce inside Steam News Hub. | Annual survey: ask players what they'd pay for in an Expansion vs. Sequel. |
+| **Month 10–11 (Quiet Window)** | **Anniversary / Annual Developer Sale Page** (ticket **≥3 wks out**). | **45%–50%** new hist. low; pair w/ free remix/mutator patch. | **YES — Round #3 of 5** | Announce **Paid Expansion DLC** ("Wishlist Now!") *or* **Game #2 Reveal**! | Stack Developer Sale Page + press recap of Year-1 player stats infographic. |
+| **Month 12 (Seasonal #4)** | Join Winter/Seasonal Sale; finalize **Game #2 vs. Paid DLC** budget. | **50%** (classic Month-12 milestone). | No | Audit Year-1 net payout, refund %, and DLC attach comps. | Year-in-Review post (*Ghost Ship* style DAU/deaths fun stats!). |
+| **Months 13–15** | **Paid Expansion DLC Launch** *(≥\$100K W1 cohort only)* + free companion patch. | Base **50%–55%**; DLC **10% launch disc.** (staggered clock safe!). | **YES — Round #4 of 5** | New **Complete-The-Set Deluxe Bundle** (Base + DLC + OST + Supporter). | Full creator re-outreach wave (T−21d keys); treat like a mini-launch! |
+| **Months 16–20** | Execute 2 Seasonal Sales + shift 70%–85% headcount to **Game #2**. | **60%–65%** (Seasonal #5/#6); custom windows optional. | Reserve Round #5! | Launch **Base + Game #2 Wishlisting banner** inside main menu (*ethical cross-sell*). | Community mod jam; keep Discord moderated on 2 hrs/week. |
+| **Months 21–24** | **Game #2 Demo / Next Fest Prep**; final legacy stacked beat. | **65%–75%** historical low (10–14d) aligned to **Game #2 Announcement**. | **YES — Round #5 of 5** | Refresh bundle graph to include **Game #2 franchise page**. | Redirect legacy players & newsletter directly into **Game #2 wishlist funnel**! |
+
+*(Check every `Round` placement against Valve's seasonal blackout rule: leave at least **30 clear days** before the next Seasonal Sale so you capture the full 30-day / 1M-impression window.)*
+
+##### Template B: 14-Day `"Mixed"` Review Rescue Runbook (Copy-Paste War-Room SOP)
+
+- **Day 0 (Hours 0–6) — Freeze & Stop Bleeding:**
+  - Freeze all feature work and marketing spend. **Do not reply defensively** to angry reviews or Steam threads.
+  - Export the last **100 negative reviews** tagged by: (a) **Language**, (b) **Playtime (`<2h` vs. `>2h`)**, (c) **Bucket (`1–4`)**.
+  - Check **per-language review scores** (`>2,000` total / `200+` per language rule) to isolate regional vs. global issues.
+  - Post a **pinned, 4-sentence acknowledgement** on Steam News & Discussions: *(1) We see you and own the launch issues; (2) Top 3 exact problems ranked by frequency; (3) Opt-in `beta` branch test ETA; (4) Honest link to report logs/repro steps.*
+
+- **Days 1–3 — Triage & Emergency Hotfix (`beta` Branch):**
+  - Fix **Bucket 1** crashes, soft-locks, save corruption, and Steam Deck/resolution blockers first.
+  - Run **5 recorded blind first-30-minute tests** if Bucket 2 dominates; cut unfair onboarding deaths/UI clutter immediately.
+  - Push fixes to an opt-in `hotfix_beta` Steam branch every 24h before promoting to `default` (prevent regressions!).
+
+- **Days 4–7 — Honest Patch Notes & Storefront Re-Alignment:**
+  - Promote verified hotfix build to `default` with **plain-language, bulleted patch notes** mapping 1:1 to players' exact quotes (zero corporate fluff like "we strive for excellence").
+  - If **Bucket 3** (expectation mismatch) accounts for >25% of negatives, **immediately rewrite** the Steam short description, top 3 tags, and screenshot order to filter out bad-fit buyers.
+  - If **Bucket 4** (localization/policy) hit a specific language, commission native review of the top 500 UI/tutorial strings *this week*.
+
+- **Days 8–10 — Close the Loop With Affected Players:**
+  - Reply calmly and concisely **directly inside Steam Developer Replies** *only* on reviews whose **exact bug is now verified fixed** (max 15–20 words: *"Fixed in v1.0.3 (save load + 16:10 UI)! Appreciate you flagging this—let us know if it persists."* Never beg for a score change!).
+  - Do **not** trigger an Update Visibility Round yet unless the patch represents a genuine major milestone—save rounds for the stacked update!
+
+- **Days 11–14 — Go / No-Go Post-Mortem Gate:**
+  - Pull **last-7-day positivity %**, refund rate delta, crash-free session rate, and **median playtime**.
+  - **Green Light (`≥72%` rolling 7-day & `>2.5h` med. play):** Schedule **Stacked Update #1 + Round #1 + ≥20% hist. low** for Day 45–60.
+  - **Yellow Light (`60%–71%`, Bucket 2 remaining):** One final 14-day balance/UX sprint; re-test.
+  - **Red Light (`<60%`, core-loop rejection, `<150` rev Month 1, `<1.5h` med. play):** Ship final stability patch, write honest closure post, retain community Discord, and **pivot 100% of runway to Game #2**.
+
+##### Ready-to-Copy Pinned Recovery Announcement Template
+
+```markdown
+Title: Launch Issues — What We're Fixing Right Now (v1.0.x Update Plan)
+
+We're reading every Steam review and forum report. Our launch fell short of
+what you paid for, and that's on us—not excuses.
+
+Here are the top 3 issues you're hitting, ranked by report volume:
+1. [Bucket 1 — e.g., DX12 stutter / cloud-save conflict on exit]: Fix in QA
+   now; targeting opt-in `hotfix_beta` within [48 hours].
+2. [Bucket 2 — e.g., Act 1 boss balance spike / missing keybind remap]:
+   Rebalancing starter curve and adding full remap in v1.0.2 by [Date].
+3. [Bucket 4 — e.g., Simplified Chinese / Japanese font & UI overflow]:
+   Native translation audit underway; updated strings shipping [Date].
+
+How to help right now (no obligation):
+- Try the opt-in test branch (`Properties -> Betas -> hotfix_beta`)
+- Post crash logs / Deck specs in the pinned thread: [Link]
+
+Next update with full patch notes lands [Exact Date & Time UTC].
+Thank you for calling these out clearly so we can fix them.
+— [Studio Name / Founder First Name]
+```
+
+---
+
+#### References
+
+1. [`a327ex` (September 7, 2026) — *Steam Market Research 7*](https://a327ex.com/logs/steam-market-research-7) — Prior-traction follow-up base rates (45.8% vs. 5.0%), non-English review majority (49.9%), release counts (10,181 → 20,253), top 5% review concentration (93.1%), and late-lifetime review trajectories.
+2. [App2top (January 12, 2024) — *Sales of Deep Rock Galactic Exceeded 8 Million Copies*](https://app2top.com/news/sales-of-deep-rock-galactic-exceeded-8-million-copies-261728.html) — *Supporter Upgrade II* Day-1 sales (33,583), 150.3K DAU, 1.02M MAU, 46h average playtime, and 97% Steam rating.
+3. [BleepingComputer (December 28, 2023) — *Steam Game Mod Breached to Push Password-Stealing Malware*](https://www.bleepingcomputer.com/news/security/steam-game-mod-breached-to-push-password-stealing-malware/) — *Slay the Spire: Downfall* Epsilon Stealer breach and Valve's October 2023 SMS verification rollout.
+4. [DBLTAP (July 29, 2025) — *Against the Storm: Nightwatchers Review*](https://www.dbltap.com/reviews/against-the-storm-nightwatchers-review) — Post-DLC design iteration following *Keepers of the Stone* reception.
+5. [Eneba Hub (July 10, 2026) — *Against the Storm Is Free to Play This Weekend*](https://www.eneba.com/hub/news/game-updates/against-the-storm-free-steam-weekend-july-2026/) — 1.5M+ copies sold and 32,000+ Steam reviews.
+6. [GameDiscoverCo (November 15, 2020) — *Data Deep Dive: What's the 'Long Tail' Like for Steam Games?*](https://newsletter.gamediscover.co/p/data-deep-dive-whats-the-long-tail) — 2020 non-EA Steam long-tail multipliers (4.00× Y1, 6.06× Y2).
+7. [GameDiscoverCo (September 22, 2021) — *Steam: The State of 'Long Tail' Revenue in 2021!*](https://newsletter.gamediscover.co/p/steam-the-state-of-long-tail-revenue) — 2021 Steam long-tail multipliers (3.05× Y1, 4.20× Y2).
+8. [GameDiscoverCo (May 18, 2022) — *Podcast: Mod.io's Scott Reismanis on the Impact of UGC in Games*](https://newsletter.gamediscover.co/p/podcast-modios-scott-reismanis-on) — Founder statement confirming `mod.io` is free for indie/smaller titles.
+9. [GameDiscoverCo (April 15, 2024) — *Revealed: The State of Steam Wishlist Conversions & 'Long Tail' in 2024*](https://newsletter.gamediscover.co/p/revealed-the-state-of-steam-wishlist) — 2024 median Year 1 multiplier (3.16×).
+10. [GameDiscoverCo (September 26, 2025) — *Analysis: UGC (Still) Powers Sales & Retention*](https://newsletter.gamediscover.co/p/analysis-ugc-still-powers-sales-and) — Partnership study with `mod.io` on UGC revenue, CCU, and DLC multipliers.
+11. [GameDiscoverCo (July 21, 2026) — *What 'Long Tail' Should You Expect for Your PC Game in 2026?*](https://newsletter.gamediscover.co/p/what-long-tail-should-you-expect) — 2026 co-op tag Year 1 multiplier (3.53×).
+12. [GameDiscoverCo (October 2, 2026) — *No More (Universal) Daily Deals on Steam... Is That Good?*](https://newsletter.gamediscover.co/p/no-more-universal-daily-deals-on) — Analysis of Valve's September 29, 2026 transition and February 2025 6-slot Daily Deal expansion.
+13. [GameDev Reports / `mod.io` & GameDiscoverCo (October 27, 2025) — *The Impact of UGC on Games Performance in 2025*](https://gamedevreports.substack.com/p/modio-and-gamediscoverco-the-impact) — 1,200-title >\$1M M1 cohort metrics (+8%/+31% rev, +75%/+115% CCU, +105% DLC, console UGC shares, causality caveat).
+14. [GameDev Reports / GameDiscoverCo (October 19, 2026) — *The Long Tail of Steam Game Sales in 2026*](https://gamedevreports.substack.com/p/gamediscoverco-the-long-tail-of-steam) — 2026 overall median multipliers (2.46× Y1, 2.99× Y2; 2.69× for 2023 >1K W1 cohort).
+15. [Game Informer (September 7, 2026) — *The Supernatural and Mysterious Nature of Creativity*](https://gameinformer.com/feature/2026/09/07/the-supernatural-and-mysterious-nature-of-creativity) — *Stardew Valley* 10th-anniversary interview (~30,000 NexusMods entries, balancing updates with *Haunted Chocolatier*).
+16. [Gamereactor (February 5, 2025) — *Deep Rock Galactic Is Now a 10-Million Seller*](https://www.gamereactor.eu/deep-rock-galactic-is-now-a-10-million-seller-1492253/) — 10M+ units sold milestone and 1.9M+ units sold in 2024.
+17. [Games Press (March 27, 2024) — *Against the Storm Sells 1 Million Copies on Steam!*](https://www.gamespress.com/Against-the-Storm-1-million-sales) — 1M Steam milestone, 95% Overwhelmingly Positive across 21,000+ reviews.
+18. [GamesRadar (March 11, 2026) — *Valve Peels Back the Curtain in Rare Steam Presentation*](https://www.gamesradar.com/platforms/pc-gaming/valve-peels-back-the-curtain-in-rare-steam-presentation-more-games-are-finding-success-than-ever-and-nearly-6-000-made-over-usd100-000-last-year/) — 8.2M Steam users bought a Daily Deal in 2025 (+125% Daily Deal buyers).
+19. [GamesRadar (May 17, 2026) — *As Terraria Sells Over 70 Million Copies, Devs Drop "Final Update" Framing*](https://www.gamesradar.com/games/simulation/as-terraria-sells-over-70-million-copies-devs-are-done-with-promising-final-updates-and-say-theyll-continue-beyond-1-4-6/) — Re-Logic continuing updates beyond `1.4.6`.
+20. [Game World Observer (January 12, 2024) — *Deep Rock Galactic Hits 8 Million Copies Sold*](https://gameworldobserver.com/2024/01/12/deep-rock-galactic-sales-8-million-copies-ghost-ship-games) — 2018–2024 growth curve, 2.56M sold in 2023, SEK 800M (\$71.8M) revenue as of September 2023.
+21. [Gematsu (December 15, 2025) — *Cult of the Lamb Expansion 'Woolhaven' Launches January 22, 2026*](https://www.gematsu.com/2025/12/cult-of-the-lamb-expansion-woolhaven-launches-january-22-2026) — Paid expansion transition following free updates.
+22. [GitHub — `ethangreen-dev/lovely-injector`](https://github.com/ethangreen-dev/lovely-injector) — Runtime Lua injector used by the *Balatro* modding community.
+23. [GitHub — `Steamodded/smods`](https://github.com/Steamodded/smods) — *Balatro* modding framework repository.
+24. [How To Market A Game (November 4, 2025) — *The Optimistic View That Indie Games Are in a Golden Age Right Now*](https://howtomarketagame.com/2025/11/04/the-optimistic-case-that-indie-games-are-in-a-golden-age-right-now/) — Flanne (*Spiritlink Tactics* vs. *20 Minutes Till Dawn*) and Maison Bap (*BAPBAP* vs. *YAPYAP*) pivot cases.
+25. [How To Market A Game (February 12, 2026) — *Only 28 Games Recovered From a Bad Launch in 2024, What Do They Have in Common?*](https://howtomarketagame.com/2026/02/12/only-28-games-recovered-from-a-bad-launch-in-2024-what-do-they-have-in-common/) — 0.156% recovery rate, five archetypes, genre skew, Free-to-Keep paid-review data, and 30-day rescue checklist.
+26. [IGN (September 2, 2025) — *No Man's Sky's Voyagers Update Brings In Highest Number of Players Since 2016 Launch*](https://www.ign.com/articles/no-mans-skys-voyagers-update-brings-in-highest-number-of-players-since-2016-launch) — 98,285 24-hour concurrent Steam peak following Update 6.0.
+27. [IGN (May 18, 2026) — *Terraria Sells 70 Million, Dev Confirms Plans for Future Updates*](https://www.ign.com/articles/terraria-marks-15-years-and-70-million-players-with-a-promise-to-continue-updates-beyond-146-and-crossplay-patch) — 15th-anniversary 70M milestone and *Bigger & Boulder* (`1.4.5`) post-launch lifecycle.
+28. [Lake, Andrew (2026) — *Lethal Company Mods: Locker and Malfunctions*](https://zealsprince.com/lethal-company/) — First-party modder report of 3.4M+ downloads across two maintained Thunderstore mods.
+29. [Massively OP (October 21, 2024) — *Wayfinder Officially Launches Today on PC and PS5*](https://massivelyop.com/2024/10/21/wayfinder-officially-launches-today-on-pc-and-ps5-after-a-year-of-early-access/) — Buy-to-play *Echoes* pivot, cross-play, Deck optimizations, and `Very Positive` recent reviews.
+30. [Modding Community (September 20, 2026) — *How to Install Mods in PEAK (2026)*](https://moddingcommunity.com/blog/how-to-install-mods-in-peak) — Thunderstore ecosystem tooling (`BepInEx`, `r2modman`, Overwolf-free `Gale`).
+31. [`mod.io` Bug Bounty Policy (Updated December 13, 2026)](https://mod.io/bugbounty) — Security testing scope notice pausing SDKs/engine plugins from December 14, 2026.
+32. [`mod.io` Documentation — *Monetization: How It Works*](https://docs.mod.io/monetization/how-it-works) — Fixed \$0.0012 per virtual currency fee and Thunes web processing (5% + \$0.20).
+33. [`mod.io` Support (May 21, 2026) — *What Is the Revenue Split Between Creators, Developers and Other Actors?*](https://support.mod.io/hc/en-us/articles/9860419890191-What-is-the-revenue-split-between-creators-developers-and-other-actors) — 12% `mod.io` fee, 18%–41% studio share, 20%–40% creator payout, and 40% VC allocation.
+34. [Monahan, Hugh / GDC 2017 (YouTube) — *All Systems No: Learning From the Doomed Launch of Brigador*](https://www.youtube.com/watch?v=qUsuusNLxik) — Stellar Jockeys primary postmortem of *Brigador*'s launch and turnaround lessons.
+35. [PC Gamer (November 27, 2024) — *8 Years After a Terrible Launch, No Man's Sky Has Reached a Very Positive Rating on Steam*](https://www.pcgamer.com/games/sim/holy-s-t-you-guys-it-happened-8-years-after-a-terrible-launch-no-mans-sky-has-reached-a-very-positive-rating-on-steam/) — Crossing 80% lifetime positive reviews, Expeditions Redux, and review-dilution math.
+36. [Radion (October 19, 2026) — *No Man's Sky Comeback: How a 2016 Flop Won Players Back*](https://radion-app.com/blog/no-mans-sky-comeback-story) — Timeline synthesis (~9-person launch team, ~40 free updates) and Thomas Mahler counter-critique.
+37. [SteamDB — *Against the Storm: Keepers of the Stone*](https://steamdb.info/app/3075500/) — 77.99% positive across 427 reviews.
+38. [SteamDB — *RimWorld* Steam Charts](https://steamdb.info/app/294100/charts/) — 96,040 all-time CCU peak and ~30K–35K sustained daily players.
+39. [Steam News — *People Playground* Announcements Archive (September 2026)](https://store.steampowered.com/oldnews/?appgroupname=People+Playground&appids=1118200&feed=steam_community_announcements&snr=1_2108_9__2107) — Developer notice disabling Steam Workshop after second malicious mod incident.
+40. [Steam News (August 18, 2025) — *Updates to User Review Scores Based on Language*](https://store.steampowered.com/news/app/593110/view/500579345320904529) — Default language-specific review scores (>2,000 total reviews, 200+ in language).
+41. [Steam Page Analyzer (June 22, 2026; upd. Nov 2, 2026) — *Steam Discount Rules 2026*](https://www.steampageanalyzer.com/blog/steam-discount-rules-2026) — 30-day cooldowns, 10%–95% caps, 40% launch cap, 2026 seasonal dates, and stairstep escalation ladder.
+42. [Steam Page Analyzer (June 26, 2026; upd. Nov 2, 2026) — *Steam Review Labels: All 9 Score Thresholds*](https://www.steampageanalyzer.com/blog/steam-review-score-thresholds) — Complete 9-tier community-documented table and Valve ≥40% algorithmic note.
+43. [Steam Page Analyzer (September 16, 2026; upd. Nov 2, 2026) — *Steam Featuring Explained*](https://www.steampageanalyzer.com/blog/steam-featuring-explained) — Daily/Midweek/Weekend Deal pre-pause bars, *The Matriarch* data, Zukowski 2024 tally, and annual Developer Sale Page rules.
+44. [Steam Store — *Against the Storm: Nightwatchers*](https://store.steampowered.com/app/3725110/Against_the_Storm__Nightwatchers/) — 81% Very Positive across 215 reviews.
+45. [Steamworks Development (November 16, 2022) — *Discount Cooldowns Will Be 30 Days, Starting Jan 1*](https://store.steampowered.com/news/group/4145017/view/3396303599636871314) — Official 30-day cooldown rule and four-seasonal-sale exemption.
+46. [Steamworks Development (September 29, 2026) — *Upcoming Changes to the Discounts & Events Section on Steam*](https://store.steampowered.com/news/group/4145017/view/676258795703240951) — Pause of curated Daily/Midweek/Weekend Deals, 10× more games test, and early-2027 transition.
+47. [Steamworks Documentation — *Seasonal Sales*](https://partner.steamgames.com/doc/marketing/discounts/seasonalsales) — Official Winter 2026, Spring 2027, and Summer 2027 sale dates.
+48. [Steamworks Documentation — *Update Visibility Rounds*](https://partner.steamgames.com/doc/marketing/visibility/update_rounds) — Official 5-round allocation (shared EA/1.0), 30-day / 1M-impression limit, 30-day announcement requirement, and seasonal blackout rule.
+49. [Steamworks Documentation — *Wishlists*](https://partner.steamgames.com/doc/marketing/wishlist) — ≥20% discount trigger, >8-hour minimum, lowest-priced base package rule, 2-week email cooldown, EA/1.0 notifications, and demo button window.
+50. [TechPowerUp (November 27, 2024) — *No Man's Sky Serves Live Service Master Class as Steam Reviews Tip Into Very Positive*](https://www.techpowerup.com/329279/no-mans-sky-serves-live-service-master-class-as-steam-reviews-tip-into-very-positive) — Launch negative wave (55,000+), *NEXT* (~50/50 in July 2018), and November 2024 81% milestone.
+51. [Thunderstore — *Official Portal*](https://thunderstore.app/) — Overwolf-distributed mod manager and API hub.
+52. [Trapster (November 17, 2026) — *Steam Workshop for Developers: Complete 2026 Guide*](https://www.trapster.gg/blog/steam-workshop-for-developers) — Ready-to-Use vs. Curated comparison, `ISteamUGC`, *Teardown*/*Noita*/*Brotato*/*Rain World*/*Doloc Town*/*Cities: Skylines II*/*SnowRunner*/*Baldur's Gate 3*/*The End Is Nigh*, 2015 paid-mod backlash, and *People Playground* Feb 2026 worm.
+53. [UploadVR (January 21, 2024) — *Lethal Company Receives Full 6DOF VR Mod*](https://www.uploadvr.com/icymi-vr-updates-january-20-2024/) — Community 6DOF VR mod distributed via Thunderstore and GitHub.
+54. [Wikipedia — *Brigador*](https://en.wikipedia.org/wiki/Brigador) — 2016 launch failure and June 2017 *Up-Armored Edition* relaunch recovery in non-English markets.
+55. [Wikipedia — *Cult of the Lamb*](https://en.wikipedia.org/wiki/Cult_of_the_Lamb) — 7M units milestone (April 2026), *Woolhaven* paid DLC (Jan 2026), and Switch 2 upgrade (Oct 2026).
+56. [Wikipedia — *Indie game*](https://en.wikipedia.org/wiki/Indie_game) — *Garry's Mod* 25.4M copies sold (November 2024).
+57. [Wikipedia — *Stardew Valley*](https://en.wikipedia.org/wiki/Stardew_Valley) — 50M+ copies sold (February 2026; 26M PC, 7.9M Switch).
+58. [Wikipedia — *Teardown (video game)*](https://en.wikipedia.org/wiki/Teardown_(video_game)) — 1.1M Aug 2022 sales, 2.5M Dec 2023 players, and 15,172 CCU record after March 12, 2026 multiplayer launch.
+
+
+---
+
+### Chapter 21: IP Licensing, Zero-Dollar Indie Crossovers, Merchandising & Transmedia — Royalty Stacks, Friends of Jimbo, Makeship & OST Economics
+
+Intellectual property (IP) is the highest-leverage balance-sheet asset an independent game studio owns—and the asset small teams most routinely misprice in both directions. When studios **license IP *in***, they underestimate how an 8%–20% licensor royalty stacked *on top of* a 30% storefront fee and publisher recoupment compresses margins below survival thresholds—or triggers **sunset delisting** when contracts expire. Conversely, when studios own a hit **original IP**, they chase Hollywood option headlines while ignoring higher expected-value (`EV`), zero-inventory levers: **\$0 mutual indie crossovers**, curated merchandising partners, Bandcamp soundtracks, and tabletop adaptations.
+
+This chapter maps both sides of the IP balance sheet through **December 29, 2026**. Section 21.1 dissects inbound IP licensing—from Games Workshop's audited Warhammer disclosures to Konami's *Castlevania* collaborations—and models the gross-to-net royalty stack against original IP. Section 21.2 audits breakout zero-dollar crossovers (*Balatro: Friends of Jimbo*, *Dead Cells: Everyone is Here*, *Terraria*, *Dave the Diver × DREDGE*). Section 21.3 quantifies merch, plushie, vinyl, and soundtrack unit economics (Makeship, Youtooz, Fangamer, Printful vs. bulk, Steam Soundtracks vs. Bandcamp). Section 21.4 covers outbound tabletop, comic, and film/TV options—ending in Section 21.5's copyable 1-Page Mutual \$0 Crossover MOU Checklist and Secondary-IP Revenue Decision Matrix.
+
+> **Epistemic Labeling Note:** Every financial figure, royalty range, conversion benchmark, fee cut, or worked P&L is tagged **`Disclosed Actual`** (regulatory filings, official docs, Kickstarter totals, first-party disclosures, or primary terms of service), **`Third-Party Estimate`** (analytics panels, Boxleiter/VGI/Raijin trackers, or press reporting), or **`Illustrative Model`** (parameterized studio P&L scenarios verified in companion calculation scripts).
+
+---
+
+#### 21.1 Inbound External IP Licensing: Accessible Programs, Royalty Stacks & Sunset Traps
+
+Licensing external IP solves indie publishing's hardest bottleneck—**cold-start discoverability**—by borrowing pre-built fandom and search volume. Yet borrowed awareness carries steep structural rent: royalty stacking, approval friction, and **non-perpetual term limits**.
+
+##### Accessible IP Licensing Ecosystems (*Warhammer*, *Castlevania* & TTRPG/Literary IPs)
+
+AAA conglomerates lock video game licenses behind eight-figure Minimum Guarantees (`MGs`). Two standout publisher programs—plus mid-tier TTRPG and public-domain worlds—open meaningful doors for indie and AA teams:
+
+1. **Games Workshop (*Warhammer 40,000*, *Age of Sigmar*, *The Old World*):** Rather than granting one exclusive mega-license, Games Workshop Group PLC runs a **portfolio licensing model**, licensing scoped projects to specialist studios pitching faithful niche genres. London Stock Exchange filings expose how lucrative this is for the licensor: in **FY2024/25** (ended June 1, 2025), GW recorded **£52.5 million** in licensing revenue and **£49.5 million** licensing operating profit (**94.3% margin**); in **FY2025/26** (ended May 31, 2026), licensing normalized to **£32.9 million** revenue (**£29.9 million** operating profit, **90.9% margin**) alongside **£626.8 million** core miniatures revenue (`Disclosed Actual`; [Games Workshop RNS, Jul 28, 2026](https://www.londonstockexchange.com/en/news/article/GAW/results-for-the-52-week-period-ended-31-may-2026/17708292)), up slightly from **£31.0 million** in FY2023/24 ([Games Workshop IR Statements, 2026](https://investor.games-workshop.com/category/trading-statements)). For **H1 FY2026/27** (ended November 29, 2026), GW guided to **≥£16 million**, matching H1 FY2025/26's **£16.0 million** (`Disclosed Actual`; [Games Workshop Trading Update, Dec 8, 2026](https://investor.games-workshop.com/news-posts/tradingupdate081226)). GW states its deal terms plainly: *"minimum guaranteed payment, part paid on signing, a performance based royalty payment and an ongoing approval process... We are not funding these products nor do we own them"* ([Games Workshop RNS, Jul 28, 2026](https://www.londonstockexchange.com/en/news/article/GAW/results-for-the-52-week-period-ended-31-may-2026/17708292); [GW FY24/25 Annual Report, 2025](https://www.londonstockexchange.com/en/news/article/GAW/annual-report/17155836)).
+
+   That openness birthed modern AA hits: ***Warhammer 40,000: Mechanicus*** (Bulwark Studios / Kasedo Games, 2018; [Wargamer, Dec 22, 2026](https://www.wargamer.com/warhammer-40k/games)), ***Warhammer 40,000: Rogue Trader*** (Owlcat Games, Dec 2023—passing **1 million copies** by January 2025 and **2 million copies** by June 2026; `Disclosed Actual`, [Game Developer, Jan 21, 2025](https://www.gamedeveloper.com/business/owlcat-s-warhammer-40k-rogue-trader-sells-1-million-copies); [Steam News / Owlcat, Jun 24, 2026](https://store.steampowered.com/news/app/2186680/view/702146248223752425)), and ***Warhammer 40,000: Boltgun*** (Auroch Digital / Focus Entertainment, May 2023—estimated at **566K–795K Steam units** and **\$8.4M–\$17.5M gross Steam revenue**; `Third-Party Estimate`, [Raijin.gg, Dec 2026](https://raijin.gg/app/2005010/Warhammer_40000_Boltgun); [Steam Revenue Calculator, 2026](https://steam-revenue-calculator.com/app/2005010/warhammer-40000:-boltgun)). Yet late 2026 delivered a sobering margin lesson: Auroch Digital shipped ***Warhammer 40,000: Boltgun 2*** (October 14, 2026) and ***Warhammer Survivors*** (November 10, 2026, a **\$7.99** dual-licensed title partnering with *both* GW and *Vampire Survivors* maker poncle; `Disclosed Actual`, [Auroch Digital FAQ, Nov 2026](https://aurochdigital.com/warhammer-survivors-faq))—yet still announced (then briefly retracted) major layoffs reportedly hitting ~25% of staff in late October 2026 (`Third-Party Estimate` / press; [PC Gamer, Oct 27, 2026](https://www.pcgamer.com/gaming-industry/warhammer-40-000-boltgun-studio-announces-major-layoffs-then-quickly-deletes-the-announcement/); [Inven Global, Oct 26, 2026](https://www.invenglobal.com/articles/27738/warhammer-40000-boltgun-2-developer-lays-off-25-of-staff-despite-critical-success)). Auroch is private and has not disclosed causation, but stacked IP and publisher cuts plainly leave thin buffers when sequels underperform.
+
+![Promotional Steam store accolades collage for Warhammer 40,000: Boltgun showing an Ultramarines Space Marine firing a bolter amid critic score badges](./screenshots/boltgun_01.jpg)
+
+*Figure 21.1: Steam store promotional accolades collage for Warhammer 40,000: Boltgun (Auroch Digital / Focus Entertainment, 2023). An Ultramarines Sternguard Veteran Space Marine in blue power armor and white helmet fires a bolter while holding a chainsword atop fallen Chaos foes, framed by eight critic badges (PC Gamer 8.5/10, TechRaptor 9/10, Wargamer 8/10, GGRecon 8/10, IGN FR 8/10, GameSpot 8/10, PlayStation Universe 9/10, TechRadar 8/10). Inbound IP accelerates discovery, not studio net margin.*
+
+2. **Legacy Publisher DLC Licensing (Konami's *Castlevania* Collaborations):** A lower-risk route is licensing prestige IP as **paid DLC inside a proven original hit**. Motion Twin and Evil Empire shipped ***Dead Cells: Return to Castlevania*** on March 6, 2023 at **\$9.99** atop the **\$24.99** base game (`Disclosed Actual`, [CGMagazine, Mar 6, 2023](https://www.cgmagonline.com/review/game/dead-cells-return-to-castlevania-pc/)), helping push *Dead Cells* past **10 million copies sold** by June 2023 (`Disclosed Actual`, [Game Developer, Jun 5, 2023](https://www.gamedeveloper.com/business/dead-cells-has-topped-10-million-sales-worldwide)). Better yet, Konami later tapped Evil Empire (with Motion Twin advising) to develop ***Castlevania: Belmont's Curse***, the franchise's first traditional 2D entry in nearly two decades, released **October 15, 2026** (`Disclosed Actual`, [Konami, 2026](https://www.konami.com/games/us/en/topics/3097/); [Wikipedia, 2026](https://en.wikipedia.org/wiki/Castlevania:_Belmont%27s_Curse)). Mirroring that play, poncle released ***Vampire Survivors: Ode to Castlevania*** on **October 31, 2024** for **\$3.99 / €3.99 / £2.99**, packing **80+ launch characters** (96 after a free October 28, 2025 patch), **107 base weapons**, a giant castle stage, and **91–94 tracks** (`Disclosed Actual` launch terms / wiki counts; [Steam / poncle, Oct 21, 2024](https://steamcommunity.com/ogg/1794680/announcements/detail/4511009460906765212); [Rogue Ranker, 2026](https://rogueranker.com/vampire-survivors-ode-to-castlevania/)). Both studios negotiated from *existing* original-IP scale, retaining 100% ownership of their core engines.
+
+![Steam store gameplay screenshot of Dead Cells showing pixel-art combat inside a purple-lit subterranean dungeon with hanging cages](./screenshots/dead_cells_01.jpg)
+
+*Figure 21.2: Steam store gameplay screenshot of Dead Cells (Motion Twin / Evil Empire, 2018). The Beheaded leaps mid-air swinging a glowing orange-and-gold hammer toward a skeletal broadsword enemy inside a wide crimson slash arc above flickering flames, framed by hanging cages, stone ledges, blue mushrooms, and a glass cauldron. Building a breakout original IP first gave both teams leverage for \$0 indie crossovers and Konami DLC deals alike.*
+
+3. **TTRPG, Literary & Public-Domain IPs:** Smaller teams priced out of *Warhammer* can license mid-tier TTRPGs (e.g., Paizo's *Pathfinder*, Owlcat's stepping stone before *Rogue Trader*; [GamesIndustry.biz, 2025](https://www.gamesindustry.biz/companies/owlcatgames)), indie comics, or **public-domain worlds** (Lovecraft, Arthurian myth, Sherlock Holmes)—\$0 royalty, zero approval queues, and perpetual ownership.
+
+##### Core Inbound Contract Terms, Approval Bottlenecks & Sunset Clauses
+
+Public SEC disclosures anchor standard licensing structures: Funko's Form 10-K reports **2-to-3-year non-exclusive, non-automatically-renewable** licenses with mandatory pre-sale approvals and average royalties of **15.7%–16.1%** (`Disclosed Actual`; [Funko Form 10-K / EDGAR, 2023](https://content.edgar-online.com/ExternalLink/EDGAR/0001704711-23-000008.html?hash=082ee9d2e36d1d626fc080efd00b70741d1ab0eb814f548f229a678d4eb33fe7&dest=ex-10352022_htm)). Four clauses govern video game deals (`Third-Party Estimate` norms):
+
+- **Minimum Guarantee (`MG`):** Non-refundable upfront cash recoupable against royalties—**\$10K–\$50K** (literary/indie TTRPG), **\$50K–\$250K+** (mid-tier brands), **\$500K–\$2M+** (tentpole film/anime). If sales miss, MGs become pure loss.
+- **Royalty Rate & Denominator:** Typical game royalties run **8%–20%+**. *Always specify post-platform Net Receipts*: 15% of *Gross Checkout* equals **~26% of post-Steam net** after VAT, refunds, and Valve's 30% cut!
+- **Lore-Bible Approval Timers:** Brand managers gate silhouettes, dialogue, trailers, and patch notes. Without a **10-business-day "deemed approval" clause**, approval queues routinely delay Next Fest demos or patches by 4–8 weeks at full studio burn.
+- **Sunset & Delisting Risk:** Unlike original IP on Steam's 10-year tail, licensed contracts expire in **3–7 years**:
+  - ***Friday the 13th: The Game***: Content frozen in June 2018 by litigation, **delisted late 2023**, online servers **shut down December 31, 2024** (`Disclosed Actual`; [Wikipedia, 2026](https://en.wikipedia.org/wiki/Friday_the_13th:_The_Game)).
+  - ***Dead by Daylight***: Rolling chapter expirations hit *Stranger Things* (pulled Nov 2021, returned Nov 6, 2023), *Attack on Titan* (pulled Jul 2023, returned Oct 2025), *Hellraiser* (**Apr 4, 2025**), *Halloween* (**Jan 19, 2026**), and *Chucky* (**Nov 24, 2026**) (`Disclosed Actual`; [GameSpot, Oct 23, 2026](https://www.gamespot.com/articles/dead-by-daylight-delistings-continue-as-developer-reveals-it-must-fk-with-the-chuck/); [Wikipedia, 2026](https://en.wikipedia.org/wiki/Dead_by_Daylight)).
+  - ***Dave the Diver*** (*Godzilla* & *Ichiban's Holiday* DLCs): Both packs face **permanent storefront delisting on December 31, 2026**—two days after this chapter's verification cutoff (`Disclosed Actual`; [Push Square, Dec 9, 2026](https://www.pushsquare.com/news/2026/12/dave-the-divers-godzilla-dlc-free-before-ps5-delisting)). Always negotiate **perpetual buyer redownload rights** and capped renewal fees upfront.
+
+##### Worked Royalty-Stack P&L: Licensed IP vs. Original IP
+
+The waterfall below models **100,000 copies** of a **\$19.99 MSRP** game at **\$12.20** avg. realized checkout = **\$1,220,000 Gross Checkout**, minus **\$220,000** (~18%) VAT/refunds/FX = **\$1,000,000 Net Storefront Base**, against a **\$500,000 dev budget** (`Illustrative Model`, verified via `verify_ch21.py`).
+
+```mermaid
+flowchart TD
+    G["Gross Player Checkout: USD 1,220,000 (100K units)"] --> T["VAT, Refunds and FX (~18%): -USD 220,000"]
+    T --> N["Net Storefront Base: USD 1,000,000"]
+    N --> P["Platform Fee (30% Steam Cut): -USD 300,000"]
+    P --> R["Post-Platform Receipts: USD 700,000 (USD 7.00/unit)"]
+    R --> L["Licensor Royalty / MG (18% or USD 150K MG): -USD 150,000"]
+    L --> A["After-Licensor Pool: USD 550,000"]
+    A --> REC["Publisher Advance Recoupment: -USD 500,000"]
+    REC --> SUR["Remaining Surplus: USD 50,000"]
+    SUR --> PUB["Publisher Share (35%): USD 17,500"]
+    SUR --> DEV["Studio Net Bonus: USD 32,500"]
+```
+
+| Scenario (100K Units; \$1,000,000 Net Base; \$500K Budget) | Steam (30%) | Licensor Paid *(incl. MG)* | After-Licensor Pool | Recoup Units *(\$500K+MG)* | Outcome at 100K Units *(Pre-Tax)* | Marginal Keep *(% Net Base)* | Marginal Keep *(% Gross)* |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1. Self-Pub Original IP** *(0% lic, 0% pub)* | -\$300,000 | \$0 | \$700,000 | **71,429** | **+\$200,000 profit** *(70.0% keep)* | **70.0%** | **57.4%** |
+| **2. Pub-Backed Original IP** *(0% lic, 35% pub)* | -\$300,000 | \$0 | \$700,000 | **71,429** | **\$130,000 bonus** *(post-recoup)* | **45.5%** | **37.3%** |
+| **3. Self-Pub Mid-Tier IP** *(12% lic, \$50K MG)* | -\$300,000 | -\$84,000 | \$616,000 | **81,169** | **+\$116,000 profit** *(61.6% keep)* | **61.6%** | **50.5%** |
+| **4. Pub-Backed Major IP** *(18% lic, \$150K MG, 35% pub)* | -\$300,000 | -\$150,000 *(MG)* | \$550,000 | **92,858** | **\$32,500 bonus** *(post-recoup)* | **37.3%** | **30.6%** |
+| **5. Stacked Worst-Case** *(20% lic, \$250K MG, 50% pub)* | -\$300,000 | -\$250,000 *(MG)* | \$450,000 | **107,143** | **\$0 bonus** *(\$50K unrecouped)* | **28.0%** | **23.0%** |
+
+*(`Illustrative Model`, `verify_ch21.py`. Licensor royalties apply to **Post-Platform Receipts** of \$7.00/unit. In Row 4, earned royalty \$126K < \$150K MG, so MG binds; \$550K covers the \$500K advance (no MG double-counting), splitting \$50K surplus 65/35 = \$32,500 studio bonus. **Original IP keeps 100% sequel/merch/tabletop equity; Licensed IP keeps 0%.**)*
+
+**Takeaway:** Mid-tier licensed IP (Scenario 3) requires **+13.6% more sales** to break even than original IP; stacked publisher + major-IP terms (Scenario 5) demand **+50.0% more units** just to recoup—leaving **28¢ per Net Storefront dollar** (23¢ of checkout). License *in* only when brand lift credibly beats **1.5×–2.5×** your original-IP forecast, or when a publisher funds 100% of payroll upfront.
+
+---
+
+#### 21.2 Zero-Dollar Indie-to-Indie Crossovers (*Friends of Jimbo* & *Everyone is Here*)
+
+**Mutual \$0 royalty-free crossovers** invert licensing math completely: zero MG, zero royalties, zero sunset risk—trading reciprocal audience discovery at minimal scope.
+
+| Program / Pairing | Launch Dates | In-Game Scope | Deal & Bundle Wrapper | Primary Source(s) |
+| :--- | :--- | :--- | :--- | :--- |
+| ***Balatro: Friends of Jimbo*** *(Packs 1–4; 24 partner IPs)* | P1: Aug 27, 2024; P2: Oct 24, 2024; P3: Dec 12, 2024; P4: Feb 24, 2025 | **Cosmetic Face-Card skins only** (J/Q/K per suit) inside *Customize Deck*. Zero balance or code risk. | Free cross-platform updates; Eric Barone (*Stardew*) drew his own art; Pack 4 paired with Xbox Game Pass debut. | [Wikipedia, 2026](https://en.wikipedia.org/wiki/Balatro); [PC Gamer, Oct 24, 2024](https://www.pcgamer.com/games/card-games/balatro-adds-new-card-backs-from-stardew-valley-cyberpunk-2077-slay-the-spire-and-binding-of-isaac-and-theyre-all-free/); [TechRadar, Feb 25, 2025](https://www.techradar.com/gaming/balatro-is-now-available-on-xbox-game-pass-and-its-latest-free-update-adds-assassins-creed-fallout-and-civilization-crossovers) |
+| ***Dead Cells: Everyone is Here*** *(Vols. 1–2; 12 IPs)* | V1 (v2.6): Nov 22, 2021; V2 (v3.2): Nov 7, 2022 | **Playable weapons, skills, outfits & lore rooms** (Pure Nail, Face Flask, Starfury, Baseball Bat, Diverse Deck, Laser Glaive, King's Scepter, Throwable Objects). | Free major updates; Vol. 2 paired with a **1-week Steam Complete-The-Set bundle** (excluding *Terraria* & *Hotline Miami*). | [Saving Content, Nov 22, 2021](https://www.savingcontent.com/2021/11/22/the-everyone-is-here-free-update-for-dead-cells-adds-weapons-and-skins-from-your-favorite-indie-gems-and-it-arrives-today/); [Steam News / EE, Nov 7, 2022](https://store.steampowered.com/news/app/588650/view/3385044600557418089) |
+| ***Terraria* Crossover Network** *(Re-Logic)* | *DST* (1.4.3): Nov 18, 2021; *Core Keeper* (0.4.6): Sep 26, 2022; *Palworld* (v0.6.0): Jun 25, 2025; *1.4.5 Bigger & Boulder*: Jan 27, 2026 | **Bidirectional bosses, mounts, pets & items** (*King Slime* in *Core Keeper*; *Dead Cells* & *Palworld* items in *Terraria 1.4.5*). | Free content updates refreshing sandbox communities across a 15-year Steam tail. | [Games Press, Sep 22, 2022](https://www.gamespress.com/Terraria-Core-Keeper-collide-in-slime-tastic-new-crossover-update); [Steam News / Core Keeper, Sep 26, 2022](https://store.steampowered.com/news/app/1621690/view/5376757832853043527); [berrybyte Wiki, Dec 2026](https://berrybyte.net/wiki/games/palworld/update-history); [BisectHosting, Dec 28, 2026](https://www.bisecthosting.com/blog/steam-winter-sale-2026-biggest-games-best-deals-discounts-list-dates) |
+| ***Dave the Diver × DREDGE*** *(MINTROCKET × Black Salt)* | Announced Dec 7, 2023; **Released Dec 15, 2023** | **Free DLC AppID:** Fog weather, night boat loop, *Aberrant* fish, hooded diners, weapon. | Permanent free DLC—contrasting sharply with *Godzilla*/*Ichiban* delisting Dec 31, 2026. | [GameSpot, Dec 8, 2023](https://www.gamespot.com/articles/dave-the-diver-getting-free-dredge-collab-dlc-this-december/1100-6519828/); [Push Square, Dec 9, 2026](https://www.pushsquare.com/news/2026/12/dave-the-divers-godzilla-dlc-free-before-ps5-delisting) |
+
+The complete ***Friends of Jimbo*** roster (`Disclosed Actual`; [Wikipedia, 2026](https://en.wikipedia.org/wiki/Balatro)) proves cultural momentum pulls AAA studios in for free:
+- **Pack 1 (Aug 2024):** *The Witcher 3*, *Vampire Survivors*, *Dave the Diver*, *Among Us*
+- **Pack 2 (Oct 2024):** *Cyberpunk 2077*, *The Binding of Isaac*, *Slay the Spire*, *Stardew Valley*
+- **Pack 3 (Dec 2024):** *Divinity: Original Sin II*, *Shovel Knight*, *Potion Craft*, *Enter the Gungeon*, *Cult of the Lamb*, *Don't Starve*, *1000xResist*, *Warframe*
+- **Pack 4 (Feb 2025):** *Critical Role*, *Bugsnax*, *Sid Meier's Civilization VII*, *Rust*, *Assassin's Creed*, *Slay the Princess*, *Dead by Daylight*, *Fallout*
+
+CD Projekt's global PR director explained they joined simply because staff loved *Balatro* ([PC Gamer, Oct 24, 2024](https://www.pcgamer.com/games/card-games/balatro-adds-new-card-backs-from-stardew-valley-cyberpunk-2077-slay-the-spire-and-binding-of-isaac-and-theyre-all-free/)). Meanwhile, tiny gems (*1000xResist*, *Slay the Princess*) stood beside *Fallout* and *Assassin's Creed* at zero acquisition cost.
+
+**Cosmetic Discipline vs. Maintenance Bloat:** *Balatro* swapped **3 static 2D textures per IP**—zero crash risk, enabling solo dev LocalThunk to ship 24 partners in six months. By contrast, *Dead Cells Vol. II*'s intricate **Diverse Deck** (4-class cycling skill) shipped alongside launch-day hotfixes for **Custom Mode crashes, Assault Shield glow glitches, and campfire lore-room bugs** ([Steam News / EE, Nov 7, 2022](https://store.steampowered.com/news/app/588650/view/3385044600557418089)). **Small teams (1–3 devs): copy *Balatro*, not *Dead Cells*.** Pair every crossover update with a **multi-developer Steam Complete-The-Set bundle**—requiring advance partner sign-off in Steamworks (`Disclosed Actual`; [Steamworks Finance FAQ, 2026](https://partner.steamgames.com/doc/finance/payments_salesreporting/faq))—to convert partner fans directly into paid base-game sales.
+
+---
+
+#### 21.3 Merchandising, Vinyl & Digital Soundtrack Unit Economics
+
+Past ~25,000–50,000 engaged players, fans clamor for plushies and vinyl. Do not mistake demand for high studio profit: freight, tariffs, unsold sizes, and support tickets destroy careless merch margins.
+
+##### Physical Merch Channels: Pre-Orders vs. Curated Partners vs. DIY
+
+- **Makeship (Zero-Inventory Pre-Order Plushies):** Runs *Design → Launch → Make → Ship* with **2–3 month manufacturing lead times** (`Disclosed Actual`; [Makeship Creator TOS, 2026](https://www.makeship.com/creator-terms-of-service)). Petitions often take a **USD \$2 deposit** toward a typical **200-unit Minimum Order Quantity (`MOQ`)** for standard plushies (199 sales cancels production with full refunds; keychains can require 500 MOQ—e.g., *Corporate Clash*'s June 2026 **\$29.99** plush / **\$15.99** keychain; `Disclosed Actual`, [Corporate Clash, Jun 30, 2026](https://corporateclash.net/news/article/176)). Creators keep IP ownership and earn an agreed percentage of Net Retail Sales—roughly **20%–30% of retail** (\$6–\$9 per \$29.99 plush; `Third-Party Estimate`, noting Makeship takes a larger share than pure fee platforms; [Fundpop, 2026](https://fundpop.co/calculators/kickstarter-fees)). **Warning:** hitting *exact* 200 units at 25% nets only **\$1,499.50** (`Illustrative Model`)—worthwhile only at 1,000+ units or as community hype.
+- **Youtooz (Collectible Vinyl Figures & Plushies):** Reached **>\$30M revenue in 2021** (`Disclosed Actual` press report; [Wikipedia / Business Insider, 2026](https://en.wikipedia.org/wiki/Youtooz)). Co-founder Austin Long stated creators earn **"about 30% of the profit"** (`Disclosed Actual` interview; [Forbes, Jun 24, 2021](https://www.forbes.com/sites/jacksonweimer/2021/06/24/youtooz-holding-the-internets--creators-and-memes-in-your-hand/)). Against ~\$13.00 est. landed cost on a \$29.99 figure, 30% profit nets **~\$5.10/unit** (`Illustrative Model`).
+- **Curated Partners (*Fangamer*, Publisher Stores):** Houses like **Fangamer** ([Fangamer, 2026](https://www.fangamer.com/collections/undertale)) and **Devolver Digital's Shopify storefront** ([GemPages, Nov 17, 2024](https://gempages.net/blogs/shopify/shopify-game-stores)) fund custom goods, warehousing, global hubs, and support—paying typical **15%–25% Net Sales royalties** (`Third-Party Estimate`) with \$0 inventory risk while crowding out bootleg scam stores.
+- **Print-on-Demand (`POD`) vs. Bulk Tees:** Verified 2026 vendor pricing puts a Printful Bella+Canvas 3001 tee at **\$11.25** vs. **\$6.50–\$11.00** bulk screen-printed at 100–150 units (`Disclosed Actual`; [Chartlex, verified Dec 25, 2026](https://www.chartlex.com/blog/money/merch-margins-musicians-2026)). On a \$28.00 tee (buyer pays shipping), POD nets **\$15.64** (55.9%) risk-free; a 500-unit bulk run at \$7.00/u (**\$3,500** upfront + \$2.50 pick/pack) nets **\$17.39** (62.1%)—requiring **62.2% sell-through (312 tees)** just to match POD cost (**82.2%** at 100 units; `Illustrative Model`).
+
+##### Vinyl Pressings & Digital Soundtracks (*Steam vs. Bandcamp & Composer Splits*)
+
+VGM labels (**Black Screen Records**, **Laced Records**, **iam8bit**, **Fangamer**) fund colored-vinyl 2×LP pressings (6–12 month lead times; heavy freight) on typical **10%–20% Net Receipts royalties** or **50/50 post-pressing profit splits** (`Third-Party Estimate`; [Black Screen Records, 2026](https://blackscreenrecords.com/collections/game-soundtracks); [Wikipedia Vinyl List, 2026](https://en.wikipedia.org/wiki/List_of_video_game_soundtracks_released_on_vinyl)).
+
+Digitally, two storefronts anchor indie OSTs:
+- **Steam Soundtracks (Jan 2020 Standalone App Overhaul):** Non-owners can buy lossless **FLAC/WAV** albums independently (`Disclosed Actual`; [Engadget, Jan 8, 2020](https://www.engadget.com/2020-01-08-steam-soundtracks-revamp.html)). Valve's February 2020 sale doubled daily OST revenue, pushing **50+ soundtracks >100K copies**, **2 >\$1M**, and *Human: Fall Flat* >500K (`Disclosed Actual`; [Steamworks Recap, Mar 27, 2020](https://store.steampowered.com/news/group/4145017/view/1698358391820072560)). Valve takes its standard **30%** (25%/20% tiers apply, crediting parent apps inside bundles; [Steamworks Finance FAQ, 2026](https://partner.steamgames.com/doc/finance/payments_salesreporting/faq)), and Chapter 14's Zukowski benchmark shows **Diamond (\$1M+) games hit 2.8% median OST attach (\$65,900 median gross)** (`Third-Party Estimate`).
+- **Bandcamp (High-Margin Direct Layer):** Takes **15% on digital** (**10% above \$5,000 trailing 12-month sales**), **10% on physical merch**, plus **4%–6% processing** (~82% average payout; `Disclosed Actual` help-center terms cited Dec 25, 2026; [Chartlex, 2026](https://www.chartlex.com/blog/money/merch-margins-musicians-2026)). **Bandcamp Fridays** (8 dates in 2026; **\$19M in 2025**, **\$120M–\$154M+ cumulative since 2020**; `Disclosed Actual` / press; [NotNoise, Nov 23, 2026](https://notnoise.co/blog/bandcamp-vs-spotify-for-artists); [OnesToWatch, Jul 22, 2026](https://onestowatch.com/live/ethical-music-alternatives-indie-labels/)) waive Bandcamp's fee (**~93%–95% artist net** after processing). Bandcamp also exports buyer email lists and **banned purely AI-generated music in January 2026** ([OnesToWatch, Jul 22, 2026](https://onestowatch.com/live/ethical-music-alternatives-indie-labels/)).
+- **Composer Legal Splits:** Most indie scores use flat buyouts for in-game use (US gameplay pays no PRO royalties), while **standalone OST sales are separate rights** (`Disclosed Actual` legal guidance; [Legal Moves Law Firm, Aug 11, 2026](https://legalmoveslawfirm.com/video-game-music-licensing/)). Spell out adaptive-stem ownership, **50/50 net OST splits** (or 100% Bandcamp carve-out for lower upfront fees), and writer's-share retention explicitly.
+
+##### Merch, Plushie, Vinyl & OST Unit Economics (`Illustrative Model`, `verify_ch21.py`)
+
+| Channel / SKU | Retail | Platform / COGS / Fees | Net Pool | Studio Split | Studio Net / Unit | % Retail | Units for \$10,000 | Upfront Risk |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Makeship Plushie** *(200 MOQ; 25% est.)* | \$29.99 | \$22.49 | \$7.50 | 100% studio | **\$7.50** | 25.0% | **1,334** | **\$0** |
+| **Youtooz Figure** *(30% of profit)* | \$29.99 | \$13.00 est. | \$16.99 | 30% profit | **\$5.10** | 17.0% | **1,962** | **\$0** |
+| **POD T-Shirt** *(Printful + Shopify)* | \$28.00 | \$11.25 + \$1.11 | \$15.64 | 100% studio | **\$15.64** | 55.9% | **640** | **\$39/mo** |
+| **Bulk Screen-Print Tee** *(500u)* | \$28.00 | \$7.00 + \$2.50 + \$1.11 | \$17.39 | 100% studio | **\$17.39** | 62.1% | **576** | **\$3,500** |
+| **Fangamer-Style Partner** *(20% est.)* | \$32.00 | \$25.60 | \$6.40 | 100% studio | **\$6.40** | 20.0% | **1,563** | **\$0** |
+| **Vinyl 2×LP OST** *(Label 50/50 net)* | \$40.00 | \$22.00 | \$18.00 | 25% *(50%×50%)* | **\$4.50** | 11.2% | **2,223** | **\$0** |
+| **Steam Soundtrack** *(30% + 15% tax/ref)* | \$9.99 | \$1.50 + \$2.55 | \$5.94 | 50% dev/comp | **\$2.97** | 29.8% | **3,365** | **\$100** |
+| **Bandcamp OST** *(<\$5K/yr: 15% + proc.)* | \$10.00 | \$1.50 + \$0.59 | \$7.91 | 50% dev/comp | **\$3.96** | 39.6% | **2,529** | **\$0** |
+| **Bandcamp OST** *(>\$5K/yr: 10% + proc.)* | \$10.00 | \$1.00 + \$0.59 | \$8.41 | 50% dev/comp | **\$4.21** | 42.0% | **2,379** | **\$0** |
+| **Bandcamp Friday OST** *(0% + proc.)* | \$10.00 | \$0.00 + \$0.59 | \$9.41 | 50% dev/comp | **\$4.71** | 47.1% | **2,126** | **\$0** |
+
+*Channel Delta (2,800 buyers = 100K base × 2.8% attach):* **Steam OST** = \$16,643 total net pool; **Bandcamp >\$5K tier** = \$23,548 (**+41.5%**); **Bandcamp Friday** = \$26,348 (**+58.3%**) (`Illustrative Model`, `verify_ch21.py`). **Best practice:** bundle Steam OST on Day 1 for impulse buyers, and point audiophiles to Bandcamp on Bandcamp Fridays.
+
+```mermaid
+xychart-beta
+    title "Studio Net Keep per Unit Sold (Illustrative Model, USD)"
+    x-axis ["Bulk Tee", "POD Tee", "Makeship", "Fangamer", "Youtooz", "BC Fri OST", "Vinyl 2LP", "BC 10pct OST", "Steam OST"]
+    y-axis "Studio Net USD per Unit" 0 --> 20
+    bar [17.39, 15.64, 7.50, 6.40, 5.10, 4.71, 4.50, 4.21, 2.97]
+```
+
+*(Figure 21.3: Pre-tax studio net USD per unit across secondary merch and soundtrack channels. Tee models assume buyer-paid shipping and 100% studio keep; OST/vinyl models assume a 50/50 dev-composer split.)*
+
+---
+
+#### 21.4 Outbound IP Licensing: Tabletop Adaptations, Comics & Hollywood Options
+
+With 100% original IP, **you become Games Workshop**—collecting MGs and royalties while external specialists fund manufacturing, distribution, and production risk.
+
+##### Breakout Tabletop & Graphic Novel Benchmarks (2020–2026)
+
+| Indie Video Game IP | Partner | Format / Award | Verified Funding / Sales | Evidence & Source |
+| :--- | :--- | :--- | :--- | :--- |
+| ***Slay the Spire: The Board Game*** *(2022)* | Contention Games | Co-op deckbuilder (funded 6 min) | **\$3,939,337** / **29,661 backers** (KS) | `Disclosed Actual` — [Kickstarter FAQ, 2026](https://www.kickstarter.com/projects/contentiongames/slay-the-spire-the-board-game/faqs?ref=aikl5n) |
+| ***Slay the Spire: Downfall*** *(2026)* | Contention Games | Expansion + base reprint | **\$7,624,941** / **38,134 backers** (KS; 45,975 w/ Gamefound) | `Disclosed Actual` — [KS Downfall FAQ, 2026](https://www.kickstarter.com/projects/contentiongames/sts-downfall/faqs?tab=prelaunch-updates) |
+| ***Dorfromantik: The Board Game*** *(2022/23)* | Pegasus Spiele | **Spiel des Jahres 2023 Winner** | **500,000 copies by Oct 2023** (+300K X-mas target); **10×–20×** SdJ lift | `Disclosed Actual` — [Wikipedia, 2026](https://en.wikipedia.org/wiki/Dorfromantik:_The_Board_Game); [BoardGameWire, Jul 14, 2025](https://boardgamewire.com/index.php/2025/07/14/co-op-designs-continue-to-dominate-board-gamings-biggest-prize-as-bomb-busters-seals-spiel-des-jahres-win/) |
+| ***Deep Rock Galactic: The Board Game*** *(2022)* | MOOD Publishing | Co-op minis + *Rival Incursion* | Base: **€2,512,409** (19,889); Exp.: **€1,387,756** (6,424) | `Disclosed Actual` — [KS Base, 2026](https://www.kickstarter.com/projects/moodpublishing/deep-rock-galactic-the-board-game/faqs); [KS Exp., 2026](https://www.kickstarter.com/projects/moodpublishing/deep-rock-galactic-rivals-and-horrors-of-hoxxes) |
+| ***Dead Cells: The Rogue-Lite Board Game*** *(2023)* | Scorpion Masqué | Co-op crawler + PureArts fig. | **CA\$1,419,572** / **11,985 backers** (KS) | `Disclosed Actual` — [Kickstarter, 2023](https://www.kickstarter.com/projects/scorpionmasque/dead-cells-the-rogue-lite-board-game?lang=es) |
+| ***Frostpunk: The Board Game*** *(2020)* | Glass Cannon Unplugged | Heavy survival + cube tower | **~\$2.3M** raised (KS) | `Third-Party Estimate` — [Kicktraq, 2026](https://www.kicktraq.com/projects/glasscannonunplugged/frostpunk-the-board-game/) |
+| ***Cult of the Lamb: The First Verse*** *(2024)* | Oni Press | Graphic novel (goal \$10K, 6 min) | **\$684,389** / **9,439 backers** (KS) | `Disclosed Actual` — [Kickstarter, 2026](https://www.kickstarter.com/projects/onipress/cult-of-the-lamb) |
+
+*Board-game royalty reality:* Tabletop licensees pay **5%–10% of wholesale net receipts** (~50% MSRP) against **\$10K–\$50K MGs** (`Third-Party Estimate`). At 7% wholesale on a \$100 box (\$50 × 0.07 = **\$3.50/unit**), 20,000 retail units yield **\$70,000** (`Illustrative Model`, `verify_ch21.py`)—never self-fulfill heavy cardboard games unless you want to become a freight company.
+
+##### Film, TV & Animation Options (*Story Kitchen*, *Immortalis*, *Iron Lung*)
+
+Hollywood's game-adaptation wave swept up indie hits—led by **Story Kitchen** (DreamWorks Animation first-look deal; [Game Developer, May 2024](https://www.gamedeveloper.com/business/story-kitchen-teams-with-dreamworks-animation-to-adapt-video-games-to-film-and-tv)), developing both a ***Vampire Survivors* animated series** and a live-action ***DREDGE* film** announced April 9, 2024 (`Disclosed Actual`; [IGN, Apr 9, 2024](https://www.ign.com/articles/dredge-film-adaptation-announced))—*neither released as of Dec 29, 2026*. Contrast two faster models: Motion Twin partnered directly with French studio **Bobbypills** and streamer **ADN** to ship 10 episodes of ***Dead Cells: Immortalis*** on **June 19, 2024** (`Disclosed Actual`; [Wikipedia, 2026](https://en.wikipedia.org/wiki/Dead_Cells)). Meanwhile, Markiplier (Mark Fischbach) bypassed studios entirely to self-finance and self-release ***Iron Lung*** (Jan 30, 2026; 3,015 domestic / 4,161 global screens), grossing **\$51,226,173 worldwide** (\$41.11M US/Canada + \$10.11M intl; \$18.19M opening) on a reported **\$3M–\$5M budget** (Fischbach cited *"a little over \$4M / just under \$5M"*; `Disclosed Actual` / tracking; [The Numbers, 2026](https://www.the-numbers.com/movie/Iron-Lung-(2026)); [Wikipedia, 2026](https://en.wikipedia.org/wiki/Iron_Lung_(film))). Do *not* extrapolate *Iron Lung* without a 39M-subscriber channel.
+
+##### Option Contracts vs. The \$0 Shopping Agreement Trap
+
+- **Paid Option-Purchase Agreement:** **\$5K–\$50K non-refundable upfront** (`Third-Party Estimate`) for 12–24 months (paid renewal at 50%–100%), exercisable at **1.5%–3.0% of production budget** (negotiated floor \$50K–\$250K, ceiling \$500K–\$1M+) plus gross-defined box-office bonuses (never rely on "net profits").
+- **Shopping Agreement (\$0 Trap):** \$0 (or \$1) upfront for exclusive rights to pitch buyers. You lose cash, lock up IP, absorb \$2.5K–\$10K legal fees, and risk burning buyer goodwill permanently if pitched poorly. **Never sign beyond 6 months without named buyers attached.**
+- **Mandatory Reservations:** (1) Carve out **all interactive, sequel, DLC, remake, VR, and tabletop rights**; (2) **automatic reversion** if unproduced at expiry (no turnaround liens); (3) retain existing **merch/OST rights** and cap founder consulting time to 2–4 hrs/month.
+
+```mermaid
+flowchart LR
+    IP["Studio-Owned Original IP (100% Equity)"] --> L1["Lane 1: Zero-Dollar Crossovers (Cosmetic Skins, Steam Bundle)"]
+    IP --> L2["Lane 2: Merch and Audio (Makeship, Fangamer, Vinyl, Bandcamp)"]
+    IP --> L3["Lane 3: Tabletop and Comics (MG + 5-10% Whsl Royalties)"]
+    IP --> L4["Lane 4: Film and TV Option (USD 5K-50K Paid Option Only)"]
+    L1 --> G["Guardrails: No Exclusive Lockup, Reserve All Game/Sequel Rights"]
+    L2 --> G
+    L3 --> G
+    L4 --> G
+```
+
+| Outbound Opportunity (`Illustrative Model`, `verify_ch21.py`) | Upfront Cash | P(Greenlight) | Upside | **Risk-Adj. EV** | Founder Hrs | **EV / Hr** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Paid Indie Film/TV Option** *(\$25K opt, \$250K floor)* | **\$25,000** | ~8% | \$250,000 | **\$45,000** | 35 | **\$1,286/hr** |
+| **Board Game License** *(\$15K MG + 7% whsl)* | **\$15,000** | ~75% | \$45,000 | **\$48,750** | 40 | **\$1,219/hr** |
+| **Comic / Graphic Novel** *(\$7.5K MG + 8% retail)* | **\$7,500** | ~80% | \$15,000 | **\$19,500** | 25 | **\$780/hr** |
+| **\$0 Steam Crossover** *(+2,143 base units @ \$7 net)* | **\$0** | ~100% | \$15,000 | **\$15,000** | 20 | **\$750/hr** |
+| **\$0 Shopping Agreement** *(TRAP)* | **\$0** | ~4% | \$150,000 | **\$6,000** | 30 | **\$200/hr** |
+
+*(Excludes \$2,500–\$10,000 entertainment-attorney fees, which turn small \$0 shopping deals **cash-negative**.)*
+
+---
+
+#### 21.5 Copyable 1-Page Mutual Zero-Dollar Indie Crossover MOU Checklist & Decision Matrix
+
+##### A. Ready-to-Copy Mutual \$0 Indie Crossover MOU Checklist
+
+```markdown
+# MUTUAL ROYALTY-FREE INDIE CROSSOVER MEMORANDUM (CHECKLIST)
+
+1. PARTIES & TITLES
+   - Studio A: [Legal Entity] — Game A: [Title / Steam AppID]
+   - Studio B: [Legal Entity] — Game B: [Title / Steam AppID]
+   - Single Point of Contact (1 Dev + 1 PR per studio)
+
+2. LIMITED, NON-EXCLUSIVE, ROYALTY-FREE GRANT
+   - Consideration: Mutual promotional cross-visibility ("$0 cash / 0% royalty").
+   - Permitted Use: Approved Exhibit A cameo assets inside [Game A / Game B] +
+     tied trailers, key art, Steam News, and social posts only.
+   - Ownership: Each party retains 100% IP rights in its characters, trademarks,
+     logos, music, and derivative cameo skins.
+   - Prohibitions: NO paid standalone DLC (without annex), NO physical merch/vinyl,
+     NO NFTs/blockchain, NO generative-AI training or AI edits of partner art.
+
+3. SCOPE DISCIPLINE (EXHIBIT A — ANTI-BLOAT)
+   - Game A adds: [1 cosmetic skin / card face / hat / pet — NO custom physics]
+   - Game B adds: [1 cosmetic prop / painting / fish / weapon reskin]
+   - Reference pack (layered PNGs, vector logo, hex palette) due: [DATE].
+   - Approval SLA: ONE consolidated review within [5–10] business days;
+     silence = deemed approved for release.
+
+4. TERM, PERPETUITY & EXIT SAFETY
+   - Term: Perpetual inside [Game A / Game B] (including ports/remasters on same
+     AppID); if fixed-term, existing buyers permanently keep claimed content.
+   - Takedown Trigger: Material breach only, with [30-day] written cure window.
+
+5. LAUNCH & STEAM BUNDLE AUTHORIZATION
+   - Coordinated Launch: [YYYY-MM-DD HH:MM UTC] (avoid Next Fest / Major Sales).
+   - Reciprocal Promo: 1 Steam News post, 1 trailer/GIF share, 1 Discord ping.
+   - Steam Multi-Developer Bundle (Check ONE):
+     [ ] YES — Authorized Complete-The-Set Steam Bundle (X% off), [START]–[END]
+         (confirm Steamworks partner permissions 14+ days pre-launch).
+     [ ] NO — Update-only cross-promo.
+```
+
+##### B. Secondary-IP Revenue Decision Matrix
+
+| Studio Stage | **DO NOW** | **WAIT / CONDITIONAL** | **AVOID** |
+| :--- | :--- | :--- | :--- |
+| **Pre-Launch / `<10K` Wishlists** | Build 100% original (or public-domain) IP; Day-1 **Steam OST + Supporter Pack** bundle; pitch **\$0 cosmetic peer cameos**. | Makeship *only* if mascot breaks out (>50K wishlists). | Paid inbound MGs; DIY bulk merch boxes; \$0 shopping agreements. |
+| **Modest Hit (10K–75K units)** | **1–2 cosmetic \$0 crossovers** + Steam Bundle; **Bandcamp OST** (Bandcamp Fridays); 1 Makeship test if Discord polls >500 buyers. | Zero-upfront vinyl LP or comic via specialist label/publisher. | Mechanical crossovers that spawn bugs; self-fulfilled board games; POD expecting huge profit. |
+| **Breakout Hit (100K–1M+ units)** | **Fangamer / publisher merch line**; **board game license** (proven partner + MG); vinyl box set; **`Friends of Jimbo`–style** crossover hub + **paid option (\$25K–\$50K+)**. | Prestige inbound DLC (*Return to Castlevania* play) with base-engine leverage. | Signing away interactive/sequel/merch rights in film deals; open-ended approvals. |
+| **AA / Work-for-Hire Studio** | Cost-covered milestones + deemed-approval timers on *Warhammer*/publisher IP; fund 1 **internal original-IP prototype**. | Sequel/co-pub IP share bonuses (*Belmont's Curse* path). | Betting 100% of headcount on stacked 18% licensor + 35%+ pub deals with uncapped MGs. |
+
+---
+
+#### References
+
+1. [Games Workshop Group PLC — Results for the 52 Week Period Ended 31 May 2026 (RNS 0617O, Jul 28, 2026)](https://www.londonstockexchange.com/en/news/article/GAW/results-for-the-52-week-period-ended-31-may-2026/17708292)
+2. [Games Workshop Investor Relations — Half-Year Trading Update (Dec 8, 2026)](https://investor.games-workshop.com/news-posts/tradingupdate081226)
+3. [Games Workshop Investor Relations — Trading Statements Archive (FY2023/24–FY2025/26)](https://investor.games-workshop.com/category/trading-statements)
+4. [Games Workshop Group PLC — 2025 Annual Report & Amazon Agreement Summary (LSE, Jul 2025)](https://www.londonstockexchange.com/en/news/article/GAW/annual-report/17155836)
+5. [Wargamer — The Best Warhammer 40k Games (Dec 22, 2026)](https://www.wargamer.com/warhammer-40k/games)
+6. [Steam News / Owlcat Games — Warhammer 40,000: Rogue Trader 2 Million Copies Sold (Jun 24, 2026)](https://store.steampowered.com/news/app/2186680/view/702146248223752425)
+7. [Game Developer — Owlcat's Warhammer 40K: Rogue Trader Sells 1 Million Copies (Jan 21, 2025)](https://www.gamedeveloper.com/business/owlcat-s-warhammer-40k-rogue-trader-sells-1-million-copies)
+8. [Raijin.gg — Warhammer 40,000: Boltgun Steam Stats & Estimates (Dec 27, 2026)](https://raijin.gg/app/2005010/Warhammer_40000_Boltgun)
+9. [Steam Revenue Calculator — Warhammer 40,000: Boltgun Boxleiter Estimate (2026)](https://steam-revenue-calculator.com/app/2005010/warhammer-40000:-boltgun)
+10. [Auroch Digital — Warhammer Survivors Official FAQ (Nov 10, 2026)](https://aurochdigital.com/warhammer-survivors-faq)
+11. [PC Gamer — Warhammer 40,000: Boltgun Studio Announces Major Layoffs (Oct 27, 2026)](https://www.pcgamer.com/gaming-industry/warhammer-40-000-boltgun-studio-announces-major-layoffs-then-quickly-deletes-the-announcement/)
+12. [Inven Global — Boltgun 2 Developer Lays Off 25% of Staff Despite Critical Success (Oct 26, 2026)](https://www.invenglobal.com/articles/27738/warhammer-40000-boltgun-2-developer-lays-off-25-of-staff-despite-critical-success)
+13. [CGMagazine — Dead Cells: Return to Castlevania Review & MSRP (Mar 6, 2023)](https://www.cgmagonline.com/review/game/dead-cells-return-to-castlevania-pc/)
+14. [Game Developer — Dead Cells Has Topped 10 Million Sales Worldwide (Jun 5, 2023)](https://www.gamedeveloper.com/business/dead-cells-has-topped-10-million-sales-worldwide)
+15. [Konami Official News — Castlevania: Belmont's Curse Announcement (2026)](https://www.konami.com/games/us/en/topics/3097/)
+16. [Wikipedia — Castlevania: Belmont's Curse (2026 Release Record)](https://en.wikipedia.org/wiki/Castlevania:_Belmont%27s_Curse)
+17. [Steam / poncle — Vampire Survivors: Ode to Castlevania Announcement (Oct 21, 2024)](https://steamcommunity.com/ogg/1794680/announcements/detail/4511009460906765212)
+18. [Rogue Ranker — Vampire Survivors: Ode to Castlevania DLC Guide (2026)](https://rogueranker.com/vampire-survivors-ode-to-castlevania/)
+19. [GamesIndustry.biz — Owlcat Games Profile & Pathfinder Origins (2025)](https://www.gamesindustry.biz/companies/owlcatgames)
+20. [Funko, Inc. Form 10-K — License Terms & Average Royalty Rates (EDGAR, 2023)](https://content.edgar-online.com/ExternalLink/EDGAR/0001704711-23-000008.html?hash=082ee9d2e36d1d626fc080efd00b70741d1ab0eb814f548f229a678d4eb33fe7&dest=ex-10352022_htm)
+21. [Wikipedia — Friday the 13th: The Game Discontinuation & Delisting (2026)](https://en.wikipedia.org/wiki/Friday_the_13th:_The_Game)
+22. [GameSpot — Dead by Daylight Delistings Continue (Chucky, Oct 23, 2026)](https://www.gamespot.com/articles/dead-by-daylight-delistings-continue-as-developer-reveals-it-must-fk-with-the-chuck/)
+23. [Wikipedia — Dead by Daylight Licensed Content Removals (2026)](https://en.wikipedia.org/wiki/Dead_by_Daylight)
+24. [Push Square — Dave the Diver's Godzilla & Ichiban DLCs Delisting Dec 31, 2026 (Dec 9, 2026)](https://www.pushsquare.com/news/2026/12/dave-the-divers-godzilla-dlc-free-before-ps5-delisting)
+25. [Wikipedia — Balatro (*Friends of Jimbo* Packs 1–4 Roster, 2026)](https://en.wikipedia.org/wiki/Balatro)
+26. [PC Gamer — Balatro Friends of Jimbo Pack 2 & Studio Interviews (Oct 24, 2024)](https://www.pcgamer.com/games/card-games/balatro-adds-new-card-backs-from-stardew-valley-cyberpunk-2077-slay-the-spire-and-binding-of-isaac-and-theyre-all-free/)
+27. [TechRadar — Balatro Friends of Jimbo 4 & Game Pass Launch (Feb 25, 2025)](https://www.techradar.com/gaming/balatro-is-now-available-on-xbox-game-pass-and-its-latest-free-update-adds-assassins-creed-fallout-and-civilization-crossovers)
+28. [Saving Content — Dead Cells: Everyone is Here Vol. 1 Press Release (Nov 22, 2021)](https://www.savingcontent.com/2021/11/22/the-everyone-is-here-free-update-for-dead-cells-adds-weapons-and-skins-from-your-favorite-indie-gems-and-it-arrives-today/)
+29. [Steam News / Evil Empire — Everyone is Here Vol. II & Steam Bundle (Nov 7, 2022)](https://store.steampowered.com/news/app/588650/view/3385044600557418089)
+30. [Games Press — Terraria & Core Keeper Crossover Announcement (Sep 22, 2022)](https://www.gamespress.com/Terraria-Core-Keeper-collide-in-slime-tastic-new-crossover-update)
+31. [Steam News — Core Keeper & Terraria Crossover Live (Sep 26, 2022)](https://store.steampowered.com/news/app/1621690/view/5376757832853043527)
+32. [berrybyte Wiki — Palworld Update History (*Tides of Terraria*, Dec 15, 2026)](https://berrybyte.net/wiki/games/palworld/update-history)
+33. [BisectHosting — Steam Winter Sale 2026 (*Terraria Bigger & Boulder*, Dec 28, 2026)](https://www.bisecthosting.com/blog/steam-winter-sale-2026-biggest-games-best-deals-discounts-list-dates)
+34. [GameSpot — Dave the Diver × DREDGE Free DLC Announcement (Dec 8, 2023)](https://www.gamespot.com/articles/dave-the-diver-getting-free-dredge-collab-dlc-this-december/1100-6519828/)
+35. [Steamworks Documentation — Reporting and Payments FAQ (2026)](https://partner.steamgames.com/doc/finance/payments_salesreporting/faq)
+36. [Makeship — Creator Terms of Service (2026)](https://www.makeship.com/creator-terms-of-service)
+37. [Toontown: Corporate Clash — Makeship Plushie & Keychain Terms (Jun 30, 2026)](https://corporateclash.net/news/article/176)
+38. [Fundpop — Kickstarter Fees Calculator 2026 (Makeship Share Comparison)](https://fundpop.co/calculators/kickstarter-fees)
+39. [Forbes — Youtooz: Holding the Internet's Creators and Memes in Your Hand (Jun 24, 2021)](https://www.forbes.com/sites/jacksonweimer/2021/06/24/youtooz-holding-the-internets--creators-and-memes-in-your-hand/)
+40. [Wikipedia — Youtooz Revenue & Company Overview (2026)](https://en.wikipedia.org/wiki/Youtooz)
+41. [Fangamer — Undertale Official Curated Merch Storefront (2026)](https://www.fangamer.com/collections/undertale)
+42. [GemPages — Top 100 Shopify Game Stores (*Devolver Digital*, *Fangamer*, Nov 17, 2024)](https://gempages.net/blogs/shopify/shopify-game-stores)
+43. [Chartlex — Music Merch Margins 2027: Printful, Bulk & Bandcamp Fees (verified Dec 25, 2026)](https://www.chartlex.com/blog/money/merch-margins-musicians-2026)
+44. [Black Screen Records — Video Game Vinyl Soundtracks Catalog (2026)](https://blackscreenrecords.com/collections/game-soundtracks)
+45. [Wikipedia — List of Video Game Soundtracks Released on Vinyl (2026)](https://en.wikipedia.org/wiki/List_of_video_game_soundtracks_released_on_vinyl)
+46. [Engadget — Steam Soundtracks Standalone Revamp (Jan 8, 2020)](https://www.engadget.com/2020-01-08-steam-soundtracks-revamp.html)
+47. [Steamworks News — Winter Recap: Soundtracks Get a Remix (Mar 27, 2020)](https://store.steampowered.com/news/group/4145017/view/1698358391820072560)
+48. [OnesToWatch — Bandcamp Fridays 2026 & AI Music Ban (Jul 22, 2026)](https://onestowatch.com/live/ethical-music-alternatives-indie-labels/)
+49. [NotNoise — Bandcamp vs. Spotify for Artists (Nov 23, 2026)](https://notnoise.co/blog/bandcamp-vs-spotify-for-artists)
+50. [Legal Moves Law Firm — Video Game Music Licensing, Copyright & Rights Explained (Aug 11, 2026)](https://legalmoveslawfirm.com/video-game-music-licensing/)
+51. [Kickstarter — Slay the Spire: The Board Game (2022 FAQ & Funding Total)](https://www.kickstarter.com/projects/contentiongames/slay-the-spire-the-board-game/faqs?ref=aikl5n)
+52. [Kickstarter — Slay the Spire: Downfall Expansion (2026 FAQ & Funding Total)](https://www.kickstarter.com/projects/contentiongames/sts-downfall/faqs?tab=prelaunch-updates)
+53. [Wikipedia — Dorfromantik: The Board Game (SdJ 2023 & Sales)](https://en.wikipedia.org/wiki/Dorfromantik:_The_Board_Game)
+54. [BoardGameWire — Spiel des Jahres Sales Multiplier Interview (Jul 14, 2025)](https://boardgamewire.com/index.php/2025/07/14/co-op-designs-continue-to-dominate-board-gamings-biggest-prize-as-bomb-busters-seals-spiel-des-jahres-win/)
+55. [Kickstarter — Deep Rock Galactic: The Board Game (2022 FAQ & Total)](https://www.kickstarter.com/projects/moodpublishing/deep-rock-galactic-the-board-game/faqs)
+56. [Kickstarter — Deep Rock Galactic: Rival Incursion & Horrors of Hoxxes](https://www.kickstarter.com/projects/moodpublishing/deep-rock-galactic-rivals-and-horrors-of-hoxxes)
+57. [Kickstarter — Dead Cells: The Rogue-Lite Board Game (2023)](https://www.kickstarter.com/projects/scorpionmasque/dead-cells-the-rogue-lite-board-game?lang=es)
+58. [Kicktraq — Frostpunk: The Board Game Campaign Archive (2026)](https://www.kicktraq.com/projects/glasscannonunplugged/frostpunk-the-board-game/)
+59. [Kickstarter — Cult of the Lamb: The First Verse (Oni Press, 2024)](https://www.kickstarter.com/projects/onipress/cult-of-the-lamb)
+60. [Game Developer — Story Kitchen Teams with DreamWorks Animation (May 2024)](https://www.gamedeveloper.com/business/story-kitchen-teams-with-dreamworks-animation-to-adapt-video-games-to-film-and-tv)
+61. [IGN — Dredge Film Adaptation Announced (Apr 9, 2024)](https://www.ign.com/articles/dredge-film-adaptation-announced)
+62. [Wikipedia — Dead Cells (*Immortalis* Animated Series, 2026)](https://en.wikipedia.org/wiki/Dead_Cells)
+63. [The Numbers — Iron Lung (2026) Box Office & Financial Information](https://www.the-numbers.com/movie/Iron-Lung-(2026))
+64. [Wikipedia — Iron Lung (2026 Film Budget & Self-Distribution)](https://en.wikipedia.org/wiki/Iron_Lung_(film))
+
+
+---
+
+## Part VI: Empirical Campaign Case Studies & Cautionary Commercial Postmortems
 
 ### Case Study 1: Balatro (2024) & Slay the Spire (2019) — Iterative Demo Loops, Streamer Contagion & Global Multi-Platform Tails
 
@@ -5387,9 +8139,9 @@ Before locking your launch date, booth deposit, or publishing contract, run thes
 
 ---
 
-## Part VI: The Small Indie Team Commercial Playbook, 25-Point GTM Rubric & Master Bibliography
+## Part VII: The Small Indie Team Commercial Playbook, 25-Point GTM Rubric & Master Bibliography
 
-### Chapter 16: The Small Indie Team Playbook (1–5 Devs, \$0–\$50K Budget) — 24-Month Go-To-Market Roadmap, Weekly Time Budget & Launch Operations
+### Chapter 22: The Small Indie Team Playbook (1–5 Devs, \$0–\$50K Budget) — 24-Month Go-To-Market Roadmap, Weekly Time Budget & Launch Operations
 
 > **Provenance & Epistemic Scope Note:** This chapter is designed as a tear-out operational manual for 1–5 person indie studios operating without a dedicated marketing hire. All external platform rules, review lead times, discount cooldowns, fee structures, and survey benchmarks are tagged **`Disclosed Actual`** (official Valve documentation, studio disclosures, or vendor published rate cards) or **`Third-Party Estimate`** (industry surveys and market-tracking analyses). All worked dollar budgets, weekly time allocations, breakeven projections, and scoring templates are explicitly tagged **`Illustrative Model`** so teams can swap in their own headcount, burn rate, and local contractor quotes without confusing planning assumptions with guaranteed market outcomes.
 
@@ -5977,21 +8729,21 @@ No single indie game should be financed in a way that turns a median commercial 
 
 ---
 
-### Part VI: Executive Synthesis, 25-Point Commercial & GTM Readiness Rubric & Master Consolidated Bibliography
+### Part VII: Executive Synthesis, 25-Point Commercial & GTM Readiness Rubric & Master Consolidated Bibliography
 
-This closing chapter synthesizes the empirical evidence, convention economics, showcase pricing, creator outreach telemetry, publishing contract waterfalls, monetization architectures, storefront integrity & AI-slop economics, localization math, and 2024–2026 campaign postmortems assembled across Chapters 1 through 21 into three durable operational tools:
+This closing chapter synthesizes the empirical evidence, convention economics, showcase pricing, creator outreach telemetry, publishing contract waterfalls, monetization architectures, storefront integrity & AI-slop economics, crowdfunding/EA/regional/porting/tail/IP lifecycle playbooks, localization math, and 2024–2026 campaign postmortems assembled across Chapters 1 through 27 into three durable operational tools:
 
 1. **Twelve Empirical Laws of Indie Game Marketing, Monetization & Publishing** — durable principles that survived the 2024–2026 storefront crowding wave, AI-slop surge, late-2026 Valve/Nintendo/Sony policy crackdowns, and the indie publishing contraction.
 2. **The 25-Point (100-Point) Commercial & Go-To-Market Readiness Rubric** — a behaviorally anchored pre-launch scoring system (five pillars × five 0–4 criteria), six red-flag commercial kill-switches, calibrated decision bands, and benchmark score profiles from real case studies.
-3. **Master Consolidated & Categorized Bibliography** — all **720 unique, deduplicated sources** cited across Chapters 1–21, organized into five research domains for direct verification and ongoing reference.
+3. **Master Consolidated & Categorized Bibliography** — all **1,039 unique, deduplicated sources** cited across Chapters 1–27, organized into five research domains for direct verification and ongoing reference.
 
-> **Late-2026 Platform Volatility Note:** Research in this monograph reflects primary sources verified through December 28, 2026, including Valve's February 2025 Steamworks ban on in-game paid/rewarded advertising models, Valve's September 29, 2026 pause on curated Daily/Midweek/Weekend Deals ahead of personalized algorithmic discovery, Valve's late-November / December 1, 2026 announcement cancelling the February 2027 edition of Steam Next Fest (plus the December 22, 2026 policy update restricting third-party Next Fest replacement events; next scheduled edition: June 14–21, 2027), Sony's January–June 2026 PlayStation Store shovelware purges, and Nintendo's December 14, 2026 eShop content guidelines taking effect January 6, 2027. Always confirm active storefront rules, cooldowns, and submission queues prior to locking a launch window.
+> **Late-2026 Platform Volatility Note:** Research in this monograph reflects primary sources verified through December 29, 2026, including Valve's February 2025 Steamworks ban on in-game paid/rewarded advertising models, Nintendo's May 1, 2025 eShop revenue-ranking shift, the Nintendo Switch 2 launch transition (June 2025), Valve's September 29, 2026 pause on curated Daily/Midweek/Weekend Deals ahead of personalized algorithmic discovery, Valve's late-November / December 1, 2026 announcement cancelling the February 2027 edition of Steam Next Fest (plus the December 22, 2026 policy update restricting third-party Next Fest replacement events; next scheduled edition: June 14–21, 2027), Sony's January–June 2026 PlayStation Store shovelware purges, and Nintendo's December 14, 2026 eShop content guidelines taking effect January 6, 2027. Always confirm active storefront rules, cooldowns, and submission queues prior to locking a launch window.
 
 ---
 
 #### 1. Twelve Empirical Laws of Indie Game Marketing, Monetization & Publishing
 
-Across 720 primary and secondary sources, 45 benchmarked campaigns and venues, and 12 deep-dive case studies/postmortems spanning 2016–2026, twelve repeatable laws separate commercially sustainable small indie studios (1–5 developers) from projects that stall below visibility thresholds—or get wiped off storefronts:
+Across 1,039 primary and secondary sources, 60 benchmarked campaigns and venues, and 12 deep-dive case studies/postmortems spanning 2016–2026, twelve repeatable laws separate commercially sustainable small indie studios (1–5 developers) from projects that stall below visibility thresholds—or get wiped off storefronts:
 
 ##### Law 1: Marketing Multiplies Product-Market Fit; It Cannot Invent It
 In a storefront clearing more than 21,000 releases in 2025 and **34,917 Steam releases in 2026** (SteamDB snapshot), roughly half of paid games fail to clear 10 reviews, while the top ~3% reaching 1,000+ reviews capture the overwhelming majority of revenue ([Chapter 1](#chapter-1-the-empirical-economics-of-indie-game-discovery-20162026-power-laws-storefront-crowding-product-market-fit), [Chapter 15](#chapter-15-the-economics-of-ai-slop-shovelware-mills-deceptive-techniques-quantity-spam-pls-storefront-loopholes-dark-patterns-platform-crackdowns)). Neither a `\$250,000` Summer Game Fest trailer slot nor a `\$15,000` consumer expo booth rescues a derivative genre entry with weak visual readability or sluggish first-ten-minute feel. High-performing campaigns (*Balatro*, *Manor Lords*, *Lethal Company*, *ANIMAL WELL*, *Mouthwashing*, *Vampire Survivors*) all achieved strong hook clarity *before* scaling spend.
@@ -6000,7 +8752,7 @@ In a storefront clearing more than 21,000 releases in 2025 and **34,917 Steam re
 On Steam, a game's **first five tags**, 231×87 px capsule legibility, short description hook, and first-five-second gameplay trailer silently govern every recommendation surface (`Discovery Queue`, `More Like This`, `Popular Upcoming`, and seasonal events) ([Chapter 2](#chapter-2-storefront-algorithms-steam-visibility-mechanics-high-converting-store-page-architecture)). Mis-tagging an atmospheric action-strategy game or leaning on low-hit-rate pure tags (`2D Platformer` at ~0.18% to 1,000 reviews vs. hybridized `Roguelite`, `City Builder`, `Co-op`, or `Strategy` ecosystems) permanently depresses organic impression volume.
 
 ##### Law 3: Playable Demos & Tiered Playtests Are the Highest-Leverage Marketing Assets Available
-Valve's July 2024 standalone demo app overhaul—giving demos separate review scores, dedicated store pages, and a wishlist email blast—transformed demos from launch-week afterthoughts into repeatable acquisition engines ([Chapter 3](#chapter-3-playable-marketing-tiered-steam-playtests-standalone-demo-pages-the-steam-next-fest-playbook)). With Next Fest crowding exceeding 3,500–7,300+ demos across 2026 editions (pushing whole-field median wishlist gains down near ~200 in GameDiscoverCo's Feb 2026 estimate vs. ~806 among self-selected respondents in Chris Zukowski's survey), entering Next Fest *cold* is a losing strategy. Launching a standalone demo and tiered Steam Playtest (VIP → newsletter → Discord → open) months ahead converts creators and algorithmic velocity *before* your single festival shot.
+Valve's July 2024 standalone demo app overhaul—giving demos separate review scores, dedicated store pages, and a wishlist email blast—transformed demos from launch-week afterthoughts into repeatable acquisition engines ([Chapter 3](#chapter-3-playable-marketing-tiered-steam-playtests-standalone-demo-pages-the-steam-next-fest-playbook)). With Next Fest crowding exceeding 3,500–7,300+ demos across 2026 editions (pushing whole-field median wishlist gains down near ~200 in GameDiscoverCo's Feb 2026 estimate vs. ~806 among self-selected respondents in Chris Zukowski's survey), entering Next Fest *cold* is a losing strategy. Launching a standalone demo and tiered Steam Playtest (VIP → newsletter → Discord → open) months ahead converts creators and algorithmic velocity *before* your single festival shot. And never confuse Early Access with crowdfunding ([Chapter 16](#chapter-16-crowdfunding-pledge-managers-community-funding-kickstarter-backerkit-gamefound-patreon-physical-fulfillment-math), [Chapter 17](#chapter-17-early-access-vs-straight-to-10-lifecycle-economics-genre-fit-matrices-visibility-choreography-pricing-ramps-the-10-multiplier)): reserve EA strictly for systemic, replayable genres.
 
 ##### Law 4: Never Self-Fund a Raw B2C Expo Booth Expecting Direct Wishlist ROI
 Once booth space, mandatory union labor/drayage (e.g., Boston BCEC/Menino Center Freeman handling benchmarks), power/Wi-Fi drops, hotels, flights, hardware, and lost development sprints are summed, a modest North American or European consumer booth routinely costs **\$5,000–\$25,000+** (`Disclosed Actual` / `Illustrative Model`, [Chapter 4](#chapter-4-the-cold-math-of-physical-conventions-b2c-consumer-expos-vs-b2b-trade-venues-hidden-drayage-costs-roi-modeling)). Against typical floor captures of 100–800 wishlists, effective cost per wishlist often lands at **\$10–\$50+**—an order of magnitude worse than digital creator seeding. Reserve physical attendance for: (1) **free or heavily subsidized curated booths** (`PAX Rising`, `Tokyo Game Show SELECTED INDIE 80`, `Super MAGFest MIVS`, `Day of the Devs`, `gamescom latam` kiosks, national delegations at `Gamescom Indie Arena Booth`), or (2) **high-intent B2B floor walks** (`GDC`, `Gamescom dev`, `Nordic Game`, `Taipei Game Show B2B`) targeting publishers, scouts, funding bodies, and press appointments.
@@ -6009,19 +8761,19 @@ Once booth space, mandatory union labor/drayage (e.g., Boston BCEC/Menino Center
 Reported main-show trailer buys at Summer Game Fest (**\$250K–\$550K** per 1–2.5 min) and The Game Awards (**\$450K–\$1M+**) are economically unreachable—and structurally negative ROI—for almost every indie team ([Chapter 7](#chapter-7-digital-showcases-steam-themed-festivals-on-floor-booth-execution-free-curation-vs-pay-to-play-traps)). Meanwhile, free curated broadcasts (`Day of the Devs`, `Wholesome Direct`, `The Triple-i Initiative` flat at-cost model, `Six One Indie`, `Latin American Games Showcase`, `Women-Led Games`) and Valve's **official Steam themed fests** deliver targeted genre intent without burning studio runway. Conversely, beware "free submission" third-party virtual festivals that upsell **\$3,000–\$7,000+** packages without guaranteed official Steam featuring.
 
 ##### Law 6: Organic Mid-Tier YouTube VODs & Clip-Native Co-op Beats Paid Hype & Dev Echo Chambers
-Cold-posting `#ScreenshotSaturday` clips on X to fellow developers generates vanity likes with near-zero buyer conversion ([Chapter 8](#chapter-8-empirical-marketing-channel-audit-20242026-high-leverage-multipliers-vs-cargo-cult-busywork)). Empirical breakouts rely on **YouTube variety VODs** (persistent algorithmic search tails from genre specialists), **Twitch synchronous social loops** (for proximity-voice co-op and horror), and **short-form vertical video** only when the first 1.5 seconds communicate an unmistakable visual premise ([Chapter 9](#chapter-9-content-creators-youtube-vs-twitch-dynamics-key-distribution-hygiene-press-kits-pr-execution), [Chapter 10](#chapter-10-short-form-video-tiktokreelsshorts-reddit-owned-emaildiscord-funnels-paid-user-acquisition-math)). As *Balatro* proved, one organic mid-July creator discovery (Northernlion) drove an 11.7× month-over-month wishlist surge, far outperforming a staged six-streamer tournament ([Case Study 1](#case-study-1-balatro-2024-slay-the-spire-2019-iterative-demo-loops-streamer-contagion-global-multi-platform-tails)).
+Cold-posting `#ScreenshotSaturday` clips on X to fellow developers generates vanity likes with near-zero buyer conversion ([Chapter 8](#chapter-8-empirical-marketing-channel-audit-20242026-high-leverage-multipliers-vs-cargo-cult-busywork)). Empirical breakouts rely on **YouTube variety VODs** (persistent algorithmic search tails from genre specialists), **Twitch synchronous social loops** (for proximity-voice co-op and horror), and **short-form vertical video** only when the first 1.5 seconds communicate an unmistakable visual premise ([Chapter 9](#chapter-9-content-creators-youtube-vs-twitch-dynamics-key-distribution-hygiene-press-kits-pr-execution), [Chapter 10](#chapter-10-short-form-video-tiktokreelsshorts-reddit-owned-emaildiscord-funnels-paid-user-acquisition-math)). In China and APAC, **Bilibili**, **Heybox (`小黑盒`)**, **Douyin**, and **RedNote (`小红书`)** replace Western video ecosystems ([Chapter 18](#chapter-18-regional-market-playbooks-china-steam-global-vs-isbn-bilibili-xiaoheihe-rednote-japan-korea-ppp-pricing-arbitrage)). As *Balatro* proved, one organic mid-July creator discovery (Northernlion) drove an 11.7× month-over-month wishlist surge, far outperforming a staged six-streamer tournament ([Case Study 1](#case-study-1-balatro-2024-slay-the-spire-2019-iterative-demo-loops-streamer-contagion-global-multi-platform-tails)).
 
 ##### Law 7: Paid User Acquisition Rarely Clears Day-1 Breakeven for \$15–\$20 Premium PC Games
 Because Steam lacks native pixel attribution for paid ad checkouts (leaving 72-hour login/UTM gaps) and 2026 paid ad CPWs frequently range from **\$1.50–\$5.00+**, buying wishlists before proving high organic conversion is usually cash-negative ([Chapter 10](#chapter-10-short-form-video-tiktokreelsshorts-reddit-owned-emaildiscord-funnels-paid-user-acquisition-math)). At a \$19.99 sticker price, blended net developer cash after refunds, VAT, regional PPP, and Valve's 30% cut is roughly **\$9.27–\$12.00** (`Illustrative Model`), meaning 10%–15% first-month wishlist conversion produces only **\$0.93–\$1.80** in expected Week-1 net revenue per wishlist. Paid ads only pencil out to *pour gasoline* on an already-converting demo/launch beat—never to start the fire.
 
 ##### Law 8: Publishing Risk Is Asymmetric—Protect Cash Flow, IP, & Counterparty Contingencies
-The 2024–2025 restructurings at Humble Games, Annapurna Interactive, and Private Division underscored that counterparty risk is real even at prestige labels ([Chapter 11](#chapter-11-publishing-models-in-2026-self-publishing-vs-indie-publishers-micro-funds-cultural-grants-pitching), [Case Study 5](#case-study-5-cautionary-postmortems-brigadors-relaunch-rescue-mimimis-budget-ceiling-publisher-restructurings-convention-money-pits)). Small teams should systematically pursue **non-dilutive regional grants and tax credits** first, evaluate recoup-free or soft-recoup structures (`Hooded Horse`'s 65/35 no-recoup standard, `Outersloth`'s capped 7-year terms, `Indie Fund`'s 2×/2-yr cap) alongside traditional 100%-recoup deals, **never** sign cross-collateralization, perpetual IP/sequel locks, or uncapped internal-overhead recoup padding, and always retain independent specialized video game counsel ([Chapter 12](#chapter-12-anatomy-of-a-publishing-contract-recoup-waterfalls-no-recoup-alternatives-ip-retention-12-predatory-red-flags)).
+The 2024–2025 restructurings at Humble Games, Annapurna Interactive, and Private Division underscored that counterparty risk is real even at prestige labels ([Chapter 11](#chapter-11-publishing-models-in-2026-self-publishing-vs-indie-publishers-micro-funds-cultural-grants-pitching), [Case Study 5](#case-study-5-cautionary-postmortems-brigadors-relaunch-rescue-mimimis-budget-ceiling-publisher-restructurings-convention-money-pits)). Small teams should systematically pursue **non-dilutive regional grants and tax credits** first, evaluate recoup-free or soft-recoup structures (`Hooded Horse`'s 65/35 no-recoup standard, `Outersloth`'s capped 7-year terms, `Indie Fund`'s 2×/2-yr cap) alongside traditional 100%-recoup deals, **never** sign cross-collateralization, perpetual IP/sequel locks, or uncapped internal-overhead recoup padding, and always retain independent specialized video game counsel ([Chapter 12](#chapter-12-anatomy-of-a-publishing-contract-recoup-waterfalls-no-recoup-alternatives-ip-retention-12-predatory-red-flags)). Similarly, scrutinize crowdfunding fulfillment exposure and zero-dollar IP option traps before signing ([Chapter 16](#chapter-16-crowdfunding-pledge-managers-community-funding-kickstarter-backerkit-gamefound-patreon-physical-fulfillment-math), [Chapter 21](#chapter-21-ip-licensing-zero-dollar-indie-crossovers-merchandising-transmedia-royalty-stacks-friends-of-jimbo-makeship-ost-economics)).
 
-##### Law 9: Long-Tail Economics Are Won Through Localization, Pricing Discipline & Peer Bundles
-Underpricing a deep 15-hour genre game at \$4.99 forces 4× the unit volume of a \$19.99 launch to hit the exact same net revenue (`~31,810` vs. `~7,940` units for `\$100K` net in our `Illustrative Model`, [Chapter 13](#chapter-13-pricing-psychology-discounting-ladders-peer-steam-bundles-localization-roi-consoles-subscription-economics)). Protect your launch anchor price, step down gradually along Steam's 30-day cooldown ladder (triggering the **≥20% wishlist email blast**), localize your **store page first** and prioritize **Simplified Chinese** (frequently 20%–35%+ of strategy/roguelite/deckbuilder audiences alongside English, German, Japanese, Korean, French, Spanish, and Brazilian Portuguese), and stack **Complete-The-Set peer bundles** with non-competing same-genre indie developers for permanent zero-cost cross-discovery.
+##### Law 9: Long-Tail Economics Are Won Through Localization, Pricing Discipline, Multi-Platform Tails & Peer Bundles
+Underpricing a deep 15-hour genre game at \$4.99 forces 4× the unit volume of a \$19.99 launch to hit the exact same net revenue (`~31,810` vs. `~7,940` units for `\$100K` net in our `Illustrative Model`, [Chapter 13](#chapter-13-pricing-psychology-discounting-ladders-peer-steam-bundles-localization-roi-consoles-subscription-economics)). Protect your launch anchor price, step down gradually along Steam's 30-day cooldown ladder (triggering the **≥20% wishlist email blast**), localize your **store page first** and prioritize **Simplified Chinese** ([Chapter 18](#chapter-18-regional-market-playbooks-china-steam-global-vs-isbn-bilibili-xiaoheihe-rednote-japan-korea-ppp-pricing-arbitrage)), stack **Complete-The-Set peer bundles** and zero-dollar indie crossovers ([Chapter 21](#chapter-21-ip-licensing-zero-dollar-indie-crossovers-merchandising-transmedia-royalty-stacks-friends-of-jimbo-makeship-ost-economics)), sequence console/Switch 2/physical runs after Steam validation ([Chapter 19](#chapter-19-console-porting-certification-handhelds-physical-editions-lotchecktrcxr-traps-steam-deck-switch-2-collector-run-pls)), and coordinate Update Visibility Rounds + modding/UGC ecosystems post-launch ([Chapter 20](#chapter-20-post-launch-tail-operations-premium-live-ops-ugcmodding-flywheels-mixed-to-very-positive-review-recovery)).
 
 ##### Law 10: Right-Size Scope to Studio Survival & Preserve Multi-Game Compounding
-Mimimi Games closed at peak critical acclaim because ~30-person AA handcrafted stealth-RTT production costs outgrew its niche genre ceiling ([Case Study 5](#case-study-5-cautionary-postmortems-brigadors-relaunch-rescue-mimimis-budget-ceiling-publisher-restructurings-convention-money-pits)). Small teams thrive by matching 1–5 person lean budgets (`\$2K` / `\$12K` / `\$40K` GTM tiers in [Chapter 16](#chapter-16-the-small-indie-team-playbook-15-devs-050k-budget-24-month-go-to-market-roadmap-weekly-time-budget-launch-operations)), sustaining a disciplined **4–6 hour weekly marketing rhythm** rather than frantic launch-week panic, recognizing the rare criteria for a *Brigador*-style relaunch (90%+ core reviews + clear onboarding fix), and otherwise shipping a polished `v1.1` patch before compounding audience equity into Game #2.
+Mimimi Games closed at peak critical acclaim because ~30-person AA handcrafted stealth-RTT production costs outgrew its niche genre ceiling ([Case Study 5](#case-study-5-cautionary-postmortems-brigadors-relaunch-rescue-mimimis-budget-ceiling-publisher-restructurings-convention-money-pits)). Small teams thrive by matching 1–5 person lean budgets (`\$2K` / `\$12K` / `\$40K` GTM tiers in [Chapter 22](#chapter-22-the-small-indie-team-playbook-15-devs-050k-budget-24-month-go-to-market-roadmap-weekly-time-budget-launch-operations)), sustaining a disciplined **4–6 hour weekly marketing rhythm** rather than frantic launch-week panic, recognizing the rare criteria for a *Brigador*-style relaunch or `"Mixed"`-to-`"Very Positive"` recovery (90%+ core reviews + clear onboarding fix, [Chapter 20](#chapter-20-post-launch-tail-operations-premium-live-ops-ugcmodding-flywheels-mixed-to-very-positive-review-recovery)), and otherwise shipping a polished `v1.1` patch before compounding audience equity into Game #2.
 
 ##### Law 11: Choose Platform-Native Revenue Architecture — Premium + Supporter Packs Beat Small-Team F2P or Ads
 Monetization models are **platform-native**, not interchangeable ([Chapter 14](#chapter-14-revenue-sources-monetization-architecture-upfront-premium-vs-in-app-purchases-in-game-ads-dlcsupporter-packs-webshops-secondary-streams)). To net `\$100,000` after overhead in our `Illustrative Model`, a \$19.99 Steam Premium game needs **~11,328 buyers** (or **~11,238** with a low-cost cosmetic Supporter Pack/OST bundle), whereas a Free-to-Play cosmetic IAP title requires **~581,829 players** and a mobile rewarded-video ad title requires **~1.05 million installs** (`14.75M` ad views). Worse, Valve's **February 2025 Steamworks `Advertising on Steam` rule** explicitly bans both forced interstitials and rewarded-video ads on Steam. For 1–5 person PC/console studios, upfront premium plus ethical non-FOMO add-ons (`Deep Rock Galactic` Supporter Packs, *Vampire Survivors* micro-DLC, and post-2025 D2C webshops only *after* mobile/live-ops scale) dramatically outperforms F2P live-service burn.
@@ -6086,7 +8838,7 @@ flowchart TD
 | **3.1** | **Segmented Creator Database & Pitch** | Mass-BCC emails or paying random mega-streamers with no genre overlap. | 50–150 researched genre-matched YouTubers/Twitch streamers. | 200–300+ tiered micro/mid/anchor creators tracked in CRM with <130-word personalized GIF hooks & zero attachments. |
 | **3.2** | **Key Hygiene & Scam Protection** | Sending raw keys to unverified inbox requests or dead services. | Using curated workflows (direct official emails, `FirstLook.gg` / `Lurkit` / `Keymailer` / Steam Curator Connect). | Every request domain-verified, batch-tracked, watermarked/revocation-ready, zero gray-market leakage. |
 | **3.3** | **Steam Next Fest & Approval Lead Time** | Missed 47-day account / 15-day build queue or entered Fest with 0 momentum. | Confirmed official Steam Fest slot + build submitted 3+ wks early. | Stacked demo launch, creator wave, and themed fest *before* Next Fest; exact backup plan for Valve schedule shifts. |
-| **3.4** | **Convention & Showcase ROI Gate** | Self-paying `\$10K+` B2C booth or `\$7K` unfeatured 3rd-party fest with no ROI math. | Free/subsidized curation applications submitted early (`PAX Rising`, `SI80`, `Day of the Devs`, `Wholesome`). | Every trip passes 0–100 Decision Gate Scorecard (`Chapter 16`); B2B meetings booked 4–6 wks out; 0 pay-to-play traps. |
+| **3.4** | **Convention & Showcase ROI Gate** | Self-paying `\$10K+` B2C booth or `\$7K` unfeatured 3rd-party fest with no ROI math. | Free/subsidized curation applications submitted early (`PAX Rising`, `SI80`, `Day of the Devs`, `Wholesome`). | Every trip passes 0–100 Decision Gate Scorecard (`Chapter 22`); B2B meetings booked 4–6 wks out; 0 pay-to-play traps. |
 | **3.5** | **Owned Audience & Beat Stacking** | Relying solely on X `#ScreenshotSaturday` likes; zero email list or Discord. | Active newsletter capture + small playtest Discord + 2-signal launch beat. | High-converting email list + energized Discord VIP tier + 3–4 signal stacked beats (demo + fest + creators + IGN/showcase). |
 
 ---
@@ -6095,11 +8847,11 @@ flowchart TD
 
 | # | Criterion | 0 pts (Failure Mode) | 2 pts (Baseline) | 4 pts (Best-in-Class) |
 | :-: | :--- | :--- | :--- | :--- |
-| **4.1** | **Funding / Publishing Model Fit** | Desperately signing any publisher for validation without vetting portfolio. | Clear self-pub vs. co-pub / grant / publisher comparison completed. | Optimal capital stack (non-dilutive grants/tax credits + ethical partner or self-pub) backed by failed-dev back-channel checks. |
+| **4.1** | **Funding / Publishing Model Fit** | Desperately signing any publisher for validation without vetting portfolio. | Clear self-pub vs. co-pub / grant / crowdfunding / publisher comparison completed. | Optimal capital stack (non-dilutive grants/tax credits + warmed crowdfunding or ethical partner/self-pub) backed by failed-dev back-channel checks. |
 | **4.2** | **Contract Legal Safety (or Self-Pub Docs)** | Signed publishing contract without specialized game attorney; cross-collateral/IP loss. | Attorney-reviewed term sheet; dev retains IP and clean audit rights. | No-recoup/soft-recoup or capped term, zero internal overhead padding, minimum marketing spend covenant, insolvency reversion. |
-| **4.3** | **Monetization Model, Anchor Price & Net Economics** | Attempting PC F2P/in-game ads on Steam (policy violation!) or `\$4.99` underpricing trap. | Platform-native model (e.g., PC Premium aligned to 5 genre comps; `0.55×–0.65×` net verified). | Optimal anchor price + PPP table + ethical Supporter Pack/DLC optionality + zero predatory dark patterns or loot-box risk. |
-| **4.4** | **Localization Priority & Quality** | English-only launch, or raw unedited machine translation hurting reviews. | Localized **store page** + top Tier-1 human in-game languages (e.g., EN, ZH-CN, DE, JP). | Full native LQA for key revenue geos (incl. Simplified Chinese, JP, KO, DE, FR, ES, PT-BR, RU where genre fits) + font checks. |
-| **4.5** | **Multi-Platform, D2C Webshop & Subscription Optionality** | Premature console exclusivity or unmodeled Day-1 Game Pass cannibalization. | Post-launch PC-first roadmap; console/mobile port budgets & fees scoped cleanly. | Staged PC proof → console/Switch 2/mobile/D2C webshop (`Epic v. Apple` / Steam keys) / subscription leverage priced off real data. |
+| **4.3** | **Monetization Model, Anchor Price & Net Economics** | Attempting PC F2P/in-game ads on Steam (policy violation!) or `\$4.99` underpricing trap. | Platform-native model (e.g., PC Premium aligned to 5 genre comps; `0.55×–0.65×` net verified). | Optimal anchor price + PPP table (`LATAM-USD`/`MENA-USD`/`PLN` reviewed) + ethical Supporter Pack/DLC optionality + zero dark patterns. |
+| **4.4** | **Localization Priority & Quality** | English-only launch, or raw unedited machine translation hurting reviews. | Localized **store page** + top Tier-1 human in-game languages (e.g., EN, ZH-CN, DE, JP). | Full native LQA for key revenue geos (incl. Simplified Chinese, JP, KO, DE, FR, ES, PT-BR, RU where genre fits) + CJK font checks. |
+| **4.5** | **Multi-Platform, D2C Webshop & Subscription Optionality** | Premature console exclusivity or unmodeled Day-1 Game Pass cannibalization. | Post-launch PC-first roadmap; console/mobile port budgets & fees scoped cleanly. | Staged PC proof → console/Switch 2/physical/mobile/D2C webshop (`Epic v. Apple` / Steam keys) / subscription leverage priced off real data. |
 
 ---
 
@@ -6107,11 +8859,11 @@ flowchart TD
 
 | # | Criterion | 0 pts (Failure Mode) | 2 pts (Baseline) | 4 pts (Best-in-Class) |
 | :-: | :--- | :--- | :--- | :--- |
-| **5.1** | **Launch Window & EA/1.0 Strategy** | Launching blind against AAA/seasonal conflict or EA on a 4-hr linear story. | Chosen launch model matches replayability (EA for systemic/sandbox; 1.0 for linear). | Clean calendar window, Steam launch discount (10%–20% / 7–14 days), and embargo lifted cohesively with creator VODs. |
+| **5.1** | **Launch Window & EA/1.0 Strategy** | Launching blind against AAA/seasonal conflict or EA on a 4-hr linear story. | Chosen launch model matches replayability (EA for systemic/sandbox; 1.0 for linear). | Clean calendar window, Steam launch discount (10%–20% / 7–14 days), 30-day price-hike clearance, and cohesive creator embargo lift. |
 | **5.2** | **Bug-Triage & War-Room Readiness** | Team disappears on launch weekend; no crash logging or hotfix pipeline. | 72-hour dev monitoring, Discord bug channel, tested Steam branch rollback. | Instrumented crash telemetry, save-file safety backups, 4-hr hotfix SLA, and live surge template for streamer blowups. |
-| **5.3** | **First-Month Review Velocity Plan** | Zero in-game review prompt or update communication; stalling below 10/50 reviews. | Non-intrusive post-run feedback prompt + Week-1 patch notes addressing top pain. | Disciplined path to 10 → 50 → 500 `Very/Overwhelmingly Positive` reviews, responsive dev replies turning Mixed tickets around. |
-| **5.4** | **24-Month Discount Ladder & Updates** | Panic `-50%` discount at Month 2; zero post-launch content updates. | Respects 30-day cooldowns; first `-20%` wishlist blast timed cleanly at 3–6 mo. | Mapped 24-mo stairstep (`-10%` → `-20%` → `-33%` → `-50%`), Update Visibility Rounds aligned to seasonal sales. |
-| **5.5** | **Complete-The-Set Bundles & Studio Continuity** | Game #1 launched in isolation with zero catalog cross-linking or postmortem. | 1 peer bundle live post-launch; structured 30-day postmortem written. | 2–3 non-competing same-genre peer bundles + DLC/next-title Steam cross-promo + disciplined *v1.1 vs. Game #2* pivot rule. |
+| **5.3** | **First-Month Review Velocity Plan** | Zero in-game review prompt or update communication; stalling below 10/50 reviews. | Non-intrusive post-run feedback prompt + Week-1 patch notes addressing top pain. | Disciplined path to 10 → 50 → 500 `Very/Overwhelmingly Positive` reviews, 14-day Mixed-rescue runbook ready. |
+| **5.4** | **24-Month Discount Ladder & Updates** | Panic `-50%` discount at Month 2; zero post-launch content updates. | Respects 30-day cooldowns; first `-20%` wishlist blast timed cleanly at 3–6 mo. | Mapped 24-mo stairstep (`-10%` → `-20%` → `-33%` → `-50%`), strategic Update Visibility Rounds + UGC/modding hook. |
+| **5.5** | **Complete-The-Set Bundles, Crossovers & Studio Continuity** | Game #1 launched in isolation with zero catalog cross-linking or postmortem. | 1 peer bundle live post-launch; structured 30-day postmortem written. | 2–3 non-competing same-genre peer bundles + `$0` indie crossover/merch/OST optionality + disciplined *v1.1 vs. Game #2* pivot rule. |
 
 ---
 
@@ -6123,7 +8875,7 @@ Even a project scoring 80+/100 must **STOP** before spending capital or locking 
 2. **Broken Build / Save-Corruption Risk:** Unresolved crashes, soft-locks, or multiplayer desyncs during external playtests (guaranteed launch-day `Mixed` death spiral).
 3. **AI-Slop, Dark-Pattern & Deceptive Monetization Risk:** Undisclosed or jarring low-craft shipped GenAI art/voice seams, fake-gameplay ads/trailers, Steamworks-banned in-game paid/rewarded ads, opaque virtual-currency/single-click purchase dark patterns, or missing random-item legal disclosures (triggers storefront delistings, review nukes, FTC/DSA/Jan 2027 eShop bans).
 4. **Pay-to-Play Cash Drain:** Committing >25% of remaining marketing runway to an un-featured third-party festival, paid expo booth, or unvalidated paid UA campaign.
-5. **Cold Next Fest Burn:** Entering your one-shot Steam Next Fest slot with zero prior demo testing, <30-minute median engagement, or unverified Steamworks build approval lead time.
+5. **Cold Next Fest / Cold Kickstarter Burn:** Entering your one-shot Steam Next Fest slot (or a crowdfunding campaign) with zero prior audience warming, <30-minute median demo engagement, or unverified Steamworks/fulfillment math.
 6. **Zero-Wishlists-Zero-Hook Denial:** Launching commercially at <1,500 organic wishlists while expecting "launch-day Steam magic" or press reviews to compensate for zero pre-launch pull.
 
 ##### Decision Bands & Recommended Action
@@ -6151,742 +8903,1061 @@ Even a project scoring 80+/100 must **STOP** before spending capital or locking 
 
 #### 3. Master Consolidated & Categorized Bibliography
 
-All **720 unique URLs** verified and cited inline across Chapters 1–21 are consolidated and deduplicated below across five domain categories.
+All **1,039 unique URLs** verified and cited inline across Chapters 1–27 are consolidated and deduplicated below across five domain categories.
 
-##### 1. Storefront, Discovery & Marketing Analytics (135 sources)
+##### 1. Storefront, Discovery & Marketing Analytics (167 sources)
 
-1. [Alinea Analytics — "Steam has already generated \$15B in gross revenue this year" (September 3, 2026)](https://alineaanalytics.substack.com/p/steam-has-already-generated-15b-in)
-2. [Alinea Analytics — "Steam is having another record year for revenue" (July 9, 2026)](https://alineaanalytics.substack.com/p/steam-is-having-another-record-year)
-3. [Alinea Analytics — Steam's Discoverability Crisis (Dec 1, 2026)](https://alineaanalytics.substack.com/p/steams-discoverability-crisis)
-4. [AppsFlyer — The State of App Monetization: 2026 Edition](https://www.appsflyer.com/resources/reports/app-marketing-monetization-report/)
-5. [Automaton West — "Steam Wishlist-to-sales study shows how genre, release timing and reviews affect success" (October 20, 2025)](https://automaton-media.com/en/news/steam-wishlist-to-sales-study-shows-how-genre-release-timing-and-reviews-affect-success-nsfw-games-show-unusually-high-conversion-rate/)
-6. [Demo Median Playtime Study (2022)](https://howtomarketagame.com/2022/10/26/what-is-a-good-median-play-time-for-a-demo-benchmark/)
-7. [Gamalytic — "Vampire Survivors Steam stats" (2026)](https://gamalytic.com/game/1794680)
-8. [Gamalytic — "What makes people review your game? A deep dive into the Steam review ratio" (July 23, 2023)](https://gamalytic.com/blog/a-deep-dive-into-the-steam-review-ratio)
-9. [Game Launch / Personalized Calendar Update (June 2026)](https://howtomarketagame.com/2022/09/26/how-many-wishlists-should-i-have-when-i-launch-my-game/)
-10. [Game Oracle — "What's the Steam Wishlist to Sales Ratio in 2025?" (August 14, 2025)](https://www.game-oracle.com/blog/wishlist-to-sales-2025)
-11. [Game World Observer — "Only 10% of new Steam games have wishlist-to-sales conversion above 1.9%" (December 6, 2024)](https://gameworldobserver.com/2024/12/06/wishlist-to-sales-ratio-steam-gamediscoverco-benchmark)
-12. [GameDev Reports (Dec 25, 2026) — Weekly Gaming Reports Recap: December 21–25, 2026](https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-december-2f4)
-13. [GameDev Reports — "Alinea Analytics: Steam earned \$15 billion in the first eight months of 2026" (September 24, 2026)](https://gamedevreports.substack.com/p/alinea-analytics-steam-earned-15)
-14. [GameDev Reports — "GameDiscoverCo: October 2026 Steam Next Fest Results" (November 6, 2026)](https://gamedevreports.substack.com/p/gamediscoverco-results-of-the-october)
-15. [GameDev Reports — China's Steam & PC Gaming Market in 2025 (Jun 2026)](https://gamedevreports.substack.com/p/exclusive-asia-game-buzz-and-gamedev)
-16. [GameDev Reports — Sensor Tower: Game Advertising in 2026 (Oct 2026)](https://gamedevreports.substack.com/p/sensor-tower-game-advertising-in)
-17. [GameDev Reports, 2025](https://gamedevreports.substack.com/p/voyer-law-publishing-agreements-in)
-18. [GameDiscoverCo — "new data on Steam 'wishlist conversions' & the hit-driven market" (December 3, 2024)](https://newsletter.gamediscover.co/p/revealed-new-data-on-steam-wishlist)
-19. [GameDiscoverCo — "Revealed: the numbers behind Steam's '24% cut' in 2025" (March 24, 2026)](https://newsletter.gamediscover.co/p/revealed-the-numbers-behind-steams)
-20. [GameDiscoverCo — "Steam: the new 'wishlists to first week sales' expectations" (June 15, 2020)](https://newsletter.gamediscover.co/p/steam-the-new-wishlists-to-first)
-21. [GameDiscoverCo — "The state of Steam wishlist 'conversions': 2024–2025" (October 17, 2025)](https://newsletter.gamediscover.co/p/the-state-of-steam-wishlist-conversions)
-22. [GameDiscoverCo — "Who 'won' February 2026's Steam Next Fest?" (February 25, 2026)](https://newsletter.gamediscover.co/p/who-won-february-2026s-steam-next)
-23. [GameDiscoverCo — Revealed: the top new PC/console games of 2026 (Dec 2026)](https://newsletter.gamediscover.co/p/revealed-the-top-new-pcconsole-games)
-24. [GameDiscoverCo — The Surprising Way That Paid DLC Works (Jul 13, 2020)](https://newsletter.gamediscover.co/p/the-surprising-way-that-paid-dlc)
-25. [GameDiscoverCo — Which YouTubers are the right ones for your game? (Mar 2021)](https://newsletter.gamediscover.co/p/which-youtubers-are-the-right-ones)
-26. [GameDiscoverCo, 2021](https://newsletter.gamediscover.co/p/plus-clever-steam-bundles-lead-to)
-27. [GameDiscoverCo, 2023](https://newsletter.gamediscover.co/p/how-localization-affects-game-discovery)
-28. [GameDiscoverCo, 2024](https://newsletter.gamediscover.co/p/how-user-reviews-affect-your-games)
-29. [GamesIndustry.biz — "Steam demo overhaul includes standalone store pages, user reviews and wishlist notifications" (July 26, 2024)](https://www.gamesindustry.biz/steam-demo-overhaul-includes-standalone-store-pages-user-reviews-and-wishlist-notifications)
-30. [How To Market A Game — "How one new image increased sales 20-fold" (April 13, 2020)](https://howtomarketagame.com/2020/04/13/how-one-new-image-increased-sales-by-20x/)
-31. [How To Market A Game — "How sloppy is the October 2026 Steam Next Fest" (October 21, 2026)](https://howtomarketagame.com/2026/10/21/how-sloppy-is-the-october-2026-steam-next-fest/)
-32. [How To Market A Game — "How to use the Prologue trick to potentially earn thousands of wishlists" (April 3, 2023)](https://howtomarketagame.com/2023/04/03/how-to-use-the-prologue-trick-to-potentially-earn-thousands-of-wishlists/)
-33. [How To Market A Game — "Making sense of the February 2026 Steam Next Fest" (April 13, 2026)](https://howtomarketagame.com/2026/04/13/making-sense-of-the-february-2026-steam-next-fest/)
-34. [How To Market A Game — "Should you keep your demo up post launch?" (February 2, 2026)](https://howtomarketagame.com/2026/02/02/should-you-keep-your-demo-up-post-launch/)
-35. [How To Market A Game — "Should you launch your game immediately after you appear in Steam Next Fest?" (July 8, 2024)](https://howtomarketagame.com/2024/07/08/should-you-launch-your-game-immediately-after-you-appear-in-steam-next-fest/)
-36. [How To Market A Game — "Steam 101: How to tag your game" (November 12, 2020)](https://howtomarketagame.com/2020/11/12/steam-101-how-to-tag-your-game/)
-37. [How To Market A Game — "Steam 101: What Steam tags should I watch out for?" (November 18, 2020)](https://howtomarketagame.com/2020/11/18/steam-101-what-steam-tags-should-i-watch-out-for/)
-38. [How To Market A Game — "Steam Page Checklist" (PDF)](https://howtomarketagame.com/wp-content/uploads/2020/03/SteamPageChecklistv1.pdf)
-39. [How To Market A Game — "The cycle of a hit genre" (November 12, 2025)](https://howtomarketagame.com/2025/11/12/the-cycle-of-a-hit-genre/)
-40. [How To Market A Game — "What is a normal click-through rate or wishlist rate on Steam?" (September 14, 2022)](https://howtomarketagame.com/2022/09/14/what-is-a-normal-click-through-rate-or-wishlist-rate-on-steam/)
-41. [How To Market A Game — "What Steam's big demo update means for your marketing strategy" (July 31, 2024)](https://howtomarketagame.com/2024/07/31/what-steams-big-demo-update-means-for-your-marketing-strategy/)
-42. [How To Market A Game — "What the hell happened in 2025?" (January 27, 2026)](https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/)
-43. [How To Market A Game — "When should I post my Steam coming-soon page?" (March 10, 2025)](https://howtomarketagame.com/2025/03/10/when-should-i-post-my-steam-coming-soon-page/)
-44. [How To Market A Game — Benchmark: How Much Money Can You Make From DLC? (Mar 3, 2026)](https://howtomarketagame.com/2026/03/03/benchmark-how-much-money-can-you-make-from-dlc/)
-45. [How To Market A Game — Does Imgur still work? (Aug 2021)](https://howtomarketagame.com/2021/08/30/does-imgur-still-work/)
-46. [How To Market A Game — How a two-person team earned 11,000 wishlists with one Reddit post (Jan 2022)](https://howtomarketagame.com/2022/01/10/how-a-two-person-team-earned-11000-wishlists-with-one-reddit-post/)
-47. [How To Market A Game — How to get TikTok Influencers to cover your game (Feb 2024)](https://howtomarketagame.com/2024/02/07/how-to-get-tiktok-influencers-to-cover-your-game-and-earn-millions-of-impressions/)
-48. [How To Market A Game — How to use Twitter to market your game (Feb 2021)](https://howtomarketagame.com/2021/02/08/how-to-use-twitter-to-market-your-game/)
-49. [How To Market A Game — Seven great tips for marketing your indie game on TikTok (Feb 2022)](https://howtomarketagame.com/2022/02/07/seven-great-tips-for-marketing-your-indie-game-on-tiktok/)
-50. [How To Market A Game — Using mailing lists to gain thousands of wishlists (Jun 2022)](https://howtomarketagame.com/2022/06/28/using-mailing-lists-to-gain-thousands-of-wishlists/)
-51. [How To Market A Game, 2022a](https://howtomarketagame.com/2022/08/17/are-indie-games-too-cheap/)
-52. [How To Market A Game, 2022b](https://howtomarketagame.com/2022/08/23/4-tips-to-help-you-price-your-indie-game/)
-53. [How To Market A Game, 2022c](https://howtomarketagame.com/2022/12/14/bundling-is-giving/)
-54. [How To Market A Game, 2022d](https://howtomarketagame.com/2022/10/05/should-i-translate-my-steam-page-and-other-effects-on-steam-traffic/)
-55. [How To Market A Game, 2025](https://howtomarketagame.com/2025/07/29/dont-make-your-game-free/)
-56. [HowToMarketAGame, 2025](https://howtomarketagame.com/2025/08/26/the-demo-effect-from-7000-wishlists-to-42000/)
-57. [HowToMarketAGame, 2026](https://howtomarketagame.com/2026/02/12/only-28-games-recovered-from-a-bad-launch-in-2024-what-do-they-have-in-common/)
-58. [HowToMarketAGame, 2026](https://howtomarketagame.com/2026/07/30/is-friendslop-saturated/)
-59. [HowToMarketAGame, 2026](https://howtomarketagame.com/2026/11/11/how-clone-proof-is-your-game-4-signs-to-check/)
-60. [HowToMarketAGame, 2026](https://howtomarketagame.com/2026/11/19/3-new-steam-tools/)
-61. [HowToMarketAGame, 2026](https://howtomarketagame.com/benchmarks/)
-62. [HTMAG Launch WL Note](https://howtomarketagame.com/2022/09/25/archive-how-many-wishlists-should-i-have-when-i-launch-my-game/)
-63. [HTMAG, 2025](https://howtomarketagame.com/2025/09/16/10-reasons-why-you-shouldnt-hold-back-on-contacting-content-creators/)
-64. [https://app.sensortower.com/vgi/game/animal-well](https://app.sensortower.com/vgi/game/animal-well)
-65. [https://app.sensortower.com/vgi/game/lethal-company](https://app.sensortower.com/vgi/game/lethal-company)
-66. [https://gamalytic.com/game/1966720](https://gamalytic.com/game/1966720)
-67. [https://gamalytic.com/publisher/Zeekerss](https://gamalytic.com/publisher/Zeekerss)
-68. [https://gamedevreports.substack.com/p/how-to-market-a-game-steam-wishlists](https://gamedevreports.substack.com/p/how-to-market-a-game-steam-wishlists)
-69. [https://howtomarketagame.com/2019/03/18/gdc-2019-slay-the-spire-success-through-marketability/](https://howtomarketagame.com/2019/03/18/gdc-2019-slay-the-spire-success-through-marketability/)
-70. [https://howtomarketagame.com/2023/01/04/what-splattercat-and-wanderbot-think-about-the-games-of-2022/](https://howtomarketagame.com/2023/01/04/what-splattercat-and-wanderbot-think-about-the-games-of-2022/)
-71. [https://howtomarketagame.com/2023/10/31/deconstructing-the-underwhelming-launch-of-a-automation-builder-game/](https://howtomarketagame.com/2023/10/31/deconstructing-the-underwhelming-launch-of-a-automation-builder-game/)
-72. [https://howtomarketagame.com/2024/01/29/do-wishlists-matter-any-more/](https://howtomarketagame.com/2024/01/29/do-wishlists-matter-any-more/)
-73. [https://howtomarketagame.com/2025/09/25/a-deep-dive-in-the-games-of-the-spring-showcases/](https://howtomarketagame.com/2025/09/25/a-deep-dive-in-the-games-of-the-spring-showcases/)
-74. [https://howtomarketagame.com/2026/10/13/wishlist-inflation-is-real-but-they-are-still-important/](https://howtomarketagame.com/2026/10/13/wishlist-inflation-is-real-but-they-are-still-important/)
-75. [https://newsletter.gamediscover.co/p/deep-dive-inside-manor-lords-2-million](https://newsletter.gamediscover.co/p/deep-dive-inside-manor-lords-2-million)
-76. [https://newsletter.gamediscover.co/p/how-balatro-hit-1-million-sales-in](https://newsletter.gamediscover.co/p/how-balatro-hit-1-million-sales-in)
-77. [https://newsletter.gamediscover.co/p/how-the-iii-initiative-shakes-up](https://newsletter.gamediscover.co/p/how-the-iii-initiative-shakes-up)
-78. [https://newsletter.gamediscover.co/p/what-can-we-learn-from-lethal-companys](https://newsletter.gamediscover.co/p/what-can-we-learn-from-lethal-companys)
-79. [https://steamdb.info/app/813230/charts/](https://steamdb.info/app/813230/charts/)
-80. [https://www.steampageanalyzer.com/blog/how-many-wishlists-before-launch](https://www.steampageanalyzer.com/blog/how-many-wishlists-before-launch)
-81. [https://www.steampageanalyzer.com/blog/steam-discount-rules-2026](https://www.steampageanalyzer.com/blog/steam-discount-rules-2026)
-82. [https://www.steampageanalyzer.com/games/813230](https://www.steampageanalyzer.com/games/813230)
-83. [Indie Wolverine — The Definitive Guide to Steam Wishlists (2027 Edition) (2026)](https://indiewolverine.com/steam-wishlists-guide/)
-84. [Nitric — "The Steam Wishlist Report — Q3 2026 Edition" (PDF)](https://d1i1k6npiwmdo8.cloudfront.net/nitric-docs/Nitric_Steam_Wishlist_Report_Q3_2026.pdf)
-85. [presskit.gg — "How Many Wishlists Do You Need to Launch" (December 29, 2025)](https://presskit.gg/field-guides/how-many-wishlists-to-launch)
-86. [presskit.gg — How to Get More Steam Wishlists Before Launch: What Actually Works (Nov 2025)](https://presskit.gg/field-guides/how-to-build-steam-wishlist)
-87. [Sensor Tower / VG Insights — Global Indie Games Market Report 2024](https://app.sensortower.com/vgi/assets/reports/VGI_Global_Indie_Games_Market_Report_2024.pdf)
-88. [Sensor Tower — Gaming Deep Dive: Ad Monetization Report (2026)](https://sensortower.com/report/gaming-deep-dive-ad-monetization)
-89. [Sensor Tower — H1 2026 Gaming Digital Market Index (2026)](https://sensortower.com/report/h1-2026-gaming-digital-market-index)
-90. [Steam Page Analyzer — "Boxleiter Method: Steam Sales Multipliers Explained (2026)" (March 3, 2026)](https://www.steampageanalyzer.com/blog/boxleiter-method-explained)
-91. [Steam Page Analyzer — "Famous Indie Game Development Budgets" (June 25, 2026)](https://www.steampageanalyzer.com/blog/famous-indie-game-development-budgets)
-92. [Steam Page Analyzer — "How Long Should a Steam Demo Be? Data and Benchmarks" (September 23, 2026)](https://www.steampageanalyzer.com/blog/how-long-should-a-steam-demo-be)
-93. [Steam Page Analyzer — "How Many Games Are on Steam? 130,000+, With 20,282 New in 2025" (July 24, 2026)](https://www.steampageanalyzer.com/blog/how-many-games-release-on-steam)
-94. [Steam Page Analyzer — "Steam CTR Benchmarks: What's a Good Click-Through Rate" (March 3, 2026)](https://www.steampageanalyzer.com/blog/steam-ctr-benchmarks)
-95. [Steam Page Analyzer — "Steam Next Fest 2026 and 2027: Every Fest Window" (June 10, 2026)](https://www.steampageanalyzer.com/blog/steam-next-fest-2026-dates)
-96. [Steam Page Analyzer — "Steam Next Fest October 2026: Oct 19–26, Every Deadline" (October 19, 2026)](https://www.steampageanalyzer.com/blog/steam-next-fest-october-2026)
-97. [Steam Page Analyzer — "Steam Next Fest Results: What Developers Actually Earn" (December 22, 2026)](https://www.steampageanalyzer.com/blog/steam-next-fest-results)
-98. [Steam Page Analyzer — "Steam Page Conversion Rate: 8–12% Is Median" (March 26, 2026)](https://www.steampageanalyzer.com/blog/steam-store-page-conversion-benchmarks)
-99. [Steam Page Analyzer — "Steam Review Labels: All 9 Score Thresholds" (June 26, 2026)](https://www.steampageanalyzer.com/blog/steam-review-score-thresholds)
-100. [Steam Page Analyzer — "Steam Sale Dates 2026: Full Schedule & Registration Deadlines" (November 2, 2026)](https://www.steampageanalyzer.com/blog/steam-sales-events-2026)
-101. [Steam Page Analyzer — "Steam Wishlist Conversion Rate: 10.5% Median in Week One" (February 21, 2026)](https://www.steampageanalyzer.com/blog/steam-wishlist-conversion-rates)
-102. [Steam Page Analyzer — "SteamDB vs SteamSpy vs VG Insights vs Gamalytic (2026)" (September 21, 2026)](https://www.steampageanalyzer.com/blog/steamdb-vs-steamspy-vs-vginsights)
-103. [Steam Page Analyzer — "The Median Steam Game in 2026: A Data Portrait" (September 4, 2026)](https://www.steampageanalyzer.com/blog/median-steam-game-2026)
-104. [Steam Page Analyzer — "Vampire Survivors Steam Sales Estimate" (App 1794680)](https://www.steampageanalyzer.com/games/1794680)
-105. [Steam Page Analyzer — After Steam Next Fest: Converting the Wishlist Spike (Sep 2026)](https://www.steampageanalyzer.com/blog/after-steam-next-fest)
-106. [Steam Page Analyzer — How to Get Steam Wishlists: Tactics Ranked by Real Data (Jun/Dec 2026)](https://www.steampageanalyzer.com/blog/how-to-get-steam-wishlists)
-107. [Steam Page Analyzer — Indie Game Marketing Budget: What to Spend (Jun 2026)](https://www.steampageanalyzer.com/blog/indie-game-marketing-budget)
-108. [Steam Page Analyzer — Reddit Marketing for Indie Games: Rules, Formats, Results (Sep 2026)](https://www.steampageanalyzer.com/blog/reddit-indie-game-marketing)
-109. [Steam Page Analyzer — Steam Bundle Strategy: How Indie Devs Lift Revenue in 2026 (Jun 2026)](https://www.steampageanalyzer.com/blog/steam-bundle-strategy)
-110. [Steam Page Analyzer — Steam DLC Strategy: Attach Rates and Revenue Benchmarks (Oct 16, 2026)](https://www.steampageanalyzer.com/blog/steam-dlc-strategy)
-111. [Steam Page Analyzer — Steam Early Access to 1.0 Launch: Sales and Review Data (Aug 2026)](https://www.steampageanalyzer.com/blog/steam-early-access-graduation)
-112. [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-vs-gog-vs-itch-indie)
-113. [SteamDB — "Brotato Demo Steam Charts" (App 1979010)](https://steamdb.info/app/1979010/charts/)
-114. [SteamDB — "Brotato Steam Charts" (App 1942280)](https://steamdb.info/app/1942280/charts/)
-115. [SteamDB — "Steam Game Release Summary by Year" (2026)](https://steamdb.info/stats/releases/)
-116. [SteamDB — "Vampire Survivors Steam Charts" (App 1794680)](https://steamdb.info/app/1794680/charts/)
-117. [SteamDB — Banana (AppID 2923300) Charts](https://steamdb.info/app/2923300/charts/)
-118. [SteamDB — Lethal Company Steam & Twitch Charts (App 1966720) (2026)](https://steamdb.info/app/1966720/charts/)
-119. [SteamPageAnalyzer Localization Guide, 2026](https://www.steampageanalyzer.com/blog/steam-page-localization-guide)
-120. [Steamworks Documentation — "Wishlists"](https://partner.steamgames.com/doc/marketing/wishlist)
-121. [SullyGnome](https://www.steampageanalyzer.com/blog/how-to-get-streamers-to-play-your-game)
-122. [Totally Human Media (Jul 13, 2025) — The NEW Surprising Number of Steam Games that Use GenAI](https://www.totallyhuman.io/blog/the-surprising-new-number-of-genai-games-on-steam)
-123. [Totally Human Media (Nov 6, 2025) — Games With AI Disclosures Have Grossed an Estimated \$660M on Steam](https://www.totallyhuman.io/blog/games-with-ai-disclosures-have-grossed-an-estimated-660m-on-steam)
-124. [Trapster — "Indie Game Marketing Examples: 15 Real Campaigns" (November 30, 2026)](https://www.trapster.gg/blog/indie-game-marketing-examples)
-125. [Trapster — "Steam Fees for Developers: Revenue Share and Payouts" (November 12, 2026)](https://www.trapster.gg/blog/steam-fees-for-developers)
-126. [Trapster — Best Gaming Influencer Marketing Platforms 2026 (Dec 2026)](https://www.trapster.gg/blog/best-gaming-influencer-marketing-platforms)
-127. [Trapster — Best TikTok Marketing Agencies for Steam Games (2026) (Dec 2026)](https://www.trapster.gg/blog/best-tiktok-marketing-agencies-steam-games)
-128. [Trapster — Festivals 2027](https://www.trapster.gg/blog/indie-game-festivals-2027)
-129. [Trapster — Game Key Resellers for Indie Developers: G2A and Key Fraud (Nov 2026)](https://www.trapster.gg/blog/game-key-resellers)
-130. [Trapster — Instagram Reels for Game Developers: A Practical Guide (Nov 2026)](https://www.trapster.gg/blog/instagram-reels-for-game-developers)
-131. [Trapster — Sponsored Content Disclosure Rules for Game Studios (Nov 2026)](https://www.trapster.gg/blog/game-sponsorship-disclosure)
-132. [Trapster — Terminals Alternative for Pay-Per-View Game Marketing (2026)](https://www.trapster.gg/alternatives/terminals)
-133. [Trapster — TikTok for Game Developers: What Actually Works (Nov 2026)](https://www.trapster.gg/blog/tiktok-for-game-developers)
-134. [Trapster, 2026](https://www.trapster.gg/blog/publisher-vs-self-publishing)
-135. [Wishlist Velocity Guide (2024)](https://howtomarketagame.com/2024/06/04/what-is-wishlist-velocity-and-is-it-a-better-indicator-of-success/)
+1. [`a327ex` (September 7, 2026) — *Steam Market Research 7* — Prior-traction follow-up base rates (45.8% vs. 5.0%), non-English review majority (49.9%), release coun...](https://a327ex.com/logs/steam-market-research-7)
+2. [Alinea Analytics — "Steam has already generated \$15B in gross revenue this year" (September 3, 2026)](https://alineaanalytics.substack.com/p/steam-has-already-generated-15b-in)
+3. [Alinea Analytics — "Steam is having another record year for revenue" (July 9, 2026)](https://alineaanalytics.substack.com/p/steam-is-having-another-record-year)
+4. [Alinea Analytics — Steam's Discoverability Crisis (Dec 1, 2026)](https://alineaanalytics.substack.com/p/steams-discoverability-crisis)
+5. [https://app.sensortower.com/vgi/game/animal-well](https://app.sensortower.com/vgi/game/animal-well)
+6. [https://app.sensortower.com/vgi/game/lethal-company](https://app.sensortower.com/vgi/game/lethal-company)
+7. [AppsFlyer — The State of App Monetization: 2026 Edition](https://www.appsflyer.com/resources/reports/app-marketing-monetization-report/)
+8. [Automaton West — "Steam Wishlist-to-sales study shows how genre, release timing and reviews affect success" (October 20, 2025)](https://automaton-media.com/en/news/steam-wishlist-to-sales-study-shows-how-genre-release-timing-and-reviews-affect-success-nsfw-games-show-unusually-high-conversion-rate/)
+9. [**Carless, Simon — GameDiscoverCo (Dec 9, 2025).** *The state of Steam Early Access 'graduates' in 2025* (225 graduates, 437d median, *Supermarket Simulator*, *Ba...](https://newsletter.gamediscover.co/p/the-state-of-steam-early-access-graduates)
+10. [**Carless, Simon — GameDiscoverCo (Mar 29, 2023).** *Kingshunt F2P Early Access postmortem notes*](https://newsletter.gamediscover.co/p/the-state-of-quest-2-vr-games-2023)
+11. [**Carless, Simon — GameDiscoverCo (May 19, 2026).** *What happened to Early Access graduates in 2026 so far?* (2026 cohort: 21% beat EA launch)](https://newsletter.gamediscover.co/p/what-happened-to-early-access-graduates)
+12. [Demo Median Playtime Study (2022)](https://howtomarketagame.com/2022/10/26/what-is-a-good-median-play-time-for-a-demo-benchmark/)
+13. [Gamalytic — "Vampire Survivors Steam stats" (2026)](https://gamalytic.com/game/1794680)
+14. [Gamalytic — "What makes people review your game? A deep dive into the Steam review ratio" (July 23, 2023)](https://gamalytic.com/blog/a-deep-dive-into-the-steam-review-ratio)
+15. [https://gamalytic.com/game/1966720](https://gamalytic.com/game/1966720)
+16. [https://gamalytic.com/publisher/Zeekerss](https://gamalytic.com/publisher/Zeekerss)
+17. [**Game Dev Outsourcing** (2026, Nov 2). *Game Porting Outsourcing: What It Costs and How to Vet a Studio*](https://www.gamedevoutsourcing.com/blog/game-porting-outsourcing-guide)
+18. [Game Launch / Personalized Calendar Update (June 2026)](https://howtomarketagame.com/2022/09/26/how-many-wishlists-should-i-have-when-i-launch-my-game/)
+19. [Game Oracle — "What's the Steam Wishlist to Sales Ratio in 2025?" (August 14, 2025)](https://www.game-oracle.com/blog/wishlist-to-sales-2025)
+20. [**Game World Observer (Dec 10, 2025).** *According to GameDiscoverCo, most games on Steam earn less after leaving Early Access than they do at launch*](https://gameworldobserver.com/2025/12/10/according-to-gamediscoverco-most-games-on-steam-earn-less-after-leaving-early-access-than-they-do-at-launch)
+21. [Game World Observer (January 12, 2024) — *Deep Rock Galactic Hits 8 Million Copies Sold* — 2018–2024 growth curve, 2.56M sold in 2023, SEK 800M (\$71.8M) revenue...](https://gameworldobserver.com/2024/01/12/deep-rock-galactic-sales-8-million-copies-ghost-ship-games)
+22. [**Game World Observer (Sep 11, 2024).** *Satisfactory peaks at over 100k concurrent players after its 1.0 launch* (5.5M Feb 2024 milestone)](https://gameworldobserver.com/2024/09/11/satisfactory-peaks-at-over-100k-ccu-launch)
+23. [Game World Observer — "Only 10% of new Steam games have wishlist-to-sales conversion above 1.9%" (December 6, 2024)](https://gameworldobserver.com/2024/12/06/wishlist-to-sales-ratio-steam-gamediscoverco-benchmark)
+24. [Game World Observer — *What actually happened to Steam in China over weekend?* (Dec 2021)](https://gameworldobserver.com/2021/12/27/what-actually-happened-to-steam-in-china-over-weekend)
+25. [**Game World Observer** (2025, Jan 21). *Balatro sold another 1.5 million units in last month, crossing 5 million in less than year*](https://gameworldobserver.com/2025/01/21/balatro-another-1-5-million-copies-total-5m-units)
+26. [**Game World Observer** (2026, Sep 9). *Dave the Diver sold 10 million copies*](https://gameworldobserver.com/2026/09/09/dave-the-diver-sold-10-million-copies)
+27. [Game World Observer, Dec 2025](https://gameworldobserver.com/2025/12/02/the-future-of-the-creators-of-shovel-knight-is-uncertain-and-depends-on-the-success-of-their-next-game)
+28. [GameDev Reports (Dec 25, 2026) — Weekly Gaming Reports Recap: December 21–25, 2026](https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-december-2f4)
+29. [GameDev Reports / `mod.io` & GameDiscoverCo (October 27, 2025) — *The Impact of UGC on Games Performance in 2025* — 1,200-title >\$1M M1 cohort metrics (+8%/+31%...](https://gamedevreports.substack.com/p/modio-and-gamediscoverco-the-impact)
+30. [GameDev Reports / GameDiscoverCo (October 19, 2026) — *The Long Tail of Steam Game Sales in 2026* — 2026 overall median multipliers (2.46× Y1, 2.99× Y2; 2.69× for...](https://gamedevreports.substack.com/p/gamediscoverco-the-long-tail-of-steam)
+31. [GameDev Reports — "Alinea Analytics: Steam earned \$15 billion in the first eight months of 2026" (September 24, 2026)](https://gamedevreports.substack.com/p/alinea-analytics-steam-earned-15)
+32. [GameDev Reports — "GameDiscoverCo: October 2026 Steam Next Fest Results" (November 6, 2026)](https://gamedevreports.substack.com/p/gamediscoverco-results-of-the-october)
+33. [GameDev Reports — China's Steam & PC Gaming Market in 2025 (Jun 2026)](https://gamedevreports.substack.com/p/exclusive-asia-game-buzz-and-gamedev)
+34. [GameDev Reports — Sensor Tower: Game Advertising in 2026 (Oct 2026)](https://gamedevreports.substack.com/p/sensor-tower-game-advertising-in)
+35. [GameDev Reports, 2025](https://gamedevreports.substack.com/p/voyer-law-publishing-agreements-in)
+36. [https://gamedevreports.substack.com/p/how-to-market-a-game-steam-wishlists](https://gamedevreports.substack.com/p/how-to-market-a-game-steam-wishlists)
+37. [GameDiscoverCo (April 15, 2024) — *Revealed: The State of Steam Wishlist Conversions & 'Long Tail' in 2024* — 2024 median Year 1 multiplier (3.16×)](https://newsletter.gamediscover.co/p/revealed-the-state-of-steam-wishlist)
+38. [GameDiscoverCo (July 21, 2026) — *What 'Long Tail' Should You Expect for Your PC Game in 2026?* — 2026 co-op tag Year 1 multiplier (3.53×)](https://newsletter.gamediscover.co/p/what-long-tail-should-you-expect)
+39. [GameDiscoverCo (May 18, 2022) — *Podcast: Mod.io's Scott Reismanis on the Impact of UGC in Games* — Founder statement confirming `mod.io` is free for indie/smalle...](https://newsletter.gamediscover.co/p/podcast-modios-scott-reismanis-on)
+40. [GameDiscoverCo (November 15, 2020) — *Data Deep Dive: What's the 'Long Tail' Like for Steam Games?* — 2020 non-EA Steam long-tail multipliers (4.00× Y1, 6.06× Y2)](https://newsletter.gamediscover.co/p/data-deep-dive-whats-the-long-tail)
+41. [GameDiscoverCo (October 2, 2026) — *No More (Universal) Daily Deals on Steam... Is That Good?* — Analysis of Valve's September 29, 2026 transition and February 20...](https://newsletter.gamediscover.co/p/no-more-universal-daily-deals-on)
+42. [GameDiscoverCo (September 22, 2021) — *Steam: The State of 'Long Tail' Revenue in 2021!* — 2021 Steam long-tail multipliers (3.05× Y1, 4.20× Y2)](https://newsletter.gamediscover.co/p/steam-the-state-of-long-tail-revenue)
+43. [GameDiscoverCo (September 26, 2025) — *Analysis: UGC (Still) Powers Sales & Retention* — Partnership study with `mod.io` on UGC revenue, CCU, and DLC multipliers](https://newsletter.gamediscover.co/p/analysis-ugc-still-powers-sales-and)
+44. [GameDiscoverCo — "new data on Steam 'wishlist conversions' & the hit-driven market" (December 3, 2024)](https://newsletter.gamediscover.co/p/revealed-new-data-on-steam-wishlist)
+45. [GameDiscoverCo — "Revealed: the numbers behind Steam's '24% cut' in 2025" (March 24, 2026)](https://newsletter.gamediscover.co/p/revealed-the-numbers-behind-steams)
+46. [GameDiscoverCo — "Steam: the new 'wishlists to first week sales' expectations" (June 15, 2020)](https://newsletter.gamediscover.co/p/steam-the-new-wishlists-to-first)
+47. [GameDiscoverCo — "The state of Steam wishlist 'conversions': 2024–2025" (October 17, 2025)](https://newsletter.gamediscover.co/p/the-state-of-steam-wishlist-conversions)
+48. [GameDiscoverCo — "Who 'won' February 2026's Steam Next Fest?" (February 25, 2026)](https://newsletter.gamediscover.co/p/who-won-february-2026s-steam-next)
+49. [GameDiscoverCo — *Valve's new stance on Steam keys: what to know?* (Feb 2023)](https://newsletter.gamediscover.co/p/valves-new-stance-on-steam-keys-what)
+50. [GameDiscoverCo — Revealed: the top new PC/console games of 2026 (Dec 2026)](https://newsletter.gamediscover.co/p/revealed-the-top-new-pcconsole-games)
+51. [GameDiscoverCo — The Surprising Way That Paid DLC Works (Jul 13, 2020)](https://newsletter.gamediscover.co/p/the-surprising-way-that-paid-dlc)
+52. [GameDiscoverCo — Which YouTubers are the right ones for your game? (Mar 2021)](https://newsletter.gamediscover.co/p/which-youtubers-are-the-right-ones)
+53. [**GameDiscoverCo** (2020, Dec 27). *What makes for a good game publishing contract?*](https://newsletter.gamediscover.co/p/what-makes-for-a-good-game-publishing)
+54. [GameDiscoverCo, 2021](https://newsletter.gamediscover.co/p/plus-clever-steam-bundles-lead-to)
+55. [GameDiscoverCo, 2023](https://newsletter.gamediscover.co/p/how-localization-affects-game-discovery)
+56. [GameDiscoverCo, 2024](https://newsletter.gamediscover.co/p/how-user-reviews-affect-your-games)
+57. [GameDiscoverCo, 2026](https://newsletter.gamediscover.co/p/what-worked-for-video-game-crowdfunding)
+58. [**Gamer of Passion (Oct 9, 2026; updated Dec 24, 2026).** *Do Early Access Games Ever Get Finished? 23,000 Steam Games* (`Third-Party Estimate`: Sept 26, 2026 sna...](https://gamerofpassion.com/steam-early-access-study/)
+59. [GamesIndustry.biz — "Steam demo overhaul includes standalone store pages, user reviews and wishlist notifications" (July 26, 2024)](https://www.gamesindustry.biz/steam-demo-overhaul-includes-standalone-store-pages-user-reviews-and-wishlist-notifications)
+60. [How To Market A Game (November 4, 2025) — *The Optimistic View That Indie Games Are in a Golden Age Right Now* — Flanne (*Spiritlink Tactics* vs. *20 Minutes Till...](https://howtomarketagame.com/2025/11/04/the-optimistic-case-that-indie-games-are-in-a-golden-age-right-now/)
+61. [How To Market A Game — "How one new image increased sales 20-fold" (April 13, 2020)](https://howtomarketagame.com/2020/04/13/how-one-new-image-increased-sales-by-20x/)
+62. [How To Market A Game — "How sloppy is the October 2026 Steam Next Fest" (October 21, 2026)](https://howtomarketagame.com/2026/10/21/how-sloppy-is-the-october-2026-steam-next-fest/)
+63. [How To Market A Game — "How to use the Prologue trick to potentially earn thousands of wishlists" (April 3, 2023)](https://howtomarketagame.com/2023/04/03/how-to-use-the-prologue-trick-to-potentially-earn-thousands-of-wishlists/)
+64. [How To Market A Game — "Making sense of the February 2026 Steam Next Fest" (April 13, 2026)](https://howtomarketagame.com/2026/04/13/making-sense-of-the-february-2026-steam-next-fest/)
+65. [How To Market A Game — "Should you keep your demo up post launch?" (February 2, 2026)](https://howtomarketagame.com/2026/02/02/should-you-keep-your-demo-up-post-launch/)
+66. [How To Market A Game — "Should you launch your game immediately after you appear in Steam Next Fest?" (July 8, 2024)](https://howtomarketagame.com/2024/07/08/should-you-launch-your-game-immediately-after-you-appear-in-steam-next-fest/)
+67. [How To Market A Game — "Steam 101: How to tag your game" (November 12, 2020)](https://howtomarketagame.com/2020/11/12/steam-101-how-to-tag-your-game/)
+68. [How To Market A Game — "Steam 101: What Steam tags should I watch out for?" (November 18, 2020)](https://howtomarketagame.com/2020/11/18/steam-101-what-steam-tags-should-i-watch-out-for/)
+69. [How To Market A Game — "Steam Page Checklist" (PDF)](https://howtomarketagame.com/wp-content/uploads/2020/03/SteamPageChecklistv1.pdf)
+70. [How To Market A Game — "The cycle of a hit genre" (November 12, 2025)](https://howtomarketagame.com/2025/11/12/the-cycle-of-a-hit-genre/)
+71. [How To Market A Game — "What is a normal click-through rate or wishlist rate on Steam?" (September 14, 2022)](https://howtomarketagame.com/2022/09/14/what-is-a-normal-click-through-rate-or-wishlist-rate-on-steam/)
+72. [How To Market A Game — "What Steam's big demo update means for your marketing strategy" (July 31, 2024)](https://howtomarketagame.com/2024/07/31/what-steams-big-demo-update-means-for-your-marketing-strategy/)
+73. [How To Market A Game — "What the hell happened in 2025?" (January 27, 2026)](https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/)
+74. [How To Market A Game — "When should I post my Steam coming-soon page?" (March 10, 2025)](https://howtomarketagame.com/2025/03/10/when-should-i-post-my-steam-coming-soon-page/)
+75. [How To Market A Game — Benchmark: How Much Money Can You Make From DLC? (Mar 3, 2026)](https://howtomarketagame.com/2026/03/03/benchmark-how-much-money-can-you-make-from-dlc/)
+76. [How To Market A Game — Does Imgur still work? (Aug 2021)](https://howtomarketagame.com/2021/08/30/does-imgur-still-work/)
+77. [How To Market A Game — How a two-person team earned 11,000 wishlists with one Reddit post (Jan 2022)](https://howtomarketagame.com/2022/01/10/how-a-two-person-team-earned-11000-wishlists-with-one-reddit-post/)
+78. [How To Market A Game — How to get TikTok Influencers to cover your game (Feb 2024)](https://howtomarketagame.com/2024/02/07/how-to-get-tiktok-influencers-to-cover-your-game-and-earn-millions-of-impressions/)
+79. [How To Market A Game — How to use Twitter to market your game (Feb 2021)](https://howtomarketagame.com/2021/02/08/how-to-use-twitter-to-market-your-game/)
+80. [How To Market A Game — Seven great tips for marketing your indie game on TikTok (Feb 2022)](https://howtomarketagame.com/2022/02/07/seven-great-tips-for-marketing-your-indie-game-on-tiktok/)
+81. [How To Market A Game — Using mailing lists to gain thousands of wishlists (Jun 2022)](https://howtomarketagame.com/2022/06/28/using-mailing-lists-to-gain-thousands-of-wishlists/)
+82. [How To Market A Game, 2022a](https://howtomarketagame.com/2022/08/17/are-indie-games-too-cheap/)
+83. [How To Market A Game, 2022b](https://howtomarketagame.com/2022/08/23/4-tips-to-help-you-price-your-indie-game/)
+84. [How To Market A Game, 2022c](https://howtomarketagame.com/2022/12/14/bundling-is-giving/)
+85. [How To Market A Game, 2022d](https://howtomarketagame.com/2022/10/05/should-i-translate-my-steam-page-and-other-effects-on-steam-traffic/)
+86. [How To Market A Game, 2025](https://howtomarketagame.com/2025/07/29/dont-make-your-game-free/)
+87. [HowToMarketAGame, 2025](https://howtomarketagame.com/2025/08/26/the-demo-effect-from-7000-wishlists-to-42000/)
+88. [HowToMarketAGame, 2026](https://howtomarketagame.com/2026/02/12/only-28-games-recovered-from-a-bad-launch-in-2024-what-do-they-have-in-common/)
+89. [HowToMarketAGame, 2026](https://howtomarketagame.com/2026/07/30/is-friendslop-saturated/)
+90. [HowToMarketAGame, 2026](https://howtomarketagame.com/2026/11/11/how-clone-proof-is-your-game-4-signs-to-check/)
+91. [HowToMarketAGame, 2026](https://howtomarketagame.com/2026/11/19/3-new-steam-tools/)
+92. [HowToMarketAGame, 2026](https://howtomarketagame.com/benchmarks/)
+93. [https://howtomarketagame.com/2019/03/18/gdc-2019-slay-the-spire-success-through-marketability/](https://howtomarketagame.com/2019/03/18/gdc-2019-slay-the-spire-success-through-marketability/)
+94. [https://howtomarketagame.com/2023/01/04/what-splattercat-and-wanderbot-think-about-the-games-of-2022/](https://howtomarketagame.com/2023/01/04/what-splattercat-and-wanderbot-think-about-the-games-of-2022/)
+95. [https://howtomarketagame.com/2023/10/31/deconstructing-the-underwhelming-launch-of-a-automation-builder-game/](https://howtomarketagame.com/2023/10/31/deconstructing-the-underwhelming-launch-of-a-automation-builder-game/)
+96. [https://howtomarketagame.com/2024/01/29/do-wishlists-matter-any-more/](https://howtomarketagame.com/2024/01/29/do-wishlists-matter-any-more/)
+97. [https://howtomarketagame.com/2025/09/25/a-deep-dive-in-the-games-of-the-spring-showcases/](https://howtomarketagame.com/2025/09/25/a-deep-dive-in-the-games-of-the-spring-showcases/)
+98. [https://howtomarketagame.com/2026/10/13/wishlist-inflation-is-real-but-they-are-still-important/](https://howtomarketagame.com/2026/10/13/wishlist-inflation-is-real-but-they-are-still-important/)
+99. [HTMAG Launch WL Note](https://howtomarketagame.com/2022/09/25/archive-how-many-wishlists-should-i-have-when-i-launch-my-game/)
+100. [HTMAG, 2025](https://howtomarketagame.com/2025/09/16/10-reasons-why-you-shouldnt-hold-back-on-contacting-content-creators/)
+101. [Indie Wolverine — The Definitive Guide to Steam Wishlists (2027 Edition) (2026)](https://indiewolverine.com/steam-wishlists-guide/)
+102. [**Jumbo Jelly (Dec 23, 2026).** *Steam Early Access: what it is and the 12-month rule* (March 20, 2013 launch with 12 games)](https://jumbojelly.com/glossary/early-access/)
+103. [**Jumbo Jelly (Oct 31, 2026).** *Early Access to 1.0: what 9 games did with old saves* (*Planet Centauri* 138,675 WL email bug, 9-game save wipe audit, 11.1% vs....](https://jumbojelly.com/early-access-to-1-0-save-compatibility/)
+104. [https://newsletter.gamediscover.co/p/deep-dive-inside-manor-lords-2-million](https://newsletter.gamediscover.co/p/deep-dive-inside-manor-lords-2-million)
+105. [https://newsletter.gamediscover.co/p/how-balatro-hit-1-million-sales-in](https://newsletter.gamediscover.co/p/how-balatro-hit-1-million-sales-in)
+106. [https://newsletter.gamediscover.co/p/how-the-iii-initiative-shakes-up](https://newsletter.gamediscover.co/p/how-the-iii-initiative-shakes-up)
+107. [https://newsletter.gamediscover.co/p/what-can-we-learn-from-lethal-companys](https://newsletter.gamediscover.co/p/what-can-we-learn-from-lethal-companys)
+108. [Nitric — "The Steam Wishlist Report — Q3 2026 Edition" (PDF)](https://d1i1k6npiwmdo8.cloudfront.net/nitric-docs/Nitric_Steam_Wishlist_Report_Q3_2026.pdf)
+109. [presskit.gg — "How Many Wishlists Do You Need to Launch" (December 29, 2025)](https://presskit.gg/field-guides/how-many-wishlists-to-launch)
+110. [presskit.gg — How to Get More Steam Wishlists Before Launch: What Actually Works (Nov 2025)](https://presskit.gg/field-guides/how-to-build-steam-wishlist)
+111. [Sensor Tower / VG Insights — Global Indie Games Market Report 2024](https://app.sensortower.com/vgi/assets/reports/VGI_Global_Indie_Games_Market_Report_2024.pdf)
+112. [Sensor Tower — Gaming Deep Dive: Ad Monetization Report (2026)](https://sensortower.com/report/gaming-deep-dive-ad-monetization)
+113. [Sensor Tower — H1 2026 Gaming Digital Market Index (2026)](https://sensortower.com/report/h1-2026-gaming-digital-market-index)
+114. [ShiftDelete — *Steam Hardware Survey October 2026* (Nov 2026)](https://shiftdelete.net/en/steam-hardware-survey)
+115. [Steam Page Analyzer (September 16, 2026; upd. Nov 2, 2026) — *Steam Featuring Explained* — Daily/Midweek/Weekend Deal pre-pause bars, *The Matriarch* data, Zukows...](https://www.steampageanalyzer.com/blog/steam-featuring-explained)
+116. [Steam Page Analyzer — "Boxleiter Method: Steam Sales Multipliers Explained (2026)" (March 3, 2026)](https://www.steampageanalyzer.com/blog/boxleiter-method-explained)
+117. [Steam Page Analyzer — "Famous Indie Game Development Budgets" (June 25, 2026)](https://www.steampageanalyzer.com/blog/famous-indie-game-development-budgets)
+118. [Steam Page Analyzer — "How Long Should a Steam Demo Be? Data and Benchmarks" (September 23, 2026)](https://www.steampageanalyzer.com/blog/how-long-should-a-steam-demo-be)
+119. [Steam Page Analyzer — "How Many Games Are on Steam? 130,000+, With 20,282 New in 2025" (July 24, 2026)](https://www.steampageanalyzer.com/blog/how-many-games-release-on-steam)
+120. [Steam Page Analyzer — "Steam CTR Benchmarks: What's a Good Click-Through Rate" (March 3, 2026)](https://www.steampageanalyzer.com/blog/steam-ctr-benchmarks)
+121. [Steam Page Analyzer — "Steam Next Fest 2026 and 2027: Every Fest Window" (June 10, 2026)](https://www.steampageanalyzer.com/blog/steam-next-fest-2026-dates)
+122. [Steam Page Analyzer — "Steam Next Fest October 2026: Oct 19–26, Every Deadline" (October 19, 2026)](https://www.steampageanalyzer.com/blog/steam-next-fest-october-2026)
+123. [Steam Page Analyzer — "Steam Next Fest Results: What Developers Actually Earn" (December 22, 2026)](https://www.steampageanalyzer.com/blog/steam-next-fest-results)
+124. [Steam Page Analyzer — "Steam Page Conversion Rate: 8–12% Is Median" (March 26, 2026)](https://www.steampageanalyzer.com/blog/steam-store-page-conversion-benchmarks)
+125. [Steam Page Analyzer — "Steam Review Labels: All 9 Score Thresholds" (June 26, 2026)](https://www.steampageanalyzer.com/blog/steam-review-score-thresholds)
+126. [Steam Page Analyzer — "Steam Sale Dates 2026: Full Schedule & Registration Deadlines" (November 2, 2026)](https://www.steampageanalyzer.com/blog/steam-sales-events-2026)
+127. [Steam Page Analyzer — "Steam Wishlist Conversion Rate: 10.5% Median in Week One" (February 21, 2026)](https://www.steampageanalyzer.com/blog/steam-wishlist-conversion-rates)
+128. [Steam Page Analyzer — "SteamDB vs SteamSpy vs VG Insights vs Gamalytic (2026)" (September 21, 2026)](https://www.steampageanalyzer.com/blog/steamdb-vs-steamspy-vs-vginsights)
+129. [Steam Page Analyzer — "The Median Steam Game in 2026: A Data Portrait" (September 4, 2026)](https://www.steampageanalyzer.com/blog/median-steam-game-2026)
+130. [Steam Page Analyzer — "Vampire Survivors Steam Sales Estimate" (App 1794680)](https://www.steampageanalyzer.com/games/1794680)
+131. [Steam Page Analyzer — After Steam Next Fest: Converting the Wishlist Spike (Sep 2026)](https://www.steampageanalyzer.com/blog/after-steam-next-fest)
+132. [Steam Page Analyzer — How to Get Steam Wishlists: Tactics Ranked by Real Data (Jun/Dec 2026)](https://www.steampageanalyzer.com/blog/how-to-get-steam-wishlists)
+133. [Steam Page Analyzer — Indie Game Marketing Budget: What to Spend (Jun 2026)](https://www.steampageanalyzer.com/blog/indie-game-marketing-budget)
+134. [Steam Page Analyzer — Reddit Marketing for Indie Games: Rules, Formats, Results (Sep 2026)](https://www.steampageanalyzer.com/blog/reddit-indie-game-marketing)
+135. [Steam Page Analyzer — Steam Bundle Strategy: How Indie Devs Lift Revenue in 2026 (Jun 2026)](https://www.steampageanalyzer.com/blog/steam-bundle-strategy)
+136. [Steam Page Analyzer — Steam DLC Strategy: Attach Rates and Revenue Benchmarks (Oct 16, 2026)](https://www.steampageanalyzer.com/blog/steam-dlc-strategy)
+137. [Steam Page Analyzer — Steam Early Access to 1.0 Launch: Sales and Review Data (Aug 2026)](https://www.steampageanalyzer.com/blog/steam-early-access-graduation)
+138. [Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/blog/steam-vs-gog-vs-itch-indie)
+139. [SteamDB — "Brotato Demo Steam Charts" (App 1979010)](https://steamdb.info/app/1979010/charts/)
+140. [SteamDB — "Brotato Steam Charts" (App 1942280)](https://steamdb.info/app/1942280/charts/)
+141. [SteamDB — "Steam Game Release Summary by Year" (2026)](https://steamdb.info/stats/releases/)
+142. [SteamDB — "Vampire Survivors Steam Charts" (App 1794680)](https://steamdb.info/app/1794680/charts/)
+143. [SteamDB — Banana (AppID 2923300) Charts](https://steamdb.info/app/2923300/charts/)
+144. [SteamDB — Lethal Company Steam & Twitch Charts (App 1966720) (2026)](https://steamdb.info/app/1966720/charts/)
+145. [https://steamdb.info/app/813230/charts/](https://steamdb.info/app/813230/charts/)
+146. [SteamPageAnalyzer Localization Guide, 2026](https://www.steampageanalyzer.com/blog/steam-page-localization-guide)
+147. [https://www.steampageanalyzer.com/blog/how-many-wishlists-before-launch](https://www.steampageanalyzer.com/blog/how-many-wishlists-before-launch)
+148. [https://www.steampageanalyzer.com/blog/steam-discount-rules-2026](https://www.steampageanalyzer.com/blog/steam-discount-rules-2026)
+149. [https://www.steampageanalyzer.com/games/813230](https://www.steampageanalyzer.com/games/813230)
+150. [Steamworks Documentation — "Wishlists"](https://partner.steamgames.com/doc/marketing/wishlist)
+151. [SullyGnome](https://www.steampageanalyzer.com/blog/how-to-get-streamers-to-play-your-game)
+152. [Totally Human Media (Jul 13, 2025) — The NEW Surprising Number of Steam Games that Use GenAI](https://www.totallyhuman.io/blog/the-surprising-new-number-of-genai-games-on-steam)
+153. [Totally Human Media (Nov 6, 2025) — Games With AI Disclosures Have Grossed an Estimated \$660M on Steam](https://www.totallyhuman.io/blog/games-with-ai-disclosures-have-grossed-an-estimated-660m-on-steam)
+154. [Trapster — "Indie Game Marketing Examples: 15 Real Campaigns" (November 30, 2026)](https://www.trapster.gg/blog/indie-game-marketing-examples)
+155. [Trapster — "Steam Fees for Developers: Revenue Share and Payouts" (November 12, 2026)](https://www.trapster.gg/blog/steam-fees-for-developers)
+156. [Trapster — Best Gaming Influencer Marketing Platforms 2026 (Dec 2026)](https://www.trapster.gg/blog/best-gaming-influencer-marketing-platforms)
+157. [Trapster — Best TikTok Marketing Agencies for Steam Games (2026) (Dec 2026)](https://www.trapster.gg/blog/best-tiktok-marketing-agencies-steam-games)
+158. [Trapster — Festivals 2027](https://www.trapster.gg/blog/indie-game-festivals-2027)
+159. [Trapster — Game Key Resellers for Indie Developers: G2A and Key Fraud (Nov 2026)](https://www.trapster.gg/blog/game-key-resellers)
+160. [Trapster — Instagram Reels for Game Developers: A Practical Guide (Nov 2026)](https://www.trapster.gg/blog/instagram-reels-for-game-developers)
+161. [Trapster — Sponsored Content Disclosure Rules for Game Studios (Nov 2026)](https://www.trapster.gg/blog/game-sponsorship-disclosure)
+162. [Trapster — Terminals Alternative for Pay-Per-View Game Marketing (2026)](https://www.trapster.gg/alternatives/terminals)
+163. [Trapster — TikTok for Game Developers: What Actually Works (Nov 2026)](https://www.trapster.gg/blog/tiktok-for-game-developers)
+164. [Trapster, 2026](https://www.trapster.gg/blog/publisher-vs-self-publishing)
+165. [Wishlist Velocity Guide (2024)](https://howtomarketagame.com/2024/06/04/what-is-wishlist-velocity-and-is-it-a-better-indicator-of-success/)
+166. [**Zukowski, Chris — How To Market A Game (Dec 31, 2024).** *7 things I learned about Steam in 2024* (when not to do Early Access)](https://howtomarketagame.com/2024/12/31/7-things-i-learned-about-steam-in-2024/)
+167. [**Zukowski, Chris — How To Market A Game (Feb 10, 2025).** *How likely are you to overcome a failed launch? That low? So you're telling me there's a chance!* (`<1...](https://howtomarketagame.com/2025/02/10/how-likely-are-you-to-overcome-a-failed-launch-so-youre-telling-me-theres-a-chance/)
 
-##### 2. Conventions, Showcases & Festival Portals (76 sources)
+##### 2. Conventions, Showcases & Festival Portals (79 sources)
 
-1. [aus.paxsite.com](https://aus.paxsite.com/en-us.html)
-2. [BIC Official](https://bicfest.org/boards/rpb/ids/11330)
-3. [BitSummit PUNCH Announcement](https://bitsummit.org/en/submissions-now-open-bitsummit-punch-may-22-24-2026-at-miyako-messe-kyoto/)
-4. [bitsummit.org/en](https://bitsummit.org/en/)
-5. [bostonfig.com](https://www.bostonfig.com/)
-6. [Demo Days 2027](https://www.sixoneindie.com/six-one-demo-days-2027)
-7. [east.paxsite.com](https://east.paxsite.com/en-us.html)
-8. [Events for Gamers](https://www.eventsforgamers.com/event/devgamm-gdansk-2025-hybrid/)
-9. [Events for Gamers, 2025](https://www.eventsforgamers.com/taipei-game-show-kicks-off-next-week-over-350-popular-titles-to-explore-in-four-days/)
-10. [FirstLook, 2025](https://firstlook.gg/blog/indie-game-publishers/)
-11. [Games Press — "Brotato 1.0 Release" (June 23, 2023)](https://www.gamespress.com/Brotato-10-Release)
-12. [Games Press — "Evil Empire Set to Bring Spud-Packing Punches to 10 Million-Strong Brotato" (September 29, 2025)](https://www.gamespress.com/Evil-Empire-Set-to-Bring-Spud-Packing-Punches-to-10-Million-Strong-Bro)
-13. [Games Press, Oct 2025](https://www.gamespress.com/Japans-largest-indie-game-event---BitSummit-PUNCH-2026-exhibitor-appli)
-14. [GamesPress, 2026](https://www.gamespress.com/EVERSPACE-TEAM-RECEIVES-MULTI-MILLION-EURO-GRANT-FOR-NEXT-PROJECT)
-15. [GDC (2026) — GDC 2026 State of the Game Industry](https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more/)
-16. [HTMAG Festivals Directory](https://howtomarketagame.com/festivals/)
-17. [https://80.lv/articles/game-developer-was-surprised-to-learn-that-free-indie-festival-costs-over-usd7k-to-usd65k](https://80.lv/articles/game-developer-was-surprised-to-learn-that-free-indie-festival-costs-over-usd7k-to-usd65k)
-18. [https://aus.paxsite.com/en-us/features/indie-showcase.html](https://aus.paxsite.com/en-us/features/indie-showcase.html)
-19. [https://bitsummit.org/en/bitsummit-punch-reveals-venue-map-official-event-page-and-new-influencer-lineup-for-japans-largest-indie-game-festival/](https://bitsummit.org/en/bitsummit-punch-reveals-venue-map-official-event-page-and-new-influencer-lineup-for-japans-largest-indie-game-festival/)
-20. [https://dev.gamescom.global/conference/indies/](https://dev.gamescom.global/conference/indies/)
-21. [https://east.paxsite.com/content/dam/sitebuilder/rna/operations/show-specific-documents/pax-east/pax-east-2025/documents/2025_PAXE%20Rules%20and%20Regulations.pdf.coredownload.401390870.pdf](https://east.paxsite.com/content/dam/sitebuilder/rna/operations/show-specific-documents/pax-east/pax-east-2025/documents/2025_PAXE%20Rules%20and%20Regulations.pdf.coredownload.401390870.pdf)
-22. [https://east.paxsite.com/en-us/exhibit-at-pax/exhibitor-manual.html](https://east.paxsite.com/en-us/exhibit-at-pax/exhibitor-manual.html)
-23. [https://east.paxsite.com/en-us/registration.html](https://east.paxsite.com/en-us/registration.html)
-24. [https://events.nikkeibp.co.jp/tgs/2026/en/exhibitor/indie/](https://events.nikkeibp.co.jp/tgs/2026/en/exhibitor/indie/)
-25. [https://firstlook.gg/blog/gamescom-2026-indie-dev-guide/](https://firstlook.gg/blog/gamescom-2026-indie-dev-guide/)
-26. [https://firstlook.gg/blog/how-to-playtest-your-game/](https://firstlook.gg/blog/how-to-playtest-your-game/)
-27. [https://gamestart.com/guides/game-festival-calendar](https://gamestart.com/guides/game-festival-calendar)
-28. [https://gdconf.com/](https://gdconf.com/)
-29. [https://gdconf.com/alt-ctrl-gdc/](https://gdconf.com/alt-ctrl-gdc/)
-30. [https://gdconf.com/article/time-to-change-the-game-registration-opens-for-the-2026-gdc-festival-of-gaming/](https://gdconf.com/article/time-to-change-the-game-registration-opens-for-the-2026-gdc-festival-of-gaming/)
-31. [https://gdconf.com/passes-pricing/](https://gdconf.com/passes-pricing/)
-32. [https://howtomarketagame.com/2026/08/11/the-state-of-virtual-3rd-party-festivals-2026/](https://howtomarketagame.com/2026/08/11/the-state-of-virtual-3rd-party-festivals-2026/)
-33. [https://igf.com/](https://igf.com/)
-34. [https://igf.com/article/baby-steps-strolls-to-lead-with-5-nominations-at-2026-igf-awards/](https://igf.com/article/baby-steps-strolls-to-lead-with-5-nominations-at-2026-igf-awards/)
-35. [https://igf.com/finalist-portal/](https://igf.com/finalist-portal/)
-36. [https://igf.com/submission-info/](https://igf.com/submission-info/)
-37. [https://indiearenabooth.de/submission/free-booths](https://indiearenabooth.de/submission/free-booths)
-38. [https://indiepump.com/indie-game-festivals-2027/](https://indiepump.com/indie-game-festivals-2027/)
-39. [https://latam.gamescom.global/en/big-festival-en/](https://latam.gamescom.global/en/big-festival-en/)
-40. [https://my.nordicgame.com/passes](https://my.nordicgame.com/passes)
-41. [https://nordicgame.com/spelkollektivet-invites-indie-teams-to-pre-ng26-mentorship-week/](https://nordicgame.com/spelkollektivet-invites-indie-teams-to-pre-ng26-mentorship-week/)
-42. [https://presskit.gg/field-guides/indie-game-showcases-festivals](https://presskit.gg/field-guides/indie-game-showcases-festivals)
-43. [https://retrogamingexpo.com/](https://retrogamingexpo.com/)
-44. [https://schedule.sxsw.com/](https://schedule.sxsw.com/)
-45. [https://super.magfest.org/activities/gaming/indie-games/mivs/](https://super.magfest.org/activities/gaming/indie-games/mivs/)
-46. [https://tgs.tca.org.tw/?p=indie_method_e](https://tgs.tca.org.tw/?p=indie_method_e)
-47. [https://tgs.tca.org.tw/?p=tickets_b2b_e](https://tgs.tca.org.tw/?p=tickets_b2b_e)
-48. [https://tgs.tca.org.tw/b2bzone_e.php](https://tgs.tca.org.tw/b2bzone_e.php)
-49. [https://unplugged.paxsite.com/philly/en-us.html](https://unplugged.paxsite.com/philly/en-us.html)
-50. [https://west.paxsite.com/en-us/features/pax-rising-showcase.html](https://west.paxsite.com/en-us/features/pax-rising-showcase.html)
-51. [https://wholesomegames.com/](https://wholesomegames.com/)
-52. [https://www.bostonfig.com/festival-2026/](https://www.bostonfig.com/festival-2026/)
-53. [https://www.fox7austin.com/news/sxsw-2026-festival-conference-changes](https://www.fox7austin.com/news/sxsw-2026-festival-conference-changes)
-54. [https://www.gamescom.global/en/gamescom-asia-x-thailand-game-show-2026-the-most-international-edition-yet](https://www.gamescom.global/en/gamescom-asia-x-thailand-game-show-2026-the-most-international-edition-yet)
-55. [https://www.gamespress.com/Against-the-Storm-1-million-sales](https://www.gamespress.com/Against-the-Storm-1-million-sales)
-56. [https://www.gamespress.com/CRITICAL-REFLEX-WRONG-ORGANS-MOUTHWASHING-MARKS-500000-UNITS-SOLD-ON-S](https://www.gamespress.com/CRITICAL-REFLEX-WRONG-ORGANS-MOUTHWASHING-MARKS-500000-UNITS-SOLD-ON-S)
-57. [https://www.gamespress.com/en-US/Courage-XL-Returns-to-Kick-Off-GDC-Week](https://www.gamespress.com/en-US/Courage-XL-Returns-to-Kick-Off-GDC-Week)
-58. [https://www.gamespress.com/en-US/Manor-Lords-2-million-wishlists](https://www.gamespress.com/en-US/Manor-Lords-2-million-wishlists)
-59. [https://www.gamespress.com/en-US/Manor-Lords-3-million-wishlists](https://www.gamespress.com/en-US/Manor-Lords-3-million-wishlists)
-60. [https://www.gamespress.com/en-US/Manor-Lords-release-date-xbox-version](https://www.gamespress.com/en-US/Manor-Lords-release-date-xbox-version)
-61. [https://www.gamespress.com/en-US/manor-lords-sells-4-million-copies-major-update-weekend-deal](https://www.gamespress.com/en-US/manor-lords-sells-4-million-copies-major-update-weekend-deal)
-62. [https://www.gamespress.com/Manor-Lords-celebrates-three-million-sales](https://www.gamespress.com/Manor-Lords-celebrates-three-million-sales)
-63. [https://www.gamespress.com/Nordic-Game-2026-returns-on-2629-May](https://www.gamespress.com/Nordic-Game-2026-returns-on-2629-May)
-64. [https://www.indiecade.com/home/](https://www.indiecade.com/home/)
-65. [https://www.reddit.com/r/IndieDev/comments/1oj4qaz/applied_to_a_free_steam_indie_festival_turns_out/](https://www.reddit.com/r/IndieDev/comments/1oj4qaz/applied_to_a_free_steam_indie_festival_turns_out/)
-66. [https://www.sixoneindie.com/showcase](https://www.sixoneindie.com/showcase)
-67. [https://www.summergamefest.com/events/black-voices-in-gaming-2](https://www.summergamefest.com/events/black-voices-in-gaming-2)
-68. [indiecade.com](https://www.indiecade.com/)
-69. [Nordic Game, 2025](https://nordicgame.com/game-studio-apply-now-for-games-capital-summit-at-ng25-spring/)
-70. [PAX West Registration](https://west.paxsite.com/en-us/registration.html)
-71. [PG Connects](https://www.pgconnects.com/)
-72. [Super MAGFest](https://super.magfest.org/)
-73. [TGS 2025 Exhibit Info](https://events.nikkeibp.co.jp/tgs/2025/en/exhibitor/exhibit/)
-74. [TGS 2026 Exhibitor Home](https://events.nikkeibp.co.jp/tgs/2026/en/exhibitor/)
-75. [TGS APGS News, Dec 2025](https://tgs.tca.org.tw/apgs/news1.php?lang=e&id=2174)
-76. [west.paxsite.com](https://west.paxsite.com/en-us.html)
+1. [https://80.lv/articles/game-developer-was-surprised-to-learn-that-free-indie-festival-costs-over-usd7k-to-usd65k](https://80.lv/articles/game-developer-was-surprised-to-learn-that-free-indie-festival-costs-over-usd7k-to-usd65k)
+2. [aus.paxsite.com](https://aus.paxsite.com/en-us.html)
+3. [https://aus.paxsite.com/en-us/features/indie-showcase.html](https://aus.paxsite.com/en-us/features/indie-showcase.html)
+4. [BIC Official](https://bicfest.org/boards/rpb/ids/11330)
+5. [BitSummit PUNCH Announcement](https://bitsummit.org/en/submissions-now-open-bitsummit-punch-may-22-24-2026-at-miyako-messe-kyoto/)
+6. [bitsummit.org/en](https://bitsummit.org/en/)
+7. [https://bitsummit.org/en/bitsummit-punch-reveals-venue-map-official-event-page-and-new-influencer-lineup-for-japans-largest-indie-game-festival/](https://bitsummit.org/en/bitsummit-punch-reveals-venue-map-official-event-page-and-new-influencer-lineup-for-japans-largest-indie-game-festival/)
+8. [bostonfig.com](https://www.bostonfig.com/)
+9. [https://www.bostonfig.com/festival-2026/](https://www.bostonfig.com/festival-2026/)
+10. [Demo Days 2027](https://www.sixoneindie.com/six-one-demo-days-2027)
+11. [https://dev.gamescom.global/conference/indies/](https://dev.gamescom.global/conference/indies/)
+12. [east.paxsite.com](https://east.paxsite.com/en-us.html)
+13. [https://east.paxsite.com/content/dam/sitebuilder/rna/operations/show-specific-documents/pax-east/pax-east-2025/documents/2025_PAXE%20Rules%20and%20Regulations.pdf.coredownload.401390870.pdf](https://east.paxsite.com/content/dam/sitebuilder/rna/operations/show-specific-documents/pax-east/pax-east-2025/documents/2025_PAXE%20Rules%20and%20Regulations.pdf.coredownload.401390870.pdf)
+14. [https://east.paxsite.com/en-us/exhibit-at-pax/exhibitor-manual.html](https://east.paxsite.com/en-us/exhibit-at-pax/exhibitor-manual.html)
+15. [https://east.paxsite.com/en-us/registration.html](https://east.paxsite.com/en-us/registration.html)
+16. [Events for Gamers](https://www.eventsforgamers.com/event/devgamm-gdansk-2025-hybrid/)
+17. [Events for Gamers, 2025](https://www.eventsforgamers.com/taipei-game-show-kicks-off-next-week-over-350-popular-titles-to-explore-in-four-days/)
+18. [https://events.nikkeibp.co.jp/tgs/2026/en/exhibitor/indie/](https://events.nikkeibp.co.jp/tgs/2026/en/exhibitor/indie/)
+19. [FirstLook, 2025](https://firstlook.gg/blog/indie-game-publishers/)
+20. [https://firstlook.gg/blog/gamescom-2026-indie-dev-guide/](https://firstlook.gg/blog/gamescom-2026-indie-dev-guide/)
+21. [https://firstlook.gg/blog/how-to-playtest-your-game/](https://firstlook.gg/blog/how-to-playtest-your-game/)
+22. [https://www.fox7austin.com/news/sxsw-2026-festival-conference-changes](https://www.fox7austin.com/news/sxsw-2026-festival-conference-changes)
+23. [Games Press — "Brotato 1.0 Release" (June 23, 2023)](https://www.gamespress.com/Brotato-10-Release)
+24. [Games Press — "Evil Empire Set to Bring Spud-Packing Punches to 10 Million-Strong Brotato" (September 29, 2025)](https://www.gamespress.com/Evil-Empire-Set-to-Bring-Spud-Packing-Punches-to-10-Million-Strong-Bro)
+25. [Games Press, Oct 2025](https://www.gamespress.com/Japans-largest-indie-game-event---BitSummit-PUNCH-2026-exhibitor-appli)
+26. [gamescom — *Kakehashi Games LLC Exhibitor Profile* (2026)](https://www.gamescom.global/en/exhibitor/kakehashi-games)
+27. [https://www.gamescom.global/en/gamescom-asia-x-thailand-game-show-2026-the-most-international-edition-yet](https://www.gamescom.global/en/gamescom-asia-x-thailand-game-show-2026-the-most-international-edition-yet)
+28. [GamesPress, 2026](https://www.gamespress.com/EVERSPACE-TEAM-RECEIVES-MULTI-MILLION-EURO-GRANT-FOR-NEXT-PROJECT)
+29. [https://www.gamespress.com/Against-the-Storm-1-million-sales](https://www.gamespress.com/Against-the-Storm-1-million-sales)
+30. [https://www.gamespress.com/CRITICAL-REFLEX-WRONG-ORGANS-MOUTHWASHING-MARKS-500000-UNITS-SOLD-ON-S](https://www.gamespress.com/CRITICAL-REFLEX-WRONG-ORGANS-MOUTHWASHING-MARKS-500000-UNITS-SOLD-ON-S)
+31. [https://www.gamespress.com/en-US/Courage-XL-Returns-to-Kick-Off-GDC-Week](https://www.gamespress.com/en-US/Courage-XL-Returns-to-Kick-Off-GDC-Week)
+32. [https://www.gamespress.com/en-US/Manor-Lords-2-million-wishlists](https://www.gamespress.com/en-US/Manor-Lords-2-million-wishlists)
+33. [https://www.gamespress.com/en-US/Manor-Lords-3-million-wishlists](https://www.gamespress.com/en-US/Manor-Lords-3-million-wishlists)
+34. [https://www.gamespress.com/en-US/Manor-Lords-release-date-xbox-version](https://www.gamespress.com/en-US/Manor-Lords-release-date-xbox-version)
+35. [https://www.gamespress.com/en-US/manor-lords-sells-4-million-copies-major-update-weekend-deal](https://www.gamespress.com/en-US/manor-lords-sells-4-million-copies-major-update-weekend-deal)
+36. [https://www.gamespress.com/Manor-Lords-celebrates-three-million-sales](https://www.gamespress.com/Manor-Lords-celebrates-three-million-sales)
+37. [https://www.gamespress.com/Nordic-Game-2026-returns-on-2629-May](https://www.gamespress.com/Nordic-Game-2026-returns-on-2629-May)
+38. [https://gamestart.com/guides/game-festival-calendar](https://gamestart.com/guides/game-festival-calendar)
+39. [GDC (2026) — GDC 2026 State of the Game Industry](https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more/)
+40. [https://gdconf.com/](https://gdconf.com/)
+41. [https://gdconf.com/alt-ctrl-gdc/](https://gdconf.com/alt-ctrl-gdc/)
+42. [https://gdconf.com/article/time-to-change-the-game-registration-opens-for-the-2026-gdc-festival-of-gaming/](https://gdconf.com/article/time-to-change-the-game-registration-opens-for-the-2026-gdc-festival-of-gaming/)
+43. [https://gdconf.com/passes-pricing/](https://gdconf.com/passes-pricing/)
+44. [https://howtomarketagame.com/2026/08/11/the-state-of-virtual-3rd-party-festivals-2026/](https://howtomarketagame.com/2026/08/11/the-state-of-virtual-3rd-party-festivals-2026/)
+45. [HTMAG Festivals Directory](https://howtomarketagame.com/festivals/)
+46. [https://igf.com/](https://igf.com/)
+47. [https://igf.com/article/baby-steps-strolls-to-lead-with-5-nominations-at-2026-igf-awards/](https://igf.com/article/baby-steps-strolls-to-lead-with-5-nominations-at-2026-igf-awards/)
+48. [https://igf.com/finalist-portal/](https://igf.com/finalist-portal/)
+49. [https://igf.com/submission-info/](https://igf.com/submission-info/)
+50. [https://indiearenabooth.de/submission/free-booths](https://indiearenabooth.de/submission/free-booths)
+51. [indiecade.com](https://www.indiecade.com/)
+52. [https://www.indiecade.com/home/](https://www.indiecade.com/home/)
+53. [https://indiepump.com/indie-game-festivals-2027/](https://indiepump.com/indie-game-festivals-2027/)
+54. [https://latam.gamescom.global/en/big-festival-en/](https://latam.gamescom.global/en/big-festival-en/)
+55. [https://my.nordicgame.com/passes](https://my.nordicgame.com/passes)
+56. [Nordic Game, 2025](https://nordicgame.com/game-studio-apply-now-for-games-capital-summit-at-ng25-spring/)
+57. [https://nordicgame.com/spelkollektivet-invites-indie-teams-to-pre-ng26-mentorship-week/](https://nordicgame.com/spelkollektivet-invites-indie-teams-to-pre-ng26-mentorship-week/)
+58. [PAX West Registration](https://west.paxsite.com/en-us/registration.html)
+59. [PG Connects](https://www.pgconnects.com/)
+60. [https://presskit.gg/field-guides/indie-game-showcases-festivals](https://presskit.gg/field-guides/indie-game-showcases-festivals)
+61. [https://www.reddit.com/r/IndieDev/comments/1oj4qaz/applied_to_a_free_steam_indie_festival_turns_out/](https://www.reddit.com/r/IndieDev/comments/1oj4qaz/applied_to_a_free_steam_indie_festival_turns_out/)
+62. [https://retrogamingexpo.com/](https://retrogamingexpo.com/)
+63. [https://schedule.sxsw.com/](https://schedule.sxsw.com/)
+64. [https://www.sixoneindie.com/showcase](https://www.sixoneindie.com/showcase)
+65. [Steam — *BIC Festival 2026 (Busan Indie Connect)* (2026)](https://store.steampowered.com/sale/bicfestival2026)
+66. [https://www.summergamefest.com/events/black-voices-in-gaming-2](https://www.summergamefest.com/events/black-voices-in-gaming-2)
+67. [Super MAGFest](https://super.magfest.org/)
+68. [https://super.magfest.org/activities/gaming/indie-games/mivs/](https://super.magfest.org/activities/gaming/indie-games/mivs/)
+69. [TGS 2025 Exhibit Info](https://events.nikkeibp.co.jp/tgs/2025/en/exhibitor/exhibit/)
+70. [TGS 2026 Exhibitor Home](https://events.nikkeibp.co.jp/tgs/2026/en/exhibitor/)
+71. [TGS APGS News, Dec 2025](https://tgs.tca.org.tw/apgs/news1.php?lang=e&id=2174)
+72. [https://tgs.tca.org.tw/?p=indie_method_e](https://tgs.tca.org.tw/?p=indie_method_e)
+73. [https://tgs.tca.org.tw/?p=tickets_b2b_e](https://tgs.tca.org.tw/?p=tickets_b2b_e)
+74. [https://tgs.tca.org.tw/b2bzone_e.php](https://tgs.tca.org.tw/b2bzone_e.php)
+75. [https://unplugged.paxsite.com/philly/en-us.html](https://unplugged.paxsite.com/philly/en-us.html)
+76. [WePlay Expo — *Shanghai Indie Showcase Overview* (2026)](https://www.weplaymore.com/blog/5th)
+77. [west.paxsite.com](https://west.paxsite.com/en-us.html)
+78. [https://west.paxsite.com/en-us/features/pax-rising-showcase.html](https://west.paxsite.com/en-us/features/pax-rising-showcase.html)
+79. [https://wholesomegames.com/](https://wholesomegames.com/)
 
-##### 3. Publishing Contracts, Funding, Grants, Monetization & Legal Analysis (119 sources)
+##### 3. Publishing Contracts, Funding, Grants, Monetization & Legal Analysis (184 sources)
 
-1. [Adjump — Mobile Game eCPM Benchmarks: Tier 1 to Tier 3 (2026)](https://adjump.io/blog/ecpm-in-mobile-games-complete-guide)
-2. [App2top — Alinea Analytics: Steam's Revenue for 2026 Reached \$15 Billion (Sep 4, 2026)](https://app2top.com/news/alinea-analytics-steams-revenue-for-2026-reached-15-billion-296680.html)
-3. [AppAgent — Mobile Game Ad Monetization: Formats That Boost Revenue (2026)](https://appagent.com/blog/mobile-game-ad-monetization/)
-4. [AppMagic — PC Games to Mobile: to Port or Not to Port? (Apr 16, 2026)](https://appmagic.rocks/blog/pc-games-to-mobile)
-5. [Business Finland](https://www.businessfinland.fi/en/services/funding/funding-services/Tempo-Funding/game-business-funding/)
-6. [Canada Media Fund, 2025](https://cmf-fmc.ca/news/cmf-allocates-15-4m-to-14-video-game-projects/)
-7. [Cinevva — Web Game Monetization: What the Data Actually Says (Jul 17, 2026)](https://app.cinevva.com/guides/web-game-monetization)
-8. [CMF / Creative BC, 2026](https://cmf-fmc.ca/news/cmf-creative-bc-allocate-1m-to-five-video-game-studios/)
-9. [CNC — Tax Credit](https://www.cnc.fr/web/en/tax-rebate/tax-credit-for-videogames_137201)
-10. [ContractsCounsel Drafting Cost, 2026](https://www.contractscounsel.com/b/publishing-contract-cost)
-11. [ContractsCounsel Review Cost, 2026](https://www.contractscounsel.com/b/publishing-contract-review-cost)
-12. [CRA — OIDMTC](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/ontario-provincial-corporation-tax/ontario-refundable-media-tax-credits/ontario-interactive-digital-media-tax-credit.html)
-13. [Creative Europe Ireland](https://www.creativeeuropeireland.eu/funding-opportunities/call/video-games-immersive-content)
-14. [Critical Reflex](https://www.criticalreflex.com/)
-15. [Davis+Gilbert LLP, 2025](https://www.dglaw.com/sag-aftras-new-video-game-agreement/)
-16. [Devolver Digital](https://www.devolverdigital.com/)
-17. [Devolver Digital FY25 Results, 2026](https://investors.devolverdigital.com/files/downloads-and-publications/2026/devolver--full-year-2025-announcement.pdf)
-18. [European Commission](https://digital-strategy.ec.europa.eu/en/policies/creative-europe-media)
-19. [European Commission (2026) — Social media, online games and search engines: CPC coordinated actions](https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/enforcement-consumer-protection/coordinated-actions/social-media-online-games-and-search-engines_en)
-20. [European Commission (Mar 26, 2026) — EU check reveals misleading sales practices online](https://commission.europa.eu/news-and-media/news/eu-check-reveals-misleading-sales-practices-online-2026-03-26_en)
-21. [European Commission (Oct 2026) — The Digital Services Act](https://digital-strategy.ec.europa.eu/en/policies/digital-services-act)
-22. [European Commission — Commission Finds Apple and Meta in Breach of the Digital Markets Act (Apr 23, 2025)](https://digital-markets-act.ec.europa.eu/commission-finds-apple-and-meta-breach-digital-markets-act-2025-04-23_en)
-23. [Everplay Group](https://everplaygroupplc.com/our-story)
-24. [Fangamer — Official Plush & Indie Collector Merchandise](https://www.fangamer.com/collections/plushes)
-25. [Federal Trade Commission (Dec 19, 2022) — Fortnite Video Game Maker Epic Games to Pay More Than Half a Billion Dollars Over FTC Allegations](https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations)
-26. [Federal Trade Commission (Mar 14, 2023) — FTC Finalizes Order Requiring Fortnite maker Epic Games to Pay \$245 Million](https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-finalizes-order-requiring-fortnite-maker-epic-games-pay-245-million-tricking-users-making)
-27. [FFF Bayern](https://www.fff-bayern.de/en/funded-areas/games/)
-28. [FTC — Disclosures 101 for Social Media Influencers (Nov 2019)](https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers)
-29. [FTC — Endorsement Guides: What People Are Asking (Jun 2023)](https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking)
-30. [Fungies.io — Xsolla Alternatives: 11 Best Payment Providers (Dec 18, 2024)](https://fungies.io/xsolla-alternatives/)
-31. [Game Design Vault, 2026](https://gamedesignvault.top/game-development-conferences/)
-32. [Game Dev Outsourcing, 2026](https://www.gamedevoutsourcing.com/blog/game-localization-cost-guide)
-33. [Game Developer — Valve Reminds Devs They Can't Use In-Game Paid Advertising on Steam (Feb 10, 2025)](https://www.gamedeveloper.com/business/steam-forbids-devs-from-in-game-paid-advertising-charging-for-steam-features)
-34. [Game Developer, 2024](https://www.gamedeveloper.com/business/annapurna-interactive-s-baffling-staff-exodus-caused-by-shifting-resources-leadership-clashes)
-35. [Game Developer, 2024](https://www.gamedeveloper.com/business/ex-humble-games-staff-form-new-publisher-good-games-group)
-36. [Game Developer, 2026](https://www.gamedeveloper.com/business/good-games-group-acquires-ziff-davis-publishing-business-to-launch-balor-games)
-37. [Game Developer, 2026](https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit)
-38. [Game Growth Advisor — Steam AI Disclosure 2026](https://gamegrowthadvisor.com/blog/2026-10-06-ai-generated-game-content-copyright-disclosure-risk-2026/)
-39. [Game Growth Advisor, 2026](https://gamegrowthadvisor.com/blog/2026-11-12-game-publishing-advance-milestone-payments-explained-2026/)
-40. [Game Informer — Vampire Survivors' Contra DLC Impressions (May 10, 2024)](https://gameinformer.com/impressions/2024/05/10/vampire-survivors-contra-dlc-shows-one-of-gamings-best-values-still-has)
-41. [Game World Observer — In 2025, Mobile Game Advertising Revenue Exceeded \$12 Billion (Jul 6, 2026)](https://gameworldobserver.com/2026/07/06/in-2025-mobile-game-advertising-revenue-exceeded-12-billion-analytics)
-42. [Game World Observer, 2022](https://gameworldobserver.com/2022/03/17/kowloon-nights-surpasses-150-million-in-revenue-across-its-portfolio-of-indie-games)
-43. [GameDaily.biz, 2020](https://www.gamedaily.biz/kowloon-nights-we-need-to-realign-the-power-dynamic-between-developers-and-publishers/)
-44. [GamerScout — Fanatical vs Humble Bundle: Which Saves More? (Jun 11, 2026)](https://www.gamerscout.io/blog/fanatical-vs-humble-bundle-which-wins)
-45. [GamesIndustry.biz — Premium Mobile Games Are Back, With Releases Up 77% in 2025 (Jul 8, 2026)](https://www.gamesindustry.biz/premium-mobile-games-are-back-with-releases-up-77-in-2025)
-46. [GamesIndustry.biz, 2021](https://www.gamesindustry.biz/a-closer-look-at-raw-furys-publisher-agreement)
-47. [GamesIndustry.biz, 2021](https://www.gamesindustry.biz/publisher-kepler-interactive-launches-raises-usd120m)
-48. [GamesIndustry.biz, 2022](https://www.gamesindustry.biz/whitethorn-games-shares-updated-publishing-agreement-and-transparency-breakdown)
-49. [GamesIndustry.biz, 2023](https://www.gamesindustry.biz/taiwanese-publisher-neon-doctrine-talks-community-collaboration-and-conflict)
-50. [GamesIndustry.biz, 2025](https://www.gamesindustry.biz/team17-group-rebrands-to-everplay)
-51. [GamesIndustry.biz, 2026](https://www.gamesindustry.biz/balatro-publisher-playstack-boasts-hit-ratio-of-over-85)
-52. [GamesIndustry.biz, 2026](https://www.gamesindustry.biz/heavyweights-ruined-the-industry-now-we-live-on-the-indies-nordic-game-embraces-smaller-devs-and-games-with-soul)
-53. [GamesMarkt, 2024](https://www.gamesmarket.global/only-top-ten-games-take-two-interactive-has-sold-private-division-no-rest-for-the-wicked-goes-to-t2-af3a7e3b39c4038beabaeb68ec2ee335/)
-54. [GamesMarkt, 2025](https://www.gamesmarket.global/publishing-private-division-portfolio-reportedly-finds-new-owner-ef8e61d88574f0a1ae7615adb4cd5fca/)
-55. [GameSpot, 2025](https://www.gamespot.com/articles/ball-x-pit-hits-1-million-copies-sold-and-will-roll-out-three-free-updates-next-year/1100-6536655/)
-56. [GamesRadar+ — "That is an \$11,000 gold texture": Steam Researcher Says Supporter Packs Make Free Money (Mar 31, 2026)](https://www.gamesradar.com/games/that-is-an-usd11-000-gold-texture-steam-researcher-says-supporter-packs-make-a-lot-of-free-money-because-pc-gamers-love-to-spend-on-their-favorite-games/)
-57. [GetGrant](https://getgrant.ua/en/grants-and-funding/creative-europe-media-video-games-and-immersive-content-development/)
-58. [Global Game Changers Resources](https://www.globalgamechangers.co.uk/resources/)
-59. [Global Law Experts, 2026](https://globallawexperts.com/news/brazil-s-new-video-game-decree-what-it-does-what-it-doesn-t-and-what-foreign-investors-need-to-know)
-60. [GOV.UK Evaluation, 2025](https://www.gov.uk/government/publications/evaluation-of-the-uk-games-fund/evaluation-of-the-uk-games-fund)
-61. [https://premortem.games/2022/09/14/hooded-horse-founder-tim-bender-game-business-is-too-much-in-favor-of-publishers/](https://premortem.games/2022/09/14/hooded-horse-founder-tim-bender-game-business-is-too-much-in-favor-of-publishers/)
-62. [Humble Bundle — Official Storefront & Humble Choice](https://www.humblebundle.com/)
-63. [Indie Fund — About, 2026](https://indie-fund.com/about)
-64. [INLINGO, 2026](https://inlingogames.com/blog/game-industry-events-2027-editorial/)
-65. [Innersloth — Outersloth 2026 Wrap Up, 2026](https://www.innersloth.com/outersloth-2026-wrap-up/)
-66. [Innersloth — Outersloth, 2026](https://www.innersloth.com/outersloth-our-new-indie-game-fund/)
-67. [Innersloth — The Outersloth Contract, 2026](https://www.innersloth.com/the-outersloth-contract/)
-68. [Inven Global, 2022](https://www.invenglobal.com/articles/17856/dunkey-announces-indie-game-publishing-company-bigmode)
-69. [Investegate — everplay H1 2025](https://www.investegate.co.uk/index.php/announcement/rns/everplay-group-plc--evpl/half-year-results/9083638)
-70. [Investing.com, 2026](https://www.investing.com/news/company-news/devolver-digital-fy25-slides-front-catalogue-triples-ebitda-jumps-39-93CH-4610899)
-71. [IT Media Law, 2025](https://itmedialaw.com/en/blog/games-funding-2025-back-at-last)
-72. [Krass Kollektiv Sizes Guide, 2026](https://www.krasskollektiv.com/blog/steam-capsule-art-sizes)
-73. [Krass Kollektiv, 2026](https://www.krasskollektiv.com/blog/steam-capsule-art-cost)
-74. [Makeship — Custom Creator Merch & Zero-Inventory Crowdfunding](https://www.makeship.com/creators)
-75. [Mobilegamer.biz — The Indie Games Quietly Making Millions on Mobile (Dec 2, 2026)](https://mobilegamer.biz/the-indie-games-quietly-making-millions-on-mobile/)
-76. [Notebookcheck, 2026](https://www.notebookcheck.net/Steam-s-hottest-new-game-isn-t-from-a-AAA-studio-it-hit-500k-players-in-days-with-94-positive-reviews.1249048.0.html)
-77. [Odin Law & Media, 2017](https://odinlaw.com/category/video-game-law/page/14/)
-78. [Odin Law & Media, 2026](https://odinlaw.com/blog-post-game-publishing-agreement-templates/)
-79. [Odin Law & Media, 2026](https://odinlaw.com/who-we-work-with/video-game-developers/)
-80. [Online Tech Tips — 5 Sites To Find Limited & Special Edition Video Games For Sale](https://www.online-tech-tips.com/5-sites-to-find-limited-special-edition-video-games-for-sale/)
-81. [Ontario Creates — OIDMTC](https://www.ontariocreates.ca/tax-incentives/oidmtc)
-82. [PA DCED](https://dced.pa.gov/programs/video-game-production-tax-credit-vgptc/)
-83. [PC Gamer — After a Record-Breaking September, Steam's Yearly Revenue Will Blow Past \$20B (Oct 1, 2026)](https://www.pcgamer.com/software/platforms/after-a-record-breaking-september-its-safe-to-say-steams-yearly-revenue-will-blow-past-usd20b-for-the-first-time/)
-84. [PC Gamer — Vampire Survivors Studio Couldn't Find a 'Non-Predatory' Mobile Developer (Jan 4, 2023)](https://www.pcgamer.com/vampire-survivors-studio-says-it-couldnt-find-a-non-predatory-mobile-developer-so-it-did-the-job-itself/)
-85. [PC Gamer, 2025](https://www.pcgamer.com/games/action/that-evening-i-told-the-company-this-is-the-first-game-were-publishing-how-vibes-fun-and-aggressively-mashing-a-keyboard-landed-the-vampire-survivors-dev-its-first-publishing-client/)
-86. [PC Gamer, 2026](https://www.pcgamer.com/gaming-industry/game-development/videogame-lawyer-says-its-become-just-boilerplate-this-year-to-include-no-ai-clauses-in-contracts-its-not-worth-the-legal-liability/)
-87. [Playio Blog — How Much Will Your Game Earn From Ads? Mobile Ad Revenue Inputs (2026)](https://blog.playio.co/mobile-game-ad-revenue-calculator)
-88. [Poki — The 2026 State of Web Gaming: Developer & Player Study (Jun 25, 2026)](https://poki.com/blog/state-of-web-gaming-report-2026)
-89. [PPC Land — 32 States and DC Tell Supreme Court Apple Broke Its App Store Order (Nov 28, 2026)](https://ppc.land/32-states-and-dc-tell-supreme-court-apple-broke-its-app-store-court-order/)
-90. [ProGamesPoint — Rewarded Ads vs Interstitials: 2026 eCPM Benchmarks (Jul 13, 2026)](https://www.progamespoint.com/blog/rewarded-ads-vs-interstitials-ecpm-2026)
-91. [Promise Legal — Loot Box Laws by Jurisdiction: What Game Studios Must Know (May 9, 2026)](https://blog.promise.legal/loot-box-laws-game-developers/)
-92. [Raw Fury Resources](https://rawfury.com/developer-resources/)
-93. [Raw Fury, 2020](https://rawfury.com/why-we-are-publishing-raw-furys-publishing-agreement/)
-94. [Raw Fury, 2024](https://rawfury.com/how-to-pitch-to-raw-fury/)
-95. [Regjeringen.no, 2026](https://www.regjeringen.no/en/topics/culture-sports-and-non-profit-work/film-og-medier/innsiktsartikler/film--and-gaming-policy/id2001335/)
-96. [RevenueCat — Apple's June 2025 EU Update: One Entitlement, Three Fees, and CTF's 2026 Sunset (Jun 27, 2025)](https://www.revenuecat.com/blog/growth/apple-eu-dma-update-june-2025)
-97. [Royal Society Open Science (PMC) — Unsatisfactory Compliance with ESRB, PEGI & IARC Loot Box Labels (Mar 29, 2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10049760/)
-98. [SAG-AFTRA, 2025](https://www.sagaftra.org/contracts-industry-resources/interactive/2025-interactive-media-video-game-agreement)
-99. [Screen Australia](https://www.screenaustralia.gov.au/fund/games-production-fund/)
-100. [Spain Ministry of Culture](https://www.cultura.gob.es/en/cultura/industriasculturales/ayudas/ayudas-videojuegos.html)
-101. [Steam — Deep Rock Galactic Store Page (Ghost Ship Games)](https://store.steampowered.com/app/548430/Deep_Rock_Galactic/)
-102. [Steam — Vampire Survivors DLC Catalog (Poncle)](https://store.steampowered.com/dlc/1794680/Vampire_Survivors/)
-103. [Steamworks Documentation — Advertising on Steam (Feb 2025)](https://partner.steamgames.com/doc/marketing/advertising)
-104. [SuperScale — Mobile Game Monetization Strategies & Models (Dec 14, 2026)](https://superscale.com/mobile-game-monetization-strategies)
-105. [TapHive Studios — Mobile Games in 2026: What the Latest Market Data Tells Us (Dec 10, 2026)](https://taphivestudios.com/mobile-games-market-2026-data/)
-106. [Tenjin — Ad Monetization in Mobile Games: Benchmark Report 2026 (Jun–Oct 2026)](https://tenjin.com/blog/ad-mon-gaming-2026/)
-107. [UK ASA / CAP — Recognising ads: Social media and influencer marketing (Aug 2026)](https://www.asa.org.uk/advice-online/recognising-ads-social-media.html)
-108. [UKGF Content Fund, 2025](https://www.ukgamesfund.com/ukgfnews/content-fund-reopens/)
-109. [VGKAMI, 2026](https://vgkami.com/steam-revenue-share-explained-thresholds-payouts-and-dlc-rules/)
-110. [VicScreen](https://vicscreen.vic.gov.au/funding/digital-games/)
-111. [Video Games Europe, 2026](https://videogameseurope.eu/policy/fiscal-and-tax-incentives)
-112. [Virtual Econ Cast, 2020](https://virtualeconcast.com/news/raw-fury-pulls-back-curtain-on-publishing-contracts/)
-113. [Whitethorn Transparency](https://whitethorngames.com/transparency)
-114. [Wikipedia — Balor Games, 2026](https://en.wikipedia.org/wiki/Balor_Games)
-115. [Wikipedia — Bloons TD 6](https://en.wikipedia.org/wiki/Bloons_TD_6)
-116. [WN Hub — Sales of Deep Rock Galactic Exceeded 8 Million Copies (Jan 12, 2024)](https://wnhub.io/news/finance/item-42726)
-117. [Xsolla Newsroom — Xsolla Web Shop Becomes a Complete D2C Ecosystem (Aug 11, 2026)](https://xsolla.com/newsroom/xsolla-web-shop-becomes-a-complete-d2-c-ecosystem-for-mobile-games)
-118. [Xsolla — Grow Your Revenue with Xsolla Web Shop for Mobile Games](https://xsolla.com/blog/grow-revenue-by-40-with-xsolla-web-shop-for-mobile-games)
-119. [Xsolla — The Xsolla Report Vol. 10 (2026): D2C Is Reshaping Monetization (Jul 14, 2026)](https://xsolla.com/blog/the-xsolla-report-vol-10-2026-d2c-is-reshaping-monetization)
+1. [`#PolishOurPrices` — *Adjust your Steam prices for the Polish market!* (Dec 28, 2026)](https://polishourprices.pl/for_publishers)
+2. [Adam Webb, Sep 2026](https://adamwebb.pro/blog/kickstarter-us-tariffs/)
+3. [Adjump — Mobile Game eCPM Benchmarks: Tier 1 to Tier 3 (2026)](https://adjump.io/blog/ecpm-in-mobile-games-complete-guide)
+4. [Angel Investors Network, Jun 2026](https://angelinvestorsnetwork.com/capital-raising/startengine-review-2026-equity-crowdfunding-platform)
+5. [App2top — Alinea Analytics: Steam's Revenue for 2026 Reached \$15 Billion (Sep 4, 2026)](https://app2top.com/news/alinea-analytics-steams-revenue-for-2026-reached-15-billion-296680.html)
+6. [AppAgent — Mobile Game Ad Monetization: Formats That Boost Revenue (2026)](https://appagent.com/blog/mobile-game-ad-monetization/)
+7. [AppMagic — PC Games to Mobile: to Port or Not to Port? (Apr 16, 2026)](https://appmagic.rocks/blog/pc-games-to-mobile)
+8. [BackerKit Failed Payments Guide](https://blog.backerkit.com/guides/post-campaign-guide/dealing-with-failed-payments/)
+9. [BackerKit Help, Dec 2026](https://help.backerkit.com/article/649-frequently-asked-questions)
+10. [BackerKit PM Pricing](https://www.backerkit.com/pricing/pledge_manager)
+11. [BackerKit Pricing](https://www.backerkit.com/pricing)
+12. [BackerTracker](https://www.backerkit.com/projects/sabotagestudio/sea-of-stars)
+13. [Beancount Guide, May 2026](https://beancount.io/blog/2026/05/18/regulation-crowdfunding-section-4a6-startups-raise-5-million-public-form-c-sec-funding-portals-safe-notes-bookkeeping-guide)
+14. [Black Screen Records — Video Game Vinyl Soundtracks Catalog (2026)](https://blackscreenrecords.com/collections/game-soundtracks)
+15. [Blue Cloud CPA, Dec 2026](https://bluecloudcpa.com/guides/small-business-crowdfunding-kickstarter-income-tax)
+16. [Built by Foundry, Dec 2026](https://www.builtbyfoundry.io/blog/ko-fi-vs-buy-me-a-coffee-2026-899-or-853-same-1000-month)
+17. [Built by Foundry, Sep 2026](https://www.builtbyfoundry.io/blog/patreon-vs-ko-fi-2026-same-1000-month-189-or-101)
+18. [Business Finland](https://www.businessfinland.fi/en/services/funding/funding-services/Tempo-Funding/game-business-funding/)
+19. [Canada Media Fund, 2025](https://cmf-fmc.ca/news/cmf-allocates-15-4m-to-14-video-game-projects/)
+20. [Chartlex — Music Merch Margins 2027: Printful, Bulk & Bandcamp Fees (verified Dec 25, 2026)](https://www.chartlex.com/blog/money/merch-margins-musicians-2026)
+21. [Cinevva — Web Game Monetization: What the Data Actually Says (Jul 17, 2026)](https://app.cinevva.com/guides/web-game-monetization)
+22. [CMF / Creative BC, 2026](https://cmf-fmc.ca/news/cmf-creative-bc-allocate-1m-to-five-video-game-studios/)
+23. [CNC — Tax Credit](https://www.cnc.fr/web/en/tax-rebate/tax-credit-for-videogames_137201)
+24. [CompaniesHistory / Narwhal.ax, Oct 2026](https://www.companieshistory.com/crowdfunding-success-rate/)
+25. [ContractsCounsel Drafting Cost, 2026](https://www.contractscounsel.com/b/publishing-contract-cost)
+26. [ContractsCounsel Review Cost, 2026](https://www.contractscounsel.com/b/publishing-contract-review-cost)
+27. [CRA — OIDMTC](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/ontario-provincial-corporation-tax/ontario-refundable-media-tax-credits/ontario-interactive-digital-media-tax-credit.html)
+28. [Creative Europe Ireland](https://www.creativeeuropeireland.eu/funding-opportunities/call/video-games-immersive-content)
+29. [Critical Reflex](https://www.criticalreflex.com/)
+30. [Crowdfunded Wealth, Oct 2026](https://www.crowdfundedwealth.com/reviews/wefunder-review)
+31. [Davis+Gilbert LLP, 2025](https://www.dglaw.com/sag-aftras-new-video-game-agreement/)
+32. [Devolver Digital](https://www.devolverdigital.com/)
+33. [Devolver Digital FY25 Results, 2026](https://investors.devolverdigital.com/files/downloads-and-publications/2026/devolver--full-year-2025-announcement.pdf)
+34. [**ESRB** (2026). *ESRB Ratings Process for Physical and Digital Video Games*](https://www.esrb.org/ratings/ratings-process/)
+35. [European Commission](https://digital-strategy.ec.europa.eu/en/policies/creative-europe-media)
+36. [European Commission (2026) — Social media, online games and search engines: CPC coordinated actions](https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/enforcement-consumer-protection/coordinated-actions/social-media-online-games-and-search-engines_en)
+37. [European Commission (Mar 26, 2026) — EU check reveals misleading sales practices online](https://commission.europa.eu/news-and-media/news/eu-check-reveals-misleading-sales-practices-online-2026-03-26_en)
+38. [European Commission (Oct 2026) — The Digital Services Act](https://digital-strategy.ec.europa.eu/en/policies/digital-services-act)
+39. [European Commission — Commission Finds Apple and Meta in Breach of the Digital Markets Act (Apr 23, 2025)](https://digital-markets-act.ec.europa.eu/commission-finds-apple-and-meta-breach-digital-markets-act-2025-04-23_en)
+40. [Everplay Group](https://everplaygroupplc.com/our-story)
+41. [Fangamer — Official Plush & Indie Collector Merchandise](https://www.fangamer.com/collections/plushes)
+42. [Fangamer — Undertale Official Curated Merch Storefront (2026)](https://www.fangamer.com/collections/undertale)
+43. [**Fangamer** (2026). *TUNIC Deluxe Edition — Product Listing*](https://www.fangamer.com/products/tunic-deluxe-edition-game)
+44. [Federal Trade Commission (Dec 19, 2022) — Fortnite Video Game Maker Epic Games to Pay More Than Half a Billion Dollars Over FTC Allegations](https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations)
+45. [Federal Trade Commission (Mar 14, 2023) — FTC Finalizes Order Requiring Fortnite maker Epic Games to Pay \$245 Million](https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-finalizes-order-requiring-fortnite-maker-epic-games-pay-245-million-tricking-users-making)
+46. [FFF Bayern](https://www.fff-bayern.de/en/funded-areas/games/)
+47. [**First Press Games** (2026). *Switch Games Assembling/Shipping Update*](https://firstpressgames.com/blogs/news/update-regarding-shippping-of-our-switch-games)
+48. [Forbes — Youtooz: Holding the Internet's Creators and Memes in Your Hand (Jun 24, 2021)](https://www.forbes.com/sites/jacksonweimer/2021/06/24/youtooz-holding-the-internets--creators-and-memes-in-your-hand/)
+49. [FTC — Disclosures 101 for Social Media Influencers (Nov 2019)](https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers)
+50. [FTC — Endorsement Guides: What People Are Asking (Jun 2023)](https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking)
+51. [Fulfillrite, Jul 2026](https://fulfillrite.com/blog/usa-tariffs-what-ecommerce-kickstarter-brands-must-know/)
+52. [Fungies.io — Xsolla Alternatives: 11 Best Payment Providers (Dec 18, 2024)](https://fungies.io/xsolla-alternatives/)
+53. [Game Design Vault, 2026](https://gamedesignvault.top/game-development-conferences/)
+54. [Game Dev Outsourcing, 2026](https://www.gamedevoutsourcing.com/blog/game-localization-cost-guide)
+55. [Game Developer — Valve Reminds Devs They Can't Use In-Game Paid Advertising on Steam (Feb 10, 2025)](https://www.gamedeveloper.com/business/steam-forbids-devs-from-in-game-paid-advertising-charging-for-steam-features)
+56. [Game Developer, 2024](https://www.gamedeveloper.com/business/annapurna-interactive-s-baffling-staff-exodus-caused-by-shifting-resources-leadership-clashes)
+57. [Game Developer, 2024](https://www.gamedeveloper.com/business/ex-humble-games-staff-form-new-publisher-good-games-group)
+58. [Game Developer, 2026](https://www.gamedeveloper.com/business/good-games-group-acquires-ziff-davis-publishing-business-to-launch-balor-games)
+59. [Game Developer, 2026](https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit)
+60. [Game Growth Advisor — Steam AI Disclosure 2026](https://gamegrowthadvisor.com/blog/2026-10-06-ai-generated-game-content-copyright-disclosure-risk-2026/)
+61. [Game Growth Advisor, 2026](https://gamegrowthadvisor.com/blog/2026-11-12-game-publishing-advance-milestone-payments-explained-2026/)
+62. [Game Informer — Vampire Survivors' Contra DLC Impressions (May 10, 2024)](https://gameinformer.com/impressions/2024/05/10/vampire-survivors-contra-dlc-shows-one-of-gamings-best-values-still-has)
+63. [Game World Observer — In 2025, Mobile Game Advertising Revenue Exceeded \$12 Billion (Jul 6, 2026)](https://gameworldobserver.com/2026/07/06/in-2025-mobile-game-advertising-revenue-exceeded-12-billion-analytics)
+64. [Game World Observer, 2022](https://gameworldobserver.com/2022/03/17/kowloon-nights-surpasses-150-million-in-revenue-across-its-portfolio-of-indie-games)
+65. [GameDaily.biz, 2020](https://www.gamedaily.biz/kowloon-nights-we-need-to-realign-the-power-dynamic-between-developers-and-publishers/)
+66. [Gamefound Blog, Jul 2025](https://gamefound.com/en/blog/post/gamefound-acquires-indiegogo)
+67. [Gamefound Fees, Aug 2026](https://help.gamefound.com/article/284-fees-for-projects-funded-on-gamefound)
+68. [GamerScout — Fanatical vs Humble Bundle: Which Saves More? (Jun 11, 2026)](https://www.gamerscout.io/blog/fanatical-vs-humble-bundle-which-wins)
+69. [Games Press — *PLAYISM Game Show Returns May 10* (Apr 2026)](https://www.gamespress.com/PLAYISM-Game-Show-Returns-May-10-with-World-Premieres-and-Catalog-Upda)
+70. [GamesIndustry.biz — Premium Mobile Games Are Back, With Releases Up 77% in 2025 (Jul 8, 2026)](https://www.gamesindustry.biz/premium-mobile-games-are-back-with-releases-up-77-in-2025)
+71. [GamesIndustry.biz, 2021](https://www.gamesindustry.biz/a-closer-look-at-raw-furys-publisher-agreement)
+72. [GamesIndustry.biz, 2021](https://www.gamesindustry.biz/publisher-kepler-interactive-launches-raises-usd120m)
+73. [GamesIndustry.biz, 2022](https://www.gamesindustry.biz/whitethorn-games-shares-updated-publishing-agreement-and-transparency-breakdown)
+74. [GamesIndustry.biz, 2023](https://www.gamesindustry.biz/taiwanese-publisher-neon-doctrine-talks-community-collaboration-and-conflict)
+75. [GamesIndustry.biz, 2025](https://www.gamesindustry.biz/team17-group-rebrands-to-everplay)
+76. [GamesIndustry.biz, 2026](https://www.gamesindustry.biz/balatro-publisher-playstack-boasts-hit-ratio-of-over-85)
+77. [GamesIndustry.biz, 2026](https://www.gamesindustry.biz/heavyweights-ruined-the-industry-now-we-live-on-the-indies-nordic-game-embraces-smaller-devs-and-games-with-soul)
+78. [GamesIndustry.biz, Sep 2026](https://www.gamesindustry.biz/crowdfunding-is-fundamentally-a-marketing-and-a-community-exercise-what-developers-need-to-know-about-funding-a-game-with-kickstarter-in-2026)
+79. [GamesMarkt, 2024](https://www.gamesmarket.global/only-top-ten-games-take-two-interactive-has-sold-private-division-no-rest-for-the-wicked-goes-to-t2-af3a7e3b39c4038beabaeb68ec2ee335/)
+80. [GamesMarkt, 2025](https://www.gamesmarket.global/publishing-private-division-portfolio-reportedly-finds-new-owner-ef8e61d88574f0a1ae7615adb4cd5fca/)
+81. [GameSpot, 2025](https://www.gamespot.com/articles/ball-x-pit-hits-1-million-copies-sold-and-will-roll-out-three-free-updates-next-year/1100-6536655/)
+82. [GamesRadar+ — "That is an \$11,000 gold texture": Steam Researcher Says Supporter Packs Make Free Money (Mar 31, 2026)](https://www.gamesradar.com/games/that-is-an-usd11-000-gold-texture-steam-researcher-says-supporter-packs-make-a-lot-of-free-money-because-pc-gamers-love-to-spend-on-their-favorite-games/)
+83. [Gematsu — *room6 Company Profile* (2026)](https://www.gematsu.com/companies/room6)
+84. [GetGrant](https://getgrant.ua/en/grants-and-funding/creative-europe-media-video-games-and-immersive-content-development/)
+85. [Global Game Changers Resources](https://www.globalgamechangers.co.uk/resources/)
+86. [Global Law Experts, 2026](https://globallawexperts.com/news/brazil-s-new-video-game-decree-what-it-does-what-it-doesn-t-and-what-foreign-investors-need-to-know)
+87. [**Global Ratings / IARC** (2026). *International Age Rating Coalition*](https://globalratings.com/)
+88. [GOV.UK Evaluation, 2025](https://www.gov.uk/government/publications/evaluation-of-the-uk-games-fund/evaluation-of-the-uk-games-fund)
+89. [GrowthTurbine, May 2026](https://growthturbine.com/blogs/venture-capital-vs-equity-crowdfunding-cap-table-dilution)
+90. [Humble Bundle — Official Storefront & Humble Choice](https://www.humblebundle.com/)
+91. [IGN SEA, 2021](https://sea.ign.com/sea-indie-games/169685/news/indiegogo-scammers-making-money-off-ofindonesian-farming-simulator-coral-island)
+92. [Indie Fund — About, 2026](https://indie-fund.com/about)
+93. [INLINGO, 2026](https://inlingogames.com/blog/game-industry-events-2027-editorial/)
+94. [Innersloth — Outersloth 2026 Wrap Up, 2026](https://www.innersloth.com/outersloth-2026-wrap-up/)
+95. [Innersloth — Outersloth, 2026](https://www.innersloth.com/outersloth-our-new-indie-game-fund/)
+96. [Innersloth — The Outersloth Contract, 2026](https://www.innersloth.com/the-outersloth-contract/)
+97. [Inven Global, 2022](https://www.invenglobal.com/articles/17856/dunkey-announces-indie-game-publishing-company-bigmode)
+98. [Investegate — everplay H1 2025](https://www.investegate.co.uk/index.php/announcement/rns/everplay-group-plc--evpl/half-year-results/9083638)
+99. [Investing.com, 2026](https://www.investing.com/news/company-news/devolver-digital-fy25-slides-front-catalogue-triples-ebitda-jumps-39-93CH-4610899)
+100. [IT Media Law, 2025](https://itmedialaw.com/en/blog/games-funding-2025-back-at-last)
+101. [**ITMediaLaw** (2026, Dec 20). *USK and IARC: Age Ratings Before Your Store Release*](https://itmedialaw.com/en/blog/usk-iarc-age-ratings-before-store-release)
+102. [Kickstarter](https://www.kickstarter.com/projects/coralisland/coral-island-reimagining-the-farm-sim-game)
+103. [Kickstarter](https://www.kickstarter.com/projects/yachtclubgames/mina-the-hollower)
+104. [Kickstarter Blog, Feb 2025](https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/)
+105. [Kickstarter Blog, May 2026](https://updates.kickstarter.com/video-games-are-leveling-up-on-kickstarter/)
+106. [Kickstarter FAQ](https://www.kickstarter.com/projects/mightyno9/mighty-no-9/faqs)
+107. [Kickstarter Fees](https://www.kickstarter.com/help/fees)
+108. [Kickstarter Legal §7](https://legal.kickstarter.com/)
+109. [Kickstarter PM, Aug 2026](https://updates.kickstarter.com/built-with-creators-how-kickstarters-pledge-manager-has-grown-since-launch/)
+110. [Kickstarter Tariff Guide, Feb 2026](https://updates.kickstarter.com/how-to-reduce-tariff-costs-tips-for-kickstarter-creators/)
+111. [Kickstarter — Cult of the Lamb: The First Verse (Oni Press, 2024)](https://www.kickstarter.com/projects/onipress/cult-of-the-lamb)
+112. [Kickstarter — Dead Cells: The Rogue-Lite Board Game (2023)](https://www.kickstarter.com/projects/scorpionmasque/dead-cells-the-rogue-lite-board-game?lang=es)
+113. [Kickstarter — Deep Rock Galactic: Rival Incursion & Horrors of Hoxxes](https://www.kickstarter.com/projects/moodpublishing/deep-rock-galactic-rivals-and-horrors-of-hoxxes)
+114. [Kickstarter — Deep Rock Galactic: The Board Game (2022 FAQ & Total)](https://www.kickstarter.com/projects/moodpublishing/deep-rock-galactic-the-board-game/faqs)
+115. [Kickstarter — Slay the Spire: Downfall Expansion (2026 FAQ & Funding Total)](https://www.kickstarter.com/projects/contentiongames/sts-downfall/faqs?tab=prelaunch-updates)
+116. [Kickstarter — Slay the Spire: The Board Game (2022 FAQ & Funding Total)](https://www.kickstarter.com/projects/contentiongames/slay-the-spire-the-board-game/faqs?ref=aikl5n)
+117. [Krass Kollektiv Sizes Guide, 2026](https://www.krasskollektiv.com/blog/steam-capsule-art-sizes)
+118. [Krass Kollektiv, 2026](https://www.krasskollektiv.com/blog/steam-capsule-art-cost)
+119. [Legal Moves Law Firm — Video Game Music Licensing, Copyright & Rights Explained (Aug 11, 2026)](https://legalmoveslawfirm.com/video-game-music-licensing/)
+120. [Makeship — Creator Terms of Service (2026)](https://www.makeship.com/creator-terms-of-service)
+121. [Makeship — Custom Creator Merch & Zero-Inventory Crowdfunding](https://www.makeship.com/creators)
+122. [Mobilegamer.biz — The Indie Games Quietly Making Millions on Mobile (Dec 2, 2026)](https://mobilegamer.biz/the-indie-games-quietly-making-millions-on-mobile/)
+123. [Niko Partners — *China's NPPA approved 1,771 video games in 2025* (Jan 2026)](https://substack.nikopartners.com/p/chinas-nppa-approved-1771-video-games)
+124. [Notebookcheck, 2026](https://www.notebookcheck.net/Steam-s-hottest-new-game-isn-t-from-a-AAA-studio-it-hit-500k-players-in-days-with-94-positive-reviews.1249048.0.html)
+125. [NotNoise — Bandcamp vs. Spotify for Artists (Nov 23, 2026)](https://notnoise.co/blog/bandcamp-vs-spotify-for-artists)
+126. [Odin Law & Media, 2017](https://odinlaw.com/category/video-game-law/page/14/)
+127. [Odin Law & Media, 2026](https://odinlaw.com/blog-post-game-publishing-agreement-templates/)
+128. [Odin Law & Media, 2026](https://odinlaw.com/who-we-work-with/video-game-developers/)
+129. [Online Tech Tips — 5 Sites To Find Limited & Special Edition Video Games For Sale](https://www.online-tech-tips.com/5-sites-to-find-limited-special-edition-video-games-for-sale/)
+130. [Ontario Creates — OIDMTC](https://www.ontariocreates.ca/tax-incentives/oidmtc)
+131. [PA DCED](https://dced.pa.gov/programs/video-game-production-tax-credit-vgptc/)
+132. [Patreon Fees Overview, Nov 2026](https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview)
+133. [Patreon iOS Docs, Nov 2026](https://support.patreon.com/hc/en-us/articles/27991664769677-How-iOS-in-app-purchases-work-on-Patreon)
+134. [PC Gamer — After a Record-Breaking September, Steam's Yearly Revenue Will Blow Past \$20B (Oct 1, 2026)](https://www.pcgamer.com/software/platforms/after-a-record-breaking-september-its-safe-to-say-steams-yearly-revenue-will-blow-past-usd20b-for-the-first-time/)
+135. [PC Gamer — Vampire Survivors Studio Couldn't Find a 'Non-Predatory' Mobile Developer (Jan 4, 2023)](https://www.pcgamer.com/vampire-survivors-studio-says-it-couldnt-find-a-non-predatory-mobile-developer-so-it-did-the-job-itself/)
+136. [PC Gamer, 2025](https://www.pcgamer.com/games/action/that-evening-i-told-the-company-this-is-the-first-game-were-publishing-how-vibes-fun-and-aggressively-mashing-a-keyboard-landed-the-vampire-survivors-dev-its-first-publishing-client/)
+137. [PC Gamer, 2026](https://www.pcgamer.com/gaming-industry/game-development/videogame-lawyer-says-its-become-just-boilerplate-this-year-to-include-no-ai-clauses-in-contracts-its-not-worth-the-legal-liability/)
+138. [PC Gamer, May 2023](https://www.pcgamer.com/crowdfunding-website-fig-is-no-more/)
+139. [PC Games Insider, 2020](https://www.pcgamesinsider.biz/news/70616/bloodstained-ritual-of-the-night-bails-on-5m-kickstarter-stretch-goal-pledge/)
+140. [Playio Blog — How Much Will Your Game Earn From Ads? Mobile Ad Revenue Inputs (2026)](https://blog.playio.co/mobile-game-ad-revenue-calculator)
+141. [PLAYISM — *PLAYISM GAME SHOW 2026.05.10* (May 2026)](https://playism.com/en/news/2026/0508/1699/)
+142. [PledgeBox, Dec 2025](https://www.pledgebox.com/post/crowdfunding-for-video-games)
+143. [Poki — The 2026 State of Web Gaming: Developer & Player Study (Jun 25, 2026)](https://poki.com/blog/state-of-web-gaming-report-2026)
+144. [PPC Land — 32 States and DC Tell Supreme Court Apple Broke Its App Store Order (Nov 28, 2026)](https://ppc.land/32-states-and-dc-tell-supreme-court-apple-broke-its-app-store-court-order/)
+145. [https://premortem.games/2022/09/14/hooded-horse-founder-tim-bender-game-business-is-too-much-in-favor-of-publishers/](https://premortem.games/2022/09/14/hooded-horse-founder-tim-bender-game-business-is-too-much-in-favor-of-publishers/)
+146. [ProGamesPoint — Rewarded Ads vs Interstitials: 2026 eCPM Benchmarks (Jul 13, 2026)](https://www.progamespoint.com/blog/rewarded-ads-vs-interstitials-ecpm-2026)
+147. [Promise Legal — Loot Box Laws by Jurisdiction: What Game Studios Must Know (May 9, 2026)](https://blog.promise.legal/loot-box-laws-game-developers/)
+148. [Raw Fury Resources](https://rawfury.com/developer-resources/)
+149. [Raw Fury, 2020](https://rawfury.com/why-we-are-publishing-raw-furys-publishing-agreement/)
+150. [Raw Fury, 2024](https://rawfury.com/how-to-pitch-to-raw-fury/)
+151. [Regjeringen.no, 2026](https://www.regjeringen.no/en/topics/culture-sports-and-non-profit-work/film-og-medier/innsiktsartikler/film--and-gaming-policy/id2001335/)
+152. [RevenueCat — Apple's June 2025 EU Update: One Entitlement, Three Fees, and CTF's 2026 Sunset (Jun 27, 2025)](https://www.revenuecat.com/blog/growth/apple-eu-dma-update-june-2025)
+153. [Royal Society Open Science (PMC) — Unsatisfactory Compliance with ESRB, PEGI & IARC Loot Box Labels (Mar 29, 2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10049760/)
+154. [SAG-AFTRA, 2025](https://www.sagaftra.org/contracts-industry-resources/interactive/2025-interactive-media-video-game-agreement)
+155. [SCOTUS Opinion, Feb 2026](https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf)
+156. [Screen Australia](https://www.screenaustralia.gov.au/fund/games-production-fund/)
+157. [SEC EDGAR Filing](https://www.sec.gov/Archives/edgar/data/1658966/000121390020032092/ea128494-1aa7_figpublishing.htm)
+158. [SEC Reg CF Issuer Guide](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/regulation-crowdfunding-guidance-issuers)
+159. [Spain Ministry of Culture](https://www.cultura.gob.es/en/cultura/industriasculturales/ayudas/ayudas-videojuegos.html)
+160. [Steam — *room6_games Publisher Page* (2026)](https://store.steampowered.com/publisher/room6)
+161. [Steam — Deep Rock Galactic Store Page (Ghost Ship Games)](https://store.steampowered.com/app/548430/Deep_Rock_Galactic/)
+162. [Steam — Vampire Survivors DLC Catalog (Poncle)](https://store.steampowered.com/dlc/1794680/Vampire_Survivors/)
+163. [Steamworks Documentation — Advertising on Steam (Feb 2025)](https://partner.steamgames.com/doc/marketing/advertising)
+164. [SuperScale — Mobile Game Monetization Strategies & Models (Dec 14, 2026)](https://superscale.com/mobile-game-monetization-strategies)
+165. [TapHive Studios — Mobile Games in 2026: What the Latest Market Data Tells Us (Dec 10, 2026)](https://taphivestudios.com/mobile-games-market-2026-data/)
+166. [TCF / Kickstarter Stats, Nov 2026](https://www.tcf.team/blog/indiegogo-vs-kickstarter)
+167. [Tenjin — Ad Monetization in Mobile Games: Benchmark Report 2026 (Jun–Oct 2026)](https://tenjin.com/blog/ad-mon-gaming-2026/)
+168. [UK ASA / CAP — Recognising ads: Social media and influencer marketing (Aug 2026)](https://www.asa.org.uk/advice-online/recognising-ads-social-media.html)
+169. [UKGF Content Fund, 2025](https://www.ukgamesfund.com/ukgfnews/content-fund-reopens/)
+170. [VGKAMI, 2026](https://vgkami.com/steam-revenue-share-explained-thresholds-payouts-and-dlc-rules/)
+171. [VicScreen](https://vicscreen.vic.gov.au/funding/digital-games/)
+172. [Video Games Europe, 2026](https://videogameseurope.eu/policy/fiscal-and-tax-incentives)
+173. [Virtual Econ Cast, 2020](https://virtualeconcast.com/news/raw-fury-pulls-back-curtain-on-publishing-contracts/)
+174. [Wargamer, Feb 2026](https://www.wargamer.com/board-games/supreme-court-tariffs)
+175. [Whitethorn Transparency](https://whitethorngames.com/transparency)
+176. [Wikipedia — Balor Games, 2026](https://en.wikipedia.org/wiki/Balor_Games)
+177. [Wikipedia — Bloons TD 6](https://en.wikipedia.org/wiki/Bloons_TD_6)
+178. [Wikipedia — List of Video Game Soundtracks Released on Vinyl (2026)](https://en.wikipedia.org/wiki/List_of_video_game_soundtracks_released_on_vinyl)
+179. [Wikipedia — Youtooz Revenue & Company Overview (2026)](https://en.wikipedia.org/wiki/Youtooz)
+180. [Witchmarsh BackerKit Updates](https://witchmarsh.backerkit.com/hosted_preorders/project_updates)
+181. [WN Hub — Sales of Deep Rock Galactic Exceeded 8 Million Copies (Jan 12, 2024)](https://wnhub.io/news/finance/item-42726)
+182. [Xsolla Newsroom — Xsolla Web Shop Becomes a Complete D2C Ecosystem (Aug 11, 2026)](https://xsolla.com/newsroom/xsolla-web-shop-becomes-a-complete-d2-c-ecosystem-for-mobile-games)
+183. [Xsolla — Grow Your Revenue with Xsolla Web Shop for Mobile Games](https://xsolla.com/blog/grow-revenue-by-40-with-xsolla-web-shop-for-mobile-games)
+184. [Xsolla — The Xsolla Report Vol. 10 (2026): D2C Is Reshaping Monetization (Jul 14, 2026)](https://xsolla.com/blog/the-xsolla-report-vol-10-2026-d2c-is-reshaping-monetization)
 
-##### 4. Campaign Case Studies, Postmortems & Storefront Telemetry (118 sources)
+##### 4. Campaign Case Studies, Postmortems & Storefront Telemetry (179 sources)
 
-1. [https://app2top.com/news/sales-of-balatro-reached-3-5-million-copies-275550.html](https://app2top.com/news/sales-of-balatro-reached-3-5-million-copies-275550.html)
-2. [https://bigmode.com/games/animal-well](https://bigmode.com/games/animal-well)
-3. [https://de.wikipedia.org/wiki/Gamescom](https://de.wikipedia.org/wiki/Gamescom)
-4. [https://en.wikipedia.org/wiki/Against_the_Storm_(video_game)](https://en.wikipedia.org/wiki/Against_the_Storm_(video_game)
-5. [https://en.wikipedia.org/wiki/Animal_Well](https://en.wikipedia.org/wiki/Animal_Well)
-6. [https://en.wikipedia.org/wiki/Brigador](https://en.wikipedia.org/wiki/Brigador)
-7. [https://en.wikipedia.org/wiki/Hollow_Knight](https://en.wikipedia.org/wiki/Hollow_Knight)
-8. [https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong](https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong)
-9. [https://en.wikipedia.org/wiki/Hooded_Horse](https://en.wikipedia.org/wiki/Hooded_Horse)
-10. [https://en.wikipedia.org/wiki/Indie_Megabooth](https://en.wikipedia.org/wiki/Indie_Megabooth)
-11. [https://en.wikipedia.org/wiki/Manor_Lords](https://en.wikipedia.org/wiki/Manor_Lords)
-12. [https://en.wikipedia.org/wiki/Shadow_Gambit:_The_Cursed_Crew](https://en.wikipedia.org/wiki/Shadow_Gambit:_The_Cursed_Crew)
-13. [https://en.wikipedia.org/wiki/Slay_the_Spire](https://en.wikipedia.org/wiki/Slay_the_Spire)
-14. [https://en.wikipedia.org/wiki/Summer_Game_Fest](https://en.wikipedia.org/wiki/Summer_Game_Fest)
-15. [https://en.wikipedia.org/wiki/Vampire_Crawlers](https://en.wikipedia.org/wiki/Vampire_Crawlers)
-16. [https://en.wikipedia.org/wiki/Vampire_Survivors](https://en.wikipedia.org/wiki/Vampire_Survivors)
-17. [https://en.wikipedia.org/wiki/Videogamedunkey](https://en.wikipedia.org/wiki/Videogamedunkey)
-18. [https://en.wikipedia.org/wiki/Zeekerss](https://en.wikipedia.org/wiki/Zeekerss)
-19. [https://gameinformer.com/2023/04/19/everything-announced-during-the-april-2023-nintendo-indie-world-showcase](https://gameinformer.com/2023/04/19/everything-announced-during-the-april-2023-nintendo-indie-world-showcase)
-20. [https://games.creative.barclays/resource-hub/games/industry-insights/how-vampire-survivors-became-a-hit-when-creator-poncle-was-ready-to-give-up/](https://games.creative.barclays/resource-hub/games/industry-insights/how-vampire-survivors-became-a-hit-when-creator-poncle-was-ready-to-give-up/)
-21. [https://gamesbeat.com/humble-games-layoffs-shut-down-ziff-davis/](https://gamesbeat.com/humble-games-layoffs-shut-down-ziff-davis/)
-22. [https://gamesbeat.com/slay-the-spire-has-china-to-thank-for-launching-its-700000-sales-in-steam-early-access/](https://gamesbeat.com/slay-the-spire-has-china-to-thank-for-launching-its-700000-sales-in-steam-early-access/)
-23. [https://gamingbolt.com/against-the-storm-exits-early-access-out-now-on-steam-and-pc-game-pass](https://gamingbolt.com/against-the-storm-exits-early-access-out-now-on-steam-and-pc-game-pass)
-24. [https://gamingtrend.com/news/critical-reflex-to-publish-wrong-organs-story-driven-psychological-horror-game-mouthwashing/](https://gamingtrend.com/news/critical-reflex-to-publish-wrong-organs-story-driven-psychological-horror-game-mouthwashing/)
-25. [https://gdcvault.com/play/1024608/All-Systems-No-Learning-from](https://gdcvault.com/play/1024608/All-Systems-No-Learning-from)
-26. [https://kotaku.com/slay-spire-2-patch-notes-sales-damage-build-2000678909](https://kotaku.com/slay-spire-2-patch-notes-sales-damage-build-2000678909)
-27. [https://kotaku.com/what-happens-after-an-indie-game-fails-1784062530](https://kotaku.com/what-happens-after-an-indie-game-fails-1784062530)
-28. [https://lepslair.com/developers/team-cherry](https://lepslair.com/developers/team-cherry)
-29. [https://localthunk.com/blog/balatro-timeline-3aarh](https://localthunk.com/blog/balatro-timeline-3aarh)
-30. [https://mynintendonews.com/2018/06/12/nintendo-direct-e3-2018-heres-what-was-announced/](https://mynintendonews.com/2018/06/12/nintendo-direct-e3-2018-heres-what-was-announced/)
-31. [https://news.xbox.com/en-us/2023/04/13/vampire-survivors-dlc-2-launch/](https://news.xbox.com/en-us/2023/04/13/vampire-survivors-dlc-2-launch/)
-32. [https://nintendowire.com/news/2018/06/22/review-hollow-knight-on-nintendo-switch/](https://nintendowire.com/news/2018/06/22/review-hollow-knight-on-nintendo-switch/)
-33. [https://nordic.ign.com/animal-well/82158/news/animal-well-contains-a-hidden-puzzle-that-requires-at-least-50-people-to-complete](https://nordic.ign.com/animal-well/82158/news/animal-well-contains-a-hidden-puzzle-that-requires-at-least-50-people-to-complete)
-34. [https://opgamemarketing.substack.com/p/do-great-games-actually-sell-themselves](https://opgamemarketing.substack.com/p/do-great-games-actually-sell-themselves)
-35. [https://poncle.games/](https://poncle.games/)
-36. [https://provengamer.com/2026/10/21/one-of-the-scariest-games-ever-made-just-got-a-console-date-mouthwashing-hits-ps5-xbox-and-switch-october-29/](https://provengamer.com/2026/10/21/one-of-the-scariest-games-ever-made-just-got-a-console-date-mouthwashing-hits-ps5-xbox-and-switch-october-29/)
-37. [https://punishedbacklog.com/mouthwashing-wtf-man/](https://punishedbacklog.com/mouthwashing-wtf-man/)
-38. [https://startmenu.ie/home/patreon-unlock-update-patch-april-2025](https://startmenu.ie/home/patreon-unlock-update-patch-april-2025)
-39. [https://steamcommunity.com/app/274500/discussions/0/405691491102673468/?tscn=1456139312](https://steamcommunity.com/app/274500/discussions/0/405691491102673468/?tscn=1456139312)
-40. [https://steamcommunity.com/sharedfiles/filedetails/?id=3244787734](https://steamcommunity.com/sharedfiles/filedetails/?id=3244787734)
-41. [https://stellarjockeys.com/](https://stellarjockeys.com/)
-42. [https://store.epicgames.com/news/manor-lords-solo-developer-s-highly-anticipated-medieval-strategy-game-hits-this-month?lang=en-US](https://store.epicgames.com/news/manor-lords-solo-developer-s-highly-anticipated-medieval-strategy-game-hits-this-month?lang=en-US)
-43. [https://store.playstation.com/en-us/concept/10004542/](https://store.playstation.com/en-us/concept/10004542/)
-44. [https://store.steampowered.com/app/1336490/](https://store.steampowered.com/app/1336490/)
-45. [https://store.steampowered.com/app/1363080/](https://store.steampowered.com/app/1363080/)
-46. [https://store.steampowered.com/app/1794680/Vampire_Survivors/](https://store.steampowered.com/app/1794680/Vampire_Survivors/)
-47. [https://store.steampowered.com/app/2379780/](https://store.steampowered.com/app/2379780/)
-48. [https://store.steampowered.com/app/646570/](https://store.steampowered.com/app/646570/)
-49. [https://store.steampowered.com/news/app/1336490/view/516353740894110111](https://store.steampowered.com/news/app/1336490/view/516353740894110111)
-50. [https://store.steampowered.com/news/app/1363080/view/3282585172181814358](https://store.steampowered.com/news/app/1363080/view/3282585172181814358)
-51. [https://store.steampowered.com/news/app/2475490/view/685231929043190312](https://store.steampowered.com/news/app/2475490/view/685231929043190312)
-52. [https://store.steampowered.com/news/app/274500/view/3452600498056903563](https://store.steampowered.com/news/app/274500/view/3452600498056903563)
-53. [https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=274500&enddate=1581536951](https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=274500&enddate=1581536951)
-54. [https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=274500&enddate=1675101645](https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=274500&enddate=1675101645)
-55. [https://techraptor.net/gaming/guides/animal-well-bunny-mural-guide](https://techraptor.net/gaming/guides/animal-well-bunny-mural-guide)
-56. [https://wnhub.io/news/analytics/item-43124](https://wnhub.io/news/analytics/item-43124)
-57. [https://www.artstation.com/artwork/YGRRLP](https://www.artstation.com/artwork/YGRRLP)
-58. [https://www.avclub.com/hollow-knight-hits-all-time-peak-player-count-sells-15-million-copies](https://www.avclub.com/hollow-knight-hits-all-time-peak-player-count-sells-15-million-copies)
-59. [https://www.dekudeals.com/items/animal-well](https://www.dekudeals.com/items/animal-well)
-60. [https://www.engadget.com/sony-is-bringing-another-game-to-the-ps-plus-catalog-on-its-release-day-162541995.html](https://www.engadget.com/sony-is-bringing-another-game-to-the-ps-plus-catalog-on-its-release-day-162541995.html)
-61. [https://www.eurogamer.net/balatro-wins-formal-appeal-to-reclassify-poker-game-as-pegi-12](https://www.eurogamer.net/balatro-wins-formal-appeal-to-reclassify-poker-game-as-pegi-12)
-62. [https://www.eurogamer.net/former-annapurna-interactive-staff-reportedly-taking-over-private-division-portfolio-following-take-two-sale](https://www.eurogamer.net/former-annapurna-interactive-staff-reportedly-taking-over-private-division-portfolio-following-take-two-sale)
-63. [https://www.eurogamer.net/humble-games-confirms-restructuring-amid-reports-all-staff-have-been-laid-off](https://www.eurogamer.net/humble-games-confirms-restructuring-amid-reports-all-staff-have-been-laid-off)
-64. [https://www.eurogamer.net/mouthwashing-game-pass-ps5-ps4-switch-xbox-now-playing](https://www.eurogamer.net/mouthwashing-game-pass-ps5-ps4-switch-xbox-now-playing)
-65. [https://www.eurogamer.net/rogue-like-poker-hit-balatro-pulled-from-sale-in-some-countries-due-to-unexpected-ratings-change](https://www.eurogamer.net/rogue-like-poker-hit-balatro-pulled-from-sale-in-some-countries-due-to-unexpected-ratings-change)
-66. [https://www.gamedeveloper.com/business/after-a-worrisome-start-i-slay-the-spire-i-has-sold-more-than-1-5-million-copies](https://www.gamedeveloper.com/business/after-a-worrisome-start-i-slay-the-spire-i-has-sold-more-than-1-5-million-copies)
-67. [https://www.gamedeveloper.com/business/balatro-publisher-playstack-has-a-hit-ratio-of-more-than-85-percent](https://www.gamedeveloper.com/business/balatro-publisher-playstack-has-a-hit-ratio-of-more-than-85-percent)
-68. [https://www.gamedeveloper.com/business/gambling-fears-get-balatro-delisted-after-ratings-board-mixup](https://www.gamedeveloper.com/business/gambling-fears-get-balatro-delisted-after-ratings-board-mixup)
-69. [https://www.gamedeveloper.com/business/hooded-horse-co-founder-says-publishers-should-ditch-horrible-recoup-clauses-to-help-devs](https://www.gamedeveloper.com/business/hooded-horse-co-founder-says-publishers-should-ditch-horrible-recoup-clauses-to-help-devs)
-70. [https://www.gamedeveloper.com/business/lethal-company-sold-an-estimated-10-million-copies](https://www.gamedeveloper.com/business/lethal-company-sold-an-estimated-10-million-copies)
-71. [https://www.gamedeveloper.com/business/manor-lords-sales-now-exceed-2-5-million-copies](https://www.gamedeveloper.com/business/manor-lords-sales-now-exceed-2-5-million-copies)
-72. [https://www.gamedeveloper.com/business/manor-lords-tops-1-million-sales-after-garnering-3-2-million-wishlists](https://www.gamedeveloper.com/business/manor-lords-tops-1-million-sales-after-garnering-3-2-million-wishlists)
-73. [https://www.gamedeveloper.com/business/mouthwashing-sales-top-500k-copies-ps5-and-switch-ports-in-tow](https://www.gamedeveloper.com/business/mouthwashing-sales-top-500k-copies-ps5-and-switch-ports-in-tow)
-74. [https://www.gamedeveloper.com/business/video-learning-from-the-doomed-launch-of-i-brigador-i-](https://www.gamedeveloper.com/business/video-learning-from-the-doomed-launch-of-i-brigador-i-)
-75. [https://www.gamedeveloper.com/game-platforms/four-big-discovery-takeaways-from-not-e3-](https://www.gamedeveloper.com/game-platforms/four-big-discovery-takeaways-from-not-e3-)
-76. [https://www.gamedeveloper.com/marketing/the-methodical-marketing-beats-behind-overnight-success-balatro](https://www.gamedeveloper.com/marketing/the-methodical-marketing-beats-behind-overnight-success-balatro)
-77. [https://www.gamesindustry.biz/annapurna-interactive-team-quits-after-spin-off-talks-fail](https://www.gamesindustry.biz/annapurna-interactive-team-quits-after-spin-off-talks-fail)
-78. [https://www.gamesindustry.biz/former-annapurna-interactive-staff-reportedly-form-company-and-acquire-private-divisions-portfolio](https://www.gamesindustry.biz/former-annapurna-interactive-staff-reportedly-form-company-and-acquire-private-divisions-portfolio)
-79. [https://www.gamesindustry.biz/humble-games-devs-told-company-is-shutting-down](https://www.gamesindustry.biz/humble-games-devs-told-company-is-shutting-down)
-80. [https://www.gamesindustry.biz/manor-lords-publisher-hooded-horses-ceo-argues-game-agreements-violate-contract-principles](https://www.gamesindustry.biz/manor-lords-publisher-hooded-horses-ceo-argues-game-agreements-violate-contract-principles)
-81. [https://www.gamesindustry.biz/take-two-reportedly-planning-to-close-or-sell-private-division](https://www.gamesindustry.biz/take-two-reportedly-planning-to-close-or-sell-private-division)
-82. [https://www.gamespot.com/articles/balatro-hits-big-sales-milestone-after-being-showered-with-awards/1100-6528912/](https://www.gamespot.com/articles/balatro-hits-big-sales-milestone-after-being-showered-with-awards/1100-6528912/)
-83. [https://www.gamespot.com/articles/vampire-crawlers-emerged-out-of-multiple-different-prototypes-that-were-totally-different/](https://www.gamespot.com/articles/vampire-crawlers-emerged-out-of-multiple-different-prototypes-that-were-totally-different/)
-84. [https://www.gamesradar.com/games/horror/after-hitting-500000-copies-sold-and-nearly-24000-reviews-on-steam-viral-usd13-horror-game-mouthwashing-is-coming-to-consoles-this-year/](https://www.gamesradar.com/games/horror/after-hitting-500000-copies-sold-and-nearly-24000-reviews-on-steam-viral-usd13-horror-game-mouthwashing-is-coming-to-consoles-this-year/)
-85. [https://www.gamesradar.com/games/horror/this-is-incredibly-rare-how-mouthwashing-quietly-became-2024s-breakout-horror-hit/](https://www.gamesradar.com/games/horror/this-is-incredibly-rare-how-mouthwashing-quietly-became-2024s-breakout-horror-hit/)
-86. [https://www.gamesradar.com/games/roguelike/after-10-months-3-game-awards-and-the-downfall-of-global-productivity-roguelike-hit-balatro-reaches-a-new-all-time-steam-peak/](https://www.gamesradar.com/games/roguelike/after-10-months-3-game-awards-and-the-downfall-of-global-productivity-roguelike-hit-balatro-reaches-a-new-all-time-steam-peak/)
-87. [https://www.gamesradar.com/games/roguelike/slay-the-spire-2-patches-are-half-as-frequent-as-the-first-games-because-doing-weekly-updates-was-a-lot-of-work-so-it-really-sucked/](https://www.gamesradar.com/games/roguelike/slay-the-spire-2-patches-are-half-as-frequent-as-the-first-games-because-doing-weekly-updates-was-a-lot-of-work-so-it-really-sucked/)
-88. [https://www.gamesradar.com/games/strategy/dont-worry-the-manor-lords-dev-is-still-working-on-the-city-builder-rts-despite-silence-as-of-late-nothing-cool-sadly-but-still-its-hard-work-thats-needed/](https://www.gamesradar.com/games/strategy/dont-worry-the-manor-lords-dev-is-still-working-on-the-city-builder-rts-despite-silence-as-of-late-nothing-cool-sadly-but-still-its-hard-work-thats-needed/)
-89. [https://www.gdcvault.com/play/1026463/-Slay-the-Spire-Success](https://www.gdcvault.com/play/1026463/-Slay-the-Spire-Success)
-90. [https://www.ign.com/articles/nintendo-indie-world-showcase-april-2024-everything-announced](https://www.ign.com/articles/nintendo-indie-world-showcase-april-2024-everything-announced)
-91. [https://www.ign.com/articles/what-the-heck-has-been-going-on-at-annapurna-interactive-an-investigation](https://www.ign.com/articles/what-the-heck-has-been-going-on-at-annapurna-interactive-an-investigation)
-92. [https://www.ign.com/wikis/lethal-company](https://www.ign.com/wikis/lethal-company)
-93. [https://www.kickstarter.com/projects/11662585/hollow-knight](https://www.kickstarter.com/projects/11662585/hollow-knight)
-94. [https://www.megacrit.com/faq/](https://www.megacrit.com/faq/)
-95. [https://www.megacrit.com/press-kits/slay-the-spire/](https://www.megacrit.com/press-kits/slay-the-spire/)
-96. [https://www.mimimi.games/our-final-game/](https://www.mimimi.games/our-final-game/)
-97. [https://www.nme.com/news/youtuber-dunkeys-publishing-label-bigmode-announces-animal-well-as-first-title-3377262](https://www.nme.com/news/youtuber-dunkeys-publishing-label-bigmode-announces-animal-well-as-first-title-3377262)
-98. [https://www.pcgamer.com/games/city-builder/manor-lords-dev-reminds-everyone-that-its-not-a-total-war-competitor-or-a-fast-paced-rts-like-age-of-empires/](https://www.pcgamer.com/games/city-builder/manor-lords-dev-reminds-everyone-that-its-not-a-total-war-competitor-or-a-fast-paced-rts-like-age-of-empires/)
-99. [https://www.pcgamer.com/games/horror/welcome-to-the-dark-place-guide/](https://www.pcgamer.com/games/horror/welcome-to-the-dark-place-guide/)
-100. [https://www.pcgamer.com/gaming-industry/humble-games-layoffs/](https://www.pcgamer.com/gaming-industry/humble-games-layoffs/)
-101. [https://www.pcgamer.com/gaming-industry/new-report-sheds-light-on-annapurna-interactive-implosion-while-parent-company-says-it-s-focused-on-moving-forward-and-hiring-for-the-blade-runner-game-whose-devs-just-walked-out-the-door/](https://www.pcgamer.com/gaming-industry/new-report-sheds-light-on-annapurna-interactive-implosion-while-parent-company-says-it-s-focused-on-moving-forward-and-hiring-for-the-blade-runner-game-whose-devs-just-walked-out-the-door/)
-102. [https://www.pcguide.com/news/vampire-crawlers-is-even-cheaper-if-you-already-own-vampire-survivors-thanks-to-a-launch-day-bundle/](https://www.pcguide.com/news/vampire-crawlers-is-even-cheaper-if-you-already-own-vampire-survivors-thanks-to-a-launch-day-bundle/)
-103. [https://www.playstack.com/news/balatro-5-million-copies-sold/](https://www.playstack.com/news/balatro-5-million-copies-sold/)
-104. [https://www.psu.com/news/animal-well-on-ps5-is-the-first-game-to-be-published-by-youtuber-videogamedunkeys-bigmode/](https://www.psu.com/news/animal-well-on-ps5-is-the-first-game-to-be-published-by-youtuber-videogamedunkeys-bigmode/)
-105. [https://www.pushtotalk.gg/p/how-lethal-company-sold-10-million-copies](https://www.pushtotalk.gg/p/how-lethal-company-sold-10-million-copies)
-106. [https://www.pushtotalk.gg/p/the-word-of-mouth-magic-behind-balatro](https://www.pushtotalk.gg/p/the-word-of-mouth-magic-behind-balatro)
-107. [https://www.reddit.com/r/gamedev/comments/1cc74q5/get_a_booth_at_a_convention_to_show_off_your_demo/](https://www.reddit.com/r/gamedev/comments/1cc74q5/get_a_booth_at_a_convention_to_show_off_your_demo/)
-108. [https://www.reddit.com/r/Games/comments/1d9nfih/devs_spend_250k550k_to_launch_trailers_for_geoff/](https://www.reddit.com/r/Games/comments/1d9nfih/devs_spend_250k550k_to_launch_trailers_for_geoff/)
-109. [https://www.reddit.com/r/Games/comments/xkbx6d/vampire_survivors_will_cost_499_after_today_price/](https://www.reddit.com/r/Games/comments/xkbx6d/vampire_survivors_will_cost_499_after_today_price/)
-110. [https://www.rockpapershotgun.com/the-manor-lords-publisher-thinks-we-should-all-reject-the-opportunistic-and-predatory-quest-for-a-viral-hit](https://www.rockpapershotgun.com/the-manor-lords-publisher-thinks-we-should-all-reject-the-opportunistic-and-predatory-quest-for-a-viral-hit)
-111. [https://www.rockpapershotgun.com/what-do-games-cost-to-develop](https://www.rockpapershotgun.com/what-do-games-cost-to-develop)
-112. [https://www.scribd.com/document/647789769/Monahan-Hugh-All-Systems-No](https://www.scribd.com/document/647789769/Monahan-Hugh-All-Systems-No)
-113. [https://www.superjumpmagazine.com/vampire-survivors-a-study-of-an-indie-phenomenon/](https://www.superjumpmagazine.com/vampire-survivors-a-study-of-an-indie-phenomenon/)
-114. [https://www.theguardian.com/games/2025/mar/04/video-game-age-ratings-problems-balatro-pegi](https://www.theguardian.com/games/2025/mar/04/video-game-age-ratings-problems-balatro-pegi)
-115. [https://www.vgchartz.com/article/465558/hollow-knight-has-sold-over-15-million-units/](https://www.vgchartz.com/article/465558/hollow-knight-has-sold-over-15-million-units/)
-116. [https://www.windowscentral.com/gaming/manor-lords-review](https://www.windowscentral.com/gaming/manor-lords-review)
-117. [https://www.wrongorgan.com/](https://www.wrongorgan.com/)
-118. [Wikipedia — Switch 2](https://en.wikipedia.org/wiki/Nintendo_Switch_2)
+1. [App2top (January 12, 2024) — *Sales of Deep Rock Galactic Exceeded 8 Million Copies* — *Supporter Upgrade II* Day-1 sales (33,583), 150.3K DAU, 1.02M MAU, 46h ave...](https://app2top.com/news/sales-of-deep-rock-galactic-exceeded-8-million-copies-261728.html)
+2. [https://app2top.com/news/sales-of-balatro-reached-3-5-million-copies-275550.html](https://app2top.com/news/sales-of-balatro-reached-3-5-million-copies-275550.html)
+3. [ArtPlay, 2015](https://artplay.co.jp/en/news/bloodstained-kickstarter-result/)
+4. [https://www.artstation.com/artwork/YGRRLP](https://www.artstation.com/artwork/YGRRLP)
+5. [Auroch Digital — Warhammer Survivors Official FAQ (Nov 10, 2026)](https://aurochdigital.com/warhammer-survivors-faq)
+6. [https://www.avclub.com/hollow-knight-hits-all-time-peak-player-count-sells-15-million-copies](https://www.avclub.com/hollow-knight-hits-all-time-peak-player-count-sells-15-million-copies)
+7. [berrybyte Wiki — Palworld Update History (*Tides of Terraria*, Dec 15, 2026)](https://berrybyte.net/wiki/games/palworld/update-history)
+8. [https://bigmode.com/games/animal-well](https://bigmode.com/games/animal-well)
+9. [Chinese GameLoc — *Where Chinese Review Bombing Comes From: 10 Games That Got Hit the Hardest* (Mar 2026)](https://chinesegameloc.com/blog/where-chinese-review-bombing-comes-from-10-games-that-got-hit-the-hardest)
+10. [https://de.wikipedia.org/wiki/Gamescom](https://de.wikipedia.org/wiki/Gamescom)
+11. [https://www.dekudeals.com/items/animal-well](https://www.dekudeals.com/items/animal-well)
+12. [https://en.wikipedia.org/wiki/Against_the_Storm_(video_game)](https://en.wikipedia.org/wiki/Against_the_Storm_(video_game)
+13. [https://en.wikipedia.org/wiki/Animal_Well](https://en.wikipedia.org/wiki/Animal_Well)
+14. [https://en.wikipedia.org/wiki/Brigador](https://en.wikipedia.org/wiki/Brigador)
+15. [https://en.wikipedia.org/wiki/Hollow_Knight](https://en.wikipedia.org/wiki/Hollow_Knight)
+16. [https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong](https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong)
+17. [https://en.wikipedia.org/wiki/Hooded_Horse](https://en.wikipedia.org/wiki/Hooded_Horse)
+18. [https://en.wikipedia.org/wiki/Indie_Megabooth](https://en.wikipedia.org/wiki/Indie_Megabooth)
+19. [https://en.wikipedia.org/wiki/Manor_Lords](https://en.wikipedia.org/wiki/Manor_Lords)
+20. [https://en.wikipedia.org/wiki/Shadow_Gambit:_The_Cursed_Crew](https://en.wikipedia.org/wiki/Shadow_Gambit:_The_Cursed_Crew)
+21. [https://en.wikipedia.org/wiki/Slay_the_Spire](https://en.wikipedia.org/wiki/Slay_the_Spire)
+22. [https://en.wikipedia.org/wiki/Summer_Game_Fest](https://en.wikipedia.org/wiki/Summer_Game_Fest)
+23. [https://en.wikipedia.org/wiki/Vampire_Crawlers](https://en.wikipedia.org/wiki/Vampire_Crawlers)
+24. [https://en.wikipedia.org/wiki/Vampire_Survivors](https://en.wikipedia.org/wiki/Vampire_Survivors)
+25. [https://en.wikipedia.org/wiki/Videogamedunkey](https://en.wikipedia.org/wiki/Videogamedunkey)
+26. [https://en.wikipedia.org/wiki/Zeekerss](https://en.wikipedia.org/wiki/Zeekerss)
+27. [https://www.engadget.com/sony-is-bringing-another-game-to-the-ps-plus-catalog-on-its-release-day-162541995.html](https://www.engadget.com/sony-is-bringing-another-game-to-the-ps-plus-catalog-on-its-release-day-162541995.html)
+28. [**Eremite Games (Apr 13, 2023).** *Sentinels of the Forest Update* (single \$19.99 → \$29.99 mid-EA price increase notice)](https://eremitegames.com/sentinels-of-the-forest-update/)
+29. [Eurogamer — *Hollow Knight: Silksong is being review-bombed in China* (Sep 2025)](https://www.eurogamer.net/hollow-knight-silksong-is-being-review-bombed-in-china)
+30. [https://www.eurogamer.net/balatro-wins-formal-appeal-to-reclassify-poker-game-as-pegi-12](https://www.eurogamer.net/balatro-wins-formal-appeal-to-reclassify-poker-game-as-pegi-12)
+31. [https://www.eurogamer.net/former-annapurna-interactive-staff-reportedly-taking-over-private-division-portfolio-following-take-two-sale](https://www.eurogamer.net/former-annapurna-interactive-staff-reportedly-taking-over-private-division-portfolio-following-take-two-sale)
+32. [https://www.eurogamer.net/humble-games-confirms-restructuring-amid-reports-all-staff-have-been-laid-off](https://www.eurogamer.net/humble-games-confirms-restructuring-amid-reports-all-staff-have-been-laid-off)
+33. [https://www.eurogamer.net/mouthwashing-game-pass-ps5-ps4-switch-xbox-now-playing](https://www.eurogamer.net/mouthwashing-game-pass-ps5-ps4-switch-xbox-now-playing)
+34. [https://www.eurogamer.net/rogue-like-poker-hit-balatro-pulled-from-sale-in-some-countries-due-to-unexpected-ratings-change](https://www.eurogamer.net/rogue-like-poker-hit-balatro-pulled-from-sale-in-some-countries-due-to-unexpected-ratings-change)
+35. [**Evangelho, Jason — Forbes (Feb 5, 2025).** *Valve Warns Millions Of Steam Users About Abandoned Games*](https://www.forbes.com/sites/jasonevangelho/2025/02/05/valve-warns-millions-of-steam-users-about-abandoned-games/)
+36. [Game Developer — Dead Cells Has Topped 10 Million Sales Worldwide (Jun 5, 2023)](https://www.gamedeveloper.com/business/dead-cells-has-topped-10-million-sales-worldwide)
+37. [Game Developer — Owlcat's Warhammer 40K: Rogue Trader Sells 1 Million Copies (Jan 21, 2025)](https://www.gamedeveloper.com/business/owlcat-s-warhammer-40k-rogue-trader-sells-1-million-copies)
+38. [**Game Developer** (2019, Mar 25). *Dead Cells has passed 1 million sales, and Switch leads the way on consoles*](https://www.gamedeveloper.com/business/-i-dead-cells-i-has-passed-1-million-sales-and-switch-leads-the-way-on-consoles)
+39. [Game Developer, 2023](https://www.gamedeveloper.com/business/bay-12-games-has-earned-over-7-2-million-since-launching-dwarf-fortress)
+40. [https://www.gamedeveloper.com/business/after-a-worrisome-start-i-slay-the-spire-i-has-sold-more-than-1-5-million-copies](https://www.gamedeveloper.com/business/after-a-worrisome-start-i-slay-the-spire-i-has-sold-more-than-1-5-million-copies)
+41. [https://www.gamedeveloper.com/business/balatro-publisher-playstack-has-a-hit-ratio-of-more-than-85-percent](https://www.gamedeveloper.com/business/balatro-publisher-playstack-has-a-hit-ratio-of-more-than-85-percent)
+42. [https://www.gamedeveloper.com/business/gambling-fears-get-balatro-delisted-after-ratings-board-mixup](https://www.gamedeveloper.com/business/gambling-fears-get-balatro-delisted-after-ratings-board-mixup)
+43. [https://www.gamedeveloper.com/business/hooded-horse-co-founder-says-publishers-should-ditch-horrible-recoup-clauses-to-help-devs](https://www.gamedeveloper.com/business/hooded-horse-co-founder-says-publishers-should-ditch-horrible-recoup-clauses-to-help-devs)
+44. [https://www.gamedeveloper.com/business/lethal-company-sold-an-estimated-10-million-copies](https://www.gamedeveloper.com/business/lethal-company-sold-an-estimated-10-million-copies)
+45. [https://www.gamedeveloper.com/business/manor-lords-sales-now-exceed-2-5-million-copies](https://www.gamedeveloper.com/business/manor-lords-sales-now-exceed-2-5-million-copies)
+46. [https://www.gamedeveloper.com/business/manor-lords-tops-1-million-sales-after-garnering-3-2-million-wishlists](https://www.gamedeveloper.com/business/manor-lords-tops-1-million-sales-after-garnering-3-2-million-wishlists)
+47. [https://www.gamedeveloper.com/business/mouthwashing-sales-top-500k-copies-ps5-and-switch-ports-in-tow](https://www.gamedeveloper.com/business/mouthwashing-sales-top-500k-copies-ps5-and-switch-ports-in-tow)
+48. [https://www.gamedeveloper.com/business/video-learning-from-the-doomed-launch-of-i-brigador-i-](https://www.gamedeveloper.com/business/video-learning-from-the-doomed-launch-of-i-brigador-i-)
+49. [https://www.gamedeveloper.com/game-platforms/four-big-discovery-takeaways-from-not-e3-](https://www.gamedeveloper.com/game-platforms/four-big-discovery-takeaways-from-not-e3-)
+50. [https://www.gamedeveloper.com/marketing/the-methodical-marketing-beats-behind-overnight-success-balatro](https://www.gamedeveloper.com/marketing/the-methodical-marketing-beats-behind-overnight-success-balatro)
+51. [https://gameinformer.com/2023/04/19/everything-announced-during-the-april-2023-nintendo-indie-world-showcase](https://gameinformer.com/2023/04/19/everything-announced-during-the-april-2023-nintendo-indie-world-showcase)
+52. [Gamereactor (February 5, 2025) — *Deep Rock Galactic Is Now a 10-Million Seller* — 10M+ units sold milestone and 1.9M+ units sold in 2024](https://www.gamereactor.eu/deep-rock-galactic-is-now-a-10-million-seller-1492253/)
+53. [Games Press — Terraria & Core Keeper Crossover Announcement (Sep 22, 2022)](https://www.gamespress.com/Terraria-Core-Keeper-collide-in-slime-tastic-new-crossover-update)
+54. [https://games.creative.barclays/resource-hub/games/industry-insights/how-vampire-survivors-became-a-hit-when-creator-poncle-was-ready-to-give-up/](https://games.creative.barclays/resource-hub/games/industry-insights/how-vampire-survivors-became-a-hit-when-creator-poncle-was-ready-to-give-up/)
+55. [**GAMES.GG (Oct 31, 2025).** *Coffee Stain Hits \$700 Million in Sales* (*Satisfactory* 8M copies, \$185M+ post-1.0)](https://games.gg/news/coffee-stain-hits-700-million-in-sales/)
+56. [**GamesBeat (Jun 20, 2025).** *Slay the Spire passes 1.5 million copies sold* (GDC postmortem: 200/400/200 EA launch days)](https://gamesbeat.com/slay-the-spire-passes-1-5-million-copies-sold/)
+57. [https://gamesbeat.com/humble-games-layoffs-shut-down-ziff-davis/](https://gamesbeat.com/humble-games-layoffs-shut-down-ziff-davis/)
+58. [https://gamesbeat.com/slay-the-spire-has-china-to-thank-for-launching-its-700000-sales-in-steam-early-access/](https://gamesbeat.com/slay-the-spire-has-china-to-thank-for-launching-its-700000-sales-in-steam-early-access/)
+59. [**GamesIndustry.biz (Jan 14, 2020).** *Subnautica has sold over 5m copies* (5.23M paid copies disclosed by Charlie Cleveland)](https://www.gamesindustry.biz/subnautica-has-sold-over-5m-copies)
+60. [https://www.gamesindustry.biz/annapurna-interactive-team-quits-after-spin-off-talks-fail](https://www.gamesindustry.biz/annapurna-interactive-team-quits-after-spin-off-talks-fail)
+61. [https://www.gamesindustry.biz/former-annapurna-interactive-staff-reportedly-form-company-and-acquire-private-divisions-portfolio](https://www.gamesindustry.biz/former-annapurna-interactive-staff-reportedly-form-company-and-acquire-private-divisions-portfolio)
+62. [https://www.gamesindustry.biz/humble-games-devs-told-company-is-shutting-down](https://www.gamesindustry.biz/humble-games-devs-told-company-is-shutting-down)
+63. [https://www.gamesindustry.biz/manor-lords-publisher-hooded-horses-ceo-argues-game-agreements-violate-contract-principles](https://www.gamesindustry.biz/manor-lords-publisher-hooded-horses-ceo-argues-game-agreements-violate-contract-principles)
+64. [https://www.gamesindustry.biz/take-two-reportedly-planning-to-close-or-sell-private-division](https://www.gamesindustry.biz/take-two-reportedly-planning-to-close-or-sell-private-division)
+65. [GameSpot — Dead by Daylight Delistings Continue (Chucky, Oct 23, 2026)](https://www.gamespot.com/articles/dead-by-daylight-delistings-continue-as-developer-reveals-it-must-fk-with-the-chuck/)
+66. [https://www.gamespot.com/articles/balatro-hits-big-sales-milestone-after-being-showered-with-awards/1100-6528912/](https://www.gamespot.com/articles/balatro-hits-big-sales-milestone-after-being-showered-with-awards/1100-6528912/)
+67. [https://www.gamespot.com/articles/vampire-crawlers-emerged-out-of-multiple-different-prototypes-that-were-totally-different/](https://www.gamespot.com/articles/vampire-crawlers-emerged-out-of-multiple-different-prototypes-that-were-totally-different/)
+68. [GamesRadar (May 17, 2026) — *As Terraria Sells Over 70 Million Copies, Devs Drop "Final Update" Framing* — Re-Logic continuing updates beyond `1.4.6`](https://www.gamesradar.com/games/simulation/as-terraria-sells-over-70-million-copies-devs-are-done-with-promising-final-updates-and-say-theyll-continue-beyond-1-4-6/)
+69. [**GamesRadar+ (Sep 9, 2026).** *Palworld lead worries Steam early access has "lost its meaning": players treat it like "a normal game" and the program has been "a...](https://www.gamesradar.com/games/survival/palworld-lead-worries-steam-early-access-has-lost-its-meaning-players-treat-it-like-a-normal-game-and-the-program-has-been-abused-for-a-lot-of-reasons/)
+70. [https://www.gamesradar.com/games/horror/after-hitting-500000-copies-sold-and-nearly-24000-reviews-on-steam-viral-usd13-horror-game-mouthwashing-is-coming-to-consoles-this-year/](https://www.gamesradar.com/games/horror/after-hitting-500000-copies-sold-and-nearly-24000-reviews-on-steam-viral-usd13-horror-game-mouthwashing-is-coming-to-consoles-this-year/)
+71. [https://www.gamesradar.com/games/horror/this-is-incredibly-rare-how-mouthwashing-quietly-became-2024s-breakout-horror-hit/](https://www.gamesradar.com/games/horror/this-is-incredibly-rare-how-mouthwashing-quietly-became-2024s-breakout-horror-hit/)
+72. [https://www.gamesradar.com/games/roguelike/after-10-months-3-game-awards-and-the-downfall-of-global-productivity-roguelike-hit-balatro-reaches-a-new-all-time-steam-peak/](https://www.gamesradar.com/games/roguelike/after-10-months-3-game-awards-and-the-downfall-of-global-productivity-roguelike-hit-balatro-reaches-a-new-all-time-steam-peak/)
+73. [https://www.gamesradar.com/games/roguelike/slay-the-spire-2-patches-are-half-as-frequent-as-the-first-games-because-doing-weekly-updates-was-a-lot-of-work-so-it-really-sucked/](https://www.gamesradar.com/games/roguelike/slay-the-spire-2-patches-are-half-as-frequent-as-the-first-games-because-doing-weekly-updates-was-a-lot-of-work-so-it-really-sucked/)
+74. [https://www.gamesradar.com/games/strategy/dont-worry-the-manor-lords-dev-is-still-working-on-the-city-builder-rts-despite-silence-as-of-late-nothing-cool-sadly-but-still-its-hard-work-thats-needed/](https://www.gamesradar.com/games/strategy/dont-worry-the-manor-lords-dev-is-still-working-on-the-city-builder-rts-despite-silence-as-of-late-nothing-cool-sadly-but-still-its-hard-work-thats-needed/)
+75. [https://gamingbolt.com/against-the-storm-exits-early-access-out-now-on-steam-and-pc-game-pass](https://gamingbolt.com/against-the-storm-exits-early-access-out-now-on-steam-and-pc-game-pass)
+76. [https://gamingtrend.com/news/critical-reflex-to-publish-wrong-organs-story-driven-psychological-horror-game-mouthwashing/](https://gamingtrend.com/news/critical-reflex-to-publish-wrong-organs-story-driven-psychological-horror-game-mouthwashing/)
+77. [https://gdcvault.com/play/1024608/All-Systems-No-Learning-from](https://gdcvault.com/play/1024608/All-Systems-No-Learning-from)
+78. [https://www.gdcvault.com/play/1026463/-Slay-the-Spire-Success](https://www.gdcvault.com/play/1026463/-Slay-the-Spire-Success)
+79. [**Gematsu (May 15, 2026).** *Subnautica 2 Early Access sales top two million in 12 hours* (467K+ Steam CCU)](https://www.gematsu.com/2026/05/subnautica-2-early-access-sales-top-two-million-in-12-hours)
+80. [IGN (May 18, 2026) — *Terraria Sells 70 Million, Dev Confirms Plans for Future Updates* — 15th-anniversary 70M milestone and *Bigger & Boulder* (`1.4.5`) post-lau...](https://www.ign.com/articles/terraria-marks-15-years-and-70-million-players-with-a-promise-to-continue-updates-beyond-146-and-crossplay-patch)
+81. [https://www.ign.com/articles/nintendo-indie-world-showcase-april-2024-everything-announced](https://www.ign.com/articles/nintendo-indie-world-showcase-april-2024-everything-announced)
+82. [https://www.ign.com/articles/what-the-heck-has-been-going-on-at-annapurna-interactive-an-investigation](https://www.ign.com/articles/what-the-heck-has-been-going-on-at-annapurna-interactive-an-investigation)
+83. [https://www.ign.com/wikis/lethal-company](https://www.ign.com/wikis/lethal-company)
+84. [https://www.kickstarter.com/projects/11662585/hollow-knight](https://www.kickstarter.com/projects/11662585/hollow-knight)
+85. [Kicktraq — Frostpunk: The Board Game Campaign Archive (2026)](https://www.kicktraq.com/projects/glasscannonunplugged/frostpunk-the-board-game/)
+86. [https://kotaku.com/slay-spire-2-patch-notes-sales-damage-build-2000678909](https://kotaku.com/slay-spire-2-patch-notes-sales-damage-build-2000678909)
+87. [https://kotaku.com/what-happens-after-an-indie-game-fails-1784062530](https://kotaku.com/what-happens-after-an-indie-game-fails-1784062530)
+88. [https://lepslair.com/developers/team-cherry](https://lepslair.com/developers/team-cherry)
+89. [https://localthunk.com/blog/balatro-timeline-3aarh](https://localthunk.com/blog/balatro-timeline-3aarh)
+90. [Massively OP (October 21, 2024) — *Wayfinder Officially Launches Today on PC and PS5* — Buy-to-play *Echoes* pivot, cross-play, Deck optimizations, and `Very Posi...](https://massivelyop.com/2024/10/21/wayfinder-officially-launches-today-on-pc-and-ps5-after-a-year-of-early-access/)
+91. [**Medium / DataDrivenInvestor** (2026, Dec 23). *From 13.6 Million to 157 Million: Nintendo's Comeback* (Nintendo IR Q2 FY27 summary)](https://medium.datadriveninvestor.com/from-13-6-million-to-157-million-nintendos-comeback-232d61de48fb)
+92. [https://www.megacrit.com/faq/](https://www.megacrit.com/faq/)
+93. [https://www.megacrit.com/press-kits/slay-the-spire/](https://www.megacrit.com/press-kits/slay-the-spire/)
+94. [https://www.mimimi.games/our-final-game/](https://www.mimimi.games/our-final-game/)
+95. [MobileSyrup, 2020](https://mobilesyrup.com/2020/04/20/quebec-city-sabotage-sea-of-stars-canada-kickstarter/)
+96. [https://mynintendonews.com/2018/06/12/nintendo-direct-e3-2018-heres-what-was-announced/](https://mynintendonews.com/2018/06/12/nintendo-direct-e3-2018-heres-what-was-announced/)
+97. [https://news.xbox.com/en-us/2023/04/13/vampire-survivors-dlc-2-launch/](https://news.xbox.com/en-us/2023/04/13/vampire-survivors-dlc-2-launch/)
+98. [https://nintendowire.com/news/2018/06/22/review-hollow-knight-on-nintendo-switch/](https://nintendowire.com/news/2018/06/22/review-hollow-knight-on-nintendo-switch/)
+99. [https://www.nme.com/news/youtuber-dunkeys-publishing-label-bigmode-announces-animal-well-as-first-title-3377262](https://www.nme.com/news/youtuber-dunkeys-publishing-label-bigmode-announces-animal-well-as-first-title-3377262)
+100. [https://nordic.ign.com/animal-well/82158/news/animal-well-contains-a-hidden-puzzle-that-requires-at-least-50-people-to-complete](https://nordic.ign.com/animal-well/82158/news/animal-well-contains-a-hidden-puzzle-that-requires-at-least-50-people-to-complete)
+101. [https://opgamemarketing.substack.com/p/do-great-games-actually-sell-themselves](https://opgamemarketing.substack.com/p/do-great-games-actually-sell-themselves)
+102. [PC Gamer — *Famitsu Game Hakusho 2025: Japan PC Gaming Market & Population* (Aug 2025)](https://www.pcgamer.com/gaming-industry/new-report-suggests-that-there-are-3-million-fewer-pc-gamers-in-japan-than-10-years-ago-despite-the-market-having-at-least-tripled-in-size/)
+103. [https://www.pcgamer.com/games/city-builder/manor-lords-dev-reminds-everyone-that-its-not-a-total-war-competitor-or-a-fast-paced-rts-like-age-of-empires/](https://www.pcgamer.com/games/city-builder/manor-lords-dev-reminds-everyone-that-its-not-a-total-war-competitor-or-a-fast-paced-rts-like-age-of-empires/)
+104. [https://www.pcgamer.com/games/horror/welcome-to-the-dark-place-guide/](https://www.pcgamer.com/games/horror/welcome-to-the-dark-place-guide/)
+105. [https://www.pcgamer.com/gaming-industry/humble-games-layoffs/](https://www.pcgamer.com/gaming-industry/humble-games-layoffs/)
+106. [https://www.pcgamer.com/gaming-industry/new-report-sheds-light-on-annapurna-interactive-implosion-while-parent-company-says-it-s-focused-on-moving-forward-and-hiring-for-the-blade-runner-game-whose-devs-just-walked-out-the-door/](https://www.pcgamer.com/gaming-industry/new-report-sheds-light-on-annapurna-interactive-implosion-while-parent-company-says-it-s-focused-on-moving-forward-and-hiring-for-the-blade-runner-game-whose-devs-just-walked-out-the-door/)
+107. [https://www.pcguide.com/news/vampire-crawlers-is-even-cheaper-if-you-already-own-vampire-survivors-thanks-to-a-launch-day-bundle/](https://www.pcguide.com/news/vampire-crawlers-is-even-cheaper-if-you-already-own-vampire-survivors-thanks-to-a-launch-day-bundle/)
+108. [https://www.playstack.com/news/balatro-5-million-copies-sold/](https://www.playstack.com/news/balatro-5-million-copies-sold/)
+109. [https://poncle.games/](https://poncle.games/)
+110. [https://provengamer.com/2026/10/21/one-of-the-scariest-games-ever-made-just-got-a-console-date-mouthwashing-hits-ps5-xbox-and-switch-october-29/](https://provengamer.com/2026/10/21/one-of-the-scariest-games-ever-made-just-got-a-console-date-mouthwashing-hits-ps5-xbox-and-switch-october-29/)
+111. [https://www.psu.com/news/animal-well-on-ps5-is-the-first-game-to-be-published-by-youtuber-videogamedunkeys-bigmode/](https://www.psu.com/news/animal-well-on-ps5-is-the-first-game-to-be-published-by-youtuber-videogamedunkeys-bigmode/)
+112. [https://punishedbacklog.com/mouthwashing-wtf-man/](https://punishedbacklog.com/mouthwashing-wtf-man/)
+113. [Push Square — Dave the Diver's Godzilla & Ichiban DLCs Delisting Dec 31, 2026 (Dec 9, 2026)](https://www.pushsquare.com/news/2026/12/dave-the-divers-godzilla-dlc-free-before-ps5-delisting)
+114. [https://www.pushtotalk.gg/p/how-lethal-company-sold-10-million-copies](https://www.pushtotalk.gg/p/how-lethal-company-sold-10-million-copies)
+115. [https://www.pushtotalk.gg/p/the-word-of-mouth-magic-behind-balatro](https://www.pushtotalk.gg/p/the-word-of-mouth-magic-behind-balatro)
+116. [Red Candle Games — *Nine Sols Official Shop* (2026)](https://shop.redcandlegames.com/projects/ninesols)
+117. [https://www.reddit.com/r/gamedev/comments/1cc74q5/get_a_booth_at_a_convention_to_show_off_your_demo/](https://www.reddit.com/r/gamedev/comments/1cc74q5/get_a_booth_at_a_convention_to_show_off_your_demo/)
+118. [https://www.reddit.com/r/Games/comments/1d9nfih/devs_spend_250k550k_to_launch_trailers_for_geoff/](https://www.reddit.com/r/Games/comments/1d9nfih/devs_spend_250k550k_to_launch_trailers_for_geoff/)
+119. [https://www.reddit.com/r/Games/comments/xkbx6d/vampire_survivors_will_cost_499_after_today_price/](https://www.reddit.com/r/Games/comments/xkbx6d/vampire_survivors_will_cost_499_after_today_price/)
+120. [https://www.rockpapershotgun.com/the-manor-lords-publisher-thinks-we-should-all-reject-the-opportunistic-and-predatory-quest-for-a-viral-hit](https://www.rockpapershotgun.com/the-manor-lords-publisher-thinks-we-should-all-reject-the-opportunistic-and-predatory-quest-for-a-viral-hit)
+121. [https://www.rockpapershotgun.com/what-do-games-cost-to-develop](https://www.rockpapershotgun.com/what-do-games-cost-to-develop)
+122. [https://www.scribd.com/document/647789769/Monahan-Hugh-All-Systems-No](https://www.scribd.com/document/647789769/Monahan-Hugh-All-Systems-No)
+123. [https://startmenu.ie/home/patreon-unlock-update-patch-april-2025](https://startmenu.ie/home/patreon-unlock-update-patch-april-2025)
+124. [https://steamcommunity.com/app/274500/discussions/0/405691491102673468/?tscn=1456139312](https://steamcommunity.com/app/274500/discussions/0/405691491102673468/?tscn=1456139312)
+125. [https://steamcommunity.com/sharedfiles/filedetails/?id=3244787734](https://steamcommunity.com/sharedfiles/filedetails/?id=3244787734)
+126. [**SteamDB (2026).** *Open World Games on Steam* (*Satisfactory* 186,158 peak CCU / 96.20% rating; *Factorio* / *Subnautica* charts)](https://steamdb.info/tag/1695/)
+127. [**SteamDB (2026).** *Schedule I Steam Charts* (459,075 all-time peak CCU on Apr 6, 2025; \$19.99 MSRP)](https://steamdb.info/app/3164500/charts/)
+128. [SteamDB — *Against the Storm: Keepers of the Stone* — 77.99% positive across 427 reviews](https://steamdb.info/app/3075500/)
+129. [SteamDB — *RimWorld* Steam Charts — 96,040 all-time CCU peak and ~30K–35K sustained daily players](https://steamdb.info/app/294100/charts/)
+130. [SteamDB — *Updated Steam pricing recommendations (2026)* (Mar 31, 2026)](https://steamdb.info/blog/valve-price-matrix-2026-update/)
+131. [https://stellarjockeys.com/](https://stellarjockeys.com/)
+132. [https://store.epicgames.com/news/manor-lords-solo-developer-s-highly-anticipated-medieval-strategy-game-hits-this-month?lang=en-US](https://store.epicgames.com/news/manor-lords-solo-developer-s-highly-anticipated-medieval-strategy-game-hits-this-month?lang=en-US)
+133. [https://store.playstation.com/en-us/concept/10004542/](https://store.playstation.com/en-us/concept/10004542/)
+134. [https://store.steampowered.com/app/1336490/](https://store.steampowered.com/app/1336490/)
+135. [https://store.steampowered.com/app/1363080/](https://store.steampowered.com/app/1363080/)
+136. [https://store.steampowered.com/app/1794680/Vampire_Survivors/](https://store.steampowered.com/app/1794680/Vampire_Survivors/)
+137. [https://store.steampowered.com/app/2379780/](https://store.steampowered.com/app/2379780/)
+138. [https://store.steampowered.com/app/646570/](https://store.steampowered.com/app/646570/)
+139. [https://store.steampowered.com/news/app/1336490/view/516353740894110111](https://store.steampowered.com/news/app/1336490/view/516353740894110111)
+140. [https://store.steampowered.com/news/app/1363080/view/3282585172181814358](https://store.steampowered.com/news/app/1363080/view/3282585172181814358)
+141. [https://store.steampowered.com/news/app/2475490/view/685231929043190312](https://store.steampowered.com/news/app/2475490/view/685231929043190312)
+142. [https://store.steampowered.com/news/app/274500/view/3452600498056903563](https://store.steampowered.com/news/app/274500/view/3452600498056903563)
+143. [https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=274500&enddate=1581536951](https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=274500&enddate=1581536951)
+144. [https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=274500&enddate=1675101645](https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=274500&enddate=1675101645)
+145. [**Supergiant Games (Sep 12, 2025).** *Hades II v1.0 Coming September 25, 2025!*](https://www.supergiantgames.com/blog/hades2-coming-sep25/)
+146. [https://www.superjumpmagazine.com/vampire-survivors-a-study-of-an-indie-phenomenon/](https://www.superjumpmagazine.com/vampire-survivors-a-study-of-an-indie-phenomenon/)
+147. [https://techraptor.net/gaming/guides/animal-well-bunny-mural-guide](https://techraptor.net/gaming/guides/animal-well-bunny-mural-guide)
+148. [The Numbers — Iron Lung (2026) Box Office & Financial Information)](https://www.the-numbers.com/movie/Iron-Lung-(2026)
+149. [https://www.theguardian.com/games/2025/mar/04/video-game-age-ratings-problems-balatro-pegi](https://www.theguardian.com/games/2025/mar/04/video-game-age-ratings-problems-balatro-pegi)
+150. [https://www.vgchartz.com/article/465558/hollow-knight-has-sold-over-15-million-units/](https://www.vgchartz.com/article/465558/hollow-knight-has-sold-over-15-million-units/)
+151. [Wikipedia](https://en.wikipedia.org/wiki/Foolish_Mortals)
+152. [**Wikipedia (2026).** *Baldur's Gate 3* (2.5M EA, `<75%` EA dip, 15M+ / 20M+ by end 2025)](https://en.wikipedia.org/wiki/Baldur%27s_Gate_3)
+153. [**Wikipedia (2026).** *Hades II* (May 2024 EA, Sep 25, 2025 1.0, Metacritic 94/95/98, OpenCritic 99%, ending revision, Apr 2026 PS5/Xbox)](https://en.wikipedia.org/wiki/Hades_II)
+154. [**Wikipedia (2026).** *Kerbal Space Program 2* (Feb 24, 2023 EA, Intercept Games closed Jun 2024, last update Jun 2024)](https://en.wikipedia.org/wiki/Kerbal_Space_Program_2)
+155. [Wikipedia (2026) — *News Tower* (Feb 13, 2024 EA → Nov 18, 2025 1.0)](https://en.wikipedia.org/wiki/News_Tower)
+156. [**Wikipedia (2026).** *Satisfactory* (Mar 19, 2019 Epic EA, 5.5M pre-1.0, Sep 10, 2024 1.0, Nov 4, 2025 consoles, *Core Values* DLC Sept 2026)](https://en.wikipedia.org/wiki/Satisfactory)
+157. [Wikipedia — *Cult of the Lamb* — 7M units milestone (April 2026), *Woolhaven* paid DLC (Jan 2026), and Switch 2 upgrade (Oct 2026)](https://en.wikipedia.org/wiki/Cult_of_the_Lamb)
+158. [Wikipedia — *Denfaminico Gamer* (2026)](https://en.wikipedia.org/wiki/Denfaminico_Gamer)
+159. [Wikipedia — *Dyson Sphere Program* (2026)](https://en.wikipedia.org/wiki/Dyson_Sphere_Program)
+160. [Wikipedia — *Indie game* — *Garry's Mod* 25.4M copies sold (November 2024)](https://en.wikipedia.org/wiki/Indie_game)
+161. [Wikipedia — *Red Candle Games* (2026)](https://en.wikipedia.org/wiki/Red_Candle_Games)
+162. [Wikipedia — *Stardew Valley* — 50M+ copies sold (February 2026; 26M PC, 7.9M Switch)](https://en.wikipedia.org/wiki/Stardew_Valley)
+163. [Wikipedia — *Teardown (video game)*) — 1.1M Aug 2022 sales, 2.5M Dec 2023 players, and 15,172 CCU record after March 12, 2026 multiplayer launch](https://en.wikipedia.org/wiki/Teardown_(video_game)
+164. [Wikipedia — Castlevania: Belmont's Curse (2026 Release Record)](https://en.wikipedia.org/wiki/Castlevania:_Belmont%27s_Curse)
+165. [Wikipedia — Dead by Daylight Licensed Content Removals (2026)](https://en.wikipedia.org/wiki/Dead_by_Daylight)
+166. [Wikipedia — Dead Cells (*Immortalis* Animated Series, 2026)](https://en.wikipedia.org/wiki/Dead_Cells)
+167. [Wikipedia — Dorfromantik: The Board Game (SdJ 2023 & Sales)](https://en.wikipedia.org/wiki/Dorfromantik:_The_Board_Game)
+168. [Wikipedia — Friday the 13th: The Game Discontinuation & Delisting (2026)](https://en.wikipedia.org/wiki/Friday_the_13th:_The_Game)
+169. [Wikipedia — Iron Lung (2026 Film Budget & Self-Distribution))](https://en.wikipedia.org/wiki/Iron_Lung_(film)
+170. [Wikipedia — Switch 2](https://en.wikipedia.org/wiki/Nintendo_Switch_2)
+171. [**Wikipedia** (2026). *Balatro*](https://en.wikipedia.org/wiki/Balatro)
+172. [**Wikipedia** (2026). *Dave the Diver*](https://en.wikipedia.org/wiki/Dave_the_Diver)
+173. [**Wikipedia** (2026). *Steam Deck*](https://en.wikipedia.org/wiki/Steam_Deck)
+174. [**Wikipedia** (2026). *Tunic (video game)*. )](https://en.wikipedia.org/wiki/Tunic_(video_game)
+175. [Wikipedia, 2026](https://en.wikipedia.org/wiki/Mighty_No._9)
+176. [Wikipedia, 2026](https://en.wikipedia.org/wiki/Shovel_Knight)
+177. [https://www.windowscentral.com/gaming/manor-lords-review](https://www.windowscentral.com/gaming/manor-lords-review)
+178. [https://wnhub.io/news/analytics/item-43124](https://wnhub.io/news/analytics/item-43124)
+179. [https://www.wrongorgan.com/](https://www.wrongorgan.com/)
 
-##### 5. Platform Documentation, Creator Tooling, Integrity & Trade Press (272 sources)
+##### 5. Platform Documentation, Creator Tooling, Integrity & Trade Press (430 sources)
 
 1. [36Kr Europe — Small Products Make Stunning Comebacks: Xiaohongshu Gaming Ecosystem (Jul 2026)](https://eu.36kr.com/en/p/3905036594628224)
-2. [A Digital Boom, 2026](https://adigitalboom.com/guides/how-much-is-balatro/)
-3. [App2Top — Sales of Buckshot Roulette doubled over the past year (8M) (Dec 2025)](https://app2top.com/news/sales-of-buckshot-roulette-doubled-over-the-past-year-286620.html)
-4. [Apple Developer](https://developer.apple.com/app-store/small-business-program/)
-5. [Asia Game Buzz — China Steam & PC Gaming Marketing Report 2026 (PDF)](https://asiagamebuzz.com/china-steam-pc-gaming-marketing-report-2026.pdf)
-6. [Beacon Digital PR — "Indie Game Statistics 2026: Revenue, Releases & Profitability" (November 25, 2026)](https://beacondigitalpr.com/indie-game-statistics-2026)
-7. [Bitdefender (Mar 30, 2026) — The Fake Game Playtest Scam Explained](https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-game-playtest-scam)
-8. [Bounty Board — The Best Gaming Influencer Platforms for Indie Studios in 2026 (Dec 2026)](https://www.bountyboard.gg/blog/best-gaming-influencer-platforms-for-indie-studios)
-9. [Bounty Board — Woovit Alternatives for Indie Studios (Dec 2026)](https://www.bountyboard.gg/blog/woovit-alternatives-for-indie-studios)
-10. [Caplight — Dare Drop Company Overview & Funding History](https://www.caplight.com/company/daredrop)
-11. [CGMagazine, Jun 2026](https://www.cgmagonline.com/news/announced-wholesome-direct-2026/)
-12. [Classy Media PR — How Much Does a PR Agency Cost? 2026 Prices & Retainers (Nov 2026)](https://classymediapr.com/pr-faq/how-much-does-a-pr-agency-cost)
-13. [Cloutboost, 2024](https://www.cloutboost.com/blog/keymailer-vs-lurkit-vs-terminals-vs-woovit-whats-the-best-key-distribution-service-for-game-publishers)
-14. [Context Heroes, 2026](https://www.contextheroes.com/blog/which-languages-actually-drive-roi-on-steam-in-2026)
-15. [Courage Events](https://courage.events/apply-for-courage-xl/)
-16. [courage.events](https://courage.events/)
-17. [Deconstructor of Fun (Aug 2, 2018) — 5 Ways Voodoo Dominates the Hyper-Casual Market](https://www.deconstructoroffun.com/blog/2018/8/1/5-ways-voodoo-dominates-the-hyper-casual-market)
-18. [Digitec (Jun 14, 2024) — 400 000 gamer giocano simultaneamente a «Banana»](https://www.digitec.ch/it/page/400nbsp000-gamer-giocano-simultaneamente-a-banana-33541)
-19. [dopresskit.com](https://dopresskit.com/)
-20. [Engadget, 2021](https://www.engadget.com/epic-apple-app-store-trial-023401781.html)
-21. [Epic 2025 Review](https://store.epicgames.com/news/epic-games-store-2025-year-in-review?lang=en-US)
-22. [Epic Store, 2025](https://store.epicgames.com/news/new-epic-games-store-webshops-and-revenue-share-update?lang=en-US)
-23. [Eurogamer (Dec 2, 2026) — The number of Steam games with gen-AI disclosures is on the rise](https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase)
-24. [Eurogamer (Dec 24, 2026) — Gen-AI malware attacks claim two more victims (Brotato Workshop / Vimm's Lair)](https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods)
-25. [Eurogamer (Jun 16, 2026) — More than a thousand games in Steam Next Fest feature a generative AI disclosure](https://www.eurogamer.net/steam-next-fest-generative-ai-disclosure-thousands)
-26. [Eurogamer (Jun 19, 2024) — Banana game not a scam, says developer](https://www.eurogamer.net/banana-game-not-a-scam-says-developer)
-27. [Eurogamer (Nov 26, 2026) — Fed up of Steam's lack of action regarding AI slop? 'Games Without AI' event](https://www.eurogamer.net/games-without-ai-steam-event)
-28. [ExpoFinder](https://www.expofinder.com/en/detail/Gjz0YCOr)
-29. [Flockbay Blog — "Average Indie Game Revenue on Steam: The Median" (October 18, 2026)](https://flockbay.com/blog/average-indie-game-revenue-steam/)
-30. [Fortune (Dec 2, 2026) — AI slop is flooding Steam, and 83% of November releases never hit 10 concurrent players](https://fortune.com/2026/12/02/steam-ai-slop-video-games-independent-developers/)
-31. [FOX 7 Austin, 2026](https://www.fox7austin.com/news/new-austin-convention-center-booking)
-32. [Fungies — "Indie Developer Market 2026: The Complete Industry Analysis" (2026)](https://fungies.io/indie-developer-market-analysis/)
-33. [Futigo (Dec 6, 2026) — Steam generative AI disclosure statistics (2026)](https://futigo.io/insights/steam-generative-ai-disclosure-statistics-2026)
-34. [Future Friends Games — Publishing Support Terms](https://futurefriends.lol/publishing-support)
-35. [Game Developer (Nov 25, 2019) — Valve issues string of Steam bans after publishers caught abusing Steamworks](https://www.gamedeveloper.com/business/valve-issues-string-of-steam-bans-after-publishers-caught-abusing-steamworks)
-36. [Game Developer (Sep 19, 2016) — Dev gets removed from Steam after filing a lawsuit against Steam users](https://www.gamedeveloper.com/business/dev-gets-removed-from-steam-after-filing-a-lawsuit-against-steam-users)
-37. [Game Developer — "Dredge smashes internal expectations after topping 1 million sales" (October 6, 2023)](https://www.gamedeveloper.com/business/dredge-smashes-internal-expectations-after-topping-1-million-sales)
-38. [Game Developer — "Manor Lords has sold over 2 million copies in under three weeks" (May 16, 2024)](https://www.gamedeveloper.com/business/manor-lords-has-sold-2-million-copies-in-under-three-weeks)
-39. [Game Developer — "Steam's discounts and events tab will soon be fully algorithm-driven" (September 29, 2026)](https://www.gamedeveloper.com/pc/steam-s-discounts-and-events-tab-will-soon-be-fully-algorithm-driven)
-40. [Game Developer — "Valve cancels upcoming Steam Next Fest, promises submission improvements after flood of AI-made games" (December 1, 2026)](https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements)
-41. [Game Developer — "Valve creates new rev share tiers to give big sellers a break" (November 30, 2018)](https://www.gamedeveloper.com/business/valve-creates-new-rev-share-tiers-to-give-big-sellers-a-break)
-42. [Game Developer — Book Excerpt: Mastering Community Management by Victoria Tran (Oct 2025)](https://www.gamedeveloper.com/marketing/book-excerpt-online-community)
-43. [Game Developer, 2026](https://www.gamedeveloper.com/business/games-that-sell-dlc-and-in-app-purchases-appear-to-benefit-most-from-subscription-services)
-44. [Game Growth Advisor — Indie Game Marketing Budget: Where Your First \$10K Goes (Nov 2026)](https://gamegrowthadvisor.com/blog/2026-11-26-indie-game-marketing-budget-strategy-2026/)
-45. [Game Oracle, 2024](https://www.game-oracle.com/blog/game-developer-conferences)
-46. [Game Oven Studios — Indie Game Press Kit Template, Generator and Examples (2026)](https://gameovenstudios.com/presskit/)
-47. [Game World Observer (Dec 15, 2026) — Nintendo is tightening the rules of the eShop](https://gameworldobserver.com/2026/12/15/nintendo-is-tightening-the-rules-of-the-eshop-the-company-has-taken-on-the-fight-against-clones-and-low-quality-games)
-48. [Game World Observer — Balatro tops 3.5M, Buckshot Roulette surpasses 4M (Dec 2024)](https://gameworldobserver.com/2024/12/12/balatro-3-5-million-copies-sold-buckshot-roulette-4m)
-49. [GameDaily — "Buckshot Roulette Started Off Free: Now It's Sold Over 8 Million Copies" (December 28, 2025)](https://gamedaily.com/news/buckshot-roulette-started-off-free-now-its-sold-over-8-million-copies)
-50. [GameGeniusLab — "Steam Next Fest October 2026: What the Data Says" (October 31, 2026)](https://www.gamegeniuslab.com/steam-next-fest-october-2026/)
-51. [GameOutreach Creator Template Guide, 2026](https://gameoutreach.co/blog/youtuber-outreach-email-template/)
-52. [GamesIndustry.biz (Dec 1, 2026) — Valve cancels February 2027's Steam Next Fest](https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes)
-53. [GamesIndustry.biz (Jan 15, 2026) — Sony removes hundreds of "shovelware" games from its digital storefront](https://www.gamesindustry.biz/sony-removes-hundreds-of-shovelware-games-from-its-digital-storefront)
-54. [GamesIndustry.biz (Jan 29, 2026) — GDC survey reveals layoffs up 6%, 36% of industry using AI](https://www.gamesindustry.biz/gdc-survey-reveals-layoffs-up-6-36-of-industry-using-ai-and-overwhelming-support-for-unionisation-in-the-us)
-55. [GamesIndustry.biz (Jul 17, 2025) — 7% of games in the entire Steam library now disclose generative AI usage](https://www.gamesindustry.biz/7-of-games-in-the-entire-steam-library-now-disclose-generative-ai-usage-study-says)
-56. [GamesIndustry.biz (May 16, 2017) — Steam cracks down on Trading Card abuse to combat "fake games"](https://www.gamesindustry.biz/steam-cracks-down-on-trading-card-abuse-to-combat-fake-games)
-57. [GamesIndustry.biz (Oct 13, 2020) — ASA bans misleading Homescapes, Gardenscapes ads](https://www.gamesindustry.biz/asa-bans-misleading-homescapes-gardenscapes-ads)
-58. [GamesIndustry.biz (Sep 27, 2017) — Valve removes 173 'asset flipping games' from Steam](https://www.gamesindustry.biz/valve-removes-173-asset-flipping-games-from-steam)
-59. [GamesIndustry.biz Events](https://www.gamesindustry.biz/events?year=2024)
-60. [GamesIndustry.biz — "Alinea: Steam revenue reaches \$11.1bn, marking highest half-year on record" (July 13, 2026)](https://www.gamesindustry.biz/alinea-steam-revenue-reaches-111bn-marking-highest-half-year-on-record)
-61. [GamesIndustry.biz, 2023](https://www.gamesindustry.biz/microsoft-confirms-game-pass-cannibalizes-sales)
-62. [GamesIndustry.biz, Nov 2026](https://www.gamesindustry.biz/gamescom-asia-x-thailand-game-show-most-international-yet-attracting-nearly-220000-visitors-from-113-countries)
-63. [GameSpot (Jan 15, 2026) — Sony Cracks Down On Over 1,000 Digital PlayStation Games From The Same Publisher](https://www.gamespot.com/articles/sony-cracks-down-on-over-1000-digital-playstation-games-from-the-same-publisher/1100-6537423/)
-64. [GamesRadar (Apr 24, 2025) — A REPO ripoff called REPO Horror is on the Nintendo eShop](https://www.gamesradar.com/games/co-op/a-repo-ripoff-called-repo-horror-is-on-the-nintendo-eshop-and-it-has-the-gall-to-list-a-switch-2-file-size-as-if-it-wont-be-nuked-from-orbit-by-june/)
-65. [GamesRadar (Dec 12, 2023) — The Day Before publisher offers refunds for everyone regardless of playtime](https://www.gamesradar.com/the-day-before-publisher-offers-refunds-for-everyone-regardless-of-playtime/)
-66. [GamesRadar (Dec 22, 2025) — Steam games that openly use generative AI earned \$660 million](https://www.gamesradar.com/games/steam-games-that-openly-use-generative-ai-earned-usd660-million-this-year-including-call-of-duty-black-ops-6-stellaris-and-more-as-studios-continue-to-rely-on-the-technology/)
-67. [GamesRadar (Jul 14, 2026) — "Good games will get cloned and buried": AI vibe coding threat](https://www.gamesradar.com/games/good-games-will-get-cloned-and-buried-ai-vibe-coding-is-one-of-the-biggest-threats-on-storefronts-like-steam-analyst-warns/)
-68. [GamesRadar — "Manor Lords publisher leads a strategy game renaissance" (October 14, 2024)](https://www.gamesradar.com/games/strategy/manor-lords-publisher-leads-a-strategy-game-renaissance-with-the-medieval-city-builder-racking-up-more-than-half-of-its-4-5-million-yearly-sales/)
-69. [GamesRadar — "Team behind Steam's latest mega-hit... actually sold 1 million copies" (April 23, 2024)](https://www.gamesradar.com/games/horror/team-behind-steams-latest-mega-hit-was-just-joking-when-it-said-it-would-double-our-sales-but-then-its-horror-gambling-game-actually-sold-1-million-copies/)
-70. [Gamosy — Discord for Game Developers: How to Build a Player Community (May 2026)](https://gamosy.com/blog/discord-community-building)
-71. [Gematsu — "Brotato post-launch development moved to Evil Empire" (September 29, 2025)](https://www.gematsu.com/2025/09/brotato-post-launch-development-moved-to-evil-empire)
-72. [GGRecon (Dec 17, 2026) — Only 10% of Steam playtime in 2026 went on new games](https://www.ggrecon.com/articles/steam-replay-2026-new-games-playtime/)
-73. [Gizmodo (Jan 19, 2026) — Sony's PlayStation Store Removes ~150 Shovelware Titles by a Single Developer](https://gizmodo.com/sonys-playstation-store-removes-over-150-shovelware-titles-by-a-single-developer-2000711247)
-74. [Google Play Help](https://support.google.com/googleplay/android-developer/answer/10632485?hl=en)
-75. [Growthcurve — What do the FTC and ASA require of branded creator content? (Dec 2026)](https://growthcurve.co/guides/creator-marketing/what-do-ftc-and-asa-rules-require)
-76. [Growthunders — Influencer Marketing FAQ & Rate Benchmarks (2026)](https://www.growthunders.com/faq)
-77. [GTStudios — What Is a Game Press Kit? Complete Guide + Free Tools (Jun 2026)](https://gtstu.com/indie-game-press-kit-guide/)
-78. [Holafly PGW Guide, 2026](https://esim.holafly.com/travel-tips/paris-games-week/)
-79. [https://4c281b16296b2ab02a4e0b2e3f75446d.cdnext.stream.ne.jp/tgs/2026/exhibition/common/en/e24_indie_en.pdf](https://4c281b16296b2ab02a4e0b2e3f75446d.cdnext.stream.ne.jp/tgs/2026/exhibition/common/en/e24_indie_en.pdf)
-80. [https://afjv.com/news/12067_paris-games-week-2026-pavillon-game-france-selection.htm](https://afjv.com/news/12067_paris-games-week-2026-pavillon-game-france-selection.htm)
-81. [https://amcrs.de/en/tag/mfg/](https://amcrs.de/en/tag/mfg/)
-82. [https://bleedingcool.com/games/everything-revealed-during-the-2025-otk-games-expo/](https://bleedingcool.com/games/everything-revealed-during-the-2025-otk-games-expo/)
-83. [https://boothjet.com/guides/trade-show-drayage-explained](https://boothjet.com/guides/trade-show-drayage-explained)
-84. [https://boothjet.com/guides/trade-show-hidden-costs](https://boothjet.com/guides/trade-show-hidden-costs)
-85. [https://boothpriceindex.com/data/venue-service-rates/](https://boothpriceindex.com/data/venue-service-rates/)
-86. [https://boothpriceindex.com/venues/trade-show-drayage-material-handling-rigging-fee-benchmarks/](https://boothpriceindex.com/venues/trade-show-drayage-material-handling-rigging-fee-benchmarks/)
-87. [https://brickdynamics.com/trade-show-drayage-services/](https://brickdynamics.com/trade-show-drayage-services/)
-88. [https://courage.events/courage-xl/](https://courage.events/courage-xl/)
-89. [https://esports-news.co.uk/2024/11/15/games-event-wasd-closes-new-game-plus/](https://esports-news.co.uk/2024/11/15/games-event-wasd-closes-new-game-plus/)
-90. [https://gameindustry.be/reports/month-in-review/2026-08](https://gameindustry.be/reports/month-in-review/2026-08)
-91. [https://gamerevenant.com/tag/magfest/](https://gamerevenant.com/tag/magfest/)
-92. [https://games.london/news/](https://games.london/news/)
-93. [https://globalgamedaily.com/en/events](https://globalgamedaily.com/en/events)
-94. [https://in.ign.com/steam/207844/news/summer-game-fest-speculated-trailer-costs-for-the-showcase-event-surface-in-a-new-report](https://in.ign.com/steam/207844/news/summer-game-fest-speculated-trailer-costs-for-the-showcase-event-surface-in-a-new-report)
-95. [https://indiegame.com/en/archives/20780](https://indiegame.com/en/archives/20780)
-96. [https://kotaku.com/summer-game-fest-sgf-prices-trailer-cost-e3-keighley-1851523472](https://kotaku.com/summer-game-fest-sgf-prices-trailer-cost-e3-keighley-1851523472)
-97. [https://media.koelnmesse.io/gamescom/redaktionell/gamescom/downloads/pdf/events/onl/onl.pdf](https://media.koelnmesse.io/gamescom/redaktionell/gamescom/downloads/pdf/events/onl/onl.pdf)
-98. [https://mediaindieexchange.com/about](https://mediaindieexchange.com/about)
-99. [https://mediaindieexchange.com/showcases/the-mix-fall-in-person-showcase-2026](https://mediaindieexchange.com/showcases/the-mix-fall-in-person-showcase-2026)
-100. [https://mediaindieexchange.com/showcases/the-mix-spring-showcase-2027](https://mediaindieexchange.com/showcases/the-mix-spring-showcase-2027)
-101. [https://medium.com/heartshapedgames/showing-and-announcing-we-are-the-caretakers-at-pax-east-at-the-same-time-3ffb0b24c7e9](https://medium.com/heartshapedgames/showing-and-announcing-we-are-the-caretakers-at-pax-east-at-the-same-time-3ffb0b24c7e9)
-102. [https://micetimes.jp/en/bitsummit-punch-2026-news-2/](https://micetimes.jp/en/bitsummit-punch-2026-news-2/)
-103. [https://moddisplays.com/post/unveiling-the-hidden-trade-show-costs-you-need-to-consider](https://moddisplays.com/post/unveiling-the-hidden-trade-show-costs-you-need-to-consider)
-104. [https://note.com/yuzu_taris/n/nbc58fc05bff2?hl=en](https://note.com/yuzu_taris/n/nbc58fc05bff2?hl=en)
-105. [https://outrungaming.com/bafta-announces-2026-bafta-games-awards-longlists/](https://outrungaming.com/bafta-announces-2026-bafta-games-awards-longlists/)
-106. [https://outrungaming.com/resident-evil-requiem-wins-goty-at-golden-joystick-awards-2026/](https://outrungaming.com/resident-evil-requiem-wins-goty-at-golden-joystick-awards-2026/)
-107. [https://partner.steamgames.com/doc/marketing/discounts](https://partner.steamgames.com/doc/marketing/discounts)
-108. [https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/june_2027](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/june_2027)
-109. [https://partner.steamgames.com/doc/marketing/upcoming_events/themed_sales](https://partner.steamgames.com/doc/marketing/upcoming_events/themed_sales)
-110. [https://partner.steamgames.com/doc/store/assets](https://partner.steamgames.com/doc/store/assets)
-111. [https://partner.steamgames.com/doc/store/promo/organizers](https://partner.steamgames.com/doc/store/promo/organizers)
-112. [https://purpleexhibits.com/booth-cost-calculator/drayage-rates-by-venue/](https://purpleexhibits.com/booth-cost-calculator/drayage-rates-by-venue/)
-113. [https://purpleexhibits.com/shows/medevice-boston/](https://purpleexhibits.com/shows/medevice-boston/)
-114. [https://redwerk.com/blog/top-tech-events/](https://redwerk.com/blog/top-tech-events/)
-115. [https://saiganak.com/event/tgs2026-exhibitor-indie-sponsor-announcement/](https://saiganak.com/event/tgs2026-exhibitor-indie-sponsor-announcement/)
-116. [https://store.steampowered.com/sale/wholesomegames](https://store.steampowered.com/sale/wholesomegames)
-117. [https://vsquad.art/blog/articles/best-gaming-events-of-2025/](https://vsquad.art/blog/articles/best-gaming-events-of-2025/)
-118. [https://www.acedisplays.com/trade-show-hidden-costs](https://www.acedisplays.com/trade-show-hidden-costs)
-119. [https://www.bigindiepitch.com/event/vbip-mobilepcconsole-edition-pgc-summit-san-francisco-2026/](https://www.bigindiepitch.com/event/vbip-mobilepcconsole-edition-pgc-summit-san-francisco-2026/)
-120. [https://www.gamedeveloper.com/business/how-we-ran-our-booth-at-magfest-for-74-hours-straight](https://www.gamedeveloper.com/business/how-we-ran-our-booth-at-magfest-for-74-hours-straight)
-121. [https://www.gamedeveloper.com/business/pax-rising---our-data-experience-and-gratitude](https://www.gamedeveloper.com/business/pax-rising---our-data-experience-and-gratitude)
-122. [https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements](https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements)
-123. [https://www.gamedeveloper.com/marketing/-not-for-profit-biz-models-can-make-for-better-showcases-say-triple-i-initiative-organizers](https://www.gamedeveloper.com/marketing/-not-for-profit-biz-models-can-make-for-better-showcases-say-triple-i-initiative-organizers)
-124. [https://www.gamerbraves.com/industry-leaders-to-support-indie-game-development-at-selected-indie-80-during-tgs-2025/](https://www.gamerbraves.com/industry-leaders-to-support-indie-game-development-at-selected-indie-80-during-tgs-2025/)
-125. [https://www.gamersheroes.com/gaming-news/day-of-the-devs-x-summer-game-fest-digital-showcase-submissions-open-through-april-6/](https://www.gamersheroes.com/gaming-news/day-of-the-devs-x-summer-game-fest-digital-showcase-submissions-open-through-april-6/)
-126. [https://www.gamesindustry.biz/gamescom-latam-attendance-up-by-175-in-2026](https://www.gamesindustry.biz/gamescom-latam-attendance-up-by-175-in-2026)
-127. [https://www.gamesindustry.biz/the-costs-of-exhibiting-at-a-video-game-convention](https://www.gamesindustry.biz/the-costs-of-exhibiting-at-a-video-game-convention)
-128. [https://www.gamesindustry.biz/the-costs-of-exhibiting-at-a-video-game-convention-1](https://www.gamesindustry.biz/the-costs-of-exhibiting-at-a-video-game-convention-1)
-129. [https://www.gamesmarket.global/gamescom-iab-indie-arena-booth-plans-larger-booth-and-calls-for-submissions-c226337864945fcaa9c10346f6ced410/](https://www.gamesmarket.global/gamescom-iab-indie-arena-booth-plans-larger-booth-and-calls-for-submissions-c226337864945fcaa9c10346f6ced410/)
-130. [https://www.gamesmarket.global/what-is-gamescom-everything-you-need-to-know-about-areas-side-events-and-show-specials/](https://www.gamesmarket.global/what-is-gamescom-everything-you-need-to-know-about-areas-side-events-and-show-specials/)
-131. [https://www.gameswirtschaft.de/gamescom/gamescom-opening-night-live-2025-werbespots-preise-211124/](https://www.gameswirtschaft.de/gamescom/gamescom-opening-night-live-2025-werbespots-preise-211124/)
-132. [https://www.igda.fi/blog/2026/show-your-game-at-gamescom-dev-2026](https://www.igda.fi/blog/2026/show-your-game-at-gamescom-dev-2026)
-133. [https://www.lagshowcase.com/](https://www.lagshowcase.com/)
-134. [https://www.mass.gov/prevailing-wage-program](https://www.mass.gov/prevailing-wage-program)
-135. [https://www.nintendolife.com/features/round-up-every-nintendo-switch-game-we-played-at-summer-game-fest-2024](https://www.nintendolife.com/features/round-up-every-nintendo-switch-game-we-played-at-summer-game-fest-2024)
-136. [https://www.pcgamer.com/gaming-industry/events-conferences/summer-game-fest-2026/](https://www.pcgamer.com/gaming-industry/events-conferences/summer-game-fest-2026/)
-137. [https://www.pocketgamer.biz/pocket-gamer-connects-helsinki-2025-offers-big-opportunities-for-indie-developers/](https://www.pocketgamer.biz/pocket-gamer-connects-helsinki-2025-offers-big-opportunities-for-indie-developers/)
-138. [https://www.reddit.com/r/gamedev/comments/1kmnh11/our_first_indie_game_cat_secretary_got_1600/](https://www.reddit.com/r/gamedev/comments/1kmnh11/our_first_indie_game_cat_secretary_got_1600/)
-139. [https://www.reddit.com/r/gamedev/comments/1n5o512/the_cost_of_a_wishlist_paid_advertising/](https://www.reddit.com/r/gamedev/comments/1n5o512/the_cost_of_a_wishlist_paid_advertising/)
-140. [https://www.reddit.com/r/gamedev/comments/1njq6xe/how_much_does_it_cost_to_participate_in_a_showcase/](https://www.reddit.com/r/gamedev/comments/1njq6xe/how_much_does_it_cost_to_participate_in_a_showcase/)
-141. [https://www.reddit.com/r/gamedev/comments/1pceh78/4500_wishlists_in_1_week_from_coming_soon_launch/](https://www.reddit.com/r/gamedev/comments/1pceh78/4500_wishlists_in_1_week_from_coming_soon_launch/)
-142. [https://www.reddit.com/r/gamedev/comments/1rq10z2/we_paid_600_to_be_in_the_mix_kinda_funny_showcase/](https://www.reddit.com/r/gamedev/comments/1rq10z2/we_paid_600_to_be_in_the_mix_kinda_funny_showcase/)
-143. [https://www.reddit.com/r/IndieDev/comments/1n2hgof/our_first_indie_game_cat_secretary_has_earned/](https://www.reddit.com/r/IndieDev/comments/1n2hgof/our_first_indie_game_cat_secretary_has_earned/)
-144. [https://www.reddit.com/r/IndieDev/comments/1ptpl4d/postmortem_when_na%C3%AFve_expectations_dont_match/](https://www.reddit.com/r/IndieDev/comments/1ptpl4d/postmortem_when_na%C3%AFve_expectations_dont_match/)
-145. [https://www.reddit.com/r/IndieGaming/comments/1kmfti5/postmortem_pax_east_2025_showing_cornucopia/](https://www.reddit.com/r/IndieGaming/comments/1kmfti5/postmortem_pax_east_2025_showing_cornucopia/)
-146. [https://www.reddit.com/r/PAX/comments/18xrbtm/question_about_exhibitor_registration/](https://www.reddit.com/r/PAX/comments/18xrbtm/question_about_exhibitor_registration/)
-147. [https://www.reddit.com/r/unity/comments/1gbfa77/is_going_to_game_expos_like_pax_worth_it_for/](https://www.reddit.com/r/unity/comments/1gbfa77/is_going_to_game_expos_like_pax_worth_it_for/)
-148. [https://www.rit.edu/news/students-showcase-alternative-controllers-game-developers-conference](https://www.rit.edu/news/students-showcase-alternative-controllers-game-developers-conference)
-149. [https://www.videojocscatalans.cat/internacionalitzacio](https://www.videojocscatalans.cat/internacionalitzacio)
-150. [https://www.womenledgames.com/](https://www.womenledgames.com/)
-151. [IGN (Jun 1, 2026) — PlayStation 'Shovelware' Crackdown Continues With Webnetic Games](https://www.ign.com/articles/playstation-shovelware-crackdown-continues-as-major-publisher-warns-its-games-will-soon-be-pulled)
-152. [Immutable — Game Analytics for Indie Developers: 2026 Guide (Sep 2026)](https://www.immutable.com/guides/game-analytics-for-indie-developers)
-153. [Immutable — How to Advertise a Steam Game in 2026 (Sep 2026)](https://www.immutable.com/guides/steam-ads)
-154. [Indie Maker List — "Luca Galante — Vampire Survivors Creator" (November 15, 2026)](https://indiemakerlist.com/p/luca-galante/)
-155. [IndieGame.com, Nov 2024](https://indiegame.com/en/archives/15211)
-156. [IndieGuild, 2026](https://indieguild.dev/guides/how-much-does-game-localization-cost/)
-157. [Indiely — Steam Bundles Guide: Complete the Set & Collabs (Nov 2026)](https://getindiely.com/blog/steam-bundles-guide)
-158. [IndiePump, 2026](https://indiepump.com/steam-localization-languages/)
-159. [InfluenceFlow — Rate Cards for Creators: Complete 2025 Pricing Guide (Nov 2025)](https://influenceflow.io/resources/rate-cards-for-creators-complete-guide-to-pricing-your-content-in-2025/)
-160. [Influencity — Influencer Marketing Guide 2027 (Dec 2026)](https://influencity.com/influencer-marketing/)
-161. [Inven Global — "83% of New Steam Releases Failed to Peak Above 10 Concurrent Players" (December 3, 2026)](https://www.invenglobal.com/articles/29499/83-of-new-steam-releases-failed-to-peak-above-10-concurrent-players-as-discoverability-crisis-deepens)
-162. [IsThereAnyDeal](https://isthereanydeal.com/game/vampire-survivors/history/)
-163. [itch.io, 2015](https://itch.io/updates/introducing-open-revenue-sharing)
-164. [Keymailer Pricing](https://keymailer.co/pricing/)
-165. [Kotaku (Dec 14, 2026) — Nintendo Makes A Big Move In Its Ongoing War With eShop Slop](https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525)
-166. [Kotaku, 2021](https://kotaku.com/heres-what-epic-paid-to-give-away-all-those-free-games-1846815064)
-167. [KrASIA — Why Xiaohongshu has become harder for game marketers to ignore (Jul 2026)](https://kr-asia.com/why-xiaohongshu-has-become-harder-for-game-marketers-to-ignore)
-168. [Legal Moves Law Firm, 2026](https://legalmoveslawfirm.com/packages/)
-169. [liretro.com](https://liretro.com/)
-170. [Lurkit for Indie](https://www.lurkit.gg/indie)
-171. [Medium / Donlee — Lethal Company: Sales Estimates Summary (Oct 2026)](https://medium.com/@donlee_68109/lethal-company-his-best-game-had-sold-about-35-000-copies-01c8de284559)
-172. [Medium, 2025](https://medium.com/vidya-gaem-awards/v-gas-at-the-summer-of-gaming-2025-e2c9ca1f7d0e)
-173. [MIXED News — "Valve will retire Steam's Weekend, Midweek and Daily Deals, and has paused scheduling them" (October 3, 2026)](https://mixed-news.com/en/valve-retiring-steam-weekend-midweek-daily-deals-early-2027/)
-174. [MobileGamer.biz, 2024](https://mobilegamer.biz/balatro-mobile-hits-500k-in-five-days-tops-paid-game-charts/)
-175. [Nintendo Life (Dec 17, 2020) — Nintendo Closes Loophole Which Allowed Publishers To "Game" The eShop Sales Chart](https://www.nintendolife.com/news/2020/12/nintendo_closes_loophole_which_allowed_publishers_to_game_the_eshop_sales_chart)
-176. [NoLatency — What Is Friendslop? How Tiny Game Studios Are Making Millions (Nov 2026)](https://nolatency.co/what-is-friendslop/)
-177. [Notebookcheck (Feb 24, 2026) — Steam Next Fest flooded with AI slop and low-effort demos](https://www.notebookcheck.net/Steam-Next-Fest-flooded-with-AI-slop-and-low-effort-demos-users-tell-Valve.1233436.0.html)
-178. [OP Game Marketing — How Tavern Games Are Quietly Printing Money on Steam (May 2026)](https://opgamemarketing.substack.com/p/how-tavern-games-are-quietly-printing)
-179. [Originality.ai (Nov 30, 2026) — Game Slop: 68% of Games on Steam, in Oct. 2026, Had Likely AI Descriptions](https://originality.ai/blog/game-slop-study)
-180. [PC Gamer (Dec 24, 2026) — Fortnite players get another \$48 million in refunds from the US government](https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/)
-181. [PC Gamer (Jun 20, 2024) — Dev promises that Steam sensation Banana has 'no scamming'](https://www.pcgamer.com/games/dev-promises-that-steam-sensation-banana-has-no-scamming-after-fellow-dev-s-shady-faux-bitcoin-past-sees-his-fruits-confiscated/)
-182. [PC Guide (Dec 4, 2026) — Steam "game slop" study reveals 68% of game descriptions are likely AI](https://www.pcguide.com/news/steam-game-slop-study-reveals-68-of-game-descriptions-are-likely-ai-as-of-october-2026/)
-183. [PCMag (Aug 8, 2019) — Steam Release Date Changes Now Require Valve's Approval](https://www.pcmag.com/news/steam-release-date-changes-now-require-valves-approval)
-184. [PCMag (Jun 2, 2017) — Valve Sets Steam Direct Fee at \$100 Per Game](https://www.pcmag.com/news/valve-sets-steam-direct-fee-at-100-per-game)
-185. [Pearl Cohen (Nov 30, 2026) — EU Digital Fairness Act Targets Dark Patterns, Addictive Design and Subscription Traps](https://www.pearlcohen.com/eu-digital-fairness-act-targets-dark-patterns-addictive-design-and-subscription-traps/)
-186. [Playio Blog — Indie Game Marketing With a Small Team (Dec 2026)](https://blog.playio.co/indie-game-marketing-guide)
-187. [Playio Blog — Running a Steam Demo Without a February Next Fest (Dec 2026)](https://blog.playio.co/steam-demo-guide)
-188. [PostEverywhere — Reels vs TikTok 2026: The Honest Comparison (May 2026)](https://posteverywhere.ai/blog/reels-vs-tiktok)
-189. [presskit.gg — Indie Game Marketing Timeline (Oct 2026)](https://presskit.gg/field-guides/indie-game-marketing-timeline)
-190. [presskit.gg — Self-Hosted vs Hosted Marketing Tools (Dec 2025)](https://presskit.gg/field-guides/indie-game-marketing-tools-comparison)
-191. [presskit.gg — The Complete Guide to Indie Game Press Kits (2026) (Jan 2026)](https://presskit.gg/blog/indie-game-press-kit-guide)
-192. [r/gamedev — For game developers on Bluesky migration thread (Nov 2024)](https://www.reddit.com/r/gamedev/comments/1grfxsk/for_game_developers_on_bluesky_new_twitter_heres/)
-193. [r/gamedev — Is Bluesky dead for game devs? (Sep 2025)](https://www.reddit.com/r/gamedev/comments/1nd1sck/is_blue_sky_dead_for_game_devs/)
-194. [r/gamedev — Single YouTube video increased my wishlist by 1,800 (Jupiter Moons: Mecha) (May 2021)](https://www.reddit.com/r/gamedev/comments/n9sgi5/single_youtube_video_increased_my_wishlist_by/)
-195. [r/IndieDev, 2025](https://www.reddit.com/r/IndieDev/comments/1mvkam8/is_it_worth_showcasing_in_big_events_like_gamescom/)
-196. [ReGen Marketing — How to Create Impactful Trailers with Derek Lieu (Ep 265 Show Notes)](https://www.rengenmarketing.com/podcast/how-to-make-game-trailers/)
-197. [Research and Markets, 2026](https://www.researchandmarkets.com/reports/5724249/subscription-based-gaming-market-share)
-198. [Rock Paper Shotgun, Apr 2017](https://www.rockpapershotgun.com/brigador-new-vehicles-and-sale)
-199. [Rock Paper Shotgun, Jun 2017](https://www.rockpapershotgun.com/brigador-up-armored-edition-relaunches-the-mech-combat-game)
-200. [Scope Magazine, 2025](https://scopemagazine.in/tag/scopegaming/)
-201. [Sensor Tower — Predictions for the Digital Economy in 2026 (PDF)](https://adindex.ru/publication/analitics/search/341260/img/sensor_tower__predictions_for_the_digital_economy_in_2026.pdf)
-202. [SGDA — The Hard Way: Indie Game Developer Guide (2026)](https://sgda.sk/en/the-hard-way-indie-game-developer-guide/)
-203. [Steam Community Discussions — Prologue-to-Demo Transition Developer Note (January 2025)](https://steamcommunity.com/app/3030580/discussions/0/604144173313982970/)
-204. [Steam Deck — "Deck Verified"](https://steamdeck.com/en/verified)
-205. [Steam Hardware & Software Survey](https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam)
-206. [Steam Help FAQ](https://help.steampowered.com/en/faqs/view/2720-4EC7-B95A-1D2A)
-207. [Steam News — "Buckshot Roulette: 6 Million High Rollers and counting" (May 8, 2025)](https://store.steampowered.com/news/app/2835570/view/496069147391688786)
-208. [Steam News — "Far Far West — The FFW Bullet-in: January 2026" (January 31, 2026)](https://store.steampowered.com/news/app/3124540/view/497219150210401358)
-209. [Steam News — Brotato (Dec 23, 2026) — A word about the Workshop](https://store.steampowered.com/news/app/1942280/view/759583093144160597)
-210. [Steam News, 2023](https://store.steampowered.com/news/group/4145017/view/3728476412305766957)
-211. [Steam Next Fest Official Store Hub](https://store.steampowered.com/sale/nextfest)
-212. [Steam Store — Banana (AppID 2923300)](https://store.steampowered.com/app/2923300/Banana/)
-213. [Steam Support — Community Market FAQ](https://help.steampowered.com/en/faqs/view/61F0-72B7-9A18-C70B)
-214. [Steam Wishlist Notifications](https://store.steampowered.com/notifications)
-215. [Steam — Balatro](https://store.steampowered.com/app/2379780/Balatro/)
-216. [Steamworks Coming Soon Docs, 2026](https://partner.steamgames.com/doc/store/coming_soon)
-217. [Steamworks Demos Update, 2024](https://store.steampowered.com/news/group/4145017/view/4155211502162971562)
-218. [Steamworks Development — "New Revenue Share Tiers and other updates to the Steam Distribution Agreement" (November 30, 2018)](https://steamcommunity.com/groups/steamworks/announcements/detail/1697191267930157838)
-219. [Steamworks Development — "Upcoming Changes to the Discounts & Events Section on Steam" (September 29, 2026)](https://store.steampowered.com/news/group/4145017/view/676258795703240951)
-220. [Steamworks Documentation — "Demos"](https://partner.steamgames.com/doc/store/application/demos)
-221. [Steamworks Documentation — "Reporting and Payments FAQ"](https://partner.steamgames.com/doc/finance/payments_salesreporting/faq)
-222. [Steamworks Documentation — "Steam Deck and Steam Machine Compatibility Review"](https://partner.steamgames.com/doc/steamdeck/compat)
-223. [Steamworks Documentation — "Steam Playtest"](https://partner.steamgames.com/doc/features/playtest)
-224. [Steamworks Documentation — "Steam Tags"](https://partner.steamgames.com/doc/store/tags)
-225. [Steamworks Documentation — "Store Graphical Assets"](https://partner.steamgames.com/doc/store/assets/standard)
-226. [Steamworks Documentation — "Taxes FAQ"](https://partner.steamgames.com/doc/finance/taxfaq)
-227. [Steamworks Documentation — "Top Sellers Lists"](https://partner.steamgames.com/doc/store/top_sellers)
-228. [Steamworks Documentation — "UTM Analytics"](https://partner.steamgames.com/doc/marketing/utm_analytics)
-229. [Steamworks Documentation — "Visibility on Steam"](https://partner.steamgames.com/doc/marketing/visibility)
-230. [Steamworks Documentation — Curators and Curator Connect](https://partner.steamgames.com/doc/marketing/curators)
-231. [Steamworks Documentation — Steam Direct](https://partner.steamgames.com/steamdirect)
-232. [Steamworks Documentation — Steam Keys](https://partner.steamgames.com/doc/features/keys)
-233. [Steamworks Documentation — User Reviews](https://partner.steamgames.com/doc/store/reviews)
-234. [Steamworks Early Access Docs](https://partner.steamgames.com/doc/store/earlyaccess)
-235. [Steamworks Library Assets](https://partner.steamgames.com/doc/store/assets/libraryassets)
-236. [Steamworks News (Jan 9, 2024) — AI Content on Steam](https://store.steampowered.com/news/group/4145017/view/3862463747997849618)
-237. [Steamworks News (Nov 3, 2026) — Updates to the Pre-Release Review Process](https://store.steampowered.com/news/group/4145017/view/696528162820984745)
-238. [Steamworks News (Nov 30, 2026) — An update on February 2027 Next Fest](https://store.steampowered.com/news/group/4145017/view/696530069632320391)
-239. [Steamworks Next Fest Docs](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest)
-240. [Steamworks Next Fest Feb 2027 Cancellation, 2026](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027)
-241. [Steamworks Next Fest Tips](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/tips)
-242. [Steamworks Personal Calendar Docs](https://partner.steamgames.com/doc/marketing/visibility/personalcalendar)
-243. [Steamworks Release Process Docs](https://partner.steamgames.com/doc/store/releasing)
-244. [Steamworks Review Process Docs, 2026](https://partner.steamgames.com/doc/store/review_process)
-245. [Steamworks Steam Direct Docs, 2026](https://partner.steamgames.com/doc/gettingstarted/appfee)
-246. [Steamworks Upcoming Events](https://partner.steamgames.com/doc/marketing/upcoming_events)
-247. [Steamworks Update Visibility Rounds Docs](https://partner.steamgames.com/doc/marketing/visibility/update_rounds)
-248. [Steamworks — Bundles](https://partner.steamgames.com/doc/store/application/bundles)
-249. [Steamworks — Collaborative Bundles](https://partner.steamgames.com/doc/store/application/bundles/collaborative)
-250. [Steamworks — Price Explorer](https://partner.steamgames.com/pricing/explorer)
-251. [Steamworks — Pricing](https://partner.steamgames.com/doc/store/pricing)
-252. [Steamworks — Seasonal Sales](https://partner.steamgames.com/doc/marketing/discounts/seasonalsales)
-253. [Streamforge — Top Influencer Marketing Agencies in 2026 (Nov 2026)](https://streamforge.com/blog/top-influencer-marketing-agencies)
-254. [TechPowerUp (Dec 20, 2026) — Steam Players Spent Most of 2026 Playing Games From Years Ago](https://www.techpowerup.com/355992/steam-players-spent-most-of-2026-playing-games-from-years-ago)
-255. [TechPowerUp, 2026](https://www.techpowerup.com/356016/valve-blocks-third-party-steam-events-as-alternatives-to-next-fest-swamp-review-process)
-256. [TechRadar (Feb 11, 2025) — Supermarket Simulator Pro is no more as 'spam' games are removed from the PS Store](https://www.techradar.com/gaming/supermarket-simulator-pro-is-no-more-as-a-number-of-spam-games-are-removed-from-the-ps-store)
-257. [TechRaptor (Dec 22, 2023) — The Day Before Will Completely Shut Down in January](https://techraptor.net/gaming/news/day-before-will-completely-shut-down-in-janhuary-as-steam-will-refund-all-players)
-258. [TechSpot (Dec 7, 2026) — 83% of Steam's 11,127 November releases peaked at 10 concurrent players or fewer](https://www.techspot.com/news/114855-83-steam-11127-november-releases-failed-attract-even.html)
-259. [The MIX Cologne 2026](https://mediaindieexchange.com/showcases/the-mix-cologne-2026)
-260. [The Next Web, 2026](https://thenextweb.com/news/apple-app-store-carson-oliver-premium-games-indie-games-week)
-261. [Theorycraft Marketing, 2026](https://www.theorycraftmarketing.com/steam-next-fest-february-2027-is-cancelled-why-it-happened-and-what-studios-should-do-now)
-262. [TLT (Oct 12, 2026) — Fair play for gamers: CPC Network takes enforcement action on in-game virtual currencies](https://www.tlt.com/insights-and-events/insight/fair-play-for-gamers-cpc-network-takes-enforcement-action-on-in-game-virtual-currencies)
-263. [U.S. Chamber CO— — Social Media Boosts Growth for Indie Game Studios (Dec 2024)](https://www.uschamber.com/co/good-company/launch-pad/indie-game-growth-opportunities)
-264. [VGC (Dec 15, 2024) — Unpacking dev challenges Nintendo to crack down on 'cheap fakes' on eShop](https://www.videogameschronicle.com/news/unpacking-dev-challenges-nintendo-to-crack-down-on-cheap-fakes-on-eshop/)
-265. [VGC (Dec 3, 2026) — 83% of Steam games released last month failed to hit 10 concurrent players](https://www.videogameschronicle.com/news/83-of-steam-games-released-last-month-failed-to-hit-10-concurrent-players-analysis-finds/)
-266. [VGChartz (May 1, 2025) — Nintendo Changes eShop Charts to be Revenue Based](https://www.vgchartz.com/article/464587/nintendo-changes-eshop-charts-to-be-revenue-based/)
-267. [Vice (Jan 20, 2026) — All ThiGames Shovelware Titles Removed From PlayStation Store](https://www.vice.com/en/article/sony-has-erased-thousands-of-shovelware-games-from-one-developer/)
-268. [What's On Netflix, 2026](https://www.whats-on-netflix.com/news/netflix-games/full-list-mobile-cloud-games-on-netflix/)
-269. [WindowsForum (Dec 22, 2026) — Steam Releases Rose 65% in 2026, but Top New Paid Games Earned Less](https://windowsforum.com/news/steam-releases-rose-65-in-2026-but-top-new-paid-games-earned-less-estimates-show.458025/)
-270. [WN Hub — How indie roguelike miner Dome Keeper generated \$1 million at launch (Oct 2022)](https://wnhub.io/news/analytics/item-393)
-271. [WN Hub — Lethal Company became the highest-rated game of 2023 (Nov 2023)](https://wnhub.io/news/stores-and-publishing/item-42498)
-272. [Ziva — "How to make a game trailer from gameplay" (December 14, 2026)](https://ziva.sh/blogs/how-to-make-a-game-trailer)
+2. [https://4c281b16296b2ab02a4e0b2e3f75446d.cdnext.stream.ne.jp/tgs/2026/exhibition/common/en/e24_indie_en.pdf](https://4c281b16296b2ab02a4e0b2e3f75446d.cdnext.stream.ne.jp/tgs/2026/exhibition/common/en/e24_indie_en.pdf)
+3. [A Digital Boom, 2026](https://adigitalboom.com/guides/how-much-is-balatro/)
+4. [https://www.acedisplays.com/trade-show-hidden-costs](https://www.acedisplays.com/trade-show-hidden-costs)
+5. [https://afjv.com/news/12067_paris-games-week-2026-pavillon-game-france-selection.htm](https://afjv.com/news/12067_paris-games-week-2026-pavillon-game-france-selection.htm)
+6. [**ai-game.dev** (2026, Dec 8). *Godot Console Porting Goes Free: What the W4 Games Donation Means for Your Game*](https://ai-game.dev/blog/godot-console-porting-free)
+7. [https://amcrs.de/en/tag/mfg/](https://amcrs.de/en/tag/mfg/)
+8. [App2Top — *Valve: Chinese has become the most popular language on Steam* (GDC 2025 FY2024 data, Mar 2025)](https://app2top.com/news/valve-chinese-has-become-the-most-popular-language-on-steam-279058.html)
+9. [App2Top — Sales of Buckshot Roulette doubled over the past year (8M) (Dec 2025)](https://app2top.com/news/sales-of-buckshot-roulette-doubled-over-the-past-year-286620.html)
+10. [Apple Developer](https://developer.apple.com/app-store/small-business-program/)
+11. [Asia Game Buzz — China Steam & PC Gaming Marketing Report 2026 (PDF)](https://asiagamebuzz.com/china-steam-pc-gaming-marketing-report-2026.pdf)
+12. [AUTOMATON WEST — *Japanese indie devs warn about 90/10 publisher splits* (Sep 2026)](https://automaton-media.com/en/news/japanese-indie-devs-warn-each-other-about-unscrupulous-publishers-after-creator-reveals-9010-revenue-split-offer/)
+13. [AUTOMATON WEST — *News Archive* (2026)](https://automaton-media.com/en/news/)
+14. [Beacon Digital PR — "Indie Game Statistics 2026: Revenue, Releases & Profitability" (November 25, 2026)](https://beacondigitalpr.com/indie-game-statistics-2026)
+15. [**BigGo Finance (Sep 9, 2026).** *Valheim Launches 1.0 With Massive Arctic Biome After 17 Million Sales* (\$19.99 → \$29.99 +50%, PS5/Switch 2 crossplay)](https://finance.biggo.com/news/fdda6fe1-35cd-4142-a22a-eb8af5950ce7)
+16. [https://www.bigindiepitch.com/event/vbip-mobilepcconsole-edition-pgc-summit-san-francisco-2026/](https://www.bigindiepitch.com/event/vbip-mobilepcconsole-edition-pgc-summit-san-francisco-2026/)
+17. [BisectHosting — Steam Winter Sale 2026 (*Terraria Bigger & Boulder*, Dec 28, 2026)](https://www.bisecthosting.com/blog/steam-winter-sale-2026-biggest-games-best-deals-discounts-list-dates)
+18. [Bitdefender (Mar 30, 2026) — The Fake Game Playtest Scam Explained](https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-game-playtest-scam)
+19. [https://bleedingcool.com/games/everything-revealed-during-the-2025-otk-games-expo/](https://bleedingcool.com/games/everything-revealed-during-the-2025-otk-games-expo/)
+20. [BleepingComputer (December 28, 2023) — *Steam Game Mod Breached to Push Password-Stealing Malware* — *Slay the Spire: Downfall* Epsilon Stealer breach and Valve's...](https://www.bleepingcomputer.com/news/security/steam-game-mod-breached-to-push-password-stealing-malware/)
+21. [BoardGameWire — Spiel des Jahres Sales Multiplier Interview (Jul 14, 2025)](https://boardgamewire.com/index.php/2025/07/14/co-op-designs-continue-to-dominate-board-gamings-biggest-prize-as-bomb-busters-seals-spiel-des-jahres-win/)
+22. [https://boothjet.com/guides/trade-show-drayage-explained](https://boothjet.com/guides/trade-show-drayage-explained)
+23. [https://boothjet.com/guides/trade-show-hidden-costs](https://boothjet.com/guides/trade-show-hidden-costs)
+24. [https://boothpriceindex.com/data/venue-service-rates/](https://boothpriceindex.com/data/venue-service-rates/)
+25. [https://boothpriceindex.com/venues/trade-show-drayage-material-handling-rigging-fee-benchmarks/](https://boothpriceindex.com/venues/trade-show-drayage-material-handling-rigging-fee-benchmarks/)
+26. [Bounty Board — The Best Gaming Influencer Platforms for Indie Studios in 2026 (Dec 2026)](https://www.bountyboard.gg/blog/best-gaming-influencer-platforms-for-indie-studios)
+27. [Bounty Board — Woovit Alternatives for Indie Studios (Dec 2026)](https://www.bountyboard.gg/blog/woovit-alternatives-for-indie-studios)
+28. [https://brickdynamics.com/trade-show-drayage-services/](https://brickdynamics.com/trade-show-drayage-services/)
+29. [Caplight — Dare Drop Company Overview & Funding History](https://www.caplight.com/company/daredrop)
+30. [CGMagazine — Dead Cells: Return to Castlevania Review & MSRP (Mar 6, 2023)](https://www.cgmagonline.com/review/game/dead-cells-return-to-castlevania-pc/)
+31. [CGMagazine, Jun 2026](https://www.cgmagonline.com/news/announced-wholesome-direct-2026/)
+32. [Classy Media PR — How Much Does a PR Agency Cost? 2026 Prices & Retainers (Nov 2026)](https://classymediapr.com/pr-faq/how-much-does-a-pr-agency-cost)
+33. [Cloutboost, 2024](https://www.cloutboost.com/blog/keymailer-vs-lurkit-vs-terminals-vs-woovit-whats-the-best-key-distribution-service-for-game-publishers)
+34. [Context Heroes, 2026](https://www.contextheroes.com/blog/which-languages-actually-drive-roi-on-steam-in-2026)
+35. [Courage Events](https://courage.events/apply-for-courage-xl/)
+36. [courage.events](https://courage.events/)
+37. [https://courage.events/courage-xl/](https://courage.events/courage-xl/)
+38. [**Credence Research** (2026, Nov 16). *Digital Game Distribution Platform Market Size, Share, Growth and Forecast* (citing Sony FY25 digital share)](https://www.credenceresearch.com/report/digital-game-distribution-platform-market)
+39. [**Crela** (2026, Dec 9). *What Steam, itch.io and Microsoft check at launch*](https://crela.io/blog/what-stores-check-before-release)
+40. [**Dataintelo** (2025, Sep 30). *Roguelike Games Market Size, Share & Forecast 2026–2034*](https://dataintelo.com/report/roguelike-games-market)
+41. [**Dataintelo** (2026). *Handheld Consoles Market Size, Share & Forecast Report 2025 to 2033*](https://dataintelo.com/report/handheld-consoles-market)
+42. [**Dawe, Liam — GamingOnLinux (Feb 9, 2026).** *Steam Early Access games can now have a planned release date listed*](https://www.gamingonlinux.com/2026/02/steam-early-access-games-can-now-have-a-planned-release-date-listed/)
+43. [DBLTAP (July 29, 2025) — *Against the Storm: Nightwatchers Review* — Post-DLC design iteration following *Keepers of the Stone* reception](https://www.dbltap.com/reviews/against-the-storm-nightwatchers-review)
+44. [Deconstructor of Fun (Aug 2, 2018) — 5 Ways Voodoo Dominates the Hyper-Casual Market](https://www.deconstructoroffun.com/blog/2018/8/1/5-ways-voodoo-dominates-the-hyper-casual-market)
+45. [Digitec (Jun 14, 2024) — 400 000 gamer giocano simultaneamente a «Banana»](https://www.digitec.ch/it/page/400nbsp000-gamer-giocano-simultaneamente-a-banana-33541)
+46. [dopresskit.com](https://dopresskit.com/)
+47. [EightSix Games — *China Games Market Statistics for PC and Mobile Developers (2026)* (Oct/Dec 2026)](https://eightsixgames.com/china-games-market-statistics)
+48. [EightSix Games — *Steam Global vs Steam China: A Developer's Guide* (Oct 2026)](https://eightsixgames.com/blog/steam-global-vs-steam-china)
+49. [Eneba Hub (July 10, 2026) — *Against the Storm Is Free to Play This Weekend* — 1.5M+ copies sold and 32,000+ Steam reviews](https://www.eneba.com/hub/news/game-updates/against-the-storm-free-steam-weekend-july-2026/)
+50. [Engadget — Steam Soundtracks Standalone Revamp (Jan 8, 2020)](https://www.engadget.com/2020-01-08-steam-soundtracks-revamp.html)
+51. [Engadget, 2021](https://www.engadget.com/epic-apple-app-store-trial-023401781.html)
+52. [Epic 2025 Review](https://store.epicgames.com/news/epic-games-store-2025-year-in-review?lang=en-US)
+53. [Epic Store, 2025](https://store.epicgames.com/news/new-epic-games-store-webshops-and-revenue-share-update?lang=en-US)
+54. [**Eremite Games / Steam News (Dec 8, 2023).** *Against the Storm 1.0 Available Now!* (29 biweekly content updates)](https://store.steampowered.com/news/app/1336490/view/3877099642468454845)
+55. [https://esports-news.co.uk/2024/11/15/games-event-wasd-closes-new-game-plus/](https://esports-news.co.uk/2024/11/15/games-event-wasd-closes-new-game-plus/)
+56. [Eurogamer (Dec 2, 2026) — The number of Steam games with gen-AI disclosures is on the rise](https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase)
+57. [Eurogamer (Dec 24, 2026) — Gen-AI malware attacks claim two more victims (Brotato Workshop / Vimm's Lair)](https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods)
+58. [Eurogamer (Jun 16, 2026) — More than a thousand games in Steam Next Fest feature a generative AI disclosure](https://www.eurogamer.net/steam-next-fest-generative-ai-disclosure-thousands)
+59. [Eurogamer (Jun 19, 2024) — Banana game not a scam, says developer](https://www.eurogamer.net/banana-game-not-a-scam-says-developer)
+60. [Eurogamer (Nov 26, 2026) — Fed up of Steam's lack of action regarding AI slop? 'Games Without AI' event](https://www.eurogamer.net/games-without-ai-steam-event)
+61. [**Eurogamer** (2026, Dec 14). *Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games*](https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware)
+62. [ExpoFinder](https://www.expofinder.com/en/detail/Gjz0YCOr)
+63. [Fine Inc. / Note — *The Second Reality Room JP Press Coverage (Famitsu, 4Gamer, AUTOMATON, Denfami)* (Dec 2026)](https://note.com/finenet/n/na31170e19373?hl=en)
+64. [Flockbay Blog — "Average Indie Game Revenue on Steam: The Median" (October 18, 2026)](https://flockbay.com/blog/average-indie-game-revenue-steam/)
+65. [Fortune (Dec 2, 2026) — AI slop is flooding Steam, and 83% of November releases never hit 10 concurrent players](https://fortune.com/2026/12/02/steam-ai-slop-video-games-independent-developers/)
+66. [FOX 7 Austin, 2026](https://www.fox7austin.com/news/new-austin-convention-center-booking)
+67. [Fundpop — Kickstarter Fees Calculator 2026 (Makeship Share Comparison)](https://fundpop.co/calculators/kickstarter-fees)
+68. [Fungies — "Indie Developer Market 2026: The Complete Industry Analysis" (2026)](https://fungies.io/indie-developer-market-analysis/)
+69. [Funko, Inc. Form 10-K — License Terms & Average Royalty Rates (EDGAR, 2023)](https://content.edgar-online.com/ExternalLink/EDGAR/0001704711-23-000008.html?hash=082ee9d2e36d1d626fc080efd00b70741d1ab0eb814f548f229a678d4eb33fe7&dest=ex-10352022_htm)
+70. [Futigo (Dec 6, 2026) — Steam generative AI disclosure statistics (2026)](https://futigo.io/insights/steam-generative-ai-disclosure-statistics-2026)
+71. [Future Friends Games — Publishing Support Terms](https://futurefriends.lol/publishing-support)
+72. [Game Developer (Nov 25, 2019) — Valve issues string of Steam bans after publishers caught abusing Steamworks](https://www.gamedeveloper.com/business/valve-issues-string-of-steam-bans-after-publishers-caught-abusing-steamworks)
+73. [Game Developer (Sep 19, 2016) — Dev gets removed from Steam after filing a lawsuit against Steam users](https://www.gamedeveloper.com/business/dev-gets-removed-from-steam-after-filing-a-lawsuit-against-steam-users)
+74. [Game Developer — "Dredge smashes internal expectations after topping 1 million sales" (October 6, 2023)](https://www.gamedeveloper.com/business/dredge-smashes-internal-expectations-after-topping-1-million-sales)
+75. [Game Developer — "Manor Lords has sold over 2 million copies in under three weeks" (May 16, 2024)](https://www.gamedeveloper.com/business/manor-lords-has-sold-2-million-copies-in-under-three-weeks)
+76. [Game Developer — "Steam's discounts and events tab will soon be fully algorithm-driven" (September 29, 2026)](https://www.gamedeveloper.com/pc/steam-s-discounts-and-events-tab-will-soon-be-fully-algorithm-driven)
+77. [Game Developer — "Valve cancels upcoming Steam Next Fest, promises submission improvements after flood of AI-made games" (December 1, 2026)](https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements)
+78. [Game Developer — "Valve creates new rev share tiers to give big sellers a break" (November 30, 2018)](https://www.gamedeveloper.com/business/valve-creates-new-rev-share-tiers-to-give-big-sellers-a-break)
+79. [Game Developer — Book Excerpt: Mastering Community Management by Victoria Tran (Oct 2025)](https://www.gamedeveloper.com/marketing/book-excerpt-online-community)
+80. [Game Developer — Story Kitchen Teams with DreamWorks Animation (May 2024)](https://www.gamedeveloper.com/business/story-kitchen-teams-with-dreamworks-animation-to-adapt-video-games-to-film-and-tv)
+81. [**Game Developer** (2015, Sep 15). *How paying for content ratings is hurting devs who release in Europe*](https://www.gamedeveloper.com/business/how-paying-for-content-ratings-is-hurting-devs-who-release-in-europe)
+82. [**Game Developer** (2017, Nov 8). *Publishers argue mandated ESRB ratings puts physical indie releases at risk*](https://www.gamedeveloper.com/business/publishers-argue-mandated-esrb-ratings-puts-physical-indie-releases-at-risk)
+83. [Game Developer, 2026](https://www.gamedeveloper.com/business/games-that-sell-dlc-and-in-app-purchases-appear-to-benefit-most-from-subscription-services)
+84. [Game Growth Advisor — Indie Game Marketing Budget: Where Your First \$10K Goes (Nov 2026)](https://gamegrowthadvisor.com/blog/2026-11-26-indie-game-marketing-budget-strategy-2026/)
+85. [Game Informer (September 7, 2026) — *The Supernatural and Mysterious Nature of Creativity* — *Stardew Valley* 10th-anniversary interview (~30,000 NexusMods entrie...](https://gameinformer.com/feature/2026/09/07/the-supernatural-and-mysterious-nature-of-creativity)
+86. [**Game Informer** (2018, Jun 30). *Hollow Knight Switch Sales Exceed 250,000 In First Two Weeks*](https://gameinformer.com/2018/06/30/hollow-knight-switch-sales-exceed-250000-in-first-two-weeks)
+87. [Game Oracle, 2024](https://www.game-oracle.com/blog/game-developer-conferences)
+88. [Game Oven Studios — Indie Game Press Kit Template, Generator and Examples (2026)](https://gameovenstudios.com/presskit/)
+89. [Game World Observer (Dec 15, 2026) — Nintendo is tightening the rules of the eShop](https://gameworldobserver.com/2026/12/15/nintendo-is-tightening-the-rules-of-the-eshop-the-company-has-taken-on-the-fight-against-clones-and-low-quality-games)
+90. [Game World Observer — Balatro tops 3.5M, Buckshot Roulette surpasses 4M (Dec 2024)](https://gameworldobserver.com/2024/12/12/balatro-3-5-million-copies-sold-buckshot-roulette-4m)
+91. [GameDaily — "Buckshot Roulette Started Off Free: Now It's Sold Over 8 Million Copies" (December 28, 2025)](https://gamedaily.com/news/buckshot-roulette-started-off-free-now-its-sold-over-8-million-copies)
+92. [**GameDev.net / Juego Studios** (2026, Dec 23). *A Studio Field Guide to Porting: Devkits, Certification, and the Checks to Run Before You Start*](https://gamedev.net/blogs/entry/2298886-a-studio-field-guide-to-porting-devkits-certificat/)
+93. [https://www.gamedeveloper.com/business/how-we-ran-our-booth-at-magfest-for-74-hours-straight](https://www.gamedeveloper.com/business/how-we-ran-our-booth-at-magfest-for-74-hours-straight)
+94. [https://www.gamedeveloper.com/business/pax-rising---our-data-experience-and-gratitude](https://www.gamedeveloper.com/business/pax-rising---our-data-experience-and-gratitude)
+95. [https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements](https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements)
+96. [https://www.gamedeveloper.com/marketing/-not-for-profit-biz-models-can-make-for-better-showcases-say-triple-i-initiative-organizers](https://www.gamedeveloper.com/marketing/-not-for-profit-biz-models-can-make-for-better-showcases-say-triple-i-initiative-organizers)
+97. [GameGeniusLab — "Steam Next Fest October 2026: What the Data Says" (October 31, 2026)](https://www.gamegeniuslab.com/steam-next-fest-october-2026/)
+98. [https://gameindustry.be/reports/month-in-review/2026-08](https://gameindustry.be/reports/month-in-review/2026-08)
+99. [GameOutreach Creator Template Guide, 2026](https://gameoutreach.co/blog/youtuber-outreach-email-template/)
+100. [https://www.gamerbraves.com/industry-leaders-to-support-indie-game-development-at-selected-indie-80-during-tgs-2025/](https://www.gamerbraves.com/industry-leaders-to-support-indie-game-development-at-selected-indie-80-during-tgs-2025/)
+101. [https://gamerevenant.com/tag/magfest/](https://gamerevenant.com/tag/magfest/)
+102. [https://www.gamersheroes.com/gaming-news/day-of-the-devs-x-summer-game-fest-digital-showcase-submissions-open-through-april-6/](https://www.gamersheroes.com/gaming-news/day-of-the-devs-x-summer-game-fest-digital-showcase-submissions-open-through-april-6/)
+103. [**Games Press / Hooded Horse (Apr 4, 2025).** *Against the Storm teases next DLC with new species reveal* (1.5M copies milestone)](https://www.gamespress.com/Against-the-Storm-DLC-Bats)
+104. [Games Press — *Dyson Sphere Program's Major Update "Rise of the Dark Fog"* (Dec 2023)](https://www.gamespress.com/Dyson-Sphere-Programs-Major-Update-Rise-of-the-Dark-Fog-Now-Officially)
+105. [Games Workshop Group PLC — 2025 Annual Report & Amazon Agreement Summary (LSE, Jul 2025)](https://www.londonstockexchange.com/en/news/article/GAW/annual-report/17155836)
+106. [Games Workshop Group PLC — Results for the 52 Week Period Ended 31 May 2026 (RNS 0617O, Jul 28, 2026)](https://www.londonstockexchange.com/en/news/article/GAW/results-for-the-52-week-period-ended-31-may-2026/17708292)
+107. [Games Workshop Investor Relations — Half-Year Trading Update (Dec 8, 2026)](https://investor.games-workshop.com/news-posts/tradingupdate081226)
+108. [Games Workshop Investor Relations — Trading Statements Archive (FY2023/24–FY2025/26)](https://investor.games-workshop.com/category/trading-statements)
+109. [https://games.london/news/](https://games.london/news/)
+110. [GameSensor — *Steam 2026: Japanese Language Revenue Report* (Dec 2026)](https://gamesensor.info/reports/jp/2026/en)
+111. [GamesIndustry.biz (Dec 1, 2026) — Valve cancels February 2027's Steam Next Fest](https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes)
+112. [GamesIndustry.biz (Jan 15, 2026) — Sony removes hundreds of "shovelware" games from its digital storefront](https://www.gamesindustry.biz/sony-removes-hundreds-of-shovelware-games-from-its-digital-storefront)
+113. [GamesIndustry.biz (Jan 29, 2026) — GDC survey reveals layoffs up 6%, 36% of industry using AI](https://www.gamesindustry.biz/gdc-survey-reveals-layoffs-up-6-36-of-industry-using-ai-and-overwhelming-support-for-unionisation-in-the-us)
+114. [GamesIndustry.biz (Jul 17, 2025) — 7% of games in the entire Steam library now disclose generative AI usage](https://www.gamesindustry.biz/7-of-games-in-the-entire-steam-library-now-disclose-generative-ai-usage-study-says)
+115. [GamesIndustry.biz (May 16, 2017) — Steam cracks down on Trading Card abuse to combat "fake games"](https://www.gamesindustry.biz/steam-cracks-down-on-trading-card-abuse-to-combat-fake-games)
+116. [GamesIndustry.biz (Oct 13, 2020) — ASA bans misleading Homescapes, Gardenscapes ads](https://www.gamesindustry.biz/asa-bans-misleading-homescapes-gardenscapes-ads)
+117. [GamesIndustry.biz (Sep 27, 2017) — Valve removes 173 'asset flipping games' from Steam](https://www.gamesindustry.biz/valve-removes-173-asset-flipping-games-from-steam)
+118. [GamesIndustry.biz Events](https://www.gamesindustry.biz/events?year=2024)
+119. [GamesIndustry.biz — "Alinea: Steam revenue reaches \$11.1bn, marking highest half-year on record" (July 13, 2026)](https://www.gamesindustry.biz/alinea-steam-revenue-reaches-111bn-marking-highest-half-year-on-record)
+120. [GamesIndustry.biz — Owlcat Games Profile & Pathfinder Origins (2025)](https://www.gamesindustry.biz/companies/owlcatgames)
+121. [**GamesIndustry.biz** (2025, Jun 20). *Where are the Switch 2 indie games?*](https://www.gamesindustry.biz/where-are-the-switch-2-indie-games)
+122. [**GamesIndustry.biz** (2025, Oct 21). *New report claims Xbox has increased costs of its development kits to \$2000, a 33% price hike*](https://www.gamesindustry.biz/new-report-claims-xbox-has-increased-costs-of-its-development-kits-to-2000-a-33-price-hike)
+123. [**GamesIndustry.biz** (2026, Dec 4). *Godot partner firm W4 Games donates commercial console porting technology to Godot Foundation*](https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation)
+124. [GamesIndustry.biz, 2023](https://www.gamesindustry.biz/microsoft-confirms-game-pass-cannibalizes-sales)
+125. [GamesIndustry.biz, Apr 2020](https://www.gamesindustry.biz/republic-acquires-fig)
+126. [GamesIndustry.biz, Nov 2026](https://www.gamesindustry.biz/gamescom-asia-x-thailand-game-show-most-international-yet-attracting-nearly-220000-visitors-from-113-countries)
+127. [https://www.gamesindustry.biz/gamescom-latam-attendance-up-by-175-in-2026](https://www.gamesindustry.biz/gamescom-latam-attendance-up-by-175-in-2026)
+128. [https://www.gamesindustry.biz/the-costs-of-exhibiting-at-a-video-game-convention](https://www.gamesindustry.biz/the-costs-of-exhibiting-at-a-video-game-convention)
+129. [https://www.gamesindustry.biz/the-costs-of-exhibiting-at-a-video-game-convention-1](https://www.gamesindustry.biz/the-costs-of-exhibiting-at-a-video-game-convention-1)
+130. [https://www.gamesmarket.global/gamescom-iab-indie-arena-booth-plans-larger-booth-and-calls-for-submissions-c226337864945fcaa9c10346f6ced410/](https://www.gamesmarket.global/gamescom-iab-indie-arena-booth-plans-larger-booth-and-calls-for-submissions-c226337864945fcaa9c10346f6ced410/)
+131. [https://www.gamesmarket.global/what-is-gamescom-everything-you-need-to-know-about-areas-side-events-and-show-specials/](https://www.gamesmarket.global/what-is-gamescom-everything-you-need-to-know-about-areas-side-events-and-show-specials/)
+132. [GameSpot (Jan 15, 2026) — Sony Cracks Down On Over 1,000 Digital PlayStation Games From The Same Publisher](https://www.gamespot.com/articles/sony-cracks-down-on-over-1000-digital-playstation-games-from-the-same-publisher/1100-6537423/)
+133. [GameSpot — Dave the Diver × DREDGE Free DLC Announcement (Dec 8, 2023)](https://www.gamespot.com/articles/dave-the-diver-getting-free-dredge-collab-dlc-this-december/1100-6519828/)
+134. [GamesRadar (Apr 24, 2025) — A REPO ripoff called REPO Horror is on the Nintendo eShop](https://www.gamesradar.com/games/co-op/a-repo-ripoff-called-repo-horror-is-on-the-nintendo-eshop-and-it-has-the-gall-to-list-a-switch-2-file-size-as-if-it-wont-be-nuked-from-orbit-by-june/)
+135. [GamesRadar (Dec 12, 2023) — The Day Before publisher offers refunds for everyone regardless of playtime](https://www.gamesradar.com/the-day-before-publisher-offers-refunds-for-everyone-regardless-of-playtime/)
+136. [GamesRadar (Dec 22, 2025) — Steam games that openly use generative AI earned \$660 million](https://www.gamesradar.com/games/steam-games-that-openly-use-generative-ai-earned-usd660-million-this-year-including-call-of-duty-black-ops-6-stellaris-and-more-as-studios-continue-to-rely-on-the-technology/)
+137. [GamesRadar (Jul 14, 2026) — "Good games will get cloned and buried": AI vibe coding threat](https://www.gamesradar.com/games/good-games-will-get-cloned-and-buried-ai-vibe-coding-is-one-of-the-biggest-threats-on-storefronts-like-steam-analyst-warns/)
+138. [GamesRadar (March 11, 2026) — *Valve Peels Back the Curtain in Rare Steam Presentation* — 8.2M Steam users bought a Daily Deal in 2025 (+125% Daily Deal buyers)](https://www.gamesradar.com/platforms/pc-gaming/valve-peels-back-the-curtain-in-rare-steam-presentation-more-games-are-finding-success-than-ever-and-nearly-6-000-made-over-usd100-000-last-year/)
+139. [GamesRadar — "Manor Lords publisher leads a strategy game renaissance" (October 14, 2024)](https://www.gamesradar.com/games/strategy/manor-lords-publisher-leads-a-strategy-game-renaissance-with-the-medieval-city-builder-racking-up-more-than-half-of-its-4-5-million-yearly-sales/)
+140. [GamesRadar — "Team behind Steam's latest mega-hit... actually sold 1 million copies" (April 23, 2024)](https://www.gamesradar.com/games/horror/team-behind-steams-latest-mega-hit-was-just-joking-when-it-said-it-would-double-our-sales-but-then-its-horror-gambling-game-actually-sold-1-million-copies/)
+141. [https://www.gameswirtschaft.de/gamescom/gamescom-opening-night-live-2025-werbespots-preise-211124/](https://www.gameswirtschaft.de/gamescom/gamescom-opening-night-live-2025-werbespots-preise-211124/)
+142. [Gamosy — Discord for Game Developers: How to Build a Player Community (May 2026)](https://gamosy.com/blog/discord-community-building)
+143. [Gematsu (December 15, 2025) — *Cult of the Lamb Expansion 'Woolhaven' Launches January 22, 2026* — Paid expansion transition following free updates](https://www.gematsu.com/2025/12/cult-of-the-lamb-expansion-woolhaven-launches-january-22-2026)
+144. [Gematsu — "Brotato post-launch development moved to Evil Empire" (September 29, 2025)](https://www.gematsu.com/2025/09/brotato-post-launch-development-moved-to-evil-empire)
+145. [GemPages — Top 100 Shopify Game Stores (*Devolver Digital*, *Fangamer*, Nov 17, 2024)](https://gempages.net/blogs/shopify/shopify-game-stores)
+146. [GGRecon (Dec 17, 2026) — Only 10% of Steam playtime in 2026 went on new games](https://www.ggrecon.com/articles/steam-replay-2026-new-games-playtime/)
+147. [GitHub — `ethangreen-dev/lovely-injector` — Runtime Lua injector used by the *Balatro* modding community](https://github.com/ethangreen-dev/lovely-injector)
+148. [GitHub — `Steamodded/smods` — *Balatro* modding framework repository](https://github.com/Steamodded/smods)
+149. [Gizmodo (Jan 19, 2026) — Sony's PlayStation Store Removes ~150 Shovelware Titles by a Single Developer](https://gizmodo.com/sonys-playstation-store-removes-over-150-shovelware-titles-by-a-single-developer-2000711247)
+150. [https://globalgamedaily.com/en/events](https://globalgamedaily.com/en/events)
+151. [**Godot Engine** (2026). *Console Support in Godot*](https://godotengine.org/consoles/)
+152. [**Godot Engine** (2026, Dec 4). *Godot Foundation receives donation of console porting technology from W4 Games*](https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/)
+153. [**GodotLearning** (2026, Dec 11). *Godot vs Unity vs Unreal (2026): Which Engine to Pick*](https://godotlearning.com/blog/godot-vs-unity-vs-unreal)
+154. [Google Play Help](https://support.google.com/googleplay/android-developer/answer/10632485?hl=en)
+155. [Google Play — *小黑盒 (Heybox / Xiaoheihe)* Official Listing (2026)](https://play.google.com/store/apps/details?id=com.max.xiaoheihe&hl=en_US)
+156. [Growthcurve — What do the FTC and ASA require of branded creator content? (Dec 2026)](https://growthcurve.co/guides/creator-marketing/what-do-ftc-and-asa-rules-require)
+157. [Growthunders — Influencer Marketing FAQ & Rate Benchmarks (2026)](https://www.growthunders.com/faq)
+158. [GTStudios — What Is a Game Press Kit? Complete Guide + Free Tools (Jun 2026)](https://gtstu.com/indie-game-press-kit-guide/)
+159. [Holafly PGW Guide, 2026](https://esim.holafly.com/travel-tips/paris-games-week/)
+160. [ICO Partners, 2026](https://medium.com/icopartners/kickstarter-video-games-in-2025-90f15c2fd7bd)
+161. [https://www.igda.fi/blog/2026/show-your-game-at-gamescom-dev-2026](https://www.igda.fi/blog/2026/show-your-game-at-gamescom-dev-2026)
+162. [IGN (Jun 1, 2026) — PlayStation 'Shovelware' Crackdown Continues With Webnetic Games](https://www.ign.com/articles/playstation-shovelware-crackdown-continues-as-major-publisher-warns-its-games-will-soon-be-pulled)
+163. [IGN (September 2, 2025) — *No Man's Sky's Voyagers Update Brings In Highest Number of Players Since 2016 Launch* — 98,285 24-hour concurrent Steam peak following...](https://www.ign.com/articles/no-mans-skys-voyagers-update-brings-in-highest-number-of-players-since-2016-launch)
+164. [IGN — *Steam Finally Launches in China, But Concerns About Lost Games* (Feb 2021)](https://www.ign.com/articles/steam-gets-official-launch-in-china-could-long-time-users-lose-their-games)
+165. [IGN — Dredge Film Adaptation Announced (Apr 9, 2024)](https://www.ign.com/articles/dredge-film-adaptation-announced)
+166. [Immutable — Game Analytics for Indie Developers: 2026 Guide (Sep 2026)](https://www.immutable.com/guides/game-analytics-for-indie-developers)
+167. [Immutable — How to Advertise a Steam Game in 2026 (Sep 2026)](https://www.immutable.com/guides/steam-ads)
+168. [https://in.ign.com/steam/207844/news/summer-game-fest-speculated-trailer-costs-for-the-showcase-event-surface-in-a-new-report](https://in.ign.com/steam/207844/news/summer-game-fest-speculated-trailer-costs-for-the-showcase-event-surface-in-a-new-report)
+169. [Indie Bandits, 2023](https://indiebandits.com/2023/06/12/how-to-run-a-successful-kickstarter/)
+170. [INDIE Live Expo — *Official 4-Language Broadcast Portal* (2026)](https://indie.live-expo.games/en/)
+171. [Indie Maker List — "Luca Galante — Vampire Survivors Creator" (November 15, 2026)](https://indiemakerlist.com/p/luca-galante/)
+172. [indiegame.com — *2026 Outlook: K-Indie Games (Neowiz / Stove Indie)* (Jan 2026)](https://indiegame.com/en/archives/19385)
+173. [IndieGame.com, Nov 2024](https://indiegame.com/en/archives/15211)
+174. [https://indiegame.com/en/archives/20780](https://indiegame.com/en/archives/20780)
+175. [**IndieGameBusiness** (2026, Nov 2). *Game Launch Checklist: 5 Critical Mistakes That Can Cost Your Indie Game Millions* (Mart Gervacio interview)](https://indiegamebusiness.com/game-launch-checklist-5-critical-mistakes/)
+176. [IndieGuild, 2026](https://indieguild.dev/guides/how-much-does-game-localization-cost/)
+177. [Indiely — Steam Bundles Guide: Complete the Set & Collabs (Nov 2026)](https://getindiely.com/blog/steam-bundles-guide)
+178. [IndiePump, 2026](https://indiepump.com/steam-localization-languages/)
+179. [InfluenceFlow — Rate Cards for Creators: Complete 2025 Pricing Guide (Nov 2025)](https://influenceflow.io/resources/rate-cards-for-creators-complete-guide-to-pricing-your-content-in-2025/)
+180. [Influencity — Influencer Marketing Guide 2027 (Dec 2026)](https://influencity.com/influencer-marketing/)
+181. [Inven Global — "83% of New Steam Releases Failed to Peak Above 10 Concurrent Players" (December 3, 2026)](https://www.invenglobal.com/articles/29499/83-of-new-steam-releases-failed-to-peak-above-10-concurrent-players-as-discoverability-crisis-deepens)
+182. [Inven Global — *Official Portal* (2026)](https://www.invenglobal.com/)
+183. [Inven Global — Boltgun 2 Developer Lays Off 25% of Staff Despite Critical Success (Oct 26, 2026)](https://www.invenglobal.com/articles/27738/warhammer-40000-boltgun-2-developer-lays-off-25-of-staff-despite-critical-success)
+184. [**Inven Global** (2026, Nov 4). *Valve says Steam pre-release reviews now take up to 12 business days*](https://www.invenglobal.com/articles/28152/valve-says-steam-pre-release-reviews-now-take-up-to-12-business-days)
+185. [IsThereAnyDeal](https://isthereanydeal.com/game/vampire-survivors/history/)
+186. [itch.io, 2015](https://itch.io/updates/introducing-open-revenue-sharing)
+187. [Joe Starzyk CPA](https://starzykcpa.com/kickstarter-tax-issues-is-it-taxable/)
+188. [**Juego Studios** (2026, Mar 22). *Video Game Console Development Blueprint 2026*](https://www.juegostudio.com/blog/video-game-console-development-blueprint)
+189. [Keymailer Pricing](https://keymailer.co/pricing/)
+190. [Konami Official News — Castlevania: Belmont's Curse Announcement (2026)](https://www.konami.com/games/us/en/topics/3097/)
+191. [Kotaku (Dec 14, 2026) — Nintendo Makes A Big Move In Its Ongoing War With eShop Slop](https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525)
+192. [Kotaku, 2021](https://kotaku.com/heres-what-epic-paid-to-give-away-all-those-free-games-1846815064)
+193. [https://kotaku.com/summer-game-fest-sgf-prices-trailer-cost-e3-keighley-1851523472](https://kotaku.com/summer-game-fest-sgf-prices-trailer-cost-e3-keighley-1851523472)
+194. [KrASIA — Why Xiaohongshu has become harder for game marketers to ignore (Jul 2026)](https://kr-asia.com/why-xiaohongshu-has-become-harder-for-game-marketers-to-ignore)
+195. [https://www.lagshowcase.com/](https://www.lagshowcase.com/)
+196. [Lake, Andrew (2026) — *Lethal Company Mods: Locker and Malfunctions* — First-party modder report of 3.4M+ downloads across two maintained Thunderstore mods](https://zealsprince.com/lethal-company/)
+197. [Legal Moves Law Firm, 2026](https://legalmoveslawfirm.com/packages/)
+198. [LingoBright — *Steam Language Statistics 2026* (Mar 2026)](https://www.lingobright.com/statistics/steam-language-statistics/)
+199. [liretro.com](https://liretro.com/)
+200. [Lurkit for Indie](https://www.lurkit.gg/indie)
+201. [**Lynxbyte Games** (2026, Nov 16). *Technical Requirements Checklist (TRC) for Console Ports*](https://www.lynxbytegames.com/glossary/technical-requirements-checklist-for-game-porting)
+202. [**Making Port** (2026). *The Top 10 Certification Pitfalls in Console Porting (And How to Avoid Them)*](https://makingport.com/the-top-10-certification-pitfalls-in-console-porting-and-how-to-avoid-them/)
+203. [**Making Port** (2026, Nov 22). *Certification Timelines for Game Porting: What to Expect*](https://makingport.com/certification-timelines-for-game-porting-what-to-expect/)
+204. [https://www.mass.gov/prevailing-wage-program](https://www.mass.gov/prevailing-wage-program)
+205. [https://media.koelnmesse.io/gamescom/redaktionell/gamescom/downloads/pdf/events/onl/onl.pdf](https://media.koelnmesse.io/gamescom/redaktionell/gamescom/downloads/pdf/events/onl/onl.pdf)
+206. [https://mediaindieexchange.com/about](https://mediaindieexchange.com/about)
+207. [https://mediaindieexchange.com/showcases/the-mix-fall-in-person-showcase-2026](https://mediaindieexchange.com/showcases/the-mix-fall-in-person-showcase-2026)
+208. [https://mediaindieexchange.com/showcases/the-mix-spring-showcase-2027](https://mediaindieexchange.com/showcases/the-mix-spring-showcase-2027)
+209. [Medium / Donlee — Lethal Company: Sales Estimates Summary (Oct 2026)](https://medium.com/@donlee_68109/lethal-company-his-best-game-had-sold-about-35-000-copies-01c8de284559)
+210. [Medium, 2025](https://medium.com/vidya-gaem-awards/v-gas-at-the-summer-of-gaming-2025-e2c9ca1f7d0e)
+211. [https://medium.com/heartshapedgames/showing-and-announcing-we-are-the-caretakers-at-pax-east-at-the-same-time-3ffb0b24c7e9](https://medium.com/heartshapedgames/showing-and-announcing-we-are-the-caretakers-at-pax-east-at-the-same-time-3ffb0b24c7e9)
+212. [https://micetimes.jp/en/bitsummit-punch-2026-news-2/](https://micetimes.jp/en/bitsummit-punch-2026-news-2/)
+213. [**Microsoft Learn** (2026, Nov 20). *Certification step-by-step guide — Game Publishing Guide*](https://learn.microsoft.com/en-us/gaming/game-publishing/concepts/certification/certification-guide)
+214. [MIXED News — "Valve will retire Steam's Weekend, Midweek and Daily Deals, and has paused scheduling them" (October 3, 2026)](https://mixed-news.com/en/valve-retiring-steam-weekend-midweek-daily-deals-early-2027/)
+215. [MobileGamer.biz, 2024](https://mobilegamer.biz/balatro-mobile-hits-500k-in-five-days-tops-paid-game-charts/)
+216. [`mod.io` Bug Bounty Policy (Updated December 13, 2026) — Security testing scope notice pausing SDKs/engine plugins from December 14, 2026](https://mod.io/bugbounty)
+217. [`mod.io` Documentation — *Monetization: How It Works* — Fixed \$0.0012 per virtual currency fee and Thunes web processing (5% + \$0.20)](https://docs.mod.io/monetization/how-it-works)
+218. [`mod.io` Support (May 21, 2026) — *What Is the Revenue Split Between Creators, Developers and Other Actors?* — 12% `mod.io` fee, 18%–41% studio share, 20%–40% cre...](https://support.mod.io/hc/en-us/articles/9860419890191-What-is-the-revenue-split-between-creators-developers-and-other-actors)
+219. [Modding Community (September 20, 2026) — *How to Install Mods in PEAK (2026)* — Thunderstore ecosystem tooling (`BepInEx`, `r2modman`, Overwolf-free `Gale`)](https://moddingcommunity.com/blog/how-to-install-mods-in-peak)
+220. [https://moddisplays.com/post/unveiling-the-hidden-trade-show-costs-you-need-to-consider](https://moddisplays.com/post/unveiling-the-hidden-trade-show-costs-you-need-to-consider)
+221. [Monahan, Hugh / GDC 2017 (YouTube) — *All Systems No: Learning From the Doomed Launch of Brigador* — Stellar Jockeys primary postmortem of *Brigador*'s launch and...](https://www.youtube.com/watch?v=qUsuusNLxik)
+222. [Nanjing Marketing Group — *Guide to Marketing PC Games in China* (Oct 2024)](https://nanjingmarketinggroup.com/blog/guide-to-marketing-pc-games-in-china)
+223. [Niko News by Niko Partners — *Substack Archive (FTA Korean licenses, Probably Stolen Bilibili/Douyu viewers)* (Dec 2026)](https://substack.nikopartners.com/)
+224. [Niko Partners — *China approves 212 video games in November 2026* (Dec 10, 2026)](https://substack.nikopartners.com/p/china-approves-212-video-games-in)
+225. [Nintendo Life (Dec 17, 2020) — Nintendo Closes Loophole Which Allowed Publishers To "Game" The eShop Sales Chart](https://www.nintendolife.com/news/2020/12/nintendo_closes_loophole_which_allowed_publishers_to_game_the_eshop_sales_chart)
+226. [**Nintendo Life** (2020, May 25). *Feature: Delays And Customer Communication Blackouts — What's Going On With Dispatch Games?*](https://www.nintendolife.com/news/2020/05/feature_delays_and_customer_communication_blackouts_-_whats_going_on_with_dispatch_games)
+227. [**Nintendo Life** (2025, Aug 25). *Developers Reportedly Still Struggling To Get Switch 2 Dev Kits*](https://www.nintendolife.com/news/2025/08/developers-reportedly-still-struggling-to-get-switch-2-dev-kits)
+228. [**Nintendo Life** (2025, Feb 26). *Feature: Strictly Limited Responds To Switch Delays And Discontent, And Details An Ambitious Target*](https://www.nintendolife.com/features/strictly-limited-responds-to-switch-delays-and-discontent-and-details-an-ambitious-target)
+229. [**Nintendo Life** (2026, Dec 14). *Nintendo Publishes New Guidelines To Crack Down On Low-Effort 'eSlop'*](https://www.nintendolife.com/news/2026/12/nintendo-publishes-new-guidelines-to-crack-down-on-low-effort-eslop)
+230. [**Nintendo Life** (2026, Dec 28). *Switch 2 Game Publisher PM Studios Says It's Convinced "A Lot" Of Its Partners To Avoid Game-Key Cards*](https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards)
+231. [**Nintendo Life** (2026, Dec 4). *Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce* (citing *Game File*)](https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce)
+232. [**Nintendo Life** (2026, Oct 30). *All Nintendo Switch 2 Edition Games, Upgrade Packs, And Free Performance Updates*](https://www.nintendolife.com/guides/all-nintendo-switch-2-edition-games-upgrade-packs-and-free-performance-updates)
+233. [https://www.nintendolife.com/features/round-up-every-nintendo-switch-game-we-played-at-summer-game-fest-2024](https://www.nintendolife.com/features/round-up-every-nintendo-switch-game-we-played-at-summer-game-fest-2024)
+234. [NoLatency — What Is Friendslop? How Tiny Game Studios Are Making Millions (Nov 2026)](https://nolatency.co/what-is-friendslop/)
+235. [https://note.com/yuzu_taris/n/nbc58fc05bff2?hl=en](https://note.com/yuzu_taris/n/nbc58fc05bff2?hl=en)
+236. [Notebookcheck (Feb 24, 2026) — Steam Next Fest flooded with AI slop and low-effort demos](https://www.notebookcheck.net/Steam-Next-Fest-flooded-with-AI-slop-and-low-effort-demos-users-tell-Valve.1233436.0.html)
+237. [OnesToWatch — Bandcamp Fridays 2026 & AI Music Ban (Jul 22, 2026)](https://onestowatch.com/live/ethical-music-alternatives-indie-labels/)
+238. [OP Game Marketing — How Tavern Games Are Quietly Printing Money on Steam (May 2026)](https://opgamemarketing.substack.com/p/how-tavern-games-are-quietly-printing)
+239. [Originality.ai (Nov 30, 2026) — Game Slop: 68% of Games on Steam, in Oct. 2026, Had Likely AI Descriptions](https://originality.ai/blog/game-slop-study)
+240. [Outlook Respawn — *China Approves 1,771 Games in 2025, Highest Since 2018* (Dec 2025)](https://respawn.outlookindia.com/gaming/gaming-news/china-approves-1771-games-in-2025-highest-since-2018)
+241. [https://outrungaming.com/bafta-announces-2026-bafta-games-awards-longlists/](https://outrungaming.com/bafta-announces-2026-bafta-games-awards-longlists/)
+242. [https://outrungaming.com/resident-evil-requiem-wins-goty-at-golden-joystick-awards-2026/](https://outrungaming.com/resident-evil-requiem-wins-goty-at-golden-joystick-awards-2026/)
+243. [**Overbaked Studio (Dec 7, 2026).** *Games Like Frostpunk but Easier* (*Timberborn* Mar 12, 2026 1.0, \$34.99, 96% OP / 41,977 reviews)](https://overbaked.studio/blog/games-like-frostpunk-but-easier/)
+244. [https://partner.steamgames.com/doc/marketing/discounts](https://partner.steamgames.com/doc/marketing/discounts)
+245. [https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/june_2027](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/june_2027)
+246. [https://partner.steamgames.com/doc/marketing/upcoming_events/themed_sales](https://partner.steamgames.com/doc/marketing/upcoming_events/themed_sales)
+247. [https://partner.steamgames.com/doc/store/assets](https://partner.steamgames.com/doc/store/assets)
+248. [https://partner.steamgames.com/doc/store/promo/organizers](https://partner.steamgames.com/doc/store/promo/organizers)
+249. [PC Gamer (Dec 24, 2026) — Fortnite players get another \$48 million in refunds from the US government](https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/)
+250. [PC Gamer (Jun 20, 2024) — Dev promises that Steam sensation Banana has 'no scamming'](https://www.pcgamer.com/games/dev-promises-that-steam-sensation-banana-has-no-scamming-after-fellow-dev-s-shady-faux-bitcoin-past-sees-his-fruits-confiscated/)
+251. [PC Gamer (November 27, 2024) — *8 Years After a Terrible Launch, No Man's Sky Has Reached a Very Positive Rating on Steam* — Crossing 80% lifetime positive review...](https://www.pcgamer.com/games/sim/holy-s-t-you-guys-it-happened-8-years-after-a-terrible-launch-no-mans-sky-has-reached-a-very-positive-rating-on-steam/)
+252. [PC Gamer — Balatro Friends of Jimbo Pack 2 & Studio Interviews (Oct 24, 2024)](https://www.pcgamer.com/games/card-games/balatro-adds-new-card-backs-from-stardew-valley-cyberpunk-2077-slay-the-spire-and-binding-of-isaac-and-theyre-all-free/)
+253. [PC Gamer — Warhammer 40,000: Boltgun Studio Announces Major Layoffs (Oct 27, 2026)](https://www.pcgamer.com/gaming-industry/warhammer-40-000-boltgun-studio-announces-major-layoffs-then-quickly-deletes-the-announcement/)
+254. [Game Developer (Oct 8, 2018) — *How Early Access shaped the narrative structure of We Happy Few*](https://www.gamedeveloper.com/design/how-early-access-shaped-the-narrative-structure-of-i-we-happy-few-i-)
+255. [PC Games Insider (Jul 20, 2018) — *How Compulsion developed We Happy Few on Early Access*](https://www.pcgamesinsider.biz/interviews-and-opinion/67469/how-compulsion-developed-we-happy-few-on-early-access/)
+256. [PC Guide (Dec 4, 2026) — Steam "game slop" study reveals 68% of game descriptions are likely AI](https://www.pcguide.com/news/steam-game-slop-study-reveals-68-of-game-descriptions-are-likely-ai-as-of-october-2026/)
+257. [**PC Guide** (2026, Dec 3). *Xbox is letting game devs use retail consoles as dev kits, saving them \$2,000 as it aims to simplify the process*](https://www.pcguide.com/news/xbox-is-letting-game-devs-use-retail-consoles-as-dev-kits-saving-them-2000-as-it-aims-to-simplify-the-process/)
+258. [https://www.pcgamer.com/gaming-industry/events-conferences/summer-game-fest-2026/](https://www.pcgamer.com/gaming-industry/events-conferences/summer-game-fest-2026/)
+259. [**PCGamesN (Feb 9, 2026).** *Valve's latest Steam feature lets devs list 1.0 release dates, but only if they have "a very high degree of confidence"*](https://www.pcgamesn.com/steam/1-0-release-feature-for-early-access-games)
+260. [**PCGamesN (Jun 30, 2024).** *Satisfactory is about to go up in price, but you can grab it cheap now* (\$29.99 → \$39.99 pre-1.0 Steam/EGS rule explanation)](https://www.pcgamesn.com/satisfactory/price-increase)
+261. [PCMag (Aug 8, 2019) — Steam Release Date Changes Now Require Valve's Approval](https://www.pcmag.com/news/steam-release-date-changes-now-require-valves-approval)
+262. [PCMag (Jun 2, 2017) — Valve Sets Steam Direct Fee at \$100 Per Game](https://www.pcmag.com/news/valve-sets-steam-direct-fee-at-100-per-game)
+263. [Pearl Cohen (Nov 30, 2026) — EU Digital Fairness Act Targets Dark Patterns, Addictive Design and Subscription Traps](https://www.pearlcohen.com/eu-digital-fairness-act-targets-dark-patterns-addictive-design-and-subscription-traps/)
+264. [**Playio Blog (Dec 11, 2026).** *Steam Early Access in 2026: When to Use It, Valve's Rules and Required Questions, Pricing, Running Updates and Reviews, and What...](https://blog.playio.co/steam-early-access-guide)
+265. [Playio Blog — Indie Game Marketing With a Small Team (Dec 2026)](https://blog.playio.co/indie-game-marketing-guide)
+266. [Playio Blog — Running a Steam Demo Without a February Next Fest (Dec 2026)](https://blog.playio.co/steam-demo-guide)
+267. [https://www.pocketgamer.biz/pocket-gamer-connects-helsinki-2025-offers-big-opportunities-for-indie-developers/](https://www.pocketgamer.biz/pocket-gamer-connects-helsinki-2025-offers-big-opportunities-for-indie-developers/)
+268. [PostEverywhere — Reels vs TikTok 2026: The Honest Comparison (May 2026)](https://posteverywhere.ai/blog/reels-vs-tiktok)
+269. [presskit.gg — Indie Game Marketing Timeline (Oct 2026)](https://presskit.gg/field-guides/indie-game-marketing-timeline)
+270. [presskit.gg — Self-Hosted vs Hosted Marketing Tools (Dec 2025)](https://presskit.gg/field-guides/indie-game-marketing-tools-comparison)
+271. [presskit.gg — The Complete Guide to Indie Game Press Kits (2026) (Jan 2026)](https://presskit.gg/blog/indie-game-press-kit-guide)
+272. [https://purpleexhibits.com/booth-cost-calculator/drayage-rates-by-venue/](https://purpleexhibits.com/booth-cost-calculator/drayage-rates-by-venue/)
+273. [https://purpleexhibits.com/shows/medevice-boston/](https://purpleexhibits.com/shows/medevice-boston/)
+274. [r/gamedev — For game developers on Bluesky migration thread (Nov 2024)](https://www.reddit.com/r/gamedev/comments/1grfxsk/for_game_developers_on_bluesky_new_twitter_heres/)
+275. [r/gamedev — Is Bluesky dead for game devs? (Sep 2025)](https://www.reddit.com/r/gamedev/comments/1nd1sck/is_blue_sky_dead_for_game_devs/)
+276. [r/gamedev — Single YouTube video increased my wishlist by 1,800 (Jupiter Moons: Mecha) (May 2021)](https://www.reddit.com/r/gamedev/comments/n9sgi5/single_youtube_video_increased_my_wishlist_by/)
+277. [r/IndieDev, 2025](https://www.reddit.com/r/IndieDev/comments/1mvkam8/is_it_worth_showcasing_in_big_events_like_gamescom/)
+278. [Radion (October 19, 2026) — *No Man's Sky Comeback: How a 2016 Flop Won Players Back* — Timeline synthesis (~9-person launch team, ~40 free updates) and Thomas Ma...](https://radion-app.com/blog/no-mans-sky-comeback-story)
+279. [**RageQuit.gg (Dec 15, 2026).** *Hades II Player Count and Price History* (\$29.99 price, May 6, 2024 soundtrack release)](https://ragequit.gg/steam-charts/hades-ii/)
+280. [Raijin.gg — Warhammer 40,000: Boltgun Steam Stats & Estimates (Dec 27, 2026)](https://raijin.gg/app/2005010/Warhammer_40000_Boltgun)
+281. [Reddit / KS Dataset, Jan 2025](https://www.reddit.com/r/kickstarter/comments/1i6x81y/are_there_strong_statistics_around_followers_of/)
+282. [https://www.reddit.com/r/gamedev/comments/1kmnh11/our_first_indie_game_cat_secretary_got_1600/](https://www.reddit.com/r/gamedev/comments/1kmnh11/our_first_indie_game_cat_secretary_got_1600/)
+283. [https://www.reddit.com/r/gamedev/comments/1n5o512/the_cost_of_a_wishlist_paid_advertising/](https://www.reddit.com/r/gamedev/comments/1n5o512/the_cost_of_a_wishlist_paid_advertising/)
+284. [https://www.reddit.com/r/gamedev/comments/1njq6xe/how_much_does_it_cost_to_participate_in_a_showcase/](https://www.reddit.com/r/gamedev/comments/1njq6xe/how_much_does_it_cost_to_participate_in_a_showcase/)
+285. [https://www.reddit.com/r/gamedev/comments/1pceh78/4500_wishlists_in_1_week_from_coming_soon_launch/](https://www.reddit.com/r/gamedev/comments/1pceh78/4500_wishlists_in_1_week_from_coming_soon_launch/)
+286. [https://www.reddit.com/r/gamedev/comments/1rq10z2/we_paid_600_to_be_in_the_mix_kinda_funny_showcase/](https://www.reddit.com/r/gamedev/comments/1rq10z2/we_paid_600_to_be_in_the_mix_kinda_funny_showcase/)
+287. [https://www.reddit.com/r/IndieDev/comments/1n2hgof/our_first_indie_game_cat_secretary_has_earned/](https://www.reddit.com/r/IndieDev/comments/1n2hgof/our_first_indie_game_cat_secretary_has_earned/)
+288. [https://www.reddit.com/r/IndieDev/comments/1ptpl4d/postmortem_when_na%C3%AFve_expectations_dont_match/](https://www.reddit.com/r/IndieDev/comments/1ptpl4d/postmortem_when_na%C3%AFve_expectations_dont_match/)
+289. [https://www.reddit.com/r/IndieGaming/comments/1kmfti5/postmortem_pax_east_2025_showing_cornucopia/](https://www.reddit.com/r/IndieGaming/comments/1kmfti5/postmortem_pax_east_2025_showing_cornucopia/)
+290. [https://www.reddit.com/r/PAX/comments/18xrbtm/question_about_exhibitor_registration/](https://www.reddit.com/r/PAX/comments/18xrbtm/question_about_exhibitor_registration/)
+291. [https://www.reddit.com/r/unity/comments/1gbfa77/is_going_to_game_expos_like_pax_worth_it_for/](https://www.reddit.com/r/unity/comments/1gbfa77/is_going_to_game_expos_like_pax_worth_it_for/)
+292. [https://redwerk.com/blog/top-tech-events/](https://redwerk.com/blog/top-tech-events/)
+293. [**Reed Smith LLP** (2026, Mar 23). *PEGI launches "interactive risk categories"; overhauls age ratings for loot boxes, in-game spending, and communication features*](https://www.reedsmith.com/articles/pegi-launches-interactive-risk-categories-overhauls-age-ratings-for-loot-boxes-in-game-spending-and-communication-features/)
+294. [ReGen Marketing — How to Create Impactful Trailers with Derek Lieu (Ep 265 Show Notes)](https://www.rengenmarketing.com/podcast/how-to-make-game-trailers/)
+295. [Research and Markets, 2026](https://www.researchandmarkets.com/reports/5724249/subscription-based-gaming-market-share)
+296. [https://www.rit.edu/news/students-showcase-alternative-controllers-game-developers-conference](https://www.rit.edu/news/students-showcase-alternative-controllers-game-developers-conference)
+297. [Rock Paper Shotgun, Apr 2017](https://www.rockpapershotgun.com/brigador-new-vehicles-and-sale)
+298. [Rock Paper Shotgun, Jun 2017](https://www.rockpapershotgun.com/brigador-up-armored-edition-relaunches-the-mech-combat-game)
+299. [Rogue Ranker — Vampire Survivors: Ode to Castlevania DLC Guide (2026)](https://rogueranker.com/vampire-survivors-ode-to-castlevania/)
+300. [https://saiganak.com/event/tgs2026-exhibitor-indie-sponsor-announcement/](https://saiganak.com/event/tgs2026-exhibitor-indie-sponsor-announcement/)
+301. [Samit Patel, Dec 2026](https://samitpatel.net/kickstarter-first-48-hours/)
+302. [Saving Content — Dead Cells: Everyone is Here Vol. 1 Press Release (Nov 22, 2021)](https://www.savingcontent.com/2021/11/22/the-everyone-is-here-free-update-for-dead-cells-adds-weapons-and-skins-from-your-favorite-indie-gems-and-it-arrives-today/)
+303. [Scale Up Lab, Sep 2026](https://www.thescaleuplab.com/blog/kickstarter-strategy-guide)
+304. [Scope Magazine, 2025](https://scopemagazine.in/tag/scopegaming/)
+305. [**Seafoam Gaming** (2024, May 30). *First Press Games Ghosts more Refund Requests/Developers*](https://seafoamgaming.com/2024/05/30/slawomir-mionskowski-stole-your-money-first-press-games-ghosts-more-refund-requests-developers/)
+306. [**Seafoam Gaming** (2026, Jan 3). *It's 2026, and Limited Run Games' Quality Control is Hopeless*](https://seafoamgaming.com/2026/01/03/its-2026-and-limited-run-games-quality-control-is-hopeless/)
+307. [Sensor Tower — Predictions for the Digital Economy in 2026 (PDF)](https://adindex.ru/publication/analitics/search/341260/img/sensor_tower__predictions_for_the_digital_economy_in_2026.pdf)
+308. [SGDA — The Hard Way: Indie Game Developer Guide (2026)](https://sgda.sk/en/the-hard-way-indie-game-developer-guide/)
+309. [Shueisha Games — *Official Catalog* (2026)](https://shueisha-games.com/en/games/)
+310. [Similarweb — *4gamer.net Traffic Analytics (Nov 2026)* (2026)](https://www.similarweb.com/website/4gamer.net/)
+311. [South China Morning Post — *Beijing issues licences to 44 imported games* (Dec 2022)](https://www.scmp.com/tech/policy/article/3204844/china-gaming-ban-beijing-issues-licences-44-imported-games-first-time-18-months-approvals-tencent)
+312. [**Spritz Consulting** (2026, Oct 23). *Simship & Console Cert Schedule Planner*](https://spritzconsulting.com/resources/tools/simship-calculator.html)
+313. [**SQ Magazine** (2026, Jul 13). *Nintendo Statistics 2026: Switch 2 Sales, Revenue and Market Share*](https://sqmagazine.co.uk/nintendo-statistics/)
+314. [Steam / poncle — Vampire Survivors: Ode to Castlevania Announcement (Oct 21, 2024)](https://steamcommunity.com/ogg/1794680/announcements/detail/4511009460906765212)
+315. [Steam Community Discussions — Prologue-to-Demo Transition Developer Note (January 2025)](https://steamcommunity.com/app/3030580/discussions/0/604144173313982970/)
+316. [Steam Deck — "Deck Verified"](https://steamdeck.com/en/verified)
+317. [Steam Hardware & Software Survey](https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam)
+318. [Steam Help FAQ](https://help.steampowered.com/en/faqs/view/2720-4EC7-B95A-1D2A)
+319. [Steam News (August 18, 2025) — *Updates to User Review Scores Based on Language* — Default language-specific review scores (>2,000 total reviews, 200+ in language)](https://store.steampowered.com/news/app/593110/view/500579345320904529)
+320. [Steam News / Evil Empire — Everyone is Here Vol. II & Steam Bundle (Nov 7, 2022)](https://store.steampowered.com/news/app/588650/view/3385044600557418089)
+321. [Steam News / Owlcat Games — Warhammer 40,000: Rogue Trader 2 Million Copies Sold (Jun 24, 2026)](https://store.steampowered.com/news/app/2186680/view/702146248223752425)
+322. [Steam News — "Buckshot Roulette: 6 Million High Rollers and counting" (May 8, 2025)](https://store.steampowered.com/news/app/2835570/view/496069147391688786)
+323. [Steam News — "Far Far West — The FFW Bullet-in: January 2026" (January 31, 2026)](https://store.steampowered.com/news/app/3124540/view/497219150210401358)
+324. [Steam News — *Moldwasher: BitSummit PUNCH 2026 & WePlay Expo* (2026)](https://store.steampowered.com/news/app/3688130?l=norwegian&snr=1_5_9_)
+325. [Steam News — *People Playground* Announcements Archive (September 2026) — Developer notice disabling Steam Workshop after second malicious mod incident](https://store.steampowered.com/oldnews/?appgroupname=People+Playground&appids=1118200&feed=steam_community_announcements&snr=1_2108_9__2107)
+326. [Steam News — Brotato (Dec 23, 2026) — A word about the Workshop](https://store.steampowered.com/news/app/1942280/view/759583093144160597)
+327. [Steam News — Core Keeper & Terraria Crossover Live (Sep 26, 2022)](https://store.steampowered.com/news/app/1621690/view/5376757832853043527)
+328. [Steam News, 2023](https://store.steampowered.com/news/group/4145017/view/3728476412305766957)
+329. [Steam News, Oct 2022](https://store.steampowered.com/news/app/1848440/view/3287089315693513102)
+330. [Steam Next Fest Official Store Hub](https://store.steampowered.com/sale/nextfest)
+331. [Steam Revenue Calculator — Warhammer 40,000: Boltgun Boxleiter Estimate (2026)](https://steam-revenue-calculator.com/app/2005010/warhammer-40000:-boltgun)
+332. [Steam Store — *Against the Storm: Nightwatchers* — 81% Very Positive across 215 reviews](https://store.steampowered.com/app/3725110/Against_the_Storm__Nightwatchers/)
+333. [Steam Store — Banana (AppID 2923300)](https://store.steampowered.com/app/2923300/Banana/)
+334. [Steam Support — *Region Restrictions on Steam* (2026)](https://help.steampowered.com/en/faqs/view/58D3-B80D-2943-3CC6)
+335. [Steam Support — *Steam Refund Methods (Mainland China: Alipay & WeChat)* (2026)](https://store.steampowered.com/steam_refunds_methods?cc=cn)
+336. [Steam Support — Community Market FAQ](https://help.steampowered.com/en/faqs/view/61F0-72B7-9A18-C70B)
+337. [Steam Wishlist Notifications](https://store.steampowered.com/notifications)
+338. [Steam — *Chorus Worldwide Publisher Page* (2026)](https://store.steampowered.com/publisher/chorus)
+339. [Steam — *Shape of Dreams (NEOWIZ)* (2026)](https://store.steampowered.com/app/2444750/Shape_of_Dreams/)
+340. [Steam — Balatro](https://store.steampowered.com/app/2379780/Balatro/)
+341. [Steamworks Coming Soon Docs, 2026](https://partner.steamgames.com/doc/store/coming_soon)
+342. [Steamworks Demos Update, 2024](https://store.steampowered.com/news/group/4145017/view/4155211502162971562)
+343. [Steamworks Development (November 16, 2022) — *Discount Cooldowns Will Be 30 Days, Starting Jan 1* — Official 30-day cooldown rule and four-seasonal-sale exemption](https://store.steampowered.com/news/group/4145017/view/3396303599636871314)
+344. [Steamworks Development — "New Revenue Share Tiers and other updates to the Steam Distribution Agreement" (November 30, 2018)](https://steamcommunity.com/groups/steamworks/announcements/detail/1697191267930157838)
+345. [Steamworks Development — "Upcoming Changes to the Discounts & Events Section on Steam" (September 29, 2026)](https://store.steampowered.com/news/group/4145017/view/676258795703240951)
+346. [Steamworks Documentation — "Demos"](https://partner.steamgames.com/doc/store/application/demos)
+347. [Steamworks Documentation — "Reporting and Payments FAQ"](https://partner.steamgames.com/doc/finance/payments_salesreporting/faq)
+348. [Steamworks Documentation — "Steam Deck and Steam Machine Compatibility Review"](https://partner.steamgames.com/doc/steamdeck/compat)
+349. [Steamworks Documentation — "Steam Playtest"](https://partner.steamgames.com/doc/features/playtest)
+350. [Steamworks Documentation — "Steam Tags"](https://partner.steamgames.com/doc/store/tags)
+351. [Steamworks Documentation — "Store Graphical Assets"](https://partner.steamgames.com/doc/store/assets/standard)
+352. [Steamworks Documentation — "Taxes FAQ"](https://partner.steamgames.com/doc/finance/taxfaq)
+353. [Steamworks Documentation — "Top Sellers Lists"](https://partner.steamgames.com/doc/store/top_sellers)
+354. [Steamworks Documentation — "UTM Analytics"](https://partner.steamgames.com/doc/marketing/utm_analytics)
+355. [Steamworks Documentation — "Visibility on Steam"](https://partner.steamgames.com/doc/marketing/visibility)
+356. [Steamworks Documentation — Curators and Curator Connect](https://partner.steamgames.com/doc/marketing/curators)
+357. [Steamworks Documentation — Steam Direct](https://partner.steamgames.com/steamdirect)
+358. [Steamworks Documentation — Steam Keys](https://partner.steamgames.com/doc/features/keys)
+359. [Steamworks Documentation — User Reviews](https://partner.steamgames.com/doc/store/reviews)
+360. [Steamworks Early Access Docs](https://partner.steamgames.com/doc/store/earlyaccess)
+361. [Steamworks Library Assets](https://partner.steamgames.com/doc/store/assets/libraryassets)
+362. [Steamworks News (Jan 9, 2024) — AI Content on Steam](https://store.steampowered.com/news/group/4145017/view/3862463747997849618)
+363. [Steamworks News (Nov 3, 2026) — Updates to the Pre-Release Review Process](https://store.steampowered.com/news/group/4145017/view/696528162820984745)
+364. [Steamworks News (Nov 30, 2026) — An update on February 2027 Next Fest](https://store.steampowered.com/news/group/4145017/view/696530069632320391)
+365. [Steamworks News — Winter Recap: Soundtracks Get a Remix (Mar 27, 2020)](https://store.steampowered.com/news/group/4145017/view/1698358391820072560)
+366. [Steamworks Next Fest Docs](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest)
+367. [Steamworks Next Fest Feb 2027 Cancellation, 2026](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027)
+368. [Steamworks Next Fest Tips](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/tips)
+369. [Steamworks Personal Calendar Docs](https://partner.steamgames.com/doc/marketing/visibility/personalcalendar)
+370. [Steamworks Release Process Docs](https://partner.steamgames.com/doc/store/releasing)
+371. [Steamworks Review Process Docs, 2026](https://partner.steamgames.com/doc/store/review_process)
+372. [Steamworks Steam Direct Docs, 2026](https://partner.steamgames.com/doc/gettingstarted/appfee)
+373. [Steamworks Upcoming Events](https://partner.steamgames.com/doc/marketing/upcoming_events)
+374. [Steamworks Update Visibility Rounds Docs](https://partner.steamgames.com/doc/marketing/visibility/update_rounds)
+375. [Steamworks — Bundles](https://partner.steamgames.com/doc/store/application/bundles)
+376. [Steamworks — Collaborative Bundles](https://partner.steamgames.com/doc/store/application/bundles/collaborative)
+377. [Steamworks — Price Explorer](https://partner.steamgames.com/pricing/explorer)
+378. [Steamworks — Pricing](https://partner.steamgames.com/doc/store/pricing)
+379. [Steamworks — Seasonal Sales](https://partner.steamgames.com/doc/marketing/discounts/seasonalsales)
+380. [Stonemaier Games, Apr 2025](https://stonemaiergames.com/we-are-suing-the-president/)
+381. [store.steampowered.com — ?utm source=youtube&utm medium=creator vod&utm campaign=next fest](https://store.steampowered.com/app/2379780/Balatro/?utm_source=youtube&utm_medium=creator_vod&utm_campaign=next_fest)
+382. [https://store.steampowered.com/sale/wholesomegames](https://store.steampowered.com/sale/wholesomegames)
+383. [Streamforge — Top Influencer Marketing Agencies in 2026 (Nov 2026)](https://streamforge.com/blog/top-influencer-marketing-agencies)
+384. [**SUPERJUMP** (2026, Jun 15). *What Does It Take to Launch a Console Game in 2026?*](https://www.superjumpmagazine.com/what-does-it-take-to-launch-a-console-game-in-2026/)
+385. [Taiwan.md — *Red Candle Games: A Taiwan Story That No Charm Could Stop* (Apr 2026)](https://taiwan.md/en/technology/red-candle-games/)
+386. [TechPowerUp (Dec 20, 2026) — Steam Players Spent Most of 2026 Playing Games From Years Ago](https://www.techpowerup.com/355992/steam-players-spent-most-of-2026-playing-games-from-years-ago)
+387. [TechPowerUp (November 27, 2024) — *No Man's Sky Serves Live Service Master Class as Steam Reviews Tip Into Very Positive* — Launch negative wave (55,000+), *NEXT*...](https://www.techpowerup.com/329279/no-mans-sky-serves-live-service-master-class-as-steam-reviews-tip-into-very-positive)
+388. [TechPowerUp, 2026](https://www.techpowerup.com/356016/valve-blocks-third-party-steam-events-as-alternatives-to-next-fest-swamp-review-process)
+389. [TechRadar (Feb 11, 2025) — Supermarket Simulator Pro is no more as 'spam' games are removed from the PS Store](https://www.techradar.com/gaming/supermarket-simulator-pro-is-no-more-as-a-number-of-spam-games-are-removed-from-the-ps-store)
+390. [TechRadar — Balatro Friends of Jimbo 4 & Game Pass Launch (Feb 25, 2025)](https://www.techradar.com/gaming/balatro-is-now-available-on-xbox-game-pass-and-its-latest-free-update-adds-assassins-creed-fallout-and-civilization-crossovers)
+391. [TechRaptor (Dec 22, 2023) — The Day Before Will Completely Shut Down in January](https://techraptor.net/gaming/news/day-before-will-completely-shut-down-in-janhuary-as-steam-will-refund-all-players)
+392. [TechSpot (Dec 7, 2026) — 83% of Steam's 11,127 November releases peaked at 10 concurrent players or fewer](https://www.techspot.com/news/114855-83-steam-11127-november-releases-failed-attract-even.html)
+393. [The Elec — *Smilegate STOVE Emerges as Indie Game Hub With 3,500 Titles (KOCCA 2025 White Paper)* (Apr 2026)](https://www.thelec.net/news/articleView.html?idxno=6372)
+394. [The MIX Cologne 2026](https://mediaindieexchange.com/showcases/the-mix-cologne-2026)
+395. [The Next Web, 2026](https://thenextweb.com/news/apple-app-store-carson-oliver-premium-games-indie-games-week)
+396. [**The Shortcut** (2026, Dec 17). *Nintendo Switch 2 price: here's how much the console costs*](https://www.theshortcut.com/p/nintendo-switch-2-price)
+397. [Theorycraft Marketing, 2026](https://www.theorycraftmarketing.com/steam-next-fest-february-2027-is-cancelled-why-it-happened-and-what-studios-should-do-now)
+398. [ThisIsGame — *Official Korean Gaming Portal* (2026)](https://www.thisisgame.com/)
+399. [Thunderstore — *Official Portal* — Overwolf-distributed mod manager and API hub](https://thunderstore.app/)
+400. [TLT (Oct 12, 2026) — Fair play for gamers: CPC Network takes enforcement action on in-game virtual currencies](https://www.tlt.com/insights-and-events/insight/fair-play-for-gamers-cpc-network-takes-enforcement-action-on-in-game-virtual-currencies)
+401. [Tokyo Game Show 2023 Official Streaming — *Gamera Games Now (DSP 2M+ / Volcano Princess 600K+)* (2023)](https://expo.nikkeibp.co.jp/tgs/2023/en/program/official/)
+402. [Toontown: Corporate Clash — Makeship Plushie & Keychain Terms (Jun 30, 2026)](https://corporateclash.net/news/article/176)
+403. [**Trapster (Nov 17, 2026).** *Best Time to Release a Game on Steam* (June 2026 *Popular Upcoming* rework & Oct 23, 2026 Personal Calendar launch)](https://www.trapster.gg/blog/best-time-to-release-a-game)
+404. [Trapster (November 17, 2026) — *Steam Workshop for Developers: Complete 2026 Guide* — Ready-to-Use vs. Curated comparison, `ISteamUGC`, *Teardown*/*Noita*/*Brotat...](https://www.trapster.gg/blog/steam-workshop-for-developers)
+405. [Trapster, 2026](https://www.trapster.gg/blog/kickstarter-for-games)
+406. [U.S. Chamber CO— — Social Media Boosts Growth for Indie Game Studios (Dec 2024)](https://www.uschamber.com/co/good-company/launch-pad/indie-game-growth-opportunities)
+407. [UploadVR (January 21, 2024) — *Lethal Company Receives Full 6DOF VR Mod* — Community 6DOF VR mod distributed via Thunderstore and GitHub](https://www.uploadvr.com/icymi-vr-updates-january-20-2024/)
+408. [**Valve Corporation (2026).** *Advance Access (Beta) — Steamworks Documentation* (`Disclosed Actual`: distinction vs. Steam Early Access)](https://partner.steamgames.com/doc/store/advancedaccess)
+409. [**Valve Corporation (2026).** *Release Options — Steamworks Documentation* (`Disclosed Actual`: 2-week Coming Soon requirement & EA→1.0 transition lock)](https://partner.steamgames.com/doc/store/types)
+410. [**Valve Corporation (2026).** *Roadmaps — Steamworks Documentation* (`Disclosed Actual`: 1600px roadmap spec & avoiding concrete promises)](https://partner.steamgames.com/doc/store/roadmap)
+411. [**Valve Corporation** (2026). *Steam Deck Top Played — Past Year*](https://store.steampowered.com/charts/steamdecktopplayed/pastyear)
+412. [VGC (Dec 15, 2024) — Unpacking dev challenges Nintendo to crack down on 'cheap fakes' on eShop](https://www.videogameschronicle.com/news/unpacking-dev-challenges-nintendo-to-crack-down-on-cheap-fakes-on-eshop/)
+413. [VGC (Dec 3, 2026) — 83% of Steam games released last month failed to hit 10 concurrent players](https://www.videogameschronicle.com/news/83-of-steam-games-released-last-month-failed-to-hit-10-concurrent-players-analysis-finds/)
+414. [**VGC** (2025, May 1). *Nintendo has changed its eShop charts in an apparent move to hide shovelware*](https://www.videogameschronicle.com/news/nintendo-has-changed-its-eshop-charts-in-an-apparent-move-to-hide-shovelware/)
+415. [VGChartz (May 1, 2025) — Nintendo Changes eShop Charts to be Revenue Based](https://www.vgchartz.com/article/464587/nintendo-changes-eshop-charts-to-be-revenue-based/)
+416. [Vice (Jan 20, 2026) — All ThiGames Shovelware Titles Removed From PlayStation Store](https://www.vice.com/en/article/sony-has-erased-thousands-of-shovelware-games-from-one-developer/)
+417. [https://www.videojocscatalans.cat/internacionalitzacio](https://www.videojocscatalans.cat/internacionalitzacio)
+418. [**Voyager** (2026, Nov 20). *Godot vs Unity (2026): Which Engine to Choose*](https://voyager.so/blog/godot-vs-unity)
+419. [https://vsquad.art/blog/articles/best-gaming-events-of-2025/](https://vsquad.art/blog/articles/best-gaming-events-of-2025/)
+420. [Wargamer — The Best Warhammer 40k Games (Dec 22, 2026)](https://www.wargamer.com/warhammer-40k/games)
+421. [What's On Netflix, 2026](https://www.whats-on-netflix.com/news/netflix-games/full-list-mobile-cloud-games-on-netflix/)
+422. [Steam News (Sep 25, 2025) — *Mars First Logistics 1.0*](https://store.steampowered.com/news/app/1532200/view/532110628895064194)
+423. [WindowsForum (Dec 22, 2026) — Steam Releases Rose 65% in 2026, but Top New Paid Games Earned Less](https://windowsforum.com/news/steam-releases-rose-65-in-2026-but-top-new-paid-games-earned-less-estimates-show.458025/)
+424. [**WN Hub (Mar 27, 2025).** *More than half of the games on Steam have been in early access for less than a year* (Valve GDC 2025 summary: 14,000+ EA, 13–19% share...](https://wnhub.io/news/stores-and-publishing/item-47434)
+425. [WN Hub — *Steam 2026 Summary: Concurrent Records & Supply* (Dec 2026)](https://wnhub.io/news/stores-and-publishing/item-53021)
+426. [WN Hub — How indie roguelike miner Dome Keeper generated \$1 million at launch (Oct 2022)](https://wnhub.io/news/analytics/item-393)
+427. [WN Hub — Lethal Company became the highest-rated game of 2023 (Nov 2023)](https://wnhub.io/news/stores-and-publishing/item-42498)
+428. [**Wolens, Joshua — PC Gamer (Feb 5–6, 2025).** *Steam now warns you if that early access game you're eyeing up has been abandoned by its devs* (Valve confirmation...](https://www.pcgamer.com/software/platforms/steam-now-warns-you-if-that-early-access-game-youre-eyeing-up-has-been-abandoned-by-its-devs/)
+429. [https://www.womenledgames.com/](https://www.womenledgames.com/)
+430. [Ziva — "How to make a game trailer from gameplay" (December 14, 2026)](https://ziva.sh/blogs/how-to-make-a-game-trailer)
 
 
 ---

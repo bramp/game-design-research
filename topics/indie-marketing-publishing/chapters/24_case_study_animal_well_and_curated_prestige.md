@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./17_case_study_manor_lords_and_hooded_horse_model.md) | [Next →](./19_case_study_lethal_company_mouthwashing_and_viral_hooks.md)
+[← Topic Index](../README.md) | [← Previous](./23_case_study_manor_lords_and_hooded_horse_model.md) | [Next →](./25_case_study_lethal_company_mouthwashing_and_viral_hooks.md)
 
 # Case Study 3: Animal Well (2024) & Hollow Knight (2017) — Curated Prestige, Creator-Led Publishing & Community Secret-Hunting
 
@@ -218,4 +218,4 @@ flowchart TD
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./17_case_study_manor_lords_and_hooded_horse_model.md) | [Next →](./19_case_study_lethal_company_mouthwashing_and_viral_hooks.md)
+[← Topic Index](../README.md) | [← Previous](./23_case_study_manor_lords_and_hooded_horse_model.md) | [Next →](./25_case_study_lethal_company_mouthwashing_and_viral_hooks.md)

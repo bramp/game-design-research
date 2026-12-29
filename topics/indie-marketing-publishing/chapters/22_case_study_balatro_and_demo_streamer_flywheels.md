@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./15_ai_slop_shovelware_and_deceptive_techniques.md) | [Next →](./17_case_study_manor_lords_and_hooded_horse_model.md)
+[← Topic Index](../README.md) | [← Previous](./21_ip_licensing_crossovers_merch_and_transmedia.md) | [Next →](./23_case_study_manor_lords_and_hooded_horse_model.md)
 
 # Case Study 1: Balatro (2024) & Slay the Spire (2019) — Iterative Demo Loops, Streamer Contagion & Global Multi-Platform Tails
 
@@ -254,4 +254,4 @@ No team should build a financial plan assuming **Northernlion will discover you 
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./15_ai_slop_shovelware_and_deceptive_techniques.md) | [Next →](./17_case_study_manor_lords_and_hooded_horse_model.md)
+[← Topic Index](../README.md) | [← Previous](./21_ip_licensing_crossovers_merch_and_transmedia.md) | [Next →](./23_case_study_manor_lords_and_hooded_horse_model.md)

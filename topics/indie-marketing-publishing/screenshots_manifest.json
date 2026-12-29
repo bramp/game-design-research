@@ -403,5 +403,257 @@
         "bytes": 396247
       }
     ]
+  },
+  "sea_of_stars": {
+    "title": "Sea of Stars",
+    "images": [
+      {
+        "filename": "sea_of_stars_01.jpg",
+        "path": "screenshots/sea_of_stars_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/ss_f756ff477590284c7192ffcef99237de056e4aeb.1920x1080.jpg?t=1796951944",
+        "store_url": "https://store.steampowered.com/app/1244090/",
+        "bytes": 848646
+      },
+      {
+        "filename": "sea_of_stars_02.jpg",
+        "path": "screenshots/sea_of_stars_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/ss_67b4864389c826d0c307083e8393c50f6f68f837.1920x1080.jpg?t=1796951944",
+        "store_url": "https://store.steampowered.com/app/1244090/",
+        "bytes": 376872
+      }
+    ]
+  },
+  "coral_island": {
+    "title": "Coral Island",
+    "images": [
+      {
+        "filename": "coral_island_01.jpg",
+        "path": "screenshots/coral_island_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/05227142ef1e3ed7cc4074b23680de1d7764f19f/ss_05227142ef1e3ed7cc4074b23680de1d7764f19f.1920x1080.jpg?t=1796663532",
+        "store_url": "https://store.steampowered.com/app/1158160/",
+        "bytes": 660161
+      },
+      {
+        "filename": "coral_island_02.jpg",
+        "path": "screenshots/coral_island_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/ss_0f029a645157dff37be5d6a72b741e54f732c143.1920x1080.jpg?t=1796663532",
+        "store_url": "https://store.steampowered.com/app/1158160/",
+        "bytes": 240501
+      }
+    ]
+  },
+  "hades_ii": {
+    "title": "Hades II",
+    "images": [
+      {
+        "filename": "hades_ii_01.jpg",
+        "path": "screenshots/hades_ii_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_ef0f63061d0a0a9a7e46f3b84f125d25330e8f19.1920x1080.jpg?t=1779901265",
+        "store_url": "https://store.steampowered.com/app/1145350/",
+        "bytes": 527902
+      },
+      {
+        "filename": "hades_ii_02.jpg",
+        "path": "screenshots/hades_ii_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_93a2b3a39788031aac115b2edeebcefe585d6c8d.1920x1080.jpg?t=1779901265",
+        "store_url": "https://store.steampowered.com/app/1145350/",
+        "bytes": 633260
+      }
+    ]
+  },
+  "satisfactory": {
+    "title": "Satisfactory",
+    "images": [
+      {
+        "filename": "satisfactory_01.jpg",
+        "path": "screenshots/satisfactory_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/ss_9083ccf8fbb22c4068a6e233e3de343f815f9dc1.1920x1080.jpg?t=1791192059",
+        "store_url": "https://store.steampowered.com/app/526870/",
+        "bytes": 771397
+      },
+      {
+        "filename": "satisfactory_02.jpg",
+        "path": "screenshots/satisfactory_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/ss_b3609e0de9c0af3953b2c53bb9e7a741ad924948.1920x1080.jpg?t=1791192059",
+        "store_url": "https://store.steampowered.com/app/526870/",
+        "bytes": 928382
+      }
+    ]
+  },
+  "dyson_sphere_program": {
+    "title": "Dyson Sphere Program",
+    "images": [
+      {
+        "filename": "dyson_sphere_program_01.jpg",
+        "path": "screenshots/dyson_sphere_program_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_7886f76352c9e2bf2bf2fe74434b8a50bb3312d3.1920x1080.jpg?t=1796893500",
+        "store_url": "https://store.steampowered.com/app/1366540/",
+        "bytes": 702160
+      },
+      {
+        "filename": "dyson_sphere_program_02.jpg",
+        "path": "screenshots/dyson_sphere_program_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_23c17fdd4a2ab51f48d7c2a64cdde92104dbac99.1920x1080.jpg?t=1796893500",
+        "store_url": "https://store.steampowered.com/app/1366540/",
+        "bytes": 132643
+      }
+    ]
+  },
+  "nine_sols": {
+    "title": "Nine Sols",
+    "images": [
+      {
+        "filename": "nine_sols_01.jpg",
+        "path": "screenshots/nine_sols_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_514e766f27fcfccf375c85a842099d53e9542258.1920x1080.jpg?t=1782464830",
+        "store_url": "https://store.steampowered.com/app/1809540/",
+        "bytes": 469694
+      },
+      {
+        "filename": "nine_sols_02.jpg",
+        "path": "screenshots/nine_sols_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_8a3f088d3403dc460d4a35669df71839426bb018.1920x1080.jpg?t=1782464830",
+        "store_url": "https://store.steampowered.com/app/1809540/",
+        "bytes": 730700
+      }
+    ]
+  },
+  "dave_the_diver": {
+    "title": "DAVE THE DIVER",
+    "images": [
+      {
+        "filename": "dave_the_diver_01.jpg",
+        "path": "screenshots/dave_the_diver_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/ss_7c86a17d545b6260ecdcfdd62622e49dcc9011bd.1920x1080.jpg?t=1791478061",
+        "store_url": "https://store.steampowered.com/app/1868140/",
+        "bytes": 208374
+      },
+      {
+        "filename": "dave_the_diver_02.jpg",
+        "path": "screenshots/dave_the_diver_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/ss_168528c86261f98aeb64192dc34025a4b361ff4a.1920x1080.jpg?t=1791478061",
+        "store_url": "https://store.steampowered.com/app/1868140/",
+        "bytes": 514186
+      }
+    ]
+  },
+  "tunic": {
+    "title": "TUNIC",
+    "images": [
+      {
+        "filename": "tunic_01.jpg",
+        "path": "screenshots/tunic_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/ss_9c0184ba83022786f74f4a70ebae5c47d2a3c35c.1920x1080.jpg?t=1783359656",
+        "store_url": "https://store.steampowered.com/app/553420/",
+        "bytes": 474030
+      },
+      {
+        "filename": "tunic_02.jpg",
+        "path": "screenshots/tunic_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/ss_23f0a5af9c71cb3c407d1d12a889fbe184318b31.1920x1080.jpg?t=1783359656",
+        "store_url": "https://store.steampowered.com/app/553420/",
+        "bytes": 327108
+      }
+    ]
+  },
+  "no_mans_sky": {
+    "title": "No Man's Sky",
+    "images": [
+      {
+        "filename": "no_mans_sky_01.jpg",
+        "path": "screenshots/no_mans_sky_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/7d45478fbac8b1a41172adf8e598784a7d04b41d/ss_7d45478fbac8b1a41172adf8e598784a7d04b41d.1920x1080.jpg?t=1795617043",
+        "store_url": "https://store.steampowered.com/app/275850/",
+        "bytes": 373806
+      },
+      {
+        "filename": "no_mans_sky_02.jpg",
+        "path": "screenshots/no_mans_sky_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/ss_b68d7a3cfa491489226fe323991d957f98304047.1920x1080.jpg?t=1795617043",
+        "store_url": "https://store.steampowered.com/app/275850/",
+        "bytes": 289117
+      }
+    ]
+  },
+  "rimworld": {
+    "title": "RimWorld",
+    "images": [
+      {
+        "filename": "rimworld_01.jpg",
+        "path": "screenshots/rimworld_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/80e383ef19353058791efe17a6485849246c9c17/ss_80e383ef19353058791efe17a6485849246c9c17.1920x1080.jpg?t=1782756789",
+        "store_url": "https://store.steampowered.com/app/294100/",
+        "bytes": 703557
+      },
+      {
+        "filename": "rimworld_02.jpg",
+        "path": "screenshots/rimworld_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/382605cbf325270a5dcce07f7db48398e3e39129/ss_382605cbf325270a5dcce07f7db48398e3e39129.1920x1080.jpg?t=1782756789",
+        "store_url": "https://store.steampowered.com/app/294100/",
+        "bytes": 536148
+      }
+    ]
+  },
+  "dead_cells": {
+    "title": "Dead Cells",
+    "images": [
+      {
+        "filename": "dead_cells_01.jpg",
+        "path": "screenshots/dead_cells_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/ss_ac28000ade40cc2fe5c128f32ac98ba33c008a7a.1920x1080.jpg?t=1796953849",
+        "store_url": "https://store.steampowered.com/app/588650/",
+        "bytes": 286751
+      },
+      {
+        "filename": "dead_cells_02.jpg",
+        "path": "screenshots/dead_cells_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/ss_b4d8d567f7bdcccc7195ca71d69f98a78575b96c.1920x1080.jpg?t=1796953849",
+        "store_url": "https://store.steampowered.com/app/588650/",
+        "bytes": 355903
+      }
+    ]
+  },
+  "boltgun": {
+    "title": "Warhammer 40,000: Boltgun",
+    "images": [
+      {
+        "filename": "boltgun_01.jpg",
+        "path": "screenshots/boltgun_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2005010/ss_4e79103eca834634c7b25ca1b142f3147cfbbca5.1920x1080.jpg?t=1791993717",
+        "store_url": "https://store.steampowered.com/app/2005010/",
+        "bytes": 749982
+      },
+      {
+        "filename": "boltgun_02.jpg",
+        "path": "screenshots/boltgun_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2005010/ss_3ef092851ce4bd24faa6389facea649dade9956f.1920x1080.jpg?t=1791993717",
+        "store_url": "https://store.steampowered.com/app/2005010/",
+        "bytes": 942420
+      }
+    ]
   }
 }
