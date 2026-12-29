@@ -36,6 +36,7 @@ This repository collects standalone, objective, source-cited video game design, 
    - Escape prose currency dollar signs as `\$` (e.g., `\$19.99`) so Markdown math renderers never misinterpret prose as LaTeX.
    - In `mermaid` blocks, use supported headers (`flowchart TD`/`LR`, `sequenceDiagram`, `stateDiagram-v2`, `xychart-beta`), quote labels containing parentheses/colons/slashes, avoid bare `end` node IDs, and omit raw HTML tags.
    - Never commit absolute local machine paths or IDE cache directories.
+6. **Accuracy Over Speed & Transient Retry Discipline**: Prioritize accuracy and primary-source fidelity over execution speed. When primary sources, APIs, or screenshot harvesters (Wikipedia/Wikimedia, Steam, oEmbed, archives) return transient failures, timeouts, or rate limits (`HTTP 429`, `502`, `503`, `504`), pause and retry with polite pacing and exponential backoff (`Retry-After`)—and fix underlying harvester retry/header gaps—rather than settling prematurely for lower-fidelity substitutes (such as box-art covers or duplicate thumbnails in place of live gameplay captures).
 
 ## Validation
 

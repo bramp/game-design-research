@@ -22,6 +22,7 @@ Cross-genre commercial strategy, global convention & showcase ROI, creator outre
 | **Top-Down, Isometric & Arcade Racing Games** | 1974–2026 | 34 chapters · 289,183 words · 60 surveyed games · 18 case studies · 73 embedded screenshots (92 files) · 54 Mermaid diagrams · 1284 sources | [Pages](https://bramp.net/game-design-research/top-down-racing/) · [GitHub](topics/top-down-racing/README.md) | [`top_down_racing_thesis.md`](topics/top-down-racing/top_down_racing_thesis.md) |
 | **Top-Down Action-Tactics & Squad Shoot 'Em Ups** | 1985–2026 | 32 chapters · 154,559 words · 48 surveyed games · 16 case studies · 61 screenshots · 31 Mermaid diagrams · 916 sources | [Pages](https://bramp.net/game-design-research/squad-tactics-shmup/) · [GitHub](topics/squad-tactics-shmup/README.md) | [`squad_tactics_shmup_thesis.md`](topics/squad-tactics-shmup/squad_tactics_shmup_thesis.md) |
 | **Detective, Deduction & Information-Gated Mystery Games ("Metroidbrainias")** | 1981–2026 | 37 chapters · 185,842 words · 56 surveyed games · 20 case studies · 76 embedded screenshots (86 files) · 49 Mermaid diagrams · 971 sources | [Pages](https://bramp.net/game-design-research/deduction-and-metroidbrainias/) · [GitHub](topics/deduction-and-metroidbrainias/README.md) | [`deduction_and_metroidbrainia_thesis.md`](topics/deduction-and-metroidbrainias/deduction_and_metroidbrainia_thesis.md) |
+| **Turn-Based Squad Tactics & Strategy-RPGs** | 1988–2026 | 37 chapters · 194,071 words · 56 surveyed games · 20 case studies · 73 embedded screenshots (89 files) · 63 Mermaid diagrams · 1,020 sources | [Pages](https://bramp.net/game-design-research/turn-based-tactics/) · [GitHub](topics/turn-based-tactics/README.md) | [`turn_based_tactics_thesis.md`](topics/turn-based-tactics/turn_based_tactics_thesis.md) |
 
 ## Methodology
 
@@ -73,13 +74,21 @@ game-design-research/
     │   ├── screenshots/         # 61 embedded verified gameplay screenshots
     │   ├── screenshots_manifest.json
     │   └── squad_tactics_shmup_thesis.md
-    └── top-down-racing/
+    ├── top-down-racing/
+    │   ├── README.md            # Topic overview & browsable chapter index
+    │   ├── topic.json           # Declarative chapter manifest
+    │   ├── chapters/            # 34 individual chapters (GitHub & Pages previews)
+    │   ├── screenshots/         # 92 harvested screenshots (73 unique embedded)
+    │   ├── screenshots_manifest.json
+    │   └── top_down_racing_thesis.md
+    └── turn-based-tactics/
         ├── README.md            # Topic overview & browsable chapter index
-        ├── topic.json           # Declarative chapter manifest
-        ├── chapters/            # 34 individual chapters (GitHub & Pages previews)
-        ├── screenshots/         # 92 harvested screenshots (73 unique embedded)
+        ├── PROMPT.md            # Archived research brief & interview decisions
+        ├── topic.json           # Declarative chapter manifest (category: genre)
+        ├── chapters/            # 37 individual chapters (GitHub & Pages previews)
+        ├── screenshots/         # 89 harvested screenshots (73 unique embedded)
         ├── screenshots_manifest.json
-        └── top_down_racing_thesis.md
+        └── turn_based_tactics_thesis.md
 ```
 
 ## Adding a New Research Topic

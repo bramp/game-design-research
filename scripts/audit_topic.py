@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import re
+import struct
 import sys
 import json
 from pathlib import Path
@@ -16,6 +17,20 @@ URL_RE = re.compile(r"https?://[^\s\)\]>\"'`]+")
 IMG_RE = re.compile(r"!\[[^\]]*\]\(([^)]+)\)")
 MERMAID_RE = re.compile(r"```mermaid\s*\n(.*?)```", re.DOTALL)
 BAD_URL_TOKENS = ("example.com", "example.org", "placeholder", "localhost", "your-url")
+
+
+def is_valid_local_image(path: Path) -> bool:
+    if not path.exists():
+        return False
+    size = path.stat().st_size
+    if size >= 10000:
+        return True
+    if path.suffix.lower() == ".png" and size >= 4000:
+        header = path.read_bytes()[:24]
+        if len(header) >= 24 and header[:8] == b"\x89PNG\r\n\x1a\n":
+            w, h = struct.unpack(">II", header[16:24])
+            return w >= 240 and h >= 160
+    return False
 
 
 def audit_topic(topic_dir: Path) -> tuple[int, int, int, int]:
@@ -54,7 +69,7 @@ def audit_topic(topic_dir: Path) -> tuple[int, int, int, int]:
                     valid_imgs += 1
                     continue
                 resolved = (fpath.parent / im.split("#", 1)[0]).resolve()
-                if resolved.exists() and resolved.stat().st_size >= 10000:
+                if is_valid_local_image(resolved):
                     valid_imgs += 1
                 else:
                     issues.append(f"invalid image: {im}")

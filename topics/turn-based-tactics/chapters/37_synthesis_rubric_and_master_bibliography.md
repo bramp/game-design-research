@@ -1,0 +1,1121 @@
+[← Topic Index](../README.md) | [← Previous](./36_comparative_game_evaluation_scorecard.md)
+
+# Part V: Executive Synthesis, 25-Point Senior PM Greenlight Rubric & Master Consolidated Bibliography
+
+## Executive Design & Commercial Synthesis
+
+Synthesizing thirty-eight years of turn-based squad tactics and strategy-RPG evolution (Chapter 1), six core mechanical axes and failure-mode contracts (Chapter 2), **56 surveyed landmark titles** across six evolutionary branches (Chapter 3), **20 walkthrough-grounded case studies** weighted 75/25 between Western PC/indie squad tactics and essential Japanese console SRPG benchmarks (Part III, Eras 1–4), and **13 cross-cutting craft, engineering, product-profile, small-indie execution, commercial GTM, and comparative-scorecard chapters** (Part IV) yields **seven overarching structural laws** governing turn-based squad tactics in 2026:
+
+1. **Variance Must Match Player Agency—Either Hide the Noise or Telegraph the Whole Board.** The single most polarizing design fault in turn-based tactics is the psychological dissonance of the `"95% miss"` in Ironman campaigns (*XCOM*, *Battle Brothers*, *Fire Emblem*). Successful games resolve this through one of three honest contracts: **psychological smoothing** (*Fire Emblem* 2RN True Hit, *XCOM* hidden aim-assist and miss-streak corrections), **granular risk-mitigation & recovery** (*JA2*/*JA3* AP aiming, suppression, and high volume of fire; *Battle Brothers* armor/shield/perk hedging), or **100% deterministic telegraphed intent** (*Into the Breach*, *Tactical Breach Wizards*) where failure traces unambiguously to player sequence choices rather than dice cruelty (Chapters 2, 4, 13, 16, 17, 21, and 22).
+2. **Action Economies Are Pacing Engines That Either Breed or Cure Overwatch Creep.** Unchecked two-action IGOUGO cover combat collapses into slow creeping advance and Overwatch traps, while un-throttled movement spawns rocket-tag alpha strikes and *Valkyria Chronicles* Scout-rush exploits. Modern leaders cure these pathologies structurally via **hard objective timers or escalating clocks** (*XCOM 2*, *Invisible, Inc.* Alarm 0–6, *Into the Breach* 5-turn survival), **interleaved/alternating activation** (*Chimera Squad*, *MENACE* 2026, *FFT* CTB), **execution/momentum refunds** (*Gears Tactics*, *Midnight Suns* Quick cards), or **suppression-pinned combined arms** (*MENACE*, *JA2*/*JA3*) (Chapters 2, 5, 11, 14, 15, 20, and 23).
+3. **Spatial Readability & Honest Previews Multiply Depth Without Inflating Tutorial Load.** Whether a game renders a crisp `8×8` pixel-art island (*Into the Breach*), a cel-shaded cutaway office (*Tactical Breach Wizards*), a hex bust diorama (*Battle Brothers*), or a voxel-destructible WWII barn (*Silent Storm*), the player must parse cover polarity, elevation modifiers, line-of-sight edges, and collision/knockback consequences *before* committing irreversible state. Free **Undo Move**, single-turn **Reset Turn**, and *Tactical Breach Wizards*' **infinite Foresight rewind** transform hesitant players into daring tacticians who attempt creative multi-step combos rather than save-scumming every turn (Chapters 6, 8, 9, 10, 17, and 22).
+4. **Strategic-to-Tactical Coupling Drives Retention—Until Death Spirals Ruin the Run.** Classic Geoscapes (*UFO: Enemy Unknown*, *XCOM 2*), mercenary ledgers (*JA2*, *Battle Brothers*, *Wartales*), and multi-mission Operations (*MENACE* 2026) forge unforgettable emergent war stories. Yet unchecked positive feedback creates **inverse difficulty curves** where early A-team wipes produce unwinnable mid-games while surviving veterans steamroll endgames. Resilient modern coupling deploys **roster-depth rotation** (*XCOM 2*'s Tired/Shaken loop, *Battle Brothers*' reserve bench), **scar-based resilience** (*Wildermyth* maiming & Legacy, permanent injuries), **crisis escalations**, or **deliberately streamlined non-grinding campaigns** (*Tactical Breach Wizards*, *Into the Breach* roguelite runs) (Chapters 7, 11, 13, 15, 16, 18, 22, and 23).
+5. **Art Pipelines—Not Combat Code—Dominate Small-Indie Budgets & Margin Survival.** Fully rigged 3D destructible combined-arms squads (*XCOM 2*, *JA3*, *MENACE*) carry **Profile E** AA price tags (\$1.8M–\$5.0M, 12–25 devs, 30–42 months). By contrast, **2D bust-tokens** (*Battle Brothers*), **procedural paper-cutouts** (*Wildermyth*), **low-poly flat-shaded breach rooms** (*Tactical Breach Wizards*), **pixel-art micro-grids** (*Into the Breach*), and **card-driven compact arenas** (*Fights in Tight Spaces*) slash animation and biome costs by 5×–15×—unlocking extraordinary revenue-per-developer-month ratios for 1–6 person studios (Chapters 8, 13, and 14).
+6. **Deterministic Command Architectures Pay Triple Dividends: Rewind, AI QA & 2026 AI Governance.** Separating simulation state from rendering via deterministic command queues unlocks free undo/rewind, asynchronous multiplayer replays (*Frozen Synapse*), **10,000-battle headless balance fuzzers**, and clean modding APIs (*JA2 1.13*, *XCOM 2* *Long War*, *Battle Brothers* Squirrel hooks). Equally critical in 2026: Valve's rewritten **January 16, 2026 Steamworks AI disclosure policy** draws a bright commercial line between internal developer tooling and player-facing/runtime generative assets, while opaque LLM-driven tactical opponents fail deterministic latency, balance, and player-trust requirements compared to transparent Utility AI and scoring heatmaps (Chapters 12, 16, and 21).
+7. **Systemic Tactics Thrive in Early Access; Handcrafted Puzzle Campaigns Thrive Straight-to-1.0.** Empirical Steam outcomes diverge sharply by product profile. Open-ended systemic sandboxes (*Battle Brothers*, *Wildermyth*, *Xenonauts 2*, *Cyber Knights: Flashpoint*, *MENACE*) compound reviews, community wikis, and DLC/Workshop annuities over 12–36 months of Early Access. Handcrafted linear breach/puzzle campaigns (*Into the Breach*, *Tactical Breach Wizards*) ship **Straight-to-1.0** backed by tight **single-operation / Act-I Steam Next Fest demos** and transparent store expectations (`"What is it not?"`), capturing launch peak velocity without burning scarce authored levels prematurely. Across all five profiles, **viewer-named Ironman runs**, fast animation pacing, Steam Deck `1280×800` readability, and DACH/APAC/Eastern European regional reach turn niche strategy fans into durable multi-year studio franchises (Chapters 10, 13, 14, and 15).
+
+---
+
+## 25-Point Senior PM Greenlight Rubric
+
+Score each criterion **0 (Missing / Red Flag)**, **1 (Partial / Needs Rework)**, or **2 (Validated / Production-Ready)** at **Gate 0 (Paper Concept)**, **Gate 1 (Single-Map / Single-Operation Vertical Slice)**, and **Gate 3 (Alpha Content Lock)**. **Maximum Score: 50 points** (multiply by 2 for 0–100 normalized comparison alongside Chapter 16's 100-Point BARS *Craft* Scorecard). Recommended thresholds: **≥ 40 (80%)** Greenlight Full Production · **30–39 (60%–78%)** Conditional / Re-Scope · **< 30 (< 60%)** Hold, Pivot, or Kill.
+
+| # | Pillar | Greenlight Criterion (Score 2 = Validated / Production-Ready) | Primary Chapter |
+| :-: | :--- | :--- | :--- |
+| 1 | **Product Profile Lock** | Explicitly commits to one of **Profiles A–E** (or vetted hybrid wedge) matched to team DNA—zero muddled scope drift between roguelite puzzle and 3D Geoscape. | Ch. 13, Ch. 14 |
+| 2 | **Budget-to-Burn Fit** | Cash budget (Micro \$50K–\$150K, Lean Boutique \$200K–\$750K, or AA \$1.8M–\$5.0M) matches unit/rig count, map pipeline, and runway contingency. | Ch. 13, Ch. 14 |
+| 3 | **Conservative Breakeven Math** | Models Steam net cash yield at ~\$0.365 per \$1.00 gross MSRP (stress-tested ±25%), explicitly separating `Disclosed Actual`, `Third-Party Estimate`, and `Illustrative Model`. | Ch. 13, Ch. 15 |
+| 4 | **No Single-Point Funding Risk** | Studio runway does not rely solely on a cold Kickstarter, a single Steam Next Fest slot, or an uncontracted subscription buyout. | Ch. 14, Ch. 15 |
+| 5 | **Engine & Rig Economy** | Engine (Unity, Godot 4, UE5, custom C++/SDL2/Java) and art pipeline (bust-tokens, flat-poly, pixel, 3D) fit platform porting, modding, and headcount constraints. | Ch. 8, Ch. 12 |
+| 6 | **Honest Variance Contract** | Hit/damage resolution (pure RNG + hedging, 2RN/aim-assist smoothing, card variance, or 100% deterministic intent) matches player stakes and is clearly communicated. | Ch. 2, Ch. 4 |
+| 7 | **Turn-Structure Cohesion** | Turn scheduling (IGOUGO, CTB/initiative, WEGO, alternating squad activation) eliminates dead downtime and clearly bounds reaction/interrupt resolution. | Ch. 2, Ch. 5 |
+| 8 | **Overwatch & Alpha-Strike Cure** | Verified structural counter prevents turtle-Overwatch creep and turn-1 rocket-tag dominance (objectives, timers, suppression, reinforcements, or displacement). | Ch. 5 |
+| 9 | **Cover, LoS & Elevation Clarity** | Tile/cover/LoS rules are deterministic, free of invisible corner-peek bugs, and visibly show height/flanking/destruction modifiers before unit commit. | Ch. 6, Ch. 9 |
+| 10 | **Destruction & Collision Payoff** | Terrain destruction, knockback, or environmental hazards produce reliable tactical choices without exploding authoring/QA cost past profile budget. | Ch. 6, Ch. 14 |
+| 11 | **Enemy AI Competence** | Utility/behavior-tree/threat-scoring AI produces readable tactical pressure (flanking, suppression, cover use) without stalling, cheating unfairly, or taking >8s turns. | Ch. 12 |
+| 12 | **Encounter & Objective Variety** | Mission pool varies win conditions beyond `"eliminate all enemies"` (extract, defend grid, escort, breach, sabotage, survive waves) to sustain mid-campaign retention. | Ch. 2, Ch. 5, Ch. 7 |
+| 13 | **Anti-Snowball & Death-Spiral Guard** | Strategic layer prevents unrecoverable Month-2 A-team wipes and late-game auto-win boredom via roster rotation, fatigue/injuries, catch-up rewards, or run resets. | Ch. 7 |
+| 14 | **Shot Preview & Telemetry Integrity** | Hover/preview accurately surfaces min–max damage, armor strip, knockback chains, threat zones, and flanking states—zero hidden formula traps. | Ch. 9 |
+| 15 | **Forgiveness / Undo / Rewind UX** | Separates accidental misclick protection (`Undo Move`) from intentional tension mode (`Ironman`), or embraces full turn-rewind as the core puzzle-combo enabler. | Ch. 9 |
+| 16 | **Animation Pacing & Turn Speed** | Ships fast/instant animation speed toggles, simultaneous non-conflicting enemy moves, and zero unskippable camera-pan fatigue across 100+ battles. | Ch. 8, Ch. 9 |
+| 17 | **Silhouette & Colorblind Polarity** | Factions, unit roles, cover icons, and hazard telegraphs read instantly at zoom-out using shape/pattern + colorblind-safe palettes (no red/green-only signals). | Ch. 8 |
+| 18 | **Dual-Input & Steam Deck `1280×800`** | Clean mouse/keyboard *and* controller grid snapping, shoulder-button cycling, readable `>= 10px` Deck typography, and suspend/resume stability. | Ch. 10 |
+| 19 | **Permadeath / Attachment & Tone Fit** | Stakes (permadeath, scars/maiming, Legacy, Casual/Classic toggle) align coherently with narrative tone, banter volume, and target audience expectations. | Ch. 11 |
+| 20 | **Audio Feedback & VO Budget Fit** | Crisp hit/armor/kill/crit audio stingers, dynamic combat music cues, and disciplined VO tier (text/barks vs. selective lines vs. full cast) within budget. | Ch. 11 |
+| 21 | **Deterministic Command Stack & QA** | Pure simulation/view separation supports deterministic save/replay, automated headless AI-vs-AI fuzzing, and fast regression tests for soft-locks. | Ch. 12 |
+| 22 | **2026 AI Governance & IP Hygiene** | Transparent human craft for player-facing art/writing/VO, zero opaque runtime LLM combat logic, and full compliance with Valve's Jan 16, 2026 Steamworks AI rules. | Ch. 12 |
+| 23 | **Launch Cadence Fit (EA vs. 1.0)** | Systemic sandboxes target disciplined 12–18 mo Early Access; authored/linear breach campaigns ship Straight-to-1.0 with honest `"What is it not?"` store copy. | Ch. 15 |
+| 24 | **Demo & Streamer Virality Hooks** | Standalone 1-Operation / Act-I demo proves the *aha!* loop in 25–45 mins; includes custom squad-member naming, clean capture layout, and shareable Ironman seeds. | Ch. 15 |
+| 25 | **Modding, DLC & Regional Tail** | Data-driven JSON/Lua/Squirrel tables enable post-launch DLC/Workshop longevity; localization plan covers DACH, Simplified Chinese fonts, and Japanese/Korean terms. | Ch. 12, Ch. 15 |
+
+---
+
+## Gate-by-Gate Production Operationalization Guide
+
+A Senior PM or indie founder should run this monograph as a live stage-gate operating system from Month 0 through post-launch tail operations:
+
+- **Gate 0 — Paper Concept & Profile Lock:** Audit 2–3 structurally analogous Part III case studies (e.g., *Into the Breach* for Profile A; *Midnight Suns* / *Fights in Tight Spaces* for Profile B; *Tactical Breach Wizards* / *Invisible, Inc.* for Profile C; *Battle Brothers* / *Wildermyth* for Profile D; *XCOM 2* / *JA3* / *MENACE* for Profile E). Commit to **one** primary product profile (Ch. 13), pass the 100-point capability-fit check (Ch. 14), and playtest a physical grid/card prototype verifying turn-economy flow and variance fairness before writing engine code.
+- **Gate 1 — Single-Map / Single-Operation Vertical Slice (Day 90):** Ship one complete tactical battle loop on your final grid/cover/LoS rules, with shot previews, `Undo Move` / rewind stack, distinct enemy silhouettes, and audio hit-confirm feedback. Score the slice independently using Chapter 16's **100-Point BARS Evaluation Scorecard** and validate Deck `1280×800` readability plus enemy-turn execution speed.
+- **Gates 2–4 — Full Authoring, Headless AI Fuzzing & Alpha Lock:** Stand up Chapter 12's deterministic command-pattern simulation and run automated headless AI-vs-AI Monte Carlo campaigns (10,000+ battles) to detect degenerate builds, economy death spirals, soft-locks, and unit-tier dominance. Lock scripts before VO/localization (auditing CJK font scaling and German compound-word UI overflow), verify colorblind twins, and document Steamworks Jan 2026 AI disclosures truthfully.
+- **Launch & Post-Launch Tail:** Deploy Chapter 15's GTM playbook (cross-linking [The Indie Game Marketing, Conventions & Publishing Playbook](../../indie-marketing-publishing/README.md) for storefront funnel, convention ROI, publisher contract waterfalls, and regional PPP mechanics): launch a focused single-operation Steam Next Fest demo, seed custom-name Ironman builds to strategy creators, monitor `"Mixed"` vs. `"Very Positive"` review friction (especially RNG fairness and UI speed), and compound long-tail revenue via content DLC, balance updates, and Workshop/modding hooks.
+
+---
+
+## Master Consolidated Bibliography & Source Index
+
+Every URL below was extracted and deduplicated programmatically across **Chapters 01–36** (**907 unique chapter-cited URLs**) plus verified local screenshot asset provenance (**1,020 total unique URLs**).
+
+### A. YouTube Walkthroughs, Longplays & GDC/Postmortem Video Corpus (134)
+
+- **`[R001]`** YouTube *(Ch. 07)* — <https://www.youtube.com/watch?v=-GRoHW6ITDk>
+- **`[R002]`** YouTube — Pete Complete: Tactical Breach Wizards Ep. 10 (Hard Difficulty) *(Ch. 35)* — <https://www.youtube.com/watch?v=-uGxCgxJZJU>
+- **`[R003]`** Full Walkthrough — Space Mercenaries Squad (Launch Day) *(Ch. 23)* — <https://www.youtube.com/watch?v=0HNhEziplHc>
+- **`[R004]`** Part 4 (`0ktXsE61xyU`) *(Ch. 14)* — <https://www.youtube.com/watch?v=0ktXsE61xyU>
+- **`[R005]`** `1jY77UoFPHY` *(Ch. 18)* — <https://www.youtube.com/watch?v=1jY77UoFPHY>
+- **`[R006]`** YouTube *(Ch. 06)* — <https://www.youtube.com/watch?v=1lbeuqyaRdQ>
+- **`[R007]`** *Silent Storm S2 - Impossible Campaign - Episode 1* *(Ch. 10)* — <https://www.youtube.com/watch?v=1NtDGsTSOBM>
+- **`[R008]`** MENACE Gameplay Reveal First Look (Full Breakdown) *(Ch. 23)* — <https://www.youtube.com/watch?v=1ShX9_6EesY>
+- **`[R009]`** YouTube — ChristopherOdd: XCOM Enemy Within Ironman Impossible *(Ch. 35)* — <https://www.youtube.com/watch?v=2dWRdwaUiNE>
+- **`[R010]`** YouTube (`4fLloBwGWZE`) *(Ch. 13)* — <https://www.youtube.com/watch?v=4fLloBwGWZE>
+- **`[R011]`** YouTube *(Ch. 07)* — <https://www.youtube.com/watch?v=4ZPs3akcmbw>
+- **`[R012]`** YouTube `5ACNdJJxV_M` *(Ch. 17)* — <https://www.youtube.com/watch?v=5ACNdJJxV_M>
+- **`[R013]`** YouTube (`5jrq5rDI4dk`) *(Ch. 15, Ch. 26)* — <https://www.youtube.com/watch?v=5jrq5rDI4dk>
+- **`[R014]`** *Re-Boot Camp AW1 4/4* *(Ch. 09)* — <https://www.youtube.com/watch?v=5Ol36jFZU6Y>
+- **`[R015]`** `-MODERN-RETRO-GAMING-`, YouTube *(Ch. 04)* — <https://www.youtube.com/watch?v=5p4bv5xb6J8>
+- **`[R016]`** Part 1 — ACT I — MAGIC To A Gun Fight *(Ch. 22)* — <https://www.youtube.com/watch?v=5r-jxBqL4rg>
+- **`[R017]`** YouTube *(Ch. 06)* — <https://www.youtube.com/watch?v=6FRP1Tgx2iQ>
+- **`[R018]`** `6UJweEK_z8Y` *(Ch. 16)* — <https://www.youtube.com/watch?v=6UJweEK_z8Y>
+- **`[R019]`** PS5 Full Game Walkthrough — Part 1 The Awakening (4K 60FPS) *(Ch. 20)* — <https://www.youtube.com/watch?v=7_uVFA0bn8w>
+- **`[R020]`** 7OdbkcR1ByE *(Ch. 06)* — <https://www.youtube.com/watch?v=7OdbkcR1ByE>
+- **`[R021]`** YouTube — Moonbase Assault description *(Ch. 04)* — <https://www.youtube.com/watch?v=7u2P1VMOaNM>
+- **`[R022]`** *Longplay: Advance Wars - Part 2 - Game Boy Advance* *(Ch. 09)* — <https://www.youtube.com/watch?v=7Zv-kXPSPug>
+- **`[R023]`** YouTube *(Ch. 07)* — <https://www.youtube.com/watch?v=8AIsju_KT-E>
+- **`[R024]`** `Rheylis`, YouTube *(Ch. 05)* — <https://www.youtube.com/watch?v=8PuxgXMrhTU>
+- **`[R025]`** YouTube (`8XbevzyYyC0`) *(Ch. 14)* — <https://www.youtube.com/watch?v=8XbevzyYyC0>
+- **`[R026]`** Gameplay Walkthrough 3 — SOMEONE IS WATCHING *(Ch. 20)* — <https://www.youtube.com/watch?v=99z_yThGFWc>
+- **`[R027]`** 9Ab5wm_ABjQ *(Ch. 05)* — <https://www.youtube.com/watch?v=9Ab5wm_ABjQ>
+- **`[R028]`** *Advance Wars - Part 29 - Mission 21: The Final Battle! (Grit, Andy, Eagle vs. Stu... *(Ch. 09)* — <https://www.youtube.com/watch?v=9DijC6q_S3Q>
+- **`[R029]`** `_smMnps41aA` *(Ch. 16)* — <https://www.youtube.com/watch?v=_smMnps41aA>
+- **`[R030]`** *Valkyria Chronicles Walkthrough Part 33 - No Commentary Playthrough (PC)* *(Ch. 11)* — <https://www.youtube.com/watch?v=a8iN8vCmRus>
+- **`[R031]`** Jagged Alliance 3 — Gameplay Walkthrough Part 1 (No Commentary) *(Ch. 21)* — <https://www.youtube.com/watch?v=abDd6ErQlJo>
+- **`[R032]`** YouTube (`ad5eJGWEoJY`) *(Ch. 14)* — <https://www.youtube.com/watch?v=ad5eJGWEoJY>
+- **`[R033]`** AIu4I1nGVBo *(Ch. 05)* — <https://www.youtube.com/watch?v=AIu4I1nGVBo>
+- **`[R034]`** MENACE — Demo How-To Guide \| Sci-Fi Tactical RPG *(Ch. 23)* — <https://www.youtube.com/watch?v=AkvRmFrKNi8>
+- **`[R035]`** Costin (`AOMq_HtmA10`) *(Ch. 15)* — <https://www.youtube.com/watch?v=AOMq_HtmA10>
+- **`[R036]`** `aYC_Mu0AbRI` *(Ch. 16)* — <https://www.youtube.com/watch?v=aYC_Mu0AbRI>
+- **`[R037]`** `BR0p8Y8M9vc` *(Ch. 19)* — <https://www.youtube.com/watch?v=BR0p8Y8M9vc>
+- **`[R038]`** `cAOEdzqQw8M` *(Ch. 18)* — <https://www.youtube.com/watch?v=cAOEdzqQw8M>
+- **`[R039]`** YouTube `CEvP7lJ_Xxg` *(Ch. 19)* — <https://www.youtube.com/watch?v=CEvP7lJ_Xxg>
+- **`[R040]`** youtube.com/watch?v=CjQpIw06KhY *(Ch. 20)* — <https://www.youtube.com/watch?v=CjQpIw06KhY>
+- **`[R041]`** YouTube *(Ch. 07)* — <https://www.youtube.com/watch?v=CzfgeTM4L3g>
+- **`[R042]`** *Getting Involved - Jagged Alliance 2 - Part 1* *(Ch. 08)* — <https://www.youtube.com/watch?v=d5iM3ACokc8>
+- **`[R043]`** YouTube *(Ch. 05)* — <https://www.youtube.com/watch?v=dDrRLAsWEug>
+- **`[R044]`** DHDmiigYfB0 *(Ch. 06)* — <https://www.youtube.com/watch?v=DHDmiigYfB0>
+- **`[R045]`** *01 SILENT STORM | New Run, Campaign: Allies, Hard difficulty* *(Ch. 10)* — <https://www.youtube.com/watch?v=dJJudn7eHjQ>
+- **`[R046]`** E-AuNx4g46Y *(Ch. 06)* — <https://www.youtube.com/watch?v=E-AuNx4g46Y>
+- **`[R047]`** *Jagged Alliance 2 Review & Beginner's Guide* *(Ch. 08)* — <https://www.youtube.com/watch?v=E1CXEh_sv6E>
+- **`[R048]`** Full Gameplay — Walkthrough (PC) Highlights (Schwarzenegger Dialogs) *(Ch. 21)* — <https://www.youtube.com/watch?v=EhiKrK-EwfU>
+- **`[R049]`** All Proving Ground Missions — No Commentary *(Ch. 22)* — <https://www.youtube.com/watch?v=eNpeS01NcyM>
+- **`[R050]`** Menace — Demo — Part 1 *(Ch. 23)* — <https://www.youtube.com/watch?v=fH1NDYlIFTM>
+- **`[R051]`** MENACE GAMEPLAY — BRUTAL Sci-Fi Turn-Based Tactics Battles *(Ch. 23)* — <https://www.youtube.com/watch?v=FU1GK3MQezI>
+- **`[R052]`** YouTube *(Ch. 07)* — <https://www.youtube.com/watch?v=FVGBYpaDGzY>
+- **`[R053]`** fvisjBxlcFk *(Ch. 05)* — <https://www.youtube.com/watch?v=fvisjBxlcFk>
+- **`[R054]`** `FwhglaEREz4` *(Ch. 17)* — <https://www.youtube.com/watch?v=FwhglaEREz4>
+- **`[R055]`** youtube.com/watch?v=G5OfU9C-Zus *(Ch. 22)* — <https://www.youtube.com/watch?v=G5OfU9C-Zus>
+- **`[R056]`** *JAGGED ALLIANCE 2 | Part 31 | Tixa J9 1/2* *(Ch. 08)* — <https://www.youtube.com/watch?v=gJvqe2p2J3A>
+- **`[R057]`** Walkthrough Gameplay Part 1 — INTRO (FULL GAME) *(Ch. 20)* — <https://www.youtube.com/watch?v=GSp7syw_gFg>
+- **`[R058]`** `gXj7tug1_7k` *(Ch. 18)* — <https://www.youtube.com/watch?v=gXj7tug1_7k>
+- **`[R059]`** `hbwYvVJ12lc` *(Ch. 18)* — <https://www.youtube.com/watch?v=hbwYvVJ12lc>
+- **`[R060]`** 2K UK (`Hl_45SCqGmk`) *(Ch. 13)* — <https://www.youtube.com/watch?v=Hl_45SCqGmk>
+- **`[R061]`** YouTube (`iNEQ9fTb594`) *(Ch. 12)* — <https://www.youtube.com/watch?v=iNEQ9fTb594>
+- **`[R062]`** *Valkyria Chronicles (Switch) - 45 Minute Playthrough* *(Ch. 11)* — <https://www.youtube.com/watch?v=iNJ49_E-F9k>
+- **`[R063]`** YouTube *(Ch. 06)* — <https://www.youtube.com/watch?v=innUbruhcIY>
+- **`[R064]`** Let's Play Jagged Alliance 3 Gameplay Episode 1 \| Meeting the Client *(Ch. 21)* — <https://www.youtube.com/watch?v=ipf0UyodWR0>
+- **`[R065]`** Ep. 1 (`IrTf-gRSbBw`) *(Ch. 15)* — <https://www.youtube.com/watch?v=IrTf-gRSbBw>
+- **`[R066]`** Let's Play — Tactical Breach Wizards — Full Release (Launch Day) *(Ch. 22)* — <https://www.youtube.com/watch?v=IurmhREQGn8>
+- **`[R067]`** `j1YXSgVM73o` *(Ch. 19)* — <https://www.youtube.com/watch?v=j1YXSgVM73o>
+- **`[R068]`** `J4M56-vxUqE` *(Ch. 19)* — <https://www.youtube.com/watch?v=J4M56-vxUqE>
+- **`[R069]`** `JfzXPjJDSYE` *(Ch. 18)* — <https://www.youtube.com/watch?v=JfzXPjJDSYE>
+- **`[R070]`** 2K Asia (`JNkO-yqjkc0`) *(Ch. 13)* — <https://www.youtube.com/watch?v=JNkO-yqjkc0>
+- **`[R071]`** YouTube `jpPHB2uJNlk` *(Ch. 19)* — <https://www.youtube.com/watch?v=jpPHB2uJNlk>
+- **`[R072]`** YouTube `koCB6L6rpA0` *(Ch. 16)* — <https://www.youtube.com/watch?v=koCB6L6rpA0>
+- **`[R073]`** *Let's Play Silent Storm: Sentinels - 01 (Retired Rainbow Re-Enlists, Hard Times)* *(Ch. 10)* — <https://www.youtube.com/watch?v=KP-iKd1cQ2M>
+- **`[R074]`** That Was A Surprise! \| MENACE New Early Access Gameplay *(Ch. 23)* — <https://www.youtube.com/watch?v=kULfL5U9Dl4>
+- **`[R075]`** `l6ykkOGzRS8` *(Ch. 16)* — <https://www.youtube.com/watch?v=l6ykkOGzRS8>
+- **`[R076]`** YouTube (`LdW-IH1Atvs`) *(Ch. 12)* — <https://www.youtube.com/watch?v=LdW-IH1Atvs>
+- **`[R077]`** YouTube (`LENfNONtcBc`) *(Ch. 12)* — <https://www.youtube.com/watch?v=LENfNONtcBc>
+- **`[R078]`** YouTube (`LikGyuEoppA`) *(Ch. 14)* — <https://www.youtube.com/watch?v=LikGyuEoppA>
+- **`[R079]`** `lQbKELVFn_s` *(Ch. 19)* — <https://www.youtube.com/watch?v=lQbKELVFn_s>
+- **`[R080]`** Raid (`Lr-crLhaDcA`) *(Ch. 15)* — <https://www.youtube.com/watch?v=Lr-crLhaDcA>
+- **`[R081]`** YouTube (`ls-hC-s_ybQ`) *(Ch. 15)* — <https://www.youtube.com/watch?v=ls-hC-s_ybQ>
+- **`[R082]`** YouTube (`ls1Mc25hcBg`) *(Ch. 13)* — <https://www.youtube.com/watch?v=ls1Mc25hcBg>
+- **`[R083]`** *1.13 Fresh Start* *(Ch. 08)* — <https://www.youtube.com/watch?v=MDcuWcgPANM>
+- **`[R084]`** `mrreJYGvIMw` *(Ch. 18)* — <https://www.youtube.com/watch?v=mrreJYGvIMw>
+- **`[R085]`** *Jagged Alliance 2 gameplay (PC Game, 1999)* *(Ch. 08)* — <https://www.youtube.com/watch?v=n8F8Gy-xwcM>
+- **`[R086]`** Gameplay Walkthrough 1 — NEW MARVEL HERO *(Ch. 20)* — <https://www.youtube.com/watch?v=NdOkarEE12c>
+- **`[R087]`** Gameplay Walkthrough Part 1 \| First Mission \| PS5 \| 4K HDR *(Ch. 21)* — <https://www.youtube.com/watch?v=O2rQBoVD394>
+- **`[R088]`** oEPxql0rDKg *(Ch. 05)* — <https://www.youtube.com/watch?v=oEPxql0rDKg>
+- **`[R089]`** *Advance wars 2 Reboot camp Mission 16 Factory blues Walkthrough* *(Ch. 09)* — <https://www.youtube.com/watch?v=P39IT--GLBo>
+- **`[R090]`** *2K PC Full Longplay* *(Ch. 11)* — <https://www.youtube.com/watch?v=phJ_PFKuGfY>
+- **`[R091]`** Battle Brothers in Space — Full Gameplay *(Ch. 23)* — <https://www.youtube.com/watch?v=PKyXcLrKZQA>
+- **`[R092]`** JAGGED ALLIANCE 3 Gameplay Walkthrough Part 1 — INTRO (No Commentary) *(Ch. 21)* — <https://www.youtube.com/watch?v=Q1D3gmIgwXQ>
+- **`[R093]`** Ep. 6 (`Q6UqqsV71RA`) *(Ch. 15)* — <https://www.youtube.com/watch?v=Q6UqqsV71RA>
+- **`[R094]`** YouTube (`qeiw2d1LE4Q`) *(Ch. 12)* — <https://www.youtube.com/watch?v=qeiw2d1LE4Q>
+- **`[R095]`** `qVa8Wt7j7uY` *(Ch. 16)* — <https://www.youtube.com/watch?v=qVa8Wt7j7uY>
+- **`[R096]`** YouTube *(Ch. 05)* — <https://www.youtube.com/watch?v=rakOeEqf91w>
+- **`[R097]`** YouTube (`rb1iClwa1wM`) *(Ch. 12)* — <https://www.youtube.com/watch?v=rb1iClwa1wM>
+- **`[R098]`** Gameplay Walkthrough Part 4 \| Jagged Alliance Full Game Longplay *(Ch. 21)* — <https://www.youtube.com/watch?v=RRmd7Y20W0c>
+- **`[R099]`** *Advance wars Reboot camp Mission 11 Sami's debut Walkthrough* *(Ch. 09)* — <https://www.youtube.com/watch?v=S2HSrHC3w1o>
+- **`[R100]`** GDC 2019 Postmortem *(Ch. 17, Ch. 29)* — <https://www.youtube.com/watch?v=s_I07Iq_2XM>
+- **`[R101]`** YouTube *(Ch. 04)* — <https://www.youtube.com/watch?v=sKKIEvEiNbA>
+- **`[R102]`** youtube.com/watch?v=SXH8QVwksyY *(Ch. 22)* — <https://www.youtube.com/watch?v=SXH8QVwksyY>
+- **`[R103]`** `t0ugNG0_2Bw` *(Ch. 19)* — <https://www.youtube.com/watch?v=t0ugNG0_2Bw>
+- **`[R104]`** `LordKarnov42`, YouTube *(Ch. 04)* — <https://www.youtube.com/watch?v=t8w6RBX0LYM>
+- **`[R105]`** `THNIkqHZHgc` *(Ch. 17)* — <https://www.youtube.com/watch?v=THNIkqHZHgc>
+- **`[R106]`** `tMYoEceHm6I` *(Ch. 17)* — <https://www.youtube.com/watch?v=tMYoEceHm6I>
+- **`[R107]`** YouTube *(Ch. 06)* — <https://www.youtube.com/watch?v=tNQat5sR6vI>
+- **`[R108]`** Odd (`TQlUV_Q2u68`) *(Ch. 15)* — <https://www.youtube.com/watch?v=TQlUV_Q2u68>
+- **`[R109]`** Part 1 (`TtgcV3_Nnz4`) *(Ch. 14)* — <https://www.youtube.com/watch?v=TtgcV3_Nnz4>
+- **`[R110]`** YouTube *(Ch. 05)* — <https://www.youtube.com/watch?v=tWfxdm6dbWg>
+- **`[R111]`** Let's Play MENACE — Early Access Playthrough — Part 1 *(Ch. 23)* — <https://www.youtube.com/watch?v=U5IIRstEgtQ>
+- **`[R112]`** YouTube *(Ch. 04)* — <https://www.youtube.com/watch?v=UENotBtsnyE>
+- **`[R113]`** *Jagged Alliance 2 Classic HD Gameplay (PC)* *(Ch. 08)* — <https://www.youtube.com/watch?v=V-VAyx34yIc>
+- **`[R114]`** YouTube (`v3dsIvXu1XM`) *(Ch. 12)* — <https://www.youtube.com/watch?v=v3dsIvXu1XM>
+- **`[R115]`** youtube.com/watch?v=V5AXhTY0W7c *(Ch. 22)* — <https://www.youtube.com/watch?v=V5AXhTY0W7c>
+- **`[R116]`** YouTube — vhkDaotdYEY *(Ch. 04)* — <https://www.youtube.com/watch?v=vhkDaotdYEY>
+- **`[R117]`** *JAGGED ALLIANCE 2 | Part 1 | I.M.P Merc Creation and Hiring Mercs | v1.12 with St... *(Ch. 08)* — <https://www.youtube.com/watch?v=vleBBrot3z0>
+- **`[R118]`** 2K Benelux (`VLiDxMmZBkc`) *(Ch. 13)* — <https://www.youtube.com/watch?v=VLiDxMmZBkc>
+- **`[R119]`** YouTube *(Ch. 04)* — <https://www.youtube.com/watch?v=VT7N1IS_YeE>
+- **`[R120]`** Full (`vzpCZaR6xIQ`) *(Ch. 15)* — <https://www.youtube.com/watch?v=vzpCZaR6xIQ>
+- **`[R121]`** youtube.com/watch?v=wQqmqEMz_nc *(Ch. 20)* — <https://www.youtube.com/watch?v=wQqmqEMz_nc>
+- **`[R122]`** YouTube *(Ch. 07)* — <https://www.youtube.com/watch?v=WR41rRE1baw>
+- **`[R123]`** YouTube — FilthyRobot: REAL Ironman LP (Battle Brothers) *(Ch. 35)* — <https://www.youtube.com/watch?v=XfV6o6SWKow>
+- **`[R124]`** YouTube (`xkG2ZxdUTS4`) *(Ch. 14)* — <https://www.youtube.com/watch?v=xkG2ZxdUTS4>
+- **`[R125]`** Walkthrough Part 18 — Act 3 — Level 7 (No Commentary) *(Ch. 22)* — <https://www.youtube.com/watch?v=xv5B5EYqSJY>
+- **`[R126]`** YouTube (`Y52x6V8eXU0`) *(Ch. 14)* — <https://www.youtube.com/watch?v=Y52x6V8eXU0>
+- **`[R127]`** *Silent Storm (2003) - Playthrough Mission 3 by Gaming Hoplite* *(Ch. 10)* — <https://www.youtube.com/watch?v=YGn5UbHimvU>
+- **`[R128]`** Tips (`yj96WA354UI`) *(Ch. 15)* — <https://www.youtube.com/watch?v=yj96WA354UI>
+- **`[R129]`** *PS3 Longplay Part 3/12* *(Ch. 11)* — <https://www.youtube.com/watch?v=YTh-r8TUcJo>
+- **`[R130]`** YouTube (`Za8kV72PXfM`) *(Ch. 12)* — <https://www.youtube.com/watch?v=Za8kV72PXfM>
+- **`[R131]`** *Jagged Alliance 2 - Tutorial for new players* *(Ch. 08)* — <https://www.youtube.com/watch?v=za9ZxUor66o>
+- **`[R132]`** All Dream Training Missions — No Commentary *(Ch. 22)* — <https://www.youtube.com/watch?v=Zer0V23xUKg>
+- **`[R133]`** *Valkyria Chronicles 1 Remastered Full Walkthrough Gameplay - No Commentary (PS5 L... *(Ch. 11)* — <https://www.youtube.com/watch?v=ZuNtQhvsYaw>
+- **`[R134]`** *Re-Boot Camp AW2 2/6* *(Ch. 09)* — <https://www.youtube.com/watch?v=ZZRHClYTb7E>
+
+### B. Developer Postmortems, Devlogs, Technical Talks & Engine Documentation (89)
+
+- **`[R135]`** Overhype Studios, 2014 *(Ch. 32)* — <http://battlebrothersgame.com/dev-blog-27-ai-battle-brothers-part-1/>
+- **`[R136]`** Battle Brothers Dev Blog #92, 2016 *(Ch. 27)* — <http://battlebrothersgame.com/dev-blog-92-late-game-crises/>
+- **`[R137]`** 80 Level, 2019 *(Ch. 15, Ch. 26)* — <https://80.lv/articles/environment-storytelling-in-xcom-2>
+- **`[R138]`** 80 Level, 2020 *(Ch. 28)* — <https://80.lv/articles/how-splash-damage-built-efficient-material-systems-for-gears-tactics>
+- **`[R139]`** Game Mechanics 101: Character Stats, Jan 2014 *(Ch. 16)* — <https://battlebrothersgame.com/character-stats/>
+- **`[R140]`** Overhype Studios, 2014 *(Ch. 28)* — <https://battlebrothersgame.com/dev-blog-5-concept-art-explaining-battle-brothers-character-art-style/>
+- **`[R141]`** Overhype Studios, 2016 *(Ch. 31)* — <https://battlebrothersgame.com/dev-blog-79-progress-update-injury-mechanics/>
+- **`[R142]`** Overhype Studios, 2017 *(Ch. 31)* — <https://battlebrothersgame.com/dev-blog-96-wrapping-things/>
+- **`[R143]`** Battle Brothers Blog, 2015 *(Ch. 32)* — <https://battlebrothersgame.com/ui-programmer-wanted/>
+- **`[R144]`** Battle Brothers Modding Docs *(Ch. 16)* — <https://bbmodding.enduriel.com/docs/home/>
+- **`[R145]`** benjaminglover.substack.com/p/the-best-game-of-2024 *(Ch. 22)* — <https://benjaminglover.substack.com/p/the-best-game-of-2024>
+- **`[R146]`** Super-heroic turn-based combat and card tactics explained *(Ch. 20)* — <https://blog.playstation.com/2022/10/26/marvels-midnight-suns-super-heroic-turn-based-combat-and-card-tactics-explained/>
+- **`[R147]`** 4 ways Deadpool brings his fourth-wall breaking antics *(Ch. 20)* — <https://blog.playstation.com/2023/01/25/4-ways-deadpool-brings-his-fourth-wall-breaking-antics-to-marvels-midnight-suns/>
+- **`[R148]`** Jason Collins Blog, 2025 *(Ch. 24)* — <https://cfdm.jasoncollins.blog/prospect-theory>
+- **`[R149]`** GameDevReports / Newzoo (Sep 2026) — Weekly Gaming Reports Recap *(Ch. 35)* — <https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-september-f19>
+- **`[R150]`** GDC Vault, 2019 *(Ch. 24)* — <https://gdcvault.com/free/gdc-19/>
+- **`[R151]`** GDC Vault, 2018 *(Ch. 15, Ch. 26)* — <https://gdcvault.com/play/1025387/Plot-and-Parcel-Procedural-Level>
+- **`[R152]`** procedural-generation-guidelines / Into the Breach, 2026 *(Ch. 17, Ch. 24, Ch. 26, Ch. 27)* — <https://github.com/depuschm/procedural-generation-guidelines/blob/main/examples/into-the-breach/README.md>
+- **`[R153]`** hintforge/into-the-breach *(Ch. 17)* — <https://github.com/hintforge/into-the-breach/blob/main/mechanics.md>
+- **`[R154]`** GitHub Repository *(Ch. 08)* — <https://github.com/ja2-stracciatella/ja2-stracciatella>
+- **`[R155]`** GitHub LWOTC Issue #132, 2019 *(Ch. 24)* — <https://github.com/long-war-2/lwotc/issues/132>
+- **`[R156]`** hgm-viewer, 2026 *(Ch. 21)* — <https://github.com/mxtsdev/hgm-viewer>
+- **`[R157]`** *nival/Silent-Storm* *(Ch. 10, Ch. 32)* — <https://github.com/nival/Silent-Storm>
+- **`[R158]`** Godot Engine, 2026 *(Ch. 32)* — <https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/>
+- **`[R159]`** Lilura1, 2019 *(Ch. 31)* — <https://lilura1.blogspot.com/2019/08/Silent-Storm-Best-Weapons-Item-List-Guide-Pistols-Rifles-Submachine-Guns-Rocket-Launchers-Panzerkleins.html>
+- **`[R160]`** *Silent Storm Review Retrospective* *(Ch. 10)* — <https://lilura1.blogspot.com/2019/08/Silent-Storm-Retrospective-Review-Walkthrough-Guide-Tips-Cheats-Mods-Builds.html>
+- **`[R161]`** Lilura1 — Technical & Battlescape Review (2020) *(Ch. 06)* — <https://lilura1.blogspot.com/2020/08/UFO-Enemy-Unknown-X-COM-UFO-Defense-Battlescape-Perspective-Combat-System.html>
+- **`[R162]`** *Jagged Alliance 2 Maps: Sector Guide* *(Ch. 08)* — <https://lilura1.blogspot.com/p/jagged-alliance-2.html>
+- **`[R163]`** Medium, 2020 *(Ch. 29)* — <https://medium.com/@lfalbuquerque90/milas-turnwheel-how-more-forgiving-design-made-me-play-fire-emblem-f6c40ad4668e>
+- **`[R164]`** OpenXcom 1.0 Launch Thread (2014) *(Ch. 06)* — <https://oldschoolgameblog.com/2014/06/15/openxcom-1-0-remake-of-ufo-enemy-unknown/>
+- **`[R165]`** The Indie Charm of Tactical Breach Wizards *(Ch. 22)* — <https://opgamemarketing.substack.com/p/humor-and-personality-in-marketing>
+- **`[R166]`** Steam Discussions, 2024 *(Ch. 24)* — <https://steamcommunity.com/app/1084160/discussions/0/4294818447588353951/>
+- **`[R167]`** Steam Discussions, 2025 *(Ch. 24)* — <https://steamcommunity.com/app/1084160/discussions/0/604168947372199558/>
+- **`[R168]`** Steam Discussions `DefaultGameCore.ini` *(Ch. 13)* — <https://steamcommunity.com/app/200510/discussions/0/1457328927844749318/?ctp=3>
+- **`[R169]`** Steam Community Guide, 2025 *(Ch. 29)* — <https://steamcommunity.com/app/2432860/discussions/0/598538723409518204/>
+- **`[R170]`** Steam Community (2026) — Battle Brothers Official Announcements & Timeline *(Ch. 16, Ch. 35)* — <https://steamcommunity.com/app/365360/announcements/>
+- **`[R171]`** Steam News, 2018–2022 *(Ch. 30)* — <https://steamcommunity.com/app/590380/allnews/>
+- **`[R172]`** Steam Community, 2018 *(Ch. 32)* — <https://steamcommunity.com/app/590380/discussions/0/3288067088098370816/>
+- **`[R173]`** Steam Achievements Guide *(Ch. 17)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=1317990147>
+- **`[R174]`** An Overly Ambitious Guide, 2018 *(Ch. 16)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=1429089140>
+- **`[R175]`** Steam Workshop, 2019 *(Ch. 29)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=1793418015>
+- **`[R176]`** Steam Guide, 2019 *(Ch. 18)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=1923378154>
+- **`[R177]`** *Quality of Life Fixes* Mod *(Ch. 11)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=2177313579>
+- **`[R178]`** Steam Workshop (2026) — Long War of the Chosen (XCOM 2) *(Ch. 15, Ch. 35, Ch. 36)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=2683996590>
+- **`[R179]`** Steam Guide, 2022 *(Ch. 18)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=2891244314>
+- **`[R180]`** 100% Conviction Achievement Guide, 2023 *(Ch. 19)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=2984474233>
+- **`[R181]`** Steam Guide *(Ch. 13)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3037659723>
+- **`[R182]`** Steam Guide, 2023 *(Ch. 21)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3072775870>
+- **`[R183]`** *Complete Character, Medals & Order Guide* *(Ch. 11)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=340454394>
+- **`[R184]`** *Battle Rank Requirements — Steam Community Guide* *(Ch. 11)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=362209223>
+- **`[R185]`** Steam Workshop — LWotC 2026 *(Ch. 15)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3657245850>
+- **`[R186]`** Steam Roster Guide, 2026 *(Ch. 23)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3666571122>
+- **`[R187]`** Steam Workshop — Odd SX 2026 *(Ch. 15)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3693365875>
+- **`[R188]`** Steam Guide *(Ch. 13)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3699171520>
+- **`[R189]`** Steam Workshop, 2016 *(Ch. 29)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=620600092>
+- **`[R190]`** The Thousand Scar's Muse, 2019 *(Ch. 31, Ch. 32)* — <https://thousandscarsblog.wordpress.com/2019/12/04/game-dev-interview-wildermyth/>
+- **`[R191]`** Game Developer, 2025b *(Ch. 31)* — <https://www.gamedeveloper.com/art/the-creator-of-tactical-breach-wizards-is-right-animate-words-not-letters->
+- **`[R192]`** Game Developer, 2020 *(Ch. 31)* — <https://www.gamedeveloper.com/audio/deaf-accessibility-in-video-games>
+- **`[R193]`** Game Developer, 2012 *(Ch. 12, Ch. 24, Ch. 25, Ch. 32)* — <https://www.gamedeveloper.com/audio/postmortem-mode-7-games-i-frozen-synapse-i->
+- **`[R194]`** Marvel's Midnight Suns — Switch canceled ahead of last-gen release *(Ch. 20)* — <https://www.gamedeveloper.com/business/-i-midnight-suns-i-nintendo-switch-version-killed-ahead-of-last-gen-release>
+- **`[R195]`** Game Developer (May 2024) — Hooded Horse CEO on Publishers & Recoup Terms *(Ch. 35)* — <https://www.gamedeveloper.com/business/hooded-horse-ceo-forget-success-judge-publishers-on-how-they-respond-to-adversity>
+- **`[R196]`** Game Developer *(Ch. 12)* — <https://www.gamedeveloper.com/business/indie-strategy-title-i-frozen-synapse-i-sells-300k-units>
+- **`[R197]`** Game Developer, 2018 *(Ch. 28, Ch. 29)* — <https://www.gamedeveloper.com/design/-i-into-the-breach-i-dev-on-ui-design-sacrifice-cool-ideas-for-the-sake-of-clarity-every-time->
+- **`[R198]`** Game Developer, 2017 *(Ch. 13, Ch. 28, Ch. 29)* — <https://www.gamedeveloper.com/design/classic-postmortem-i-xcom-enemy-unknown-i-which-turns-5-today>
+- **`[R199]`** Game Developer, 2025 *(Ch. 22)* — <https://www.gamedeveloper.com/design/consume-me-wins-grand-prize-nuovo-award-at-the-2025-igf-awards>
+- **`[R200]`** Game Developer, 2020 *(Ch. 28)* — <https://www.gamedeveloper.com/design/game-tech-deep-dive-i-gears-tactics-i---when-art-meets-scalability>
+- **`[R201]`** Game Developer, 2016 *(Ch. 15, Ch. 24, Ch. 26, Ch. 27 +1)* — <https://www.gamedeveloper.com/design/jake-solomon-explains-the-careful-use-of-randomness-in-i-xcom-2-i->
+- **`[R202]`** Game Developer, 2019 *(Ch. 29)* — <https://www.gamedeveloper.com/design/lesson-the-problems-of-modern-stealth-design-and-how-invisible-inc-solves-them>
+- **`[R203]`** Game Developer (Jun 2016) — Postmortem: Stoic Studio's The Banner Saga 2 *(Ch. 34)* — <https://www.gamedeveloper.com/design/postmortem-stoic-studio-s-i-the-banner-saga-2-i->
+- **`[R204]`** Game Developer, 2020 *(Ch. 25)* — <https://www.gamedeveloper.com/design/q-a-making-i-xcom-i-tighter-and-more-focused-with-i-chimera-squad-i->
+- **`[R205]`** Game Developer, 2024 *(Ch. 24, Ch. 27, Ch. 31)* — <https://www.gamedeveloper.com/design/tactical-breach-wizards-shows-how-strategy-games-can-tickle-the-funny-bone>
+- **`[R206]`** Game Developer, 2016 *(Ch. 30)* — <https://www.gamedeveloper.com/design/the-challenges-of-porting-i-xcom-2-i-to-consoles>
+- **`[R207]`** Game Developer, 2025a *(Ch. 31)* — <https://www.gamedeveloper.com/design/the-comedic-cheat-sheet-that-helped-build-tactical-breach-wizard>
+- **`[R208]`** Game Developer (Jan 2016) — The not-so-simple process of porting The Banner Saga t... *(Ch. 34)* — <https://www.gamedeveloper.com/design/the-not-so-simple-process-of-porting-i-the-banner-saga-i-to-game-consoles>
+- **`[R209]`** Game Developer (2016) *(Ch. 05)* — <https://www.gamedeveloper.com/design/the-origins-of-i-fire-emblem-i-shared-in-a-classic-interview-with-its-creator>
+- **`[R210]`** Game Developer, 2019 *(Ch. 17, Ch. 29)* — <https://www.gamedeveloper.com/design/video-how-subset-games-designed-i-into-the-breach-i->
+- **`[R211]`** Game Developer, 2021 *(Ch. 28)* — <https://www.gamedeveloper.com/game-platforms/game-developer-best-of-2021-the-top-10-games-of-the-year>
+- **`[R212]`** Game Developer, 2018 *(Ch. 32)* — <https://www.gamedeveloper.com/game-platforms/road-to-the-igf-subset-games-i-into-the-breach-i->
+- **`[R213]`** Game Developer, 2024 *(Ch. 27, Ch. 28)* — <https://www.gamedeveloper.com/production/wildermyth-developer-worldwalker-games-entering-hibernation->
+- **`[R214]`** Into the Breach Design Postmortem, 2019 *(Ch. 17)* — <https://www.gdcvault.com/play/1025772/-Into-the-Breach-Design>
+- **`[R215]`** Pentadact, 2024 *(Ch. 33)* — <https://www.pentadact.com/>
+- **`[R216]`** Pentadact, 2014 *(Ch. 29)* — <https://www.pentadact.com/2014-12-29-what-works-and-why-invisible-inc/>
+- **`[R217]`** Pentadact, 2017 *(Ch. 29)* — <https://www.pentadact.com/2017-09-14-a-leftfield-solution-to-an-xcom-disaster/>
+- **`[R218]`** Pentadact / Tom Francis (Feb 2018) — Pitch: Tactical Breach Wizards *(Ch. 22, Ch. 24, Ch. 26, Ch. 29 +1)* — <https://www.pentadact.com/2018-02-02-pitch-tactical-breach-wizards/>
+- **`[R219]`** Pentadact, 2023 *(Ch. 32)* — <https://www.pentadact.com/2023-09-16-unitys-trap/>
+- **`[R220]`** Tactical Breach Wizards Is Out! (Aug 2024) *(Ch. 22)* — <https://www.pentadact.com/2024-08-22-tactical-breach-wizards-is-out/>
+- **`[R221]`** 15 Years of Indie Dev In 4 Bits of Advice *(Ch. 22)* — <https://www.pentadact.com/category/games-writing/>
+- **`[R222]`** Unreal Engine *(Ch. 13)* — <https://www.unrealengine.com/blog/xcom-enemy-unknown>
+- **`[R223]`** Unreal Engine, 2020 *(Ch. 28)* — <https://www.unrealengine.com/developer-interviews/gears-tactics-uses-the-gears-formula-brilliantly-to-offer-a-fresh-tactical-experience>
+
+### C. Strategy Wikis, Manuals, Walkthroughs, Forums & Modding Archives (240)
+
+- **`[R224]`** Internet Archive — ZX Spectrum 128K Scenario 7 *(Ch. 04)* — <http://archive.org/details/zx_Laser_Squad_1988_Blade_Software_128K_scenario_7>
+- **`[R225]`** *JA2 v1.13* PBworks Index *(Ch. 08)* — <http://ja2v113.pbworks.com/Mods-and-projects>
+- **`[R226]`** Advance Wars Wiki, 2026 *(Ch. 09)* — <https://advancewars.fandom.com/wiki/Advance_Wars_(game>
+- **`[R227]`** *Jagged Alliance 2 Unofficial Guide PC* *(Ch. 08)* — <https://archive.org/stream/Jagged_Alliance_2_Unofficial_Guide_PC/Jagged_Alliance_2_Unofficial_Guide_PC_djvu.txt>
+- **`[R228]`** *FAQ - Advance Wars By Web* *(Ch. 09)* — <https://awbw.amarriner.com/guide.php>
+- **`[R229]`** *Damage Formula* *(Ch. 09)* — <https://awbw.fandom.com/wiki/Damage_Formula>
+- **`[R230]`** *Units* *(Ch. 09)* — <https://awbw.fandom.com/wiki/Units>
+- **`[R231]`** Battle Brothers Wiki — Combat Mechanics *(Ch. 16, Ch. 25, Ch. 26)* — <https://battlebrothers.fandom.com/wiki/Combat_Mechanics>
+- **`[R232]`** Dev Blog 141: Holy War *(Ch. 16)* — <https://battlebrothers.fandom.com/wiki/Dev_Blog_141:_Holy_War>
+- **`[R233]`** 0, 100)` roll interval unless every boundary interaction (`Crit > Hit`, `Hit > 100... *(Ch. 24)* — <https://battlebrothers.fandom.com/wiki/Hit_Chance>
+- **`[R234]`** Battle Brothers Wiki — Late Game Crises, 2026 *(Ch. 16, Ch. 27)* — <https://battlebrothers.fandom.com/wiki/Late_Game_Crises>
+- **`[R235]`** Battle Brothers Wiki — Legendary Locations *(Ch. 16)* — <https://battlebrothers.fandom.com/wiki/Legendary_locations>
+- **`[R236]`** Battle Brothers Wiki — Morale *(Ch. 16)* — <https://battlebrothers.fandom.com/wiki/Morale>
+- **`[R237]`** Battle Brothers Wiki — Dev Blogs *(Ch. 16)* — <https://battlebrothers.fandom.com/wiki/News_and_Dev_Blogs>
+- **`[R238]`** Battle Brothers Wiki — Orc Warlord *(Ch. 16)* — <https://battlebrothers.fandom.com/wiki/Orc_Warlord>
+- **`[R239]`** Orcs *(Ch. 16)* — <https://battlebrothers.fandom.com/wiki/Orcs>
+- **`[R240]`** Battle Brothers Wiki — Origins *(Ch. 16)* — <https://battlebrothers.fandom.com/wiki/Origins>
+- **`[R241]`** NamuWiki JA2, 2026 *(Ch. 08)* — <https://en.namu.wiki/w/%EC%9E%AC%EA%B8%B0%EB%93%9C%20%EC%96%BC%EB%9D%BC%EC%9D%B4%EC%96%B8%EC%8A%A4%202>
+- **`[R242]`** NamuWiki Stats, 2026 *(Ch. 08)* — <https://en.namu.wiki/w/%EC%9E%AC%EA%B8%B0%EB%93%9C%20%EC%96%BC%EB%9D%BC%EC%9D%B4%EC%96%B8%EC%8A%A4%202/%EB%8A%A5%EB%A0%A5%EC%B9%98>
+- **`[R243]`** NamuWiki, 2026 *(Ch. 12)* — <https://en.namu.wiki/w/Frozen%20Synapse>
+- **`[R244]`** NamuWiki, 2026 *(Ch. 17)* — <https://en.namu.wiki/w/Into%20the%20Breach>
+- **`[R245]`** NamuWiki — Ground Operators & Weapons/Armor Reference *(Ch. 06)* — <https://en.namu.wiki/w/X-COM:%20UFO%20Defense/%EC%A7%80%EC%83%81%20%EB%8C%80%EC%9B%90>
+- **`[R246]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/2016_in_video_games>
+- **`[R247]`** Wikipedia (2026) — Advance Wars *(Ch. 01, Ch. 09, Ch. 36)* — <https://en.wikipedia.org/wiki/Advance_Wars>
+- **`[R248]`** Wikipedia — Akira Senju *(Ch. 19)* — <https://en.wikipedia.org/wiki/Akira_Senju>
+- **`[R249]`** Wikipedia (2026) — Battle Brothers *(Ch. 03, Ch. 16, Ch. 34, Ch. 36)* — <https://en.wikipedia.org/wiki/Battle_Brothers>
+- **`[R250]`** Wikipedia, 2026 *(Ch. 01)* — <https://en.wikipedia.org/wiki/Chaos:_The_Battle_of_Wizards>
+- **`[R251]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Disgaea>
+- **`[R252]`** Wikipedia, 2026 *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Disgaea:_Hour_of_Darkness>
+- **`[R253]`** Wikipedia (2026) — Fig (company) *(Ch. 34)* — <https://en.wikipedia.org/wiki/Fig_(company>
+- **`[R254]`** Wikipedia — `File:Fe3mapscreenshot.png` *(Ch. 05)* — <https://en.wikipedia.org/wiki/File:Fe3mapscreenshot.png>
+- **`[R255]`** Wikipedia — `File:Fire Emblem 1 screenshot.png` *(Ch. 05)* — <https://en.wikipedia.org/wiki/File:Fire_Emblem_1_screenshot.png>
+- **`[R256]`** Wikipedia — `File:GBA Advance Wars.png` *(Ch. 09)* — <https://en.wikipedia.org/wiki/File:GBA_Advance_Wars.png>
+- **`[R257]`** Wikipedia — `File:ZX Laser Squad.png` *(Ch. 04)* — <https://en.wikipedia.org/wiki/File:ZX_Laser_Squad.png>
+- **`[R258]`** *Final Fantasy Tactics* (1997 / *IC* 2025) *(Ch. 01, Ch. 02, Ch. 07, Ch. 36)* — <https://en.wikipedia.org/wiki/Final_Fantasy_Tactics>
+- **`[R259]`** Wikipedia — *Fire Emblem* series *(Ch. 01, Ch. 03, Ch. 05)* — <https://en.wikipedia.org/wiki/Fire_Emblem>
+- **`[R260]`** Wikipedia (2026) — Fire Emblem: Mystery of the Emblem *(Ch. 01, Ch. 03, Ch. 05, Ch. 36)* — <https://en.wikipedia.org/wiki/Fire_Emblem:_Mystery_of_the_Emblem>
+- **`[R261]`** Wikipedia (2026) — Fire Emblem: Shadow Dragon and the Blade of Light *(Ch. 01, Ch. 03, Ch. 05, Ch. 36)* — <https://en.wikipedia.org/wiki/Fire_Emblem:_Shadow_Dragon_and_the_Blade_of_Light>
+- **`[R262]`** Wikipedia, 2026 *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Front_Mission_(video_game>
+- **`[R263]`** Wikipedia (2026) — Frozen Synapse *(Ch. 01, Ch. 02, Ch. 03, Ch. 12 +2)* — <https://en.wikipedia.org/wiki/Frozen_Synapse>
+- **`[R264]`** Wikipedia — HD-2D *(Ch. 19)* — <https://en.wikipedia.org/wiki/HD-2D>
+- **`[R265]`** Wikipedia, 2026 *(Ch. 01)* — <https://en.wikipedia.org/wiki/History_of_games>
+- **`[R266]`** Wikipedia (2026) — Hooded Horse *(Ch. 35)* — <https://en.wikipedia.org/wiki/Hooded_Horse>
+- **`[R267]`** Wikipedia, 2026 *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Incubation:_Time_Is_Running_Out>
+- **`[R268]`** *Into the Breach* (2018 / *AE* 2022) *(Ch. 03, Ch. 17, Ch. 34, Ch. 36)* — <https://en.wikipedia.org/wiki/Into_the_Breach>
+- **`[R269]`** Wikipedia (2026) — Invisible, Inc. *(Ch. 01, Ch. 03, Ch. 14, Ch. 36)* — <https://en.wikipedia.org/wiki/Invisible,_Inc>
+- **`[R270]`** Wikipedia, 2026 *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Jagged_Alliance>
+- **`[R271]`** Wikipedia, 2026 *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Jagged_Alliance_(video_game>
+- **`[R272]`** Wikipedia (2026) — Jagged Alliance 2 *(Ch. 08, Ch. 27, Ch. 36)* — <https://en.wikipedia.org/wiki/Jagged_Alliance_2>
+- **`[R273]`** Wikipedia (2026) — Jagged Alliance 3 *(Ch. 21, Ch. 36)* — <https://en.wikipedia.org/wiki/Jagged_Alliance_3>
+- **`[R274]`** Wikipedia, 2026 *(Ch. 10)* — <https://en.wikipedia.org/wiki/JoWooD>
+- **`[R275]`** Wikipedia — *Julian Gollop* *(Ch. 01, Ch. 04)* — <https://en.wikipedia.org/wiki/Julian_Gollop>
+- **`[R276]`** Wikipedia (2026) — Laser Squad *(Ch. 01, Ch. 03, Ch. 04, Ch. 36)* — <https://en.wikipedia.org/wiki/Laser_Squad>
+- **`[R277]`** Wikipedia, 2026 *(Ch. 01, Ch. 02, Ch. 03)* — <https://en.wikipedia.org/wiki/Laser_Squad_Nemesis>
+- **`[R278]`** Wikipedia — libGDX *(Ch. 18, Ch. 32)* — <https://en.wikipedia.org/wiki/LibGDX>
+- **`[R279]`** Wikipedia, 2026 *(Ch. 01)* — <https://en.wikipedia.org/wiki/List_of_turn-based_tactics_video_games>
+- **`[R280]`** Wikipedia *(Ch. 13)* — <https://en.wikipedia.org/wiki/Long_War_(video_game_mod>
+- **`[R281]`** Wikipedia, 2026 *(Ch. 01)* — <https://en.wikipedia.org/wiki/Man-to-man_wargame>
+- **`[R282]`** Wikipedia (2026) — Marvel's Midnight Suns *(Ch. 01, Ch. 03, Ch. 20, Ch. 24 +3)* — <https://en.wikipedia.org/wiki/Marvel%27s_Midnight_Suns>
+- **`[R283]`** Wikipedia (2026) — Mordheim: City of the Damned *(Ch. 03, Ch. 34)* — <https://en.wikipedia.org/wiki/Mordheim:_City_of_the_Damned>
+- **`[R284]`** Wikipedia, 2026 *(Ch. 31)* — <https://en.wikipedia.org/wiki/Music_of_the_Final_Fantasy_series>
+- **`[R285]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Othercide>
+- **`[R286]`** Wikipedia (2026) — Phoenix Point *(Ch. 34)* — <https://en.wikipedia.org/wiki/Phoenix_Point>
+- **`[R287]`** Wikipedia, 2026 *(Ch. 24)* — <https://en.wikipedia.org/wiki/Prospect_theory>
+- **`[R288]`** Wikipedia, 2026 *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Shining_Force_II>
+- **`[R289]`** Wikipedia (2026) — Silent Storm *(Ch. 01, Ch. 02, Ch. 03, Ch. 10 +1)* — <https://en.wikipedia.org/wiki/Silent_Storm>
+- **`[R290]`** Wikipedia (2026) — Snapshot Games *(Ch. 34)* — <https://en.wikipedia.org/wiki/Snapshot_Games>
+- **`[R291]`** Wikipedia, 2026 *(Ch. 01)* — <https://en.wikipedia.org/wiki/Space_Hulk>
+- **`[R292]`** Wikipedia, 2026 *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Star_Wars_Zero_Company>
+- **`[R293]`** Wikipedia, 2026 *(Ch. 01, Ch. 02, Ch. 03)* — <https://en.wikipedia.org/wiki/SteamWorld_Heist>
+- **`[R294]`** Wikipedia (2026) — Tactical Breach Wizards *(Ch. 01, Ch. 03, Ch. 22, Ch. 36)* — <https://en.wikipedia.org/wiki/Tactical_Breach_Wizards>
+- **`[R295]`** Wikipedia, 2026 *(Ch. 01, Ch. 02, Ch. 03)* — <https://en.wikipedia.org/wiki/Tactical_role-playing_game>
+- **`[R296]`** Wikipedia, 2026 *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Tactics_Ogre:_Let_Us_Cling_Together_(2010_video_game>
+- **`[R297]`** Wikipedia, 2026 *(Ch. 01, Ch. 02, Ch. 03)* — <https://en.wikipedia.org/wiki/The_Banner_Saga>
+- **`[R298]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Trials_of_Fire>
+- **`[R299]`** Wikipedia (2026) — Triangle Strategy *(Ch. 03, Ch. 19, Ch. 36)* — <https://en.wikipedia.org/wiki/Triangle_Strategy>
+- **`[R300]`** Ars Technica / Wikipedia citation cluster *(Ch. 03, Ch. 06, Ch. 27, Ch. 36)* — <https://en.wikipedia.org/wiki/UFO:_Enemy_Unknown>
+- **`[R301]`** Wikipedia, 2026 *(Ch. 32)* — <https://en.wikipedia.org/wiki/Utility_system>
+- **`[R302]`** Wikipedia (2026) — Valkyria Chronicles (video game) *(Ch. 01, Ch. 02, Ch. 03, Ch. 11 +1)* — <https://en.wikipedia.org/wiki/Valkyria_Chronicles_(video_game>
+- **`[R303]`** Wikipedia, 2026 *(Ch. 01)* — <https://en.wikipedia.org/wiki/Wargame>
+- **`[R304]`** Wikipedia, 2026b *(Ch. 25, Ch. 26)* — <https://en.wikipedia.org/wiki/Warhammer_40,000:_Mechanicus>
+- **`[R305]`** Wikipedia (2026) — Wildermyth *(Ch. 03, Ch. 18, Ch. 34, Ch. 36)* — <https://en.wikipedia.org/wiki/Wildermyth>
+- **`[R306]`** Wikipedia, 2026 *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/X-COM:_Terror_from_the_Deep>
+- **`[R307]`** Wikipedia — *XCOM* *(Ch. 01, Ch. 02, Ch. 03, Ch. 06)* — <https://en.wikipedia.org/wiki/XCOM>
+- **`[R308]`** Wikipedia, 2026 *(Ch. 25)* — <https://en.wikipedia.org/wiki/XCOM:_Chimera_Squad>
+- **`[R309]`** Wikipedia (2026) — XCOM: Enemy Unknown *(Ch. 01, Ch. 03, Ch. 13, Ch. 36)* — <https://en.wikipedia.org/wiki/XCOM:_Enemy_Unknown>
+- **`[R310]`** Wikipedia — EW *(Ch. 13)* — <https://en.wikipedia.org/wiki/XCOM:_Enemy_Within>
+- **`[R311]`** Wikipedia (2026) — XCOM 2 *(Ch. 01, Ch. 03, Ch. 15, Ch. 36)* — <https://en.wikipedia.org/wiki/XCOM_2>
+- **`[R312]`** Wikipedia (2026) — XCOM 2: War of the Chosen *(Ch. 15, Ch. 36)* — <https://en.wikipedia.org/wiki/XCOM_2:_War_of_the_Chosen>
+- **`[R313]`** Wikipedia, 2026 *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Xenonauts>
+- **`[R314]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Xenonauts_2>
+- **`[R315]`** Final Fantasy Wiki — *FFT* *(Ch. 07)* — <https://finalfantasy.fandom.com/wiki/Final_Fantasy_Tactics>
+- **`[R316]`** Final Fantasy Wiki Accessories *(Ch. 07)* — <https://finalfantasy.fandom.com/wiki/Final_Fantasy_Tactics_accessories>
+- **`[R317]`** Fire Emblem Wiki — Camus *(Ch. 05)* — <https://fireemblemwiki.org/wiki/Camus>
+- **`[R318]`** Fire Emblem Wiki, 2026 *(Ch. 05)* — <https://fireemblemwiki.org/wiki/Fire_Emblem:_Mystery_of_the_Emblem>
+- **`[R319]`** Fire Emblem Wiki — FE1 *(Ch. 05)* — <https://fireemblemwiki.org/wiki/Fire_Emblem:_Shadow_Dragon_%26_the_Blade_of_Light>
+- **`[R320]`** Fire Emblem Wiki — Gharnef *(Ch. 05)* — <https://fireemblemwiki.org/wiki/Gharnef>
+- **`[R321]`** Fire Emblem Wiki — Gordin *(Ch. 05)* — <https://fireemblemwiki.org/wiki/Gordin>
+- **`[R322]`** Fire Emblem Wiki — Imhullu *(Ch. 05)* — <https://fireemblemwiki.org/wiki/Imhullu>
+- **`[R323]`** fireemblemwiki.org *(Ch. 05)* — <https://fireemblemwiki.org/wiki/Starlight>
+- **`[R324]`** Fire Emblem Wiki, 2026 *(Ch. 01, Ch. 02, Ch. 24)* — <https://fireemblemwiki.org/wiki/True_hit>
+- **`[R325]`** *Advance Wars - CO FAQ* *(Ch. 09)* — <https://gamefaqs.gamespot.com/gba/471043-advance-wars/faqs/14502>
+- **`[R326]`** *Strategy Guide* *(Ch. 08)* — <https://gamefaqs.gamespot.com/pc/197667-jagged-alliance-2/faqs/2542>
+- **`[R327]`** *Strategy Guide* *(Ch. 08)* — <https://gamefaqs.gamespot.com/pc/197667-jagged-alliance-2/faqs/2543>
+- **`[R328]`** GameFAQs — kschang77 PC Strategy Guide (2002) *(Ch. 06)* — <https://gamefaqs.gamespot.com/pc/199362-x-com-ufo-defense/faqs/1825>
+- **`[R329]`** GameFAQs — Destroy the Dam *(Ch. 17)* — <https://gamefaqs.gamespot.com/pc/205477-into-the-breach/faqs/76363/destroy-the-dam>
+- **`[R330]`** GameFAQs — Protect the Train *(Ch. 17)* — <https://gamefaqs.gamespot.com/pc/205477-into-the-breach/faqs/76363/protect-the-train>
+- **`[R331]`** *Silent Storm — Guide and Walkthrough* *(Ch. 10)* — <https://gamefaqs.gamespot.com/pc/557924-silent-storm/faqs/28615>
+- **`[R332]`** GameFAQs — *Laser Squad* PC Strategy Guide (Ny0Cloud, 2002) *(Ch. 04)* — <https://gamefaqs.gamespot.com/pc/565112-laser-squad/faqs/18999>
+- **`[R333]`** GameFAQs, 2026 *(Ch. 21)* — <https://gamefaqs.gamespot.com/pc/921133-jagged-alliance-3/faqs/82009/end-game-slides>
+- **`[R334]`** GameFAQs, 2026 *(Ch. 21)* — <https://gamefaqs.gamespot.com/pc/921133-jagged-alliance-3/faqs/82009/free-mercs>
+- **`[R335]`** Specific Tips & Endgame Slides — Walkthrough & Guide *(Ch. 21)* — <https://gamefaqs.gamespot.com/pc/921133-jagged-alliance-3/faqs/82009/specific-tips>
+- **`[R336]`** FFT Walkthrough *(Ch. 07)* — <https://gamefaqs.gamespot.com/ps/197339-final-fantasy-tactics/faqs/30113>
+- **`[R337]`** *Final Fantasy Tactics — Battle Mechanics Guide (BMG)* *(Ch. 07)* — <https://gamefaqs.gamespot.com/ps/197339-final-fantasy-tactics/faqs/3876>
+- **`[R338]`** GameFAQs — Csabi_B PS1 Strategy Guide (2020) *(Ch. 06)* — <https://gamefaqs.gamespot.com/ps/572590-x-com-ufo-defense/faqs/40413>
+- **`[R339]`** GameFAQs PS3 Guide, 2009 *(Ch. 11)* — <https://gamefaqs.gamespot.com/ps3/942165-valkyria-chronicles/faqs/54860>
+- **`[R340]`** Mission 06: Barious Desert *(Ch. 11)* — <https://gamefaqs.gamespot.com/ps4/183291-valkyria-chronicles-remastered/faqs/75966/mission-06-battle-of-barious-desert>
+- **`[R341]`** Mission 07: Desert Duel with Maximillian *(Ch. 11)* — <https://gamefaqs.gamespot.com/ps4/183291-valkyria-chronicles-remastered/faqs/75966/mission-07-desert-duel-with-maximillian>
+- **`[R342]`** Mission 14: Showdown at Naggiar 2 *(Ch. 11)* — <https://gamefaqs.gamespot.com/ps4/183291-valkyria-chronicles-remastered/faqs/75966/mission-14-showdown-at-naggiar-2>
+- **`[R343]`** Mission 18B: Final Showdown *(Ch. 11)* — <https://gamefaqs.gamespot.com/ps4/183291-valkyria-chronicles-remastered/faqs/75966/mission-18b-final-showdown>
+- **`[R344]`** *Valkyria Chronicles Remastered Walkthrough & Guide* *(Ch. 11)* — <https://gamefaqs.gamespot.com/ps4/183291-valkyria-chronicles-remastered/faqs/75966/walkthrough>
+- **`[R345]`** GameFAQs — just_call_me_ash, 2026 *(Ch. 07)* — <https://gamefaqs.gamespot.com/psp/937312-final-fantasy-tactics-the-war-of-the-lions/faqs/76070/riovanes-castle-keep-31>
+- **`[R346]`** GameFAQs, 2023 *(Ch. 26)* — <https://gamefaqs.gamespot.com/switch/313526-triangle-strategy/faqs/79838/principle-of-combat>
+- **`[R347]`** GameFAQs — Golden Path *(Ch. 19)* — <https://gamefaqs.gamespot.com/switch/313526-triangle-strategy/faqs/79871/the-golden-path>
+- **`[R348]`** GameFAQs Reviews *(Ch. 19)* — <https://gamefaqs.gamespot.com/switch/313526-triangle-strategy/reviews>
+- **`[R349]`** Islands Wiki *(Ch. 17)* — <https://intothebreach.fandom.com/Islands?cb=3323&mobileaction=toggle_view_desktop>
+- **`[R350]`** Volcanic Hive Wiki *(Ch. 17)* — <https://intothebreach.fandom.com/wiki/Volcanic_Hive?title=Volcanic_Hive&mobileaction=toggle_view_desktop>
+- **`[R351]`** Wiki — Alarm Levels *(Ch. 14)* — <https://invisibleinc-archive.fandom.com/wiki/Alarm_Level>
+- **`[R352]`** Wiki — Monst3r *(Ch. 14)* — <https://invisibleinc-archive.fandom.com/wiki/Monst3r>
+- **`[R353]`** Wiki — Alarm Levels Fandom *(Ch. 14)* — <https://invisibleinc.fandom.com/wiki/Alarm_Levels>
+- **`[R354]`** Wiki — Cycle *(Ch. 14)* — <https://invisibleinc.fandom.com/wiki/Cycle>
+- **`[R355]`** Wiki — Daemons *(Ch. 14)* — <https://invisibleinc.fandom.com/wiki/Daemons>
+- **`[R356]`** Wiki — Decker *(Ch. 14)* — <https://invisibleinc.fandom.com/wiki/Decker>
+- **`[R357]`** Wiki — Enemies *(Ch. 14)* — <https://invisibleinc.fandom.com/wiki/Enemies>
+- **`[R358]`** Wiki — Internationale *(Ch. 14)* — <https://invisibleinc.fandom.com/wiki/Internationale>
+- **`[R359]`** Wiki — Interrogation Room *(Ch. 14)* — <https://invisibleinc.fandom.com/wiki/Interrogation_Room>
+- **`[R360]`** *JA2-Stracciatella* Official Site *(Ch. 08)* — <https://ja2-stracciatella.github.io/>
+- **`[R361]`** JA2-Stracciatella History, 2025 *(Ch. 08)* — <https://ja2-stracciatella.github.io/history/>
+- **`[R362]`** JA2-Stracciatella (Oct 2025) — Release 0.22 News Archive *(Ch. 35)* — <https://ja2-stracciatella.github.io/news/>
+- **`[R363]`** Jagged Alliance Wiki — Arulco Mines, 2026 *(Ch. 27)* — <https://jaggedalliance.fandom.com/wiki/Arulco_Mines>
+- **`[R364]`** Jagged Alliance Wiki, 2026 *(Ch. 01, Ch. 03)* — <https://jaggedalliance.fandom.com/wiki/Jagged_Alliance_2>
+- **`[R365]`** Jagged Alliance Wiki, 2026 *(Ch. 01, Ch. 02, Ch. 03, Ch. 21)* — <https://jaggedalliance.fandom.com/wiki/Jagged_Alliance_3>
+- **`[R366]`** Jagged Alliance Wiki: Skills (stats) *(Ch. 08)* — <https://jaggedalliance.fandom.com/wiki/Skills_(stats>
+- **`[R367]`** Silent Storm Wiki, 2026 *(Ch. 10)* — <https://silent-storm.fandom.com/wiki/Berger%27s_Factory>
+- **`[R368]`** Silent Storm Wiki: Items, 2026 *(Ch. 10)* — <https://silent-storm.fandom.com/wiki/Items>
+- **`[R369]`** *Weapons* *(Ch. 10)* — <https://silent-storm.fandom.com/wiki/Weapons>
+- **`[R370]`** *Advance Wars/COs* *(Ch. 09)* — <https://strategywiki.org/wiki/Advance_Wars/COs>
+- **`[R371]`** TBW Wiki, 2026 *(Ch. 22)* — <https://tactical-breach-wizards.fandom.com/wiki/Tactical_Breach_Wizards>
+- **`[R372]`** Triangle Strategy Wiki, 2026 *(Ch. 19, Ch. 26)* — <https://triangle-strategy.fandom.com/wiki/Battle>
+- **`[R373]`** Chapter XVII Part II *(Ch. 19)* — <https://triangle-strategy.fandom.com/wiki/Chapter_XVII,_Part_II:_Of_Lords_and_Lineages/Script>
+- **`[R374]`** Triangle Strategy Wiki — Ch. XVIII *(Ch. 19)* — <https://triangle-strategy.fandom.com/wiki/Chapter_XVIII,_Part_II:_Bound_by_Sorrow>
+- **`[R375]`** Chapter XVIII From the Abyss *(Ch. 19)* — <https://triangle-strategy.fandom.com/wiki/Chapter_XVIII:_From_the_Abyss/Script>
+- **`[R376]`** Triangle Strategy Wiki — Conviction *(Ch. 19)* — <https://triangle-strategy.fandom.com/wiki/Conviction>
+- **`[R377]`** Triangle Strategy Wiki — Quietus *(Ch. 19)* — <https://triangle-strategy.fandom.com/wiki/Quietus>
+- **`[R378]`** tvtropes.org *(Ch. 05)* — <https://tvtropes.org/pmwiki/pmwiki.php/Characters/FireEmblemArchaneaSeriesRecurring>
+- **`[R379]`** TV Tropes — Archanea War of Shadows Characters *(Ch. 05)* — <https://tvtropes.org/pmwiki/pmwiki.php/Characters/FireEmblemArchaneaSeriesWarOfShadows>
+- **`[R380]`** tvtropes.org *(Ch. 05)* — <https://tvtropes.org/pmwiki/pmwiki.php/Characters/FireEmblemShadowDragonAndTheBladeOfLightPlayableCharacters>
+- **`[R381]`** Characters/Vek Reference *(Ch. 17)* — <https://tvtropes.org/pmwiki/pmwiki.php/Characters/IntoTheBreach>
+- **`[R382]`** TV Tropes, 2024 *(Ch. 22)* — <https://tvtropes.org/pmwiki/pmwiki.php/Characters/TacticalBreachWizards>
+- **`[R383]`** TV Tropes *(Ch. 13)* — <https://tvtropes.org/pmwiki/pmwiki.php/Characters/XComEnemyUnknown>
+- **`[R384]`** TV Tropes, 2026 *(Ch. 16)* — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/BattleBrothers>
+- **`[R385]`** TV Tropes / Wiki Mechanics, 2022–2026 *(Ch. 20)* — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/MarvelsMidnightSuns>
+- **`[R386]`** *Silent Storm (Video Game)* *(Ch. 10)* — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/SilentStorm>
+- **`[R387]`** TV Tropes, 2024 *(Ch. 22)* — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TacticalBreachWizards>
+- **`[R388]`** TV Tropes — Wildermyth *(Ch. 18)* — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/Wildermyth>
+- **`[R389]`** TV Tropes — X-COM *(Ch. 06)* — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/XCom>
+- **`[R390]`** TV Tropes — *X-COM: UFO Defense* *(Ch. 06)* — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/XComUFODefense>
+- **`[R391]`** Valkyria Wiki: Action Points, 2026 *(Ch. 11)* — <https://valkyria.fandom.com/wiki/Action_Points>
+- **`[R392]`** Valkyria Wiki, 2026 *(Ch. 26)* — <https://valkyria.fandom.com/wiki/BLiTZ_System>
+- **`[R393]`** Valkyria Wiki — CP, 2026 *(Ch. 25)* — <https://valkyria.fandom.com/wiki/Command_Point>
+- **`[R394]`** Valkyria Wiki — Orders, 2026 *(Ch. 11, Ch. 25)* — <https://valkyria.fandom.com/wiki/Orders>
+- **`[R395]`** Video Game Sales Wiki, 2026 *(Ch. 09)* — <https://vgsales.fandom.com/wiki/Wars>
+- **`[R396]`** Wars Wiki, 2026 *(Ch. 09)* — <https://warswiki.org/wiki/Sturm>
+- **`[R397]`** *The Final Battle!* *(Ch. 09)* — <https://warswiki.org/wiki/The_Final_Battle!>
+- **`[R398]`** Fandom, 2018 *(Ch. 28)* — <https://www.fandom.com/articles/valkyria-chronicles-4-review>
+- **`[R399]`** Reddit r/BattleBrothers, 2024 *(Ch. 24)* — <https://www.reddit.com/r/BattleBrothers/comments/1ecc8rx/please_help_me_not_suck/>
+- **`[R400]`** Reddit r/BattleBrothers, 2026 *(Ch. 27)* — <https://www.reddit.com/r/BattleBrothers/comments/1sr3ol5/can_someone_explain_how_this_game_economy_is/>
+- **`[R401]`** Reddit r/BattleBrothers, 2018 *(Ch. 27)* — <https://www.reddit.com/r/BattleBrothers/comments/9tk012/dev_blog_110_more_things_battle_brothers/>
+- **`[R402]`** Reddit / r/Battletechgame, 2018 *(Ch. 02, Ch. 03)* — <https://www.reddit.com/r/Battletechgame/comments/8gav8n/tohit_chances_as_displayed_are_not_legitimate/>
+- **`[R403]`** Reddit r/FE_Fortunes_Weave, 2026 *(Ch. 24)* — <https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xdolwo/definitely_something_is_wrong_with_hit_rates/>
+- **`[R404]`** r/finalfantasytactics Zodiac Guide *(Ch. 07)* — <https://www.reddit.com/r/finalfantasytactics/comments/1lk9ftt/simplifying_the_zodiac_system/>
+- **`[R405]`** r/finalfantasytactics Newbie Guide *(Ch. 07)* — <https://www.reddit.com/r/finalfantasytactics/comments/bxv1f1/the_newbie_guide_a_resource_for_brand_new_players/>
+- **`[R406]`** Reddit Dorter Thread *(Ch. 07)* — <https://www.reddit.com/r/finalfantasytactics/comments/lalnzp/where_underleveled_generic_units_go_to_die/>
+- **`[R407]`** Reddit r/fireemblem, 2026 *(Ch. 24)* — <https://www.reddit.com/r/fireemblem/comments/1wr6pol/early_testing_of_fortunes_weaves_hit_calculation/>
+- **`[R408]`** Reddit r/gamedev, 2023 *(Ch. 32)* — <https://www.reddit.com/r/gamedev/comments/10e6qg7/matthew_davis_explains_into_the_breachs_ai_google/>
+- **`[R409]`** Reddit r/Hoplite *(Ch. 17)* — <https://www.reddit.com/r/Hoplite/comments/bqelwk/hoplite_shoutout_in_matthew_daviss_gdc_talk_into/>
+- **`[R410]`** r/IntoTheBreach, 2023 *(Ch. 17)* — <https://www.reddit.com/r/IntoTheBreach/comments/16eya59/into_the_breach_daily_discussion_conveyors_63292/>
+- **`[R411]`** r/IntoTheBreach, 2023 *(Ch. 17)* — <https://www.reddit.com/r/IntoTheBreach/comments/18tkcsc/into_the_breach_daily_discussion_old_earth_dam/>
+- **`[R412]`** r/IntoTheBreach, 2026 *(Ch. 17)* — <https://www.reddit.com/r/IntoTheBreach/comments/1vb3x2b/best_and_worst_kind_of_mission/>
+- **`[R413]`** r/IntoTheBreach, 2018 *(Ch. 17)* — <https://www.reddit.com/r/IntoTheBreach/comments/82e428/discussion_pilot_grid_defence_bonus_sucks/>
+- **`[R414]`** r/IntoTheBreach, 2018 *(Ch. 17)* — <https://www.reddit.com/r/IntoTheBreach/comments/a5pdpq/question_flying_question/>
+- **`[R415]`** GDC 2019 / r/IntoTheBreach *(Ch. 17)* — <https://www.reddit.com/r/IntoTheBreach/comments/bj5bjw/gdc_into_the_breach_design_postmortem_media/>
+- **`[R416]`** Reddit r/JaggedAlliance, 2023 *(Ch. 24)* — <https://www.reddit.com/r/JaggedAlliance/comments/168jys4/i_want_to_buy_jagged_alliance_3_but_it_depends_on/>
+- **`[R417]`** r/JRPG 2025 Thread *(Ch. 07)* — <https://www.reddit.com/r/JRPG/comments/1nvblie/im_playing_final_fantasy_tactics_for_the_first/>
+- **`[R418]`** Reddit r/pcgaming, 2023 *(Ch. 31)* — <https://www.reddit.com/r/pcgaming/comments/157njx9/jagged_alliance_3_has_become_haemimont_games_most/>
+- **`[R419]`** Julian Gollop *Phoenix Point* AMA (2017) *(Ch. 06)* — <https://www.reddit.com/r/PhoenixPoint/comments/60tn6x/i_am_the_designer_of_xcom_and_phoenix_point_ask/>
+- **`[R420]`** r/TriangleStrategy, 2023 *(Ch. 19)* — <https://www.reddit.com/r/TriangleStrategy/comments/13obta2/stacking_buffs/>
+- **`[R421]`** Character Tier List, 2022 *(Ch. 19)* — <https://www.reddit.com/r/TriangleStrategy/comments/tjphdr/character_tier_list_viability_discussion_spoilers/>
+- **`[R422]`** Smithy Upgrade Math, 2022 *(Ch. 19)* — <https://www.reddit.com/r/TriangleStrategy/comments/u5qlo8/guide_exact_values_for_weapon_upgrades_at_the/>
+- **`[R423]`** r/TriangleStrategy, 2022 *(Ch. 19)* — <https://www.reddit.com/r/TriangleStrategy/comments/urthhp/what_hints_are_there_regarding_the_necessary/>
+- **`[R424]`** Reddit r/valkyria, 2025 *(Ch. 25)* — <https://www.reddit.com/r/valkyria/comments/1lhwodt/does_valkyria_chronicles_need_to_rethink_its_turn/>
+- **`[R425]`** r/wildermyth, 2023 *(Ch. 18)* — <https://www.reddit.com/r/wildermyth/comments/10e0unn/wildermyth_2023_the_most_effective_builds_ive/>
+- **`[R426]`** Reddit `r/wildermyth`, 2021 *(Ch. 18)* — <https://www.reddit.com/r/wildermyth/comments/po3vk1/cant_beat_tragic_hero_difficulty_help/>
+- **`[R427]`** Reddit r/Xcom, 2012 *(Ch. 26)* — <https://www.reddit.com/r/Xcom/comments/15218w/this_makes_absolutely_no_sense_somebody_please/>
+- **`[R428]`** Reddit / r/Xcom, 2024 *(Ch. 02)* — <https://www.reddit.com/r/Xcom/comments/1durnns/why_is_xcom_the_only_game_with_a_bs_rng_reputation/>
+- **`[R429]`** Reddit r/Xcom, 2013 *(Ch. 26)* — <https://www.reddit.com/r/Xcom/comments/1s7gs8/new_guy_entire_squad_misses_their_shots_aliens/>
+- **`[R430]`** Reddit r/Xcom, 2014 *(Ch. 27)* — <https://www.reddit.com/r/Xcom/comments/1x39ia/xcoms_reverse_difficulty_curve_and_some_ideas/>
+- **`[R431]`** r/Xcom — Damage & Armor Formula Breakdown (0–200% roll, degradation math) *(Ch. 06)* — <https://www.reddit.com/r/Xcom/comments/2xyzuv/ufo_defense_im_trying_out_the_original_xcom_and/>
+- **`[R432]`** Reddit r/Xcom, 2015 *(Ch. 26)* — <https://www.reddit.com/r/Xcom/comments/3xcjtt/can_we_take_a_moment_to_appreciate_xcom_2s_line/>
+- **`[R433]`** Reddit r/Xcom, 2016a *(Ch. 25)* — <https://www.reddit.com/r/Xcom/comments/41utly/jake_solomon_on_twitter_rip_concealment_ambush/>
+- **`[R434]`** r/Xcom `DefaultGameCore.ini` Audit *(Ch. 15)* — <https://www.reddit.com/r/Xcom/comments/45279h/heres_how_weapon_accuracy_and_damage_works/>
+- **`[R435]`** Reddit r/Xcom, 2016b *(Ch. 24)* — <https://www.reddit.com/r/Xcom/comments/45aac0/psa_crit_mechanics_changed_in_xcom2_50_hit_50/>
+- **`[R436]`** Reddit r/Xcom, 2016a *(Ch. 24)* — <https://www.reddit.com/r/Xcom/comments/45pyms/can_someone_break_down_the_differences_in_the/>
+- **`[R437]`** Reddit r/Xcom, 2016c *(Ch. 24)* — <https://www.reddit.com/r/Xcom/comments/47tvvi/a_comprehensive_and_hopefully_accessible_guide_to/>
+- **`[R438]`** Reddit r/Xcom, 2017 *(Ch. 24)* — <https://www.reddit.com/r/Xcom/comments/5otoft/lw2_visualization_of_how_hit_chance_crit_chance/>
+- **`[R439]`** Reddit r/Xcom, 2018 *(Ch. 27)* — <https://www.reddit.com/r/Xcom/comments/856066/the_reverse_difficulty_curve_of_xcom_2/>
+- **`[R440]`** r/Xcom — Chryssalid Comparison (1994 vs. Modern) *(Ch. 06)* — <https://www.reddit.com/r/Xcom/comments/w9q0io/chryssalid_comparison/>
+- **`[R441]`** r/XCOM2 Tips *(Ch. 15)* — <https://www.reddit.com/r/XCOM2/comments/1fwqkck/sixty_hours_logged_not_a_single_blacksite/>
+- **`[R442]`** Reddit r/XCOM2, 2025 *(Ch. 26)* — <https://www.reddit.com/r/XCOM2/comments/1oerz3g/soldier_a_sees_enemy_behind_cover_soldier_b/>
+- **`[R443]`** Reddit r/XCOM2, 2016 *(Ch. 24)* — <https://www.reddit.com/r/XCOM2/comments/452yeb/some_useful_maths_for_xcom_2/>
+- **`[R444]`** Reddit r/XCOM2, 2021 *(Ch. 25)* — <https://www.reddit.com/r/XCOM2/comments/pzg70f/why_are_the_turn_timers_so_hated/>
+- **`[R445]`** XCOM Archive, 2026 *(Ch. 29)* — <https://xcom-archive.fandom.com/wiki/Operation_Devil%27s_Moon>
+- **`[R446]`** XCOM Wiki — Blacksite *(Ch. 15)* — <https://xcom.fandom.com/wiki/ADVENT_Blacksite_Assault>
+- **`[R447]`** XCOM Wiki — Alien Fortress Assault *(Ch. 15)* — <https://xcom.fandom.com/wiki/Alien_Fortress_Assault>
+- **`[R448]`** XCOM Wiki — Geoscape, 2026 *(Ch. 27)* — <https://xcom.fandom.com/wiki/Geoscape>
+- **`[R449]`** XCOM Wiki, 2026 *(Ch. 29)* — <https://xcom.fandom.com/wiki/Operation_Devil%27s_Moon>
+- **`[R450]`** XCOM Wiki, 2026 *(Ch. 29)* — <https://xcom.fandom.com/wiki/Operation_Gatecrasher_(Sabotage_ADVENT_Monument,_XCOM_2>
+- **`[R451]`** XCOM Wiki, 2026 *(Ch. 24)* — <https://xcom.fandom.com/wiki/PC_Tweaks_(XCOM:_Enemy_Unknown>
+- **`[R452]`** XCOM Wiki — Satellite *(Ch. 13)* — <https://xcom.fandom.com/wiki/Satellite>
+- **`[R453]`** XCOM Wiki — Site Recon *(Ch. 13)* — <https://xcom.fandom.com/wiki/Site_Recon>
+- **`[R454]`** XCOM Wiki — Soldier *(Ch. 15)* — <https://xcom.fandom.com/wiki/Soldier_(XCOM_2>
+- **`[R455]`** XCOM Wiki — Temple Ship Assault *(Ch. 13)* — <https://xcom.fandom.com/wiki/Temple_Ship_Assault>
+- **`[R456]`** XCOM Wiki — The Chosen *(Ch. 15)* — <https://xcom.fandom.com/wiki/The_Chosen>
+- **`[R457]`** The Lost *(Ch. 15)* — <https://xcom.fandom.com/wiki/The_Lost>
+- **`[R458]`** XCOM Wiki — The Volunteer *(Ch. 13)* — <https://xcom.fandom.com/wiki/The_Volunteer>
+- **`[R459]`** XCOM Wiki — The Warlock *(Ch. 15)* — <https://xcom.fandom.com/wiki/The_Warlock>
+- **`[R460]`** XCOM Wiki — Tired/Shaken, 2026 *(Ch. 15, Ch. 27)* — <https://xcom.fandom.com/wiki/Tired_or_shaken_(War_of_the_Chosen>
+- **`[R461]`** XCOM Wiki (Fandom) — Difficulty Bug, XComUtil & OpenXcom *(Ch. 06)* — <https://xcom.fandom.com/wiki/XCOM:_UFO_Defense>
+- **`[R462]`** XCOM Wiki — Base Defense *(Ch. 13)* — <https://xcom.fandom.com/wiki/XCOM_Base_Defense>
+- **`[R463]`** XCOM Wiki — HQ, 2026 *(Ch. 27)* — <https://xcom.fandom.com/wiki/XCOM_Headquarters>
+
+### D. Critical Reviews, Journalism & Retrospective Features (258)
+
+- **`[R464]`** FS Wiki — Game Modes *(Ch. 12)* — <http://fs.error420.com/#!/page/game-modes.md>
+- **`[R465]`** FS Wiki — Turns *(Ch. 12)* — <http://fs.error420.com/#!/page/turns.md>
+- **`[R466]`** FS Wiki *(Ch. 12)* — <http://fs.error420.com/#!/page/unit-types.md>
+- **`[R467]`** *X-COM: UFO Defense vs. XCOM: Enemy Unknown* (PDF) *(Ch. 06)* — <http://www.fdg2014.org/papers/fdg2014_paper_04.pdf>
+- **`[R468]`** Roguelike Radio, 2015 *(Ch. 29)* — <http://www.roguelikeradio.com/2015/12/episode-111-invisible-inc.html>
+- **`[R469]`** JA2 v1.13 Docs, 2026 *(Ch. 32)* — <https://1dot13.github.io/documentation/>
+- **`[R470]`** AEL Data, 2024 *(Ch. 28)* — <https://aeldata.com/guide-to-designing-for-color-blind-users/>
+- **`[R471]`** AI Game Dev, 2026b *(Ch. 32)* — <https://ai-game.dev/blog/steam-ai-generated-content-disclosure>
+- **`[R472]`** AI Game Dev, 2026a *(Ch. 32)* — <https://ai-game.dev/blog/unity-pricing-unreal-royalties-2026>
+- **`[R473]`** Alconost, 2026 *(Ch. 33)* — <https://alconost.com/en/blog/localization-cost>
+- **`[R474]`** Amiga Hall of Light (#835) *(Ch. 04)* — <https://amiga.abime.net/835>
+- **`[R475]`** App Radar, 2026 *(Ch. 32)* — <https://appradar.com/blog/mobile-game-engines-development-platforms>
+- **`[R476]`** arXiv:2612.05164, 2026 *(Ch. 17)* — <https://arxiv.org/html/2612.05164>
+- **`[R477]`** Srivastava & Surana, arXiv 2020 *(Ch. 32)* — <https://arxiv.org/pdf/2009.08807>
+- **`[R478]`** Automaton Media, 2022 *(Ch. 28)* — <https://automaton-media.com/en/news/20220525-12833/>
+- **`[R479]`** BAI Gaming — FE1 Official English Guide Walkthrough *(Ch. 05)* — <https://bai-gaming.com/guides/fire-emblem-shadow-dragon-and-the-blade-of-light-official-english-guide/>
+- **`[R480]`** ComicBook.com, 2023 *(Ch. 01, Ch. 03)* — <https://comicbook.com/gaming/news/marvel-midnight-suns-game-firaxis-layoffs/>
+- **`[R481]`** D6 Combat, 2024 *(Ch. 01)* — <https://d6combat.com/the-joy-of-space-hulk/>
+- **`[R482]`** Embracer Group, 2024 *(Ch. 21)* — <https://embracer.com/wp-content/uploads/2024/02/Embracer-Group-publishes-Interim-Report-Q3-October-December-2023-NET-SALES-INCREASED-BY-4-TO-SEK-12050-MILLION-240215.pdf>
+- **`[R483]`** Midnight Suns Gameplay — New Turn-Based RPG/TCG *(Ch. 20)* — <https://fextralife.com/midnight-suns-gameplay-new-turn-based-rpg-tcg/>
+- **`[R484]`** Fextralife PC Beginner Guide (2022) *(Ch. 19)* — <https://fextralife.com/triangle-strategy-beginner-guide-pc-release/>
+- **`[R485]`** Snapshot Games Forums, 2020a *(Ch. 24, Ch. 25, Ch. 26)* — <https://forums.snapshotgames.com/t/a-comprehensive-guide-for-playing-phoenix-point-or-an-attempt-at-one/10188>
+- **`[R486]`** Snapshot Games Forums, 2020b *(Ch. 24)* — <https://forums.snapshotgames.com/t/a-comprehensive-guide-for-playing-phoenix-point-or-an-attempt-at-one/10188?page=2>
+- **`[R487]`** Snapshot Games Forums — *Laser Squad 3* trivia thread (2018) *(Ch. 04)* — <https://forums.snapshotgames.com/t/trivia-we-could-call-pp-laser-squad-3/1217>
+- **`[R488]`** FundMomentum (May 2026) — Griffin Gaming Partners \$100M SOF Fund Led by Tim Bender *(Ch. 35)* — <https://fundmomentum.vc/blog/griffin-gaming-partners-special-opportunities-fund-100m-tim-bender-hooded-horse-2026>
+- **`[R489]`** Gamecity Hamburg, 2026 *(Ch. 33)* — <https://gamecity-hamburg.de/news/hamburg-based-overhype-studios-release-menace-in-early-access/>
+- **`[R490]`** GameMarketer, 2026 *(Ch. 33)* — <https://gamemarketer.gg/game/1265820-fights-in-tight-spaces>
+- **`[R491]`** gamemarketer.gg/game/98200-frozen-synapse *(Ch. 12)* — <https://gamemarketer.gg/game/98200-frozen-synapse>
+- **`[R492]`** Nystrom, 2014 *(Ch. 32)* — <https://gameprogrammingpatterns.com/command.html>
+- **`[R493]`** GamesBeat, 2012 *(Ch. 31)* — <https://gamesbeat.com/xcom-enemy-unknown-interview/>
+- **`[R494]`** GamesBeat, 2013 *(Ch. 33)* — <https://gamesbeat.com/xcom-enemy-unknown-leads-publisher-take-two-to-strong-fiscal-third-quarter/>
+- **`[R495]`** Game World Observer, 2023 *(Ch. 33)* — <https://gameworldobserver.com/2023/08/17/embracer-group-almost-1-billion-revenue-q1-profit>
+- **`[R496]`** Grid Power StackExchange *(Ch. 17)* — <https://gaming.stackexchange.com/questions/329736/what-happens-when-you-overpower-the-grid>
+- **`[R497]`** GamingBolt, 2015 *(Ch. 28)* — <https://gamingbolt.com/invisible-inc-interview-procedurally-generated-spy-noir-and-ps4-plans>
+- **`[R498]`** GamingBolt, 2023 *(Ch. 33)* — <https://gamingbolt.com/marvels-midnight-suns-didnt-sell-well-despite-critical-success-take-two-ceo>
+- **`[R499]`** GeekDad Review (Mar 2022) *(Ch. 19)* — <https://geekdad.com/2022/03/three-sides-to-every-story-geekdad-reviews-triangle-strategy-for-the-nintendo-switch/>
+- **`[R500]`** Gemelog Basics *(Ch. 17)* — <https://gemelog.jp/en/games/into-the-breach/basics/>
+- **`[R501]`** Generalist Programmer, 2025 *(Ch. 31)* — <https://generalistprogrammer.com/game-audio-development>
+- **`[R502]`** GlyphShuffle, 2026 *(Ch. 24)* — <https://glyphshuffle.com/blog/best-tactical-deckbuilders-positioning>
+- **`[R503]`** Goomba Stomp — *Shadow Dragon* DS Retrospective (2021) *(Ch. 05)* — <https://goombastomp.com/fire-emblem-shadow-dragon-retrospective/>
+- **`[R504]`** Groupees, 2026 *(Ch. 01, Ch. 03)* — <https://groupees.com/game/battletech>
+- **`[R505]`** University of Gothenburg Archive *(Ch. 01, Ch. 02, Ch. 03, Ch. 06)* — <https://gup.ub.gu.se/file/128206>
+- **`[R506]`** hookshotchargebeamrevive.wordpress.com *(Ch. 05)* — <https://hookshotchargebeamrevive.wordpress.com/2022/11/14/history-of-the-emblem-chapter-1-marth/>
+- **`[R507]`** iGame Magazine (Dec 29, 2026) — 2027 update tease *(Ch. 07)* — <https://igamemag.com/final-fantasy-tactics-ivalice-chronicles-new-content/>
+- **`[R508]`** iGameMag (Nov 2026) — Steam Hardware Survey November 2026 Language Breakdown *(Ch. 35)* — <https://igamemag.com/steam-hardware-survey-november-2026/>
+- **`[R509]`** 2025 IGF Finalists & Winners Archive *(Ch. 22)* — <https://igf.com/archive-2025/>
+- **`[R510]`** Indie Maker List, 2026 *(Ch. 24)* — <https://indiemakerlist.com/p/tom-francis/>
+- **`[R511]`** IndieRPGs, 2014 *(Ch. 03)* — <https://indierpgs.com/2014/12/old-release-hoplite/>
+- **`[R512]`** IndieWolverine (2026) — The Definitive Guide to Steam Wishlists (2027 Edition) *(Ch. 33, Ch. 34, Ch. 35)* — <https://indiewolverine.com/steam-wishlists-guide/>
+- **`[R513]`** Insider Gaming (Oct 2026) — Every Video Game Studio That Has Shut Down in 2026 *(Ch. 34)* — <https://insider-gaming.com/video-game-studios-shut-down-2026/>
+- **`[R514]`** InvestGame, 2026 *(Ch. 33)* — <https://investgame.net/news/reforged-studios-mep-capital-backs-30m-platform-build-in-independent-gaming/>
+- **`[R515]`** iXBT.games, 2026 *(Ch. 26)* — <https://ixbt.games/en/news/2026/02/16/spustia-23-goda-v-seti-opublikovali-isxodniki-rossiiskoi-taktiki-silent-storm-ot-nival.html>
+- **`[R516]`** *JA2 v1.13* Mercenary Database *(Ch. 08)* — <https://ja2.aufdemsofa.ch/>
+- **`[R517]`** Jen Herron Dev Blog, 2020 *(Ch. 25)* — <https://jenherrondev.com/gears-tactics>
+- **`[R518]`** JobVFX — Overhype *(Ch. 16)* — <https://jobvfx.com/studios/overhype-studios>
+- **`[R519]`** Just Voices Agency, 2026 *(Ch. 31)* — <https://justvoicesagency.com/four-just-voices-artists-feature-in-menace-out-now/>
+- **`[R520]`** Kotaku, 2013 *(Ch. 31)* — <https://kotaku.com/even-the-people-behind-fire-emblem-hit-reset-when-somet-465971876>
+- **`[R521]`** Kotaku — Top 10 Hardest Battles (Oct 2025) *(Ch. 07)* — <https://kotaku.com/final-fantasy-tactics-guide-battles-tips-wiegraf-dorter-lionel-rafa-2000636157>
+- **`[R522]`** Kotaku, Mar 2019 *(Ch. 17)* — <https://kotaku.com/the-creators-of-into-the-breach-came-very-close-to-givi-1833498295>
+- **`[R523]`** Kotaku, 2012 *(Ch. 31)* — <https://kotaku.com/the-music-monkeys-and-gardening-tools-that-make-xcoms-5951004>
+- **`[R524]`** KTH DiVA, 2023 *(Ch. 31)* — <https://kth.diva-portal.org/smash/get/diva2:1800439/FULLTEXT01.pdf>
+- **`[R525]`** Laser Squad Manual, 1988/1989 *(Ch. 04)* — <https://lasersquad.org.uk/LaserSquadManual.html>
+- **`[R526]`** Magma Fortress, 2026 *(Ch. 01, Ch. 03)* — <https://magmafortress.com/hoplite>
+- **`[R527]`** Markan, 2026 *(Ch. 22)* — <https://markan.games/games/1043810-tactical-breach-wizards/>
+- **`[R528]`** Markan, 2026 *(Ch. 21)* — <https://markan.games/games/1084160-jagged-alliance-3/>
+- **`[R529]`** Markus Junnikkala, 2024 *(Ch. 31)* — <https://markusjunnikkala.com/captivate-podcast/pkt/>
+- **`[R530]`** Mashable ME, 2022 *(Ch. 30)* — <https://me.mashable.com/tech/17702/netflix-games-brings-a-new-mobile-exclusive-game-called-into-the-breach>
+- **`[R531]`** MonsterCritic *(Ch. 19)* — <https://monstercritic.com/games/triangle-strategy-463>
+- **`[R532]`** Instant Gaming, 2025 *(Ch. 01, Ch. 03)* — <https://news.instant-gaming.com/en/articles/15032-final-fantasy-tactics-the-ivalice-chronicles-gets-great-scores>
+- **`[R533]`** GameDiscoverCo (Jan 2024) — Pitch Deck Archive (incl. Wargroove) *(Ch. 35)* — <https://newsletter.gamediscover.co/p/introducing-the-gamediscoverco-pitch>
+- **`[R534]`** GameDiscoverCo (Sep 2024) — Tactical Breach Wizards: how this tiny team sold >100k... *(Ch. 22, Ch. 33, Ch. 34, Ch. 35)* — <https://newsletter.gamediscover.co/p/tactical-breach-wizards-how-this>
+- **`[R535]`** GameDiscoverCo, 2023 *(Ch. 33)* — <https://newsletter.gamediscover.co/p/wartales-how-did-it-sell-600k-copies>
+- **`[R536]`** Newzoo (Dec 2026) — Games market 2026: key trends and data *(Ch. 35)* — <https://newzoo.com/articles/games-market-2026-trends>
+- **`[R537]`** Newzoo (Mar 2026) — Post-pandemic growth returns for PC and console *(Ch. 35)* — <https://newzoo.com/articles/post-pandemic-growth-pc-console>
+- **`[R538]`** Noisy Pixel Review (Sept 2025) *(Ch. 07)* — <https://noisypixel.net/final-fantasy-tactics-ivalice-chronicles-review/>
+- **`[R539]`** note.com / JA3 Design Essay, 2026 *(Ch. 24)* — <https://note.com/pogelwerfer/n/n582fcbc92f4e?hl=en>
+- **`[R540]`** Steamworks Docs, 2026 *(Ch. 32)* — <https://partner.steamgames.com/doc/gettingstarted/contentsurvey>
+- **`[R541]`** Steamworks Docs, 2026 *(Ch. 30)* — <https://partner.steamgames.com/doc/steamdeck/compat>
+- **`[R542]`** Pixelkin, 2023 *(Ch. 24)* — <https://pixelkin.org/2023/08/19/jagged-alliance-3-review/>
+- **`[R543]`** Prima Games, 2023 *(Ch. 09)* — <https://primagames.com/tips/advance-wars-1-2-re-boot-camp-metascore-revealed>
+- **`[R544]`** Rebelstar.org, 2026 *(Ch. 01, Ch. 03)* — <https://rebelstar.org/>
+- **`[R545]`** robojumper, 2020 *(Ch. 32)* — <https://robojumper.github.io/too-real/names-strings/>
+- **`[R546]`** RPGamer, 2024 *(Ch. 01, Ch. 02)* — <https://rpgamer.com/2024/09/valkyria-chronicles-a-retrospective/>
+- **`[R547]`** RPG Gamers Walkthrough (2026) *(Ch. 07)* — <https://rpggamers.com/walkthrough/final-fantasy-tactics>
+- **`[R548]`** The Shaggy Dev, 2023 *(Ch. 32)* — <https://shaggydev.com/2023/04/19/utility-ai/>
+- **`[R549]`** shmuplations, 1990/1994 *(Ch. 05)* — <https://shmuplations.com/fireemblem/>
+- **`[R550]`** Spectrum Computing Manuals *(Ch. 04)* — <https://spectrumcomputing.co.uk/manuals>
+- **`[R551]`** Spectrum Computing *(Ch. 04)* — <https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0002813/LaserSquad(MULTI-LANG>
+- **`[R552]`** Spotter Up, 2016 *(Ch. 01)* — <https://spotterup.com/modern-wargaming-and-the-roots-of-krieggspiel/>
+- **`[R553]`** SQ Magazine (Sep 2026) — Steam Statistics 2026 *(Ch. 35)* — <https://sqmagazine.co.uk/steam-statistics/>
+- **`[R554]`** Strategy and Wargaming, 2026 *(Ch. 25, Ch. 27)* — <https://strategyandwargaming.com/2026/05/25/the-20-best-strategy-games-to-wishlist-for-2026-and-2027/3/>
+- **`[R555]`** TechRaptor, 2015 *(Ch. 14)* — <https://techraptor.net/gaming/review/invisible-inc-review-clandestination-unknown>
+- **`[R556]`** The Avocado, 2018 *(Ch. 01, Ch. 03)* — <https://the-avocado.org/2018/11/02/franchise-festival-36-x-com/>
+- **`[R557]`** The Bear's Pit Release Thread *(Ch. 08)* — <https://thepit.ja-galaxy-forum.com/index.php?t=msg&th=24648&goto=362857&>
+- **`[R558]`** Turn Based Lovers, 2026 *(Ch. 03, Ch. 27)* — <https://turnbasedlovers.com/lists/25-best-indie-turn-based-rpgs-and-strategy-games-of-the-last-5-years/>
+- **`[R559]`** Turn Based Lovers, 2025 *(Ch. 23)* — <https://turnbasedlovers.com/news/battle-brothers-next-game-menace-has-a-release-date-and-a-playable-demo/>
+- **`[R560]`** Turn Based Lovers, 2026 *(Ch. 20)* — <https://turnbasedlovers.com/news/xcom-3-is-in-the-works-but-firaxis-reportedly-cuts-a-third-of-its-staff/>
+- **`[R561]`** Turn Based Lovers (Feb 2026) — MENACE Early Access Review *(Ch. 02, Ch. 23, Ch. 36)* — <https://turnbasedlovers.com/review/menace-early-access-review/>
+- **`[R562]`** Vandal, 2026 *(Ch. 01, Ch. 03)* — <https://vandal.elespanol.com/noticia/1350786685/cierra-leikir-studio-creadores-de-metal-slug-tactics-y-el-juego-de-construccion-synergy/>
+- **`[R563]`** VGMO, 2012 *(Ch. 31)* — <https://vgmonline.net/ff12pc/>
+- **`[R564]`** VGMO, 2012b *(Ch. 31)* — <https://vgmonline.net/rolandrizzointerview/>
+- **`[R565]`** Video Game Library, 2026 *(Ch. 03)* — <https://video-game-library.net/game/619898-warhammer-40-000-chaos-gate-daemonhunters-2022>
+- **`[R566]`** VideoHighlight GDC/Talk Summary, 2023 *(Ch. 25)* — <https://videohighlight.com/v/wrIHFzEnPPw>
+- **`[R567]`** MIT / Econometrica PDF, 1979 *(Ch. 24)* — <https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_Tversky_1979_Prospect_theory.pdf>
+- **`[R568]`** Wildermyth Wiki — Ability *(Ch. 18)* — <https://wildermyth.com/wiki/Ability>
+- **`[R569]`** Wildermyth Wiki — Age of Ulstryx *(Ch. 18)* — <https://wildermyth.com/wiki/Age_of_Ulstryx>
+- **`[R570]`** Wildermyth Wiki — Combat Mechanics *(Ch. 18)* — <https://wildermyth.com/wiki/Combat_mechanics>
+- **`[R571]`** Flanking *(Ch. 18)* — <https://wildermyth.com/wiki/Flanking>
+- **`[R572]`** Wildermyth Wiki — Interfuse *(Ch. 18)* — <https://wildermyth.com/wiki/Interfuse>
+- **`[R573]`** Wildermyth Patch Notes *(Ch. 18)* — <https://wildermyth.com/wiki/Patch_notes>
+- **`[R574]`** Wildermyth Wiki — Stat *(Ch. 18)* — <https://wildermyth.com/wiki/Stat>
+- **`[R575]`** Wildermyth Wiki — Walling Indicator *(Ch. 18)* — <https://wildermyth.com/wiki/Walling_indicator>
+- **`[R576]`** Weapons *(Ch. 18)* — <https://wildermyth.com/wiki/Weapons>
+- **`[R577]`** WNHUB, 2026 *(Ch. 26, Ch. 32)* — <https://wnhub.io/news/other/item-50125>
+- **`[R578]`** Worthplaying (Jan 2026) — 'Metal Slug Tactics' Developer Leikir Studio Shut Down *(Ch. 34)* — <https://worthplaying.com/article/2026/1/16/news/148725-metal-slug-tactics-developer-leikir-studio-shut-down/>
+- **`[R579]`** Adam Milazzo Mod Kit, 2019 *(Ch. 16)* — <https://www.adammil.net/blog/v133_Battle_Brothers_mod_kit.html>
+- **`[R580]`** Amiga Reviews — *Laser Squad* *(Ch. 04)* — <https://www.amigareviews.leveluphost.com/lasersqu.htm>
+- **`[R581]`** CGMagazine, 2023 *(Ch. 09)* — <https://www.cgmagonline.com/review/game/advance-wars-1-2-re-boot-camp/>
+- **`[R582]`** CGMagazine, 2022 *(Ch. 03)* — <https://www.cgmagonline.com/review/game/warhammer-chaos-gate-daemonhunters-review/>
+- **`[R583]`** Console Creatures, 2019 *(Ch. 31)* — <https://www.consolecreatures.com/review-fire-emblem-three-houses/>
+- **`[R584]`** USCO, 2025 *(Ch. 32)* — <https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf>
+- **`[R585]`** Cosmocover, 2024 *(Ch. 28)* — <https://www.cosmocover.com/newsroom/new-metal-slug-tactics-video-examines-bold-tactical-rpg-reimagining-collaboration-with-series-original-artists-ahead-of-fall-2024-release-on-pc-consoles/>
+- **`[R586]`** Currys — The Game Awards 2025 Winners *(Ch. 07)* — <https://www.currys.co.uk/techtalk/gaming-news/the-game-awards-2025-everything-announced.html>
+- **`[R587]`** DEMAGAGA Review (Nov 2026) *(Ch. 07)* — <https://www.demagaga.com/2026/11/21/final-fantasy-tactics-the-ivalice-chronicles-review/>
+- **`[R588]`** Digitally Downloaded, 2025 *(Ch. 30)* — <https://www.digitallydownloaded.net/2025/06/two-strategy-titles-and-the-switch-2s-mouse-controls-testing-this-great-feature-where-it-matters-most.html>
+- **`[R589]`** DLCompare, 2026 *(Ch. 01, Ch. 03)* — <https://www.dlcompare.com/gaming-news/xenonauts-2-officially-full-release-after-three-years-in-early-access-74387>
+- **`[R590]`** DLH Strategy Archive, 2013 *(Ch. 08)* — <https://www.dlh.net/de/cheats/2594/jagged-alliance-2.html>
+- **`[R591]`** DualShockers (Jul 2026) *(Ch. 19)* — <https://www.dualshockers.com/most-addictive-switch-jrpgs/>
+- **`[R592]`** EA Deep Dive, Jun 2026 *(Ch. 27)* — <https://www.ea.com/en/games/starwars/zero-company/news/lead-zero-company-to-victory>
+- **`[R593]`** EA News, Aug 2026 *(Ch. 27)* — <https://www.ea.com/en/news/star-wars-zero-company-now-available>
+- **`[R594]`** EconLearn, 2026 *(Ch. 24)* — <https://www.econlearn.org/blog/prospect-theory-and-loss-aversion-explained>
+- **`[R595]`** eff.org/deeplinks/2011/09/humble-frozen-synapse-bundle *(Ch. 12)* — <https://www.eff.org/deeplinks/2011/09/humble-frozen-synapse-bundle>
+- **`[R596]`** Engadget *(Ch. 14)* — <https://www.engadget.com/2015-05-07-jxe-streams-invisible-inc.html>
+- **`[R597]`** Dev Diary #41 via ePrison, 2025 *(Ch. 23, Ch. 24)* — <https://www.eprison.de/spiele/menace/steam-news/1818118366176533/7763/111106.html>
+- **`[R598]`** The Escapist (Jul 2025) — TactiCon 2025 Returns to Steam *(Ch. 35)* — <https://www.escapistmagazine.com/news-tacticon-2025-hooded-horse-firesquid-reveals/>
+- **`[R599]`** ESP32 Rainbow ZXDB, 2026 *(Ch. 04)* — <https://www.esp32rainbow.com/games/2814>
+- **`[R600]`** Eurogamer — *Julian Gollop reveals how the original X-Com was nearly cancelled - t... *(Ch. 04, Ch. 06)* — <https://www.eurogamer.net/julian-gollop-reveals-how-the-original-x-com-was-nearly-cancelled-twice>
+- **`[R601]`** Eurogamer, 2017 *(Ch. 31)* — <https://www.eurogamer.net/mario-rabbids-kingdom-battle-review>
+- **`[R602]`** Eurogamer, 2015 *(Ch. 14)* — <https://www.eurogamer.net/weird-and-hard-and-super-awkward-klei-talks-invisible-inc-and-early-access>
+- **`[R603]`** Eurogamer, 2015 *(Ch. 30)* — <https://www.eurogamer.net/xcom-2-wont-launch-with-gamepad-support>
+- **`[R604]`** Fanatical, 2026 *(Ch. 30)* — <https://www.fanatical.com/en/game/jagged-alliance-3>
+- **`[R605]`** Fanatical, 2026 *(Ch. 30)* — <https://www.fanatical.com/en/game/marvels-midnight-suns>
+- **`[R606]`** Fanatical, 2026 *(Ch. 30)* — <https://www.fanatical.com/en/game/steamworld-heist-ii>
+- **`[R607]`** fanatical.com/en/game/xcom-2 *(Ch. 15, Ch. 30)* — <https://www.fanatical.com/en/game/xcom-2>
+- **`[R608]`** Fanatical *(Ch. 13)* — <https://www.fanatical.com/en/game/xcom-enemy-unknown>
+- **`[R609]`** fe3h.com, 2026 *(Ch. 24)* — <https://www.fe3h.com/true_hit>
+- **`[R610]`** Feral Interactive, 2021 *(Ch. 30)* — <https://www.feralinteractive.com/en/games/xcom2collection/android-ios/features/>
+- **`[R611]`** The Digital Antiquarian, 2020 *(Ch. 01, Ch. 02, Ch. 03)* — <https://www.filfre.net/2020/09/x-com/>
+- **`[R612]`** Finnegan, 2025 *(Ch. 32)* — <https://www.finnegan.com/en/firm/news/ai-prompts-alone-are-not-human-authorship-long-awaited-us-copyright-office-report-declares.html>
+- **`[R613]`** Forbes, 2026 *(Ch. 01, Ch. 03)* — <https://www.forbes.com/sites/paultassi/2026/08/27/star-wars-zero-company-has-the-highest-star-wars-metacritic-score-in-22-years/>
+- **`[R614]`** GameBrief, 2026 *(Ch. 01, Ch. 02, Ch. 03, Ch. 27)* — <https://www.gamebrief.net/blog/tactical-breach-wizards-review-2026>
+- **`[R615]`** GameDevOutsourcing, 2026 *(Ch. 33)* — <https://www.gamedevoutsourcing.com/blog/game-localization-cost-guide>
+- **`[R616]`** Game Genius Lab, 2026 *(Ch. 32)* — <https://www.gamegeniuslab.com/steam-ai-disclosure/>
+- **`[R617]`** Game Industry, 2023 *(Ch. 31)* — <https://www.gameindustry.com/reviews/game-review/jagged-alliance-3-is-finally-a-true-sequel-of-the-original-franchise/>
+- **`[R618]`** GameRevolution, 2015 *(Ch. 14)* — <https://www.gamerevolution.com/guides/67862-invisible-inc-pc-cheats>
+- **`[R619]`** Gamers Heroes, 2025 *(Ch. 07)* — <https://www.gamersheroes.com/honest-game-reviews/final-fantasy-tactics-the-ivalice-chronicles-review/>
+- **`[R620]`** GamesIndustry.biz (Jan 6, 2026) — >1M units in 3 months *(Ch. 07)* — <https://www.gamesindustry.biz/final-fantasy-tactics-the-ivalice-chronicles-surpasses-1m-units-in-three-months-news-in-brief>
+- **`[R621]`** GamesIndustry.biz *(Ch. 12)* — <https://www.gamesindustry.biz/frozen-synapse-makes-over-usd300-000-in-direct-sales-alone>
+- **`[R622]`** GamesIndustry.biz, 2011 *(Ch. 12)* — <https://www.gamesindustry.biz/humble-frozen-synapse-bundle-earns-usd1-1-million>
+- **`[R623]`** GamesIndustry.biz, Jun 2024 *(Ch. 18)* — <https://www.gamesindustry.biz/worldwalker-games-goes-into-hibernation>
+- **`[R624]`** GamesMarkt (Feb 2026) — MENACE Early Access Launch & 20,623 Steam CCU *(Ch. 34, Ch. 35)* — <https://www.gamesmarket.global/menace/>
+- **`[R625]`** GamesMarkt (Jan 2026) — Pullup Entertainment Closes Leikir Studio *(Ch. 34)* — <https://www.gamesmarket.global/pullup-entertainment-closes-leikir-studio/>
+- **`[R626]`** GameSpot, 2016 *(Ch. 14)* — <https://www.gamespot.com/articles/invisible-inc-ps4-trophies-revealed/1100-6438920/>
+- **`[R627]`** GameSpot, 2000 *(Ch. 08)* — <https://www.gamespot.com/articles/jagged-alliance-25-near/1100-2626313/>
+- **`[R628]`** GameSpot Review — Steve Watts (Sept 2025) *(Ch. 01, Ch. 03, Ch. 07, Ch. 25)* — <https://www.gamespot.com/reviews/final-fantasy-tactics-the-ivalice-chronicles-review-a-polished-historical-gem/1900-6418413/>
+- **`[R629]`** GameSpot, 2016 *(Ch. 01, Ch. 03)* — <https://www.gamespot.com/reviews/hard-west-review/1900-6416346/>
+- **`[R630]`** GameSpot, 2019 *(Ch. 01, Ch. 02, Ch. 03)* — <https://www.gamespot.com/reviews/phoenix-point-review-the-life-aquatic/1900-6417382/>
+- **`[R631]`** *GameSpot Review (8.5/10)* *(Ch. 11)* — <https://www.gamespot.com/reviews/valkyria-chronicles-review/1900-6201672/>
+- **`[R632]`** GameWatcher, 2012 *(Ch. 30)* — <https://www.gamewatcher.com/2012-10-08-firaxis-reveal-more-of-xcom-enemy-unknown-s-pc-ui>
+- **`[R633]`** BAFTA 2025 Nominees, 2025 *(Ch. 22)* — <https://www.gamingbible.com/news/bafta-games-awards-2025-all-confirmed-nominees-983263-20250304>
+- **`[R634]`** Gematsu (Dec 2022) — Triangle Strategy shipments and digital sales top one million *(Ch. 35)* — <https://www.gematsu.com/2022/12/triangle-strategy-shipments-and-digital-sales-top-one-million>
+- **`[R635]`** Idle Thumbs, 2024 *(Ch. 13)* — <https://www.idlethumbs.net/designernotes/episodes/jake-solomon-part-2>
+- **`[R636]`** Steve Butts, Jan 27, 2004 *(Ch. 10)* — <https://www.ign.com/articles/2004/01/28/silent-storm-review-2>
+- **`[R637]`** IGN GameSpot Roundup, 2004 *(Ch. 10)* — <https://www.ign.com/articles/2004/01/28/silent-storm-review-at-gamespot>
+- **`[R638]`** March 2004 review *(Ch. 10)* — <https://www.ign.com/articles/2004/03/12/silent-storm-review>
+- **`[R639]`** *IGN Review (9/10)* *(Ch. 11)* — <https://www.ign.com/articles/2008/10/30/valkyria-chronicles-review>
+- **`[R640]`** *Advance Wars Walkthrough* *(Ch. 09)* — <https://www.ign.com/articles/2010/05/18/advance-wars-947753-walkthrough-1090871>
+- **`[R641]`** IGN, 2015 *(Ch. 15)* — <https://www.ign.com/articles/2015/06/04/xcom-2s-procedurally-generated-maps-ign-first>
+- **`[R642]`** IGN, 2015 *(Ch. 13)* — <https://www.ign.com/articles/2015/06/08/xcom-2s-exciting-modding-potential-ign-first>
+- **`[R643]`** IGN, 2024 *(Ch. 28)* — <https://www.ign.com/articles/steamworld-heist-2-announced-we-talk-to-thunderful-after-the-sequels-indie-world-showcase-reveal>
+- **`[R644]`** *Levels 21-22* *(Ch. 09)* — <https://www.ign.com/wikis/advance-wars/Levels_21-22>
+- **`[R645]`** Chapter 7 — Forced Hands, Fractured Bonds *(Ch. 19)* — <https://www.ign.com/wikis/triangle-strategy/Chapter_7_-_Forced_Hands,_Fractured_Bonds>
+- **`[R646]`** True Ending / Golden Route Guide *(Ch. 19)* — <https://www.ign.com/wikis/triangle-strategy/True_Ending_-_Golden_Route_Guide>
+- **`[R647]`** KeenGamer, 2023 *(Ch. 31)* — <https://www.keengamer.com/articles/reviews/pc-reviews/jagged-alliance-3-review-mission-success/>
+- **`[R648]`** Klei *(Ch. 14)* — <https://www.klei.com/games/invisible-inc>
+- **`[R649]`** Newsweek, 2018 *(Ch. 29)* — <https://www.newsweek.com/entertainment/video-games/breach-mods-soundtrack-mobile-nintendo-860670>
+- **`[R650]`** Nintendo Life, 2024 *(Ch. 28)* — <https://www.nintendolife.com/features/talking-point-is-it-time-for-hd-2d-to-take-a-break>
+- **`[R651]`** Nintendo Life, 2026 *(Ch. 30)* — <https://www.nintendolife.com/guides/nintendo-switch-2-all-mouse-mode-compatible-games>
+- **`[R652]`** Nintendo Life Battle Tactics Guide (Mar 2022) *(Ch. 19)* — <https://www.nintendolife.com/guides/triangle-strategy-tips-and-battle-tactics-walkthrough-tactical-points-phases-kudos-quietuses-guide>
+- **`[R653]`** Nintendo Life, 2013 *(Ch. 31)* — <https://www.nintendolife.com/news/2013/04/talking_point_fire_emblem_awakening_the_big_casual_mode_debate>
+- **`[R654]`** Nintendo Life, 2016 *(Ch. 33)* — <https://www.nintendolife.com/news/2016/09/interview_image_and_form_discusses_development_challenges_and_continual_steamworld_growth>
+- **`[R655]`** Nintendo Life Review (Mar 2022) *(Ch. 19)* — <https://www.nintendolife.com/reviews/nintendo-switch/triangle-strategy>
+- **`[R656]`** Nintendo Life, 2020 *(Ch. 30)* — <https://www.nintendolife.com/reviews/nintendo-switch/xcom_2_collection>
+- **`[R657]`** NME, 2022 *(Ch. 31)* — <https://www.nme.com/features/gaming-features/into-the-breach-rock-the-spacebar-3280988>
+- **`[R658]`** Notebookcheck *(Ch. 15)* — <https://www.notebookcheck.net/Award-winning-tactical-strategy-game-with-a-Metascore-of-88-is-now-95-off-on-Steam.1222691.0.html>
+- **`[R659]`** Notebookcheck, 2026 *(Ch. 01, Ch. 03)* — <https://www.notebookcheck.net/This-open-world-RPG-loved-by-86-of-players-is-60-off-on-Steam.1311098.0.html>
+- **`[R660]`** No Time Reviews, 2026 *(Ch. 22)* — <https://www.notimereviews.com/articles/steam-winter-sale-2026-indie-wishlist>
+- **`[R661]`** PC Gamer, 2019 *(Ch. 28)* — <https://www.pcgamer.com/collected-works-julian-gollop/>
+- **`[R662]`** PC Gamer, 2023 *(Ch. 20)* — <https://www.pcgamer.com/cyberpunk-and-witcher-developer-announces-its-cutting-roughly-9-of-its-staff-over-the-next-7-months/>
+- **`[R663]`** PC Gamer (2024) *(Ch. 18, Ch. 33)* — <https://www.pcgamer.com/games/rpg/wildermyth-developer-worldwalker-games-is-going-into-hibernation-not-because-it-has-to-but-because-it-wants-to-we-did-what-we-set-out-to-do/>
+- **`[R664]`** PC Gamer, 2024 *(Ch. 31)* — <https://www.pcgamer.com/games/strategy/mechanicus-the-best-turn-based-warhammer-40000-game-is-getting-a-sequel/>
+- **`[R665]`** PC Gamer, 2026 *(Ch. 01, Ch. 03)* — <https://www.pcgamer.com/games/strategy/menaces-first-major-early-access-update-overhauls-its-least-interesting-faction-and-jettisons-its-reviled-promotion-tax-system-we-have-done-away-with-it/>
+- **`[R666]`** PC Gamer, 2026 *(Ch. 02, Ch. 03)* — <https://www.pcgamer.com/games/strategy/star-wars-zero-company-devs-said-there-were-some-fights-about-its-story-centric-squadmates-suffering-permadeath-but-accepting-that-star-wars-is-about-loss-made-the-game-stronger/>
+- **`[R667]`** PC Gamer, 2026 *(Ch. 01, Ch. 03, Ch. 30)* — <https://www.pcgamer.com/games/strategy/star-wars-zero-company-review/>
+- **`[R668]`** PC Gamer, 2024 *(Ch. 26)* — <https://www.pcgamer.com/games/strategy/tactical-breach-wizards-review/>
+- **`[R669]`** PC Gamer, 2026 *(Ch. 33)* — <https://www.pcgamer.com/games/strategy/tactical-breach-wizards-sold-twice-as-well-as-suspicious-developments-previous-games-but-more-importantly-it-failed-catastrophically-to-lose-an-igf-award-all-we-can-say-is-were-sorry-and-well-try-to-do-worse/>
+- **`[R670]`** PC Gamer, 2018 *(Ch. 24, Ch. 27)* — <https://www.pcgamer.com/into-the-breach-preview/>
+- **`[R671]`** PC Gamer, 2023 *(Ch. 21)* — <https://www.pcgamer.com/strategy-rpgs-to-look-forward-to-in-2023/>
+- **`[R672]`** PC Gamer, 2012 *(Ch. 30)* — <https://www.pcgamer.com/xcom-enemy-unknown-will-support-mods-and-have-a-standalone-pc-tactical-ui/>
+- **`[R673]`** PCGamesN, 2018 *(Ch. 01, Ch. 02, Ch. 03)* — <https://www.pcgamesn.com/mutant-year-zero-road-to-eden/Mutant-year-zero-score-round-up>
+- **`[R674]`** PCGamesN, 2020 *(Ch. 01, Ch. 03)* — <https://www.pcgamesn.com/xcom-chimera-squad/reviews>
+- **`[R675]`** PCWorld, 2017 *(Ch. 32)* — <https://www.pcworld.com/article/412094/10-influential-game-mods-that-truly-changed-pc-gaming.html>
+- **`[R676]`** Pixel Bandits, 2026 *(Ch. 30)* — <https://www.pixelbandits.org/2026/10/star-wars-zero-company-review/>
+- **`[R677]`** Pocket Gamer, 2013 *(Ch. 28, Ch. 30)* — <https://www.pocketgamer.com/frozen-synapse-prime/frozen-synapse-tactics-team-talks-about-new-looks-multiplayer-and-some-huge-chan/>
+- **`[R678]`** ProtonDB, 2026 *(Ch. 30)* — <https://www.protondb.com/app/243970?device=steamDeck>
+- **`[R679]`** ProtonDB, 2026 *(Ch. 30)* — <https://www.protondb.com/app/365360?device=steamDeck>
+- **`[R680]`** Push Square, 2023 *(Ch. 20)* — <https://www.pushsquare.com/news/2023/02/social-strategy-marvels-midnight-suns-was-a-critical-darling-but-commercial-flop>
+- **`[R681]`** Push Square, 2023 *(Ch. 31)* — <https://www.pushsquare.com/reviews/ps5/jagged-alliance-3>
+- **`[R682]`** Rock Paper Shotgun, 2026 *(Ch. 26)* — <https://www.rockpapershotgun.com/i-was-chomping-at-the-bit-to-crack-the-code-how-procedural-maps-became-xcom-2s-biggest-ambition-after-firaxis-couldnt-manage-it-in-enemy-unknown>
+- **`[R683]`** Jagged Alliance 3 review: a strong sequel that aims to refresh *(Ch. 21)* — <https://www.rockpapershotgun.com/jagged-alliance-3-review>
+- **`[R684]`** Rock Paper Shotgun, 2016 *(Ch. 01, Ch. 03)* — <https://www.rockpapershotgun.com/making-of-xcom-2>
+- **`[R685]`** Rock Paper Shotgun, 2022 *(Ch. 24)* — <https://www.rockpapershotgun.com/marvels-midnight-suns-review>
+- **`[R686]`** Rock Paper Shotgun, 2022 *(Ch. 27, Ch. 31, Ch. 32)* — <https://www.rockpapershotgun.com/the-making-of-wildermyth-how-two-ex-riot-devs-and-a-college-grad-built-the-most-innovative-rpg-in-years>
+- **`[R687]`** Rock Paper Shotgun, Jun 2024 *(Ch. 18)* — <https://www.rockpapershotgun.com/wildermyths-developers-are-going-into-hibernation-with-no-sequel-or-new-project-planned>
+- **`[R688]`** rockpapershotgun.com/x-men-leader-storm-zaps-into-marvels-midnight-suns-next-week *(Ch. 20)* — <https://www.rockpapershotgun.com/x-men-leader-storm-zaps-into-marvels-midnight-suns-next-week>
+- **`[R689]`** RPGFan (Dec 2022) — Triangle Strategy Ships 1 Million Copies Worldwide *(Ch. 31, Ch. 35)* — <https://www.rpgfan.com/2022/12/22/triangle-strategy-ships-1-million-copies/>
+- **`[R690]`** RPG Site, 2025 *(Ch. 30)* — <https://www.rpgsite.net/feature/18483-final-fantasy-tactics-the-ivalice-chronicles-nintendo-switch-2-vs-steam-deck-pc-rog-ally-best-portable-version>
+- **`[R691]`** RPG Site, 2022 *(Ch. 31)* — <https://www.rpgsite.net/interview/12657-fire-emblem-awakening-official-developer-interview-archive>
+- **`[R692]`** RPG Site (Apr 2025) — Cyber Knights: Flashpoint 1.0 Launch Date *(Ch. 35)* — <https://www.rpgsite.net/news/17218-cyber-knights-flashpoint-new-release-date-steam-pc-mobile-indie-tactical-rpg>
+- **`[R693]`** Strategy Guide, 2000 *(Ch. 08)* — <https://www.scribd.com/doc/121342541/Jagged-Alliance-2-Strategy-Guide>
+- **`[R694]`** *Jagged Alliance 2 Strategy Guide* *(Ch. 08)* — <https://www.scribd.com/document/85486060/Patuscos-JA2-Strategy-Gui3>
+- **`[R695]`** Segalization, 2016 *(Ch. 28)* — <https://www.segalization.com/2016/09/18/translated-gamer-interview-with-valkyria-chronicles-and-valkyria-azure-revolution-team-part-1/>
+- **`[R696]`** Sevastromo Station, Mar 2026 *(Ch. 17)* — <https://www.sevastromo.com/into-the-breach/>
+- **`[R697]`** Shacknews, 2017 *(Ch. 01, Ch. 02)* — <https://www.shacknews.com/article/99108/into-the-breach-preview-ftls-creators-pit-mechs-against-aliens-in-post-apocalyptic-warfare>
+- **`[R698]`** Splash Damage Blocktober, 2020 *(Ch. 26)* — <https://www.splashdamage.com/news/blocktober-gears-tactics/>
+- **`[R699]`** Square Enix, 2025 *(Ch. 31)* — <https://www.square-enix-games.com/en_US/tagged/products%3AFINAL%20FANTASY%20TACTICS%20-%20The%20Ivalice%20Chronicles>
+- **`[R700]`** Steam Page Analyzer, 2026 *(Ch. 33)* — <https://www.steampageanalyzer.com/blog/indie-game-revenue-data>
+- **`[R701]`** Steam Page Analyzer (Sep 2026) — Steam Page Conversion Rates by Genre *(Ch. 35)* — <https://www.steampageanalyzer.com/blog/steam-conversion-rate-by-genre>
+- **`[R702]`** Analyzer *(Ch. 15)* — <https://www.steampageanalyzer.com/games/268500>
+- **`[R703]`** Steam Page Analyzer, 2026 *(Ch. 17)* — <https://www.steampageanalyzer.com/games/590380>
+- **`[R704]`** Steam Page Analyzer (Sep 2026) — Roguelike Deckbuilder Games on Steam: 2026 Niche ... *(Ch. 35)* — <https://www.steampageanalyzer.com/niches/roguelike-deckbuilder>
+- **`[R705]`** Steam Page Analyzer (Sep 2026) — Tactical RPG Games on Steam: 2026 Niche Data *(Ch. 35)* — <https://www.steampageanalyzer.com/niches/tactical-rpg>
+- **`[R706]`** StrategyCore, 2020 *(Ch. 31)* — <https://www.strategycore.co.uk/forums/topic/12662-return-to-castle-sentinelstein/>
+- **`[R707]`** TactiCon (2026) — Official Event FAQ & Edition History *(Ch. 35)* — <https://www.tacticon.games/faq>
+- **`[R708]`** TechPowerUp, 2026 *(Ch. 30)* — <https://www.techpowerup.com/review/star-wars-zero-company-steam-deck-xbox-ally-x-claw-8-ex-performance-benchmark/4.html>
+- **`[R709]`** thegamereviews.com *(Ch. 07)* — <https://www.thegamereviews.com/article-574-final-fantasy-tactics-war-of-the-lions-walkthrough-part-7.html>
+- **`[R710]`** TheSixthAxis, 2020 *(Ch. 03)* — <https://www.thesixthaxis.com/2020/08/10/fae-tactics-review/>
+- **`[R711]`** Tom's Guide, 2022 *(Ch. 01, Ch. 03)* — <https://www.tomsguide.com/news/netflix-is-giving-away-of-the-best-strategy-games-to-its-subscribers-for-free>
+- **`[R712]`** Trapster, 2026 *(Ch. 33)* — <https://www.trapster.gg/blog/how-much-do-indie-games-make>
+- **`[R713]`** VICE, 2020 *(Ch. 25)* — <https://www.vice.com/en/article/gears-tactics-preview-interview/>
+- **`[R714]`** Video Games Chronicle (Mar 2026) — Metacritic 88 *(Ch. 07)* — <https://www.videogameschronicle.com/news/square-enix-was-metacritics-no-1-ranked-publisher-last-year-thanks-to-9-good-games/>
+- **`[R715]`** VirtWave (Oct 2026) — Steam Statistics 2026 & Survey Volatility *(Ch. 35)* — <https://www.virtwave.com/industry-news/steam-statistics>
+- **`[R716]`** W3C WAI, 2026 *(Ch. 28)* — <https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html>
+- **`[R717]`** Wargamer.fr, 2023 *(Ch. 01, Ch. 03)* — <https://www.wargamer.fr/demo-pour-jagged-alliance-3/>
+- **`[R718]`** Gazette du Wargamer, 2023 *(Ch. 29)* — <https://www.wargamer.fr/jagged-alliance-3-sixieme-dev-diary/>
+- **`[R719]`** Windows Central, 2026 *(Ch. 03)* — <https://www.windowscentral.com/gaming/star-wars-zero-company-review>
+- **`[R720]`** Jagged Alliance 3 Second Playthrough AAR *(Ch. 21)* — <https://www.wittwer.nl/?p=3652>
+- **`[R721]`** IGN, 2021 *(Ch. 28)* — <https://za.ign.com/metal-slug-tactics/155734/preview/metal-slug-tactics-exclusive-interview-why-into-the-breach-is-a-key-inspiration-and-other-new-detail>
+
+### E. Storefronts, Market Telemetry & Commercial Benchmarks (186)
+
+- **`[R722]`** Video Game Insights / Sensor Tower (2026) — Cyber Knights: Flashpoint Steam Stats *(Ch. 34, Ch. 35)* — <https://app.sensortower.com/vgi/game/cyber-knights-flashpoint>
+- **`[R723]`** Video Game Insights / Sensor Tower (2026) — Fights in Tight Spaces *(Ch. 35)* — <https://app.sensortower.com/vgi/game/fights-in-tight-spaces>
+- **`[R724]`** Video Game Insights / Sensor Tower (2026) — Frosthaven *(Ch. 35)* — <https://app.sensortower.com/vgi/game/frosthaven>
+- **`[R725]`** Video Game Insights / Sensor Tower (2026) — Knights in Tight Spaces *(Ch. 35)* — <https://app.sensortower.com/vgi/game/knights-in-tight-spaces>
+- **`[R726]`** Midnight Suns Steam Stats — Video Game Insights *(Ch. 20)* — <https://app.sensortower.com/vgi/game/marvel-s-midnight-suns>
+- **`[R727]`** Video Game Insights / Sensor Tower (2026) — StarVaders Steam Stats *(Ch. 34)* — <https://app.sensortower.com/vgi/game/starvaders>
+- **`[R728]`** Sensor Tower / VGI, 2026 *(Ch. 33)* — <https://app.sensortower.com/vgi/game/warhammer-40-000-chaos-gate-daemonhunters>
+- **`[R729]`** Gamalytic, 2026 *(Ch. 20)* — <https://gamalytic.com/game/1496790>
+- **`[R730]`** Gamalytic, 2026 *(Ch. 16, Ch. 17)* — <https://gamalytic.com/game/365360>
+- **`[R731]`** Gamalytic, 2026 *(Ch. 17)* — <https://gamalytic.com/game/590380>
+- **`[R732]`** GameSensor, 2023 *(Ch. 21)* — <https://gamesensor.info/news/jagged_alliance_3_sales>
+- **`[R733]`** HLTB *(Ch. 13)* — <https://howlongtobeat.com/game/11397>
+- **`[R734]`** HLTB Base, 2026 *(Ch. 08)* — <https://howlongtobeat.com/game/15740>
+- **`[R735]`** HowLongToBeat, 2026 *(Ch. 09)* — <https://howlongtobeat.com/game/204>
+- **`[R736]`** *Valkyria Chronicles* *(Ch. 11)* — <https://howlongtobeat.com/game/36967>
+- **`[R737]`** howlongtobeat.com/game/3735 *(Ch. 12)* — <https://howlongtobeat.com/game/3735>
+- **`[R738]`** HowLongToBeat, 2026 *(Ch. 08)* — <https://howlongtobeat.com/game/4792>
+- **`[R739]`** How To Market A Game (Apr 2022) — What genres are popular on Steam in 2022 *(Ch. 35)* — <https://howtomarketagame.com/2022/04/18/what-genres-are-popular-on-steam-in-2022/>
+- **`[R740]`** How To Market A Game (Oct 2022) — What is a good median play time for a demo? *(Ch. 34)* — <https://howtomarketagame.com/2022/10/26/what-is-a-good-median-play-time-for-a-demo-benchmark/>
+- **`[R741]`** How To Market A Game (Jan 2026) — What the hell happened in 2025? *(Ch. 35)* — <https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/>
+- **`[R742]`** How To Market A Game (Feb 2026) — Only 28 games recovered from a bad launch in 2024 *(Ch. 35)* — <https://howtomarketagame.com/2026/02/12/only-28-games-recovered-from-a-bad-launch-in-2024-what-do-they-have-in-common/>
+- **`[R743]`** How To Market A Game (Aug 2026) — The week of the golden age (Mumpitz Games case) *(Ch. 34)* — <https://howtomarketagame.com/2026/08/18/the-week-of-the-golden-age/>
+- **`[R744]`** ITAD *(Ch. 14)* — <https://isthereanydeal.com/game/invisible-inc/info/>
+- **`[R745]`** isthereanydeal.com/game/xcom-2/info/ *(Ch. 15)* — <https://isthereanydeal.com/game/xcom-2/info/>
+- **`[R746]`** Nintendo, 2015 *(Ch. 31)* — <https://iwataasks.nintendo.com/interviews/3ds/fire-emblem-fates/0/0/>
+- **`[R747]`** Nintendo, 2013 *(Ch. 31)* — <https://iwataasks.nintendo.com/interviews/3ds/fire-emblem/0/2/>
+- **`[R748]`** opencritic.com/game/1253/invisible-inc- *(Ch. 14)* — <https://opencritic.com/game/1253/invisible-inc->
+- **`[R749]`** OpenCritic, 2017 *(Ch. 01, Ch. 03)* — <https://opencritic.com/game/4494/mario-rabbids-kingdom-battle>
+- **`[R750]`** Raijin.gg, 2026 *(Ch. 23)* — <https://raijin.gg/app/2432860/MENACE>
+- **`[R751]`** Raijin.gg *(Ch. 14)* — <https://raijin.gg/app/243970/Invisible_Inc>
+- **`[R752]`** Steam Revenue Calculator *(Ch. 16)* — <https://steam-revenue-calculator.com/app/365360/battle-brothers>
+- **`[R753]`** Steam Revenue Calculator, 2026 *(Ch. 33)* — <https://steam-revenue-calculator.com/app/590380/into-the-breach>
+- **`[R754]`** Steam Revenue Calculator, 2026 *(Ch. 18, Ch. 33)* — <https://steam-revenue-calculator.com/app/763890/wildermyth>
+- **`[R755]`** SteamDB (`app/1004640`) — 21,010 Peak CCU *(Ch. 07)* — <https://steamdb.info/app/1004640/charts/>
+- **`[R756]`** SteamDB, 2026 *(Ch. 22, Ch. 30)* — <https://steamdb.info/app/1043810/charts/>
+- **`[R757]`** SteamDB, 2026a *(Ch. 32)* — <https://steamdb.info/app/1084160/>
+- **`[R758]`** SteamDB, 2026 *(Ch. 21)* — <https://steamdb.info/app/1084160/charts/>
+- **`[R759]`** SteamDB, 2026 *(Ch. 30)* — <https://steamdb.info/app/1850510/info/>
+- **`[R760]`** SteamDB, 2026 *(Ch. 30)* — <https://steamdb.info/app/2075800/info/>
+- **`[R761]`** SteamDB, 2026 *(Ch. 01, Ch. 02, Ch. 03)* — <https://steamdb.info/app/2396240/>
+- **`[R762]`** SteamDB, 2026 *(Ch. 23)* — <https://steamdb.info/app/2432860/charts/>
+- **`[R763]`** SteamDB (2026) — MENACE Demo Charts (app/2432870) *(Ch. 23, Ch. 35)* — <https://steamdb.info/app/2432870/charts/>
+- **`[R764]`** SteamDB *(Ch. 14)* — <https://steamdb.info/app/243970/charts/>
+- **`[R765]`** steamdb.info/app/268500/patchnotes/ *(Ch. 15)* — <https://steamdb.info/app/268500/patchnotes/>
+- **`[R766]`** SteamDB (2026) — Mordheim: City of the Damned Charts *(Ch. 34)* — <https://steamdb.info/app/276810/charts/>
+- **`[R767]`** SteamDB Charts, 2026 *(Ch. 16, Ch. 33)* — <https://steamdb.info/app/365360/charts/>
+- **`[R768]`** SteamDB DLCs, 2026 *(Ch. 16)* — <https://steamdb.info/app/365360/dlc/>
+- **`[R769]`** SteamDB (2026) — Battle Brothers Mods (Nexus Stats) *(Ch. 35)* — <https://steamdb.info/app/365360/mods/>
+- **`[R770]`** SteamDB, 2026 *(Ch. 20)* — <https://steamdb.info/app/368260/charts/>
+- **`[R771]`** SteamDB, 2026 *(Ch. 30)* — <https://steamdb.info/app/590380/info/>
+- **`[R772]`** SteamDB, 2026 *(Ch. 01, Ch. 03)* — <https://steamdb.info/app/673880/mods/>
+- **`[R773]`** steamdb.info/app/98200/charts/ *(Ch. 12)* — <https://steamdb.info/app/98200/charts/>
+- **`[R774]`** SteamDB, 2026b *(Ch. 32)* — <https://steamdb.info/patchnotes/23763856/>
+- **`[R775]`** SteamDB (2026) — Turn-Based Strategy Yearly Releases (tagid=1741) *(Ch. 35)* — <https://steamdb.info/stats/releases/?tagid=1741>
+- **`[R776]`** SteamDB (2026) — Steam Game Tags Directory *(Ch. 35)* — <https://steamdb.info/tags/>
+- **`[R777]`** SteamDB Tech, 2026 *(Ch. 21)* — <https://steamdb.info/tech/Engine/HaemimontSol/>
+- **`[R778]`** Marvel's Midnight Suns guide: Top 12 coolest things *(Ch. 20)* — <https://store.epicgames.com/news/marvel-s-midnight-suns-guide-the-top-12-coolest-things-to-do-in-the-campaign>
+- **`[R779]`** Steam Store (2026) — FINAL FANTASY TACTICS: The Ivalice Chronicles *(Ch. 07, Ch. 36)* — <https://store.steampowered.com/app/1004640/FINAL_FANTASY_TACTICS_The_Ivalice_Chronicles/>
+- **`[R780]`** Steam Store — *Cyber Knights: Flashpoint*, 2025 *(Ch. 01, Ch. 02, Ch. 03, Ch. 25 +3)* — <https://store.steampowered.com/app/1021210/Cyber_Knights_Flashpoint/>
+- **`[R781]`** Steam Store, 2026a *(Ch. 03, Ch. 33)* — <https://store.steampowered.com/app/1038370/Trials_of_Fire/>
+- **`[R782]`** Tactical Breach Wizards Store Page ("What is it not?") *(Ch. 22, Ch. 29)* — <https://store.steampowered.com/app/1043810/Tactical_Breach_Wizards/>
+- **`[R783]`** Steam Store (2026) — Jagged Alliance 3 *(Ch. 21, Ch. 35)* — <https://store.steampowered.com/app/1084160/Jagged_Alliance_3/>
+- **`[R784]`** Steam App 1265820 *(Ch. 29)* — <https://store.steampowered.com/app/1265820/>
+- **`[R785]`** Steam Store (2026) — Fights in Tight Spaces *(Ch. 01, Ch. 02, Ch. 03, Ch. 34)* — <https://store.steampowered.com/app/1265820/Fights_in_Tight_Spaces/>
+- **`[R786]`** Steam Store (2026) — Wartales *(Ch. 01, Ch. 03, Ch. 34)* — <https://store.steampowered.com/app/1527950/Wartales/>
+- **`[R787]`** Steam, 2026 *(Ch. 08)* — <https://store.steampowered.com/app/1620/Jagged_Alliance_2_Gold/>
+- **`[R788]`** Steam, 2026 *(Ch. 01, Ch. 03)* — <https://store.steampowered.com/app/1727760/Mars_Tactics/>
+- **`[R789]`** Steam App 1850510 *(Ch. 28)* — <https://store.steampowered.com/app/1850510/>
+- **`[R790]`** Steam AppID `1850510` *(Ch. 19)* — <https://store.steampowered.com/app/1850510/TRIANGLE_STRATEGY/>
+- **`[R791]`** Steam *(Ch. 13)* — <https://store.steampowered.com/app/200510/XCOM_Enemy_Unknown/>
+- **`[R792]`** Steam Wildfire, 2026 *(Ch. 08)* — <https://store.steampowered.com/app/215930/Jagged_Alliance_2_Wildfire/>
+- **`[R793]`** Steam, 2026 *(Ch. 03)* — <https://store.steampowered.com/app/2396240/SteamWorld_Heist_II/>
+- **`[R794]`** Steam Store (2026) — MENACE *(Ch. 01, Ch. 02, Ch. 03, Ch. 16 +5)* — <https://store.steampowered.com/app/2432860/MENACE/>
+- **`[R795]`** MENACE Demo, 2025 *(Ch. 29)* — <https://store.steampowered.com/app/2432870/MENACE_Demo/>
+- **`[R796]`** Steam Store (2026) — Invisible, Inc. *(Ch. 14, Ch. 35)* — <https://store.steampowered.com/app/243970/Invisible_Inc/>
+- **`[R797]`** Steam Store — Silent Storm, 2026 *(Ch. 26, Ch. 31)* — <https://store.steampowered.com/app/254960>
+- **`[R798]`** Steam, 2026 *(Ch. 10)* — <https://store.steampowered.com/app/254960/Silent_Storm_Gold_Edition/>
+- **`[R799]`** Steam *(Ch. 15)* — <https://store.steampowered.com/app/268500/XCOM_2/>
+- **`[R800]`** Steam, 2026 *(Ch. 03)* — <https://store.steampowered.com/app/276810/>
+- **`[R801]`** Steam — Omenroad `2935580` *(Ch. 18)* — <https://store.steampowered.com/app/2935580/Wildermyth__Omenroad/>
+- **`[R802]`** Steam, 2026 *(Ch. 11)* — <https://store.steampowered.com/app/294860/Valkyria_Chronicles/>
+- **`[R803]`** Steam, 2026 *(Ch. 03)* — <https://store.steampowered.com/app/300550/Shadowrun_Dragonfall_Directors_Cut/>
+- **`[R804]`** Steam, 2026 *(Ch. 03)* — <https://store.steampowered.com/app/307670/Hard_West/>
+- **`[R805]`** Steam App 365360 *(Ch. 28)* — <https://store.steampowered.com/app/365360/>
+- **`[R806]`** Steam AppID `365360` *(Ch. 16)* — <https://store.steampowered.com/app/365360/Battle_Brothers/>
+- **`[R807]`** Steam Store, 2026 *(Ch. 20)* — <https://store.steampowered.com/app/368260/Marvels_Midnight_Suns/>
+- **`[R808]`** Steam DLC *(Ch. 14)* — <https://store.steampowered.com/app/376980/Invisible_Inc_Contingency_Plan/>
+- **`[R809]`** Steam Store (2026) — Xenonauts 2 *(Ch. 03, Ch. 28, Ch. 34, Ch. 35)* — <https://store.steampowered.com/app/538030/Xenonauts_2/>
+- **`[R810]`** Steam App 590380 *(Ch. 29)* — <https://store.steampowered.com/app/590380/>
+- **`[R811]`** Steam Store (2026) — Into the Breach *(Ch. 17, Ch. 35)* — <https://store.steampowered.com/app/590380/Into_the_Breach/>
+- **`[R812]`** WotC Steam *(Ch. 15)* — <https://store.steampowered.com/app/593380/XCOM_2_War_of_the_Chosen/>
+- **`[R813]`** Steam, 2026 *(Ch. 03)* — <https://store.steampowered.com/app/637090/BATTLETECH/>
+- **`[R814]`** Steam AppID `763890` *(Ch. 18)* — <https://store.steampowered.com/app/763890/Wildermyth/>
+- **`[R815]`** Steam `app/7760` *(Ch. 06)* — <https://store.steampowered.com/app/7760/>
+- **`[R816]`** Steam Store — *X-COM: UFO Defense* (`app/7760`) *(Ch. 06)* — <https://store.steampowered.com/app/7760/XCOM_UFO_Defense/>
+- **`[R817]`** Steam, 2026 *(Ch. 03)* — <https://store.steampowered.com/app/954650/Druidstone_The_Secret_of_the_Menhir_Forest/>
+- **`[R818]`** Steam Store, 2026 *(Ch. 12)* — <https://store.steampowered.com/app/98200/Frozen_Synapse/>
+- **`[R819]`** store.steampowered.com/app/98211/Frozen_Synapse_Red_DLC/ *(Ch. 12)* — <https://store.steampowered.com/app/98211/Frozen_Synapse_Red_DLC/>
+- **`[R820]`** Steam Releases, 2013 *(Ch. 10)* — <https://store.steampowered.com/news/?appids=254960&appgroupname=Silent+Storm+Gold+Edition&feed=steam_release>
+- **`[R821]`** Steam News, 2026 *(Ch. 01, Ch. 03)* — <https://store.steampowered.com/news/app/1021210>
+- **`[R822]`** Steam News, 2023 *(Ch. 21)* — <https://store.steampowered.com/news/app/1084160/view/3645151574402682108>
+- **`[R823]`** Dev Diary 9 — Satellite View *(Ch. 21)* — <https://store.steampowered.com/news/app/1084160/view/3693561465138456919>
+- **`[R824]`** Dev Diary 6 — Combat, Part One *(Ch. 21)* — <https://store.steampowered.com/news/app/1084160/view/3712697960231624392>
+- **`[R825]`** Dev Diary 5 — World Building *(Ch. 21)* — <https://store.steampowered.com/news/app/1084160/view/5255179725799265960>
+- **`[R826]`** Steam News — *Mars Tactics*, Apr 2026 *(Ch. 01, Ch. 03, Ch. 25, Ch. 27)* — <https://store.steampowered.com/news/app/1727760/view/516365152240535642>
+- **`[R827]`** Steam News, 2025 *(Ch. 03)* — <https://store.steampowered.com/news/app/1727760/view/544487282992743713>
+- **`[R828]`** Steam News, 2026 *(Ch. 03)* — <https://store.steampowered.com/news/app/1727760/view/719042355668190140>
+- **`[R829]`** Dev Diary #2 — Strategic Part Overview *(Ch. 23)* — <https://store.steampowered.com/news/app/2432860/view/515196772511907866>
+- **`[R830]`** Dev Diary #3 — Tactical Combat Overview *(Ch. 23)* — <https://store.steampowered.com/news/app/2432860/view/515196931452961301>
+- **`[R831]`** Steam News, 2025 *(Ch. 32)* — <https://store.steampowered.com/news/app/2432860/view/515220226701264632>
+- **`[R832]`** Dev Diary #42 — Early Access Roadmap *(Ch. 23)* — <https://store.steampowered.com/news/app/2432860/view/516362619486994585>
+- **`[R833]`** Steam News, 2024 *(Ch. 32, Ch. 33)* — <https://store.steampowered.com/news/app/2432860/view/524203331331031065>
+- **`[R834]`** Dev Diary #7 — Combat Mechanics: Suppression *(Ch. 23)* — <https://store.steampowered.com/news/app/2432860/view/535466136352851019>
+- **`[R835]`** Steam News v0.5.6, 2025 *(Ch. 29)* — <https://store.steampowered.com/news/app/2432860/view/542243728060843387>
+- **`[R836]`** Dev Diary #44 — Battle Tank *(Ch. 23)* — <https://store.steampowered.com/news/app/2432860/view/542259581651256108>
+- **`[R837]`** Steam News v0.5.10, 2025 *(Ch. 29)* — <https://store.steampowered.com/news/app/2432860/view/655961606822299810>
+- **`[R838]`** Steam News — MENACE DD #47, 2026 *(Ch. 27)* — <https://store.steampowered.com/news/app/2432860/view/667241447643153747>
+- **`[R839]`** Major Story Update (`v0.8.0+23819`) *(Ch. 23, Ch. 25, Ch. 27)* — <https://store.steampowered.com/news/app/2432860/view/667258574082146377>
+- **`[R840]`** Steam News DD #48, 2026 *(Ch. 23)* — <https://store.steampowered.com/news/app/2432860/view/669494515959073585>
+- **`[R841]`** Dev Diary #51 — Mission Selection Overhaul *(Ch. 23, Ch. 27)* — <https://store.steampowered.com/news/app/2432860/view/671753925832999345>
+- **`[R842]`** Steam News Mission Overhaul, 2026 *(Ch. 23)* — <https://store.steampowered.com/news/app/2432860/view/701029225804595458>
+- **`[R843]`** Steam News, 2026 *(Ch. 01, Ch. 03)* — <https://store.steampowered.com/news/app/2432860/view/701029860219291472>
+- **`[R844]`** Steam News SL Update 2, 2026 *(Ch. 23)* — <https://store.steampowered.com/news/app/2432860/view/707787799470801593>
+- **`[R845]`** Steam News — MENACE DD #45, 2026 *(Ch. 26, Ch. 27)* — <https://store.steampowered.com/news/app/2432860/view/755057297411014919>
+- **`[R846]`** Steam News — Pavonis, 2017 *(Ch. 15)* — <https://store.steampowered.com/news/app/268500/view/2872689832680252516>
+- **`[R847]`** Steam News 1.5.1.8 *(Ch. 16)* — <https://store.steampowered.com/news/app/365360/view/509606585808454354>
+- **`[R848]`** Steam News — End of Year 2026 *(Ch. 27)* — <https://store.steampowered.com/news/app/538030/view/233787838991173672?snr=1_5_9_>
+- **`[R849]`** Steam News — *Xenonauts 2*, Mar 2026 *(Ch. 25, Ch. 26, Ch. 27)* — <https://store.steampowered.com/news/app/538030/view/503977720511727976>
+- **`[R850]`** Steam News, 2026 *(Ch. 28)* — <https://store.steampowered.com/news/app/538030/view/511861099418616946>
+- **`[R851]`** Steam News, May 2024 *(Ch. 18)* — <https://store.steampowered.com/news/app/763890/view/4179977494743934433>
+- **`[R852]`** Steamworks News, 2024 *(Ch. 32)* — <https://store.steampowered.com/news/group/4145017/view/3862463747997849618>
+- **`[R853]`** Steam News (Jul 2026) — TactiCon 2026 Official Announcement *(Ch. 35)* — <https://store.steampowered.com/news/group/42427156/view/526499519654789404>
+- **`[R854]`** Steam Beta Mod Guide *(Ch. 18)* — <https://store.steampowered.com/news/posts/?appids=763890&enddate=1574116536>
+- **`[R855]`** Steam/PC Gamer, 2018 *(Ch. 31)* — <https://store.steampowered.com/news/posts/?feed=pcgamer&appids=590380&appgroupname=Into+the+Breach&enddate=1520544663>
+- **`[R856]`** May 29, 2024 Steam Community *(Ch. 18)* — <https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=763890&appgroupname=Wildermyth&enddate=1727895652>
+- **`[R857]`** itch.io Devlog *(Ch. 18)* — <https://wildermyth.itch.io/wildermyth/devlog>
+- **`[R858]`** Deku Deals — MSRP & HLTB *(Ch. 07)* — <https://www.dekudeals.com/items/final-fantasy-tactics-the-ivalice-chronicles>
+- **`[R859]`** Games Press, 2026 *(Ch. 23)* — <https://www.gamespress.com/en-US/MENACE-early-access-release>
+- **`[R860]`** Games Press, 2025 *(Ch. 23)* — <https://www.gamespress.com/MENACE-early-access-release-date>
+- **`[R861]`** GamesPress, 2024 *(Ch. 33)* — <https://www.gamespress.com/Wartales-Surpasses-Million-Units-Sold-Lays-Siege-in-The-Skelmar-Invasi>
+- **`[R862]`** GOG.com, 2026 *(Ch. 33)* — <https://www.gog.com/en/game/invisible_inc>
+- **`[R863]`** GOG, 2026 *(Ch. 18)* — <https://www.gog.com/en/game/wildermyth>
+- **`[R864]`** Metacritic, 2022 *(Ch. 19)* — <https://www.metacritic.com/browse/game/nintendo-switch/?page=6>
+- **`[R865]`** Metacritic, 2026 *(Ch. 01, Ch. 03)* — <https://www.metacritic.com/company/artdink/>
+- **`[R866]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/company/bulwark-studios/>
+- **`[R867]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/company/creativeforge-games/>
+- **`[R868]`** Metacritic, 2026 *(Ch. 01, Ch. 03)* — <https://www.metacritic.com/company/intelligent-systems/>
+- **`[R869]`** Metacritic, 2026 *(Ch. 01, Ch. 03)* — <https://www.metacritic.com/company/mode-7-games/>
+- **`[R870]`** Metacritic, 2026 *(Ch. 01, Ch. 03)* — <https://www.metacritic.com/company/snapshot-games-inc/>
+- **`[R871]`** Metacritic, 2026 *(Ch. 01, Ch. 03)* — <https://www.metacritic.com/game/advance-wars/>
+- **`[R872]`** Metacritic (2017) — Battle Brothers (PC) *(Ch. 01, Ch. 03, Ch. 16, Ch. 36)* — <https://www.metacritic.com/game/battle-brothers/>
+- **`[R873]`** Metacritic Critic Reviews, 2017 *(Ch. 16)* — <https://www.metacritic.com/game/battle-brothers/critic-reviews/>
+- **`[R874]`** Metacritic, 2026 *(Ch. 01, Ch. 03)* — <https://www.metacritic.com/game/battletech/details/>
+- **`[R875]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/cyber-knights-flashpoint/>
+- **`[R876]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/druidstone-the-secret-of-the-menhir-forest/>
+- **`[R877]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/druidstone-the-secret-of-the-menhir-forest/critic-reviews/>
+- **`[R878]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/fae-tactics/>
+- **`[R879]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/fights-in-tight-spaces/>
+- **`[R880]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/fights-in-tight-spaces/critic-reviews/?platform=xbox-series-x>
+- **`[R881]`** Metacritic — FE1 (Switch 2020) *(Ch. 05)* — <https://www.metacritic.com/game/fire-emblem-shadow-dragon-and-the-blade-of-light/>
+- **`[R882]`** Metacritic User Reviews, 2020–2021 *(Ch. 05)* — <https://www.metacritic.com/game/fire-emblem-shadow-dragon-and-the-blade-of-light/user-reviews/>
+- **`[R883]`** Metacritic, 2026 *(Ch. 01, Ch. 02, Ch. 03)* — <https://www.metacritic.com/game/gears-tactics/critic-reviews/>
+- **`[R884]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/gears-tactics/critic-reviews/?platform=xbox-series-x>
+- **`[R885]`** Metacritic, 2026 *(Ch. 08)* — <https://www.metacritic.com/game/jagged-alliance-2/>
+- **`[R886]`** Metacritic, 2026 *(Ch. 01, Ch. 03)* — <https://www.metacritic.com/game/metal-slug-tactics/critic-reviews/?platform=nintendo-switch>
+- **`[R887]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/mutant-year-zero-road-to-eden/details/>
+- **`[R888]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/othercide/>
+- **`[R889]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/othercide/critic-reviews/>
+- **`[R890]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/phoenix-point/>
+- **`[R891]`** Metacritic, 2026 *(Ch. 01, Ch. 03)* — <https://www.metacritic.com/game/shadowrun-dragonfall-directors-cut/>
+- **`[R892]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/shadowrun-dragonfall-directors-cut/critic-reviews/>
+- **`[R893]`** Metacritic, 2026 *(Ch. 01, Ch. 03)* — <https://www.metacritic.com/game/silent-storm/>
+- **`[R894]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/steamworld-heist-ii/critic-reviews/?platform=nintendo-switch>
+- **`[R895]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/tactics-ogre-reborn/details/>
+- **`[R896]`** Metacritic, 2026 *(Ch. 01, Ch. 03)* — <https://www.metacritic.com/game/trials-of-fire/>
+- **`[R897]`** Metacritic User Reviews *(Ch. 19)* — <https://www.metacritic.com/game/triangle-strategy/user-reviews/>
+- **`[R898]`** Metacritic, 2026 *(Ch. 02, Ch. 03)* — <https://www.metacritic.com/game/warhammer-40000-mechanicus/user-reviews/>
+- **`[R899]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/wartales/user-reviews/>
+- **`[R900]`** Metacritic, 2026 *(Ch. 01, Ch. 03, Ch. 18)* — <https://www.metacritic.com/game/wildermyth/>
+- **`[R901]`** metacritic.com/game/xcom-2-war-of-the-chosen/critic-reviews/?platform=playstation-4 *(Ch. 15)* — <https://www.metacritic.com/game/xcom-2-war-of-the-chosen/critic-reviews/?platform=playstation-4>
+- **`[R902]`** Metacritic PS4 User Reviews *(Ch. 15)* — <https://www.metacritic.com/game/xcom-2-war-of-the-chosen/user-reviews/?platform=playstation-4>
+- **`[R903]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/xcom-chimera-squad/>
+- **`[R904]`** metacritic.com/game/xcom-enemy-unknown/details/ *(Ch. 13)* — <https://www.metacritic.com/game/xcom-enemy-unknown/details/>
+- **`[R905]`** metacritic.com/game/xcom-enemy-within-expansion/details/ *(Ch. 13)* — <https://www.metacritic.com/game/xcom-enemy-within-expansion/details/>
+- **`[R906]`** Metacritic, 2026 *(Ch. 01, Ch. 03)* — <https://www.metacritic.com/game/xenonauts-2/critic-reviews/>
+- **`[R907]`** Metacritic, 2026 *(Ch. 01, Ch. 03)* — <https://www.metacritic.com/game/xenonauts/critic-reviews/>
+
+### F. Verified Screenshot Asset Provenance (113)
+
+- **`[R908]`** Advance Wars (2001) (youtube_thumbnail) *(Manifest)* — <https://i.ytimg.com/vi/5Ol36jFZU6Y/hqdefault.jpg>
+- **`[R909]`** Laser Squad (1988) (youtube_thumbnail) *(Manifest)* — <https://i.ytimg.com/vi/5p4bv5xb6J8/sddefault.jpg>
+- **`[R910]`** Laser Squad (1988) (youtube_thumbnail) *(Manifest)* — <https://i.ytimg.com/vi/7u2P1VMOaNM/sddefault.jpg>
+- **`[R911]`** Advance Wars (2001) (youtube_thumbnail) *(Manifest)* — <https://i.ytimg.com/vi/7Zv-kXPSPug/sddefault.jpg>
+- **`[R912]`** Fire Emblem: Shadow Dragon and the Blade of Light (1990) & Mystery of the Emblem (1994) (youtube_thumbnail) *(Manifest)* — <https://i.ytimg.com/vi/8PuxgXMrhTU/maxresdefault.jpg>
+- **`[R913]`** Fire Emblem: Shadow Dragon and the Blade of Light (1990) & Mystery of the Emblem (1994) (youtube_thumbnail) *(Manifest)* — <https://i.ytimg.com/vi/rakOeEqf91w/maxresdefault.jpg>
+- **`[R914]`** Laser Squad (1988) (youtube_thumbnail) *(Manifest)* — <https://i.ytimg.com/vi/t8w6RBX0LYM/hqdefault.jpg>
+- **`[R915]`** Fire Emblem: Shadow Dragon and the Blade of Light (1990) & Mystery of the Emblem (1994) (youtube_thumbnail) *(Manifest)* — <https://i.ytimg.com/vi/tWfxdm6dbWg/maxresdefault.jpg>
+- **`[R916]`** Advance Wars (2001) (youtube_thumbnail) *(Manifest)* — <https://i.ytimg.com/vi/ZZRHClYTb7E/hqdefault.jpg>
+- **`[R917]`** Final Fantasy Tactics: The Ivalice Chronicles (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004640/5f4594ed422487d2a025f3ac2232e50afd73a0d9/ss_5f4594ed422487d2a025f3ac2232e50afd73a0d9.1920x1080.jpg?t=1789614656>
+- **`[R918]`** Final Fantasy Tactics: The Ivalice Chronicles (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004640/8b9ad03108bd6ae82f388e3e273ab8db75821193/ss_8b9ad03108bd6ae82f388e3e273ab8db75821193.1920x1080.jpg?t=1789614656>
+- **`[R919]`** Final Fantasy Tactics: The Ivalice Chronicles (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004640/dec6b8db4e1fcbad83004a85f911efbbf983d2c7/ss_dec6b8db4e1fcbad83004a85f911efbbf983d2c7.1920x1080.jpg?t=1789614656>
+- **`[R920]`** Cyber Knights: Flashpoint (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1021210/51abc5732adfbf578784e9bf2ed4edbfd3c17499/ss_51abc5732adfbf578784e9bf2ed4edbfd3c17499.1920x1080.jpg?t=1798318909>
+- **`[R921]`** Cyber Knights: Flashpoint (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1021210/7a55122dd2794a6a411fb6f5ef460fa21d642880/ss_7a55122dd2794a6a411fb6f5ef460fa21d642880.1920x1080.jpg?t=1798318909>
+- **`[R922]`** Tactical Breach Wizards (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1043810/ss_2862f0012134de2cd564526f4df9fcb77a6075fc.1920x1080.jpg?t=1785842156>
+- **`[R923]`** Tactical Breach Wizards (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1043810/ss_4413f2ec2f9d992d1072313eed4e5fb9c13cda91.1920x1080.jpg?t=1785842156>
+- **`[R924]`** Tactical Breach Wizards (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1043810/ss_c3b796b5e159b2ed4078ca74212e627ffa92b111.1920x1080.jpg?t=1785842156>
+- **`[R925]`** Jagged Alliance 3 (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084160/ss_0edc29526ad201a59357234cd77a34a5ba507208.1920x1080.jpg?t=1725000793>
+- **`[R926]`** Jagged Alliance 3 (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084160/ss_250e928c72e69a845bf6b3f05d0a56c4a5b710d9.1920x1080.jpg?t=1725000793>
+- **`[R927]`** Jagged Alliance 3 (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084160/ss_5000430704e37b574645a70fae140a4184e9bcac.1920x1080.jpg?t=1725000793>
+- **`[R928]`** Gears Tactics (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184050/ss_3d24d49755a59d9e37b31b19c2eb607fa0399b91.1920x1080.jpg?t=1694616448>
+- **`[R929]`** Gears Tactics (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184050/ss_5b509d4daecd5a75a5307b1f9734749c264cafdd.1920x1080.jpg?t=1694616448>
+- **`[R930]`** Fights in Tight Spaces (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1265820/ss_03a3fa9ae48d2a66c4f9072cce6dc8f46c842865.1920x1080.jpg?t=1774909410>
+- **`[R931]`** Fights in Tight Spaces (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1265820/ss_0ea5ac7cbe02ce5bef48ee1cd61a99f3cbeff6d3.1920x1080.jpg?t=1774909410>
+- **`[R932]`** Tactics Ogre: Reborn (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451090/ss_1e6d95aea4292f591c408a4d403ef65f907f94fe.1920x1080.jpg?t=1797903567>
+- **`[R933]`** Tactics Ogre: Reborn (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451090/ss_dec81b0f97e4204303684ebc771f92219bcd4aaa.1920x1080.jpg?t=1797903567>
+- **`[R934]`** Wartales (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_09714a62ca142a8a1eb27fa5a408cfc168d9e786.1920x1080.jpg?t=1796825500>
+- **`[R935]`** Wartales (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_ac248f82d77ff03b33e4412ff7d9ffc74f89d803.1920x1080.jpg?t=1796825500>
+- **`[R936]`** Metal Slug Tactics (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1590760/ss_cd8c2ee59083568f7c3ece55334fa0a48360fb35.1920x1080.jpg?t=1791877230>
+- **`[R937]`** Metal Slug Tactics (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1590760/ss_d4e12124a06d5e90fea41e400c00e033653cae6e.1920x1080.jpg?t=1791877230>
+- **`[R938]`** Jagged Alliance 2 Gold (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1620/ss_ae82733da7ff08c06d4fae8ed3dfc3c20f28b294.1920x1080.jpg?t=1764098252>
+- **`[R939]`** Jagged Alliance 2 Gold (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1620/ss_c6f9a518b3c48f81e02b4fade8c44df65fd4ec16.1920x1080.jpg?t=1764098252>
+- **`[R940]`** Jagged Alliance 2 Gold (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1620/ss_e5434d646e00b03bb06802a2d058ddc89356aba2.1920x1080.jpg?t=1764098252>
+- **`[R941]`** Triangle Strategy (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850510/ss_462d6307727e2391acf87f028dab8fb8c50eed07.1920x1080.jpg?t=1797916029>
+- **`[R942]`** Triangle Strategy (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850510/ss_c99e80f83499c22b2460bade84c918a568986900.1920x1080.jpg?t=1797916029>
+- **`[R943]`** Triangle Strategy (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850510/ss_d781a7fcade44bb882ebd98b56278eae090e1a58.1920x1080.jpg?t=1797916029>
+- **`[R944]`** XCOM: Enemy Unknown (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200510/ss_12de960c8e7c85ea1d2a2ce935fd8e0d30f5532e.1920x1080.jpg?t=1797630045>
+- **`[R945]`** XCOM: Enemy Unknown (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200510/ss_94026340326a929b1dce2579117e37a68f137f68.1920x1080.jpg?t=1797630045>
+- **`[R946]`** XCOM: Enemy Unknown (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200510/ss_e172cdfe91081475887b1d248c06853961a4f192.1920x1080.jpg?t=1797630045>
+- **`[R947]`** SteamWorld Heist II (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2396240/ss_19c1be291bc0e198b7d6199f536e699399977c3c.1920x1080.jpg?t=1759330639>
+- **`[R948]`** SteamWorld Heist II (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2396240/ss_87ed389d79d249624d385eb3a7ccf1719a77ee4d.1920x1080.jpg?t=1759330639>
+- **`[R949]`** MENACE (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2432860/871960062bcfbbfade842ba4e1ffbc605297a334/ss_871960062bcfbbfade842ba4e1ffbc605297a334.1920x1080.jpg?t=1797516406>
+- **`[R950]`** MENACE (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2432860/dc807610328817b88ca64f62e65456c014729096/ss_dc807610328817b88ca64f62e65456c014729096.1920x1080.jpg?t=1797516406>
+- **`[R951]`** MENACE (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2432860/e40c13796d2caa741bd26beda9c2ea867407d090/ss_e40c13796d2caa741bd26beda9c2ea867407d090.1920x1080.jpg?t=1797516406>
+- **`[R952]`** Invisible, Inc. (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/243970/ss_065423f51f4f35e9867ac6cec9598d32baf7c37b.1920x1080.jpg?t=1792788179>
+- **`[R953]`** Invisible, Inc. (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/243970/ss_5636f54c7056e59b0edc3ab3863b629177f9225b.1920x1080.jpg?t=1792788179>
+- **`[R954]`** Invisible, Inc. (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/243970/ss_5bc3599a1531d384933c93e2cc8f5df464ce9bec.1920x1080.jpg?t=1792788179>
+- **`[R955]`** Silent Storm (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254960/ss_35fd5bb42739f8c46c3cdd17905601d03de899cd.1920x1080.jpg?t=1732172803>
+- **`[R956]`** Silent Storm (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254960/ss_62857267feda2a526656c29789bb848db7c1a697.1920x1080.jpg?t=1732172803>
+- **`[R957]`** Silent Storm (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254960/ss_6cac68ac5c245109bf6353e3f92fd6546940ae7b.1920x1080.jpg?t=1732172803>
+- **`[R958]`** XCOM 2 (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/ss_306d842978f1ee39fb21bec7998715820b821b5d.1920x1080.jpg?t=1797629754>
+- **`[R959]`** XCOM 2 (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/ss_40f86a3cb9a959b4116de2b88f1a52dd8fb7c519.1920x1080.jpg?t=1797629754>
+- **`[R960]`** XCOM 2 (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/ss_a95cdbe487dbabf6621962fc92f438e26c5fdfd3.1920x1080.jpg?t=1797629754>
+- **`[R961]`** Valkyria Chronicles (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294860/ss_114a127f2a50239dca897e1a7665e39aec947aba.1920x1080.jpg?t=1769644498>
+- **`[R962]`** Valkyria Chronicles (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294860/ss_616156151a8a1432d005ecd1cfc43c0ecd4e19ad.1920x1080.jpg?t=1769644498>
+- **`[R963]`** Valkyria Chronicles (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294860/ss_c24c25d800d26e0672e310857ab5b5fb7b577727.1920x1080.jpg?t=1769644498>
+- **`[R964]`** Battle Brothers (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/365360/ss_2ed5eff851e0562800376e4903e9bf3a2dcdde76.1920x1080.jpg?t=1797518061>
+- **`[R965]`** Battle Brothers (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/365360/ss_4b7b47e2740ada408e2bf2e2bb7a88d61bd570c3.1920x1080.jpg?t=1797518061>
+- **`[R966]`** Battle Brothers (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/365360/ss_964961b2dc5a776651b91f5968b29838a17db896.1920x1080.jpg?t=1797518061>
+- **`[R967]`** Marvel's Midnight Suns (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_0221de76207668cc07a2e70fe41f669cf8cc7f3e.1920x1080.jpg?t=1797544383>
+- **`[R968]`** Marvel's Midnight Suns (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_4cade6e503090a13487dfa8f1e1b3b44180bea04.1920x1080.jpg?t=1797544383>
+- **`[R969]`** Marvel's Midnight Suns (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_c0f0441356bbad5922c0f0c91ba0798762f3fc5d.1920x1080.jpg?t=1797544383>
+- **`[R970]`** Xenonauts 2 (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/538030/137d3917433ccbdb91b29c272639d03214c6a298/ss_137d3917433ccbdb91b29c272639d03214c6a298.1920x1080.jpg?t=1797516445>
+- **`[R971]`** Xenonauts 2 (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/538030/2ddeb2936eca722bcc79217fe9c9c4607b9a9252/ss_2ddeb2936eca722bcc79217fe9c9c4607b9a9252.1920x1080.jpg?t=1797516445>
+- **`[R972]`** Into the Breach (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_1ac6f8ce8e81bc1b3fe9cb23f58c477cbda04a04.1920x1080.jpg?t=1755610784>
+- **`[R973]`** Into the Breach (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_6113590509c195f98fa64cd738df534762e0c358.1920x1080.jpg?t=1755610784>
+- **`[R974]`** Into the Breach (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_b7b741c8349df5c567a733e7498dd99b78aa73b4.1920x1080.jpg?t=1755610784>
+- **`[R975]`** BATTLETECH (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/637090/ss_59056a402367af662fbdadf38b37e3b120621afa.1920x1080.jpg?t=1726497883>
+- **`[R976]`** BATTLETECH (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/637090/ss_f77a1b6c2cca240c9e55b35ff6d41918fc347f44.1920x1080.jpg?t=1726497883>
+- **`[R977]`** Warhammer 40,000: Mechanicus (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673880/ss_053733745315db1c8e91169713972e167496a0f7.1920x1080.jpg?t=1747933345>
+- **`[R978]`** Warhammer 40,000: Mechanicus (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673880/ss_88b476221f18c92e1dbd7fc4d3b8cd81678767c7.1920x1080.jpg?t=1747933345>
+- **`[R979]`** Wildermyth (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/763890/ss_3a550445bd69fcd8df3b57227ddac57502407fad.1920x1080.jpg?t=1740520937>
+- **`[R980]`** Wildermyth (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/763890/ss_45986d9ef604ea2977d0f2d11d25e7f0d391a4b1.1920x1080.jpg?t=1740520937>
+- **`[R981]`** Wildermyth (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/763890/ss_d61392e1b74ec8c7a2d0d7515c2dc3f236961808.1920x1080.jpg?t=1740520937>
+- **`[R982]`** UFO: Enemy Unknown (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7760/0000005199.1920x1080.jpg?t=1571243544>
+- **`[R983]`** UFO: Enemy Unknown (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7760/0000005204.1920x1080.jpg?t=1571243544>
+- **`[R984]`** UFO: Enemy Unknown (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7760/0000005209.1920x1080.jpg?t=1571243544>
+- **`[R985]`** Phoenix Point (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/839770/ss_866c10bfeb3918425c05f673efaa6b409a0940bb.1920x1080.jpg?t=1797420416>
+- **`[R986]`** Phoenix Point (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/839770/ss_da83e15b8c09bf72c40557073a6e2095fd6177b6.1920x1080.jpg?t=1797420416>
+- **`[R987]`** XCOM: Chimera Squad (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/882100/ss_05da9ecfa48f79eaf04f1efa02043130c81d2b52.1920x1080.jpg?t=1797629931>
+- **`[R988]`** XCOM: Chimera Squad (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/882100/ss_adcd8271e4e9f57dacde44c138330dec5a3f3df3.1920x1080.jpg?t=1797629931>
+- **`[R989]`** Frozen Synapse (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/98200/ss_7169deca5b977e7815899188840b7ba381835456.1920x1080.jpg?t=1458256347>
+- **`[R990]`** Frozen Synapse (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/98200/ss_8a3c20ebb40066b04e78d7a74e4013a4d69fd57e.1920x1080.jpg?t=1458256347>
+- **`[R991]`** Frozen Synapse (steam) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/98200/ss_912a95bbe7db2b435fbc8fd062c19258e32bc46f.1920x1080.jpg?t=1458256347>
+- **`[R992]`** Final Fantasy Tactics: The Ivalice Chronicles (steam) *(Manifest)* — <https://store.steampowered.com/app/1004640/>
+- **`[R993]`** Cyber Knights: Flashpoint (steam) *(Manifest)* — <https://store.steampowered.com/app/1021210/>
+- **`[R994]`** Tactical Breach Wizards (steam) *(Manifest)* — <https://store.steampowered.com/app/1043810/>
+- **`[R995]`** Jagged Alliance 3 (steam) *(Manifest)* — <https://store.steampowered.com/app/1084160/>
+- **`[R996]`** Gears Tactics (steam) *(Manifest)* — <https://store.steampowered.com/app/1184050/>
+- **`[R997]`** Tactics Ogre: Reborn (steam) *(Manifest)* — <https://store.steampowered.com/app/1451090/>
+- **`[R998]`** Wartales (steam) *(Manifest)* — <https://store.steampowered.com/app/1527950/>
+- **`[R999]`** Metal Slug Tactics (steam) *(Manifest)* — <https://store.steampowered.com/app/1590760/>
+- **`[R1000]`** Jagged Alliance 2 Gold (steam) *(Manifest)* — <https://store.steampowered.com/app/1620/>
+- **`[R1001]`** XCOM: Enemy Unknown (steam) *(Manifest)* — <https://store.steampowered.com/app/200510/>
+- **`[R1002]`** SteamWorld Heist II (steam) *(Manifest)* — <https://store.steampowered.com/app/2396240/>
+- **`[R1003]`** MENACE (steam) *(Manifest)* — <https://store.steampowered.com/app/2432860/>
+- **`[R1004]`** Invisible, Inc. (steam) *(Manifest)* — <https://store.steampowered.com/app/243970/>
+- **`[R1005]`** Silent Storm (steam) *(Manifest)* — <https://store.steampowered.com/app/254960/>
+- **`[R1006]`** XCOM 2 (steam) *(Manifest)* — <https://store.steampowered.com/app/268500/>
+- **`[R1007]`** Valkyria Chronicles (steam) *(Manifest)* — <https://store.steampowered.com/app/294860/>
+- **`[R1008]`** Marvel's Midnight Suns (steam) *(Manifest)* — <https://store.steampowered.com/app/368260/>
+- **`[R1009]`** Xenonauts 2 (steam) *(Manifest)* — <https://store.steampowered.com/app/538030/>
+- **`[R1010]`** BATTLETECH (steam) *(Manifest)* — <https://store.steampowered.com/app/637090/>
+- **`[R1011]`** Warhammer 40,000: Mechanicus (steam) *(Manifest)* — <https://store.steampowered.com/app/673880/>
+- **`[R1012]`** Wildermyth (steam) *(Manifest)* — <https://store.steampowered.com/app/763890/>
+- **`[R1013]`** Phoenix Point (steam) *(Manifest)* — <https://store.steampowered.com/app/839770/>
+- **`[R1014]`** XCOM: Chimera Squad (steam) *(Manifest)* — <https://store.steampowered.com/app/882100/>
+- **`[R1015]`** Frozen Synapse (steam) *(Manifest)* — <https://store.steampowered.com/app/98200/>
+- **`[R1016]`** Laser Squad (1988) (wikipedia) *(Manifest)* — <https://upload.wikimedia.org/wikipedia/commons/a/ad/ZX_Laser_Squad.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R1017]`** Advance Wars (2001) (wikipedia) *(Manifest)* — <https://upload.wikimedia.org/wikipedia/en/1/14/GBA_Advance_Wars.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R1018]`** Fire Emblem: Shadow Dragon and the Blade of Light (1990) & Mystery of the Emblem (1994) (wikipedia) *(Manifest)* — <https://upload.wikimedia.org/wikipedia/en/2/29/Fire_Emblem_1_screenshot.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R1019]`** Fire Emblem: Mystery of the Emblem (1994) (wikipedia) *(Manifest)* — <https://upload.wikimedia.org/wikipedia/en/6/69/Fe3mapscreenshot.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R1020]`** Fire Emblem: Mystery of the Emblem (1994) (wikipedia) *(Manifest)* — <https://upload.wikimedia.org/wikipedia/en/9/9f/BS_Fire_Emblem_Title_Screen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+
+---
+
+## Colophon & Compilation Summary
+
+- **Monograph Slug:** `turn-based-tactics` (`"category": "genre"`)
+- **Coverage Window:** 1988–2026 (including tabletop skirmish and *Rebelstar* 1984/1986 pre-history in Chapter 1)
+- **Total Chapters:** **37** (2 Part I History/Taxonomy · 1 Part II 56-Game Compendium · 20 Part III Case Studies [15 Western PC/Indie + 5 Japanese SRPGs, 11-Section Anatomy] · 13 Part IV Craft, Engineering, Profiles, GTM & BARS Scorecard · 1 Part V Synthesis, 25-Pt Rubric & Master Bibliography)
+- **Chapters 01–36 Words:** **180,978 words** (~603.3 pages @ 300 words/page; see root compiled edition for full Part V total)
+- **Unique Embedded Local Screenshots:** **73** files (93 chapter placements across **89** harvested Steam/YouTube-thumbnail assets, pixel-inspected prior to captioning; provenance in `screenshots_manifest.json`)
+- **Mermaid Diagrams & Charts (Ch. 01–36):** **63**
+- **Unique Cited Chapter URLs:** **907** (incl. **134** YouTube walkthrough/longplay/GDC URLs; **1,020** total unique URLs including static screenshot provenance)
+- **Cross-Referenced Companion Monographs:** [Top-Down Action-Tactics & Squad Shoot 'Em Ups](../../squad-tactics-shmup/README.md) (real-time tactics & squad run-and-guns) · [Indie Game Marketing, Conventions & Publishing Playbook](../../indie-marketing-publishing/README.md) (cross-genre discovery, festivals, contracts & pricing)
+
+---
+
+[← Topic Index](../README.md) | [← Previous](./36_comparative_game_evaluation_scorecard.md)

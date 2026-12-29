@@ -1,0 +1,327 @@
+{
+  "slug": "turn-based-tactics",
+  "category": "genre",
+  "title": "The Architecture of Turn-Based Squad Tactics & Strategy-RPGs (1988–2026)",
+  "subtitle": "Historical Lineage, Action-Point & Probability Taxonomies, Walkthrough-Grounded Case Studies, Tactical Battlefield Craft, Product Profile Contrasts, and Senior PM Commercial Strategy",
+  "compiled_filename": "turn_based_tactics_thesis.md",
+  "compiled_date": "2026-12-29",
+  "coverage_window": "1988–2026",
+  "surveyed_games": 56,
+  "deep_dive_games": 20,
+  "unique_sources": 1020,
+  "hero_images": [
+    "tactical_breach_wizards_01.jpg",
+    "into_the_breach_01.jpg",
+    "battle_brothers_01.jpg",
+    "xcom_2_01.jpg"
+  ],
+  "parts": [
+    {
+      "id": "part-i",
+      "title": "Part I: Historical Lineage & Tactical Mechanical Taxonomy (1988–2026)",
+      "chapters": [
+        {
+          "file": "01_history_of_genre.md",
+          "title": "Chapter 1: Historical Evolution of Turn-Based Squad Tactics & Strategy-RPGs (1988–2026)",
+          "min_words": 3600,
+          "min_urls": 20,
+          "min_images": 2
+        },
+        {
+          "file": "02_mechanics_taxonomy.md",
+          "title": "Chapter 2: Taxonomy of Turn-Based Tactical Mechanics — Action Economies, Hit-Chance Models, Spatial Grammars & Failure Modes",
+          "min_words": 4000,
+          "min_urls": 20,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-ii",
+      "title": "Part II: Comprehensive Critical Game Survey (56 Landmark Titles)",
+      "chapters": [
+        {
+          "file": "03_critical_game_compendium.md",
+          "title": "Chapter 3: Critical Compendium of 56 Landmark Turn-Based Squad Tactics & Strategy-RPG Games (1988–2026)",
+          "min_words": 9200,
+          "min_urls": 42,
+          "min_images": 3
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-1",
+      "title": "Part III-A: Deep Dives — Era 1: Action-Point Foundations, Army Permadeath, Geoscape Coupling & Mercenary Sandboxes (1988–1999)",
+      "chapters": [
+        {
+          "file": "04_laser_squad.md",
+          "title": "Case Study 1: Laser Squad (1988)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "05_fire_emblem_shadow_dragon_and_mystery.md",
+          "title": "Case Study 2: Fire Emblem: Shadow Dragon and the Blade of Light (1990) & Mystery of the Emblem (1994)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "06_ufo_enemy_unknown.md",
+          "title": "Case Study 3: UFO: Enemy Unknown / X-COM: UFO Defense (1994)",
+          "min_words": 3500,
+          "min_urls": 12,
+          "min_images": 3
+        },
+        {
+          "file": "07_final_fantasy_tactics.md",
+          "title": "Case Study 4: Final Fantasy Tactics (1997 / The Ivalice Chronicles 2025)",
+          "min_words": 3200,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "08_jagged_alliance_2.md",
+          "title": "Case Study 5: Jagged Alliance 2 (1999) & the 1.13 Community Overhaul",
+          "min_words": 3500,
+          "min_urls": 12,
+          "min_images": 3
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-2",
+      "title": "Part III-B: Deep Dives — Era 2: Portable Chessboards, 3D Structural Destruction, Hybrid Movement & Simultaneous WEGO Turns (2001–2011)",
+      "chapters": [
+        {
+          "file": "09_advance_wars.md",
+          "title": "Case Study 6: Advance Wars (2001)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "10_silent_storm.md",
+          "title": "Case Study 7: Silent Storm (2003)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "11_valkyria_chronicles.md",
+          "title": "Case Study 8: Valkyria Chronicles (2008)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "12_frozen_synapse.md",
+          "title": "Case Study 9: Frozen Synapse (2011)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-3",
+      "title": "Part III-C: Deep Dives — Era 3: The Two-Action Revival, Clockwork Stealth, Mercenary Grit & Deterministic Micro-Grids (2012–2018)",
+      "chapters": [
+        {
+          "file": "13_xcom_enemy_unknown.md",
+          "title": "Case Study 10: XCOM: Enemy Unknown (2012) & Enemy Within (2013)",
+          "min_words": 3500,
+          "min_urls": 12,
+          "min_images": 3
+        },
+        {
+          "file": "14_invisible_inc.md",
+          "title": "Case Study 11: Invisible, Inc. (2015)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "15_xcom_2_war_of_the_chosen.md",
+          "title": "Case Study 12: XCOM 2 (2016) & War of the Chosen (2017)",
+          "min_words": 3500,
+          "min_urls": 12,
+          "min_images": 3
+        },
+        {
+          "file": "16_battle_brothers.md",
+          "title": "Case Study 13: Battle Brothers (2017)",
+          "min_words": 3500,
+          "min_urls": 12,
+          "min_images": 3
+        },
+        {
+          "file": "17_into_the_breach.md",
+          "title": "Case Study 14: Into the Breach (2018 / Advanced Edition 2022)",
+          "min_words": 3500,
+          "min_urls": 12,
+          "min_images": 3
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-4",
+      "title": "Part III-D: Deep Dives — Era 4: Procedural Mythmaking, Card-Arena Momentum, Infinite-Rewind Breach Puzzles & Combined-Arms Sci-Fi (2021–2026)",
+      "chapters": [
+        {
+          "file": "18_wildermyth.md",
+          "title": "Case Study 15: Wildermyth (2021)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "19_triangle_strategy.md",
+          "title": "Case Study 16: Triangle Strategy (2022)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "20_marvels_midnight_suns.md",
+          "title": "Case Study 17: Marvel's Midnight Suns (2022)",
+          "min_words": 3200,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "21_jagged_alliance_3.md",
+          "title": "Case Study 18: Jagged Alliance 3 (2023)",
+          "min_words": 3200,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "22_tactical_breach_wizards.md",
+          "title": "Case Study 19: Tactical Breach Wizards (2024)",
+          "min_words": 3500,
+          "min_urls": 12,
+          "min_images": 3
+        },
+        {
+          "file": "23_menace.md",
+          "title": "Case Study 20: MENACE (2026 Early Access)",
+          "min_words": 3200,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iv",
+      "title": "Part IV: Cross-Cutting Thematic Analysis, Tactical Engineering, Product Profiles & Senior PM Commercial Strategy",
+      "chapters": [
+        {
+          "file": "24_rng_probability_psychology_and_deterministic_intent.md",
+          "title": "Chapter 4: RNG vs. Determinism, Hit-Chance Psychology (\"The 95% Miss\") & Telegraphed Intent Architecture",
+          "min_words": 3600,
+          "min_urls": 16,
+          "min_images": 2
+        },
+        {
+          "file": "25_action_economies_turn_structures_and_alpha_strike_control.md",
+          "title": "Chapter 5: Action Economies, Turn Architectures & Curing Overwatch / Alpha-Strike Pathologies",
+          "min_words": 3500,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "26_spatial_grids_cover_los_verticality_and_destruction.md",
+          "title": "Chapter 6: Spatial Topologies, Cover Grammars, True vs. Tile Line-of-Sight, Verticality & Destructible Environments",
+          "min_words": 3500,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "27_strategic_metagame_coupling_snowball_control_and_roguelites.md",
+          "title": "Chapter 7: Strategic-to-Tactical Coupling — Geoscapes, Mercenary Ledgers, Anti-Snowballing & Roguelite Run Loops",
+          "min_words": 3600,
+          "min_urls": 16,
+          "min_images": 2
+        },
+        {
+          "file": "28_art_styles_camera_projections_and_tactical_readability.md",
+          "title": "Chapter 8: Visual & Art Styles, Isometric/3D Camera Projections, Silhouette Readability & Asset Production Budgets",
+          "min_words": 3400,
+          "min_urls": 14,
+          "min_images": 3
+        },
+        {
+          "file": "29_tactical_ui_shot_previews_rewind_ux_and_onboarding.md",
+          "title": "Chapter 9: Tactical UI/HUD Telemetry, Shot-Preview Math, Undo/Rewind State UX & Onboarding",
+          "min_words": 3400,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "30_platforms_dual_input_ergonomics_and_steam_deck_ux.md",
+          "title": "Chapter 10: Target Platforms & Dual-Input Ergonomics — Mouse/Keyboard, Gamepad Grids, Steam Deck, Switch 2 & Touch",
+          "min_words": 3000,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "31_permadeath_emergent_narrative_tone_and_tactical_audio.md",
+          "title": "Chapter 11: Permadeath vs. Scars, Emergent Squad Storytelling, Tone/Humor & Tactical Audio Architecture",
+          "min_words": 3200,
+          "min_urls": 14,
+          "min_images": 0
+        },
+        {
+          "file": "32_engines_ai_utility_solvers_tooling_and_2026_ai_governance.md",
+          "title": "Chapter 12: Engine & Tooling Stack, Utility/MCTS Tactical AI, Deterministic Simulation QA & 2026 AI Governance",
+          "min_words": 3200,
+          "min_urls": 14,
+          "min_images": 0
+        },
+        {
+          "file": "33_contrasting_candidate_product_profiles.md",
+          "title": "Chapter 13: Contrasting Candidate Product Profiles — Five Strategic Blueprints Across Micro, Lean Boutique & AA Budgets",
+          "min_words": 4000,
+          "min_urls": 16,
+          "min_images": 0
+        },
+        {
+          "file": "34_small_indie_profile_execution_playbooks.md",
+          "title": "Chapter 14: Small-Indie Execution Playbooks by Product Profile (1–6 Devs, $50K–$750K) — Scope Cuts, Content Multipliers & 90-Day Vertical Slices",
+          "min_words": 4400,
+          "min_urls": 18,
+          "min_images": 0
+        },
+        {
+          "file": "35_commercial_strategy_early_access_streamers_and_demos.md",
+          "title": "Chapter 15: Commercial Strategy, Steam Tag Benchmarks, Early Access vs. 1.0, Next Fest Demos, Modding Tails & \"Ironman\" Streamer Virality",
+          "min_words": 4400,
+          "min_urls": 22,
+          "min_images": 0
+        },
+        {
+          "file": "36_comparative_game_evaluation_scorecard.md",
+          "title": "Chapter 16: The Comparative Turn-Based Tactics Evaluation Scorecard — Behaviorally Anchored Criteria, Subgenre Weights & Calibrated Benchmarks",
+          "min_words": 3600,
+          "min_urls": 16,
+          "min_images": 0
+        }
+      ]
+    },
+    {
+      "id": "part-v",
+      "title": "Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography",
+      "chapters": [
+        {
+          "file": "37_synthesis_rubric_and_master_bibliography.md",
+          "title": "Part V: Executive Synthesis, 25-Point Senior PM Greenlight Rubric & Master Consolidated Bibliography",
+          "min_words": 2500,
+          "min_urls": 200,
+          "min_images": 0
+        }
+      ]
+    }
+  ]
+}
