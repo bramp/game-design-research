@@ -50,18 +50,18 @@ Research, Evidence & Output Standards:
 - Expect to coordinate multiple parallel subagents doing deep research and inspecting
   YouTube walkthroughs.
 - Use the exact file format and output structure of the existing monographs: modular
-  `chapters/XX_<slug>.md` files, `topic.json`, `README.md`, and one compiled single-file
-  `<monograph>.md` built with `scripts/build_topic.py`.
+  `chapters/XX_<slug>.md` files, `topic.json`, and `README.md` (built into the HTML
+  site and PDF/EPUB books via `make -j site-full`).
 
 Ask me clarifying questions before you get started.
 ```
 
-## 2. Execution Workflow (Clarifying Interview → Parallel Subagents → Compiled Document)
+## 2. Execution Workflow (Clarifying Interview → Parallel Subagents → Modular Output)
 
 1. **Ask Clarifying Questions First:** Before launching subagents or drafting, confirm subgenre boundaries and exclusions, anchor inspiration titles and candidate product profiles, target platform lanes, must-include games, and per-game depth target (~5 pages vs. ~10 pages of concise research). Save the final filled-in brief to `topics/<topic-slug>/PROMPT.md`.
 2. **Scaffold `topic.json` & Harvest Screenshots:** Define the 5-part chapter manifest and thresholds, and fetch verified local screenshots via `scripts/fetch_screenshots.py` (visually inspecting every image before captioning and recording provenance in `screenshots_manifest.json`).
 3. **Fan Out Parallel Research & Drafting Subagents:** Partition work across specialized subagents (Parts I–II; Part III Eras 1–4; Part IV Craft, Engineering & Senior PM Commercial Strategy). Require every subagent to actively re-read primary walkthroughs, manuals, reviews, postmortems, and HTTP-200 / oEmbed-verified YouTube longplays rather than working from memory.
-4. **Compile, Audit & Verify Dual Output:** Deduplicate and categorize the Part V Master Consolidated Bibliography, compile the unified single-file `<monograph>.md` via `scripts/build_topic.py`, and pass `make validate`, `make audit`, and `make site`.
+4. **Audit, Build & Verify:** Deduplicate and categorize the Part V Master Consolidated Bibliography, and pass `make validate`, `make audit`, and `make -j site-full` (or `make site` for HTML-only).
 
 ## 3. Five-Part Monograph Architecture
 
@@ -121,7 +121,7 @@ Cover the genre's cross-cutting pillars in dedicated chapters:
 
 ## 5. Chapter Navigation & Formatting Conventions
 
-Place identical top and bottom navigation bars on every chapter under `chapters/` (automatically stripped by `scripts/build_topic.py`):
+Place identical top and bottom navigation bars on every chapter under `chapters/` (automatically stripped by `scripts/build_site.py` and `scripts/build_books.py`):
 
 ```markdown
 [← Topic Index](../README.md) | [← Previous](./XX_prev.md) | [Next →](./XX_next.md)

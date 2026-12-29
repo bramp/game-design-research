@@ -253,4 +253,4 @@ Follow [AGENTS.md](AGENTS.md) before committing additions:
 - [ ] Distinguish `Disclosed Actual`, `Third-Party Estimate`, and `Illustrative Model` on every commercial figure.
 - [ ] Visually inspect every screenshot prior to captioning; record provenance in `screenshots_manifest.json`.
 - [ ] Use LF line endings, escape prose currency `$` as `\$`, keep Mermaid headers supported without raw HTML, and avoid local absolute paths.
-- [ ] Run `make validate` and `make audit` (and `make build` / `make site` when adding or editing monographs).
+- [ ] Run `make validate` and `make audit` (and `make site` or `make -j site-full` when adding or editing monographs).

@@ -19,19 +19,19 @@ Read online via **[GitHub Pages](https://bramp.net/game-design-research/)** — 
 
 Cross-genre commercial strategy, global convention & showcase ROI, creator outreach, publisher contract waterfalls, localization, and small-team go-to-market execution applicable across every game review monograph below.
 
-| Topic | Coverage | Scope | Read Online | Compiled Edition |
+| Topic | Coverage | Scope | Read Online | Downloads |
 | :--- | :---: | :--- | :--- | :--- |
-| **Indie Game Marketing, Conventions & Publishing Playbook** | 2016–2026 | 28 chapters · 188,966 words · 60 benchmarked campaigns & venues · 12 case studies & postmortems · 50 embedded screenshots (64 files) · 60 Mermaid diagrams · 1,039 sources | [Pages](https://bramp.net/game-design-research/indie-marketing-publishing/) · [GitHub](topics/indie-marketing-publishing/README.md) | [`indie_marketing_and_publishing_playbook.md`](topics/indie-marketing-publishing/indie_marketing_and_publishing_playbook.md) |
+| **Indie Game Marketing, Conventions & Publishing Playbook** | 2016–2026 | 28 chapters · 188,966 words · 60 benchmarked campaigns & venues · 12 case studies & postmortems · 50 embedded screenshots (64 files) · 60 Mermaid diagrams · 1,039 sources | [Pages](https://bramp.net/game-design-research/indie-marketing-publishing/) · [GitHub](topics/indie-marketing-publishing/README.md) | [PDF](https://bramp.net/game-design-research/indie-marketing-publishing/indie_marketing_and_publishing_playbook.pdf) · [EPUB](https://bramp.net/game-design-research/indie-marketing-publishing/indie_marketing_and_publishing_playbook.epub) |
 
 ### Genre Design & Review Monographs
 
-| Topic | Coverage | Scope | Read Online | Compiled Edition |
+| Topic | Coverage | Scope | Read Online | Downloads |
 | :--- | :---: | :--- | :--- | :--- |
-| **Point-and-Click Adventure Games** | 1976–2026 | 43 chapters · 205,860 words · 60 surveyed games · 26 case studies · 103 screenshots · 54 Mermaid diagrams · 1131 sources | [Pages](https://bramp.net/game-design-research/point-and-click/) · [Scorecard](https://bramp.net/game-design-research/point-and-click/scorecard.html) · [GitHub](topics/point-and-click/README.md) | [`point_and_click_adventure_thesis.md`](topics/point-and-click/point_and_click_adventure_thesis.md) |
-| **Top-Down, Isometric & Arcade Racing Games** | 1974–2026 | 34 chapters · 289,183 words · 60 surveyed games · 18 case studies · 73 embedded screenshots (92 files) · 54 Mermaid diagrams · 1284 sources | [Pages](https://bramp.net/game-design-research/top-down-racing/) · [GitHub](topics/top-down-racing/README.md) | [`top_down_racing_thesis.md`](topics/top-down-racing/top_down_racing_thesis.md) |
-| **Top-Down Action-Tactics & Squad Shoot 'Em Ups** | 1985–2026 | 32 chapters · 154,559 words · 48 surveyed games · 16 case studies · 61 screenshots · 31 Mermaid diagrams · 916 sources | [Pages](https://bramp.net/game-design-research/squad-tactics-shmup/) · [GitHub](topics/squad-tactics-shmup/README.md) | [`squad_tactics_shmup_thesis.md`](topics/squad-tactics-shmup/squad_tactics_shmup_thesis.md) |
-| **Detective, Deduction & Information-Gated Mystery Games ("Metroidbrainias")** | 1981–2026 | 37 chapters · 185,842 words · 56 surveyed games · 20 case studies · 76 embedded screenshots (86 files) · 49 Mermaid diagrams · 971 sources | [Pages](https://bramp.net/game-design-research/deduction-and-metroidbrainias/) · [GitHub](topics/deduction-and-metroidbrainias/README.md) | [`deduction_and_metroidbrainia_thesis.md`](topics/deduction-and-metroidbrainias/deduction_and_metroidbrainia_thesis.md) |
-| **Turn-Based Squad Tactics & Strategy-RPGs** | 1988–2026 | 37 chapters · 194,071 words · 56 surveyed games · 20 case studies · 73 embedded screenshots (89 files) · 63 Mermaid diagrams · 1,020 sources | [Pages](https://bramp.net/game-design-research/turn-based-tactics/) · [GitHub](topics/turn-based-tactics/README.md) | [`turn_based_tactics_thesis.md`](topics/turn-based-tactics/turn_based_tactics_thesis.md) |
+| **Point-and-Click Adventure Games** | 1976–2026 | 43 chapters · 205,860 words · 60 surveyed games · 26 case studies · 103 screenshots · 54 Mermaid diagrams · 1131 sources | [Pages](https://bramp.net/game-design-research/point-and-click/) · [Scorecard](https://bramp.net/game-design-research/point-and-click/scorecard.html) · [GitHub](topics/point-and-click/README.md) | [PDF](https://bramp.net/game-design-research/point-and-click/point_and_click_adventure_thesis.pdf) · [EPUB](https://bramp.net/game-design-research/point-and-click/point_and_click_adventure_thesis.epub) |
+| **Top-Down, Isometric & Arcade Racing Games** | 1974–2026 | 34 chapters · 289,183 words · 60 surveyed games · 18 case studies · 73 embedded screenshots (92 files) · 54 Mermaid diagrams · 1284 sources | [Pages](https://bramp.net/game-design-research/top-down-racing/) · [GitHub](topics/top-down-racing/README.md) | [PDF](https://bramp.net/game-design-research/top-down-racing/top_down_racing_thesis.pdf) · [EPUB](https://bramp.net/game-design-research/top-down-racing/top_down_racing_thesis.epub) |
+| **Top-Down Action-Tactics & Squad Shoot 'Em Ups** | 1985–2026 | 32 chapters · 154,559 words · 48 surveyed games · 16 case studies · 61 screenshots · 31 Mermaid diagrams · 916 sources | [Pages](https://bramp.net/game-design-research/squad-tactics-shmup/) · [GitHub](topics/squad-tactics-shmup/README.md) | [PDF](https://bramp.net/game-design-research/squad-tactics-shmup/squad_tactics_shmup_thesis.pdf) · [EPUB](https://bramp.net/game-design-research/squad-tactics-shmup/squad_tactics_shmup_thesis.epub) |
+| **Detective, Deduction & Information-Gated Mystery Games ("Metroidbrainias")** | 1981–2026 | 37 chapters · 185,842 words · 56 surveyed games · 20 case studies · 76 embedded screenshots (86 files) · 49 Mermaid diagrams · 971 sources | [Pages](https://bramp.net/game-design-research/deduction-and-metroidbrainias/) · [GitHub](topics/deduction-and-metroidbrainias/README.md) | [PDF](https://bramp.net/game-design-research/deduction-and-metroidbrainias/deduction_and_metroidbrainia_thesis.pdf) · [EPUB](https://bramp.net/game-design-research/deduction-and-metroidbrainias/deduction_and_metroidbrainia_thesis.epub) |
+| **Turn-Based Squad Tactics & Strategy-RPGs** | 1988–2026 | 37 chapters · 194,071 words · 56 surveyed games · 20 case studies · 73 embedded screenshots (89 files) · 63 Mermaid diagrams · 1,020 sources | [Pages](https://bramp.net/game-design-research/turn-based-tactics/) · [GitHub](topics/turn-based-tactics/README.md) | [PDF](https://bramp.net/game-design-research/turn-based-tactics/turn_based_tactics_thesis.pdf) · [EPUB](https://bramp.net/game-design-research/turn-based-tactics/turn_based_tactics_thesis.epub) |
 
 ## Methodology
 
@@ -47,11 +47,12 @@ Each monograph follows a source-first research standard:
 game-design-research/
 ├── README.md                    # Research catalog (this file)
 ├── AGENTS.md                    # Standards for contributing future monographs
-├── Makefile                     # validate / audit / build targets
+├── Makefile                     # validate / audit / covers / books / site / site-full targets
 ├── scripts/                     # Reusable multi-topic Python tooling
 │   ├── validate_repo.py         # Checks LF, links, images, Mermaid, $, path leaks
 │   ├── audit_topic.py           # Audits word counts, URLs, images & Mermaid per topic
-│   ├── build_topic.py           # Compiles chapter files into a single-file monograph
+│   ├── build_books.py           # Builds bespoke covers, Typst PDFs & EPUB 3.3 books
+│   ├── build_site.py            # Generates GitHub Pages static site into _site/
 │   └── fetch_screenshots.py     # Steam / Wikipedia / YouTube thumbnail harvester
 └── topics/
     ├── deduction-and-metroidbrainias/
@@ -61,35 +62,40 @@ game-design-research/
     │   ├── chapters/            # 37 individual chapters (GitHub & Pages previews)
     │   ├── screenshots/         # 86 harvested screenshots (76 unique embedded)
     │   ├── screenshots_manifest.json
-    │   └── deduction_and_metroidbrainia_thesis.md
+    │   ├── cover_art.jpg        # Bespoke text-free lithograph plate
+    │   └── cover.jpg            # Composed 7" × 10" book cover
     ├── indie-marketing-publishing/
     │   ├── README.md            # Cross-genre playbook overview & chapter index
     │   ├── topic.json           # Declarative chapter manifest (category: general)
     │   ├── chapters/            # 28 individual chapters (GitHub & Pages previews)
     │   ├── screenshots/         # 64 harvested screenshots (50 unique embedded)
     │   ├── screenshots_manifest.json
-    │   └── indie_marketing_and_publishing_playbook.md
+    │   ├── cover_art.jpg        # Bespoke text-free lithograph plate
+    │   └── cover.jpg            # Composed 7" × 10" book cover
     ├── point-and-click/
     │   ├── README.md            # Topic overview & browsable chapter index
     │   ├── topic.json           # Declarative chapter manifest
     │   ├── chapters/            # 43 individual chapters (GitHub & Pages previews)
     │   ├── screenshots/         # 103 verified gameplay screenshots
     │   ├── screenshots_manifest.json
-    │   └── point_and_click_adventure_thesis.md
+    │   ├── cover_art.jpg        # Bespoke text-free lithograph plate
+    │   └── cover.jpg            # Composed 7" × 10" book cover
     ├── squad-tactics-shmup/
     │   ├── README.md            # Topic overview & browsable chapter index
     │   ├── topic.json           # Declarative chapter manifest
     │   ├── chapters/            # 32 individual chapters (GitHub & Pages previews)
     │   ├── screenshots/         # 61 embedded verified gameplay screenshots
     │   ├── screenshots_manifest.json
-    │   └── squad_tactics_shmup_thesis.md
+    │   ├── cover_art.jpg        # Bespoke text-free lithograph plate
+    │   └── cover.jpg            # Composed 7" × 10" book cover
     ├── top-down-racing/
     │   ├── README.md            # Topic overview & browsable chapter index
     │   ├── topic.json           # Declarative chapter manifest
     │   ├── chapters/            # 34 individual chapters (GitHub & Pages previews)
     │   ├── screenshots/         # 92 harvested screenshots (73 unique embedded)
     │   ├── screenshots_manifest.json
-    │   └── top_down_racing_thesis.md
+    │   ├── cover_art.jpg        # Bespoke text-free lithograph plate
+    │   └── cover.jpg            # Composed 7" × 10" book cover
     └── turn-based-tactics/
         ├── README.md            # Topic overview & browsable chapter index
         ├── PROMPT.md            # Archived research brief & interview decisions
@@ -97,7 +103,8 @@ game-design-research/
         ├── chapters/            # 37 individual chapters (GitHub & Pages previews)
         ├── screenshots/         # 89 harvested screenshots (73 unique embedded)
         ├── screenshots_manifest.json
-        └── turn_based_tactics_thesis.md
+        ├── cover_art.jpg        # Bespoke text-free lithograph plate
+        └── cover.jpg            # Composed 7" × 10" book cover
 ```
 
 ## Adding a New Research Topic
@@ -112,8 +119,10 @@ game-design-research/
    make validate
    make audit
    ```
-4. Optionally rebuild the single-file compiled edition:
+4. Optionally rebuild the self-published PDF/EPUB books and static site:
    ```bash
-   python3 scripts/build_topic.py --topic <topic-slug>
+   make -j books           # build only changed covers, Typst PDFs & EPUB 3.3 editions in parallel
+   make -j site-full       # incrementally build books + GitHub Pages static site into _site/
+   make book-<topic-slug>  # rebuild a single monograph's PDF + EPUB
    ```
 5. Add the new monograph row to the **Published Monographs** table above.

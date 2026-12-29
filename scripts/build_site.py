@@ -120,6 +120,18 @@ SHOWCASE_DEFAULTS = {
         "animal_well_01.jpg",
         "manor_lords_01.jpg",
     ],
+    "deduction-and-metroidbrainias": [
+        "case_golden_idol_01.jpg",
+        "blue_prince_01.jpg",
+        "chants_of_sennaar_01.jpg",
+        "ace_attorney_01.jpg",
+    ],
+    "turn-based-tactics": [
+        "tactical_breach_wizards_01.jpg",
+        "into_the_breach_01.jpg",
+        "battle_brothers_01.jpg",
+        "xcom_2_01.jpg",
+    ],
 }
 
 
@@ -332,7 +344,7 @@ def resolve_topic_media(td: Path, meta: dict) -> tuple[dict[str, dict], list[dic
     return chapter_heroes, showcase_shots
 
 
-def rewrite_href(href: str, context: str, compiled_names: set[str], topic_slugs: set[str]) -> str:
+def rewrite_href(href: str, context: str, topic_slugs: set[str]) -> str:
     """Rewrite relative Markdown links into generated static HTML paths."""
     if not href or href.startswith(("http://", "https://", "mailto:", "#", "data:")):
         return href
@@ -341,11 +353,6 @@ def rewrite_href(href: str, context: str, compiled_names: set[str], topic_slugs:
         frag_suffix = f"#{frag}"
     else:
         path_part, frag_suffix = href, ""
-
-    if any(path_part.endswith(name) for name in compiled_names):
-        if context == "root" and path_part.startswith("topics/"):
-            return path_part[len("topics/") :] + frag_suffix
-        return path_part + frag_suffix
 
     if context == "chapter":
         if path_part == "../../../README.md":
@@ -390,7 +397,6 @@ INLINE_MATH_PAREN_RE = re.compile(r"\\\((.+?)\\\)")
 def render_inline(
     text: str,
     context: str,
-    compiled_names: set[str],
     topic_slugs: set[str],
 ) -> str:
     store: list[str] = []
@@ -434,7 +440,7 @@ def render_inline(
     # 6. Markdown links (supports nested code/emphasis labels inside link text)
     def _link_sub(m: re.Match[str]) -> str:
         raw_label, raw_href = m.group(1), m.group(2)
-        new_href = rewrite_href(raw_href, context, compiled_names, topic_slugs)
+        new_href = rewrite_href(raw_href, context, topic_slugs)
         lbl_html = render_inline_basic(html.escape(raw_label))
         if new_href.startswith(("http://", "https://")):
             return stash(
@@ -494,7 +500,7 @@ def is_table_separator(line: str) -> list[str] | None:
     return aligns
 
 
-def parse_list_block(lines: list[str], start: int, context: str, compiled_names: set[str], topic_slugs: set[str]) -> tuple[str, int]:
+def parse_list_block(lines: list[str], start: int, context: str, topic_slugs: set[str]) -> tuple[str, int]:
     """Parse nested Markdown unordered/ordered lists starting at lines[start]."""
     items: list[tuple[int, str, str]] = []  # (indent, tag 'ul'/'ol', text)
     i = start
@@ -547,7 +553,7 @@ def parse_list_block(lines: list[str], start: int, context: str, compiled_names:
             elif not stack:
                 out.append(f"<{tag}>")
                 stack.append((ind, tag))
-        out.append(f"<li>{render_inline(content, context, compiled_names, topic_slugs)}")
+        out.append(f"<li>{render_inline(content, context, topic_slugs)}")
 
     while stack:
         _, closing_tag = stack.pop()
@@ -558,7 +564,6 @@ def parse_list_block(lines: list[str], start: int, context: str, compiled_names:
 def render_markdown(
     md_text: str,
     context: str,
-    compiled_names: set[str],
     topic_slugs: set[str],
     strip_first_h1: bool = True,
 ) -> tuple[str, list[tuple[int, str, str]], str]:
@@ -668,7 +673,7 @@ def render_markdown(
                 i += 1
                 continue
             sid = slugify(raw_title, seen_slugs)
-            inner = render_inline(raw_title, context, compiled_names, topic_slugs)
+            inner = render_inline(raw_title, context, topic_slugs)
             plain_title = strip_md_to_plain(raw_title)
             if lvl in (2, 3):
                 toc.append((lvl, sid, plain_title))
@@ -694,7 +699,7 @@ def render_markdown(
             if j < n:
                 m_cap = CAPTION_ONLY_RE.match(processed[j].strip())
                 if m_cap and ("figure" in m_cap.group(1).lower() or len(m_cap.group(1)) < 260):
-                    caption_html = f"<figcaption>{render_inline(m_cap.group(1), context, compiled_names, topic_slugs)}</figcaption>"
+                    caption_html = f"<figcaption>{render_inline(m_cap.group(1), context, topic_slugs)}</figcaption>"
                     i = j + 1
                 else:
                     i += 1
@@ -716,13 +721,13 @@ def render_markdown(
                     rows.append(split_table_row(processed[i]))
                     i += 1
                 thead_cells = "".join(
-                    f'<th style="text-align:{aligns[ci] if ci < len(aligns) else "left"}">{render_inline(cell, context, compiled_names, topic_slugs)}</th>'
+                    f'<th style="text-align:{aligns[ci] if ci < len(aligns) else "left"}">{render_inline(cell, context, topic_slugs)}</th>'
                     for ci, cell in enumerate(headers)
                 )
                 tbody_rows = []
                 for row in rows:
                     tds = "".join(
-                        f'<td style="text-align:{aligns[ci] if ci < len(aligns) else "left"}">{render_inline(row[ci] if ci < len(row) else "", context, compiled_names, topic_slugs)}</td>'
+                        f'<td style="text-align:{aligns[ci] if ci < len(aligns) else "left"}">{render_inline(row[ci] if ci < len(row) else "", context, topic_slugs)}</td>'
                         for ci in range(max(len(headers), len(row)))
                     )
                     tbody_rows.append(f"<tr>{tds}</tr>")
@@ -738,14 +743,14 @@ def render_markdown(
                 bq_lines.append(re.sub(r"^\s*>\s?", "", processed[i]))
                 i += 1
             bq_html, _, _ = render_markdown(
-                "\n".join(bq_lines), context, compiled_names, topic_slugs, strip_first_h1=False
+                "\n".join(bq_lines), context, topic_slugs, strip_first_h1=False
             )
             out.append(f"<blockquote>{bq_html}</blockquote>")
             continue
 
         # Lists
         if UL_RE.match(ln) or OL_RE.match(ln):
-            list_html, i = parse_list_block(processed, i, context, compiled_names, topic_slugs)
+            list_html, i = parse_list_block(processed, i, context, topic_slugs)
             out.append(list_html)
             continue
 
@@ -769,7 +774,7 @@ def render_markdown(
                 break
             para_lines.append(nxt)
             i += 1
-        out.append(f'<p>{render_inline(" ".join(para_lines), context, compiled_names, topic_slugs)}</p>')
+        out.append(f'<p>{render_inline(" ".join(para_lines), context, topic_slugs)}</p>')
 
     return "\n".join(out), toc, h1_title
 
@@ -888,6 +893,38 @@ STYLE_CSS = """/* Game-Editorial Artbook Theme — Video Game Design Research */
   --accent-ink: #061019;
   --accent-soft: #0f2433;
   --accent-hover: #7dd3fc;
+}
+
+[data-topic="deduction-and-metroidbrainias"] {
+  --accent: #0d5c63;
+  --accent-2: #b45309;
+  --accent-ink: #ffffff;
+  --accent-soft: #e6f5f5;
+  --accent-hover: #09454a;
+}
+[data-theme="dark"] [data-topic="deduction-and-metroidbrainias"],
+[data-theme="dark"][data-topic="deduction-and-metroidbrainias"] {
+  --accent: #2dd4bf;
+  --accent-2: #fbbf24;
+  --accent-ink: #061414;
+  --accent-soft: #0e2729;
+  --accent-hover: #5eead4;
+}
+
+[data-topic="turn-based-tactics"] {
+  --accent: #4f46e5;
+  --accent-2: #d97706;
+  --accent-ink: #ffffff;
+  --accent-soft: #eef2ff;
+  --accent-hover: #4338ca;
+}
+[data-theme="dark"] [data-topic="turn-based-tactics"],
+[data-theme="dark"][data-topic="turn-based-tactics"] {
+  --accent: #818cf8;
+  --accent-2: #fbbf24;
+  --accent-ink: #0b0d1f;
+  --accent-soft: rgba(129, 140, 248, 0.16);
+  --accent-hover: #a5b4fc;
 }
 
 @media (pointer: coarse) {
@@ -1994,6 +2031,129 @@ h1, h2, h3 { text-wrap: balance; }
 .topic-card-desc { color: var(--text-muted); margin: 0 0 14px; font-size: 0.92rem; line-height: 1.55; }
 .topic-card .article-meta { margin: 0 0 18px; }
 
+/* Bound Book Covers & Edition Downloads */
+.topic-hero-inner {
+  grid-area: 1 / 1;
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 216px;
+  gap: clamp(18px, 3vw, 34px);
+  align-items: end;
+  padding: clamp(26px, 3.8vw, 42px) clamp(20px, 3.8vw, 40px) clamp(22px, 3vw, 32px);
+}
+.topic-hero-inner .topic-hero-copy {
+  grid-area: auto;
+  padding: 0;
+  max-width: 680px;
+}
+.topic-hero-cover {
+  justify-self: end;
+  align-self: center;
+  width: 216px;
+}
+.book-cover-3d {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 7 / 10;
+  object-fit: cover;
+  border-radius: 4px 8px 8px 4px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow:
+    -6px 0 12px rgba(0, 0, 0, 0.35) inset,
+    0 18px 42px rgba(0, 0, 0, 0.62),
+    0 4px 10px rgba(0, 0, 0, 0.35);
+  cursor: zoom-in;
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 240ms ease;
+}
+.book-cover-3d:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow:
+    -6px 0 12px rgba(0, 0, 0, 0.35) inset,
+    0 24px 48px rgba(0, 0, 0, 0.72);
+}
+.topic-card-media.has-book-cover {
+  display: grid;
+  grid-template-columns: 174px minmax(0, 1fr);
+  gap: 8px;
+  padding: 10px;
+  align-items: center;
+}
+.topic-card-book {
+  display: block;
+  width: 100%;
+  aspect-ratio: 7 / 10;
+  border-radius: 4px 7px 7px 4px;
+  overflow: hidden;
+  background: #141a23;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+.topic-card-book img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: transform 320ms ease;
+}
+.topic-card:hover .topic-card-book img { transform: scale(1.03); }
+.topic-card-media.has-book-cover .topic-card-strip {
+  grid-template-columns: 1fr;
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+  height: 248px;
+}
+.topic-card-media.has-book-cover .topic-card-strip img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+}
+.sidebar-downloads {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin: 0 0 12px;
+}
+.sidebar-dl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 6px 8px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--bg-elev);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color 140ms ease, color 140ms ease, background-color 140ms ease;
+}
+.sidebar-dl-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+.btn-dl {
+  background: var(--accent-2);
+  color: #ffffff;
+}
+.btn-dl:hover {
+  filter: brightness(0.92);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+.topic-hero .btn-dl {
+  background: rgba(255, 255, 255, 0.92);
+  color: #0d1219;
+}
+.topic-hero .btn-dl:hover {
+  background: #ffffff;
+  color: #0d1219;
+}
+
 /* Search Modal */
 .modal-backdrop {
   position: fixed;
@@ -2120,7 +2280,11 @@ h1, h2, h3 { text-wrap: balance; }
   .hero-frame-game { max-width: 18ch; }
   .topic-hero-bg { min-height: 220px; grid-area: auto; aspect-ratio: 16 / 9; height: auto; }
   .topic-hero-scrim { display: none; }
+  .topic-hero-inner { grid-area: auto; grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 18px 16px 20px; background: #0e131b; }
+  .topic-hero-cover { justify-self: center; width: 156px; order: -1; }
   .topic-hero-copy { grid-area: auto; padding: 18px 16px 20px; background: #0e131b; }
+  .topic-hero-inner .topic-hero-copy { padding: 0; background: transparent; }
+  .topic-card-media.has-book-cover { grid-template-columns: 120px minmax(0, 1fr); }
   .topic-hero-meta { margin-left: 0; margin-top: 4px; display: flex; }
   .hero-strip { padding: 8px 10px 10px; gap: 6px; }
   .hero-strip-cap { display: none; }
@@ -2652,11 +2816,25 @@ def build_sidebar(
     rel_to_topic: str,
     *,
     has_publishing_playbook: bool = False,
+    book_downloads: dict | None = None,
 ) -> str:
     groups: list[str] = [
         '<aside id="sidebar" class="sidebar" aria-label="Chapter navigation">',
         f'<a class="sidebar-home" href="{rel_to_topic}index.html">← {html.escape(meta["title"])}</a>',
     ]
+    if book_downloads and (book_downloads.get("pdf_filename") or book_downloads.get("epub_filename")):
+        dl_links: list[str] = []
+        if book_downloads.get("pdf_filename"):
+            pp = book_downloads.get("pdf_pages")
+            lbl = f"↓ PDF ({pp}p)" if pp else "↓ PDF"
+            dl_links.append(
+                f'<a class="sidebar-dl-btn" href="{rel_to_topic}{html.escape(book_downloads["pdf_filename"], quote=True)}" download>{lbl}</a>'
+            )
+        if book_downloads.get("epub_filename"):
+            dl_links.append(
+                f'<a class="sidebar-dl-btn" href="{rel_to_topic}{html.escape(book_downloads["epub_filename"], quote=True)}" download>↓ EPUB</a>'
+            )
+        groups.append(f'<div class="sidebar-downloads" aria-label="Download offline edition">{"".join(dl_links)}</div>')
     if meta.get("slug") == "point-and-click":
         sc_cls = ' class="sidebar-scorecard active"' if active_file == "__scorecard__" else ' class="sidebar-scorecard"'
         groups.append(f'<a{sc_cls} href="{rel_to_topic}scorecard.html"><span>Interactive 100-Pt Scorecard</span><span aria-hidden="true">→</span></a>')
@@ -2993,12 +3171,19 @@ SCORECARD_BODY = r"""<main class="content-col">
 """
 
 
-def build_scorecard_page(t_out: Path, meta: dict, *, has_publishing_playbook: bool = False) -> None:
+def build_scorecard_page(
+    t_out: Path,
+    meta: dict,
+    *,
+    has_publishing_playbook: bool = False,
+    book_downloads: dict | None = None,
+) -> None:
     sidebar_html = build_sidebar(
         meta,
         "__scorecard__",
         "./",
         has_publishing_playbook=has_publishing_playbook,
+        book_downloads=book_downloads,
     )
     out_html = page_shell(
         title=f'Interactive 100-Pt Evaluation Scorecard — {meta["title"]}',
@@ -3029,10 +3214,12 @@ MOSAIC_LABELS = {
     "point-and-click": "Point & Click",
     "squad-tactics-shmup": "Squad Tactics",
     "top-down-racing": "Top-Down Racing",
+    "deduction-and-metroidbrainias": "Deduction & Mystery",
+    "turn-based-tactics": "Turn-Based Tactics",
 }
 
 
-def build_site(out_dir: Path) -> int:
+def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
     if out_dir.exists():
         shutil.rmtree(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -3043,6 +3230,16 @@ def build_site(out_dir: Path) -> int:
     (assets_dir / "style.css").write_text(STYLE_CSS, encoding="utf-8")
     (assets_dir / "app.js").write_text(APP_JS, encoding="utf-8")
 
+    books_manifest: dict[str, dict] = {}
+    if books_dir and (books_dir / "manifest.json").exists():
+        try:
+            bm_src = books_dir / "manifest.json"
+            bm = json.loads(bm_src.read_text(encoding="utf-8"))
+            books_manifest = bm.get("books", {})
+            shutil.copy2(bm_src, out_dir / "books-manifest.json")
+        except (json.JSONDecodeError, OSError):
+            books_manifest = {}
+
     topic_dirs = sorted(p for p in TOPICS_DIR.iterdir() if p.is_dir() and (p / "topic.json").exists())
     if not topic_dirs:
         print("ERROR: no topics found under topics/", file=sys.stderr)
@@ -3050,7 +3247,6 @@ def build_site(out_dir: Path) -> int:
 
     topic_slugs = {td.name for td in topic_dirs}
     metas = {td.name: json.loads((td / "topic.json").read_text(encoding="utf-8")) for td in topic_dirs}
-    compiled_names = {m.get("compiled_filename", f"{slug}.md") for slug, m in metas.items()}
 
     has_publishing_playbook = "indie-marketing-publishing" in topic_slugs
     general_cards: list[str] = []
@@ -3068,7 +3264,7 @@ def build_site(out_dir: Path) -> int:
         ch_out = t_out / "chapters"
         ch_out.mkdir(parents=True, exist_ok=True)
 
-        # Copy screenshots, manifest, and single-file compiled monograph
+        # Copy screenshots, manifest, and bespoke cover
         shots_src = td / "screenshots"
         shot_count = 0
         if shots_src.exists():
@@ -3078,12 +3274,31 @@ def build_site(out_dir: Path) -> int:
         manifest_src = td / "screenshots_manifest.json"
         if manifest_src.exists():
             shutil.copy2(manifest_src, t_out / "screenshots_manifest.json")
-        compiled_name = meta.get("compiled_filename", f"{slug}.md")
-        compiled_src = td / compiled_name
-        compiled_mb = 0.0
-        if compiled_src.exists():
-            shutil.copy2(compiled_src, t_out / compiled_name)
-            compiled_mb = compiled_src.stat().st_size / (1024 * 1024)
+        cover_src = td / "cover.jpg"
+        has_cover_jpg = cover_src.exists()
+        if has_cover_jpg:
+            shutil.copy2(cover_src, t_out / "cover.jpg")
+
+        # Copy built PDF & EPUB editions when --books-dir is supplied
+        book_dl: dict = {}
+        if books_dir and (books_dir / slug).exists():
+            bm_entry = books_manifest.get(slug, {})
+            stem = meta.get("output_stem") or (
+                Path(meta["compiled_filename"]).stem if meta.get("compiled_filename") else slug.replace("-", "_")
+            )
+            pdf_name = bm_entry.get("pdf_filename") or f"{stem}.pdf"
+            epub_name = bm_entry.get("epub_filename") or f"{stem}.epub"
+            pdf_src = books_dir / slug / pdf_name
+            epub_src = books_dir / slug / epub_name
+            if pdf_src.exists():
+                shutil.copy2(pdf_src, t_out / pdf_name)
+                book_dl["pdf_filename"] = pdf_name
+                book_dl["pdf_bytes"] = pdf_src.stat().st_size
+                book_dl["pdf_pages"] = bm_entry.get("pdf_pages")
+            if epub_src.exists():
+                shutil.copy2(epub_src, t_out / epub_name)
+                book_dl["epub_filename"] = epub_name
+                book_dl["epub_bytes"] = epub_src.stat().st_size
 
         chapter_heroes, showcase_shots = resolve_topic_media(td, meta)
         if showcase_shots:
@@ -3118,7 +3333,7 @@ def build_site(out_dir: Path) -> int:
             if needs_mmd:
                 mermaid_total += raw.count("```mermaid")
 
-            html_body, toc_entries, _ = render_markdown(raw, "chapter", compiled_names, topic_slugs, strip_first_h1=True)
+            html_body, toc_entries, _ = render_markdown(raw, "chapter", topic_slugs, strip_first_h1=True)
 
             # Search index entry (cap body slice to keep JSON compact & snappy)
             plain = strip_md_to_plain(strip_nav_bars(raw))
@@ -3217,6 +3432,7 @@ def build_site(out_dir: Path) -> int:
                 fn,
                 "../",
                 has_publishing_playbook=has_publishing_playbook,
+                book_downloads=book_dl,
             )
             toc_html = build_toc(toc_entries)
             layout_cls = "" if toc_entries else "no-toc"
@@ -3243,6 +3459,7 @@ def build_site(out_dir: Path) -> int:
                 t_out,
                 meta,
                 has_publishing_playbook=has_publishing_playbook,
+                book_downloads=book_dl,
             )
             total_pages += 1
 
@@ -3280,11 +3497,21 @@ def build_site(out_dir: Path) -> int:
                 f'<div class="chapter-grid">{"".join(cards)}</div>'
             )
 
-        dl_btn = (
-            f'<a class="btn-secondary" href="./{html.escape(compiled_name)}" download>Single-File .md ({compiled_mb:.1f} MB)</a>'
-            if compiled_src.exists()
-            else ""
-        )
+        pdf_hero_btn = ""
+        epub_hero_btn = ""
+        if book_dl.get("pdf_filename"):
+            pdf_mb = book_dl["pdf_bytes"] / (1024 * 1024)
+            pp_lbl = f'{book_dl["pdf_pages"]} pp. · ' if book_dl.get("pdf_pages") else ""
+            pdf_hero_btn = (
+                f'<a class="btn-secondary btn-dl" href="./{html.escape(book_dl["pdf_filename"], quote=True)}" download>'
+                f'↓ PDF ({pp_lbl}{pdf_mb:.1f} MB)</a>'
+            )
+        if book_dl.get("epub_filename"):
+            epub_mb = book_dl["epub_bytes"] / (1024 * 1024)
+            epub_hero_btn = (
+                f'<a class="btn-secondary" href="./{html.escape(book_dl["epub_filename"], quote=True)}" download>'
+                f'↓ EPUB ({epub_mb:.1f} MB)</a>'
+            )
         sc_hero_btn = (
             '<a class="btn-secondary" href="./scorecard.html">Interactive 100-Pt Scorecard</a>'
             if slug == "point-and-click"
@@ -3303,6 +3530,13 @@ def build_site(out_dir: Path) -> int:
             if lead_shot
             else ""
         )
+        hero_cover_html = (
+            f'<div class="topic-hero-cover">'
+            f'<img class="book-cover-3d zoomable" src="./cover.jpg" alt="Book cover for {html.escape(meta["title"], quote=True)}" data-caption="{html.escape(meta["title"], quote=True)} — Self-Published Edition Cover" width="350" height="500">'
+            f'</div>'
+            if has_cover_jpg
+            else ""
+        )
         strip_html = ""
         if strip_shots:
             strip_items = "".join(
@@ -3314,14 +3548,7 @@ def build_site(out_dir: Path) -> int:
             )
             strip_html = f'<div class="hero-strip">{strip_items}</div>'
 
-        topic_main = f"""<main class="content-col">
-  <div class="topic-landing">
-    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Catalog</a><span>/</span><span>{html.escape(slug)}</span></nav>
-    <section class="topic-hero">
-      <div class="topic-hero-stage">
-        {lead_bg_html}
-        <div class="topic-hero-scrim" aria-hidden="true"></div>
-        <div class="topic-hero-copy">
+        copy_html = f"""<div class="topic-hero-copy">
           <div>
             {cat_badge_html}
             <span class="topic-hero-meta">{html.escape(meta.get("coverage_window", ""))}</span>
@@ -3330,10 +3557,25 @@ def build_site(out_dir: Path) -> int:
           <p class="lead">{html.escape(meta.get("subtitle", ""))}</p>
           <div class="hero-actions">
             <a class="btn-primary" href="./chapters/{first_stem}.html">Start Reading →</a>
+            {pdf_hero_btn}
+            {epub_hero_btn}
             {sc_hero_btn}
-            {dl_btn}
           </div>
-        </div>
+        </div>"""
+        stage_content = (
+            f'<div class="topic-hero-inner">{copy_html}{hero_cover_html}</div>'
+            if has_cover_jpg
+            else copy_html
+        )
+
+        topic_main = f"""<main class="content-col">
+  <div class="topic-landing">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Catalog</a><span>/</span><span>{html.escape(slug)}</span></nav>
+    <section class="topic-hero">
+      <div class="topic-hero-stage">
+        {lead_bg_html}
+        <div class="topic-hero-scrim" aria-hidden="true"></div>
+        {stage_content}
       </div>
       {strip_html}
     </section>
@@ -3356,6 +3598,7 @@ def build_site(out_dir: Path) -> int:
             None,
             "./",
             has_publishing_playbook=has_publishing_playbook,
+            book_downloads=book_dl,
         )
         (t_out / "index.html").write_text(
             page_shell(
@@ -3378,8 +3621,34 @@ def build_site(out_dir: Path) -> int:
             if slug == "point-and-click"
             else ""
         )
+        pdf_card_btn = ""
+        epub_card_btn = ""
+        if book_dl.get("pdf_filename"):
+            pp_short = f' ({book_dl["pdf_pages"]}p)' if book_dl.get("pdf_pages") else ""
+            pdf_card_btn = (
+                f'<a class="btn-secondary btn-dl" href="./{html.escape(slug)}/{html.escape(book_dl["pdf_filename"], quote=True)}" download>'
+                f'↓ PDF{pp_short}</a>'
+            )
+        if book_dl.get("epub_filename"):
+            epub_card_btn = (
+                f'<a class="btn-secondary" href="./{html.escape(slug)}/{html.escape(book_dl["epub_filename"], quote=True)}" download>'
+                f'↓ EPUB</a>'
+            )
         card_media_html = ""
-        if showcase_shots:
+        if has_cover_jpg and showcase_shots:
+            mini = "".join(
+                f'<img src="./{html.escape(slug)}/screenshots/{html.escape(s["filename"], quote=True)}" alt="{html.escape(s["alt"], quote=True)}" loading="lazy" width="320" height="180">'
+                for s in showcase_shots[:3]
+            )
+            card_media_html = (
+                f'<div class="topic-card-media has-book-cover">'
+                f'<a class="topic-card-book" href="./{html.escape(slug)}/index.html" aria-label="Open {html.escape(meta["title"], quote=True)}">'
+                f'<img src="./{html.escape(slug)}/cover.jpg" alt="Book cover for {html.escape(meta["title"], quote=True)}" loading="lazy" width="280" height="400">'
+                f'</a>'
+                f'<div class="topic-card-strip">{mini}</div>'
+                f'</div>'
+            )
+        elif showcase_shots:
             cover = showcase_shots[0]
             mini = "".join(
                 f'<img src="./{html.escape(slug)}/screenshots/{html.escape(s["filename"], quote=True)}" alt="{html.escape(s["alt"], quote=True)}" loading="lazy" width="320" height="180">'
@@ -3409,9 +3678,10 @@ def build_site(out_dir: Path) -> int:
     </div>
     <div class="hero-actions">
       <a class="btn-primary" href="./{html.escape(slug)}/index.html">Browse Book →</a>
+      {pdf_card_btn}
+      {epub_card_btn}
       {sc_card_btn}
       <a class="btn-secondary" href="./{html.escape(slug)}/chapters/{first_stem}.html">Ch. 1</a>
-      <a class="btn-secondary" href="./{html.escape(slug)}/{html.escape(compiled_name)}" download>.md</a>
     </div>
   </div>
 </section>"""
@@ -3433,7 +3703,7 @@ def build_site(out_dir: Path) -> int:
         if "## Methodology" in rm_txt:
             meth = rm_txt.split("## Methodology", 1)[1].split("## ", 1)[0]
             root_readme_html, _, _ = render_markdown(
-                "## Research Methodology\n\n" + meth, "root", compiled_names, topic_slugs, strip_first_h1=False
+                "## Research Methodology\n\n" + meth, "root", topic_slugs, strip_first_h1=False
             )
 
     catalog_sections: list[str] = []
@@ -3519,8 +3789,6 @@ def verify_site(out_dir: Path) -> int:
     if not html_files:
         print("ERROR: no HTML files found in", out_dir, file=sys.stderr)
         return 1
-    topic_metas = [json.loads((td / "topic.json").read_text(encoding="utf-8")) for td in TOPICS_DIR.iterdir() if td.is_dir() and (td / "topic.json").exists()]
-    compiled_names = {m.get("compiled_filename", "") for m in topic_metas if m.get("compiled_filename")}
     errs: list[str] = []
     attr_re = re.compile(r'(?<![\w-])(?:href|src)="([^"]+)"')
     img_tag_re = re.compile(r"<img\b[^>]*>", re.IGNORECASE)
@@ -3539,7 +3807,7 @@ def verify_site(out_dir: Path) -> int:
             path_part = unquote(val.split("#", 1)[0].split("?", 1)[0])
             if not path_part:
                 continue
-            if path_part.endswith(".md") and Path(path_part).name not in compiled_names:
+            if path_part.endswith(".md"):
                 errs.append(f"{rel}: unexpected internal .md link -> {val}")
             target = (hf.parent / path_part).resolve()
             if not target.exists():
@@ -3580,10 +3848,12 @@ def verify_site(out_dir: Path) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", default="_site", help="Output directory (default: _site).")
+    parser.add_argument("--books-dir", default=None, help="Optional directory containing built PDF/EPUB editions and manifest.json.")
     parser.add_argument("--verify", action="store_true", help="Verify generated HTML links, assets, and escaping.")
     args = parser.parse_args()
     out_dir = Path(args.out).resolve()
-    rc = build_site(out_dir)
+    books_dir = Path(args.books_dir).resolve() if args.books_dir else None
+    rc = build_site(out_dir, books_dir=books_dir)
     if rc != 0:
         return rc
     if args.verify:

@@ -38,8 +38,8 @@ Research, Evidence & Output Standards:
 - Coordinate parallel research subagents to cover empirical benchmarking, unit economics,
   and case-study forensics thoroughly.
 - Use the exact file format and output structure of the existing monographs: modular
-  `chapters/XX_<slug>.md` files, `topic.json`, `README.md`, and one compiled single-file
-  `<monograph>.md` built with `scripts/build_topic.py`.
+  `chapters/XX_<slug>.md` files, `topic.json`, and `README.md` (built into the HTML
+  site and PDF/EPUB books via `make -j site-full`).
 
 Ask me clarifying questions before you get started.
 ```

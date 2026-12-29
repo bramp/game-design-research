@@ -2,9 +2,9 @@
 
 > **General Strategy & Publishing Playbook — Empirical Storefront Discovery, Global Convention & Showcase ROI, Publisher Contract Economics, Monetization Architecture, AI-Slop & Deceptive Techniques, Crowdfunding/EA/APAC/Porting/Tail/IP Lifecycle Playbooks, Campaign Case Studies, and the Small-Team Go-To-Market Playbook**
 
-[← Back to Game Design Research Catalog](../../README.md) | [**Read Online (GitHub Pages)**](https://bramp.net/game-design-research/indie-marketing-publishing/) | [Full Single-File Monograph (1.6 MB)](./indie_marketing_and_publishing_playbook.md) | [Screenshot Provenance Manifest](./screenshots_manifest.json)
+[← Back to Game Design Research Catalog](../../README.md) | [**Read Online (GitHub Pages)**](https://bramp.net/game-design-research/indie-marketing-publishing/) | [Download PDF](https://bramp.net/game-design-research/indie-marketing-publishing/indie_marketing_and_publishing_playbook.pdf) | [Download EPUB](https://bramp.net/game-design-research/indie-marketing-publishing/indie_marketing_and_publishing_playbook.epub) | [Screenshot Provenance Manifest](./screenshots_manifest.json)
 
-> **Recommended reading experience:** Browse the formatted book edition with interactive Mermaid diagrams, KaTeX math, full-text search, dark mode, and screenshot zoom on **[GitHub Pages](https://bramp.net/game-design-research/indie-marketing-publishing/)**, or use the per-chapter links below directly on GitHub. Download [`indie_marketing_and_publishing_playbook.md`](./indie_marketing_and_publishing_playbook.md) for offline search or LLM ingestion.
+> **Recommended reading experience:** Browse the formatted book edition with interactive Mermaid diagrams, KaTeX math, full-text search, dark mode, and screenshot zoom on **[GitHub Pages](https://bramp.net/game-design-research/indie-marketing-publishing/)**, or use the per-chapter links below directly on GitHub. Download the bound **PDF** or **EPUB** edition above for offline reading.
 
 ## Abstract
 

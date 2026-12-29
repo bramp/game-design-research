@@ -38,7 +38,7 @@ LEAK_PATTERNS = (
 def iter_files(suffixes: tuple[str, ...]) -> list[Path]:
     files: list[Path] = []
     for p in sorted(REPO_ROOT.rglob("*")):
-        if ".git" in p.parts or "__pycache__" in p.parts or "_site" in p.parts:
+        if ".git" in p.parts or "__pycache__" in p.parts or "_site" in p.parts or "_books" in p.parts or "node_modules" in p.parts:
             continue
         if p.is_file() and p.suffix.lower() in suffixes:
             files.append(p)
@@ -181,7 +181,7 @@ def check_json(path: Path) -> list[str]:
 
 def check_line_endings() -> tuple[int, list[str]]:
     exts = {".md", ".json", ".py", ".yml", ".yaml"}
-    skip = {".git", "__pycache__", "_site"}
+    skip = {".git", "__pycache__", "_site", "_books", "node_modules"}
     count = 0
     errs: list[str] = []
     for p in sorted(REPO_ROOT.rglob("*")):

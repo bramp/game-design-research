@@ -157,14 +157,14 @@ sequenceDiagram
     participant PB as "Client B (Remote Rival)"
 
     Note over PA,PB: Frame 100 (Confirmed Baseline — Both States Bit-Identical via Checksum)
-    PA->>PA: Save State[100]; Input A="Full Throttle, Straight"
-    PB->>PB: Save State[100]; Input B="Brake + Hard Right (Apex Dive)"
+    PA->>PA: Save State[100] · Input A="Full Throttle, Straight"
+    PB->>PB: Save State[100] · Input B="Brake + Hard Right (Apex Dive)"
     PA->>Net: UDP Packet: seq=101..106 + redundant inputs A
     PB->>Net: UDP Packet: seq=101 + Input B="Hard Right"
 
     Note over PA: Frames 101–103 (Remote Input B Has Not Arrived Yet)
     PA->>PA: Predict B="Straight" (repeat last confirmed input B[100])
-    PA->>PA: Step(101..103) — No collision predicted; Cars pass side-by-side
+    PA->>PA: Step(101..103) — No collision predicted, cars pass side-by-side
     PA->>PA: Render Frame 103 (visual clean gap, 0 ms local input delay)
 
     Note over Net,PA: Frame 104 (Late Packet Arrives — 3 Frames Past Frame 101)

@@ -3,7 +3,7 @@
   "category": "genre",
   "title": "The Architecture of Top-Down Action-Tactics & Squad Shoot 'Em Ups (1985–2026)",
   "subtitle": "Historical Lineage, Mechanical Taxonomy, Walkthrough-Grounded Tactical Case Studies, Battlefield Craft, Product Profile Contrasts, and Commercial Strategy",
-  "compiled_filename": "squad_tactics_shmup_thesis.md",
+  "output_stem": "squad_tactics_shmup_thesis",
   "compiled_date": "2026-12-28",
   "coverage_window": "1985–2026",
   "surveyed_games": 48,

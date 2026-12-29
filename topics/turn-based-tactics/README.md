@@ -2,9 +2,9 @@
 
 > **Historical Lineage, Action-Point & Probability Taxonomies, Walkthrough-Grounded Case Studies, Tactical Battlefield Craft, Product Profile Contrasts, Early Access & Streamer Strategy, and Senior PM Commercial Strategy**
 
-[← Back to Game Design Research Catalog](../../README.md) | [**Read Online (GitHub Pages)**](https://bramp.net/game-design-research/turn-based-tactics/) | [Full Single-File Monograph (1.62 MB)](./turn_based_tactics_thesis.md) | [Screenshot Provenance Manifest](./screenshots_manifest.json) | [Original Research Brief](./PROMPT.md)
+[← Back to Game Design Research Catalog](../../README.md) | [**Read Online (GitHub Pages)**](https://bramp.net/game-design-research/turn-based-tactics/) | [Download PDF](https://bramp.net/game-design-research/turn-based-tactics/turn_based_tactics_thesis.pdf) | [Download EPUB](https://bramp.net/game-design-research/turn-based-tactics/turn_based_tactics_thesis.epub) | [Screenshot Provenance Manifest](./screenshots_manifest.json) | [Original Research Brief](./PROMPT.md)
 
-> **Recommended reading experience:** Browse the formatted book edition with interactive Mermaid diagrams, KaTeX math, full-text search, dark mode, and screenshot zoom on **[GitHub Pages](https://bramp.net/game-design-research/turn-based-tactics/)**, or use the per-chapter links below directly on GitHub. Download [`turn_based_tactics_thesis.md`](./turn_based_tactics_thesis.md) for offline search or LLM ingestion.
+> **Recommended reading experience:** Browse the formatted book edition with interactive Mermaid diagrams, KaTeX math, full-text search, dark mode, and screenshot zoom on **[GitHub Pages](https://bramp.net/game-design-research/turn-based-tactics/)**, or use the per-chapter links below directly on GitHub. Download the bound **PDF** or **EPUB** edition above for offline reading.
 >
 > **Companion monographs:** Real-time tactics (RTT) and overhead squad shoot 'em ups are covered in **[Top-Down Action-Tactics & Squad Shoot 'Em Ups](../squad-tactics-shmup/README.md)**. Cross-genre discovery, Steam Next Fest calendars, convention ROI, publisher contract waterfalls, pricing, and small-team launch execution live in **[The Indie Game Marketing, Conventions & Publishing Playbook](../indie-marketing-publishing/README.md)**.
 

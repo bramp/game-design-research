@@ -19,7 +19,7 @@ jobs:
   build:
     needs: [test]
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -28,8 +28,35 @@ jobs:
         with:
           python-version: "3.14"
 
-      - name: Build and verify static HTML site
-        run: make site
+      - name: Setup Node.js 22
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: scripts/book_renderer/package-lock.json
+
+      - name: Setup Typst 0.15.1
+        uses: typst-community/setup-typst@fbac17edf51dfb2f55acc53e0519c58fc4c9f597 # v5.3.3
+        with:
+          typst-version: "0.15.1"
+
+      - name: Cache rendered Mermaid diagrams and MathJax SVGs
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: _books/.cache
+          key: book-cache-${{ runner.os }}-${{ hashFiles('topics/*/chapters/*.md', 'scripts/book_renderer/render_assets.mjs') }}
+          restore-keys: |
+            book-cache-${{ runner.os }}-
+
+      - name: Install Python and Node book-rendering dependencies
+        run: |
+          set -euo pipefail
+          python3 -m pip install --quiet pillow pypdf
+          npm --prefix scripts/book_renderer ci
+          touch scripts/book_renderer/node_modules/.installed
+
+      - name: Build and verify PDF/EPUB books and static HTML site
+        run: make -j"$(nproc)" site-full
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1

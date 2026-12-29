@@ -23,7 +23,7 @@ Target placement & specs:
 After writing:
 - Update adjacent chapters' `Previous`/`Next` breadcrumb bars (and renumber downstream files only if inserting before Part V Synthesis).
 - Register in `topic.json`, merge new unique URLs into the Master Consolidated Bibliography, and update `README.md` metrics/index (plus root `README.md` summary row).
-- Rebuild the single-file monograph and run `make validate`, `make audit`, and `make site`.
+- Run `make validate`, `make audit`, and `make site` (or `make -j site-full` to rebuild PDF/EPUB books too).
 ```
 
 ## 2. Step-by-Step Insertion SOP
@@ -54,11 +54,10 @@ After writing:
    - Update `topics/<slug>/README.md` (abstract if scope widened, quantitative corpus table, browsable chapter index) and the monograph's row in root [README.md](../README.md).
    - If adding an **interactive web companion** (e.g., `scorecard.html` or a business calculator), wire its generation and navigation links into `scripts/build_site.py` and verify output inside `_site/`.
 
-5. **Compile & Verify**
+5. **Validate & Verify**
    ```bash
-   python3 scripts/build_topic.py --topic <slug>
    make validate
    make audit
-   make site
+   make site          # or: make -j site-full (rebuilds changed PDF/EPUB books + site)
    ```
    Confirm zero validation errors, every chapter passing `audit_topic.py` thresholds, and clean static-site verification.

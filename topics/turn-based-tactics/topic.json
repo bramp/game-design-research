@@ -3,7 +3,7 @@
   "category": "genre",
   "title": "The Architecture of Turn-Based Squad Tactics & Strategy-RPGs (1988–2026)",
   "subtitle": "Historical Lineage, Action-Point & Probability Taxonomies, Walkthrough-Grounded Case Studies, Tactical Battlefield Craft, Product Profile Contrasts, and Senior PM Commercial Strategy",
-  "compiled_filename": "turn_based_tactics_thesis.md",
+  "output_stem": "turn_based_tactics_thesis",
   "compiled_date": "2026-12-29",
   "coverage_window": "1988–2026",
   "surveyed_games": 56,
