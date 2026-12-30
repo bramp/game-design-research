@@ -16,12 +16,15 @@ import math
 import re
 import shutil
 import sys
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import unquote
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 TOPICS_DIR = REPO_ROOT / "topics"
 REPO_URL = "https://github.com/bramp/game-design-research"
+SITE_BASE_URL = "https://bramp.net/game-design-research/"
+SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 
 INLINE_MATH_RE = re.compile(r"(?<!\\)\$(?!\s)([^$\n]*[\\_^=][^$\n]*?)(?<!\s)(?<!\\)\$")
 FENCE_START_RE = re.compile(r"^```(\S*)\s*$")
@@ -3780,8 +3783,41 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
         encoding="utf-8",
     )
     total_pages += 1
-    print(f"BUILT SITE -> {out_dir} ({total_pages} HTML pages across {len(topic_dirs)} topic(s))")
+    sitemap_count = write_sitemap(out_dir)
+    print(
+        f"BUILT SITE -> {out_dir} ({total_pages} HTML pages across {len(topic_dirs)} topic(s); sitemap.xml with {sitemap_count} URLs)"
+    )
     return 0
+
+
+def _canonical_page_url(rel: Path, base_url: str = SITE_BASE_URL) -> str:
+    rel_posix = rel.as_posix()
+    if rel_posix == "index.html":
+        return base_url
+    if rel_posix.endswith("/index.html"):
+        return f"{base_url}{rel_posix[:-len('index.html')]}"
+    return f"{base_url}{rel_posix}"
+
+
+def write_sitemap(out_dir: Path, base_url: str = SITE_BASE_URL) -> int:
+    all_urls = {_canonical_page_url(hf.relative_to(out_dir), base_url) for hf in out_dir.rglob("*.html")}
+    ordered = ([base_url] if base_url in all_urls else []) + sorted(all_urls - {base_url})
+
+    ET.register_namespace("", SITEMAP_NS)
+    urlset = ET.Element(f"{{{SITEMAP_NS}}}urlset")
+    for url in ordered:
+        url_el = ET.SubElement(urlset, f"{{{SITEMAP_NS}}}url")
+        loc_el = ET.SubElement(url_el, f"{{{SITEMAP_NS}}}loc")
+        loc_el.text = url
+
+    ET.indent(urlset, space="  ")
+    sitemap_path = out_dir / "sitemap.xml"
+    ET.ElementTree(urlset).write(sitemap_path, encoding="utf-8", xml_declaration=True)
+    sitemap_path.write_text(
+        sitemap_path.read_text(encoding="utf-8").rstrip("\n") + "\n",
+        encoding="utf-8",
+    )
+    return len(ordered)
 
 
 def verify_site(out_dir: Path) -> int:
@@ -3834,6 +3870,35 @@ def verify_site(out_dir: Path) -> int:
             idx = body_no_code.index(r"\$")
             ctx = body_no_code[max(0, idx - 16) : idx + 20]
             errs.append(f"{rel}: raw '\\$' visible outside code -> {ctx!r}")
+
+    sitemap_path = out_dir / "sitemap.xml"
+    if not sitemap_path.is_file():
+        errs.append("sitemap.xml: missing generated sitemap.xml")
+    else:
+        try:
+            sm_root = ET.parse(sitemap_path).getroot()
+        except ET.ParseError as exc:
+            errs.append(f"sitemap.xml: invalid XML ({exc})")
+        else:
+            if sm_root.tag != f"{{{SITEMAP_NS}}}urlset":
+                errs.append(f"sitemap.xml: expected root tag <urlset>, got {sm_root.tag!r}")
+            found_urls = [
+                el.text.strip()
+                for el in sm_root.findall(f"{{{SITEMAP_NS}}}url/{{{SITEMAP_NS}}}loc")
+                if el.text
+            ]
+            if len(found_urls) != len(set(found_urls)):
+                errs.append("sitemap.xml: contains duplicate <loc> entries")
+            out_of_scope = sorted(u for u in found_urls if not u.startswith(SITE_BASE_URL))
+            if out_of_scope:
+                errs.append(f"sitemap.xml: out-of-scope URLs -> {out_of_scope[:5]}")
+            expected_urls = {_canonical_page_url(hf.relative_to(out_dir)) for hf in html_files}
+            missing_urls = sorted(expected_urls - set(found_urls))
+            extra_urls = sorted(set(found_urls) - expected_urls)
+            if missing_urls or extra_urls:
+                errs.append(
+                    f"sitemap.xml: URL mismatch (missing={len(missing_urls)}, extra={len(extra_urls)})"
+                )
 
     print(f"Verified {len(html_files)} HTML pages in {out_dir}.")
     if errs:
