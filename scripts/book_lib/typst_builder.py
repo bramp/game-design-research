@@ -494,11 +494,14 @@ def _render_blocks(
         elif bt == "image":
             src = b["src"].split("#", 1)[0]
             fn = Path(src).name
-            opt_path = screenshots_pdf_dir / f"{Path(fn).stem}.png"
-            if not opt_path.exists():
-                opt_path = screenshots_pdf_dir / f"{Path(fn).stem}.jpg"
-            if not opt_path.exists():
+            if fn.lower().endswith(".svg"):
                 opt_path = screenshots_pdf_dir / fn
+            else:
+                opt_path = screenshots_pdf_dir / f"{Path(fn).stem}.png"
+                if not opt_path.exists():
+                    opt_path = screenshots_pdf_dir / f"{Path(fn).stem}.jpg"
+                if not opt_path.exists():
+                    opt_path = screenshots_pdf_dir / fn
             cap_inlines = b["caption_inlines"]
             cap_markup = (
                 _render_inlines(

@@ -395,14 +395,17 @@ def build_epub(
             elif bt == "image":
                 src = b["src"].split("#", 1)[0]
                 fn = Path(src).name
-                opt_path = screenshots_epub_dir / f"{Path(fn).stem}.png"
-                if not opt_path.exists():
-                    opt_path = screenshots_epub_dir / f"{Path(fn).stem}.jpg"
-                if not opt_path.exists():
+                if fn.lower().endswith(".svg"):
                     opt_path = screenshots_epub_dir / fn
+                else:
+                    opt_path = screenshots_epub_dir / f"{Path(fn).stem}.png"
+                    if not opt_path.exists():
+                        opt_path = screenshots_epub_dir / f"{Path(fn).stem}.jpg"
+                    if not opt_path.exists():
+                        opt_path = screenshots_epub_dir / fn
                 if opt_path.exists():
                     ext = opt_path.suffix.lower()
-                    mime = "image/png" if ext == ".png" else "image/jpeg"
+                    mime = "image/svg+xml" if ext == ".svg" else ("image/png" if ext == ".png" else "image/jpeg")
                     ep_name = f"images/shot_{_slug_id(opt_path.stem)}{ext}"
                     asset_tracker[ep_name] = (opt_path, mime)
                     cap_inner = (

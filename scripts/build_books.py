@@ -98,6 +98,17 @@ def optimize_screenshots(
                     nh = max(1, int(round(h * (max_width / w))))
                     rgb = rgb.resize((max_width, nh), Image.Resampling.LANCZOS)
                 rgb.save(out, "JPEG", quality=q, optimize=True, progressive=True)
+    # Copy vector SVG figures (excluding ref_crops/ to avoid stem collisions)
+    svg_sources = [fp for fp in sorted(src_dir.iterdir()) if fp.is_file() and fp.suffix.lower() == ".svg"]
+    tracks_svg_dir = src_dir / "tracks"
+    if tracks_svg_dir.is_dir():
+        svg_sources.extend(fp for fp in sorted(tracks_svg_dir.iterdir()) if fp.is_file() and fp.suffix.lower() == ".svg")
+    for fp in svg_sources:
+        count += 1
+        out = dst_dir / fp.name
+        if out.exists() and out.stat().st_mtime >= fp.stat().st_mtime:
+            continue
+        shutil.copy2(fp, out)
     return count
 
 
