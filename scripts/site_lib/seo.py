@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import html
 import json
 import re
 import subprocess
@@ -30,14 +29,6 @@ W3C_DATETIME_RE = re.compile(
 
 GA4_MEASUREMENT_ID = "G-8L223FGX0D"
 GA4_CONTENT_GROUP = "game-design-research"
-GA4_HEAD_SNIPPET = f"""<!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id={GA4_MEASUREMENT_ID}"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() {{ dataLayer.push(arguments); }}
-    gtag('js', new Date());
-    gtag('config', '{GA4_MEASUREMENT_ID}', {{ content_group: '{GA4_CONTENT_GROUP}' }});
-  </script>"""
 
 _CITATION_PAREN_RE = re.compile(
     r"\s*\((?:[^()\[\]]*\[[^\]]+\]\(https?://(?:[^()]|\([^()]*\))+\)[^()\[\]]*(?:[;,]\s*)?)+\)"
@@ -224,40 +215,11 @@ def max_lastmod(
     return max(dates).isoformat()
 
 
-def render_seo_head_tags(
-    *,
-    title: str,
-    description: str = "",
-    canonical_url: str = "",
-    og_type: str = "website",
-    json_ld: dict | None = None,
-    site_name: str = SITE_NAME,
-) -> str:
-    """Render meta description, canonical, Open Graph, Twitter Card, and JSON-LD tags."""
-    seo_head_lines: list[str] = []
-    esc_title = html.escape(title, quote=True)
-    esc_site_name = html.escape(site_name, quote=True)
-    if description:
-        esc_desc = html.escape(description, quote=True)
-        seo_head_lines.append(f'  <meta name="description" content="{esc_desc}">')
-    if canonical_url:
-        esc_url = html.escape(canonical_url, quote=True)
-        seo_head_lines.append(f'  <link rel="canonical" href="{esc_url}">')
-    seo_head_lines.append(f'  <meta property="og:type" content="{html.escape(og_type, quote=True)}">')
-    seo_head_lines.append(f'  <meta property="og:site_name" content="{esc_site_name}">')
-    seo_head_lines.append(f'  <meta property="og:title" content="{esc_title}">')
-    if description:
-        seo_head_lines.append(f'  <meta property="og:description" content="{html.escape(description, quote=True)}">')
-    if canonical_url:
-        seo_head_lines.append(f'  <meta property="og:url" content="{html.escape(canonical_url, quote=True)}">')
-    seo_head_lines.append('  <meta name="twitter:card" content="summary">')
-    seo_head_lines.append(f'  <meta name="twitter:title" content="{esc_title}">')
-    if description:
-        seo_head_lines.append(f'  <meta name="twitter:description" content="{html.escape(description, quote=True)}">')
-    if json_ld is not None:
-        json_ld_str = json.dumps(json_ld, indent=2, ensure_ascii=False).replace("</", r"<\/")
-        seo_head_lines.append(f'  <script type="application/ld+json">\n{json_ld_str}\n  </script>')
-    return "\n".join(seo_head_lines)
+def serialize_json_ld(json_ld: dict | None) -> str | None:
+    """Serialize a JSON-LD dict safely for embedding inside a <script> tag."""
+    if json_ld is None:
+        return None
+    return json.dumps(json_ld, indent=2, ensure_ascii=False).replace("</", r"<\/")
 
 
 def build_website_ld(

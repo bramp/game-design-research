@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Zero-dependency static book-site generator for GitHub Pages (pure Python 3.12 stdlib).
+"""Static book-site generator for GitHub Pages (Python 3.12 + Jinja2 templates).
 
 Reads every topics/<slug>/topic.json manifest dynamically and outputs a polished,
 multi-topic, searchable scholarly documentation site with Mermaid v11 diagrams,
@@ -58,8 +58,8 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
     metas = {td.name: json.loads((td / "topic.json").read_text(encoding="utf-8")) for td in topic_dirs}
 
     has_publishing_playbook = "indie-marketing-publishing" in topic_slugs
-    general_cards: list[str] = []
-    genre_cards: list[str] = []
+    general_cards: list[dict] = []
+    genre_cards: list[dict] = []
     mosaic_candidates: list[tuple[str, dict]] = []
     global_search_docs: list[dict] = []
     total_pages = 0
@@ -92,9 +92,9 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
         if res.mosaic_candidate is not None:
             mosaic_candidates.append(res.mosaic_candidate)
         if res.category == "general":
-            general_cards.append(res.card_html)
+            general_cards.append(res.card)
         else:
-            genre_cards.append(res.card_html)
+            genre_cards.append(res.card)
 
     # Combined global search index across all monographs
     (out_dir / "search-index.json").write_text(

@@ -28,5 +28,8 @@ jobs:
         with:
           python-version: "3.14"
 
+      - name: Install Python dependencies
+        run: python3 -m pip install --quiet -r scripts/requirements-site.txt
+
       - name: Run checks and site verification
         run: make test-ci

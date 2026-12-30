@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block content %}
+<main class="content-col">
+  <div class="topic-landing">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Catalog</a><span>/</span><span>{{ topic_slug }}</span></nav>
+    <section class="topic-hero">
+      <div class="topic-hero-stage">
+        {% if lead_shot %}
+        <img class="topic-hero-bg zoomable" src="./screenshots/{{ lead_shot.filename }}" alt="{{ lead_shot.alt }}" data-caption="{{ lead_shot.caption }}" fetchpriority="high" width="1920" height="1080">
+        {% endif %}
+        <div class="topic-hero-scrim" aria-hidden="true"></div>
+        {% if has_cover_jpg %}
+        <div class="topic-hero-inner">
+        {% endif %}
+        <div class="topic-hero-copy">
+          <div>
+            <div class="cat-badge">{{ category_label }}</div>
+            <span class="topic-hero-meta">{{ coverage_window }}</span>
+          </div>
+          <h1>{{ title }}</h1>
+          <p class="lead">{{ subtitle }}</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="./chapters/{{ first_stem }}.html">Start Reading →</a>
+            {% if book_downloads.get("pdf_filename") %}
+            <a class="btn-secondary btn-dl" href="./{{ book_downloads.pdf_filename }}" download>↓ PDF ({% if book_downloads.get("pdf_pages") %}{{ book_downloads.pdf_pages }} pp. · {% endif %}{{ "%.1f"|format(book_downloads.pdf_bytes / (1024 * 1024)) }} MB)</a>
+            {% endif %}
+            {% if book_downloads.get("epub_filename") %}
+            <a class="btn-secondary" href="./{{ book_downloads.epub_filename }}" download>↓ EPUB ({{ "%.1f"|format(book_downloads.epub_bytes / (1024 * 1024)) }} MB)</a>
+            {% endif %}
+            {% if topic_slug == "point-and-click" %}
+            <a class="btn-secondary" href="./scorecard.html">Interactive 100-Pt Scorecard</a>
+            {% elif has_tracks %}
+            <a class="btn-secondary" href="./tracks.html">Interactive F1 Track Atlas</a><a class="btn-secondary" href="./track-editor.html">Spline Editor</a>
+            {% endif %}
+          </div>
+        </div>
+        {% if has_cover_jpg %}
+        <div class="topic-hero-cover">
+          <img class="book-cover-3d zoomable" src="./cover.jpg" alt="Book cover for {{ title }}" data-caption="{{ title }} — Self-Published Edition Cover" width="350" height="500">
+        </div>
+        </div>
+        {% endif %}
+      </div>
+      {% if strip_shots %}
+      <div class="hero-strip">
+        {% for s in strip_shots %}
+        <div class="hero-strip-item">
+          <img class="zoomable" src="./screenshots/{{ s.filename }}" alt="{{ s.alt }}" data-caption="{{ s.caption }}" loading="lazy" width="640" height="360">
+          <span class="hero-strip-cap">{{ s.game }}</span>
+        </div>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </section>
+    <div class="stats-grid">
+      <div class="stat-card"><div class="stat-val">{{ chapter_count }}</div><div class="stat-lbl">Chapters</div></div>
+      <div class="stat-card"><div class="stat-val">{{ "{:,}".format(topic_words) }}</div><div class="stat-lbl">Words (~{{ "{:,}".format(topic_words // 300) }} pp.)</div></div>
+      <div class="stat-card"><div class="stat-val">{{ surveyed_games }}</div><div class="stat-lbl">{{ label_surveyed }}</div></div>
+      <div class="stat-card"><div class="stat-val">{{ deep_dive_games }}</div><div class="stat-lbl">{{ label_deep }}</div></div>
+      <div class="stat-card"><div class="stat-val">{{ shot_count }}</div><div class="stat-lbl">Game Captures</div></div>
+      <div class="stat-card"><div class="stat-val">{{ unique_sources }}</div><div class="stat-lbl">Cited Sources</div></div>
+    </div>
+    {% for part in part_sections %}
+    <h2 class="part-heading"><span>{{ part.title }}</span><span class="part-count">{{ part.count }} {% if part.count == 1 %}chapter{% else %}chapters{% endif %}</span></h2>
+    <div class="chapter-grid">
+      {% for card in part.cards %}
+      <a class="chapter-card" href="./chapters/{{ card.stem }}.html">{% if card.hero %}<div class="chapter-card-media"><img src="./screenshots/{{ card.hero.filename }}" alt="{{ card.hero.alt }}" loading="lazy" width="640" height="360"><span class="chapter-card-num">#{{ "%02d"|format(card.num) }}</span><span class="chapter-card-game">{{ card.hero.game }}</span></div>{% endif %}<div class="chapter-card-body"><div class="chapter-card-title">{{ card.title }}</div><div class="chapter-card-meta"><span>{{ "{:,}".format(card.word_count) }} words</span><span>~{{ card.read_min }} min read</span></div></div></a>
+      {% endfor %}
+    </div>
+    {% endfor %}
+    <footer class="site-footer">
+      Coverage: {{ coverage_window }} · Compiled {{ compiled_date }} · {{ mermaid_total }} Mermaid diagrams · <a href="{{ repo_url }}" target="_blank" rel="noopener">View Source Repository</a>
+    </footer>
+  </div>
+</main>
+{% endblock %}

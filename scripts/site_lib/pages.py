@@ -1,18 +1,18 @@
-"""Topic chapter, landing page, and root catalog page builders."""
+"""Topic chapter, landing page, and root catalog page builders (Jinja2-backed)."""
 
 from __future__ import annotations
 
-import html
 import json
 import math
 import shutil
 from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
+from typing import Any
 
 from tracks_loader import load_tracks_data
 
-from .layout import REPO_URL, build_sidebar, build_toc, page_shell
+from .layout import build_sidebar_context, render_page
 from .markdown import INLINE_MATH_RE, render_markdown, strip_md_to_plain, strip_nav_bars
 from .media import resolve_topic_media
 from .seo import (
@@ -42,7 +42,7 @@ class TopicBuildResult:
     chapter_count: int
     shot_count: int
     category: str
-    card_html: str
+    card: dict[str, Any]
     mosaic_candidate: tuple[str, dict] | None
     global_search_docs: list[dict]
     page_lastmods: dict[str, str]
@@ -78,6 +78,15 @@ def _copy_topic_books(
     return book_dl
 
 
+def _pager_entry(ch: dict, chapter_heroes: dict[str, dict]) -> dict[str, str | None]:
+    hero = chapter_heroes.get(ch["file"])
+    return {
+        "stem": Path(ch["file"]).stem,
+        "title": ch["title"],
+        "hero_filename": hero["filename"] if hero else None,
+    }
+
+
 def build_topic_pages(
     td: Path,
     meta: dict,
@@ -90,7 +99,7 @@ def build_topic_pages(
     git_lastmods: dict[str, datetime],
     repo_root: Path,
 ) -> TopicBuildResult:
-    """Build all chapter pages, interactive tools, landing page, and catalog card for one topic."""
+    """Build all chapter pages, interactive tools, landing page, and catalog card data for one topic."""
     slug = td.name
     t_out = out_dir / slug
     ch_out = t_out / "chapters"
@@ -169,87 +178,13 @@ def build_topic_pages(
             }
         )
 
-        hero = chapter_heroes.get(fn)
-        if hero:
-            hero_fn = html.escape(hero["filename"], quote=True)
-            hero_alt = html.escape(hero["alt"], quote=True)
-            hero_cap = html.escape(hero["caption"], quote=True)
-            hero_game = html.escape(hero["game"])
-            hero_media_html = f"""<div class="chapter-hero-media">
-        <img src="../screenshots/{hero_fn}" alt="{hero_alt}" class="chapter-hero-img zoomable" fetchpriority="high" width="1920" height="1080" data-caption="{hero_cap}">
-        <button type="button" class="hero-frame-btn" data-zoom-hero aria-label="Inspect full screenshot from {html.escape(hero['game'], quote=True)}">
-          <span class="hero-frame-tag">Featured Frame</span>
-          <span class="hero-frame-game">{hero_game}</span>
-          <span aria-hidden="true">⤢</span>
-        </button>
-      </div>"""
-        else:
-            hero_media_html = ""
-
-        pager_parts = []
-        if idx > 0:
-            prev_ch = ordered[idx - 1][1]
-            pstem = Path(prev_ch["file"]).stem
-            phero = chapter_heroes.get(prev_ch["file"])
-            pthumb = (
-                f'<img class="pager-thumb" src="../screenshots/{html.escape(phero["filename"], quote=True)}" alt="" loading="lazy" width="192" height="108">'
-                if phero
-                else '<span class="pager-thumb"></span>'
-            )
-            pager_parts.append(
-                f'<a class="pager-card prev" href="./{pstem}.html">{pthumb}<div class="pager-copy"><div class="pager-label">← Previous</div><div class="pager-title">{html.escape(prev_ch["title"])}</div></div></a>'
-            )
-        else:
-            pager_parts.append("<div></div>")
-        if idx < len(ordered) - 1:
-            next_ch = ordered[idx + 1][1]
-            nstem = Path(next_ch["file"]).stem
-            nhero = chapter_heroes.get(next_ch["file"])
-            nthumb = (
-                f'<img class="pager-thumb" src="../screenshots/{html.escape(nhero["filename"], quote=True)}" alt="" loading="lazy" width="192" height="108">'
-                if nhero
-                else '<span class="pager-thumb"></span>'
-            )
-            pager_parts.append(
-                f'<a class="pager-card next" href="./{nstem}.html"><div class="pager-copy"><div class="pager-label">Next →</div><div class="pager-title">{html.escape(next_ch["title"])}</div></div>{nthumb}</a>'
-            )
-        else:
-            pager_parts.append("<div></div>")
-
-        main_html = f"""<main class="content-col">
-  <article class="article">
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="../../index.html">Catalog</a><span>/</span>
-      <a href="../index.html">{html.escape(meta["slug"])}</a><span>/</span>
-      <span>{html.escape(part_title)}</span>
-    </nav>
-    <header class="chapter-hero">
-      {hero_media_html}
-      <div class="chapter-hero-body">
-        <div class="chapter-kicker">Chapter {idx + 1:02d} of {len(ordered):02d} · {html.escape(part_title)}</div>
-        <h1>{html.escape(ch["title"])}</h1>
-        <div class="article-meta">
-          <span class="meta-chip">{wc:,} words</span>
-          <span class="meta-chip">~{read_min} min read</span>
-          <a class="meta-chip meta-link" href="{REPO_URL}/blob/main/topics/{html.escape(slug)}/chapters/{html.escape(fn)}" target="_blank" rel="noopener">Source .md ↗</a>
-        </div>
-      </div>
-    </header>
-    {html_body}
-    <nav class="pager" aria-label="Chapter pagination">{"".join(pager_parts)}</nav>
-    <footer class="site-footer">
-      <a href="../index.html">{html.escape(meta["title"])}</a> · <a href="../../index.html">Research Catalog</a> · Published via GitHub Pages
-    </footer>
-  </article>
-</main>"""
-        sidebar_html = build_sidebar(
+        sidebar = build_sidebar_context(
             meta,
             fn,
             "../",
             has_publishing_playbook=has_publishing_playbook,
             book_downloads=book_dl,
         )
-        toc_html = build_toc(toc_entries)
         layout_cls = "" if toc_entries else "no-toc"
         ch_url = f"{SITE_BASE_URL}{slug}/chapters/{stem}.html"
         topic_url = f"{SITE_BASE_URL}{slug}/"
@@ -267,17 +202,17 @@ def build_topic_pages(
             book_url=topic_url,
             lastmod=ch_lastmod,
         )
-        out_html = page_shell(
+        out_html = render_page(
+            "chapter.html",
             title=f'{ch["title"]} — {meta["title"]}',
             rel_root="../../",
-            body_html=main_html,
             description=ch_desc,
             canonical_url=ch_url,
             og_type="article",
             json_ld=ch_ld,
             layout_class=layout_cls,
-            sidebar_html=sidebar_html,
-            toc_html=toc_html,
+            sidebar=sidebar,
+            toc_entries=toc_entries,
             search_index_rel="../search-index.json",
             site_base_rel="../",
             scorecard_href="../scorecard.html" if slug == "point-and-click" else ("../tracks.html" if has_tracks else ""),
@@ -285,6 +220,18 @@ def build_topic_pages(
             tool_label="Track Atlas" if has_tracks else "Scorecard",
             needs_mermaid=needs_mmd,
             needs_math=needs_math,
+            book_title=meta["title"],
+            part_title=part_title,
+            chapter_num=idx + 1,
+            total_chapters=len(ordered),
+            chapter_title=ch["title"],
+            chapter_filename=fn,
+            word_count=wc,
+            read_min=read_min,
+            hero=chapter_heroes.get(fn),
+            html_body=html_body,
+            prev_chapter=_pager_entry(ordered[idx - 1][1], chapter_heroes) if idx > 0 else None,
+            next_chapter=_pager_entry(ordered[idx + 1][1], chapter_heroes) if idx < len(ordered) - 1 else None,
         )
         (ch_out / f"{stem}.html").write_text(out_html, encoding="utf-8")
         pages_written += 1
@@ -357,140 +304,39 @@ def build_topic_pages(
 
     # Build topic landing page
     first_stem = Path(ordered[0][1]["file"]).stem
-    part_sections: list[str] = []
+    part_sections: list[dict[str, Any]] = []
     ch_global_num = 0
     for part in meta["parts"]:
-        cards = []
+        cards: list[dict[str, Any]] = []
         for ch in part["chapters"]:
             ch_global_num += 1
-            stem = Path(ch["file"]).stem
             wc = chapter_word_counts[ch["file"]]
-            rm = max(1, math.ceil(wc / 230))
-            chero = chapter_heroes.get(ch["file"])
-            if chero:
-                cm_html = (
-                    f'<div class="chapter-card-media">'
-                    f'<img src="./screenshots/{html.escape(chero["filename"], quote=True)}" alt="{html.escape(chero["alt"], quote=True)}" loading="lazy" width="640" height="360">'
-                    f'<span class="chapter-card-num">#{ch_global_num:02d}</span>'
-                    f'<span class="chapter-card-game">{html.escape(chero["game"])}</span>'
-                    f'</div>'
-                )
-            else:
-                cm_html = ""
             cards.append(
-                f'<a class="chapter-card" href="./chapters/{stem}.html">{cm_html}'
-                f'<div class="chapter-card-body"><div class="chapter-card-title">{html.escape(ch["title"])}</div>'
-                f'<div class="chapter-card-meta"><span>{wc:,} words</span><span>~{rm} min read</span></div></div></a>'
+                {
+                    "num": ch_global_num,
+                    "stem": Path(ch["file"]).stem,
+                    "title": ch["title"],
+                    "word_count": wc,
+                    "read_min": max(1, math.ceil(wc / 230)),
+                    "hero": chapter_heroes.get(ch["file"]),
+                }
             )
-        pcount = len(part["chapters"])
-        punit = "chapter" if pcount == 1 else "chapters"
         part_sections.append(
-            f'<h2 class="part-heading"><span>{html.escape(part["title"])}</span><span class="part-count">{pcount} {punit}</span></h2>'
-            f'<div class="chapter-grid">{"".join(cards)}</div>'
+            {
+                "title": part["title"],
+                "count": len(part["chapters"]),
+                "cards": cards,
+            }
         )
 
-    pdf_hero_btn = ""
-    epub_hero_btn = ""
-    if book_dl.get("pdf_filename"):
-        pdf_mb = book_dl["pdf_bytes"] / (1024 * 1024)
-        pp_lbl = f'{book_dl["pdf_pages"]} pp. · ' if book_dl.get("pdf_pages") else ""
-        pdf_hero_btn = (
-            f'<a class="btn-secondary btn-dl" href="./{html.escape(book_dl["pdf_filename"], quote=True)}" download>'
-            f'↓ PDF ({pp_lbl}{pdf_mb:.1f} MB)</a>'
-        )
-    if book_dl.get("epub_filename"):
-        epub_mb = book_dl["epub_bytes"] / (1024 * 1024)
-        epub_hero_btn = (
-            f'<a class="btn-secondary" href="./{html.escape(book_dl["epub_filename"], quote=True)}" download>'
-            f'↓ EPUB ({epub_mb:.1f} MB)</a>'
-        )
-    sc_hero_btn = (
-        '<a class="btn-secondary" href="./scorecard.html">Interactive 100-Pt Scorecard</a>'
-        if slug == "point-and-click"
-        else (
-            '<a class="btn-secondary" href="./tracks.html">Interactive F1 Track Atlas</a>'
-            '<a class="btn-secondary" href="./track-editor.html">Spline Editor</a>'
-            if has_tracks
-            else ""
-        )
-    )
     stat_labels = meta.get("stat_labels", {})
-    lbl_surveyed = html.escape(stat_labels.get("surveyed_games", "Surveyed Games"))
-    lbl_deep = html.escape(stat_labels.get("deep_dive_games", "Full Case Studies"))
-    cat_label_text = meta.get("category_label") or ("General Playbook" if meta.get("category") == "general" else "Genre Monograph")
-    cat_badge_html = f'<div class="cat-badge">{html.escape(cat_label_text)}</div>'
-
+    cat_label_text = meta.get("category_label") or (
+        "General Playbook" if meta.get("category") == "general" else "Genre Monograph"
+    )
     lead_shot = showcase_shots[0] if showcase_shots else None
     strip_shots = showcase_shots[1:4] if len(showcase_shots) > 1 else []
-    lead_bg_html = (
-        f'<img class="topic-hero-bg zoomable" src="./screenshots/{html.escape(lead_shot["filename"], quote=True)}" alt="{html.escape(lead_shot["alt"], quote=True)}" data-caption="{html.escape(lead_shot["caption"], quote=True)}" fetchpriority="high" width="1920" height="1080">'
-        if lead_shot
-        else ""
-    )
-    hero_cover_html = (
-        f'<div class="topic-hero-cover">'
-        f'<img class="book-cover-3d zoomable" src="./cover.jpg" alt="Book cover for {html.escape(meta["title"], quote=True)}" data-caption="{html.escape(meta["title"], quote=True)} — Self-Published Edition Cover" width="350" height="500">'
-        f'</div>'
-        if has_cover_jpg
-        else ""
-    )
-    strip_html = ""
-    if strip_shots:
-        strip_items = "".join(
-            f'<div class="hero-strip-item">'
-            f'<img class="zoomable" src="./screenshots/{html.escape(s["filename"], quote=True)}" alt="{html.escape(s["alt"], quote=True)}" data-caption="{html.escape(s["caption"], quote=True)}" loading="lazy" width="640" height="360">'
-            f'<span class="hero-strip-cap">{html.escape(s["game"])}</span>'
-            f'</div>'
-            for s in strip_shots
-        )
-        strip_html = f'<div class="hero-strip">{strip_items}</div>'
 
-    copy_html = f"""<div class="topic-hero-copy">
-          <div>
-            {cat_badge_html}
-            <span class="topic-hero-meta">{html.escape(meta.get("coverage_window", ""))}</span>
-          </div>
-          <h1>{html.escape(meta["title"])}</h1>
-          <p class="lead">{html.escape(meta.get("subtitle", ""))}</p>
-          <div class="hero-actions">
-            <a class="btn-primary" href="./chapters/{first_stem}.html">Start Reading →</a>
-            {pdf_hero_btn}
-            {epub_hero_btn}
-            {sc_hero_btn}
-          </div>
-        </div>"""
-    stage_content = (
-        f'<div class="topic-hero-inner">{copy_html}{hero_cover_html}</div>'
-        if has_cover_jpg
-        else copy_html
-    )
-
-    topic_main = f"""<main class="content-col">
-  <div class="topic-landing">
-    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Catalog</a><span>/</span><span>{html.escape(slug)}</span></nav>
-    <section class="topic-hero">
-      <div class="topic-hero-stage">
-        {lead_bg_html}
-        <div class="topic-hero-scrim" aria-hidden="true"></div>
-        {stage_content}
-      </div>
-      {strip_html}
-    </section>
-    <div class="stats-grid">
-      <div class="stat-card"><div class="stat-val">{len(ordered)}</div><div class="stat-lbl">Chapters</div></div>
-      <div class="stat-card"><div class="stat-val">{topic_words:,}</div><div class="stat-lbl">Words (~{topic_words // 300:,} pp.)</div></div>
-      <div class="stat-card"><div class="stat-val">{meta.get("surveyed_games", "—")}</div><div class="stat-lbl">{lbl_surveyed}</div></div>
-      <div class="stat-card"><div class="stat-val">{meta.get("deep_dive_games", "—")}</div><div class="stat-lbl">{lbl_deep}</div></div>
-      <div class="stat-card"><div class="stat-val">{shot_count}</div><div class="stat-lbl">Game Captures</div></div>
-      <div class="stat-card"><div class="stat-val">{meta.get("unique_sources", "—")}</div><div class="stat-lbl">Cited Sources</div></div>
-    </div>
-    {"".join(part_sections)}
-    <footer class="site-footer">
-      Coverage: {html.escape(meta.get("coverage_window", ""))} · Compiled {html.escape(meta.get("compiled_date", ""))} · {mermaid_total} Mermaid diagrams · <a href="{REPO_URL}" target="_blank" rel="noopener">View Source Repository</a>
-    </footer>
-  </div>
-</main>"""
-    t_sidebar = build_sidebar(
+    t_sidebar = build_sidebar_context(
         meta,
         None,
         "./",
@@ -521,107 +367,69 @@ def build_topic_pages(
         image_url=f"{topic_url}cover.jpg" if has_cover_jpg else None,
     )
     (t_out / "index.html").write_text(
-        page_shell(
+        render_page(
+            "topic.html",
             title=meta["title"],
             rel_root="../",
-            body_html=topic_main,
             description=topic_desc,
             canonical_url=topic_url,
             og_type="book",
             json_ld=book_ld,
             layout_class="no-toc",
-            sidebar_html=t_sidebar,
+            sidebar=t_sidebar,
             search_index_rel="./search-index.json",
             site_base_rel="./",
             scorecard_href="./scorecard.html" if slug == "point-and-click" else ("./tracks.html" if has_tracks else ""),
             topic_slug=slug,
             tool_label="Track Atlas" if has_tracks else "Scorecard",
+            subtitle=meta.get("subtitle", ""),
+            category_label=cat_label_text,
+            coverage_window=meta.get("coverage_window", ""),
+            compiled_date=meta.get("compiled_date", ""),
+            first_stem=first_stem,
+            book_downloads=book_dl,
+            has_tracks=has_tracks,
+            has_cover_jpg=has_cover_jpg,
+            lead_shot=lead_shot,
+            strip_shots=strip_shots,
+            chapter_count=len(ordered),
+            topic_words=topic_words,
+            surveyed_games=meta.get("surveyed_games", "—"),
+            label_surveyed=stat_labels.get("surveyed_games", "Surveyed Games"),
+            deep_dive_games=meta.get("deep_dive_games", "—"),
+            label_deep=stat_labels.get("deep_dive_games", "Full Case Studies"),
+            shot_count=shot_count,
+            unique_sources=meta.get("unique_sources", "—"),
+            mermaid_total=mermaid_total,
+            part_sections=part_sections,
         ),
         encoding="utf-8",
     )
     pages_written += 1
 
-    sc_card_btn = (
-        f'<a class="btn-secondary" href="./{html.escape(slug)}/scorecard.html">Interactive Scorecard</a>'
-        if slug == "point-and-click"
-        else (
-            f'<a class="btn-secondary" href="./{html.escape(slug)}/tracks.html">F1 Track Atlas</a>'
-            f'<a class="btn-secondary" href="./{html.escape(slug)}/track-editor.html">Spline Editor</a>'
-            if has_tracks
-            else ""
-        )
-    )
-    pdf_card_btn = ""
-    epub_card_btn = ""
-    if book_dl.get("pdf_filename"):
-        pp_short = f' ({book_dl["pdf_pages"]}p)' if book_dl.get("pdf_pages") else ""
-        pdf_card_btn = (
-            f'<a class="btn-secondary btn-dl" href="./{html.escape(slug)}/{html.escape(book_dl["pdf_filename"], quote=True)}" download>'
-            f'↓ PDF{pp_short}</a>'
-        )
-    if book_dl.get("epub_filename"):
-        epub_card_btn = (
-            f'<a class="btn-secondary" href="./{html.escape(slug)}/{html.escape(book_dl["epub_filename"], quote=True)}" download>'
-            f'↓ EPUB</a>'
-        )
-    card_media_html = ""
-    if has_cover_jpg and showcase_shots:
-        mini = "".join(
-            f'<img src="./{html.escape(slug)}/screenshots/{html.escape(s["filename"], quote=True)}" alt="{html.escape(s["alt"], quote=True)}" loading="lazy" width="320" height="180">'
-            for s in showcase_shots[:3]
-        )
-        card_media_html = (
-            f'<div class="topic-card-media has-book-cover">'
-            f'<a class="topic-card-book" href="./{html.escape(slug)}/index.html" aria-label="Open {html.escape(meta["title"], quote=True)}">'
-            f'<img src="./{html.escape(slug)}/cover.jpg" alt="Book cover for {html.escape(meta["title"], quote=True)}" loading="lazy" width="280" height="400">'
-            f'</a>'
-            f'<div class="topic-card-strip">{mini}</div>'
-            f'</div>'
-        )
-    elif showcase_shots:
-        cover = showcase_shots[0]
-        mini = "".join(
-            f'<img src="./{html.escape(slug)}/screenshots/{html.escape(s["filename"], quote=True)}" alt="{html.escape(s["alt"], quote=True)}" loading="lazy" width="320" height="180">'
-            for s in showcase_shots[1:4]
-        )
-        card_media_html = (
-            f'<div class="topic-card-media">'
-            f'<a class="topic-card-cover" href="./{html.escape(slug)}/index.html" aria-label="Open {html.escape(meta["title"], quote=True)}">'
-            f'<img src="./{html.escape(slug)}/screenshots/{html.escape(cover["filename"], quote=True)}" alt="{html.escape(cover["alt"], quote=True)}" loading="lazy" width="640" height="360">'
-            f'</a>'
-            f'<div class="topic-card-strip">{mini}</div>'
-            f'</div>'
-        )
-
-    card_html = f"""<section class="topic-card" data-topic="{html.escape(slug, quote=True)}">
-  {card_media_html}
-  <div class="topic-card-body">
-    <div>{cat_badge_html}</div>
-    <h2><a href="./{html.escape(slug)}/index.html">{html.escape(meta["title"])}</a></h2>
-    <p class="topic-card-desc">{html.escape(meta.get("subtitle", ""))}</p>
-    <div class="article-meta">
-      <span class="meta-chip">{html.escape(meta.get("coverage_window", ""))}</span>
-      <span class="meta-chip">{len(ordered)} chapters</span>
-      <span class="meta-chip">{topic_words:,} words</span>
-      <span class="meta-chip">{shot_count} captures</span>
-      <span class="meta-chip">{meta.get("unique_sources", 0)} sources</span>
-    </div>
-    <div class="hero-actions">
-      <a class="btn-primary" href="./{html.escape(slug)}/index.html">Browse Book →</a>
-      {pdf_card_btn}
-      {epub_card_btn}
-      {sc_card_btn}
-      <a class="btn-secondary" href="./{html.escape(slug)}/chapters/{first_stem}.html">Ch. 1</a>
-    </div>
-  </div>
-</section>"""
+    card = {
+        "slug": slug,
+        "title": meta["title"],
+        "subtitle": meta.get("subtitle", ""),
+        "category_label": cat_label_text,
+        "coverage_window": meta.get("coverage_window", ""),
+        "chapter_count": len(ordered),
+        "topic_words": topic_words,
+        "shot_count": shot_count,
+        "unique_sources": meta.get("unique_sources", 0),
+        "first_stem": first_stem,
+        "has_cover_jpg": has_cover_jpg,
+        "showcase_shots": showcase_shots,
+        "book_downloads": book_dl,
+        "has_tracks": has_tracks,
+    }
 
     return TopicBuildResult(
         pages_written=pages_written,
         chapter_count=len(ordered),
         shot_count=shot_count,
         category=meta.get("category", "genre"),
-        card_html=card_html,
+        card=card,
         mosaic_candidate=mosaic_candidate,
         global_search_docs=global_search_docs,
         page_lastmods=page_lastmods,
@@ -637,8 +445,8 @@ def build_catalog_page(
     metas: dict[str, dict],
     topic_slugs: set[str],
     has_publishing_playbook: bool,
-    general_cards: list[str],
-    genre_cards: list[str],
+    general_cards: list[dict[str, Any]],
+    genre_cards: list[dict[str, Any]],
     mosaic_candidates: list[tuple[str, dict]],
     total_chapters_all: int,
     total_shots_all: int,
@@ -657,67 +465,16 @@ def build_catalog_page(
                 "## Research Methodology\n\n" + meth, "root", topic_slugs, strip_first_h1=False
             )
 
-    catalog_sections: list[str] = []
-    if general_cards:
-        catalog_sections.append(
-            '<h2 class="section-title">General Strategy &amp; Publishing Playbooks</h2>'
-            '<p class="cat-lead">Cross-genre commercial strategy, global convention &amp; showcase ROI, '
-            "publisher contract economics, and small-team go-to-market execution applicable across all game genres.</p>"
-            + "".join(general_cards)
-        )
-    if genre_cards:
-        catalog_sections.append(
-            '<h2 class="section-title" id="genre-monographs">Genre Design &amp; Review Monographs</h2>'
-            '<p class="cat-lead">Deep historical lineages, mechanical taxonomies, walkthrough-grounded '
-            "case studies, and genre-specific product strategy.</p>"
-            + "".join(genre_cards)
-        )
+    mosaic_tiles = [
+        {
+            "slug": mslug,
+            "filename": mshot["filename"],
+            "alt": mshot["alt"],
+            "label": MOSAIC_LABELS.get(mslug, mslug.replace("-", " ").title()),
+        }
+        for mslug, mshot in mosaic_candidates[:4]
+    ]
 
-    mosaic_tiles_html = ""
-    if mosaic_candidates:
-        tiles = []
-        for mi, (mslug, mshot) in enumerate(mosaic_candidates[:4]):
-            mlabel = html.escape(MOSAIC_LABELS.get(mslug, mslug.replace("-", " ").title()))
-            fp_attr = ' fetchpriority="high"' if mi == 0 else ""
-            tiles.append(
-                f'<a class="mosaic-tile" href="./{html.escape(mslug)}/index.html">'
-                f'<img src="./{html.escape(mslug)}/screenshots/{html.escape(mshot["filename"], quote=True)}" alt="{html.escape(mshot["alt"], quote=True)}"{fp_attr} width="640" height="400">'
-                f'<span class="mosaic-label">{mlabel}</span>'
-                f'</a>'
-            )
-        mosaic_tiles_html = f'<div class="catalog-mosaic">{"".join(tiles)}</div>'
-
-    primary_hero_btn = (
-        '<a class="btn-primary" href="./indie-marketing-publishing/index.html">Indie Publishing Playbook →</a>'
-        '<a class="btn-secondary" href="#genre-monographs">Explore Genre Books</a>'
-        if has_publishing_playbook
-        else f'<a class="btn-primary" href="./{html.escape(topic_dirs[0].name)}/index.html">Explore Published Monograph →</a>'
-    )
-
-    root_body = f"""<main>
-  <section class="catalog-hero">
-    <div>
-      <h1>Video Game Design Research</h1>
-      <p class="lead">Illustrated, source-cited monographs dissecting half a century of game craft — historical lineages, walkthrough-grounded case studies, mechanical taxonomies, tooling pipelines, and indie publishing strategy.</p>
-      <div class="catalog-kpis">
-        <div><span class="catalog-kpi-val">{len(topic_dirs)}</span><span class="catalog-kpi-lbl">Monographs</span></div>
-        <div><span class="catalog-kpi-val">{total_chapters_all}</span><span class="catalog-kpi-lbl">Chapters</span></div>
-        <div><span class="catalog-kpi-val">{total_shots_all}</span><span class="catalog-kpi-lbl">Game Captures</span></div>
-      </div>
-      <div class="hero-actions">
-        {primary_hero_btn}
-        <a class="btn-secondary" href="./point-and-click/scorecard.html">100-Pt Scorecard</a>
-        <a class="btn-secondary" href="./top-down-racing/tracks.html">F1 Track Atlas</a>
-      </div>
-    </div>
-    {mosaic_tiles_html}
-  </section>
-  {"".join(catalog_sections)}
-  <div class="article" style="max-width:none; margin-top:34px;">{root_readme_html}</div>
-  <footer class="site-footer">
-    Multi-topic research catalog · Built with pure Python 3 &amp; deployed keyless via GitHub Pages · <a href="{REPO_URL}" target="_blank" rel="noopener">bramp/game-design-research</a>
-  </footer>
-</main>"""
     root_desc = (
         "Illustrated, source-cited monographs on game design history, walkthrough-grounded "
         "case studies, mechanical taxonomies, tooling pipelines, and indie publishing strategy."
@@ -731,10 +488,10 @@ def build_catalog_page(
         lastmod=root_lastmod,
     )
     (out_dir / "index.html").write_text(
-        page_shell(
+        render_page(
+            "catalog.html",
             title=SITE_NAME,
             rel_root="./",
-            body_html=root_body,
             description=root_desc,
             canonical_url=SITE_BASE_URL,
             og_type="website",
@@ -744,6 +501,15 @@ def build_catalog_page(
             site_base_rel="./",
             scorecard_href="./point-and-click/scorecard.html",
             topic_slug="catalog",
+            topic_count=len(topic_dirs),
+            total_chapters_all=total_chapters_all,
+            total_shots_all=total_shots_all,
+            has_publishing_playbook=has_publishing_playbook,
+            first_topic_slug=topic_dirs[0].name,
+            mosaic_tiles=mosaic_tiles,
+            general_cards=general_cards,
+            genre_cards=genre_cards,
+            root_readme_html=root_readme_html,
         ),
         encoding="utf-8",
     )

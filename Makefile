@@ -10,7 +10,7 @@ TOPIC_SPECS := $(shell $(PYTHON) -c "import json, pathlib; print(' '.join(f'{td.
 FONTS          := $(wildcard assets/fonts/*.ttf assets/fonts/*.otf)
 NODE_STAMP     := scripts/book_renderer/node_modules/.installed
 BOOK_CODE_DEPS := scripts/build_books.py $(wildcard scripts/book_lib/*.py) scripts/book_renderer/render_assets.mjs $(FONTS) $(NODE_STAMP)
-SITE_DEPS      := scripts/build_site.py scripts/tracks_loader.py $(wildcard scripts/site_lib/*.py) $(wildcard scripts/site_templates/*) README.md $(wildcard topics/*/topic.json topics/*/chapters/*.md topics/*/screenshots/* topics/*/screenshots/tracks/*.svg topics/*/screenshots_manifest.json topics/*/tracks/*.json topics/*/cover.jpg)
+SITE_DEPS      := scripts/build_site.py scripts/tracks_loader.py $(wildcard scripts/site_lib/*.py) $(wildcard scripts/site_templates/* scripts/site_templates/icons/*.svg) README.md $(wildcard topics/*/topic.json topics/*/chapters/*.md topics/*/screenshots/* topics/*/screenshots/tracks/*.svg topics/*/screenshots_manifest.json topics/*/tracks/*.json topics/*/cover.jpg)
 
 COVER_TARGETS :=
 BOOK_METAS    :=
@@ -56,7 +56,7 @@ $(SITE_DIR)/books-manifest.json: $(BOOKS_DIR)/manifest.json $(SITE_DEPS)
 all: format-check analyze test
 
 install:
-	@true
+	$(PYTHON) -m pip install -r scripts/requirements-site.txt
 
 format:
 	@true

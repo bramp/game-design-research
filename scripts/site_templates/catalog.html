@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block content %}
+<main>
+  <section class="catalog-hero">
+    <div>
+      <h1>Video Game Design Research</h1>
+      <p class="lead">Illustrated, source-cited monographs dissecting half a century of game craft — historical lineages, walkthrough-grounded case studies, mechanical taxonomies, tooling pipelines, and indie publishing strategy.</p>
+      <div class="catalog-kpis">
+        <div><span class="catalog-kpi-val">{{ topic_count }}</span><span class="catalog-kpi-lbl">Monographs</span></div>
+        <div><span class="catalog-kpi-val">{{ total_chapters_all }}</span><span class="catalog-kpi-lbl">Chapters</span></div>
+        <div><span class="catalog-kpi-val">{{ total_shots_all }}</span><span class="catalog-kpi-lbl">Game Captures</span></div>
+      </div>
+      <div class="hero-actions">
+        {% if has_publishing_playbook %}
+        <a class="btn-primary" href="./indie-marketing-publishing/index.html">Indie Publishing Playbook →</a><a class="btn-secondary" href="#genre-monographs">Explore Genre Books</a>
+        {% else %}
+        <a class="btn-primary" href="./{{ first_topic_slug }}/index.html">Explore Published Monograph →</a>
+        {% endif %}
+        <a class="btn-secondary" href="./point-and-click/scorecard.html">100-Pt Scorecard</a>
+        <a class="btn-secondary" href="./top-down-racing/tracks.html">F1 Track Atlas</a>
+      </div>
+    </div>
+    {% if mosaic_tiles %}
+    <div class="catalog-mosaic">
+      {% for tile in mosaic_tiles %}
+      <a class="mosaic-tile" href="./{{ tile.slug }}/index.html">
+        <img src="./{{ tile.slug }}/screenshots/{{ tile.filename }}" alt="{{ tile.alt }}"{% if loop.first %} fetchpriority="high"{% endif %} width="640" height="400">
+        <span class="mosaic-label">{{ tile.label }}</span>
+      </a>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </section>
+  {% if general_cards %}
+  <h2 class="section-title">General Strategy &amp; Publishing Playbooks</h2>
+  <p class="cat-lead">Cross-genre commercial strategy, global convention &amp; showcase ROI, publisher contract economics, and small-team go-to-market execution applicable across all game genres.</p>
+  {% for card in general_cards %}
+  {% include "_topic_card.html" %}
+  {% endfor %}
+  {% endif %}
+  {% if genre_cards %}
+  <h2 class="section-title" id="genre-monographs">Genre Design &amp; Review Monographs</h2>
+  <p class="cat-lead">Deep historical lineages, mechanical taxonomies, walkthrough-grounded case studies, and genre-specific product strategy.</p>
+  {% for card in genre_cards %}
+  {% include "_topic_card.html" %}
+  {% endfor %}
+  {% endif %}
+  <div class="article" style="max-width:none; margin-top:34px;">{{ root_readme_html | safe }}</div>
+  <footer class="site-footer">
+    Multi-topic research catalog · Built with pure Python 3 &amp; deployed keyless via GitHub Pages · <a href="{{ repo_url }}" target="_blank" rel="noopener">bramp/game-design-research</a>
+  </footer>
+</main>
+{% endblock %}

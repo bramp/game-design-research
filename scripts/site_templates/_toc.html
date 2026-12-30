@@ -1,0 +1,8 @@
+<nav class="toc-col" aria-label="On this page">
+  <div class="toc-title">On this page</div>
+  <ul class="toc-list">
+    {% for lvl, sid, lbl in toc_entries %}
+    <li><a class="lvl-{{ lvl }}" href="#{{ sid }}">{{ lbl }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>
