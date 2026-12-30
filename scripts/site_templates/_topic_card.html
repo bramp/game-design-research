@@ -1,0 +1,52 @@
+<section class="topic-card" data-topic="{{ card.slug }}">
+  {% if card.has_cover_jpg and card.showcase_shots %}
+  <div class="topic-card-media has-book-cover">
+    <a class="topic-card-book" href="./{{ card.slug }}/index.html" aria-label="Open {{ card.title }}">
+      <img src="./{{ card.slug }}/cover.jpg" alt="Book cover for {{ card.title }}" loading="lazy" width="280" height="400">
+    </a>
+    <div class="topic-card-strip">
+      {% for s in card.showcase_shots[:3] %}
+      <img src="./{{ card.slug }}/screenshots/{{ s.filename }}" alt="{{ s.alt }}" loading="lazy" width="320" height="180">
+      {% endfor %}
+    </div>
+  </div>
+  {% elif card.showcase_shots %}
+  <div class="topic-card-media">
+    <a class="topic-card-cover" href="./{{ card.slug }}/index.html" aria-label="Open {{ card.title }}">
+      <img src="./{{ card.slug }}/screenshots/{{ card.showcase_shots[0].filename }}" alt="{{ card.showcase_shots[0].alt }}" loading="lazy" width="640" height="360">
+    </a>
+    <div class="topic-card-strip">
+      {% for s in card.showcase_shots[1:4] %}
+      <img src="./{{ card.slug }}/screenshots/{{ s.filename }}" alt="{{ s.alt }}" loading="lazy" width="320" height="180">
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+  <div class="topic-card-body">
+    <div><div class="cat-badge">{{ card.category_label }}</div></div>
+    <h2><a href="./{{ card.slug }}/index.html">{{ card.title }}</a></h2>
+    <p class="topic-card-desc">{{ card.subtitle }}</p>
+    <div class="article-meta">
+      <span class="meta-chip">{{ card.coverage_window }}</span>
+      <span class="meta-chip">{{ card.chapter_count }} chapters</span>
+      <span class="meta-chip">{{ "{:,}".format(card.topic_words) }} words</span>
+      <span class="meta-chip">{{ card.shot_count }} captures</span>
+      <span class="meta-chip">{{ card.unique_sources }} sources</span>
+    </div>
+    <div class="hero-actions">
+      <a class="btn-primary" href="./{{ card.slug }}/index.html">Browse Book →</a>
+      {% if card.book_downloads.get("pdf_filename") %}
+      <a class="btn-secondary btn-dl" href="./{{ card.slug }}/{{ card.book_downloads.pdf_filename }}" download>↓ PDF{% if card.book_downloads.get("pdf_pages") %} ({{ card.book_downloads.pdf_pages }}p){% endif %}</a>
+      {% endif %}
+      {% if card.book_downloads.get("epub_filename") %}
+      <a class="btn-secondary" href="./{{ card.slug }}/{{ card.book_downloads.epub_filename }}" download>↓ EPUB</a>
+      {% endif %}
+      {% if card.slug == "point-and-click" %}
+      <a class="btn-secondary" href="./{{ card.slug }}/scorecard.html">Interactive Scorecard</a>
+      {% elif card.has_tracks %}
+      <a class="btn-secondary" href="./{{ card.slug }}/tracks.html">F1 Track Atlas</a><a class="btn-secondary" href="./{{ card.slug }}/track-editor.html">Spline Editor</a>
+      {% endif %}
+      <a class="btn-secondary" href="./{{ card.slug }}/chapters/{{ card.first_stem }}.html">Ch. 1</a>
+    </div>
+  </div>
+</section>

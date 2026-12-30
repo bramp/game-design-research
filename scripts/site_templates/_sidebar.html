@@ -1,0 +1,32 @@
+<aside id="sidebar" class="sidebar" aria-label="Chapter navigation">
+  <a class="sidebar-home" href="{{ sidebar.rel_to_topic }}index.html">← {{ sidebar.title }}</a>
+  {% if sidebar.book_downloads and (sidebar.book_downloads.get("pdf_filename") or sidebar.book_downloads.get("epub_filename")) %}
+  <div class="sidebar-downloads" aria-label="Download offline edition">
+    {%- if sidebar.book_downloads.get("pdf_filename") -%}
+    <a class="sidebar-dl-btn" href="{{ sidebar.rel_to_topic }}{{ sidebar.book_downloads.pdf_filename }}" download>↓ PDF{% if sidebar.book_downloads.get("pdf_pages") %} ({{ sidebar.book_downloads.pdf_pages }}p){% endif %}</a>
+    {%- endif -%}
+    {%- if sidebar.book_downloads.get("epub_filename") -%}
+    <a class="sidebar-dl-btn" href="{{ sidebar.rel_to_topic }}{{ sidebar.book_downloads.epub_filename }}" download>↓ EPUB</a>
+    {%- endif -%}
+  </div>
+  {% endif %}
+  {% if sidebar.slug == "point-and-click" %}
+  <a class="sidebar-scorecard{% if sidebar.active_file == '__scorecard__' %} active{% endif %}" href="{{ sidebar.rel_to_topic }}scorecard.html"><span>Interactive 100-Pt Scorecard</span><span aria-hidden="true">→</span></a>
+  {% elif sidebar.slug == "top-down-racing" %}
+  <a class="sidebar-scorecard{% if sidebar.active_file == '__tracks_atlas__' %} active{% endif %}" href="{{ sidebar.rel_to_topic }}tracks.html"><span>Interactive F1 Track Atlas</span><span aria-hidden="true">→</span></a>
+  <a class="sidebar-scorecard{% if sidebar.active_file == '__track_editor__' %} active{% endif %}" href="{{ sidebar.rel_to_topic }}track-editor.html"><span>Track Spline Editor</span><span aria-hidden="true">✎</span></a>
+  {% endif %}
+  {% if sidebar.has_publishing_playbook and sidebar.category != "general" %}
+  <a class="sidebar-scorecard" href="{{ sidebar.rel_to_topic }}../indie-marketing-publishing/index.html"><span>Indie Publishing Playbook</span><span aria-hidden="true">→</span></a>
+  {% endif %}
+  {% for part in sidebar.parts %}
+  <details class="sidebar-group"{% if part.is_open %} open{% endif %}>
+    <summary>{{ part.title }}</summary>
+    <ul class="sidebar-list">
+      {% for ch in part.chapters %}
+      <li><a href="{{ sidebar.rel_to_topic }}chapters/{{ ch.stem }}.html"{% if ch.is_active %} class="active"{% endif %}><span class="ch-num">{{ "%02d"|format(ch.num) }}</span><span>{{ ch.title }}</span></a></li>
+      {% endfor %}
+    </ul>
+  </details>
+  {% endfor %}
+</aside>

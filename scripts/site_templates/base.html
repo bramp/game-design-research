@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>{{ title }}</title>
+  {% if description %}
+  <meta name="description" content="{{ description }}">
+  {% endif %}
+  {% if canonical_url %}
+  <link rel="canonical" href="{{ canonical_url }}">
+  {% endif %}
+  <meta property="og:type" content="{{ og_type }}">
+  <meta property="og:site_name" content="{{ site_name }}">
+  <meta property="og:title" content="{{ title }}">
+  {% if description %}
+  <meta property="og:description" content="{{ description }}">
+  {% endif %}
+  {% if canonical_url %}
+  <meta property="og:url" content="{{ canonical_url }}">
+  {% endif %}
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ title }}">
+  {% if description %}
+  <meta name="twitter:description" content="{{ description }}">
+  {% endif %}
+  {% if json_ld_str is not none %}
+  <script type="application/ld+json">
+{{ json_ld_str | safe }}
+  </script>
+  {% endif %}
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c2610c'/%3E%3Crect x='5' y='10' width='22' height='12' rx='4' fill='none' stroke='%23ffffff' stroke-width='2.2'/%3E%3Cline x1='9' y1='16' x2='13' y2='16' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='round'/%3E%3Cline x1='11' y1='14' x2='11' y2='18' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='19' cy='15' r='1.3' fill='%23ffffff'/%3E%3Ccircle cx='22' cy='17' r='1.3' fill='%23ffffff'/%3E%3C/svg%3E">
+  <script>(function(){try{var s=localStorage.getItem('gdr-theme');var t=(s==='dark'||s==='light')?s:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="{{ rel_root }}assets/style.css">
+  {% if needs_math %}
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  {% endif %}
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ ga4_measurement_id }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', '{{ ga4_measurement_id }}', { content_group: '{{ ga4_content_group }}' });
+  </script>
+</head>
+<body data-topic="{{ topic_slug }}" data-search-index="{{ search_index_rel }}" data-site-base="{{ site_base_rel }}">
+  <div id="progress-bar" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="topbar-left">
+      {% if sidebar %}
+      <button id="menu-toggle" class="icon-btn" type="button" aria-label="Toggle chapter menu" aria-expanded="false" aria-controls="sidebar">{% include "icons/menu.svg" %}<span class="btn-label">Menu</span></button>
+      {% endif %}
+      <a class="brand" href="{{ rel_root }}index.html" aria-label="Video Game Design Research">
+        <span class="brand-mark">{% include "icons/brand.svg" %}</span>
+        <span class="brand-full">Video Game Design Research</span>
+        <span class="brand-short">Game Research</span>
+      </a>
+    </div>
+    <div class="topbar-actions">
+      {% if scorecard_href %}
+      <a class="icon-btn" href="{{ scorecard_href }}" aria-label="Open {{ tool_label }}">{% include "icons/score.svg" %}<span class="btn-label">{{ tool_label }}</span></a>
+      {% endif %}
+      {% if search_index_rel %}
+      <button id="search-open" class="icon-btn" type="button" aria-label="Search monograph">{% include "icons/search.svg" %}<span class="btn-label">Search</span> <span class="kbd">/</span></button>
+      {% endif %}
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle light or dark theme">{% include "icons/moon.svg" %}{% include "icons/sun.svg" %}<span class="btn-label">Dark</span></button>
+      <a class="icon-btn" href="{{ repo_url }}" target="_blank" rel="noopener" aria-label="View GitHub repository">{% include "icons/github.svg" %}<span class="btn-label">GitHub</span></a>
+    </div>
+  </header>
+
+  {% if sidebar %}
+  <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+  {% endif %}
+  <div class="layout {{ layout_class }}">
+    {% if sidebar %}
+    {% include "_sidebar.html" %}
+    {% endif %}
+    {% block content %}{% endblock %}
+    {% if toc_entries %}
+    {% include "_toc.html" %}
+    {% endif %}
+  </div>
+
+  <div id="search-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Search chapters">
+    <div class="search-modal">
+      <div class="search-input-wrap">
+        <input id="search-input" type="search" placeholder="Search games, mechanics, puzzles, quotes, sources…" autocomplete="off">
+        <button id="search-close" class="icon-btn" type="button">Esc</button>
+      </div>
+      <div id="search-results" class="search-results">
+        <div class="search-empty">Type at least 2 characters to search across chapters.</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged screenshot">
+    <img id="lightbox-img" src="" alt="">
+    <div id="lightbox-cap" class="lightbox-cap"></div>
+  </div>
+
+  <script src="{{ rel_root }}assets/app.js"></script>
+  {% if needs_math %}
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+  {% endif %}
+  {% if needs_mermaid %}
+  <script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+window.__mermaid = mermaid;
+if (window.__rerenderMermaid) window.__rerenderMermaid();
+</script>
+  {% endif %}
+</body>
+</html>

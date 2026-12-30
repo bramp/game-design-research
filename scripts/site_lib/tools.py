@@ -7,7 +7,7 @@ from pathlib import Path
 
 from tracks_loader import load_game_bundles, load_tracks_data
 
-from .layout import TEMPLATES_DIR, build_sidebar, page_shell
+from .layout import TEMPLATES_DIR, build_sidebar_context, render_page
 from .seo import SITE_BASE_URL, build_webapp_ld
 
 
@@ -37,23 +37,24 @@ def build_scorecard_page(
         lastmod=lastmod,
     )
     body_html = (TEMPLATES_DIR / "scorecard.html").read_text(encoding="utf-8")
-    sidebar_html = build_sidebar(
+    sidebar = build_sidebar_context(
         meta,
         "__scorecard__",
         "./",
         has_publishing_playbook=has_publishing_playbook,
         book_downloads=book_downloads,
     )
-    out_html = page_shell(
+    out_html = render_page(
+        "tool_page.html",
         title=sc_title,
         rel_root="../",
-        body_html=body_html,
+        tool_body_html=body_html,
         description=sc_desc,
         canonical_url=sc_url,
         og_type="website",
         json_ld=sc_ld,
         layout_class="no-toc",
-        sidebar_html=sidebar_html,
+        sidebar=sidebar,
         search_index_rel="./search-index.json",
         site_base_rel="./",
         scorecard_href="./scorecard.html",
@@ -97,23 +98,24 @@ def build_tracks_atlas_page(
     json_tag = f'<script id="tracks-atlas-data" type="application/json">\n{safe_json}\n</script>'
     template = (TEMPLATES_DIR / "tracks_atlas.html").read_text(encoding="utf-8")
     body_html = template.replace("__TRACKS_JSON_TAG__", json_tag)
-    sidebar_html = build_sidebar(
+    sidebar = build_sidebar_context(
         meta,
         "__tracks_atlas__",
         "./",
         has_publishing_playbook=has_publishing_playbook,
         book_downloads=book_downloads,
     )
-    out_html = page_shell(
+    out_html = render_page(
+        "tool_page.html",
         title=ta_title,
         rel_root="../",
-        body_html=body_html,
+        tool_body_html=body_html,
         description=ta_desc,
         canonical_url=ta_url,
         og_type="website",
         json_ld=ta_ld,
         layout_class="no-toc",
-        sidebar_html=sidebar_html,
+        sidebar=sidebar,
         search_index_rel="./search-index.json",
         site_base_rel="./",
         scorecard_href="./tracks.html",
@@ -159,23 +161,24 @@ def build_track_editor_page(
     json_tag = f'<script id="track-editor-data" type="application/json">\n{safe_json}\n</script>'
     template = (TEMPLATES_DIR / "track_editor.html").read_text(encoding="utf-8")
     body_html = template.replace("__TRACK_EDITOR_JSON_TAG__", json_tag)
-    sidebar_html = build_sidebar(
+    sidebar = build_sidebar_context(
         meta,
         "__track_editor__",
         "./",
         has_publishing_playbook=has_publishing_playbook,
         book_downloads=book_downloads,
     )
-    out_html = page_shell(
+    out_html = render_page(
+        "tool_page.html",
         title=te_title,
         rel_root="../",
-        body_html=body_html,
+        tool_body_html=body_html,
         description=te_desc,
         canonical_url=te_url,
         og_type="website",
         json_ld=te_ld,
         layout_class="no-toc",
-        sidebar_html=sidebar_html,
+        sidebar=sidebar,
         search_index_rel="./search-index.json",
         site_base_rel="./",
         scorecard_href="./tracks.html",

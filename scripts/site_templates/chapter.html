@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block content %}
+<main class="content-col">
+  <article class="article">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../../index.html">Catalog</a><span>/</span>
+      <a href="../index.html">{{ topic_slug }}</a><span>/</span>
+      <span>{{ part_title }}</span>
+    </nav>
+    <header class="chapter-hero">
+      {% if hero %}
+      <div class="chapter-hero-media">
+        <img src="../screenshots/{{ hero.filename }}" alt="{{ hero.alt }}" class="chapter-hero-img zoomable" fetchpriority="high" width="1920" height="1080" data-caption="{{ hero.caption }}">
+        <button type="button" class="hero-frame-btn" data-zoom-hero aria-label="Inspect full screenshot from {{ hero.game }}">
+          <span class="hero-frame-tag">Featured Frame</span>
+          <span class="hero-frame-game">{{ hero.game }}</span>
+          <span aria-hidden="true">⤢</span>
+        </button>
+      </div>
+      {% endif %}
+      <div class="chapter-hero-body">
+        <div class="chapter-kicker">Chapter {{ "%02d"|format(chapter_num) }} of {{ "%02d"|format(total_chapters) }} · {{ part_title }}</div>
+        <h1>{{ chapter_title }}</h1>
+        <div class="article-meta">
+          <span class="meta-chip">{{ "{:,}".format(word_count) }} words</span>
+          <span class="meta-chip">~{{ read_min }} min read</span>
+          <a class="meta-chip meta-link" href="{{ repo_url }}/blob/main/topics/{{ topic_slug }}/chapters/{{ chapter_filename }}" target="_blank" rel="noopener">Source .md ↗</a>
+        </div>
+      </div>
+    </header>
+    {{ html_body | safe }}
+    <nav class="pager" aria-label="Chapter pagination">
+      {% if prev_chapter %}
+      <a class="pager-card prev" href="./{{ prev_chapter.stem }}.html">{% if prev_chapter.hero_filename %}<img class="pager-thumb" src="../screenshots/{{ prev_chapter.hero_filename }}" alt="" loading="lazy" width="192" height="108">{% else %}<span class="pager-thumb"></span>{% endif %}<div class="pager-copy"><div class="pager-label">← Previous</div><div class="pager-title">{{ prev_chapter.title }}</div></div></a>
+      {% else %}
+      <div></div>
+      {% endif %}
+      {% if next_chapter %}
+      <a class="pager-card next" href="./{{ next_chapter.stem }}.html"><div class="pager-copy"><div class="pager-label">Next →</div><div class="pager-title">{{ next_chapter.title }}</div></div>{% if next_chapter.hero_filename %}<img class="pager-thumb" src="../screenshots/{{ next_chapter.hero_filename }}" alt="" loading="lazy" width="192" height="108">{% else %}<span class="pager-thumb"></span>{% endif %}</a>
+      {% else %}
+      <div></div>
+      {% endif %}
+    </nav>
+    <footer class="site-footer">
+      <a href="../index.html">{{ book_title }}</a> · <a href="../../index.html">Research Catalog</a> · Published via GitHub Pages
+    </footer>
+  </article>
+</main>
+{% endblock %}
