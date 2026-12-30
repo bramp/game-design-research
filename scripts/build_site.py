@@ -20,6 +20,8 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import unquote
 
+from tracks_loader import load_game_bundles, load_tracks_data
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 TOPICS_DIR = REPO_ROOT / "topics"
 REPO_URL = "https://github.com/bramp/game-design-research"
@@ -2404,6 +2406,111 @@ h1, h2, h3 { text-wrap: balance; }
   .sc-sub-row { flex-direction: column; align-items: stretch; gap: 4px; }
   .sc-slider-wrap { width: 100%; }
 }
+.ta-wrap { max-width: 1380px; margin: 0 auto; font-family: var(--font-sans); }
+.ta-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 10px; margin-top: 12px; }
+.ta-presets { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 0.78rem; }
+.ta-presets-lbl { font-weight: 700; color: var(--text-muted); margin-right: 4px; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.7rem; }
+.ta-preset-btn { background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 0.75rem; font-weight: 600; cursor: pointer; }
+.ta-preset-btn:hover { border-color: #e10600; color: #e10600; }
+.ta-toggles { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 0.8rem; }
+.ta-check { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 7px; border: 1px solid var(--border); background: var(--bg); cursor: pointer; font-weight: 600; color: var(--text); }
+.ta-check input { accent-color: #e10600; }
+.ta-speed-group { display: inline-flex; border: 1px solid var(--border); border-radius: 7px; overflow: hidden; margin-left: auto; }
+.ta-speed-btn { background: var(--bg); color: var(--text-muted); border: 0; border-right: 1px solid var(--border); padding: 6px 10px; font-size: 0.77rem; font-weight: 700; cursor: pointer; }
+.ta-speed-btn:last-child { border-right: 0; }
+.ta-speed-btn.active { background: #e10600; color: #fff; }
+.ta-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 10px; margin-bottom: 16px; }
+.ta-kpi { background: var(--bg-elev); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+.ta-kpi-val { font-size: 1.45rem; font-weight: 800; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.ta-kpi-lbl { font-size: 0.74rem; color: var(--text-muted); margin-top: 2px; }
+.ta-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 16px; }
+.ta-card { background: #111827; border: 1px solid #1f2937; border-radius: 12px; overflow: hidden; color: #f1f5f9; box-shadow: 0 8px 24px rgba(0,0,0,0.22); display: flex; flex-direction: column; }
+.ta-card-bar { height: 4px; background: #e10600; }
+.ta-card-head { padding: 12px 14px 8px; }
+.ta-card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
+.ta-kicker { font-family: var(--font-mono, ui-monospace, monospace); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.ta-pill { font-family: var(--font-mono, ui-monospace, monospace); font-size: 0.66rem; font-weight: 700; padding: 2px 7px; border-radius: 4px; border: 1px solid; white-space: nowrap; }
+.ta-title { font-size: 1.02rem; font-weight: 800; color: #f8fafc; line-height: 1.2; margin: 0; }
+.ta-sub { font-size: 0.76rem; color: #94a3b8; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ta-svg-box { margin: 0 12px; background: #0d1320; border: 1px solid #1f2937; border-radius: 8px; overflow: hidden; }
+.ta-svg-box svg { display: block; width: 100%; height: auto; }
+.ta-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 10px 12px 8px; }
+.ta-stat { background: #0d1320; border: 1px solid #1f2937; border-radius: 6px; padding: 6px 7px; min-width: 0; }
+.ta-stat-k { font-family: var(--font-mono, ui-monospace, monospace); font-size: 0.58rem; color: #64748b; text-transform: uppercase; }
+.ta-stat-v { font-family: var(--font-mono, ui-monospace, monospace); font-size: 0.8rem; font-weight: 700; color: #f1f5f9; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px; }
+.ta-card-actions { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 12px 12px; margin-top: auto; }
+.ta-btn-dark { font-size: 0.73rem; font-weight: 600; padding: 5px 9px; border-radius: 6px; border: 1px solid #334155; background: #1e293b; color: #e2e8f0; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+.ta-btn-dark:hover { border-color: #e10600; color: #fff; }
+.ta-btn-dark.pri { background: #e10600; border-color: #e10600; color: #fff; }
+.ta-cmp-slots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+.ta-cmp-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 12px; }
+.ta-cmp-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.ta-cmp-panel { background: #0b0f19; border: 1px solid #1f2937; border-radius: 10px; padding: 12px; color: #f1f5f9; }
+.ta-cmp-panel svg { display: block; width: 100%; height: auto; background: #0d1320; border-radius: 8px; border: 1px solid #1f2937; }
+.ta-cmp-meta { font-size: 0.72rem; color: #94a3b8; margin-top: 6px; display: flex; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+.ta-delta-tbl { width: 100%; border-collapse: collapse; font-size: 0.82rem; margin-top: 12px; }
+.ta-delta-tbl th, .ta-delta-tbl td { padding: 7px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+.ta-modal-backdrop { position: fixed; inset: 0; background: rgba(2,6,23,0.72); z-index: 900; display: none; align-items: center; justify-content: center; padding: 18px; }
+.ta-modal-backdrop.open { display: flex; }
+.ta-modal { background: #111827; color: #f1f5f9; border: 1px solid #334155; border-radius: 14px; max-width: 780px; width: 100%; max-height: 88vh; overflow: auto; padding: 20px; box-shadow: 0 24px 64px rgba(0,0,0,0.55); }
+.ta-modal table { width: 100%; border-collapse: collapse; font-size: 0.8rem; margin-top: 10px; }
+.ta-modal th, .ta-modal td { padding: 6px 8px; border-bottom: 1px solid #1f2937; text-align: left; }
+.ta-modal a { color: #38bdf8; }
+.ta-overlay-box { margin: 12px 0; padding: 12px; background: #0d1320; border: 1px solid #1f2937; border-radius: 8px; }
+.ta-overlay-hdr { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; font-size: 0.82rem; }
+.ta-overlay-stage { text-align: center; background: #060a12; border: 1px solid #1f2937; border-radius: 6px; padding: 8px; overflow: hidden; }
+.ta-overlay-wrap { position: relative; display: inline-block; max-width: 100%; line-height: 0; }
+.ta-overlay-wrap img { display: block; max-width: 100%; max-height: 360px; width: auto; height: auto; border-radius: 4px; }
+.ta-overlay-wrap svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.ta-overlay-meta { margin-top: 6px; font-family: var(--font-mono); font-size: 0.72rem; color: #94a3b8; }
+@media (max-width: 1024px) {
+  .ta-cmp-grid.cols-3 { grid-template-columns: repeat(2, 1fr); }
+  .ta-cmp-slots { grid-template-columns: 1fr; }
+}
+@media (max-width: 860px) {
+  .ta-grid { grid-template-columns: 1fr; }
+  .ta-cmp-grid, .ta-cmp-grid.cols-3 { grid-template-columns: 1fr; }
+  .ta-speed-group { margin-left: 0; }
+}
+.te-wrap { max-width: 1480px; margin: 0 auto; font-family: var(--font-sans); }
+.te-mode-pill { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; border: 1px solid #334155; background: #0f172a; color: #f59e0b; }
+.te-mode-pill.local { border-color: #10b981; color: #34d399; background: rgba(16,185,129,0.1); }
+.te-toolbar { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 10px; margin-top: 12px; }
+.te-subbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 0.78rem; }
+.te-seg { display: inline-flex; border: 1px solid var(--border); border-radius: 7px; overflow: hidden; }
+.te-seg-btn { background: var(--bg); color: var(--text-muted); border: 0; border-right: 1px solid var(--border); padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; }
+.te-seg-btn:last-child { border-right: 0; }
+.te-seg-btn.active { background: #e10600; color: #fff; }
+.te-layout { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(320px, 0.85fr); gap: 16px; margin-top: 14px; align-items: start; }
+.te-stage-card { background: #0b0f19; border: 1px solid #1f2937; border-radius: 12px; padding: 12px; color: #f1f5f9; }
+.te-stage-hdr { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; font-size: 0.78rem; color: #cbd5e1; }
+.te-viewport { background: #05080f; border: 1px solid #1f2937; border-radius: 8px; overflow: auto; max-height: 70vh; min-height: 360px; display: flex; align-items: center; justify-content: center; padding: 12px; }
+.te-canvas-wrap { position: relative; display: inline-block; line-height: 0; user-select: none; touch-action: none; flex-shrink: 0; }
+.te-canvas-wrap img { display: block; max-width: none; border-radius: 3px; pointer-events: none; }
+.te-canvas-wrap img.pixelated { image-rendering: pixelated; }
+.te-canvas-wrap svg { position: absolute; inset: 0; width: 100%; height: 100%; cursor: crosshair; }
+.te-canvas-wrap svg .te-dot { cursor: grab; }
+.te-canvas-wrap svg .te-dot:active { cursor: grabbing; }
+.te-side { display: flex; flex-direction: column; gap: 12px; }
+.te-panel { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 12px 14px; color: #f1f5f9; }
+.te-panel h3 { margin: 0 0 8px; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; color: #94a3b8; display: flex; justify-content: space-between; align-items: center; }
+.te-preview-box { background: #0d1320; border: 1px solid #1f2937; border-radius: 8px; overflow: hidden; }
+.te-preview-box svg { display: block; width: 100%; height: auto; }
+.te-kv { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 8px; }
+.te-kv label { display: flex; flex-direction: column; gap: 3px; font-size: 0.72rem; color: #94a3b8; font-family: var(--font-mono); }
+.te-input-dark { background: #0d1320; border: 1px solid #334155; color: #f1f5f9; border-radius: 6px; padding: 5px 8px; font-size: 0.8rem; font-family: var(--font-mono); width: 100%; box-sizing: border-box; }
+.te-input-dark:focus { outline: none; border-color: #38bdf8; }
+.te-marker-list { max-height: 220px; overflow-y: auto; display: flex; flex-direction: column; gap: 5px; margin-top: 8px; }
+.te-marker-row { display: grid; grid-template-columns: 42px 1fr 78px 54px 26px; gap: 4px; align-items: center; background: #0d1320; border: 1px solid #1f2937; border-radius: 6px; padding: 4px; }
+.te-marker-row.selected { border-color: #38bdf8; }
+.te-status { margin-top: 8px; padding: 8px 10px; border-radius: 7px; font-family: var(--font-mono); font-size: 0.73rem; background: #0d1320; border: 1px solid #1f2937; color: #cbd5e1; white-space: pre-wrap; word-break: break-word; }
+.te-status.ok { border-color: #10b981; color: #6ee7b7; }
+.te-status.err { border-color: #ef4444; color: #fca5a5; }
+.te-status.warn { border-color: #f59e0b; color: #fcd34d; }
+.te-hint { font-size: 0.72rem; color: #94a3b8; margin-top: 6px; line-height: 1.45; }
+@media (max-width: 1080px) {
+  .te-layout { grid-template-columns: 1fr; }
+}
 """
 
 APP_JS = """(function () {
@@ -2710,6 +2817,7 @@ def page_shell(
     site_base_rel: str = "./",
     scorecard_href: str = "",
     topic_slug: str = "catalog",
+    tool_label: str = "Scorecard",
     needs_mermaid: bool = False,
     needs_math: bool = False,
 ) -> str:
@@ -2741,7 +2849,7 @@ if (window.__rerenderMermaid) window.__rerenderMermaid();
         else ""
     )
     sc_btn = (
-        f'<a class="icon-btn" href="{html.escape(scorecard_href, quote=True)}" aria-label="Open interactive scorecard">{SVG_SCORE}<span class="btn-label">Scorecard</span></a>'
+        f'<a class="icon-btn" href="{html.escape(scorecard_href, quote=True)}" aria-label="Open {html.escape(tool_label, quote=True)}">{SVG_SCORE}<span class="btn-label">{html.escape(tool_label)}</span></a>'
         if scorecard_href
         else ""
     )
@@ -2841,6 +2949,11 @@ def build_sidebar(
     if meta.get("slug") == "point-and-click":
         sc_cls = ' class="sidebar-scorecard active"' if active_file == "__scorecard__" else ' class="sidebar-scorecard"'
         groups.append(f'<a{sc_cls} href="{rel_to_topic}scorecard.html"><span>Interactive 100-Pt Scorecard</span><span aria-hidden="true">→</span></a>')
+    elif meta.get("slug") == "top-down-racing":
+        ta_cls = ' class="sidebar-scorecard active"' if active_file == "__tracks_atlas__" else ' class="sidebar-scorecard"'
+        te_cls = ' class="sidebar-scorecard active"' if active_file == "__track_editor__" else ' class="sidebar-scorecard"'
+        groups.append(f'<a{ta_cls} href="{rel_to_topic}tracks.html"><span>Interactive F1 Track Atlas</span><span aria-hidden="true">→</span></a>')
+        groups.append(f'<a{te_cls} href="{rel_to_topic}track-editor.html"><span>Track Spline Editor</span><span aria-hidden="true">✎</span></a>')
     if has_publishing_playbook and meta.get("category", "genre") != "general":
         groups.append(
             f'<a class="sidebar-scorecard" href="{rel_to_topic}../indie-marketing-publishing/index.html"><span>Indie Publishing Playbook</span><span aria-hidden="true">→</span></a>'
@@ -3202,6 +3315,2023 @@ def build_scorecard_page(
     (t_out / "scorecard.html").write_text(out_html, encoding="utf-8")
 
 
+
+TRACKS_ATLAS_BODY = r"""<main class="content-col">
+  <div class="ta-wrap">
+    <nav class="breadcrumbs"><a href="../index.html">Catalog</a><span>/</span><a href="./index.html">top-down-racing</a><span>/</span><span>Interactive F1 Track Atlas</span></nav>
+
+    <div class="sc-card">
+      <div class="sc-head-row">
+        <div>
+          <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.05em;color:#e10600;font-weight:800;">F1 Broadcast-Style Vector Atlas · <a href="./chapters/34_modern_track_layout_atlas_and_ideal_track_blueprint.html">Chapter 16 Spec</a></div>
+          <h1>Interactive Cross-Era Track Layout Atlas</h1>
+          <p style="margin:0;color:var(--text-muted);font-size:0.9rem;">Compare 69 entries (66 historical &amp; modern track layouts across 20 games/collections, 1974–2026, plus 3 Ideal Track Blueprints). Every spline renders as vector SVG with animated ghost-car pacing, standalone infographic links, and live source-pixel overlay verification on traced maps.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a class="sc-btn-sm" href="./track-editor.html">Open Spline Editor ✎</a>
+          <a class="sc-btn-sm" href="./tracks_data.json" download="tracks_data.json">Download Dataset JSON</a>
+          <a class="sc-btn-sm sc-btn-pri" href="./chapters/34_modern_track_layout_atlas_and_ideal_track_blueprint.html">Read Chapter 16 →</a>
+        </div>
+      </div>
+
+      <div class="ta-controls">
+        <label class="sc-label">Era
+          <select id="ta-era" class="sc-select">
+            <option value="all">All Eras (1974–2026)</option>
+            <option value="Era 1 (1974-1991)">Era 1 (1974–1991)</option>
+            <option value="Era 2 (1991-1996)">Era 2 (1991–1996)</option>
+            <option value="Era 3 (1997-2013)">Era 3 (1997–2013)</option>
+            <option value="Era 4 (2014-2026)">Era 4 (2014–2026)</option>
+            <option value="Blueprint">Ideal Blueprints</option>
+          </select>
+        </label>
+        <label class="sc-label">Game
+          <select id="ta-game" class="sc-select"><option value="all">All Games (20 + Blueprints)</option></select>
+        </label>
+        <label class="sc-label">Archetype / Analogue
+          <select id="ta-analogue" class="sc-select"><option value="all">All Archetypes</option></select>
+        </label>
+        <label class="sc-label">Format / Type
+          <select id="ta-type" class="sc-select">
+            <option value="all">All Formats</option>
+            <option value="circuit">Closed Circuits</option>
+            <option value="p2p">P2P / Modular Stages</option>
+            <option value="blueprint">Ideal Blueprints Only</option>
+          </select>
+        </label>
+        <label class="sc-label">Provenance
+          <select id="ta-prov" class="sc-select">
+            <option value="all">All Provenances</option>
+            <option value="direct">Direct Traces Only (HUD/Tilemap/Diorama)</option>
+            <option value="HUD Trace">HUD Trace</option>
+            <option value="Tilemap Trace">Tilemap Trace</option>
+            <option value="Diorama Trace">Diorama Trace</option>
+            <option value="Homage Spec">Homage Spec</option>
+            <option value="Modular Spec">Modular Spec</option>
+            <option value="Blueprint">Blueprint</option>
+          </select>
+        </label>
+        <label class="sc-label">Lap / Stage Window
+          <select id="ta-window" class="sc-select">
+            <option value="all">All Durations</option>
+            <option value="lt25">&lt; 25s (Classic / Micro / Oval)</option>
+            <option value="25_45">25–45s (Indie GP Sweet Spot)</option>
+            <option value="45_80">45–80s (F1 / Club / Garage)</option>
+            <option value="gt80">&gt; 80s (P2P Rally Stages)</option>
+          </select>
+        </label>
+        <label class="sc-label">Search Track / Analogue
+          <input id="ta-search" class="sc-input" type="search" placeholder="e.g. Faenza, Imola, figure-8…">
+        </label>
+      </div>
+
+      <div class="ta-presets">
+        <span class="ta-presets-lbl">Compare Presets:</span>
+        <button type="button" class="ta-preset-btn" data-preset="imola">Imola: CS Faenza vs. NSGP Adriatic Sea</button>
+        <button type="button" class="ta-preset-btn" data-preset="fig8">Figure-8s Across 4 Eras</button>
+        <button type="button" class="ta-preset-btn" data-preset="onboard">Onboarding Loops</button>
+        <button type="button" class="ta-preset-btn" data-preset="zerorail">Zero-Rail Gauntlets</button>
+      </div>
+
+      <div class="ta-toggles">
+        <label class="ta-check"><input id="ta-sectors" type="checkbox" checked> S1 / S2 / S3 Sectors</label>
+        <label class="ta-check"><input id="ta-turns" type="checkbox" checked> Turn Numbers</label>
+        <label class="ta-check"><input id="ta-pits" type="checkbox" checked> Pit &amp; Shortcuts</label>
+        <label class="ta-check"><input id="ta-ghost" type="checkbox" checked> Ghost Car Pace</label>
+        <div class="ta-speed-group" role="group" aria-label="Ghost car playback speed">
+          <button type="button" class="ta-speed-btn active" data-speed="1">1× Real-Time</button>
+          <button type="button" class="ta-speed-btn" data-speed="2">2× Speed</button>
+          <button type="button" class="ta-speed-btn" data-speed="0">Pause</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="ta-kpis" id="ta-kpis"></div>
+
+    <div class="sc-card" id="ta-compare-card" style="display:none;">
+      <div class="sc-head-row" style="align-items:center;">
+        <div>
+          <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.05em;color:#e10600;font-weight:800;">Side-by-Side Comparison (Any 2 or 3 Tracks)</div>
+          <h2 id="ta-cmp-title" style="margin:2px 0 0;font-size:1.15rem;">Track Comparator</h2>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <button type="button" id="ta-cmp-close" class="sc-btn-sm">Close</button>
+        </div>
+      </div>
+      <div class="ta-cmp-slots">
+        <label class="sc-label">Slot A<select id="ta-cmp-a" class="sc-select"></select></label>
+        <label class="sc-label">Slot B<select id="ta-cmp-b" class="sc-select"></select></label>
+        <label class="sc-label">Slot C (Optional)<select id="ta-cmp-c" class="sc-select"></select></label>
+      </div>
+      <div class="ta-cmp-grid" id="ta-cmp-grid"></div>
+      <div id="ta-cmp-table"></div>
+    </div>
+
+    <div id="ta-empty" class="sc-card" style="display:none;text-align:center;color:var(--text-muted);">No tracks match your current filters.</div>
+    <div class="ta-grid" id="ta-grid"></div>
+
+    <footer class="site-footer" style="margin-top:26px;">
+      <a href="./index.html">Top-Down Racing Monograph Index</a> · <a href="./chapters/34_modern_track_layout_atlas_and_ideal_track_blueprint.html">Chapter 16: Cross-Game Track Synthesis</a> · <a href="../index.html">Catalog</a>
+    </footer>
+  </div>
+
+  <div id="ta-modal-bg" class="ta-modal-backdrop" role="dialog" aria-modal="true" aria-label="Track details">
+    <div class="ta-modal" id="ta-modal-content"></div>
+  </div>
+</main>
+__TRACKS_JSON_TAG__
+<script>
+(function(){
+  const rawEl = document.getElementById("tracks-atlas-data");
+  if (!rawEl) return;
+  const DATA = JSON.parse(rawEl.textContent);
+  const TRACKS = DATA.tracks || [];
+  const IDEALS = TRACKS.filter(t => t.game_slug === "ideal_blueprint");
+  const GCOL = {
+    "Super Sprint": "#f59e0b",
+    "R.C. Pro-Am": "#fbbf24",
+    "Super Off Road": "#d97706",
+    "Super Cars II": "#eab308",
+    "Micro Machines 1 & 2": "#38bdf8",
+    "Super Mario Kart": "#0ea5e9",
+    "Rock n' Roll Racing": "#ef4444",
+    "Skidmarks & Super Skidmarks": "#60a5fa",
+    "Death Rally": "#f87171",
+    "Micro Machines V3 & Mashed": "#a78bfa",
+    "Ignition": "#8b5cf6",
+    "GeneRally (2002)": "#818cf8",
+    "Reckless Racing & MotorStorm: RC": "#c084fc",
+    "Circuit Superstars": "#ef4444",
+    "Super Woden GP 2": "#f59e0b",
+    "New Star GP": "#38bdf8",
+    "Art of Rally": "#34d399",
+    "Make Way": "#f472b6",
+    "GeneRally 2": "#a78bfa",
+    "Parking Garage Rally Circuit": "#fb923c",
+    "Ideal Blueprint": "#e10600"
+  };
+  const PCOL = {
+    "HUD Trace": "#10b981",
+    "Tilemap Trace": "#38bdf8",
+    "Diorama Trace": "#06b6d4",
+    "Stage Map": "#f59e0b",
+    "Homage Spec": "#a78bfa",
+    "Modular Spec": "#f472b6",
+    "Blueprint": "#ef4444"
+  };
+  const PRESETS = {
+    imola: ["cs_faenza", "nsgp_adriatic_sea", "ideal_simcade_gp"],
+    fig8: ["ss_figure8_overpass", "cs_top_gear", "nsgp_tokyo_long"],
+    onboard: ["smk_mario_circuit_1", "gr2_stadium_n", "cs_maple_ridge_gp"],
+    zerorail: ["smk_rainbow_road", "mashed_polar_wharf", "pgrc_liberty_island"]
+  };
+  const el = id => document.getElementById(id);
+  const esc = s => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  const fmtTime = s => {
+    const v = Number(s || 0);
+    if (v >= 60) { const m = Math.floor(v/60); const r = v - m*60; return m + ":" + (r < 10 ? "0" : "") + r.toFixed(1); }
+    return v.toFixed(1) + "s";
+  };
+
+  let state = {
+    era: "all", game: "all", analogue: "all", type: "all", prov: "all", win: "all", q: "",
+    sectors: true, turns: true, pits: true, ghost: true, speed: 1,
+    cmpOpen: false, cmpSlots: ["", "", ""]
+  };
+  let animNodes = [];
+  let rafId = null;
+  let startTs = performance.now();
+
+  // Populate Game, Archetype & Compare Slot dropdowns
+  const games = [...new Set(TRACKS.map(t => t.game))];
+  games.forEach(g => { const o = document.createElement("option"); o.value = g; o.textContent = g; el("ta-game").appendChild(o); });
+  const analogues = [...new Set(TRACKS.map(t => t.analogue_tag).filter(Boolean))].sort();
+  analogues.forEach(a => { const o = document.createElement("option"); o.value = a; o.textContent = a; el("ta-analogue").appendChild(o); });
+
+  const sortedForCmp = [...TRACKS].sort((a,b) => (a.game + " " + a.name).localeCompare(b.game + " " + b.name));
+  ["ta-cmp-a", "ta-cmp-b", "ta-cmp-c"].forEach((sid, idx) => {
+    const sel = el(sid);
+    if (idx === 2) {
+      const noneOpt = document.createElement("option");
+      noneOpt.value = ""; noneOpt.textContent = "— None (2-Track View) —";
+      sel.appendChild(noneOpt);
+    }
+    sortedForCmp.forEach(t => {
+      const o = document.createElement("option");
+      o.value = t.id;
+      o.textContent = t.name + " (" + t.game + " · " + fmtTime(t.lap_time_avg_s) + ")";
+      sel.appendChild(o);
+    });
+  });
+
+  function syncSlotSelects(){
+    el("ta-cmp-a").value = state.cmpSlots[0] || "";
+    el("ta-cmp-b").value = state.cmpSlots[1] || "";
+    el("ta-cmp-c").value = state.cmpSlots[2] || "";
+  }
+
+  function catmullPts(pts, closed, samples){
+    const n = pts.length;
+    if (n < 2) return { dense: pts.slice(), ctrl: [0] };
+    const gp = i => closed ? pts[((i%n)+n)%n] : (i<0 ? [2*pts[0][0]-pts[1][0], 2*pts[0][1]-pts[1][1]] : (i>=n ? [2*pts[n-1][0]-pts[n-2][0], 2*pts[n-1][1]-pts[n-2][1]] : pts[i]));
+    const kn = (ti, a, b) => ti + Math.max(Math.hypot(b[0]-a[0], b[1]-a[1])**0.5, 1e-4);
+    const segs = closed ? n : n-1;
+    const dense = [], ctrl = new Array(n).fill(0);
+    for (let i=0;i<segs;i++){
+      const p0=gp(i-1), p1=gp(i), p2=gp(i+1), p3=gp(i+2);
+      const t0=0, t1=kn(t0,p0,p1), t2=kn(t1,p1,p2), t3=kn(t2,p2,p3);
+      ctrl[i] = dense.length;
+      for (let s=0;s<samples;s++){
+        const t = t1 + (t2-t1)*(s/samples);
+        const a1x=(t1-t)/(t1-t0)*p0[0]+(t-t0)/(t1-t0)*p1[0], a1y=(t1-t)/(t1-t0)*p0[1]+(t-t0)/(t1-t0)*p1[1];
+        const a2x=(t2-t)/(t2-t1)*p1[0]+(t-t1)/(t2-t1)*p2[0], a2y=(t2-t)/(t2-t1)*p1[1]+(t-t1)/(t2-t1)*p2[1];
+        const a3x=(t3-t)/(t3-t2)*p2[0]+(t-t2)/(t3-t2)*p3[0], a3y=(t3-t)/(t3-t2)*p2[1]+(t-t2)/(t3-t2)*p3[1];
+        const b1x=(t2-t)/(t2-t0)*a1x+(t-t0)/(t2-t0)*a2x, b1y=(t2-t)/(t2-t0)*a1y+(t-t0)/(t2-t0)*a2y;
+        const b2x=(t3-t)/(t3-t1)*a2x+(t-t1)/(t3-t1)*a3x, b2y=(t3-t)/(t3-t1)*a2y+(t-t1)/(t3-t1)*a3y;
+        dense.push([(t2-t)/(t2-t1)*b1x+(t-t1)/(t2-t1)*b2x, (t2-t)/(t2-t1)*b1y+(t-t1)/(t2-t1)*b2y]);
+      }
+    }
+    if (closed) dense.push(dense[0]); else { ctrl[n-1]=dense.length; dense.push(pts[n-1]); }
+    return { dense, ctrl };
+  }
+
+  function polyD(pts){
+    if (pts.length < 2) return "";
+    let d = "M " + pts[0][0].toFixed(1) + " " + pts[0][1].toFixed(1);
+    for (let i=1;i<pts.length;i++) d += " L " + pts[i][0].toFixed(1) + " " + pts[i][1].toFixed(1);
+    return d;
+  }
+
+  function bezierD(pts, closed){
+    const n = pts.length;
+    if (n < 2) return "";
+    const gp = i => closed ? pts[((i%n)+n)%n] : (i<0 ? [2*pts[0][0]-pts[1][0], 2*pts[0][1]-pts[1][1]] : (i>=n ? [2*pts[n-1][0]-pts[n-2][0], 2*pts[n-1][1]-pts[n-2][1]] : pts[i]));
+    const count = closed ? n : n-1;
+    const k = 0.5/3;
+    let d = "M " + pts[0][0].toFixed(1) + " " + pts[0][1].toFixed(1);
+    for (let i=0;i<count;i++){
+      const p0=gp(i-1), p1=gp(i), p2=gp(i+1), p3=gp(i+2);
+      const c1x=p1[0]+(p2[0]-p0[0])*k, c1y=p1[1]+(p2[1]-p0[1])*k;
+      const c2x=p2[0]-(p3[0]-p1[0])*k, c2y=p2[1]-(p3[1]-p1[1])*k;
+      d += " C " + c1x.toFixed(1) + " " + c1y.toFixed(1) + ", " + c2x.toFixed(1) + " " + c2y.toFixed(1) + ", " + p2[0].toFixed(1) + " " + p2[1].toFixed(1);
+    }
+    if (closed) d += " Z";
+    return d;
+  }
+
+  function physPts(t, seq){
+    if (!seq || !seq.length) return [];
+    const cs = t.crop_size;
+    if (Array.isArray(cs) && cs.length === 2 && Number(cs[0]) > 0 && Number(cs[1]) > 0){
+      const cw = Number(cs[0]), ch = Number(cs[1]);
+      return seq.map(p => [Number(p[0]) * cw, Number(p[1]) * ch]);
+    }
+    return seq.map(p => [Number(p[0]), Number(p[1])]);
+  }
+
+  function segCross(a, b, c, d){
+    const r1x = b[0]-a[0], r1y = b[1]-a[1], r2x = d[0]-c[0], r2y = d[1]-c[1];
+    const denom = r1x*r2y - r1y*r2x;
+    if (Math.abs(denom) < 1e-9) return false;
+    const qpx = c[0]-a[0], qpy = c[1]-a[1];
+    const tt = (qpx*r2y - qpy*r2x)/denom;
+    const uu = (qpx*r1y - qpy*r1x)/denom;
+    return tt > 0 && tt < 1 && uu > 0 && uu < 1;
+  }
+
+  function buildTrackSvg(t, W, H, uid){
+    const closed = t.closed !== false;
+    const pMain = physPts(t, t.points);
+    const pPit = physPts(t, t.pit_lane);
+    const pCut = physPts(t, t.shortcut);
+    const all = [...pMain, ...pPit, ...pCut];
+    const xs = all.map(p=>p[0]), ys = all.map(p=>p[1]);
+    const minx=Math.min(...xs), maxx=Math.max(...xs), miny=Math.min(...ys), maxy=Math.max(...ys);
+    const pad = 0.14;
+    const sc = Math.min(W*(1-2*pad)/Math.max(maxx-minx,1e-4), H*(1-2*pad)/Math.max(maxy-miny,1e-4));
+    const rcx=(minx+maxx)/2, rcy=(miny+maxy)/2;
+    const xf = pts => pts.map(p => [W/2 + (p[0]-rcx)*sc, H/2 + (p[1]-rcy)*sc]);
+
+    const sPts = xf(pMain);
+    const { dense, ctrl } = catmullPts(sPts, closed, 14);
+    const fullD = polyD(dense);
+    const sfI = ctrl[(t.sf_idx||0)%sPts.length];
+    const rot = closed ? [...dense.slice(sfI,-1), ...dense.slice(0,sfI+1)] : dense;
+    const cum=[0]; for(let i=0;i<rot.length-1;i++) cum.push(cum[i]+Math.hypot(rot[i+1][0]-rot[i][0], rot[i+1][1]-rot[i][1]));
+    const tot = cum[cum.length-1] || 1;
+    const splits = (t.sector_splits && t.sector_splits.length>=2) ? t.sector_splits : (t.sector_splits && t.sector_splits.length===1 ? [t.sector_splits[0],1] : [0.33,0.67]);
+    const s1=[], s2=[], s3=[];
+    for(let i=0;i<rot.length;i++){
+      const f = cum[i]/tot;
+      if (f <= splits[0]) s1.push(rot[i]);
+      else if (f <= splits[1]) { if (!s2.length && s1.length) s2.push(s1[s1.length-1]); s2.push(rot[i]); }
+      else { if (!s3.length && s2.length) s3.push(s2[s2.length-1]); s3.push(rot[i]); }
+    }
+    if (s2.length && s1.length) s1.push(s2[0]);
+    if (s3.length && s2.length) s2.push(s3[0]);
+
+    let extra = "";
+    if (state.pits && pPit.length >= 2){
+      const pp = xf(pPit);
+      const pm = pp[Math.floor(pp.length/2)];
+      extra += `<path d="${polyD(catmullPts(pp,false,8).dense)}" fill="none" stroke="#94a3b8" stroke-width="2.6" stroke-dasharray="6 5" stroke-linecap="round"/>`
+        + `<rect x="${(pm[0]-6).toFixed(1)}" y="${(pm[1]-6).toFixed(1)}" width="12" height="12" rx="3" fill="#1e293b" stroke="#94a3b8" stroke-width="1"/>`
+        + `<text x="${pm[0].toFixed(1)}" y="${(pm[1]+3).toFixed(1)}" font-family="ui-monospace,monospace" font-size="8" font-weight="700" fill="#f1f5f9" text-anchor="middle">P</text>`;
+    }
+    if (state.pits && pCut.length >= 2){
+      extra += `<path d="${polyD(catmullPts(xf(pCut),false,8).dense)}" fill="none" stroke="#22c55e" stroke-width="2.6" stroke-dasharray="6 4" stroke-linecap="round"/>`;
+    }
+
+    const gc = GCOL[t.game] || "#e10600";
+    const secCol = f => f <= splits[0] ? "#ef4444" : (f <= splits[1] ? "#06b6d4" : "#eab308");
+    let ribbon = "";
+    if (state.sectors){
+      ribbon += s1.length>=2 ? `<path d="${polyD(s1)}" fill="none" stroke="#ef4444" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>` : "";
+      ribbon += s2.length>=2 ? `<path d="${polyD(s2)}" fill="none" stroke="#06b6d4" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>` : "";
+      ribbon += s3.length>=2 ? `<path d="${polyD(s3)}" fill="none" stroke="#eab308" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>` : "";
+    } else {
+      ribbon = `<path d="${fullD}" fill="none" stroke="${gc}" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+    }
+
+    // F1 Suzuka-style overpass bridge caps on non-adjacent self-intersections
+    const nRot = rot.length;
+    const minGap = Math.max(12, Math.floor(nRot / 10));
+    const crossings = [];
+    for (let i=0;i<nRot-1;i++){
+      for (let j=i+minGap;j<nRot-1;j++){
+        if (closed && (nRot - 1 - j + i) < minGap) continue;
+        if (segCross(rot[i], rot[i+1], rot[j], rot[j+1])){
+          if (!crossings.length || Math.abs(j - crossings[crossings.length-1]) >= 8) crossings.push(j);
+        }
+      }
+    }
+    let bridges = "";
+    crossings.forEach(cj => {
+      const lo = Math.max(0, cj - 7), hi = Math.min(nRot, cj + 8);
+      if (hi - lo >= 2){
+        const bd = polyD(rot.slice(lo, hi));
+        const bcol = state.sectors ? secCol(cum[Math.min(cj, nRot-1)] / tot) : gc;
+        bridges += `<path d="${bd}" fill="none" stroke="#28344a" stroke-width="13.5" stroke-linecap="butt" stroke-linejoin="round" stroke-opacity="0.96"/>`
+          + `<path d="${bd}" fill="none" stroke="#05080f" stroke-width="11.5" stroke-linecap="butt" stroke-linejoin="round"/>`
+          + `<path d="${bd}" fill="none" stroke="${bcol}" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+      }
+    });
+
+    const sf = rot[0], sf2 = rot[Math.min(2,rot.length-1)];
+    const ang = Math.atan2(sf2[1]-sf[1], sf2[0]-sf[0])*180/Math.PI;
+    let chk = `<g transform="translate(${sf[0].toFixed(1)},${sf[1].toFixed(1)}) rotate(${ang.toFixed(1)})">`;
+    for(let r=0;r<2;r++) for(let c=0;c<6;c++) chk += `<rect x="${(-2.5+r*2.5).toFixed(1)}" y="${(-9+c*3).toFixed(1)}" width="2.5" height="3" fill="${(r+c)%2===0?'#fff':'#0f172a'}"/>`;
+    chk += `</g>`;
+    const ai = Math.max(1, Math.min(rot.length-2, Math.floor(rot.length*0.09)));
+    const aa = Math.atan2(rot[ai+1][1]-rot[ai-1][1], rot[ai+1][0]-rot[ai-1][0])*180/Math.PI;
+    const arr = `<polygon points="8,0 -5,-5 -2,0 -5,5" transform="translate(${rot[ai][0].toFixed(1)},${rot[ai][1].toFixed(1)}) rotate(${aa.toFixed(1)})" fill="#f8fafc" stroke="#0b0f19" stroke-width="0.9"/>`;
+    const fin = !closed ? `<circle cx="${rot[rot.length-1][0].toFixed(1)}" cy="${rot[rot.length-1][1].toFixed(1)}" r="6.5" fill="#0f172a" stroke="#f8fafc" stroke-width="1.6"/><circle cx="${rot[rot.length-1][0].toFixed(1)}" cy="${rot[rot.length-1][1].toFixed(1)}" r="2.8" fill="#ef4444"/>` : "";
+
+    let tBadges = "";
+    if (state.turns && t.turn_markers){
+      let area = 0; for(let i=0;i<sPts.length;i++){ const a=sPts[i], b=sPts[(i+1)%sPts.length]; area += a[0]*b[1]-b[0]*a[1]; }
+      const sgn = area >= 0 ? 1 : -1;
+      t.turn_markers.slice(0,12).forEach(tm => {
+        const ci = Math.max(0, Math.min(sPts.length-1, Number(tm.idx||0)));
+        const di = ctrl[ci];
+        const dp = closed ? (di-2+dense.length-1)%(dense.length-1) : Math.max(0,di-2);
+        const dn = closed ? (di+2)%(dense.length-1) : Math.min(dense.length-1,di+2);
+        const vx = dense[dn][0]-dense[dp][0], vy = dense[dn][1]-dense[dp][1];
+        const vl = Math.hypot(vx,vy) || 1;
+        let nx = -vy/vl*sgn, ny = vx/vl*sgn;
+        if (tm.side === "in"){ nx=-nx; ny=-ny; }
+        const bx = Math.max(11, Math.min(W-11, dense[di][0]+nx*15));
+        const by = Math.max(11, Math.min(H-11, dense[di][1]+ny*15));
+        const sc2 = (tm.severity==="hairpin"||tm.severity==="heavy") ? "#ef4444" : ((tm.severity==="chicane"||tm.severity==="medium") ? "#eab308" : "#94a3b8");
+        tBadges += `<circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="7.2" fill="#0f172a" stroke="${sc2}" stroke-width="1.2"/>`
+          + `<text x="${bx.toFixed(1)}" y="${(by+2.6).toFixed(1)}" font-family="ui-monospace,monospace" font-size="7.2" font-weight="700" fill="#f1f5f9" text-anchor="middle">${esc(tm.num)}</text>`;
+      });
+    }
+
+    const animPathD = polyD(rot);
+    const ghostEl = state.ghost
+      ? `<circle class="ta-ghost-dot" data-uid="${uid}" cx="${rot[0][0].toFixed(1)}" cy="${rot[0][1].toFixed(1)}" r="5.2" fill="#ffffff" stroke="#e10600" stroke-width="2"/>`
+      : "";
+
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t.name)} layout">`
+      + `<line x1="8" y1="${H/2}" x2="${W-8}" y2="${H/2}" stroke="#161f31" stroke-width="0.8"/>`
+      + `<line x1="${W/2}" y1="8" x2="${W/2}" y2="${H-8}" stroke="#161f31" stroke-width="0.8"/>`
+      + `<path d="${fullD}" fill="none" stroke="#28344a" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/>`
+      + `<path d="${fullD}" fill="none" stroke="#05080f" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round"/>`
+      + extra + ribbon + bridges
+      + `<path d="${fullD}" fill="none" stroke="#ffffff" stroke-width="0.9" stroke-opacity="0.14" stroke-linecap="round" stroke-linejoin="round"/>`
+      + `<path id="anim-${uid}" d="${animPathD}" fill="none" stroke="none"/>`
+      + chk + arr + fin + tBadges + ghostEl + `</svg>`;
+  }
+
+  const DIRECT_PROVS = new Set(["HUD Trace", "Tilemap Trace", "Diorama Trace"]);
+
+  function filtered(){
+    const q = state.q.trim().toLowerCase();
+    return TRACKS.filter(t => {
+      if (state.era !== "all" && (t.era||"") !== state.era) return false;
+      if (state.game !== "all" && t.game !== state.game) return false;
+      if (state.analogue !== "all" && (t.analogue_tag||"") !== state.analogue) return false;
+      if (state.type === "circuit" && (t.closed === false || t.game_slug === "ideal_blueprint")) return false;
+      if (state.type === "p2p" && (t.closed !== false || t.game_slug === "ideal_blueprint")) return false;
+      if (state.type === "blueprint" && t.game_slug !== "ideal_blueprint") return false;
+      if (state.prov === "direct" && !DIRECT_PROVS.has(t.layout_provenance)) return false;
+      if (state.prov !== "all" && state.prov !== "direct" && t.layout_provenance !== state.prov) return false;
+      const a = Number(t.lap_time_avg_s || 0);
+      if (state.win === "lt25" && a >= 25) return false;
+      if (state.win === "25_45" && (a < 25 || a > 45)) return false;
+      if (state.win === "45_80" && (a < 45 || a > 80)) return false;
+      if (state.win === "gt80" && a <= 80) return false;
+      if (q && !(t.name+" "+t.game+" "+(t.era||"")+" "+(t.analogue_tag||"")+" "+(t.inspiration||"")+" "+t.track_type+" "+t.surface+" "+(t.layout_provenance||"")).toLowerCase().includes(q)) return false;
+      return true;
+    });
+  }
+
+  function renderKpis(list){
+    const circuits = list.filter(t => t.closed !== false && t.game_slug !== "ideal_blueprint");
+    const avgC = circuits.length ? circuits.reduce((a,b)=>a+Number(b.lap_time_avg_s),0)/circuits.length : 0;
+    const avgTurns = list.length ? list.reduce((a,b)=>a+Number(b.corners||0),0)/list.length : 0;
+    const traced = list.filter(t => DIRECT_PROVS.has(t.layout_provenance)).length;
+    el("ta-kpis").innerHTML = [
+      [list.length, "Matching Tracks (of "+TRACKS.length+")"],
+      [circuits.length ? fmtTime(avgC) : "—", "Mean Circuit Lap Time"],
+      [list.length ? avgTurns.toFixed(1) : "—", "Avg Corners / Pieces"],
+      [traced + " / " + list.length, "Direct Pixel Traces"],
+    ].map(([v,l]) => `<div class="ta-kpi"><div class="ta-kpi-val">${esc(v)}</div><div class="ta-kpi-lbl">${esc(l)}</div></div>`).join("");
+  }
+
+  function downloadFile(name, content, mime){
+    const blob = new Blob([content], { type: mime });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = name; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+  }
+
+  function makeSvgLink(trackId, label){
+    const a = document.createElement("a");
+    a.className = "ta-btn-dark";
+    a.setAttribute("href", "./screenshots/tracks/" + encodeURIComponent(trackId) + ".svg");
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.textContent = label;
+    return a;
+  }
+
+  function buildOverlaySvgEl(t){
+    const NS = "http://www.w3.org/2000/svg";
+    const [sx, sy, ox, oy] = t.overlay_uv_transform;
+    const closed = t.closed !== false;
+    const toUv = pts => pts.map(p => [(sx * Number(p[0]) + ox) * 1000, (sy * Number(p[1]) + oy) * 1000]);
+    const pcol = PCOL[t.layout_provenance] || "#38bdf8";
+
+    const svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("viewBox", "0 0 1000 1000");
+    svg.setAttribute("preserveAspectRatio", "none");
+    svg.setAttribute("aria-hidden", "true");
+
+    const addPath = (d, stroke, width, dash) => {
+      const p = document.createElementNS(NS, "path");
+      p.setAttribute("d", d);
+      p.setAttribute("fill", "none");
+      p.setAttribute("stroke", stroke);
+      p.setAttribute("stroke-width", String(width));
+      p.setAttribute("stroke-linecap", "round");
+      p.setAttribute("stroke-linejoin", "round");
+      p.setAttribute("vector-effect", "non-scaling-stroke");
+      if (dash) p.setAttribute("stroke-dasharray", dash);
+      svg.appendChild(p);
+    };
+
+    if (t.pit_lane && t.pit_lane.length >= 2){
+      const pd = polyD(catmullPts(toUv(t.pit_lane), false, 8).dense);
+      addPath(pd, "#05080f", 5);
+      addPath(pd, "#cbd5e1", 2.2, "6 4");
+    }
+    if (t.shortcut && t.shortcut.length >= 2){
+      const sd = polyD(catmullPts(toUv(t.shortcut), false, 8).dense);
+      addPath(sd, "#05080f", 5);
+      addPath(sd, "#22c55e", 2.2, "6 4");
+    }
+
+    const ctrl = toUv(t.points);
+    const { dense } = catmullPts(ctrl, closed, 12);
+    // Sequential painter's-ordered chunks so self-crossings read cleanly
+    const step = 6;
+    for (let i = 0; i < dense.length - 1; i += step){
+      const chunk = dense.slice(i, Math.min(dense.length, i + step + 1));
+      if (chunk.length >= 2){
+        const cd = polyD(chunk);
+        addPath(cd, "#05080f", 5.0);
+        addPath(cd, pcol, 2.2);
+      }
+    }
+
+    ctrl.forEach((pt, idx) => {
+      const isSf = idx === ((t.sf_idx || 0) % ctrl.length);
+      const c = document.createElementNS(NS, "ellipse");
+      c.setAttribute("cx", pt[0].toFixed(1));
+      c.setAttribute("cy", pt[1].toFixed(1));
+      c.setAttribute("rx", isSf ? "10" : "5.5");
+      c.setAttribute("ry", isSf ? "10" : "5.5");
+      c.setAttribute("fill", isSf ? "#22c55e" : "#ff3b7f");
+      c.setAttribute("stroke", "#05080f");
+      c.setAttribute("stroke-width", "1.6");
+      c.setAttribute("vector-effect", "non-scaling-stroke");
+      svg.appendChild(c);
+    });
+    return svg;
+  }
+
+  function makeEditorLink(trackId, label){
+    const a = document.createElement("a");
+    a.className = "ta-btn-dark pri";
+    a.setAttribute("href", "./track-editor.html?track=" + encodeURIComponent(trackId));
+    a.textContent = label;
+    return a;
+  }
+
+  function openModal(t){
+    const rows = (t.turn_markers||[]).map(m => `<tr><td><strong>T${esc(m.num)}</strong></td><td>${esc(m.name||"—")}</td><td>${esc(m.severity||"—")}</td><td>${esc(m.side||"—")}</td></tr>`).join("") || `<tr><td colspan="4">No turn markers annotated.</td></tr>`;
+    const srcs = (t.source_urls||[]);
+    const hasOverlay = Boolean(t.reference_crop && Array.isArray(t.overlay_uv_transform) && t.overlay_uv_transform.length === 4);
+    el("ta-modal-content").innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;">
+        <div>
+          <div class="ta-kicker" style="color:${GCOL[t.game]||'#e10600'}">${esc(t.game)} · ${esc(t.era||"")} · ${esc(t.track_type)}</div>
+          <h2 style="margin:4px 0;">${esc(t.name)}</h2>
+          <div style="color:#94a3b8;font-size:0.84rem;">${esc(t.direction)} · ${esc(t.surface)} · Archetype: <strong>${esc(t.analogue_tag||"—")}</strong> · ${esc(t.inspiration||"")}</div>
+        </div>
+        <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;" id="ta-modal-hdr-btns">
+          <button type="button" id="ta-modal-x" class="ta-btn-dark">Close</button>
+        </div>
+      </div>
+      <div style="margin:12px 0;background:#0d1320;border:1px solid #1f2937;border-radius:8px;overflow:hidden;">${buildTrackSvg(t, 440, 260, "modal-"+t.id)}</div>
+      <div id="ta-modal-overlay-slot"></div>
+      <div style="font-size:0.82rem;color:#cbd5e1;margin-bottom:10px;"><strong>Provenance:</strong> ${esc(t.layout_provenance)} / ${esc(t.timing_provenance)}<br>${esc(t.timing_note||"")}</div>
+      <h3 style="margin:10px 0 4px;font-size:0.9rem;">Turn-by-Turn Markers (${(t.turn_markers||[]).length})</h3>
+      <table><thead><tr><th>#</th><th>Label</th><th>Severity</th><th>Side</th></tr></thead><tbody>${rows}</tbody></table>
+      <h3 style="margin:12px 0 4px;font-size:0.9rem;">Cited Sources</h3>
+      <ul id="ta-modal-srcs" style="margin:4px 0 0 18px;font-size:0.78rem;"></ul>`;
+    el("ta-modal-hdr-btns").insertBefore(makeEditorLink(t.id, "Edit Spline ✎"), el("ta-modal-x"));
+    el("ta-modal-hdr-btns").insertBefore(makeSvgLink(t.id, "Open Infographic SVG ↗"), el("ta-modal-x"));
+
+    if (hasOverlay){
+      const slot = el("ta-modal-overlay-slot");
+      const box = document.createElement("div");
+      box.className = "ta-overlay-box";
+      const hdr = document.createElement("div");
+      hdr.className = "ta-overlay-hdr";
+      const title = document.createElement("strong");
+      title.textContent = "Source Pixel Overlay (Anti-Hallucination Proof)";
+      const lbl = document.createElement("label");
+      lbl.className = "ta-check";
+      const cb = document.createElement("input");
+      cb.type = "checkbox";
+      cb.checked = true;
+      cb.id = "ta-ov-toggle";
+      lbl.appendChild(cb);
+      lbl.appendChild(document.createTextNode(" Show Vector Spline Overlay"));
+      hdr.appendChild(title);
+      hdr.appendChild(lbl);
+
+      const stage = document.createElement("div");
+      stage.className = "ta-overlay-stage";
+      const wrap = document.createElement("div");
+      wrap.className = "ta-overlay-wrap";
+      const img = document.createElement("img");
+      img.setAttribute("src", "./" + String(t.reference_crop).replace(/^\/+/, ""));
+      img.setAttribute("alt", "Un-gridded source reference crop for " + t.name);
+      const ovSvg = buildOverlaySvgEl(t);
+      wrap.appendChild(img);
+      wrap.appendChild(ovSvg);
+      stage.appendChild(wrap);
+      cb.addEventListener("change", () => { ovSvg.style.display = cb.checked ? "block" : "none"; });
+
+      const meta = document.createElement("div");
+      meta.className = "ta-overlay-meta";
+      const cs = Array.isArray(t.crop_size) ? t.crop_size.join("×") + "px" : "—";
+      meta.textContent = t.layout_provenance + " · " + (t.coord_space || "crop_uv") + " (" + cs + ") · crop: " + t.reference_crop + " · pink=control pts · green=S/F";
+
+      box.appendChild(hdr);
+      box.appendChild(stage);
+      box.appendChild(meta);
+      slot.appendChild(box);
+    }
+
+    const ul = el("ta-modal-srcs");
+    if (srcs.length){
+      srcs.forEach(u => {
+        const li = document.createElement("li");
+        const a = document.createElement("a");
+        a.setAttribute("href", u); a.target = "_blank"; a.rel = "noopener"; a.textContent = u;
+        li.appendChild(a); ul.appendChild(li);
+      });
+    } else {
+      const li = document.createElement("li");
+      li.textContent = "Prescriptive blueprint synthesized from corpus.";
+      ul.appendChild(li);
+    }
+    el("ta-modal-bg").classList.add("open");
+    el("ta-modal-x").onclick = () => el("ta-modal-bg").classList.remove("open");
+  }
+
+  function pickPeersFor(t){
+    const peer = TRACKS.find(x => x.id !== t.id && x.game_slug !== "ideal_blueprint" && x.game !== t.game && x.analogue_tag && x.analogue_tag === t.analogue_tag)
+      || TRACKS.find(x => x.id !== t.id && x.game_slug !== "ideal_blueprint" && x.game !== t.game && (x.closed !== false) === (t.closed !== false))
+      || IDEALS[0];
+    let ideal = IDEALS[0];
+    if (t.closed === false && IDEALS[2]) ideal = IDEALS[2];
+    else if ((t.game === "Make Way" || t.analogue_tag === "figure-8" || t.analogue_tag === "combat") && IDEALS[1]) ideal = IDEALS[1];
+    return [t.id, peer ? peer.id : "", ideal && ideal.id !== t.id && (!peer || ideal.id !== peer.id) ? ideal.id : ""];
+  }
+
+  function collectGhostNodes(list){
+    animNodes = [];
+    if (!state.ghost) return;
+    document.querySelectorAll(".ta-ghost-dot").forEach(dot => {
+      const uid = dot.dataset.uid;
+      const path = document.getElementById("anim-"+uid);
+      if (!path || typeof path.getTotalLength !== "function") return;
+      let t = null;
+      if (uid.startsWith("g-")) t = list[Number(uid.slice(2))];
+      else if (uid.startsWith("cmp-0-")) t = TRACKS.find(x => x.id === state.cmpSlots[0]);
+      else if (uid.startsWith("cmp-1-")) t = TRACKS.find(x => x.id === state.cmpSlots[1]);
+      else if (uid.startsWith("cmp-2-")) t = TRACKS.find(x => x.id === state.cmpSlots[2]);
+      if (!t) return;
+      const len = path.getTotalLength();
+      if (len > 1) animNodes.push({ dot, path, len, dur: Math.max(5, Number(t.lap_time_avg_s || 30)) });
+    });
+  }
+
+  function renderCompare(){
+    const card = el("ta-compare-card");
+    if (!state.cmpOpen){ card.style.display = "none"; return; }
+    const active = state.cmpSlots.map((id, i) => ({ slot: i, t: id ? TRACKS.find(x => x.id === id) : null })).filter(x => x.t);
+    if (!active.length){ card.style.display = "none"; return; }
+    card.style.display = "block";
+    syncSlotSelects();
+    el("ta-cmp-title").textContent = active.map(x => x.t.name).join("  vs.  ");
+    const grid = el("ta-cmp-grid");
+    grid.className = "ta-cmp-grid" + (active.length === 3 ? " cols-3" : "");
+    grid.innerHTML = active.map(({slot, t}) => `<div class="ta-cmp-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:6px;">
+        <strong style="font-size:0.9rem;">${esc(t.name)}</strong>
+        <span class="ta-kicker" style="color:${GCOL[t.game]||'#e10600'}">${esc(t.game)}</span>
+      </div>${buildTrackSvg(t, 360, 215, "cmp-"+slot+"-"+t.id)}
+      <div class="ta-cmp-meta" id="ta-cmp-meta-${slot}">
+        <span>${esc(t.era||"")} · ${esc(t.analogue_tag||"—")}</span>
+      </div></div>`).join("");
+    active.forEach(({slot, t}) => {
+      const m = el("ta-cmp-meta-" + slot);
+      if (m) m.appendChild(makeSvgLink(t.id, "SVG ↗"));
+    });
+    const spc = t => (Number(t.lap_time_avg_s)/Math.max(1,Number(t.corners||1))).toFixed(1)+"s/c";
+    const hdr = active.map(x => `<th>${esc(x.t.name)}</th>`).join("");
+    const row = (lbl, fn) => `<tr><td><strong>${lbl}</strong></td>${active.map(x => `<td>${fn(x.t)}</td>`).join("")}</tr>`;
+    el("ta-cmp-table").innerHTML = `<table class="ta-delta-tbl"><thead><tr><th>Metric</th>${hdr}</tr></thead><tbody>`
+      + row("Game / Era", t => esc(t.game) + " <span style=\"color:var(--text-muted);font-size:0.75rem;\">(" + esc(t.era||"") + ")</span>")
+      + row("Avg Lap / Stage", t => fmtTime(t.lap_time_avg_s))
+      + row("Pro / Fast Time", t => t.lap_time_pro_s!=null ? fmtTime(t.lap_time_pro_s) : "—")
+      + row("Corners / Pieces", t => esc(t.corners))
+      + row("Corner Cadence", t => spc(t))
+      + row("Laps / Pit Delta", t => esc(t.typical_laps) + "L" + (t.pit_delta_s>0 ? " · +" + t.pit_delta_s + "s" : ""))
+      + row("Archetype", t => esc(t.analogue_tag||"—"))
+      + row("Provenance", t => esc(t.layout_provenance) + " / " + esc(t.timing_provenance))
+      + `</tbody></table>`;
+  }
+
+  function render(){
+    const list = filtered();
+    renderKpis(list);
+    renderCompare();
+    el("ta-empty").style.display = list.length ? "none" : "block";
+    el("ta-grid").innerHTML = list.map((t, i) => {
+      const gc = GCOL[t.game] || "#e10600";
+      const pc = PCOL[t.layout_provenance] || "#94a3b8";
+      const spc = (Number(t.lap_time_avg_s)/Math.max(1,Number(t.corners||1))).toFixed(1);
+      return `<article class="ta-card">
+        <div class="ta-card-bar" style="background:${gc};"></div>
+        <div class="ta-card-head">
+          <div class="ta-card-top">
+            <span class="ta-kicker" style="color:${gc};">${esc(t.game)} · ${esc(t.analogue_tag||t.track_type)}</span>
+            <span class="ta-pill" style="color:${pc};border-color:${pc};background:rgba(15,23,42,0.7);">${esc(t.layout_provenance)}</span>
+          </div>
+          <h3 class="ta-title">${esc(t.name)}</h3>
+          <div class="ta-sub">${esc(t.era||"")} · ${esc(t.direction)} · ${esc(t.surface)}</div>
+        </div>
+        <div class="ta-svg-box">${buildTrackSvg(t, 340, 200, "g-"+i)}</div>
+        <div class="ta-stats">
+          <div class="ta-stat"><div class="ta-stat-k">${t.closed===false?"Avg Stage":"Avg Lap"}</div><div class="ta-stat-v">${fmtTime(t.lap_time_avg_s)}</div></div>
+          <div class="ta-stat"><div class="ta-stat-k">Pro / Fast</div><div class="ta-stat-v">${t.lap_time_pro_s!=null?fmtTime(t.lap_time_pro_s):"—"}</div></div>
+          <div class="ta-stat"><div class="ta-stat-k">Corners</div><div class="ta-stat-v">${esc(t.corners)} (${spc}s)</div></div>
+          <div class="ta-stat"><div class="ta-stat-k">${t.closed===false?"Length":"Laps / Pit"}</div><div class="ta-stat-v">${t.closed===false?("~"+(Number(t.est_length_m||0)/1000).toFixed(1)+"km"):(t.typical_laps+"L"+(t.pit_delta_s>0?" +"+Math.round(t.pit_delta_s)+"s":""))}</div></div>
+        </div>
+        <div class="ta-card-actions" data-card-actions="${esc(t.id)}">
+          <button type="button" class="ta-btn-dark pri" data-act="cmp" data-id="${esc(t.id)}">Compare</button>
+          <button type="button" class="ta-btn-dark" data-act="info" data-id="${esc(t.id)}">Turns &amp; Sources</button>
+          <button type="button" class="ta-btn-dark" data-act="json" data-id="${esc(t.id)}">JSON</button>
+        </div>
+      </article>`;
+    }).join("");
+
+    // Inject standalone individual SVG links safely via DOM API
+    el("ta-grid").querySelectorAll(".ta-card-actions").forEach(bar => {
+      const tid = bar.dataset.cardActions;
+      const jsonBtn = bar.querySelector('button[data-act="json"]');
+      bar.insertBefore(makeSvgLink(tid, "SVG ↗"), jsonBtn);
+    });
+
+    el("ta-grid").querySelectorAll("button[data-act]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const t = TRACKS.find(x => x.id === btn.dataset.id);
+        if (!t) return;
+        const act = btn.dataset.act;
+        if (act === "info") openModal(t);
+        else if (act === "cmp"){
+          state.cmpSlots = pickPeersFor(t);
+          state.cmpOpen = true;
+          renderCompare();
+          collectGhostNodes(list);
+          startAnim();
+          el("ta-compare-card").scrollIntoView({ behavior:"smooth", block:"start" });
+        }
+        else if (act === "json"){ downloadFile(t.id+".json", JSON.stringify(t, null, 2), "application/json"); }
+      });
+    });
+
+    collectGhostNodes(list);
+    startAnim();
+  }
+
+  function tick(now){
+    if (state.speed > 0 && animNodes.length){
+      const elapsed = ((now - startTs) / 1000) * state.speed;
+      for (const n of animNodes){
+        const frac = (elapsed / n.dur) % 1;
+        const pt = n.path.getPointAtLength(frac * n.len);
+        n.dot.setAttribute("cx", pt.x.toFixed(1));
+        n.dot.setAttribute("cy", pt.y.toFixed(1));
+      }
+      rafId = requestAnimationFrame(tick);
+    } else {
+      rafId = null;
+    }
+  }
+  function startAnim(){
+    if (rafId){ cancelAnimationFrame(rafId); rafId = null; }
+    if (state.ghost && state.speed > 0 && animNodes.length) rafId = requestAnimationFrame(tick);
+  }
+
+  function refreshCompareAndAnim(){
+    renderCompare();
+    collectGhostNodes(filtered());
+    startAnim();
+  }
+
+  el("ta-era").addEventListener("change", e => { state.era = e.target.value; render(); });
+  el("ta-game").addEventListener("change", e => { state.game = e.target.value; render(); });
+  el("ta-analogue").addEventListener("change", e => { state.analogue = e.target.value; render(); });
+  el("ta-type").addEventListener("change", e => { state.type = e.target.value; render(); });
+  el("ta-prov").addEventListener("change", e => { state.prov = e.target.value; render(); });
+  el("ta-window").addEventListener("change", e => { state.win = e.target.value; render(); });
+  el("ta-search").addEventListener("input", e => { state.q = e.target.value; render(); });
+  el("ta-sectors").addEventListener("change", e => { state.sectors = e.target.checked; render(); });
+  el("ta-turns").addEventListener("change", e => { state.turns = e.target.checked; render(); });
+  el("ta-pits").addEventListener("change", e => { state.pits = e.target.checked; render(); });
+  el("ta-ghost").addEventListener("change", e => { state.ghost = e.target.checked; render(); });
+  ["ta-cmp-a", "ta-cmp-b", "ta-cmp-c"].forEach((sid, idx) => {
+    el(sid).addEventListener("change", e => { state.cmpSlots[idx] = e.target.value; refreshCompareAndAnim(); });
+  });
+  el("ta-cmp-close").addEventListener("click", () => { state.cmpOpen = false; refreshCompareAndAnim(); });
+  document.querySelectorAll(".ta-preset-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const ids = PRESETS[btn.dataset.preset];
+      if (!ids) return;
+      state.cmpSlots = [ids[0]||"", ids[1]||"", ids[2]||""];
+      state.cmpOpen = true;
+      refreshCompareAndAnim();
+      el("ta-compare-card").scrollIntoView({ behavior:"smooth", block:"start" });
+    });
+  });
+  el("ta-modal-bg").addEventListener("click", e => { if (e.target.id === "ta-modal-bg") e.target.classList.remove("open"); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") el("ta-modal-bg").classList.remove("open"); });
+  document.querySelectorAll(".ta-speed-btn").forEach(b => {
+    b.addEventListener("click", () => {
+      document.querySelectorAll(".ta-speed-btn").forEach(x => x.classList.remove("active"));
+      b.classList.add("active");
+      state.speed = Number(b.dataset.speed);
+      startTs = performance.now();
+      startAnim();
+    });
+  });
+
+  render();
+})();
+</script>
+"""
+
+
+def build_tracks_atlas_page(
+    t_out: Path,
+    meta: dict,
+    td: Path,
+    *,
+    has_publishing_playbook: bool = False,
+    book_downloads: dict | None = None,
+) -> None:
+    tracks_dir = td / "tracks"
+    if tracks_dir.is_dir():
+        raw_json = json.dumps(load_tracks_data(tracks_dir), ensure_ascii=False)
+    else:
+        raw_json = (td / "tracks_data.json").read_text(encoding="utf-8")
+    # Escape closing script tags safely while keeping raw valid JSON
+    safe_json = raw_json.replace("</", "<\\/")
+    json_tag = f'<script id="tracks-atlas-data" type="application/json">\n{safe_json}\n</script>'
+    body_html = TRACKS_ATLAS_BODY.replace("__TRACKS_JSON_TAG__", json_tag)
+    sidebar_html = build_sidebar(
+        meta,
+        "__tracks_atlas__",
+        "./",
+        has_publishing_playbook=has_publishing_playbook,
+        book_downloads=book_downloads,
+    )
+    out_html = page_shell(
+        title=f'Interactive F1 Track Atlas — {meta["title"]}',
+        rel_root="../",
+        body_html=body_html,
+        layout_class="no-toc",
+        sidebar_html=sidebar_html,
+        search_index_rel="./search-index.json",
+        site_base_rel="./",
+        scorecard_href="./tracks.html",
+        topic_slug=meta.get("slug", "top-down-racing"),
+        tool_label="Track Atlas",
+    )
+    (t_out / "tracks.html").write_text(out_html, encoding="utf-8")
+
+
+TRACK_EDITOR_BODY = r"""<main class="content-col">
+  <div class="te-wrap">
+    <nav class="breadcrumbs"><a href="../index.html">Catalog</a><span>/</span><a href="./index.html">top-down-racing</a><span>/</span><a href="./tracks.html">Track Atlas</a><span>/</span><span>Spline Editor</span></nav>
+
+    <div class="sc-card">
+      <div class="sc-head-row" style="align-items:center;">
+        <div style="min-width:280px;flex:1 1 420px;">
+          <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.05em;color:#e10600;font-weight:800;">Schema v2.2 · Per-Game Native crop_uv Spline Tool</div>
+          <h1 style="margin:2px 0 4px;">Interactive Track Spline Editor</h1>
+          <p style="margin:0;color:var(--text-muted);font-size:0.86rem;">Drag vertices over source pixels · Click curve or <strong>Shift+Click</strong> to insert · <strong>Alt+Click</strong> / right-click / <strong>Delete</strong> to remove · Run <code>make edit-tracks</code> locally to write directly to <code>tracks/&lt;game_slug&gt;.json</code>.</p>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:flex-end;gap:7px;flex:0 0 auto;">
+          <span id="te-mode-pill" class="te-mode-pill">Static Preview Mode</span>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;">
+            <button type="button" id="te-save-local" class="sc-btn-sm sc-btn-pri" style="display:none;">Save to tracks/&lt;slug&gt;.json</button>
+            <button type="button" id="te-save-rerender" class="sc-btn-sm" style="display:none;border-color:#10b981;color:#10b981;">Save &amp; Re-render SVGs</button>
+            <button type="button" id="te-download" class="sc-btn-sm sc-btn-pri">Download Game JSON</button>
+            <button type="button" id="te-copy-track" class="sc-btn-sm">Copy Track JSON</button>
+            <label class="sc-btn-sm" style="cursor:pointer;">Load JSON<input id="te-load-file" type="file" accept="application/json,.json" style="display:none;"></label>
+            <a class="sc-btn-sm" href="./tracks.html">← Track Atlas</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="te-toolbar">
+        <label class="sc-label"><span>Game File (<code>tracks/*.json</code>)</span>
+          <select id="te-game" class="sc-select"></select>
+        </label>
+        <label class="sc-label"><span>Track</span>
+          <select id="te-track" class="sc-select"></select>
+        </label>
+        <div class="sc-label"><span>Zoom</span>
+          <div class="te-seg" id="te-zoom-grp" role="group" aria-label="Zoom level" style="width:fit-content;">
+            <button type="button" class="te-seg-btn active" data-zoom="fit">Fit</button>
+            <button type="button" class="te-seg-btn" data-zoom="1">1×</button>
+            <button type="button" class="te-seg-btn" data-zoom="1.5">1.5×</button>
+            <button type="button" class="te-seg-btn" data-zoom="2.5">2.5×</button>
+            <button type="button" class="te-seg-btn" data-zoom="4">4×</button>
+          </div>
+        </div>
+        <label class="sc-label"><span>Backdrop Brightness (<span id="te-bright-val">85%</span>)</span>
+          <input id="te-bright" type="range" min="20" max="100" value="85" style="width:100%;accent-color:#e10600;margin-top:6px;">
+        </label>
+      </div>
+
+      <div class="te-subbar">
+        <span style="font-weight:700;color:var(--text-muted);text-transform:uppercase;font-size:0.7rem;">Active Polyline:</span>
+        <div class="te-seg" id="te-layer-grp" role="group" aria-label="Active polyline">
+          <button type="button" class="te-seg-btn active" data-layer="points">Main Track</button>
+          <button type="button" class="te-seg-btn" data-layer="pit_lane">Pit Lane</button>
+          <button type="button" class="te-seg-btn" data-layer="shortcut">Shortcut</button>
+        </div>
+        <button type="button" id="te-clear-layer" class="sc-btn-sm" style="display:none;">Clear Layer</button>
+        <label class="ta-check"><input id="te-show-spline" type="checkbox" checked> Spline</label>
+        <label class="ta-check"><input id="te-show-dots" type="checkbox" checked> Control Dots</label>
+        <label class="ta-check"><input id="te-show-idx" type="checkbox"> Vertex #</label>
+        <label class="ta-check"><input id="te-show-halos" type="checkbox" checked> Crossover Halos</label>
+        <label class="ta-check"><input id="te-pixelated" type="checkbox"> Pixelated</label>
+        <label class="ta-check"><input id="te-snap" type="checkbox"> Snap 0.0005</label>
+        <div style="margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;">
+          <button type="button" id="te-undo" class="sc-btn-sm">Undo</button>
+          <button type="button" id="te-redo" class="sc-btn-sm">Redo</button>
+          <button type="button" id="te-reset-track" class="sc-btn-sm">Reset Track</button>
+          <button type="button" id="te-clear-drafts" class="sc-btn-sm" style="display:none;">Clear Drafts</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="te-layout">
+      <section class="te-stage-card">
+        <div class="te-stage-hdr">
+          <strong id="te-stage-title">—</strong>
+          <span id="te-stage-meta" style="font-family:var(--font-mono);font-size:0.72rem;color:#94a3b8;"></span>
+        </div>
+        <div class="te-viewport" id="te-viewport">
+          <div class="te-canvas-wrap" id="te-canvas-wrap"></div>
+        </div>
+        <div class="te-hint">
+          <strong>Shortcuts:</strong> Drag dot to move · Click spline curve or <code>Shift+Click</code> anywhere to insert · <code>Alt+Click</code>, right-click, or <code>Delete</code>/<code>Backspace</code> to remove · <code>Ctrl+Z</code> / <code>Ctrl+Y</code> undo/redo · Green dot = Start/Finish · Pink = Main control · Slate = Pit · Green dashed = Shortcut.
+        </div>
+      </section>
+
+      <aside class="te-side">
+        <div class="te-panel">
+          <h3><span>Live F1 Broadcast Preview</span><span id="te-svg-slot"></span></h3>
+          <div class="te-preview-box" id="te-f1-preview"></div>
+          <div id="te-status" class="te-status">Ready. Select a vertex or drag directly on the reference crop.</div>
+        </div>
+
+        <div class="te-panel">
+          <h3><span>Selected Vertex Inspector</span><span id="te-sel-badge" style="color:#38bdf8;font-family:var(--font-mono);">None</span></h3>
+          <div class="te-kv">
+            <label>u (0..1)<input id="te-inp-u" class="te-input-dark" type="number" step="0.0005" min="0" max="1" disabled></label>
+            <label>v (0..1)<input id="te-inp-v" class="te-input-dark" type="number" step="0.0005" min="0" max="1" disabled></label>
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button type="button" id="te-set-sf" class="ta-btn-dark" disabled>Set as Start/Finish</button>
+            <button type="button" id="te-rev-wind" class="ta-btn-dark">Reverse Winding</button>
+            <button type="button" id="te-del-pt" class="ta-btn-dark" disabled style="border-color:#7f1d1d;color:#fca5a5;">Delete Vertex</button>
+          </div>
+        </div>
+
+        <div class="te-panel">
+          <h3>
+            <span>Turn Markers (<span id="te-tm-count">0</span>)</span>
+            <button type="button" id="te-tm-add" class="ta-btn-dark" style="padding:2px 8px;font-size:0.7rem;" disabled>+ Add at Selected</button>
+          </h3>
+          <div id="te-tm-list" class="te-marker-list"></div>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="site-footer" style="margin-top:24px;">
+      <a href="./tracks.html">Interactive F1 Track Atlas</a> · <a href="./chapters/34_modern_track_layout_atlas_and_ideal_track_blueprint.html">Chapter 16 Spec</a> · <a href="./index.html">Monograph Index</a>
+    </footer>
+  </div>
+</main>
+__TRACK_EDITOR_JSON_TAG__
+<script>
+(function(){
+  const rawEl = document.getElementById("track-editor-data");
+  if (!rawEl) return;
+  const PAYLOAD = JSON.parse(rawEl.textContent);
+  const GAME_ORDER = PAYLOAD.gameOrder || Object.keys(PAYLOAD.bundles || {});
+  const ORIGINAL = JSON.parse(JSON.stringify(PAYLOAD.bundles || {}));
+  const BUNDLES = JSON.parse(JSON.stringify(PAYLOAD.bundles || {}));
+  const DRAFT_KEY = "gdr-track-editor-drafts-v2.2";
+  const NS = "http://www.w3.org/2000/svg";
+
+  const PCOL = {
+    "HUD Trace": "#10b981",
+    "Tilemap Trace": "#38bdf8",
+    "Diorama Trace": "#06b6d4",
+    "Homage Spec": "#a78bfa",
+    "Modular Spec": "#f472b6",
+    "Blueprint": "#ef4444"
+  };
+
+  const el = id => document.getElementById(id);
+  const esc = s => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  const clone = o => JSON.parse(JSON.stringify(o));
+  const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+
+  let st = {
+    gameSlug: "",
+    trackId: "",
+    layer: "points",
+    selectedIdx: -1,
+    zoom: "fit",
+    brightness: 85,
+    showSpline: true,
+    showDots: true,
+    showIdx: false,
+    showHalos: true,
+    pixelated: false,
+    snap: false,
+    localApi: false,
+    dirtyGames: new Set(),
+    dirtyTracks: new Set(),
+    undo: {},
+    redo: {},
+    dragging: null
+  };
+
+  function setStatus(msg, cls){
+    const box = el("te-status");
+    box.textContent = msg;
+    box.className = "te-status" + (cls ? " " + cls : "");
+  }
+
+  function loadDrafts(){
+    try {
+      const raw = localStorage.getItem(DRAFT_KEY);
+      if (!raw) return;
+      const drafts = JSON.parse(raw);
+      let count = 0;
+      Object.keys(drafts).forEach(slug => {
+        if (!BUNDLES[slug]) return;
+        const map = drafts[slug] || {};
+        BUNDLES[slug].tracks.forEach((t, i) => {
+          if (map[t.id]){
+            BUNDLES[slug].tracks[i] = map[t.id];
+            st.dirtyGames.add(slug);
+            st.dirtyTracks.add(t.id);
+            count++;
+          }
+        });
+      });
+      if (count > 0){
+        el("te-clear-drafts").style.display = "inline-flex";
+        setStatus("Restored " + count + " unsaved browser draft(s) from localStorage.", "warn");
+      }
+    } catch(_e){}
+  }
+
+  function persistDraft(slug, trackObj){
+    try {
+      const drafts = JSON.parse(localStorage.getItem(DRAFT_KEY) || "{}");
+      if (!drafts[slug]) drafts[slug] = {};
+      drafts[slug][trackObj.id] = trackObj;
+      localStorage.setItem(DRAFT_KEY, JSON.stringify(drafts));
+      el("te-clear-drafts").style.display = "inline-flex";
+    } catch(_e){}
+  }
+
+  function removeDraft(slug, trackId){
+    try {
+      const drafts = JSON.parse(localStorage.getItem(DRAFT_KEY) || "{}");
+      if (drafts[slug]){
+        delete drafts[slug][trackId];
+        if (!Object.keys(drafts[slug]).length) delete drafts[slug];
+        if (!Object.keys(drafts).length){
+          localStorage.removeItem(DRAFT_KEY);
+          el("te-clear-drafts").style.display = "none";
+        } else {
+          localStorage.setItem(DRAFT_KEY, JSON.stringify(drafts));
+        }
+      }
+    } catch(_e){}
+  }
+
+  function curBundle(){ return BUNDLES[st.gameSlug]; }
+  function curTrack(){
+    const b = curBundle();
+    return b ? b.tracks.find(x => x.id === st.trackId) || b.tracks[0] : null;
+  }
+  function origTrack(slug, tid){
+    const b = ORIGINAL[slug];
+    return b ? b.tracks.find(x => x.id === tid) || null : null;
+  }
+  function findByTrackId(tid){
+    for (const slug of GAME_ORDER){
+      const b = BUNDLES[slug];
+      if (!b) continue;
+      if (b.tracks.some(x => x.id === tid)) return slug;
+    }
+    return null;
+  }
+  function roundCoord(v){
+    const c = clamp(v, 0.0, 1.0);
+    const s = st.snap ? Math.round(c / 0.0005) * 0.0005 : c;
+    return Number(s.toFixed(4));
+  }
+  function ensureLayerArray(t, layer){
+    if (layer === "points") return t.points;
+    if (!Array.isArray(t[layer])) t[layer] = [];
+    return t[layer];
+  }
+  function pushUndo(t){
+    if (!st.undo[t.id]) st.undo[t.id] = [];
+    st.undo[t.id].push(clone(t));
+    if (st.undo[t.id].length > 60) st.undo[t.id].shift();
+    st.redo[t.id] = [];
+  }
+  function markDirty(t){
+    st.dirtyGames.add(st.gameSlug);
+    st.dirtyTracks.add(t.id);
+    persistDraft(st.gameSlug, t);
+    populateGameSelect();
+    populateTrackSelect();
+    updateSaveButtons();
+  }
+
+  function populateGameSelect(){
+    const sel = el("te-game");
+    const val = st.gameSlug;
+    sel.innerHTML = "";
+    GAME_ORDER.forEach(slug => {
+      const b = BUNDLES[slug];
+      if (!b) return;
+      const o = document.createElement("option");
+      o.value = slug;
+      o.textContent = (st.dirtyGames.has(slug) ? "* " : "") + slug + ".json (" + b.tracks.length + ")";
+      sel.appendChild(o);
+    });
+    if (val) sel.value = val;
+  }
+
+  function populateTrackSelect(){
+    const sel = el("te-track");
+    const b = curBundle();
+    if (!b) return;
+    const val = st.trackId;
+    sel.innerHTML = "";
+    b.tracks.forEach(t => {
+      const o = document.createElement("option");
+      o.value = t.id;
+      const tag = t.reference_crop ? "CROP" : "GRID";
+      o.textContent = (st.dirtyTracks.has(t.id) ? "* " : "") + t.name + " [" + t.id + " · " + tag + "]";
+      sel.appendChild(o);
+    });
+    if (val && b.tracks.some(x => x.id === val)) sel.value = val;
+    else if (b.tracks[0]) { st.trackId = b.tracks[0].id; sel.value = st.trackId; }
+  }
+
+  function updateSaveButtons(){
+    const slug = st.gameSlug || "game";
+    const saveLocal = el("te-save-local");
+    const saveRr = el("te-save-rerender");
+    const dl = el("te-download");
+    saveLocal.textContent = "Save to tracks/" + slug + ".json";
+    dl.textContent = "Download " + slug + ".json";
+    if (st.localApi){
+      saveLocal.style.display = "inline-flex";
+      saveRr.style.display = "inline-flex";
+      dl.className = "sc-btn-sm";
+    } else {
+      saveLocal.style.display = "none";
+      saveRr.style.display = "none";
+      dl.className = "sc-btn-sm sc-btn-pri";
+    }
+  }
+
+  // Geometry math matching render_f1_tracks.py v2.2
+  function catmullPts(pts, closed, samples){
+    const n = pts.length;
+    if (n < 2) return { dense: pts.slice(), ctrl: n ? [0] : [] };
+    const gp = i => closed ? pts[((i%n)+n)%n] : (i<0 ? [2*pts[0][0]-pts[1][0], 2*pts[0][1]-pts[1][1]] : (i>=n ? [2*pts[n-1][0]-pts[n-2][0], 2*pts[n-1][1]-pts[n-2][1]] : pts[i]));
+    const kn = (ti, a, b) => ti + Math.max(Math.hypot(b[0]-a[0], b[1]-a[1])**0.5, 1e-4);
+    const segs = closed ? n : n-1;
+    const dense = [], ctrl = new Array(n).fill(0);
+    for (let i=0;i<segs;i++){
+      const p0=gp(i-1), p1=gp(i), p2=gp(i+1), p3=gp(i+2);
+      const t0=0, t1=kn(t0,p0,p1), t2=kn(t1,p1,p2), t3=kn(t2,p2,p3);
+      ctrl[i] = dense.length;
+      for (let s=0;s<samples;s++){
+        const t = t1 + (t2-t1)*(s/samples);
+        const a1x=(t1-t)/(t1-t0)*p0[0]+(t-t0)/(t1-t0)*p1[0], a1y=(t1-t)/(t1-t0)*p0[1]+(t-t0)/(t1-t0)*p1[1];
+        const a2x=(t2-t)/(t2-t1)*p1[0]+(t-t1)/(t2-t1)*p2[0], a2y=(t2-t)/(t2-t1)*p1[1]+(t-t1)/(t2-t1)*p2[1];
+        const a3x=(t3-t)/(t3-t2)*p2[0]+(t-t2)/(t3-t2)*p3[0], a3y=(t3-t)/(t3-t2)*p2[1]+(t-t2)/(t3-t2)*p3[1];
+        const b1x=(t2-t)/(t2-t0)*a1x+(t-t0)/(t2-t0)*a2x, b1y=(t2-t)/(t2-t0)*a1y+(t-t0)/(t2-t0)*a2y;
+        const b2x=(t3-t)/(t3-t1)*a2x+(t-t1)/(t3-t1)*a3x, b2y=(t3-t)/(t3-t1)*a2y+(t-t1)/(t3-t1)*a3y;
+        dense.push([(t2-t)/(t2-t1)*b1x+(t-t1)/(t2-t1)*b2x, (t2-t)/(t2-t1)*b1y+(t-t1)/(t2-t1)*b2y]);
+      }
+    }
+    if (closed) dense.push(dense[0]); else { ctrl[n-1]=dense.length; dense.push(pts[n-1]); }
+    return { dense, ctrl };
+  }
+
+  function polyD(pts){
+    if (pts.length < 2) return "";
+    let d = "M " + pts[0][0].toFixed(1) + " " + pts[0][1].toFixed(1);
+    for (let i=1;i<pts.length;i++) d += " L " + pts[i][0].toFixed(1) + " " + pts[i][1].toFixed(1);
+    return d;
+  }
+
+  function physPts(t, seq){
+    if (!seq || !seq.length) return [];
+    const cs = t.crop_size;
+    if (Array.isArray(cs) && cs.length === 2 && Number(cs[0]) > 0 && Number(cs[1]) > 0){
+      const cw = Number(cs[0]), ch = Number(cs[1]);
+      return seq.map(p => [Number(p[0]) * cw, Number(p[1]) * ch]);
+    }
+    return seq.map(p => [Number(p[0]), Number(p[1])]);
+  }
+
+  function segCross(a, b, c, d){
+    const r1x = b[0]-a[0], r1y = b[1]-a[1], r2x = d[0]-c[0], r2y = d[1]-c[1];
+    const denom = r1x*r2y - r1y*r2x;
+    if (Math.abs(denom) < 1e-9) return false;
+    const qpx = c[0]-a[0], qpy = c[1]-a[1];
+    const tt = (qpx*r2y - qpy*r2x)/denom;
+    const uu = (qpx*r1y - qpy*r1x)/denom;
+    return tt > 0 && tt < 1 && uu > 0 && uu < 1;
+  }
+
+  function buildF1PreviewSvg(t){
+    const W = 440, H = 265;
+    const closed = t.closed !== false;
+    const pMain = physPts(t, t.points);
+    const pPit = physPts(t, t.pit_lane);
+    const pCut = physPts(t, t.shortcut);
+    if (pMain.length < 2) return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}"></svg>`;
+    const all = [...pMain, ...pPit, ...pCut];
+    const xs = all.map(p=>p[0]), ys = all.map(p=>p[1]);
+    const minx=Math.min(...xs), maxx=Math.max(...xs), miny=Math.min(...ys), maxy=Math.max(...ys);
+    const pad = 0.14;
+    const sc = Math.min(W*(1-2*pad)/Math.max(maxx-minx,1e-4), H*(1-2*pad)/Math.max(maxy-miny,1e-4));
+    const rcx=(minx+maxx)/2, rcy=(miny+maxy)/2;
+    const xf = pts => pts.map(p => [W/2 + (p[0]-rcx)*sc, H/2 + (p[1]-rcy)*sc]);
+    const sPts = xf(pMain);
+    const { dense, ctrl } = catmullPts(sPts, closed, 14);
+    const fullD = polyD(dense);
+    const sfI = ctrl[((t.sf_idx||0) % sPts.length + sPts.length) % sPts.length];
+    const rot = closed ? [...dense.slice(sfI,-1), ...dense.slice(0,sfI+1)] : dense;
+    const cum=[0]; for(let i=0;i<rot.length-1;i++) cum.push(cum[i]+Math.hypot(rot[i+1][0]-rot[i][0], rot[i+1][1]-rot[i][1]));
+    const tot = cum[cum.length-1] || 1;
+    const splits = (t.sector_splits && t.sector_splits.length>=2) ? t.sector_splits : [0.33, 0.67];
+    const s1=[], s2=[], s3=[];
+    for(let i=0;i<rot.length;i++){
+      const f = cum[i]/tot;
+      if (f <= splits[0]) s1.push(rot[i]);
+      else if (f <= splits[1]) { if (!s2.length && s1.length) s2.push(s1[s1.length-1]); s2.push(rot[i]); }
+      else { if (!s3.length && s2.length) s3.push(s2[s2.length-1]); s3.push(rot[i]); }
+    }
+    if (s2.length && s1.length) s1.push(s2[0]);
+    if (s3.length && s2.length) s2.push(s3[0]);
+    const secCol = f => f <= splits[0] ? "#ef4444" : (f <= splits[1] ? "#06b6d4" : "#eab308");
+    let extra = "";
+    if (pPit.length >= 2){
+      const pp = xf(pPit), pm = pp[Math.floor(pp.length/2)];
+      extra += `<path d="${polyD(catmullPts(pp,false,8).dense)}" fill="none" stroke="#94a3b8" stroke-width="2.6" stroke-dasharray="6 5" stroke-linecap="round"/>`
+        + `<rect x="${(pm[0]-6).toFixed(1)}" y="${(pm[1]-6).toFixed(1)}" width="12" height="12" rx="3" fill="#1e293b" stroke="#94a3b8" stroke-width="1"/>`
+        + `<text x="${pm[0].toFixed(1)}" y="${(pm[1]+3).toFixed(1)}" font-family="ui-monospace,monospace" font-size="8" font-weight="700" fill="#f1f5f9" text-anchor="middle">P</text>`;
+    }
+    if (pCut.length >= 2){
+      extra += `<path d="${polyD(catmullPts(xf(pCut),false,8).dense)}" fill="none" stroke="#22c55e" stroke-width="2.6" stroke-dasharray="6 4" stroke-linecap="round"/>`;
+    }
+    let ribbon = "";
+    if (s1.length>=2) ribbon += `<path d="${polyD(s1)}" fill="none" stroke="#ef4444" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+    if (s2.length>=2) ribbon += `<path d="${polyD(s2)}" fill="none" stroke="#06b6d4" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+    if (s3.length>=2) ribbon += `<path d="${polyD(s3)}" fill="none" stroke="#eab308" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+    const nRot = rot.length, minGap = Math.max(12, Math.floor(nRot/10)), crossings = [];
+    for (let i=0;i<nRot-1;i++){
+      for (let j=i+minGap;j<nRot-1;j++){
+        if (closed && (nRot - 1 - j + i) < minGap) continue;
+        if (segCross(rot[i], rot[i+1], rot[j], rot[j+1])){
+          if (!crossings.length || Math.abs(j - crossings[crossings.length-1]) >= 8) crossings.push(j);
+        }
+      }
+    }
+    let bridges = "";
+    crossings.forEach(cj => {
+      const lo = Math.max(0, cj - 7), hi = Math.min(nRot, cj + 8);
+      if (hi - lo >= 2){
+        const bd = polyD(rot.slice(lo, hi));
+        const bcol = secCol(cum[Math.min(cj, nRot-1)] / tot);
+        bridges += `<path d="${bd}" fill="none" stroke="#28344a" stroke-width="13.5" stroke-linecap="butt" stroke-linejoin="round" stroke-opacity="0.96"/>`
+          + `<path d="${bd}" fill="none" stroke="#05080f" stroke-width="11.5" stroke-linecap="butt" stroke-linejoin="round"/>`
+          + `<path d="${bd}" fill="none" stroke="${bcol}" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+      }
+    });
+    const sf = rot[0], sf2 = rot[Math.min(2, rot.length-1)];
+    const ang = Math.atan2(sf2[1]-sf[1], sf2[0]-sf[0])*180/Math.PI;
+    let chk = `<g transform="translate(${sf[0].toFixed(1)},${sf[1].toFixed(1)}) rotate(${ang.toFixed(1)})">`;
+    for (let r=0;r<2;r++) for (let c=0;c<6;c++) chk += `<rect x="${(-2.5+r*2.5).toFixed(1)}" y="${(-9+c*3).toFixed(1)}" width="2.5" height="3" fill="${(r+c)%2===0?'#fff':'#0f172a'}"/>`;
+    chk += `</g>`;
+    let selRing = "";
+    if (st.layer === "points" && st.selectedIdx >= 0 && st.selectedIdx < sPts.length){
+      const sp = sPts[st.selectedIdx];
+      selRing = `<circle cx="${sp[0].toFixed(1)}" cy="${sp[1].toFixed(1)}" r="8" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="3 2"/>`;
+    }
+    let tBadges = "";
+    if (t.turn_markers){
+      let area = 0; for (let i=0;i<sPts.length;i++){ const a=sPts[i], b=sPts[(i+1)%sPts.length]; area += a[0]*b[1]-b[0]*a[1]; }
+      const sgn = area >= 0 ? 1 : -1;
+      t.turn_markers.slice(0, 12).forEach(tm => {
+        const ci = clamp(Number(tm.idx||0), 0, sPts.length-1);
+        const di = ctrl[ci];
+        const dp = closed ? (di-2+dense.length-1)%(dense.length-1) : Math.max(0, di-2);
+        const dn = closed ? (di+2)%(dense.length-1) : Math.min(dense.length-1, di+2);
+        const vx = dense[dn][0]-dense[dp][0], vy = dense[dn][1]-dense[dp][1];
+        const vl = Math.hypot(vx, vy) || 1;
+        let nx = -vy/vl*sgn, ny = vx/vl*sgn;
+        if (tm.side === "in"){ nx=-nx; ny=-ny; }
+        const bx = clamp(dense[di][0]+nx*15, 11, W-11);
+        const by = clamp(dense[di][1]+ny*15, 11, H-11);
+        const sc2 = (tm.severity==="hairpin"||tm.severity==="heavy") ? "#ef4444" : ((tm.severity==="chicane"||tm.severity==="medium") ? "#eab308" : "#94a3b8");
+        tBadges += `<circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="7.2" fill="#0f172a" stroke="${sc2}" stroke-width="1.2"/>`
+          + `<text x="${bx.toFixed(1)}" y="${(by+2.6).toFixed(1)}" font-family="ui-monospace,monospace" font-size="7.2" font-weight="700" fill="#f1f5f9" text-anchor="middle">${esc(tm.num)}</text>`;
+      });
+    }
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}">`
+      + `<line x1="8" y1="${H/2}" x2="${W-8}" y2="${H/2}" stroke="#161f31" stroke-width="0.8"/>`
+      + `<line x1="${W/2}" y1="8" x2="${W/2}" y2="${H-8}" stroke="#161f31" stroke-width="0.8"/>`
+      + `<path d="${fullD}" fill="none" stroke="#28344a" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/>`
+      + `<path d="${fullD}" fill="none" stroke="#05080f" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round"/>`
+      + extra + ribbon + bridges
+      + `<path d="${fullD}" fill="none" stroke="#ffffff" stroke-width="0.9" stroke-opacity="0.14" stroke-linecap="round" stroke-linejoin="round"/>`
+      + chk + tBadges + selRing + `</svg>`;
+  }
+
+  function canvasDims(t){
+    if (t.reference_crop && Array.isArray(t.crop_size) && t.crop_size.length === 2){
+      return [Number(t.crop_size[0]), Number(t.crop_size[1])];
+    }
+    return [600, 600];
+  }
+
+  function applyZoomSize(t){
+    const [cw, ch] = canvasDims(t);
+    const wrap = el("te-canvas-wrap");
+    const vp = el("te-viewport");
+    let scale = 1;
+    if (st.zoom === "fit"){
+      const vw = Math.max(300, vp.clientWidth - 28);
+      const vh = Math.max(320, Math.min(window.innerHeight * 0.54, 520));
+      scale = Math.min(vw / cw, vh / ch);
+      if (!t.reference_crop) scale = Math.min(scale, 1.0);
+    } else {
+      scale = Number(st.zoom) || 1;
+    }
+    const dw = Math.max(120, Math.round(cw * scale));
+    const dh = Math.max(120, Math.round(ch * scale));
+    wrap.style.width = dw + "px";
+    wrap.style.height = dh + "px";
+    const img = wrap.querySelector("img");
+    if (img){
+      img.style.width = dw + "px";
+      img.style.height = dh + "px";
+      img.style.filter = "brightness(" + (st.brightness / 100) + ")";
+      img.classList.toggle("pixelated", st.pixelated);
+    }
+  }
+
+  function renderStageOverlay(t){
+    const wrap = el("te-canvas-wrap");
+    let svg = wrap.querySelector("svg.te-overlay-svg");
+    const [cw, ch] = canvasDims(t);
+    if (!svg){
+      svg = document.createElementNS(NS, "svg");
+      svg.classList.add("te-overlay-svg");
+      wrap.appendChild(svg);
+      wireSvgEvents(svg);
+    }
+    svg.setAttribute("viewBox", "0 0 " + cw + " " + ch);
+    svg.innerHTML = "";
+
+    if (!t.reference_crop){
+      const bg = document.createElementNS(NS, "rect");
+      bg.setAttribute("width", String(cw)); bg.setAttribute("height", String(ch));
+      bg.setAttribute("fill", "#0b1120");
+      svg.appendChild(bg);
+      for (let k=1;k<10;k++){
+        const pos = (cw * k / 10).toFixed(1);
+        const l1 = document.createElementNS(NS, "line");
+        l1.setAttribute("x1", pos); l1.setAttribute("y1", "0"); l1.setAttribute("x2", pos); l1.setAttribute("y2", String(ch));
+        l1.setAttribute("stroke", k===5 ? "#334155" : "#1e293b"); l1.setAttribute("stroke-width", "1");
+        svg.appendChild(l1);
+        const l2 = document.createElementNS(NS, "line");
+        l2.setAttribute("x1", "0"); l2.setAttribute("y1", pos); l2.setAttribute("x2", String(cw)); l2.setAttribute("y2", pos);
+        l2.setAttribute("stroke", k===5 ? "#334155" : "#1e293b"); l2.setAttribute("stroke-width", "1");
+        svg.appendChild(l2);
+      }
+    }
+
+    const toPx = seq => (seq || []).map(p => [Number(p[0]) * cw, Number(p[1]) * ch]);
+    const scaleFactor = Math.max(0.55, Math.min(2.2, Math.max(cw, ch) / 520));
+    const addPath = (d, stroke, width, dash, op) => {
+      const p = document.createElementNS(NS, "path");
+      p.setAttribute("d", d); p.setAttribute("fill", "none");
+      p.setAttribute("stroke", stroke); p.setAttribute("stroke-width", (width * scaleFactor).toFixed(2));
+      p.setAttribute("stroke-linecap", "round"); p.setAttribute("stroke-linejoin", "round");
+      if (dash) p.setAttribute("stroke-dasharray", dash);
+      if (op != null) p.setAttribute("stroke-opacity", String(op));
+      p.style.pointerEvents = "none";
+      svg.appendChild(p);
+    };
+
+    const drawSeq = (key, col, closed, dash) => {
+      const seq = t[key] || [];
+      if (seq.length < 2) return;
+      if (!st.showSpline) return;
+      const isAct = st.layer === key;
+      const { dense } = catmullPts(toPx(seq), closed, 10);
+      if (st.showHalos && key === "points"){
+        const step = 6;
+        for (let i=0;i<dense.length-1;i+=step){
+          const chPts = dense.slice(i, Math.min(dense.length, i+step+1));
+          if (chPts.length >= 2){
+            const d = polyD(chPts);
+            addPath(d, "#05080f", 4.6, null, isAct ? 0.92 : 0.45);
+            addPath(d, col, 2.2, dash, isAct ? 0.98 : 0.55);
+          }
+        }
+      } else {
+        const d = polyD(dense);
+        addPath(d, "#05080f", 4.2, null, isAct ? 0.9 : 0.45);
+        addPath(d, col, isAct ? 2.3 : 1.7, dash, isAct ? 0.98 : 0.65);
+      }
+    };
+
+    const mainCol = PCOL[t.layout_provenance] || "#38bdf8";
+    drawSeq("pit_lane", "#cbd5e1", false, "6 4");
+    drawSeq("shortcut", "#22c55e", false, "6 4");
+    drawSeq("points", mainCol, t.closed !== false, null);
+
+    if (st.showDots){
+      const drawDots = (key, dotCol) => {
+        const seq = toPx(t[key] || []);
+        const isAct = st.layer === key;
+        const rBase = (isAct ? 5.2 : 3.2) * scaleFactor;
+        seq.forEach((pt, idx) => {
+          const isSf = key === "points" && idx === (((t.sf_idx||0) % seq.length + seq.length) % seq.length);
+          const isSel = isAct && idx === st.selectedIdx;
+          const c = document.createElementNS(NS, "circle");
+          c.setAttribute("cx", pt[0].toFixed(1));
+          c.setAttribute("cy", pt[1].toFixed(1));
+          c.setAttribute("r", (isSel ? rBase + 2.4 : (isSf ? rBase + 1.5 : rBase)).toFixed(2));
+          c.setAttribute("fill", isSf ? "#22c55e" : (isSel ? "#facc15" : dotCol));
+          c.setAttribute("stroke", isSel ? "#05080f" : "#05080f");
+          c.setAttribute("stroke-width", (isSel ? 2.4 : 1.4) * scaleFactor + "");
+          c.setAttribute("fill-opacity", isAct ? "1" : "0.5");
+          c.setAttribute("data-layer", key);
+          c.setAttribute("data-idx", String(idx));
+          c.classList.add("te-dot");
+          svg.appendChild(c);
+
+          if (st.showIdx && isAct){
+            const tx = document.createElementNS(NS, "text");
+            tx.setAttribute("x", (pt[0] + rBase + 2.5).toFixed(1));
+            tx.setAttribute("y", (pt[1] + 3 * scaleFactor).toFixed(1));
+            tx.setAttribute("font-family", "ui-monospace,monospace");
+            tx.setAttribute("font-size", (9.5 * scaleFactor).toFixed(1));
+            tx.setAttribute("font-weight", "700");
+            tx.setAttribute("fill", isSel ? "#fde047" : "#f8fafc");
+            tx.setAttribute("stroke", "#05080f");
+            tx.setAttribute("stroke-width", (2.6 * scaleFactor).toFixed(1));
+            tx.setAttribute("paint-order", "stroke");
+            tx.style.pointerEvents = "none";
+            tx.textContent = String(idx);
+            svg.appendChild(tx);
+          }
+        });
+      };
+      ["pit_lane", "shortcut", "points"].forEach(k => {
+        if (k !== st.layer) drawDots(k, k==="points" ? "#ff3b7f" : (k==="pit_lane" ? "#cbd5e1" : "#22c55e"));
+      });
+      drawDots(st.layer, st.layer==="points" ? "#ff3b7f" : (st.layer==="pit_lane" ? "#cbd5e1" : "#22c55e"));
+    }
+  }
+
+  function svgClientToUv(svg, clientX, clientY){
+    const rect = svg.getBoundingClientRect();
+    const u = (clientX - rect.left) / Math.max(rect.width, 1);
+    const v = (clientY - rect.top) / Math.max(rect.height, 1);
+    return [roundCoord(u), roundCoord(v)];
+  }
+
+  function closestInsertIndex(pts, uv, closed){
+    if (pts.length < 2) return pts.length;
+    const segs = closed ? pts.length : pts.length - 1;
+    let bestI = pts.length, bestD = Infinity;
+    for (let i=0;i<segs;i++){
+      const a = pts[i], b = pts[(i+1)%pts.length];
+      const dx = b[0]-a[0], dy = b[1]-a[1];
+      const l2 = dx*dx + dy*dy || 1e-9;
+      const tt = clamp(((uv[0]-a[0])*dx + (uv[1]-a[1])*dy) / l2, 0, 1);
+      const px = a[0] + tt*dx, py = a[1] + tt*dy;
+      const d = Math.hypot(uv[0]-px, uv[1]-py);
+      if (d < bestD){ bestD = d; bestI = i + 1; }
+    }
+    return bestI;
+  }
+
+  function insertVertex(t, uv){
+    const seq = ensureLayerArray(t, st.layer);
+    pushUndo(t);
+    const closed = st.layer === "points" && t.closed !== false;
+    const idx = closestInsertIndex(seq, uv, closed);
+    seq.splice(idx, 0, uv);
+    if (st.layer === "points"){
+      if ((t.sf_idx || 0) >= idx) t.sf_idx = (t.sf_idx || 0) + 1;
+      (t.turn_markers || []).forEach(m => { if (Number(m.idx) >= idx) m.idx = Number(m.idx) + 1; });
+    }
+    st.selectedIdx = idx;
+    markDirty(t);
+    renderDynamic(t);
+    setStatus("Inserted " + st.layer + "[" + idx + "] at [" + uv[0].toFixed(4) + ", " + uv[1].toFixed(4) + "].", "ok");
+  }
+
+  function deleteVertex(t, idx){
+    const seq = ensureLayerArray(t, st.layer);
+    const minLen = st.layer === "points" ? (t.closed !== false ? 3 : 2) : 0;
+    if (idx < 0 || idx >= seq.length) return;
+    if (seq.length <= minLen){
+      setStatus("Cannot delete: " + st.layer + " requires at least " + minLen + " vertices.", "warn");
+      return;
+    }
+    pushUndo(t);
+    seq.splice(idx, 1);
+    if (st.layer === "points"){
+      const n = seq.length;
+      if ((t.sf_idx || 0) > idx) t.sf_idx = t.sf_idx - 1;
+      if ((t.sf_idx || 0) >= n) t.sf_idx = 0;
+      (t.turn_markers || []).forEach(m => {
+        if (Number(m.idx) > idx) m.idx = Number(m.idx) - 1;
+        else if (Number(m.idx) >= n) m.idx = Math.max(0, n - 1);
+      });
+    }
+    st.selectedIdx = seq.length ? Math.min(idx, seq.length - 1) : -1;
+    markDirty(t);
+    renderDynamic(t);
+    setStatus("Deleted " + st.layer + "[" + idx + "].", "ok");
+  }
+
+  function wireSvgEvents(svg){
+    svg.addEventListener("pointerdown", e => {
+      const t = curTrack(); if (!t) return;
+      const dot = e.target.closest(".te-dot");
+      if (e.button === 2 && dot){
+        e.preventDefault();
+        if (dot.dataset.layer !== st.layer){ st.layer = dot.dataset.layer; syncLayerBtns(); }
+        deleteVertex(t, Number(dot.dataset.idx));
+        return;
+      }
+      if (e.button !== 0) return;
+      if (dot){
+        const layer = dot.dataset.layer, idx = Number(dot.dataset.idx);
+        if (layer !== st.layer){ st.layer = layer; syncLayerBtns(); }
+        if (e.altKey){ e.preventDefault(); deleteVertex(t, idx); return; }
+        pushUndo(t);
+        st.selectedIdx = idx;
+        st.dragging = { layer, idx, moved: false };
+        svg.setPointerCapture(e.pointerId);
+        renderDynamic(t);
+        return;
+      }
+      const uv = svgClientToUv(svg, e.clientX, e.clientY);
+      if (e.shiftKey || (st.layer !== "points" && (t[st.layer] || []).length < 2)){
+        insertVertex(t, uv);
+        return;
+      }
+      // Click close to spline inserts a vertex smoothly
+      const seq = t[st.layer] || [];
+      if (seq.length >= 2){
+        const { dense } = catmullPts(seq, st.layer === "points" && t.closed !== false, 10);
+        let minD = Infinity;
+        for (const p of dense){ const d = Math.hypot(uv[0]-p[0], uv[1]-p[1]); if (d < minD) minD = d; }
+        if (minD < 0.025){ insertVertex(t, uv); return; }
+      }
+      st.selectedIdx = -1;
+      renderDynamic(t);
+    });
+    svg.addEventListener("pointermove", e => {
+      if (!st.dragging) return;
+      const t = curTrack(); if (!t) return;
+      const uv = svgClientToUv(svg, e.clientX, e.clientY);
+      const seq = ensureLayerArray(t, st.dragging.layer);
+      seq[st.dragging.idx] = uv;
+      st.dragging.moved = true;
+      renderDynamic(t);
+    });
+    const endDrag = e => {
+      if (!st.dragging) return;
+      const t = curTrack();
+      const moved = st.dragging.moved;
+      st.dragging = null;
+      try { svg.releasePointerCapture(e.pointerId); } catch(_e){}
+      if (t && moved){
+        markDirty(t);
+        setStatus("Moved " + st.layer + "[" + st.selectedIdx + "] -> [" + t[st.layer][st.selectedIdx][0].toFixed(4) + ", " + t[st.layer][st.selectedIdx][1].toFixed(4) + "]", "");
+      } else if (t && st.undo[t.id] && st.undo[t.id].length){
+        st.undo[t.id].pop();
+      }
+    };
+    svg.addEventListener("pointerup", endDrag);
+    svg.addEventListener("pointercancel", endDrag);
+    svg.addEventListener("contextmenu", e => {
+      if (e.target.closest(".te-dot")) e.preventDefault();
+    });
+  }
+
+  function renderInspector(t){
+    const seq = t[st.layer] || [];
+    const hasSel = st.selectedIdx >= 0 && st.selectedIdx < seq.length;
+    el("te-sel-badge").textContent = hasSel ? (st.layer + "[" + st.selectedIdx + "]") : "None";
+    const iu = el("te-inp-u"), iv = el("te-inp-v");
+    iu.disabled = !hasSel; iv.disabled = !hasSel;
+    iu.value = hasSel ? seq[st.selectedIdx][0].toFixed(4) : "";
+    iv.value = hasSel ? seq[st.selectedIdx][1].toFixed(4) : "";
+    el("te-set-sf").disabled = !(hasSel && st.layer === "points");
+    el("te-del-pt").disabled = !hasSel;
+    el("te-tm-add").disabled = !(hasSel && st.layer === "points");
+    el("te-clear-layer").style.display = st.layer !== "points" && (t[st.layer]||[]).length ? "inline-flex" : "none";
+    el("te-undo").disabled = !(st.undo[t.id] && st.undo[t.id].length);
+    el("te-redo").disabled = !(st.redo[t.id] && st.redo[t.id].length);
+
+    const tms = t.turn_markers || [];
+    el("te-tm-count").textContent = String(tms.length);
+    const list = el("te-tm-list");
+    list.innerHTML = "";
+    tms.forEach((m, mi) => {
+      const row = document.createElement("div");
+      row.className = "te-marker-row" + (st.layer === "points" && Number(m.idx) === st.selectedIdx ? " selected" : "");
+      const numInp = document.createElement("input");
+      numInp.className = "te-input-dark"; numInp.value = String(m.num ?? "");
+      numInp.title = "Turn number";
+      numInp.addEventListener("change", () => { pushUndo(t); m.num = numInp.value; markDirty(t); renderDynamic(t); });
+      const nameInp = document.createElement("input");
+      nameInp.className = "te-input-dark"; nameInp.value = String(m.name ?? "");
+      nameInp.placeholder = "Corner name";
+      nameInp.addEventListener("change", () => { pushUndo(t); m.name = nameInp.value; markDirty(t); });
+      const sevSel = document.createElement("select");
+      sevSel.className = "te-input-dark";
+      ["fast", "medium", "heavy", "hairpin", "chicane"].forEach(sv => {
+        const o = document.createElement("option"); o.value = sv; o.textContent = sv; sevSel.appendChild(o);
+      });
+      sevSel.value = m.severity || "medium";
+      sevSel.addEventListener("change", () => { pushUndo(t); m.severity = sevSel.value; markDirty(t); renderDynamic(t); });
+      const sideSel = document.createElement("select");
+      sideSel.className = "te-input-dark";
+      ["out", "in"].forEach(sd => { const o = document.createElement("option"); o.value = sd; o.textContent = sd; sideSel.appendChild(o); });
+      sideSel.value = m.side || "out";
+      sideSel.addEventListener("change", () => { pushUndo(t); m.side = sideSel.value; markDirty(t); renderDynamic(t); });
+      const rmBtn = document.createElement("button");
+      rmBtn.type = "button"; rmBtn.className = "ta-btn-dark"; rmBtn.textContent = "×";
+      rmBtn.style.cssText = "padding:2px 6px;justify-content:center;";
+      rmBtn.title = "Remove marker at vertex " + m.idx;
+      rmBtn.addEventListener("click", () => { pushUndo(t); t.turn_markers.splice(mi, 1); markDirty(t); renderDynamic(t); });
+      row.addEventListener("click", ev => {
+        if (ev.target === row){ st.layer = "points"; syncLayerBtns(); st.selectedIdx = clamp(Number(m.idx||0), 0, t.points.length-1); renderDynamic(t); }
+      });
+      row.append(numInp, nameInp, sevSel, sideSel, rmBtn);
+      list.appendChild(row);
+    });
+  }
+
+  function renderDynamic(t){
+    renderStageOverlay(t);
+    el("te-f1-preview").innerHTML = buildF1PreviewSvg(t);
+    renderInspector(t);
+  }
+
+  function loadTrackIntoStage(){
+    const t = curTrack(); if (!t) return;
+    st.selectedIdx = -1;
+    const wrap = el("te-canvas-wrap");
+    wrap.innerHTML = "";
+    if (t.reference_crop){
+      const img = document.createElement("img");
+      img.setAttribute("src", "./" + String(t.reference_crop).replace(/^\/+/, ""));
+      img.setAttribute("alt", "Reference crop for " + t.name);
+      wrap.appendChild(img);
+    }
+    const [cw, ch] = canvasDims(t);
+    el("te-stage-title").textContent = t.name + " (" + t.game + ")";
+    el("te-stage-meta").textContent = t.layout_provenance + " · " + (t.coord_space || "crop_uv") + " · " + cw + "×" + ch + "px · " + t.points.length + " pts · S/F=" + (t.sf_idx||0);
+    const slot = el("te-svg-slot");
+    slot.innerHTML = "";
+    const a = document.createElement("a");
+    a.setAttribute("href", "./screenshots/tracks/" + encodeURIComponent(t.id) + ".svg");
+    a.target = "_blank"; a.rel = "noopener";
+    a.style.cssText = "color:#38bdf8;font-size:0.72rem;text-transform:none;letter-spacing:0;";
+    a.textContent = "Committed SVG ↗";
+    slot.appendChild(a);
+    applyZoomSize(t);
+    renderDynamic(t);
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set("track", t.id);
+      window.history.replaceState(null, "", url.toString());
+    } catch(_e){}
+  }
+
+  function syncLayerBtns(){
+    document.querySelectorAll("#te-layer-grp .te-seg-btn").forEach(b => {
+      b.classList.toggle("active", b.dataset.layer === st.layer);
+    });
+  }
+
+  async function saveGameToLocalServer(rerender){
+    const slug = st.gameSlug;
+    const bundle = curBundle();
+    if (!slug || !bundle) return;
+    setStatus(rerender ? "Saving " + slug + ".json & regenerating SVGs + proof sheets..." : "Saving " + slug + ".json to disk...", "warn");
+    try {
+      const res = await fetch("/api/save-game" + (rerender ? "?rerender=1" : ""), {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ game_slug: slug, bundle })
+      });
+      const data = await res.json();
+      if (!res.ok || !data.ok){
+        setStatus("Save error: " + (data.error || res.status), "err");
+        return;
+      }
+      ORIGINAL[slug] = clone(bundle);
+      st.dirtyGames.delete(slug);
+      bundle.tracks.forEach(t => { st.dirtyTracks.delete(t.id); removeDraft(slug, t.id); });
+      populateGameSelect(); populateTrackSelect();
+      setStatus("Saved! " + data.message, "ok");
+    } catch(err){
+      setStatus("Request failed: " + err.message, "err");
+    }
+  }
+
+  async function downloadGameJson(){
+    const slug = st.gameSlug;
+    const bundle = curBundle();
+    if (!slug || !bundle) return;
+    const fname = slug + ".json";
+    const text = JSON.stringify(bundle, null, 2) + "\n";
+    if (window.showSaveFilePicker){
+      try {
+        const handle = await window.showSaveFilePicker({
+          suggestedName: fname,
+          types: [{ description: "JSON", accept: { "application/json": [".json"] } }]
+        });
+        const w = await handle.createWritable();
+        await w.write(text);
+        await w.close();
+        setStatus("Saved " + fname + " via File System picker. Place in topics/top-down-racing/tracks/" + fname, "ok");
+        return;
+      } catch(e){
+        if (e && e.name === "AbortError") return;
+      }
+    }
+    const blob = new Blob([text], { type: "application/json" });
+    const a = document.createElement("a");
+    a.setAttribute("href", URL.createObjectURL(blob));
+    a.download = fname;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+    setStatus("Downloaded " + fname + ". Replace topics/top-down-racing/tracks/" + fname + " and run make validate.", "ok");
+  }
+
+  async function probeLocalServer(){
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 900);
+      const res = await fetch("/api/ping", { signal: ctrl.signal, cache: "no-store" });
+      clearTimeout(timer);
+      if (res.ok){
+        const j = await res.json();
+        if (j && j.ok && j.mode === "local_disk"){
+          st.localApi = true;
+          const pill = el("te-mode-pill");
+          pill.textContent = "● Local Disk Server Connected";
+          pill.classList.add("local");
+          updateSaveButtons();
+        }
+      }
+    } catch(_e){}
+  }
+
+  // Event bindings
+  el("te-game").addEventListener("change", e => {
+    st.gameSlug = e.target.value;
+    st.trackId = (curBundle().tracks[0] || {}).id || "";
+    populateTrackSelect(); updateSaveButtons(); loadTrackIntoStage();
+  });
+  el("te-track").addEventListener("change", e => {
+    st.trackId = e.target.value;
+    loadTrackIntoStage();
+  });
+  document.querySelectorAll("#te-zoom-grp .te-seg-btn").forEach(b => {
+    b.addEventListener("click", () => {
+      document.querySelectorAll("#te-zoom-grp .te-seg-btn").forEach(x => x.classList.remove("active"));
+      b.classList.add("active");
+      st.zoom = b.dataset.zoom;
+      const t = curTrack(); if (t) applyZoomSize(t);
+    });
+  });
+  document.querySelectorAll("#te-layer-grp .te-seg-btn").forEach(b => {
+    b.addEventListener("click", () => {
+      st.layer = b.dataset.layer; st.selectedIdx = -1;
+      syncLayerBtns();
+      const t = curTrack(); if (t) renderDynamic(t);
+    });
+  });
+  el("te-clear-layer").addEventListener("click", () => {
+    const t = curTrack(); if (!t || st.layer === "points") return;
+    pushUndo(t); t[st.layer] = []; st.selectedIdx = -1;
+    markDirty(t); renderDynamic(t);
+    setStatus("Cleared " + st.layer + ".", "warn");
+  });
+  el("te-bright").addEventListener("input", e => {
+    st.brightness = Number(e.target.value);
+    el("te-bright-val").textContent = st.brightness + "%";
+    const t = curTrack(); if (t) applyZoomSize(t);
+  });
+  el("te-show-spline").addEventListener("change", e => { st.showSpline = e.target.checked; const t = curTrack(); if (t) renderDynamic(t); });
+  el("te-show-dots").addEventListener("change", e => { st.showDots = e.target.checked; const t = curTrack(); if (t) renderDynamic(t); });
+  el("te-show-idx").addEventListener("change", e => { st.showIdx = e.target.checked; const t = curTrack(); if (t) renderDynamic(t); });
+  el("te-show-halos").addEventListener("change", e => { st.showHalos = e.target.checked; const t = curTrack(); if (t) renderDynamic(t); });
+  el("te-pixelated").addEventListener("change", e => { st.pixelated = e.target.checked; const t = curTrack(); if (t) applyZoomSize(t); });
+  el("te-snap").addEventListener("change", e => { st.snap = e.target.checked; });
+
+  ["te-inp-u", "te-inp-v"].forEach((id, axis) => {
+    el(id).addEventListener("change", e => {
+      const t = curTrack(); if (!t || st.selectedIdx < 0) return;
+      const val = parseFloat(e.target.value);
+      if (Number.isNaN(val)) return;
+      pushUndo(t);
+      t[st.layer][st.selectedIdx][axis] = roundCoord(val);
+      markDirty(t); renderDynamic(t);
+    });
+  });
+  el("te-set-sf").addEventListener("click", () => {
+    const t = curTrack(); if (!t || st.layer !== "points" || st.selectedIdx < 0) return;
+    pushUndo(t); t.sf_idx = st.selectedIdx;
+    markDirty(t); renderDynamic(t);
+    setStatus("Start/Finish set to points[" + st.selectedIdx + "].", "ok");
+  });
+  el("te-rev-wind").addEventListener("click", () => {
+    const t = curTrack(); if (!t) return;
+    pushUndo(t);
+    const n = t.points.length;
+    t.points.reverse();
+    t.sf_idx = (n - 1) - (((t.sf_idx || 0) % n + n) % n);
+    (t.turn_markers || []).forEach(m => { m.idx = (n - 1) - clamp(Number(m.idx||0), 0, n-1); });
+    if (st.layer === "points" && st.selectedIdx >= 0) st.selectedIdx = (n - 1) - st.selectedIdx;
+    markDirty(t); renderDynamic(t);
+    setStatus("Reversed main track winding order and remapped sf_idx & turn markers.", "ok");
+  });
+  el("te-del-pt").addEventListener("click", () => {
+    const t = curTrack(); if (t) deleteVertex(t, st.selectedIdx);
+  });
+  el("te-tm-add").addEventListener("click", () => {
+    const t = curTrack(); if (!t || st.layer !== "points" || st.selectedIdx < 0) return;
+    pushUndo(t);
+    if (!Array.isArray(t.turn_markers)) t.turn_markers = [];
+    const nextNum = t.turn_markers.length + 1;
+    t.turn_markers.push({ idx: st.selectedIdx, num: nextNum, name: "Turn " + nextNum, severity: "medium", side: "out" });
+    markDirty(t); renderDynamic(t);
+  });
+  const doUndo = () => {
+    const t = curTrack(); if (!t) return;
+    const stack = st.undo[t.id]; if (!stack || !stack.length) return;
+    if (!st.redo[t.id]) st.redo[t.id] = [];
+    st.redo[t.id].push(clone(t));
+    const prev = stack.pop();
+    const b = curBundle();
+    const bi = b.tracks.findIndex(x => x.id === t.id);
+    b.tracks[bi] = prev;
+    markDirty(prev); renderDynamic(prev);
+    setStatus("Undid last change.", "");
+  };
+  const doRedo = () => {
+    const t = curTrack(); if (!t) return;
+    const stack = st.redo[t.id]; if (!stack || !stack.length) return;
+    if (!st.undo[t.id]) st.undo[t.id] = [];
+    st.undo[t.id].push(clone(t));
+    const nxt = stack.pop();
+    const b = curBundle();
+    const bi = b.tracks.findIndex(x => x.id === t.id);
+    b.tracks[bi] = nxt;
+    markDirty(nxt); renderDynamic(nxt);
+    setStatus("Redid change.", "");
+  };
+  el("te-undo").addEventListener("click", doUndo);
+  el("te-redo").addEventListener("click", doRedo);
+  el("te-reset-track").addEventListener("click", () => {
+    const t = curTrack(); if (!t) return;
+    const orig = origTrack(st.gameSlug, t.id); if (!orig) return;
+    pushUndo(t);
+    const b = curBundle();
+    const bi = b.tracks.findIndex(x => x.id === t.id);
+    b.tracks[bi] = clone(orig);
+    st.dirtyTracks.delete(t.id);
+    removeDraft(st.gameSlug, t.id);
+    if (!b.tracks.some(x => st.dirtyTracks.has(x.id))) st.dirtyGames.delete(st.gameSlug);
+    populateGameSelect(); populateTrackSelect(); loadTrackIntoStage();
+    setStatus("Reset " + t.id + " to committed JSON.", "warn");
+  });
+  el("te-clear-drafts").addEventListener("click", () => {
+    localStorage.removeItem(DRAFT_KEY);
+    el("te-clear-drafts").style.display = "none";
+    Object.keys(ORIGINAL).forEach(slug => { BUNDLES[slug] = clone(ORIGINAL[slug]); });
+    st.dirtyGames.clear(); st.dirtyTracks.clear();
+    populateGameSelect(); populateTrackSelect(); loadTrackIntoStage();
+    setStatus("Cleared all localStorage drafts and reverted to committed JSON.", "warn");
+  });
+  el("te-save-local").addEventListener("click", () => saveGameToLocalServer(false));
+  el("te-save-rerender").addEventListener("click", () => saveGameToLocalServer(true));
+  el("te-download").addEventListener("click", downloadGameJson);
+  el("te-copy-track").addEventListener("click", async () => {
+    const t = curTrack(); if (!t) return;
+    try {
+      await navigator.clipboard.writeText(JSON.stringify(t, null, 2));
+      setStatus("Copied " + t.id + " JSON to clipboard.", "ok");
+    } catch(_e){
+      setStatus("Clipboard copy blocked — use Download Game JSON.", "warn");
+    }
+  });
+  el("te-load-file").addEventListener("change", e => {
+    const file = e.target.files && e.target.files[0]; if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const obj = JSON.parse(String(reader.result));
+        if (Array.isArray(obj.tracks) && obj.game_slug && BUNDLES[obj.game_slug]){
+          BUNDLES[obj.game_slug] = obj;
+          st.gameSlug = obj.game_slug;
+          st.trackId = obj.tracks[0].id;
+          st.dirtyGames.add(obj.game_slug);
+          obj.tracks.forEach(tr => { st.dirtyTracks.add(tr.id); persistDraft(obj.game_slug, tr); });
+          populateGameSelect(); populateTrackSelect(); updateSaveButtons(); loadTrackIntoStage();
+          setStatus("Loaded " + file.name + " into " + obj.game_slug + ".json.", "ok");
+        } else {
+          setStatus("Unrecognized game JSON format (expected game_slug + tracks[]).", "err");
+        }
+      } catch(err){
+        setStatus("Failed to parse JSON: " + err.message, "err");
+      }
+    };
+    reader.readAsText(file);
+    e.target.value = "";
+  });
+
+  document.addEventListener("keydown", e => {
+    const tag = (e.target && e.target.tagName || "").toLowerCase();
+    if (tag === "input" || tag === "select" || tag === "textarea") return;
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z"){
+      e.preventDefault();
+      if (e.shiftKey) doRedo(); else doUndo();
+    } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "y"){
+      e.preventDefault(); doRedo();
+    } else if (e.key === "Delete" || e.key === "Backspace"){
+      const t = curTrack(); if (t && st.selectedIdx >= 0){ e.preventDefault(); deleteVertex(t, st.selectedIdx); }
+    }
+  });
+  window.addEventListener("resize", () => { const t = curTrack(); if (t && st.zoom === "fit") applyZoomSize(t); });
+
+  // Init from ?track=<id> or default to nsgp_cote_dazur_short
+  loadDrafts();
+  const params = new URLSearchParams(window.location.search);
+  const reqId = params.get("track") || "nsgp_cote_dazur_short";
+  const foundSlug = findByTrackId(reqId);
+  st.gameSlug = foundSlug || (GAME_ORDER.includes("new_star_gp") ? "new_star_gp" : GAME_ORDER[0]);
+  st.trackId = foundSlug ? reqId : (curBundle().tracks[0].id);
+  populateGameSelect();
+  populateTrackSelect();
+  updateSaveButtons();
+  loadTrackIntoStage();
+  probeLocalServer();
+})();
+</script>
+"""
+
+
+def build_track_editor_page(
+    t_out: Path,
+    meta: dict,
+    td: Path,
+    *,
+    has_publishing_playbook: bool = False,
+    book_downloads: dict | None = None,
+) -> None:
+    tracks_dir = td / "tracks"
+    bundles = load_game_bundles(tracks_dir)
+    payload = {
+        "gameOrder": list(bundles.keys()),
+        "bundles": bundles,
+    }
+    raw_json = json.dumps(payload, ensure_ascii=False)
+    safe_json = raw_json.replace("</", "<\\/")
+    json_tag = f'<script id="track-editor-data" type="application/json">\n{safe_json}\n</script>'
+    body_html = TRACK_EDITOR_BODY.replace("__TRACK_EDITOR_JSON_TAG__", json_tag)
+    sidebar_html = build_sidebar(
+        meta,
+        "__track_editor__",
+        "./",
+        has_publishing_playbook=has_publishing_playbook,
+        book_downloads=book_downloads,
+    )
+    out_html = page_shell(
+        title=f'Interactive Track Spline Editor — {meta["title"]}',
+        rel_root="../",
+        body_html=body_html,
+        layout_class="no-toc",
+        sidebar_html=sidebar_html,
+        search_index_rel="./search-index.json",
+        site_base_rel="./",
+        scorecard_href="./tracks.html",
+        topic_slug=meta.get("slug", "top-down-racing"),
+        tool_label="Track Atlas",
+    )
+    (t_out / "track-editor.html").write_text(out_html, encoding="utf-8")
+
+
 def build_toc(toc_entries: list[tuple[int, str, str]]) -> str:
     if not toc_entries:
         return ""
@@ -3266,6 +5396,7 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
         t_out = out_dir / slug
         ch_out = t_out / "chapters"
         ch_out.mkdir(parents=True, exist_ok=True)
+        has_tracks = slug == "top-down-racing" and ((td / "tracks").is_dir() or (td / "tracks_data.json").exists())
 
         # Copy screenshots, manifest, and bespoke cover
         shots_src = td / "screenshots"
@@ -3448,8 +5579,9 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
                 toc_html=toc_html,
                 search_index_rel="../search-index.json",
                 site_base_rel="../",
-                scorecard_href="../scorecard.html" if slug == "point-and-click" else "",
+                scorecard_href="../scorecard.html" if slug == "point-and-click" else ("../tracks.html" if has_tracks else ""),
                 topic_slug=slug,
+                tool_label="Track Atlas" if has_tracks else "Scorecard",
                 needs_mermaid=needs_mmd,
                 needs_math=needs_math,
             )
@@ -3465,6 +5597,28 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
                 book_downloads=book_dl,
             )
             total_pages += 1
+        elif has_tracks:
+            if (td / "tracks").is_dir():
+                shutil.copytree(td / "tracks", t_out / "tracks")
+                assembled = load_tracks_data(td / "tracks")
+                (t_out / "tracks_data.json").write_text(
+                    json.dumps(assembled, indent=2, ensure_ascii=False) + "\n",
+                    encoding="utf-8",
+                )
+                build_tracks_atlas_page(
+                    t_out, meta, td, has_publishing_playbook=has_publishing_playbook, book_downloads=book_dl
+                )
+                total_pages += 1
+                build_track_editor_page(
+                    t_out, meta, td, has_publishing_playbook=has_publishing_playbook, book_downloads=book_dl
+                )
+                total_pages += 1
+            else:
+                shutil.copy2(td / "tracks_data.json", t_out / "tracks_data.json")
+                build_tracks_atlas_page(
+                    t_out, meta, td, has_publishing_playbook=has_publishing_playbook, book_downloads=book_dl
+                )
+                total_pages += 1
 
         # Build topic landing page
         first_stem = Path(ordered[0][1]["file"]).stem
@@ -3518,7 +5672,12 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
         sc_hero_btn = (
             '<a class="btn-secondary" href="./scorecard.html">Interactive 100-Pt Scorecard</a>'
             if slug == "point-and-click"
-            else ""
+            else (
+                '<a class="btn-secondary" href="./tracks.html">Interactive F1 Track Atlas</a>'
+                '<a class="btn-secondary" href="./track-editor.html">Spline Editor</a>'
+                if has_tracks
+                else ""
+            )
         )
         stat_labels = meta.get("stat_labels", {})
         lbl_surveyed = html.escape(stat_labels.get("surveyed_games", "Surveyed Games"))
@@ -3612,8 +5771,9 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
                 sidebar_html=t_sidebar,
                 search_index_rel="./search-index.json",
                 site_base_rel="./",
-                scorecard_href="./scorecard.html" if slug == "point-and-click" else "",
+                scorecard_href="./scorecard.html" if slug == "point-and-click" else ("./tracks.html" if has_tracks else ""),
                 topic_slug=slug,
+                tool_label="Track Atlas" if has_tracks else "Scorecard",
             ),
             encoding="utf-8",
         )
@@ -3622,7 +5782,12 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
         sc_card_btn = (
             f'<a class="btn-secondary" href="./{html.escape(slug)}/scorecard.html">Interactive Scorecard</a>'
             if slug == "point-and-click"
-            else ""
+            else (
+                f'<a class="btn-secondary" href="./{html.escape(slug)}/tracks.html">F1 Track Atlas</a>'
+                f'<a class="btn-secondary" href="./{html.escape(slug)}/track-editor.html">Spline Editor</a>'
+                if has_tracks
+                else ""
+            )
         )
         pdf_card_btn = ""
         epub_card_btn = ""
@@ -3759,6 +5924,7 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
       <div class="hero-actions">
         {primary_hero_btn}
         <a class="btn-secondary" href="./point-and-click/scorecard.html">100-Pt Scorecard</a>
+        <a class="btn-secondary" href="./top-down-racing/tracks.html">F1 Track Atlas</a>
       </div>
     </div>
     {mosaic_tiles_html}
