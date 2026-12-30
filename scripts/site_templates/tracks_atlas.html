@@ -1,0 +1,812 @@
+<main class="content-col">
+  <div class="ta-wrap">
+    <nav class="breadcrumbs"><a href="../index.html">Catalog</a><span>/</span><a href="./index.html">top-down-racing</a><span>/</span><span>Interactive F1 Track Atlas</span></nav>
+
+    <div class="sc-card">
+      <div class="sc-head-row">
+        <div>
+          <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.05em;color:#e10600;font-weight:800;">F1 Broadcast-Style Vector Atlas · <a href="./chapters/34_modern_track_layout_atlas_and_ideal_track_blueprint.html">Chapter 16 Spec</a></div>
+          <h1>Interactive Cross-Era Track Layout Atlas</h1>
+          <p style="margin:0;color:var(--text-muted);font-size:0.9rem;">Compare 69 entries (66 historical &amp; modern track layouts across 20 games/collections, 1974–2026, plus 3 Ideal Track Blueprints). Every spline renders as vector SVG with animated ghost-car pacing, standalone infographic links, and live source-pixel overlay verification on traced maps.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a class="sc-btn-sm" href="./track-editor.html">Open Spline Editor ✎</a>
+          <a class="sc-btn-sm" href="./tracks_data.json" download="tracks_data.json">Download Dataset JSON</a>
+          <a class="sc-btn-sm sc-btn-pri" href="./chapters/34_modern_track_layout_atlas_and_ideal_track_blueprint.html">Read Chapter 16 →</a>
+        </div>
+      </div>
+
+      <div class="ta-controls">
+        <label class="sc-label">Era
+          <select id="ta-era" class="sc-select">
+            <option value="all">All Eras (1974–2026)</option>
+            <option value="Era 1 (1974-1991)">Era 1 (1974–1991)</option>
+            <option value="Era 2 (1991-1996)">Era 2 (1991–1996)</option>
+            <option value="Era 3 (1997-2013)">Era 3 (1997–2013)</option>
+            <option value="Era 4 (2014-2026)">Era 4 (2014–2026)</option>
+            <option value="Blueprint">Ideal Blueprints</option>
+          </select>
+        </label>
+        <label class="sc-label">Game
+          <select id="ta-game" class="sc-select"><option value="all">All Games (20 + Blueprints)</option></select>
+        </label>
+        <label class="sc-label">Archetype / Analogue
+          <select id="ta-analogue" class="sc-select"><option value="all">All Archetypes</option></select>
+        </label>
+        <label class="sc-label">Format / Type
+          <select id="ta-type" class="sc-select">
+            <option value="all">All Formats</option>
+            <option value="circuit">Closed Circuits</option>
+            <option value="p2p">P2P / Modular Stages</option>
+            <option value="blueprint">Ideal Blueprints Only</option>
+          </select>
+        </label>
+        <label class="sc-label">Provenance
+          <select id="ta-prov" class="sc-select">
+            <option value="all">All Provenances</option>
+            <option value="direct">Direct Traces Only (HUD/Tilemap/Diorama)</option>
+            <option value="HUD Trace">HUD Trace</option>
+            <option value="Tilemap Trace">Tilemap Trace</option>
+            <option value="Diorama Trace">Diorama Trace</option>
+            <option value="Homage Spec">Homage Spec</option>
+            <option value="Modular Spec">Modular Spec</option>
+            <option value="Blueprint">Blueprint</option>
+          </select>
+        </label>
+        <label class="sc-label">Lap / Stage Window
+          <select id="ta-window" class="sc-select">
+            <option value="all">All Durations</option>
+            <option value="lt25">&lt; 25s (Classic / Micro / Oval)</option>
+            <option value="25_45">25–45s (Indie GP Sweet Spot)</option>
+            <option value="45_80">45–80s (F1 / Club / Garage)</option>
+            <option value="gt80">&gt; 80s (P2P Rally Stages)</option>
+          </select>
+        </label>
+        <label class="sc-label">Search Track / Analogue
+          <input id="ta-search" class="sc-input" type="search" placeholder="e.g. Faenza, Imola, figure-8…">
+        </label>
+      </div>
+
+      <div class="ta-presets">
+        <span class="ta-presets-lbl">Compare Presets:</span>
+        <button type="button" class="ta-preset-btn" data-preset="imola">Imola: CS Faenza vs. NSGP Adriatic Sea</button>
+        <button type="button" class="ta-preset-btn" data-preset="fig8">Figure-8s Across 4 Eras</button>
+        <button type="button" class="ta-preset-btn" data-preset="onboard">Onboarding Loops</button>
+        <button type="button" class="ta-preset-btn" data-preset="zerorail">Zero-Rail Gauntlets</button>
+      </div>
+
+      <div class="ta-toggles">
+        <label class="ta-check"><input id="ta-sectors" type="checkbox" checked> S1 / S2 / S3 Sectors</label>
+        <label class="ta-check"><input id="ta-turns" type="checkbox" checked> Turn Numbers</label>
+        <label class="ta-check"><input id="ta-pits" type="checkbox" checked> Pit &amp; Shortcuts</label>
+        <label class="ta-check"><input id="ta-ghost" type="checkbox" checked> Ghost Car Pace</label>
+        <div class="ta-speed-group" role="group" aria-label="Ghost car playback speed">
+          <button type="button" class="ta-speed-btn active" data-speed="1">1× Real-Time</button>
+          <button type="button" class="ta-speed-btn" data-speed="2">2× Speed</button>
+          <button type="button" class="ta-speed-btn" data-speed="0">Pause</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="ta-kpis" id="ta-kpis"></div>
+
+    <div class="sc-card" id="ta-compare-card" style="display:none;">
+      <div class="sc-head-row" style="align-items:center;">
+        <div>
+          <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.05em;color:#e10600;font-weight:800;">Side-by-Side Comparison (Any 2 or 3 Tracks)</div>
+          <h2 id="ta-cmp-title" style="margin:2px 0 0;font-size:1.15rem;">Track Comparator</h2>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <button type="button" id="ta-cmp-close" class="sc-btn-sm">Close</button>
+        </div>
+      </div>
+      <div class="ta-cmp-slots">
+        <label class="sc-label">Slot A<select id="ta-cmp-a" class="sc-select"></select></label>
+        <label class="sc-label">Slot B<select id="ta-cmp-b" class="sc-select"></select></label>
+        <label class="sc-label">Slot C (Optional)<select id="ta-cmp-c" class="sc-select"></select></label>
+      </div>
+      <div class="ta-cmp-grid" id="ta-cmp-grid"></div>
+      <div id="ta-cmp-table"></div>
+    </div>
+
+    <div id="ta-empty" class="sc-card" style="display:none;text-align:center;color:var(--text-muted);">No tracks match your current filters.</div>
+    <div class="ta-grid" id="ta-grid"></div>
+
+    <footer class="site-footer" style="margin-top:26px;">
+      <a href="./index.html">Top-Down Racing Monograph Index</a> · <a href="./chapters/34_modern_track_layout_atlas_and_ideal_track_blueprint.html">Chapter 16: Cross-Game Track Synthesis</a> · <a href="../index.html">Catalog</a>
+    </footer>
+  </div>
+
+  <div id="ta-modal-bg" class="ta-modal-backdrop" role="dialog" aria-modal="true" aria-label="Track details">
+    <div class="ta-modal" id="ta-modal-content"></div>
+  </div>
+</main>
+__TRACKS_JSON_TAG__
+<script>
+(function(){
+  const rawEl = document.getElementById("tracks-atlas-data");
+  if (!rawEl) return;
+  const DATA = JSON.parse(rawEl.textContent);
+  const TRACKS = DATA.tracks || [];
+  const IDEALS = TRACKS.filter(t => t.game_slug === "ideal_blueprint");
+  const GCOL = {
+    "Super Sprint": "#f59e0b",
+    "R.C. Pro-Am": "#fbbf24",
+    "Super Off Road": "#d97706",
+    "Super Cars II": "#eab308",
+    "Micro Machines 1 & 2": "#38bdf8",
+    "Super Mario Kart": "#0ea5e9",
+    "Rock n' Roll Racing": "#ef4444",
+    "Skidmarks & Super Skidmarks": "#60a5fa",
+    "Death Rally": "#f87171",
+    "Micro Machines V3 & Mashed": "#a78bfa",
+    "Ignition": "#8b5cf6",
+    "GeneRally (2002)": "#818cf8",
+    "Reckless Racing & MotorStorm: RC": "#c084fc",
+    "Circuit Superstars": "#ef4444",
+    "Super Woden GP 2": "#f59e0b",
+    "New Star GP": "#38bdf8",
+    "Art of Rally": "#34d399",
+    "Make Way": "#f472b6",
+    "GeneRally 2": "#a78bfa",
+    "Parking Garage Rally Circuit": "#fb923c",
+    "Ideal Blueprint": "#e10600"
+  };
+  const PCOL = {
+    "HUD Trace": "#10b981",
+    "Tilemap Trace": "#38bdf8",
+    "Diorama Trace": "#06b6d4",
+    "Stage Map": "#f59e0b",
+    "Homage Spec": "#a78bfa",
+    "Modular Spec": "#f472b6",
+    "Blueprint": "#ef4444"
+  };
+  const PRESETS = {
+    imola: ["cs_faenza", "nsgp_adriatic_sea", "ideal_simcade_gp"],
+    fig8: ["ss_figure8_overpass", "cs_top_gear", "nsgp_tokyo_long"],
+    onboard: ["smk_mario_circuit_1", "gr2_stadium_n", "cs_maple_ridge_gp"],
+    zerorail: ["smk_rainbow_road", "mashed_polar_wharf", "pgrc_liberty_island"]
+  };
+  const el = id => document.getElementById(id);
+  const esc = s => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  const fmtTime = s => {
+    const v = Number(s || 0);
+    if (v >= 60) { const m = Math.floor(v/60); const r = v - m*60; return m + ":" + (r < 10 ? "0" : "") + r.toFixed(1); }
+    return v.toFixed(1) + "s";
+  };
+
+  let state = {
+    era: "all", game: "all", analogue: "all", type: "all", prov: "all", win: "all", q: "",
+    sectors: true, turns: true, pits: true, ghost: true, speed: 1,
+    cmpOpen: false, cmpSlots: ["", "", ""]
+  };
+  let animNodes = [];
+  let rafId = null;
+  let startTs = performance.now();
+
+  // Populate Game, Archetype & Compare Slot dropdowns
+  const games = [...new Set(TRACKS.map(t => t.game))];
+  games.forEach(g => { const o = document.createElement("option"); o.value = g; o.textContent = g; el("ta-game").appendChild(o); });
+  const analogues = [...new Set(TRACKS.map(t => t.analogue_tag).filter(Boolean))].sort();
+  analogues.forEach(a => { const o = document.createElement("option"); o.value = a; o.textContent = a; el("ta-analogue").appendChild(o); });
+
+  const sortedForCmp = [...TRACKS].sort((a,b) => (a.game + " " + a.name).localeCompare(b.game + " " + b.name));
+  ["ta-cmp-a", "ta-cmp-b", "ta-cmp-c"].forEach((sid, idx) => {
+    const sel = el(sid);
+    if (idx === 2) {
+      const noneOpt = document.createElement("option");
+      noneOpt.value = ""; noneOpt.textContent = "— None (2-Track View) —";
+      sel.appendChild(noneOpt);
+    }
+    sortedForCmp.forEach(t => {
+      const o = document.createElement("option");
+      o.value = t.id;
+      o.textContent = t.name + " (" + t.game + " · " + fmtTime(t.lap_time_avg_s) + ")";
+      sel.appendChild(o);
+    });
+  });
+
+  function syncSlotSelects(){
+    el("ta-cmp-a").value = state.cmpSlots[0] || "";
+    el("ta-cmp-b").value = state.cmpSlots[1] || "";
+    el("ta-cmp-c").value = state.cmpSlots[2] || "";
+  }
+
+  function catmullPts(pts, closed, samples){
+    const n = pts.length;
+    if (n < 2) return { dense: pts.slice(), ctrl: [0] };
+    const gp = i => closed ? pts[((i%n)+n)%n] : (i<0 ? [2*pts[0][0]-pts[1][0], 2*pts[0][1]-pts[1][1]] : (i>=n ? [2*pts[n-1][0]-pts[n-2][0], 2*pts[n-1][1]-pts[n-2][1]] : pts[i]));
+    const kn = (ti, a, b) => ti + Math.max(Math.hypot(b[0]-a[0], b[1]-a[1])**0.5, 1e-4);
+    const segs = closed ? n : n-1;
+    const dense = [], ctrl = new Array(n).fill(0);
+    for (let i=0;i<segs;i++){
+      const p0=gp(i-1), p1=gp(i), p2=gp(i+1), p3=gp(i+2);
+      const t0=0, t1=kn(t0,p0,p1), t2=kn(t1,p1,p2), t3=kn(t2,p2,p3);
+      ctrl[i] = dense.length;
+      for (let s=0;s<samples;s++){
+        const t = t1 + (t2-t1)*(s/samples);
+        const a1x=(t1-t)/(t1-t0)*p0[0]+(t-t0)/(t1-t0)*p1[0], a1y=(t1-t)/(t1-t0)*p0[1]+(t-t0)/(t1-t0)*p1[1];
+        const a2x=(t2-t)/(t2-t1)*p1[0]+(t-t1)/(t2-t1)*p2[0], a2y=(t2-t)/(t2-t1)*p1[1]+(t-t1)/(t2-t1)*p2[1];
+        const a3x=(t3-t)/(t3-t2)*p2[0]+(t-t2)/(t3-t2)*p3[0], a3y=(t3-t)/(t3-t2)*p2[1]+(t-t2)/(t3-t2)*p3[1];
+        const b1x=(t2-t)/(t2-t0)*a1x+(t-t0)/(t2-t0)*a2x, b1y=(t2-t)/(t2-t0)*a1y+(t-t0)/(t2-t0)*a2y;
+        const b2x=(t3-t)/(t3-t1)*a2x+(t-t1)/(t3-t1)*a3x, b2y=(t3-t)/(t3-t1)*a2y+(t-t1)/(t3-t1)*a3y;
+        dense.push([(t2-t)/(t2-t1)*b1x+(t-t1)/(t2-t1)*b2x, (t2-t)/(t2-t1)*b1y+(t-t1)/(t2-t1)*b2y]);
+      }
+    }
+    if (closed) dense.push(dense[0]); else { ctrl[n-1]=dense.length; dense.push(pts[n-1]); }
+    return { dense, ctrl };
+  }
+
+  function polyD(pts){
+    if (pts.length < 2) return "";
+    let d = "M " + pts[0][0].toFixed(1) + " " + pts[0][1].toFixed(1);
+    for (let i=1;i<pts.length;i++) d += " L " + pts[i][0].toFixed(1) + " " + pts[i][1].toFixed(1);
+    return d;
+  }
+
+  function bezierD(pts, closed){
+    const n = pts.length;
+    if (n < 2) return "";
+    const gp = i => closed ? pts[((i%n)+n)%n] : (i<0 ? [2*pts[0][0]-pts[1][0], 2*pts[0][1]-pts[1][1]] : (i>=n ? [2*pts[n-1][0]-pts[n-2][0], 2*pts[n-1][1]-pts[n-2][1]] : pts[i]));
+    const count = closed ? n : n-1;
+    const k = 0.5/3;
+    let d = "M " + pts[0][0].toFixed(1) + " " + pts[0][1].toFixed(1);
+    for (let i=0;i<count;i++){
+      const p0=gp(i-1), p1=gp(i), p2=gp(i+1), p3=gp(i+2);
+      const c1x=p1[0]+(p2[0]-p0[0])*k, c1y=p1[1]+(p2[1]-p0[1])*k;
+      const c2x=p2[0]-(p3[0]-p1[0])*k, c2y=p2[1]-(p3[1]-p1[1])*k;
+      d += " C " + c1x.toFixed(1) + " " + c1y.toFixed(1) + ", " + c2x.toFixed(1) + " " + c2y.toFixed(1) + ", " + p2[0].toFixed(1) + " " + p2[1].toFixed(1);
+    }
+    if (closed) d += " Z";
+    return d;
+  }
+
+  function physPts(t, seq){
+    if (!seq || !seq.length) return [];
+    const cs = t.crop_size;
+    if (Array.isArray(cs) && cs.length === 2 && Number(cs[0]) > 0 && Number(cs[1]) > 0){
+      const cw = Number(cs[0]), ch = Number(cs[1]);
+      return seq.map(p => [Number(p[0]) * cw, Number(p[1]) * ch]);
+    }
+    return seq.map(p => [Number(p[0]), Number(p[1])]);
+  }
+
+  function segCross(a, b, c, d){
+    const r1x = b[0]-a[0], r1y = b[1]-a[1], r2x = d[0]-c[0], r2y = d[1]-c[1];
+    const denom = r1x*r2y - r1y*r2x;
+    if (Math.abs(denom) < 1e-9) return false;
+    const qpx = c[0]-a[0], qpy = c[1]-a[1];
+    const tt = (qpx*r2y - qpy*r2x)/denom;
+    const uu = (qpx*r1y - qpy*r1x)/denom;
+    return tt > 0 && tt < 1 && uu > 0 && uu < 1;
+  }
+
+  function buildTrackSvg(t, W, H, uid){
+    const closed = t.closed !== false;
+    const pMain = physPts(t, t.points);
+    const pPit = physPts(t, t.pit_lane);
+    const pCut = physPts(t, t.shortcut);
+    const all = [...pMain, ...pPit, ...pCut];
+    const xs = all.map(p=>p[0]), ys = all.map(p=>p[1]);
+    const minx=Math.min(...xs), maxx=Math.max(...xs), miny=Math.min(...ys), maxy=Math.max(...ys);
+    const pad = 0.14;
+    const sc = Math.min(W*(1-2*pad)/Math.max(maxx-minx,1e-4), H*(1-2*pad)/Math.max(maxy-miny,1e-4));
+    const rcx=(minx+maxx)/2, rcy=(miny+maxy)/2;
+    const xf = pts => pts.map(p => [W/2 + (p[0]-rcx)*sc, H/2 + (p[1]-rcy)*sc]);
+
+    const sPts = xf(pMain);
+    const { dense, ctrl } = catmullPts(sPts, closed, 14);
+    const fullD = polyD(dense);
+    const sfI = ctrl[(t.sf_idx||0)%sPts.length];
+    const rot = closed ? [...dense.slice(sfI,-1), ...dense.slice(0,sfI+1)] : dense;
+    const cum=[0]; for(let i=0;i<rot.length-1;i++) cum.push(cum[i]+Math.hypot(rot[i+1][0]-rot[i][0], rot[i+1][1]-rot[i][1]));
+    const tot = cum[cum.length-1] || 1;
+    const splits = (t.sector_splits && t.sector_splits.length>=2) ? t.sector_splits : (t.sector_splits && t.sector_splits.length===1 ? [t.sector_splits[0],1] : [0.33,0.67]);
+    const s1=[], s2=[], s3=[];
+    for(let i=0;i<rot.length;i++){
+      const f = cum[i]/tot;
+      if (f <= splits[0]) s1.push(rot[i]);
+      else if (f <= splits[1]) { if (!s2.length && s1.length) s2.push(s1[s1.length-1]); s2.push(rot[i]); }
+      else { if (!s3.length && s2.length) s3.push(s2[s2.length-1]); s3.push(rot[i]); }
+    }
+    if (s2.length && s1.length) s1.push(s2[0]);
+    if (s3.length && s2.length) s2.push(s3[0]);
+
+    let extra = "";
+    if (state.pits && pPit.length >= 2){
+      const pp = xf(pPit);
+      const pm = pp[Math.floor(pp.length/2)];
+      extra += `<path d="${polyD(catmullPts(pp,false,8).dense)}" fill="none" stroke="#94a3b8" stroke-width="2.6" stroke-dasharray="6 5" stroke-linecap="round"/>`
+        + `<rect x="${(pm[0]-6).toFixed(1)}" y="${(pm[1]-6).toFixed(1)}" width="12" height="12" rx="3" fill="#1e293b" stroke="#94a3b8" stroke-width="1"/>`
+        + `<text x="${pm[0].toFixed(1)}" y="${(pm[1]+3).toFixed(1)}" font-family="ui-monospace,monospace" font-size="8" font-weight="700" fill="#f1f5f9" text-anchor="middle">P</text>`;
+    }
+    if (state.pits && pCut.length >= 2){
+      extra += `<path d="${polyD(catmullPts(xf(pCut),false,8).dense)}" fill="none" stroke="#22c55e" stroke-width="2.6" stroke-dasharray="6 4" stroke-linecap="round"/>`;
+    }
+
+    const gc = GCOL[t.game] || "#e10600";
+    const secCol = f => f <= splits[0] ? "#ef4444" : (f <= splits[1] ? "#06b6d4" : "#eab308");
+    let ribbon = "";
+    if (state.sectors){
+      ribbon += s1.length>=2 ? `<path d="${polyD(s1)}" fill="none" stroke="#ef4444" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>` : "";
+      ribbon += s2.length>=2 ? `<path d="${polyD(s2)}" fill="none" stroke="#06b6d4" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>` : "";
+      ribbon += s3.length>=2 ? `<path d="${polyD(s3)}" fill="none" stroke="#eab308" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>` : "";
+    } else {
+      ribbon = `<path d="${fullD}" fill="none" stroke="${gc}" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+    }
+
+    // F1 Suzuka-style overpass bridge caps on non-adjacent self-intersections
+    const nRot = rot.length;
+    const minGap = Math.max(12, Math.floor(nRot / 10));
+    const crossings = [];
+    for (let i=0;i<nRot-1;i++){
+      for (let j=i+minGap;j<nRot-1;j++){
+        if (closed && (nRot - 1 - j + i) < minGap) continue;
+        if (segCross(rot[i], rot[i+1], rot[j], rot[j+1])){
+          if (!crossings.length || Math.abs(j - crossings[crossings.length-1]) >= 8) crossings.push(j);
+        }
+      }
+    }
+    let bridges = "";
+    crossings.forEach(cj => {
+      const lo = Math.max(0, cj - 7), hi = Math.min(nRot, cj + 8);
+      if (hi - lo >= 2){
+        const bd = polyD(rot.slice(lo, hi));
+        const bcol = state.sectors ? secCol(cum[Math.min(cj, nRot-1)] / tot) : gc;
+        bridges += `<path d="${bd}" fill="none" stroke="#28344a" stroke-width="13.5" stroke-linecap="butt" stroke-linejoin="round" stroke-opacity="0.96"/>`
+          + `<path d="${bd}" fill="none" stroke="#05080f" stroke-width="11.5" stroke-linecap="butt" stroke-linejoin="round"/>`
+          + `<path d="${bd}" fill="none" stroke="${bcol}" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+      }
+    });
+
+    const sf = rot[0], sf2 = rot[Math.min(2,rot.length-1)];
+    const ang = Math.atan2(sf2[1]-sf[1], sf2[0]-sf[0])*180/Math.PI;
+    let chk = `<g transform="translate(${sf[0].toFixed(1)},${sf[1].toFixed(1)}) rotate(${ang.toFixed(1)})">`;
+    for(let r=0;r<2;r++) for(let c=0;c<6;c++) chk += `<rect x="${(-2.5+r*2.5).toFixed(1)}" y="${(-9+c*3).toFixed(1)}" width="2.5" height="3" fill="${(r+c)%2===0?'#fff':'#0f172a'}"/>`;
+    chk += `</g>`;
+    const ai = Math.max(1, Math.min(rot.length-2, Math.floor(rot.length*0.09)));
+    const aa = Math.atan2(rot[ai+1][1]-rot[ai-1][1], rot[ai+1][0]-rot[ai-1][0])*180/Math.PI;
+    const arr = `<polygon points="8,0 -5,-5 -2,0 -5,5" transform="translate(${rot[ai][0].toFixed(1)},${rot[ai][1].toFixed(1)}) rotate(${aa.toFixed(1)})" fill="#f8fafc" stroke="#0b0f19" stroke-width="0.9"/>`;
+    const fin = !closed ? `<circle cx="${rot[rot.length-1][0].toFixed(1)}" cy="${rot[rot.length-1][1].toFixed(1)}" r="6.5" fill="#0f172a" stroke="#f8fafc" stroke-width="1.6"/><circle cx="${rot[rot.length-1][0].toFixed(1)}" cy="${rot[rot.length-1][1].toFixed(1)}" r="2.8" fill="#ef4444"/>` : "";
+
+    let tBadges = "";
+    if (state.turns && t.turn_markers){
+      let area = 0; for(let i=0;i<sPts.length;i++){ const a=sPts[i], b=sPts[(i+1)%sPts.length]; area += a[0]*b[1]-b[0]*a[1]; }
+      const sgn = area >= 0 ? 1 : -1;
+      t.turn_markers.slice(0,12).forEach(tm => {
+        const ci = Math.max(0, Math.min(sPts.length-1, Number(tm.idx||0)));
+        const di = ctrl[ci];
+        const dp = closed ? (di-2+dense.length-1)%(dense.length-1) : Math.max(0,di-2);
+        const dn = closed ? (di+2)%(dense.length-1) : Math.min(dense.length-1,di+2);
+        const vx = dense[dn][0]-dense[dp][0], vy = dense[dn][1]-dense[dp][1];
+        const vl = Math.hypot(vx,vy) || 1;
+        let nx = -vy/vl*sgn, ny = vx/vl*sgn;
+        if (tm.side === "in"){ nx=-nx; ny=-ny; }
+        const bx = Math.max(11, Math.min(W-11, dense[di][0]+nx*15));
+        const by = Math.max(11, Math.min(H-11, dense[di][1]+ny*15));
+        const sc2 = (tm.severity==="hairpin"||tm.severity==="heavy") ? "#ef4444" : ((tm.severity==="chicane"||tm.severity==="medium") ? "#eab308" : "#94a3b8");
+        tBadges += `<circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="7.2" fill="#0f172a" stroke="${sc2}" stroke-width="1.2"/>`
+          + `<text x="${bx.toFixed(1)}" y="${(by+2.6).toFixed(1)}" font-family="ui-monospace,monospace" font-size="7.2" font-weight="700" fill="#f1f5f9" text-anchor="middle">${esc(tm.num)}</text>`;
+      });
+    }
+
+    const animPathD = polyD(rot);
+    const ghostEl = state.ghost
+      ? `<circle class="ta-ghost-dot" data-uid="${uid}" cx="${rot[0][0].toFixed(1)}" cy="${rot[0][1].toFixed(1)}" r="5.2" fill="#ffffff" stroke="#e10600" stroke-width="2"/>`
+      : "";
+
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t.name)} layout">`
+      + `<line x1="8" y1="${H/2}" x2="${W-8}" y2="${H/2}" stroke="#161f31" stroke-width="0.8"/>`
+      + `<line x1="${W/2}" y1="8" x2="${W/2}" y2="${H-8}" stroke="#161f31" stroke-width="0.8"/>`
+      + `<path d="${fullD}" fill="none" stroke="#28344a" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/>`
+      + `<path d="${fullD}" fill="none" stroke="#05080f" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round"/>`
+      + extra + ribbon + bridges
+      + `<path d="${fullD}" fill="none" stroke="#ffffff" stroke-width="0.9" stroke-opacity="0.14" stroke-linecap="round" stroke-linejoin="round"/>`
+      + `<path id="anim-${uid}" d="${animPathD}" fill="none" stroke="none"/>`
+      + chk + arr + fin + tBadges + ghostEl + `</svg>`;
+  }
+
+  const DIRECT_PROVS = new Set(["HUD Trace", "Tilemap Trace", "Diorama Trace"]);
+
+  function filtered(){
+    const q = state.q.trim().toLowerCase();
+    return TRACKS.filter(t => {
+      if (state.era !== "all" && (t.era||"") !== state.era) return false;
+      if (state.game !== "all" && t.game !== state.game) return false;
+      if (state.analogue !== "all" && (t.analogue_tag||"") !== state.analogue) return false;
+      if (state.type === "circuit" && (t.closed === false || t.game_slug === "ideal_blueprint")) return false;
+      if (state.type === "p2p" && (t.closed !== false || t.game_slug === "ideal_blueprint")) return false;
+      if (state.type === "blueprint" && t.game_slug !== "ideal_blueprint") return false;
+      if (state.prov === "direct" && !DIRECT_PROVS.has(t.layout_provenance)) return false;
+      if (state.prov !== "all" && state.prov !== "direct" && t.layout_provenance !== state.prov) return false;
+      const a = Number(t.lap_time_avg_s || 0);
+      if (state.win === "lt25" && a >= 25) return false;
+      if (state.win === "25_45" && (a < 25 || a > 45)) return false;
+      if (state.win === "45_80" && (a < 45 || a > 80)) return false;
+      if (state.win === "gt80" && a <= 80) return false;
+      if (q && !(t.name+" "+t.game+" "+(t.era||"")+" "+(t.analogue_tag||"")+" "+(t.inspiration||"")+" "+t.track_type+" "+t.surface+" "+(t.layout_provenance||"")).toLowerCase().includes(q)) return false;
+      return true;
+    });
+  }
+
+  function renderKpis(list){
+    const circuits = list.filter(t => t.closed !== false && t.game_slug !== "ideal_blueprint");
+    const avgC = circuits.length ? circuits.reduce((a,b)=>a+Number(b.lap_time_avg_s),0)/circuits.length : 0;
+    const avgTurns = list.length ? list.reduce((a,b)=>a+Number(b.corners||0),0)/list.length : 0;
+    const traced = list.filter(t => DIRECT_PROVS.has(t.layout_provenance)).length;
+    el("ta-kpis").innerHTML = [
+      [list.length, "Matching Tracks (of "+TRACKS.length+")"],
+      [circuits.length ? fmtTime(avgC) : "—", "Mean Circuit Lap Time"],
+      [list.length ? avgTurns.toFixed(1) : "—", "Avg Corners / Pieces"],
+      [traced + " / " + list.length, "Direct Pixel Traces"],
+    ].map(([v,l]) => `<div class="ta-kpi"><div class="ta-kpi-val">${esc(v)}</div><div class="ta-kpi-lbl">${esc(l)}</div></div>`).join("");
+  }
+
+  function downloadFile(name, content, mime){
+    const blob = new Blob([content], { type: mime });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = name; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+  }
+
+  function makeSvgLink(trackId, label){
+    const a = document.createElement("a");
+    a.className = "ta-btn-dark";
+    a.setAttribute("href", "./screenshots/tracks/" + encodeURIComponent(trackId) + ".svg");
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.textContent = label;
+    return a;
+  }
+
+  function buildOverlaySvgEl(t){
+    const NS = "http://www.w3.org/2000/svg";
+    const [sx, sy, ox, oy] = t.overlay_uv_transform;
+    const closed = t.closed !== false;
+    const toUv = pts => pts.map(p => [(sx * Number(p[0]) + ox) * 1000, (sy * Number(p[1]) + oy) * 1000]);
+    const pcol = PCOL[t.layout_provenance] || "#38bdf8";
+
+    const svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("viewBox", "0 0 1000 1000");
+    svg.setAttribute("preserveAspectRatio", "none");
+    svg.setAttribute("aria-hidden", "true");
+
+    const addPath = (d, stroke, width, dash) => {
+      const p = document.createElementNS(NS, "path");
+      p.setAttribute("d", d);
+      p.setAttribute("fill", "none");
+      p.setAttribute("stroke", stroke);
+      p.setAttribute("stroke-width", String(width));
+      p.setAttribute("stroke-linecap", "round");
+      p.setAttribute("stroke-linejoin", "round");
+      p.setAttribute("vector-effect", "non-scaling-stroke");
+      if (dash) p.setAttribute("stroke-dasharray", dash);
+      svg.appendChild(p);
+    };
+
+    if (t.pit_lane && t.pit_lane.length >= 2){
+      const pd = polyD(catmullPts(toUv(t.pit_lane), false, 8).dense);
+      addPath(pd, "#05080f", 5);
+      addPath(pd, "#cbd5e1", 2.2, "6 4");
+    }
+    if (t.shortcut && t.shortcut.length >= 2){
+      const sd = polyD(catmullPts(toUv(t.shortcut), false, 8).dense);
+      addPath(sd, "#05080f", 5);
+      addPath(sd, "#22c55e", 2.2, "6 4");
+    }
+
+    const ctrl = toUv(t.points);
+    const { dense } = catmullPts(ctrl, closed, 12);
+    // Sequential painter's-ordered chunks so self-crossings read cleanly
+    const step = 6;
+    for (let i = 0; i < dense.length - 1; i += step){
+      const chunk = dense.slice(i, Math.min(dense.length, i + step + 1));
+      if (chunk.length >= 2){
+        const cd = polyD(chunk);
+        addPath(cd, "#05080f", 5.0);
+        addPath(cd, pcol, 2.2);
+      }
+    }
+
+    ctrl.forEach((pt, idx) => {
+      const isSf = idx === ((t.sf_idx || 0) % ctrl.length);
+      const c = document.createElementNS(NS, "ellipse");
+      c.setAttribute("cx", pt[0].toFixed(1));
+      c.setAttribute("cy", pt[1].toFixed(1));
+      c.setAttribute("rx", isSf ? "10" : "5.5");
+      c.setAttribute("ry", isSf ? "10" : "5.5");
+      c.setAttribute("fill", isSf ? "#22c55e" : "#ff3b7f");
+      c.setAttribute("stroke", "#05080f");
+      c.setAttribute("stroke-width", "1.6");
+      c.setAttribute("vector-effect", "non-scaling-stroke");
+      svg.appendChild(c);
+    });
+    return svg;
+  }
+
+  function makeEditorLink(trackId, label){
+    const a = document.createElement("a");
+    a.className = "ta-btn-dark pri";
+    a.setAttribute("href", "./track-editor.html?track=" + encodeURIComponent(trackId));
+    a.textContent = label;
+    return a;
+  }
+
+  function openModal(t){
+    const rows = (t.turn_markers||[]).map(m => `<tr><td><strong>T${esc(m.num)}</strong></td><td>${esc(m.name||"—")}</td><td>${esc(m.severity||"—")}</td><td>${esc(m.side||"—")}</td></tr>`).join("") || `<tr><td colspan="4">No turn markers annotated.</td></tr>`;
+    const srcs = (t.source_urls||[]);
+    const hasOverlay = Boolean(t.reference_crop && Array.isArray(t.overlay_uv_transform) && t.overlay_uv_transform.length === 4);
+    el("ta-modal-content").innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;">
+        <div>
+          <div class="ta-kicker" style="color:${GCOL[t.game]||'#e10600'}">${esc(t.game)} · ${esc(t.era||"")} · ${esc(t.track_type)}</div>
+          <h2 style="margin:4px 0;">${esc(t.name)}</h2>
+          <div style="color:#94a3b8;font-size:0.84rem;">${esc(t.direction)} · ${esc(t.surface)} · Archetype: <strong>${esc(t.analogue_tag||"—")}</strong> · ${esc(t.inspiration||"")}</div>
+        </div>
+        <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;" id="ta-modal-hdr-btns">
+          <button type="button" id="ta-modal-x" class="ta-btn-dark">Close</button>
+        </div>
+      </div>
+      <div style="margin:12px 0;background:#0d1320;border:1px solid #1f2937;border-radius:8px;overflow:hidden;">${buildTrackSvg(t, 440, 260, "modal-"+t.id)}</div>
+      <div id="ta-modal-overlay-slot"></div>
+      <div style="font-size:0.82rem;color:#cbd5e1;margin-bottom:10px;"><strong>Provenance:</strong> ${esc(t.layout_provenance)} / ${esc(t.timing_provenance)}<br>${esc(t.timing_note||"")}</div>
+      <h3 style="margin:10px 0 4px;font-size:0.9rem;">Turn-by-Turn Markers (${(t.turn_markers||[]).length})</h3>
+      <table><thead><tr><th>#</th><th>Label</th><th>Severity</th><th>Side</th></tr></thead><tbody>${rows}</tbody></table>
+      <h3 style="margin:12px 0 4px;font-size:0.9rem;">Cited Sources</h3>
+      <ul id="ta-modal-srcs" style="margin:4px 0 0 18px;font-size:0.78rem;"></ul>`;
+    el("ta-modal-hdr-btns").insertBefore(makeEditorLink(t.id, "Edit Spline ✎"), el("ta-modal-x"));
+    el("ta-modal-hdr-btns").insertBefore(makeSvgLink(t.id, "Open Infographic SVG ↗"), el("ta-modal-x"));
+
+    if (hasOverlay){
+      const slot = el("ta-modal-overlay-slot");
+      const box = document.createElement("div");
+      box.className = "ta-overlay-box";
+      const hdr = document.createElement("div");
+      hdr.className = "ta-overlay-hdr";
+      const title = document.createElement("strong");
+      title.textContent = "Source Pixel Overlay (Anti-Hallucination Proof)";
+      const lbl = document.createElement("label");
+      lbl.className = "ta-check";
+      const cb = document.createElement("input");
+      cb.type = "checkbox";
+      cb.checked = true;
+      cb.id = "ta-ov-toggle";
+      lbl.appendChild(cb);
+      lbl.appendChild(document.createTextNode(" Show Vector Spline Overlay"));
+      hdr.appendChild(title);
+      hdr.appendChild(lbl);
+
+      const stage = document.createElement("div");
+      stage.className = "ta-overlay-stage";
+      const wrap = document.createElement("div");
+      wrap.className = "ta-overlay-wrap";
+      const img = document.createElement("img");
+      img.setAttribute("src", "./" + String(t.reference_crop).replace(/^\/+/, ""));
+      img.setAttribute("alt", "Un-gridded source reference crop for " + t.name);
+      const ovSvg = buildOverlaySvgEl(t);
+      wrap.appendChild(img);
+      wrap.appendChild(ovSvg);
+      stage.appendChild(wrap);
+      cb.addEventListener("change", () => { ovSvg.style.display = cb.checked ? "block" : "none"; });
+
+      const meta = document.createElement("div");
+      meta.className = "ta-overlay-meta";
+      const cs = Array.isArray(t.crop_size) ? t.crop_size.join("×") + "px" : "—";
+      meta.textContent = t.layout_provenance + " · " + (t.coord_space || "crop_uv") + " (" + cs + ") · crop: " + t.reference_crop + " · pink=control pts · green=S/F";
+
+      box.appendChild(hdr);
+      box.appendChild(stage);
+      box.appendChild(meta);
+      slot.appendChild(box);
+    }
+
+    const ul = el("ta-modal-srcs");
+    if (srcs.length){
+      srcs.forEach(u => {
+        const li = document.createElement("li");
+        const a = document.createElement("a");
+        a.setAttribute("href", u); a.target = "_blank"; a.rel = "noopener"; a.textContent = u;
+        li.appendChild(a); ul.appendChild(li);
+      });
+    } else {
+      const li = document.createElement("li");
+      li.textContent = "Prescriptive blueprint synthesized from corpus.";
+      ul.appendChild(li);
+    }
+    el("ta-modal-bg").classList.add("open");
+    el("ta-modal-x").onclick = () => el("ta-modal-bg").classList.remove("open");
+  }
+
+  function pickPeersFor(t){
+    const peer = TRACKS.find(x => x.id !== t.id && x.game_slug !== "ideal_blueprint" && x.game !== t.game && x.analogue_tag && x.analogue_tag === t.analogue_tag)
+      || TRACKS.find(x => x.id !== t.id && x.game_slug !== "ideal_blueprint" && x.game !== t.game && (x.closed !== false) === (t.closed !== false))
+      || IDEALS[0];
+    let ideal = IDEALS[0];
+    if (t.closed === false && IDEALS[2]) ideal = IDEALS[2];
+    else if ((t.game === "Make Way" || t.analogue_tag === "figure-8" || t.analogue_tag === "combat") && IDEALS[1]) ideal = IDEALS[1];
+    return [t.id, peer ? peer.id : "", ideal && ideal.id !== t.id && (!peer || ideal.id !== peer.id) ? ideal.id : ""];
+  }
+
+  function collectGhostNodes(list){
+    animNodes = [];
+    if (!state.ghost) return;
+    document.querySelectorAll(".ta-ghost-dot").forEach(dot => {
+      const uid = dot.dataset.uid;
+      const path = document.getElementById("anim-"+uid);
+      if (!path || typeof path.getTotalLength !== "function") return;
+      let t = null;
+      if (uid.startsWith("g-")) t = list[Number(uid.slice(2))];
+      else if (uid.startsWith("cmp-0-")) t = TRACKS.find(x => x.id === state.cmpSlots[0]);
+      else if (uid.startsWith("cmp-1-")) t = TRACKS.find(x => x.id === state.cmpSlots[1]);
+      else if (uid.startsWith("cmp-2-")) t = TRACKS.find(x => x.id === state.cmpSlots[2]);
+      if (!t) return;
+      const len = path.getTotalLength();
+      if (len > 1) animNodes.push({ dot, path, len, dur: Math.max(5, Number(t.lap_time_avg_s || 30)) });
+    });
+  }
+
+  function renderCompare(){
+    const card = el("ta-compare-card");
+    if (!state.cmpOpen){ card.style.display = "none"; return; }
+    const active = state.cmpSlots.map((id, i) => ({ slot: i, t: id ? TRACKS.find(x => x.id === id) : null })).filter(x => x.t);
+    if (!active.length){ card.style.display = "none"; return; }
+    card.style.display = "block";
+    syncSlotSelects();
+    el("ta-cmp-title").textContent = active.map(x => x.t.name).join("  vs.  ");
+    const grid = el("ta-cmp-grid");
+    grid.className = "ta-cmp-grid" + (active.length === 3 ? " cols-3" : "");
+    grid.innerHTML = active.map(({slot, t}) => `<div class="ta-cmp-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:6px;">
+        <strong style="font-size:0.9rem;">${esc(t.name)}</strong>
+        <span class="ta-kicker" style="color:${GCOL[t.game]||'#e10600'}">${esc(t.game)}</span>
+      </div>${buildTrackSvg(t, 360, 215, "cmp-"+slot+"-"+t.id)}
+      <div class="ta-cmp-meta" id="ta-cmp-meta-${slot}">
+        <span>${esc(t.era||"")} · ${esc(t.analogue_tag||"—")}</span>
+      </div></div>`).join("");
+    active.forEach(({slot, t}) => {
+      const m = el("ta-cmp-meta-" + slot);
+      if (m) m.appendChild(makeSvgLink(t.id, "SVG ↗"));
+    });
+    const spc = t => (Number(t.lap_time_avg_s)/Math.max(1,Number(t.corners||1))).toFixed(1)+"s/c";
+    const hdr = active.map(x => `<th>${esc(x.t.name)}</th>`).join("");
+    const row = (lbl, fn) => `<tr><td><strong>${lbl}</strong></td>${active.map(x => `<td>${fn(x.t)}</td>`).join("")}</tr>`;
+    el("ta-cmp-table").innerHTML = `<table class="ta-delta-tbl"><thead><tr><th>Metric</th>${hdr}</tr></thead><tbody>`
+      + row("Game / Era", t => esc(t.game) + " <span style=\"color:var(--text-muted);font-size:0.75rem;\">(" + esc(t.era||"") + ")</span>")
+      + row("Avg Lap / Stage", t => fmtTime(t.lap_time_avg_s))
+      + row("Pro / Fast Time", t => t.lap_time_pro_s!=null ? fmtTime(t.lap_time_pro_s) : "—")
+      + row("Corners / Pieces", t => esc(t.corners))
+      + row("Corner Cadence", t => spc(t))
+      + row("Laps / Pit Delta", t => esc(t.typical_laps) + "L" + (t.pit_delta_s>0 ? " · +" + t.pit_delta_s + "s" : ""))
+      + row("Archetype", t => esc(t.analogue_tag||"—"))
+      + row("Provenance", t => esc(t.layout_provenance) + " / " + esc(t.timing_provenance))
+      + `</tbody></table>`;
+  }
+
+  function render(){
+    const list = filtered();
+    renderKpis(list);
+    renderCompare();
+    el("ta-empty").style.display = list.length ? "none" : "block";
+    el("ta-grid").innerHTML = list.map((t, i) => {
+      const gc = GCOL[t.game] || "#e10600";
+      const pc = PCOL[t.layout_provenance] || "#94a3b8";
+      const spc = (Number(t.lap_time_avg_s)/Math.max(1,Number(t.corners||1))).toFixed(1);
+      return `<article class="ta-card">
+        <div class="ta-card-bar" style="background:${gc};"></div>
+        <div class="ta-card-head">
+          <div class="ta-card-top">
+            <span class="ta-kicker" style="color:${gc};">${esc(t.game)} · ${esc(t.analogue_tag||t.track_type)}</span>
+            <span class="ta-pill" style="color:${pc};border-color:${pc};background:rgba(15,23,42,0.7);">${esc(t.layout_provenance)}</span>
+          </div>
+          <h3 class="ta-title">${esc(t.name)}</h3>
+          <div class="ta-sub">${esc(t.era||"")} · ${esc(t.direction)} · ${esc(t.surface)}</div>
+        </div>
+        <div class="ta-svg-box">${buildTrackSvg(t, 340, 200, "g-"+i)}</div>
+        <div class="ta-stats">
+          <div class="ta-stat"><div class="ta-stat-k">${t.closed===false?"Avg Stage":"Avg Lap"}</div><div class="ta-stat-v">${fmtTime(t.lap_time_avg_s)}</div></div>
+          <div class="ta-stat"><div class="ta-stat-k">Pro / Fast</div><div class="ta-stat-v">${t.lap_time_pro_s!=null?fmtTime(t.lap_time_pro_s):"—"}</div></div>
+          <div class="ta-stat"><div class="ta-stat-k">Corners</div><div class="ta-stat-v">${esc(t.corners)} (${spc}s)</div></div>
+          <div class="ta-stat"><div class="ta-stat-k">${t.closed===false?"Length":"Laps / Pit"}</div><div class="ta-stat-v">${t.closed===false?("~"+(Number(t.est_length_m||0)/1000).toFixed(1)+"km"):(t.typical_laps+"L"+(t.pit_delta_s>0?" +"+Math.round(t.pit_delta_s)+"s":""))}</div></div>
+        </div>
+        <div class="ta-card-actions" data-card-actions="${esc(t.id)}">
+          <button type="button" class="ta-btn-dark pri" data-act="cmp" data-id="${esc(t.id)}">Compare</button>
+          <button type="button" class="ta-btn-dark" data-act="info" data-id="${esc(t.id)}">Turns &amp; Sources</button>
+          <button type="button" class="ta-btn-dark" data-act="json" data-id="${esc(t.id)}">JSON</button>
+        </div>
+      </article>`;
+    }).join("");
+
+    // Inject standalone individual SVG links safely via DOM API
+    el("ta-grid").querySelectorAll(".ta-card-actions").forEach(bar => {
+      const tid = bar.dataset.cardActions;
+      const jsonBtn = bar.querySelector('button[data-act="json"]');
+      bar.insertBefore(makeSvgLink(tid, "SVG ↗"), jsonBtn);
+    });
+
+    el("ta-grid").querySelectorAll("button[data-act]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const t = TRACKS.find(x => x.id === btn.dataset.id);
+        if (!t) return;
+        const act = btn.dataset.act;
+        if (act === "info") openModal(t);
+        else if (act === "cmp"){
+          state.cmpSlots = pickPeersFor(t);
+          state.cmpOpen = true;
+          renderCompare();
+          collectGhostNodes(list);
+          startAnim();
+          el("ta-compare-card").scrollIntoView({ behavior:"smooth", block:"start" });
+        }
+        else if (act === "json"){ downloadFile(t.id+".json", JSON.stringify(t, null, 2), "application/json"); }
+      });
+    });
+
+    collectGhostNodes(list);
+    startAnim();
+  }
+
+  function tick(now){
+    if (state.speed > 0 && animNodes.length){
+      const elapsed = ((now - startTs) / 1000) * state.speed;
+      for (const n of animNodes){
+        const frac = (elapsed / n.dur) % 1;
+        const pt = n.path.getPointAtLength(frac * n.len);
+        n.dot.setAttribute("cx", pt.x.toFixed(1));
+        n.dot.setAttribute("cy", pt.y.toFixed(1));
+      }
+      rafId = requestAnimationFrame(tick);
+    } else {
+      rafId = null;
+    }
+  }
+  function startAnim(){
+    if (rafId){ cancelAnimationFrame(rafId); rafId = null; }
+    if (state.ghost && state.speed > 0 && animNodes.length) rafId = requestAnimationFrame(tick);
+  }
+
+  function refreshCompareAndAnim(){
+    renderCompare();
+    collectGhostNodes(filtered());
+    startAnim();
+  }
+
+  el("ta-era").addEventListener("change", e => { state.era = e.target.value; render(); });
+  el("ta-game").addEventListener("change", e => { state.game = e.target.value; render(); });
+  el("ta-analogue").addEventListener("change", e => { state.analogue = e.target.value; render(); });
+  el("ta-type").addEventListener("change", e => { state.type = e.target.value; render(); });
+  el("ta-prov").addEventListener("change", e => { state.prov = e.target.value; render(); });
+  el("ta-window").addEventListener("change", e => { state.win = e.target.value; render(); });
+  el("ta-search").addEventListener("input", e => { state.q = e.target.value; render(); });
+  el("ta-sectors").addEventListener("change", e => { state.sectors = e.target.checked; render(); });
+  el("ta-turns").addEventListener("change", e => { state.turns = e.target.checked; render(); });
+  el("ta-pits").addEventListener("change", e => { state.pits = e.target.checked; render(); });
+  el("ta-ghost").addEventListener("change", e => { state.ghost = e.target.checked; render(); });
+  ["ta-cmp-a", "ta-cmp-b", "ta-cmp-c"].forEach((sid, idx) => {
+    el(sid).addEventListener("change", e => { state.cmpSlots[idx] = e.target.value; refreshCompareAndAnim(); });
+  });
+  el("ta-cmp-close").addEventListener("click", () => { state.cmpOpen = false; refreshCompareAndAnim(); });
+  document.querySelectorAll(".ta-preset-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const ids = PRESETS[btn.dataset.preset];
+      if (!ids) return;
+      state.cmpSlots = [ids[0]||"", ids[1]||"", ids[2]||""];
+      state.cmpOpen = true;
+      refreshCompareAndAnim();
+      el("ta-compare-card").scrollIntoView({ behavior:"smooth", block:"start" });
+    });
+  });
+  el("ta-modal-bg").addEventListener("click", e => { if (e.target.id === "ta-modal-bg") e.target.classList.remove("open"); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") el("ta-modal-bg").classList.remove("open"); });
+  document.querySelectorAll(".ta-speed-btn").forEach(b => {
+    b.addEventListener("click", () => {
+      document.querySelectorAll(".ta-speed-btn").forEach(x => x.classList.remove("active"));
+      b.classList.add("active");
+      state.speed = Number(b.dataset.speed);
+      startTs = performance.now();
+      startAnim();
+    });
+  });
+
+  render();
+})();
+</script>

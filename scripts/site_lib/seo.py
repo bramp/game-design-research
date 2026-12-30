@@ -10,6 +10,17 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
+from .markdown import (
+    ATX_HEADING_RE,
+    CAPTION_ONLY_RE,
+    FENCE_START_RE,
+    HR_RE,
+    IMG_ONLY_RE,
+    OL_RE,
+    UL_RE,
+    strip_nav_bars,
+)
+
 SITE_BASE_URL = "https://bramp.net/game-design-research/"
 SITE_NAME = "Video Game Design Research"
 AUTHOR_NAME = "Andrew Brampton"
@@ -28,13 +39,6 @@ GA4_HEAD_SNIPPET = f"""<!-- Google tag (gtag.js) -->
     gtag('config', '{GA4_MEASUREMENT_ID}', {{ content_group: '{GA4_CONTENT_GROUP}' }});
   </script>"""
 
-_FENCE_START_RE = re.compile(r"^```(\S*)\s*$")
-_ATX_HEADING_RE = re.compile(r"^(#{1,6})\s+(.*?)\s*#*\s*$")
-_HR_RE = re.compile(r"^([-*_])(?:\s*\1){2,}\s*$")
-_UL_RE = re.compile(r"^(\s*)[-*+]\s+(.*)$")
-_OL_RE = re.compile(r"^(\s*)(\d+)\.\s+(.*)$")
-_IMG_ONLY_RE = re.compile(r"^!\[([^\]]*)\]\(([^)]+)\)\s*$")
-_CAPTION_ONLY_RE = re.compile(r"^\*(?!\*)(.+?)(?<!\*)\*\s*$")
 _CITATION_PAREN_RE = re.compile(
     r"\s*\((?:[^()\[\]]*\[[^\]]+\]\(https?://(?:[^()]|\([^()]*\))+\)[^()\[\]]*(?:[;,]\s*)?)+\)"
 )
@@ -54,17 +58,6 @@ _SKIP_DESC_PREFIX_RE = re.compile(
     r"Version\s*(?:&|and)\s*Geography\s+Clarification)",
     re.IGNORECASE,
 )
-
-
-def _strip_nav_bars(text: str) -> str:
-    lines = text.splitlines()
-    while lines and (not lines[0].strip() or lines[0].startswith("[← Topic Index]")):
-        lines.pop(0)
-    while lines and (
-        not lines[-1].strip() or lines[-1].startswith("[← Topic Index]") or lines[-1].strip() == "---"
-    ):
-        lines.pop()
-    return "\n".join(lines).strip() + "\n"
 
 
 def _md_to_clean_prose(text: str) -> str:
@@ -107,7 +100,7 @@ def _truncate_description(text: str, max_len: int = 160) -> str:
 
 def extract_chapter_description(raw_md: str, fallback: str) -> str:
     """Extract a concise plain-text description from the opening thesis or prose paragraph."""
-    lines = _strip_nav_bars(raw_md).splitlines()
+    lines = strip_nav_bars(raw_md).splitlines()
     in_fence = False
     skip_quote_block = False
     para_lines: list[str] = []
@@ -132,7 +125,7 @@ def extract_chapter_description(raw_md: str, fallback: str) -> str:
 
     for line in lines:
         st = line.strip()
-        if _FENCE_START_RE.match(st):
+        if FENCE_START_RE.match(st):
             cand = _flush_candidate()
             if cand:
                 return cand
@@ -158,19 +151,19 @@ def extract_chapter_description(raw_md: str, fallback: str) -> str:
             continue
         skip_quote_block = False
         if (
-            _ATX_HEADING_RE.match(st)
-            or _HR_RE.match(st)
-            or _IMG_ONLY_RE.match(st)
+            ATX_HEADING_RE.match(st)
+            or HR_RE.match(st)
+            or IMG_ONLY_RE.match(st)
             or st.startswith("|")
             or st.startswith("$$")
-            or _UL_RE.match(st)
-            or _OL_RE.match(st)
+            or UL_RE.match(st)
+            or OL_RE.match(st)
         ):
             cand = _flush_candidate()
             if cand:
                 return cand
             continue
-        if not para_lines and _CAPTION_ONLY_RE.match(st):
+        if not para_lines and CAPTION_ONLY_RE.match(st):
             continue
         para_lines.append(st)
 

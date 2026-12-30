@@ -1,1 +1,1 @@
-"""Reusable SEO metadata, sitemap generation, and static-site verification helpers."""
+"""Reusable static-site pipeline (Markdown, media, layout, tools, pages, SEO, sitemap, verify)."""
