@@ -929,5 +929,1140 @@
         "bytes": 154355
       }
     ]
+  },
+  "f1_track_atlas": {
+    "title": "F1 Broadcast-Style Vector SVG Track Atlas (19 Game Grids + 4 Synthesis Plates + 69 Individual Track Cards)",
+    "generator": "scripts/render_f1_tracks.py",
+    "dataset": "topics/top-down-racing/tracks/",
+    "images": [
+      {
+        "filename": "f1_grid_04_super_sprint.svg",
+        "path": "screenshots/f1_grid_04_super_sprint.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 04 Super Sprint",
+        "bytes": 92404
+      },
+      {
+        "filename": "f1_grid_05_rc_pro_am.svg",
+        "path": "screenshots/f1_grid_05_rc_pro_am.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 05 Rc Pro Am",
+        "bytes": 73090
+      },
+      {
+        "filename": "f1_grid_06_super_off_road.svg",
+        "path": "screenshots/f1_grid_06_super_off_road.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 06 Super Off Road",
+        "bytes": 75499
+      },
+      {
+        "filename": "f1_grid_07_super_cars_ii.svg",
+        "path": "screenshots/f1_grid_07_super_cars_ii.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 07 Super Cars Ii",
+        "bytes": 71793
+      },
+      {
+        "filename": "f1_grid_08_micro_machines_1_and_2.svg",
+        "path": "screenshots/f1_grid_08_micro_machines_1_and_2.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 08 Micro Machines 1 And 2",
+        "bytes": 82335
+      },
+      {
+        "filename": "f1_grid_09_super_mario_kart.svg",
+        "path": "screenshots/f1_grid_09_super_mario_kart.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 09 Super Mario Kart",
+        "bytes": 89288
+      },
+      {
+        "filename": "f1_grid_10_rock_n_roll_racing.svg",
+        "path": "screenshots/f1_grid_10_rock_n_roll_racing.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 10 Rock N Roll Racing",
+        "bytes": 66724
+      },
+      {
+        "filename": "f1_grid_11_skidmarks_and_super_skidmarks.svg",
+        "path": "screenshots/f1_grid_11_skidmarks_and_super_skidmarks.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 11 Skidmarks And Super Skidmarks",
+        "bytes": 58182
+      },
+      {
+        "filename": "f1_grid_12_death_rally.svg",
+        "path": "screenshots/f1_grid_12_death_rally.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 12 Death Rally",
+        "bytes": 60068
+      },
+      {
+        "filename": "f1_grid_13_micro_machines_v3_and_mashed.svg",
+        "path": "screenshots/f1_grid_13_micro_machines_v3_and_mashed.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 13 Micro Machines V3 And Mashed",
+        "bytes": 67208
+      },
+      {
+        "filename": "f1_grid_14_ignition.svg",
+        "path": "screenshots/f1_grid_14_ignition.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 14 Ignition",
+        "bytes": 37177
+      },
+      {
+        "filename": "f1_grid_15_generally_1_and_2.svg",
+        "path": "screenshots/f1_grid_15_generally_1_and_2.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 15 Generally 1 And 2",
+        "bytes": 105652
+      },
+      {
+        "filename": "f1_grid_16_reckless_racing_and_motorstorm_rc.svg",
+        "path": "screenshots/f1_grid_16_reckless_racing_and_motorstorm_rc.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 16 Reckless Racing And Motorstorm Rc",
+        "bytes": 59968
+      },
+      {
+        "filename": "f1_grid_17_art_of_rally.svg",
+        "path": "screenshots/f1_grid_17_art_of_rally.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 17 Art Of Rally",
+        "bytes": 167498
+      },
+      {
+        "filename": "f1_grid_18_circuit_superstars.svg",
+        "path": "screenshots/f1_grid_18_circuit_superstars.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 18 Circuit Superstars",
+        "bytes": 270648
+      },
+      {
+        "filename": "f1_grid_19_super_woden_gp_2.svg",
+        "path": "screenshots/f1_grid_19_super_woden_gp_2.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 19 Super Woden Gp 2",
+        "bytes": 131178
+      },
+      {
+        "filename": "f1_grid_20_make_way.svg",
+        "path": "screenshots/f1_grid_20_make_way.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 20 Make Way",
+        "bytes": 109589
+      },
+      {
+        "filename": "f1_grid_21_new_star_gp.svg",
+        "path": "screenshots/f1_grid_21_new_star_gp.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid 21 New Star Gp",
+        "bytes": 264075
+      },
+      {
+        "filename": "f1_grid_pgrc.svg",
+        "path": "screenshots/f1_grid_pgrc.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Grid Pgrc",
+        "bytes": 191474
+      },
+      {
+        "filename": "f1_atlas_07_lap_time_and_corner_distributions.svg",
+        "path": "screenshots/f1_atlas_07_lap_time_and_corner_distributions.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Atlas 07 Lap Time And Corner Distributions",
+        "bytes": 32758
+      },
+      {
+        "filename": "f1_atlas_08_ideal_track_blueprints.svg",
+        "path": "screenshots/f1_atlas_08_ideal_track_blueprints.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Atlas 08 Ideal Track Blueprints",
+        "bytes": 100653
+      },
+      {
+        "filename": "f1_synthesis_01_historical_to_modern_evolution.svg",
+        "path": "screenshots/f1_synthesis_01_historical_to_modern_evolution.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Synthesis 01 Historical To Modern Evolution",
+        "bytes": 283927
+      },
+      {
+        "filename": "f1_synthesis_02_same_analogue_head_to_head.svg",
+        "path": "screenshots/f1_synthesis_02_same_analogue_head_to_head.svg",
+        "source": "generated_vector_svg",
+        "title": "F1 Synthesis 02 Same Analogue Head To Head",
+        "bytes": 341860
+      },
+      {
+        "filename": "aor_finland_kairila.svg",
+        "path": "screenshots/tracks/aor_finland_kairila.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Aor Finland Kairila",
+        "bytes": 81595
+      },
+      {
+        "filename": "aor_germany_hockweiler.svg",
+        "path": "screenshots/tracks/aor_germany_hockweiler.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Aor Germany Hockweiler",
+        "bytes": 71495
+      },
+      {
+        "filename": "aor_japan_mount_akagi.svg",
+        "path": "screenshots/tracks/aor_japan_mount_akagi.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Aor Japan Mount Akagi",
+        "bytes": 110068
+      },
+      {
+        "filename": "aor_kenya_lake_nakuru.svg",
+        "path": "screenshots/tracks/aor_kenya_lake_nakuru.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Aor Kenya Lake Nakuru",
+        "bytes": 53938
+      },
+      {
+        "filename": "aor_norway_kvannkjosen.svg",
+        "path": "screenshots/tracks/aor_norway_kvannkjosen.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Aor Norway Kvannkjosen",
+        "bytes": 96979
+      },
+      {
+        "filename": "aor_sardinia_portu_maga.svg",
+        "path": "screenshots/tracks/aor_sardinia_portu_maga.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Aor Sardinia Portu Maga",
+        "bytes": 67051
+      },
+      {
+        "filename": "cs_bullseye_speedway.svg",
+        "path": "screenshots/tracks/cs_bullseye_speedway.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Cs Bullseye Speedway",
+        "bytes": 50643
+      },
+      {
+        "filename": "cs_copperwood.svg",
+        "path": "screenshots/tracks/cs_copperwood.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Cs Copperwood",
+        "bytes": 83985
+      },
+      {
+        "filename": "cs_faenza.svg",
+        "path": "screenshots/tracks/cs_faenza.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Cs Faenza",
+        "bytes": 83932
+      },
+      {
+        "filename": "cs_interstate_rx.svg",
+        "path": "screenshots/tracks/cs_interstate_rx.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Cs Interstate Rx",
+        "bytes": 83898
+      },
+      {
+        "filename": "cs_maple_ridge_gp.svg",
+        "path": "screenshots/tracks/cs_maple_ridge_gp.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Cs Maple Ridge Gp",
+        "bytes": 94230
+      },
+      {
+        "filename": "cs_rennvoort_gp.svg",
+        "path": "screenshots/tracks/cs_rennvoort_gp.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Cs Rennvoort Gp",
+        "bytes": 90257
+      },
+      {
+        "filename": "cs_siena.svg",
+        "path": "screenshots/tracks/cs_siena.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Cs Siena",
+        "bytes": 102400
+      },
+      {
+        "filename": "cs_sugar_hill_gp.svg",
+        "path": "screenshots/tracks/cs_sugar_hill_gp.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Cs Sugar Hill Gp",
+        "bytes": 80128
+      },
+      {
+        "filename": "cs_tilksport.svg",
+        "path": "screenshots/tracks/cs_tilksport.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Cs Tilksport",
+        "bytes": 103205
+      },
+      {
+        "filename": "cs_top_gear.svg",
+        "path": "screenshots/tracks/cs_top_gear.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Cs Top Gear",
+        "bytes": 90165
+      },
+      {
+        "filename": "cs_whistle_valley.svg",
+        "path": "screenshots/tracks/cs_whistle_valley.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Cs Whistle Valley",
+        "bytes": 81033
+      },
+      {
+        "filename": "dr_borneo.svg",
+        "path": "screenshots/tracks/dr_borneo.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Dr Borneo",
+        "bytes": 75640
+      },
+      {
+        "filename": "dr_velodrome.svg",
+        "path": "screenshots/tracks/dr_velodrome.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Dr Velodrome",
+        "bytes": 63816
+      },
+      {
+        "filename": "gr1_classic_circuit.svg",
+        "path": "screenshots/tracks/gr1_classic_circuit.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Gr1 Classic Circuit",
+        "bytes": 83787
+      },
+      {
+        "filename": "gr1_rally_or_cross.svg",
+        "path": "screenshots/tracks/gr1_rally_or_cross.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Gr1 Rally Or Cross",
+        "bytes": 80452
+      },
+      {
+        "filename": "gr2_cherry_blossom_gp.svg",
+        "path": "screenshots/tracks/gr2_cherry_blossom_gp.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Gr2 Cherry Blossom Gp",
+        "bytes": 77782
+      },
+      {
+        "filename": "gr2_stadium_n.svg",
+        "path": "screenshots/tracks/gr2_stadium_n.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Gr2 Stadium N",
+        "bytes": 53556
+      },
+      {
+        "filename": "ideal_arcade_combat.svg",
+        "path": "screenshots/tracks/ideal_arcade_combat.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Ideal Arcade Combat",
+        "bytes": 62978
+      },
+      {
+        "filename": "ideal_p2p_rally.svg",
+        "path": "screenshots/tracks/ideal_p2p_rally.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Ideal P2P Rally",
+        "bytes": 87513
+      },
+      {
+        "filename": "ideal_simcade_gp.svg",
+        "path": "screenshots/tracks/ideal_simcade_gp.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Ideal Simcade Gp",
+        "bytes": 75048
+      },
+      {
+        "filename": "ign_moosejaw_ravine.svg",
+        "path": "screenshots/tracks/ign_moosejaw_ravine.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Ign Moosejaw Ravine",
+        "bytes": 78351
+      },
+      {
+        "filename": "mashed_polar_wharf.svg",
+        "path": "screenshots/tracks/mashed_polar_wharf.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Mashed Polar Wharf",
+        "bytes": 66538
+      },
+      {
+        "filename": "mm1_breakfast_table.svg",
+        "path": "screenshots/tracks/mm1_breakfast_table.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Mm1 Breakfast Table",
+        "bytes": 82278
+      },
+      {
+        "filename": "mm2_ruler_bridge_loop.svg",
+        "path": "screenshots/tracks/mm2_ruler_bridge_loop.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Mm2 Ruler Bridge Loop",
+        "bytes": 114748
+      },
+      {
+        "filename": "mmv3_household_elim.svg",
+        "path": "screenshots/tracks/mmv3_household_elim.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Mmv3 Household Elim",
+        "bytes": 92439
+      },
+      {
+        "filename": "msrc_monument_valley.svg",
+        "path": "screenshots/tracks/msrc_monument_valley.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Msrc Monument Valley",
+        "bytes": 64780
+      },
+      {
+        "filename": "mw_finale_circuit.svg",
+        "path": "screenshots/tracks/mw_finale_circuit.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Mw Finale Circuit",
+        "bytes": 99187
+      },
+      {
+        "filename": "mw_midmatch_gauntlet.svg",
+        "path": "screenshots/tracks/mw_midmatch_gauntlet.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Mw Midmatch Gauntlet",
+        "bytes": 84907
+      },
+      {
+        "filename": "mw_round1_starter.svg",
+        "path": "screenshots/tracks/mw_round1_starter.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Mw Round1 Starter",
+        "bytes": 46870
+      },
+      {
+        "filename": "nsgp_adriatic_sea.svg",
+        "path": "screenshots/tracks/nsgp_adriatic_sea.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Nsgp Adriatic Sea",
+        "bytes": 107402
+      },
+      {
+        "filename": "nsgp_brasilia.svg",
+        "path": "screenshots/tracks/nsgp_brasilia.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Nsgp Brasilia",
+        "bytes": 119667
+      },
+      {
+        "filename": "nsgp_brussels.svg",
+        "path": "screenshots/tracks/nsgp_brussels.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Nsgp Brussels",
+        "bytes": 70538
+      },
+      {
+        "filename": "nsgp_cote_dazur_short.svg",
+        "path": "screenshots/tracks/nsgp_cote_dazur_short.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Nsgp Cote Dazur Short",
+        "bytes": 119728
+      },
+      {
+        "filename": "nsgp_naples.svg",
+        "path": "screenshots/tracks/nsgp_naples.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Nsgp Naples",
+        "bytes": 85883
+      },
+      {
+        "filename": "nsgp_northampton.svg",
+        "path": "screenshots/tracks/nsgp_northampton.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Nsgp Northampton",
+        "bytes": 67424
+      },
+      {
+        "filename": "nsgp_tokyo_ferris.svg",
+        "path": "screenshots/tracks/nsgp_tokyo_ferris.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Nsgp Tokyo Ferris",
+        "bytes": 89009
+      },
+      {
+        "filename": "nsgp_tokyo_long.svg",
+        "path": "screenshots/tracks/nsgp_tokyo_long.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Nsgp Tokyo Long",
+        "bytes": 118575
+      },
+      {
+        "filename": "nsgp_vienna_short.svg",
+        "path": "screenshots/tracks/nsgp_vienna_short.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Nsgp Vienna Short",
+        "bytes": 72971
+      },
+      {
+        "filename": "nsgp_wet_power_circuit.svg",
+        "path": "screenshots/tracks/nsgp_wet_power_circuit.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Nsgp Wet Power Circuit",
+        "bytes": 91321
+      },
+      {
+        "filename": "pgrc_chicago_marina.svg",
+        "path": "screenshots/tracks/pgrc_chicago_marina.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Pgrc Chicago Marina",
+        "bytes": 173832
+      },
+      {
+        "filename": "pgrc_liberty_island.svg",
+        "path": "screenshots/tracks/pgrc_liberty_island.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Pgrc Liberty Island",
+        "bytes": 150718
+      },
+      {
+        "filename": "pgrc_mt_rushmore.svg",
+        "path": "screenshots/tracks/pgrc_mt_rushmore.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Pgrc Mt Rushmore",
+        "bytes": 115375
+      },
+      {
+        "filename": "pgrc_seattle_airport.svg",
+        "path": "screenshots/tracks/pgrc_seattle_airport.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Pgrc Seattle Airport",
+        "bytes": 134731
+      },
+      {
+        "filename": "rcpa_track_01.svg",
+        "path": "screenshots/tracks/rcpa_track_01.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Rcpa Track 01",
+        "bytes": 73068
+      },
+      {
+        "filename": "rcpa_track_hairpin.svg",
+        "path": "screenshots/tracks/rcpa_track_hairpin.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Rcpa Track Hairpin",
+        "bytes": 99377
+      },
+      {
+        "filename": "rnrr_chem_vi_01.svg",
+        "path": "screenshots/tracks/rnrr_chem_vi_01.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Rnrr Chem Vi 01",
+        "bytes": 65242
+      },
+      {
+        "filename": "rnrr_drakonis_jump.svg",
+        "path": "screenshots/tracks/rnrr_drakonis_jump.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Rnrr Drakonis Jump",
+        "bytes": 91524
+      },
+      {
+        "filename": "rr_dixie_loop.svg",
+        "path": "screenshots/tracks/rr_dixie_loop.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Rr Dixie Loop",
+        "bytes": 74797
+      },
+      {
+        "filename": "sc2_crossover_overpass.svg",
+        "path": "screenshots/tracks/sc2_crossover_overpass.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Sc2 Crossover Overpass",
+        "bytes": 75044
+      },
+      {
+        "filename": "sc2_easy_01.svg",
+        "path": "screenshots/tracks/sc2_easy_01.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Sc2 Easy 01",
+        "bytes": 96212
+      },
+      {
+        "filename": "skid_banked_figure8.svg",
+        "path": "screenshots/tracks/skid_banked_figure8.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Skid Banked Figure8",
+        "bytes": 66946
+      },
+      {
+        "filename": "skid_cow_bowl.svg",
+        "path": "screenshots/tracks/skid_cow_bowl.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Skid Cow Bowl",
+        "bytes": 67843
+      },
+      {
+        "filename": "smk_mario_circuit_1.svg",
+        "path": "screenshots/tracks/smk_mario_circuit_1.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Smk Mario Circuit 1",
+        "bytes": 81941
+      },
+      {
+        "filename": "smk_rainbow_road.svg",
+        "path": "screenshots/tracks/smk_rainbow_road.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Smk Rainbow Road",
+        "bytes": 130610
+      },
+      {
+        "filename": "sor_baja_bowl.svg",
+        "path": "screenshots/tracks/sor_baja_bowl.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Sor Baja Bowl",
+        "bytes": 90113
+      },
+      {
+        "filename": "sor_sidewinder.svg",
+        "path": "screenshots/tracks/sor_sidewinder.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Sor Sidewinder",
+        "bytes": 89261
+      },
+      {
+        "filename": "ss_figure8_overpass.svg",
+        "path": "screenshots/tracks/ss_figure8_overpass.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Ss Figure8 Overpass",
+        "bytes": 134667
+      },
+      {
+        "filename": "ss_track1_oval_chicane.svg",
+        "path": "screenshots/tracks/ss_track1_oval_chicane.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Ss Track1 Oval Chicane",
+        "bytes": 82217
+      },
+      {
+        "filename": "swgp2_argentina_s1.svg",
+        "path": "screenshots/tracks/swgp2_argentina_s1.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Swgp2 Argentina S1",
+        "bytes": 87745
+      },
+      {
+        "filename": "swgp2_club_loop_store01.svg",
+        "path": "screenshots/tracks/swgp2_club_loop_store01.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Swgp2 Club Loop Store01",
+        "bytes": 70001
+      },
+      {
+        "filename": "swgp2_coastal_circuit_store06.svg",
+        "path": "screenshots/tracks/swgp2_coastal_circuit_store06.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Swgp2 Coastal Circuit Store06",
+        "bytes": 88453
+      },
+      {
+        "filename": "swgp2_plattsburg_raceway.svg",
+        "path": "screenshots/tracks/swgp2_plattsburg_raceway.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Swgp2 Plattsburg Raceway",
+        "bytes": 73275
+      },
+      {
+        "filename": "swgp2_short_oval.svg",
+        "path": "screenshots/tracks/swgp2_short_oval.svg",
+        "source": "generated_individual_track_svg",
+        "title": "Swgp2 Short Oval",
+        "bytes": 52897
+      }
+    ]
+  },
+  "track_overlay_verification": {
+    "title": "F1 Track Overlay Verification Proof Sheets",
+    "images": [
+      {
+        "filename": "verify_overlay_01_classic_traces.png",
+        "path": "screenshots/verify_overlay_01_classic_traces.png",
+        "source": "generated_overlay_verification",
+        "source_url": "https://github.com/bramp/game-design-research/blob/main/scripts/verify_track_overlays.py",
+        "description": "Overlay verification contact sheet 1/3 (Era 1-3 stitched tilemap and diorama traces)",
+        "bytes": 1311435
+      },
+      {
+        "filename": "verify_overlay_02_modern_hud_a.png",
+        "path": "screenshots/verify_overlay_02_modern_hud_a.png",
+        "source": "generated_overlay_verification",
+        "source_url": "https://github.com/bramp/game-design-research/blob/main/scripts/verify_track_overlays.py",
+        "description": "Overlay verification contact sheet 2/3 (Circuit Superstars, GeneRally 2, Super Woden GP 2)",
+        "bytes": 1570651
+      },
+      {
+        "filename": "verify_overlay_03_modern_hud_b.png",
+        "path": "screenshots/verify_overlay_03_modern_hud_b.png",
+        "source": "generated_overlay_verification",
+        "source_url": "https://github.com/bramp/game-design-research/blob/main/scripts/verify_track_overlays.py",
+        "description": "Overlay verification contact sheet 3/3 (New Star GP, PGRC, and corpus scorecard)",
+        "bytes": 935344
+      }
+    ]
+  },
+  "track_reference_crops": {
+    "title": "Un-Gridded Track Reference Crops (Anti-Hallucination Source Evidence)",
+    "images": [
+      {
+        "filename": "cs_bullseye_speedway.png",
+        "path": "screenshots/ref_crops/cs_bullseye_speedway.png",
+        "track_id": "cs_bullseye_speedway",
+        "game": "Circuit Superstars",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.youtube.com/watch?v=l_CYDNJq5Fc",
+        "bytes": 111817
+      },
+      {
+        "filename": "cs_copperwood.png",
+        "path": "screenshots/ref_crops/cs_copperwood.png",
+        "track_id": "cs_copperwood",
+        "game": "Circuit Superstars",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy",
+        "bytes": 123590
+      },
+      {
+        "filename": "cs_faenza.png",
+        "path": "screenshots/ref_crops/cs_faenza.png",
+        "track_id": "cs_faenza",
+        "game": "Circuit Superstars",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy",
+        "bytes": 98172
+      },
+      {
+        "filename": "cs_interstate_rx.png",
+        "path": "screenshots/ref_crops/cs_interstate_rx.png",
+        "track_id": "cs_interstate_rx",
+        "game": "Circuit Superstars",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.youtube.com/watch?v=1BLJyh_XVJU",
+        "bytes": 65178
+      },
+      {
+        "filename": "cs_maple_ridge_gp.png",
+        "path": "screenshots/ref_crops/cs_maple_ridge_gp.png",
+        "track_id": "cs_maple_ridge_gp",
+        "game": "Circuit Superstars",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy",
+        "bytes": 222912
+      },
+      {
+        "filename": "cs_rennvoort_gp.png",
+        "path": "screenshots/ref_crops/cs_rennvoort_gp.png",
+        "track_id": "cs_rennvoort_gp",
+        "game": "Circuit Superstars",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy",
+        "bytes": 175094
+      },
+      {
+        "filename": "cs_siena.png",
+        "path": "screenshots/ref_crops/cs_siena.png",
+        "track_id": "cs_siena",
+        "game": "Circuit Superstars",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy",
+        "bytes": 531930
+      },
+      {
+        "filename": "cs_sugar_hill_gp.png",
+        "path": "screenshots/ref_crops/cs_sugar_hill_gp.png",
+        "track_id": "cs_sugar_hill_gp",
+        "game": "Circuit Superstars",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy",
+        "bytes": 217407
+      },
+      {
+        "filename": "cs_tilksport.png",
+        "path": "screenshots/ref_crops/cs_tilksport.png",
+        "track_id": "cs_tilksport",
+        "game": "Circuit Superstars",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy",
+        "bytes": 505117
+      },
+      {
+        "filename": "cs_whistle_valley.png",
+        "path": "screenshots/ref_crops/cs_whistle_valley.png",
+        "track_id": "cs_whistle_valley",
+        "game": "Circuit Superstars",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy",
+        "bytes": 120991
+      },
+      {
+        "filename": "gr1_classic_circuit.png",
+        "path": "screenshots/ref_crops/gr1_classic_circuit.png",
+        "track_id": "gr1_classic_circuit",
+        "game": "GeneRally (2002)",
+        "layout_provenance": "Diorama Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.youtube.com/watch?v=UnV5tF0WRpI",
+        "bytes": 196953
+      },
+      {
+        "filename": "gr1_rally_or_cross.png",
+        "path": "screenshots/ref_crops/gr1_rally_or_cross.png",
+        "track_id": "gr1_rally_or_cross",
+        "game": "GeneRally (2002)",
+        "layout_provenance": "Diorama Trace",
+        "source": "reference_crop",
+        "source_url": "https://static.wikia.nocookie.net/gene-rally/images/0/04/Xupong.png",
+        "bytes": 293329
+      },
+      {
+        "filename": "gr2_cherry_blossom_gp.png",
+        "path": "screenshots/ref_crops/gr2_cherry_blossom_gp.png",
+        "track_id": "gr2_cherry_blossom_gp",
+        "game": "GeneRally 2",
+        "layout_provenance": "Diorama Trace",
+        "source": "reference_crop",
+        "source_url": "https://store.steampowered.com/app/2104920/GeneRally_2/",
+        "bytes": 215261
+      },
+      {
+        "filename": "gr2_stadium_n.png",
+        "path": "screenshots/ref_crops/gr2_stadium_n.png",
+        "track_id": "gr2_stadium_n",
+        "game": "GeneRally 2",
+        "layout_provenance": "Diorama Trace",
+        "source": "reference_crop",
+        "source_url": "https://store.steampowered.com/app/2104920/GeneRally_2/",
+        "bytes": 209680
+      },
+      {
+        "filename": "mm1_breakfast_table.png",
+        "path": "screenshots/ref_crops/mm1_breakfast_table.png",
+        "track_id": "mm1_breakfast_table",
+        "game": "Micro Machines 1 & 2",
+        "layout_provenance": "Tilemap Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.vgmaps.com/Atlas/NES/MicroMachines-Race1-BreakfastBends.png",
+        "bytes": 132658
+      },
+      {
+        "filename": "mm2_ruler_bridge_loop.png",
+        "path": "screenshots/ref_crops/mm2_ruler_bridge_loop.png",
+        "track_id": "mm2_ruler_bridge_loop",
+        "game": "Micro Machines 1 & 2",
+        "layout_provenance": "Tilemap Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.vgmaps.com/Atlas/Genesis/MicroMachines2-TurboTournament-FerryFiasco.png",
+        "bytes": 263817
+      },
+      {
+        "filename": "mmv3_household_elim.png",
+        "path": "screenshots/ref_crops/mmv3_household_elim.png",
+        "track_id": "mmv3_household_elim",
+        "game": "Micro Machines V3 & Mashed",
+        "layout_provenance": "Tilemap Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.vgmaps.com/Atlas/GB-GBC/MicroMachinesV3-BreakfastAtCherry%27s.png",
+        "bytes": 267691
+      },
+      {
+        "filename": "nsgp_adriatic_sea.png",
+        "path": "screenshots/ref_crops/nsgp_adriatic_sea.png",
+        "track_id": "nsgp_adriatic_sea",
+        "game": "New Star GP",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.youtube.com/watch?v=L3Nt6uTgPzA",
+        "bytes": 69964
+      },
+      {
+        "filename": "nsgp_brasilia.png",
+        "path": "screenshots/ref_crops/nsgp_brasilia.png",
+        "track_id": "nsgp_brasilia",
+        "game": "New Star GP",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.youtube.com/watch?v=DE5lzp-3YWg",
+        "bytes": 138252
+      },
+      {
+        "filename": "nsgp_cote_dazur_short.png",
+        "path": "screenshots/ref_crops/nsgp_cote_dazur_short.png",
+        "track_id": "nsgp_cote_dazur_short",
+        "game": "New Star GP",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.reddit.com/r/NewStarGP/comments/1lpeihw/hot_lap_mode_on_switch/",
+        "bytes": 126462
+      },
+      {
+        "filename": "nsgp_naples.png",
+        "path": "screenshots/ref_crops/nsgp_naples.png",
+        "track_id": "nsgp_naples",
+        "game": "New Star GP",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.youtube.com/watch?v=-ZK3Idcylq4",
+        "bytes": 96598
+      },
+      {
+        "filename": "nsgp_tokyo_ferris.png",
+        "path": "screenshots/ref_crops/nsgp_tokyo_ferris.png",
+        "track_id": "nsgp_tokyo_ferris",
+        "game": "New Star GP",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.nintendolife.com/features/werve-tried-to-do-something-very-different-rivalry-and-drama-in-arcade-racer-new-star-gp",
+        "bytes": 118905
+      },
+      {
+        "filename": "nsgp_tokyo_long.png",
+        "path": "screenshots/ref_crops/nsgp_tokyo_long.png",
+        "track_id": "nsgp_tokyo_long",
+        "game": "New Star GP",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.youtube.com/watch?v=qmAbpZuYIVo",
+        "bytes": 105130
+      },
+      {
+        "filename": "nsgp_vienna_short.png",
+        "path": "screenshots/ref_crops/nsgp_vienna_short.png",
+        "track_id": "nsgp_vienna_short",
+        "game": "New Star GP",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.youtube.com/watch?v=ZFz0akCRTX0",
+        "bytes": 35535
+      },
+      {
+        "filename": "nsgp_wet_power_circuit.png",
+        "path": "screenshots/ref_crops/nsgp_wet_power_circuit.png",
+        "track_id": "nsgp_wet_power_circuit",
+        "game": "New Star GP",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://store.steampowered.com/app/2217580/New_Star_GP/",
+        "bytes": 114143
+      },
+      {
+        "filename": "pgrc_chicago_marina.png",
+        "path": "screenshots/ref_crops/pgrc_chicago_marina.png",
+        "track_id": "pgrc_chicago_marina",
+        "game": "Parking Garage Rally Circuit",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "http://www.walaber.com/pgrc-dx-presskit",
+        "bytes": 259772
+      },
+      {
+        "filename": "pgrc_liberty_island.png",
+        "path": "screenshots/ref_crops/pgrc_liberty_island.png",
+        "track_id": "pgrc_liberty_island",
+        "game": "Parking Garage Rally Circuit",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.youtube.com/watch?v=zm1IsS3ZXBs",
+        "bytes": 201603
+      },
+      {
+        "filename": "pgrc_mt_rushmore.png",
+        "path": "screenshots/ref_crops/pgrc_mt_rushmore.png",
+        "track_id": "pgrc_mt_rushmore",
+        "game": "Parking Garage Rally Circuit",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "http://www.walaber.com/pgrc-dx-presskit",
+        "bytes": 178513
+      },
+      {
+        "filename": "pgrc_seattle_airport.png",
+        "path": "screenshots/ref_crops/pgrc_seattle_airport.png",
+        "track_id": "pgrc_seattle_airport",
+        "game": "Parking Garage Rally Circuit",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "http://www.walaber.com/pgrc-dx-presskit",
+        "bytes": 221581
+      },
+      {
+        "filename": "rcpa_track_01.png",
+        "path": "screenshots/ref_crops/rcpa_track_01.png",
+        "track_id": "rcpa_track_01",
+        "game": "R.C. Pro-Am",
+        "layout_provenance": "Tilemap Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.vgmaps.com/Atlas/NES/RCPro-Am-Level1.png",
+        "bytes": 123665
+      },
+      {
+        "filename": "rcpa_track_hairpin.png",
+        "path": "screenshots/ref_crops/rcpa_track_hairpin.png",
+        "track_id": "rcpa_track_hairpin",
+        "game": "R.C. Pro-Am",
+        "layout_provenance": "Tilemap Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.vgmaps.com/Atlas/NES/RCPro-Am-Level8.png",
+        "bytes": 138039
+      },
+      {
+        "filename": "rnrr_chem_vi_01.png",
+        "path": "screenshots/ref_crops/rnrr_chem_vi_01.png",
+        "track_id": "rnrr_chem_vi_01",
+        "game": "Rock n' Roll Racing",
+        "layout_provenance": "Tilemap Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-Tracks(In-GameMaps).png",
+        "bytes": 1061
+      },
+      {
+        "filename": "rnrr_drakonis_jump.png",
+        "path": "screenshots/ref_crops/rnrr_drakonis_jump.png",
+        "track_id": "rnrr_drakonis_jump",
+        "game": "Rock n' Roll Racing",
+        "layout_provenance": "Tilemap Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-Tracks(In-GameMaps).png",
+        "bytes": 1137
+      },
+      {
+        "filename": "sc2_easy_01.png",
+        "path": "screenshots/ref_crops/sc2_easy_01.png",
+        "track_id": "sc2_easy_01",
+        "game": "Super Cars II",
+        "layout_provenance": "Tilemap Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.exxosforum.co.uk/forum/download/file.php?id=48712",
+        "bytes": 124474
+      },
+      {
+        "filename": "smk_mario_circuit_1.png",
+        "path": "screenshots/ref_crops/smk_mario_circuit_1.png",
+        "track_id": "smk_mario_circuit_1",
+        "game": "Super Mario Kart",
+        "layout_provenance": "Tilemap Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-MarioCircuit1.png",
+        "bytes": 177303
+      },
+      {
+        "filename": "smk_rainbow_road.png",
+        "path": "screenshots/ref_crops/smk_rainbow_road.png",
+        "track_id": "smk_rainbow_road",
+        "game": "Super Mario Kart",
+        "layout_provenance": "Tilemap Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-RainbowRoad.png",
+        "bytes": 162146
+      },
+      {
+        "filename": "sor_baja_bowl.png",
+        "path": "screenshots/ref_crops/sor_baja_bowl.png",
+        "track_id": "sor_baja_bowl",
+        "game": "Super Off Road",
+        "layout_provenance": "Tilemap Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.vgmaps.com/Atlas/SuperNES/SuperOffRoad-RacingTracks.png",
+        "bytes": 17945
+      },
+      {
+        "filename": "sor_sidewinder.png",
+        "path": "screenshots/ref_crops/sor_sidewinder.png",
+        "track_id": "sor_sidewinder",
+        "game": "Super Off Road",
+        "layout_provenance": "Diorama Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.youtube.com/watch?v=nMEg-xMxCXk",
+        "bytes": 299782
+      },
+      {
+        "filename": "ss_figure8_overpass.png",
+        "path": "screenshots/ref_crops/ss_figure8_overpass.png",
+        "track_id": "ss_figure8_overpass",
+        "game": "Super Sprint",
+        "layout_provenance": "Tilemap Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+        "bytes": 25181
+      },
+      {
+        "filename": "ss_track1_oval_chicane.png",
+        "path": "screenshots/ref_crops/ss_track1_oval_chicane.png",
+        "track_id": "ss_track1_oval_chicane",
+        "game": "Super Sprint",
+        "layout_provenance": "Tilemap Trace",
+        "source": "reference_crop",
+        "source_url": "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+        "bytes": 36612
+      },
+      {
+        "filename": "swgp2_argentina_s1.png",
+        "path": "screenshots/ref_crops/swgp2_argentina_s1.png",
+        "track_id": "swgp2_argentina_s1",
+        "game": "Super Woden GP 2",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://store.steampowered.com/app/2083210/Super_Woden_GP_2/",
+        "bytes": 85044
+      },
+      {
+        "filename": "swgp2_club_loop_store01.png",
+        "path": "screenshots/ref_crops/swgp2_club_loop_store01.png",
+        "track_id": "swgp2_club_loop_store01",
+        "game": "Super Woden GP 2",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3082023278",
+        "bytes": 123994
+      },
+      {
+        "filename": "swgp2_coastal_circuit_store06.png",
+        "path": "screenshots/ref_crops/swgp2_coastal_circuit_store06.png",
+        "track_id": "swgp2_coastal_circuit_store06",
+        "game": "Super Woden GP 2",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3082023278",
+        "bytes": 204941
+      },
+      {
+        "filename": "swgp2_plattsburg_raceway.png",
+        "path": "screenshots/ref_crops/swgp2_plattsburg_raceway.png",
+        "track_id": "swgp2_plattsburg_raceway",
+        "game": "Super Woden GP 2",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://knoef.info/trophy-guides/ps5/super-woden-gp-2-trophy-guide/",
+        "bytes": 75850
+      },
+      {
+        "filename": "swgp2_short_oval.png",
+        "path": "screenshots/ref_crops/swgp2_short_oval.png",
+        "track_id": "swgp2_short_oval",
+        "game": "Super Woden GP 2",
+        "layout_provenance": "HUD Trace",
+        "source": "reference_crop",
+        "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3082023278",
+        "bytes": 80486
+      }
+    ]
   }
 }
