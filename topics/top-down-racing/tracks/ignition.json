@@ -201,6 +201,1120 @@
         "https://www.youtube.com/watch?v=giRPMDFWoa4"
       ],
       "lap_time_label": "31.5s–36.0s"
+    },
+    {
+      "id": "ign_gold_rush",
+      "name": "Gold Rush",
+      "game": "Ignition",
+      "game_slug": "ignition",
+      "era": "Era 3 (1997-2013)",
+      "track_type": "Elevated 3D Hazard Sprint",
+      "analogue_tag": "shortcuts",
+      "inspiration": "Track 2 of Ignition (1997, USA — Colorado desert & ghost town); shortest circuit featuring canyon ledges, early whirlwind, yellow minecart, rockslide, ghost-town main street & dual crossing trucks near finish",
+      "surface": "Red Canyon Dirt / Desert Town Asphalt",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 640,
+      "typical_laps": 3,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 22.23,
+      "lap_time_pro_s": 21.05,
+      "corners": 7,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "No overhead minimap exists in Ignition (1997); normalized layout is an original Homage Spec reflecting Gold Rush's compact canyon-to-town loop and three speedrun cuts. Verified speedrun.com/ignition WRs: 3-lap Track 1:06.690 (MK32, 22.230s/lap avg) and Best Lap 21.050s (WaluigiMB); casual Cyberscore benchmark 1:40.13 (33.38s/lap). Dashed green line marks canyon/jump corner-cut shortcut.",
+      "coord_space": "normalized",
+      "reference_image": null,
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.32,
+          0.8
+        ],
+        [
+          0.18,
+          0.74
+        ],
+        [
+          0.13,
+          0.58
+        ],
+        [
+          0.17,
+          0.36
+        ],
+        [
+          0.24,
+          0.2
+        ],
+        [
+          0.4,
+          0.14
+        ],
+        [
+          0.58,
+          0.18
+        ],
+        [
+          0.64,
+          0.32
+        ],
+        [
+          0.5,
+          0.42
+        ],
+        [
+          0.62,
+          0.5
+        ],
+        [
+          0.8,
+          0.44
+        ],
+        [
+          0.87,
+          0.58
+        ],
+        [
+          0.82,
+          0.74
+        ],
+        [
+          0.68,
+          0.82
+        ],
+        [
+          0.52,
+          0.82
+        ],
+        [
+          0.42,
+          0.78
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.4,
+          0.14
+        ],
+        [
+          0.46,
+          0.3
+        ],
+        [
+          0.5,
+          0.42
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 Whirlwind Sweep",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "T2 Mesa Climb Bend",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 6,
+          "name": "T3 Rockslide Switch",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 8,
+          "name": "T4 Canyon Hairpin",
+          "severity": "hairpin",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 10,
+          "name": "T5 Minecart Jump Crest",
+          "severity": "flat",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 12,
+          "name": "T6 Ghost-Town Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 14,
+          "name": "T7 Dual Truck Crossing",
+          "severity": "fast",
+          "side": "in"
+        }
+      ],
+      "source_urls": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/577990/manuals/ignition_manual_en.pdf?t=1668618699",
+        "https://www.speedrun.com/ignition/runs/me4ex59y",
+        "https://www.speedrun.com/ignition/runs/zn0k7dvy",
+        "https://www.youtube.com/watch?v=2L5NLl9jLLI",
+        "https://cyberscore.me.uk/records?user_id=22270&games=1319&chartstatus=all"
+      ],
+      "lap_time_label": "21.1s WR / 22.2s avg (3L)"
+    },
+    {
+      "id": "ign_snake_island",
+      "name": "Snake Island",
+      "game": "Ignition",
+      "game_slug": "ignition",
+      "era": "Era 3 (1997-2013)",
+      "track_type": "Elevated 3D Hazard Sprint",
+      "analogue_tag": "bridges",
+      "inspiration": "Track 3 of Ignition (1997, Caribbean archipelago); coastal asphalt viaducts, red-truss suspension bridge & spiral sea descent (ignition_02.jpg), dual crossing hovercraft/speedboats, and late-lap angled jump cut",
+      "surface": "Coastal Asphalt / Red Suspension Bridge",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 1040,
+      "typical_laps": 3,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 36.65,
+      "lap_time_pro_s": 36.34,
+      "corners": 9,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "No overhead minimap exists in Ignition (1997); normalized layout is an original Homage Spec reflecting the coastal viaduct, red-truss bridge + spiral sea descent visible in ignition_02.jpg, and angled late-lap ramp cut. Verified speedrun.com/ignition WRs (nukecorruption): 3-lap Track 1:49.950 (36.650s/lap avg) and Best Lap 36.340s; casual Cyberscore benchmark 2:21.60 (47.20s/lap). Dashed green line marks late-lap ramp corner-cut jump.",
+      "coord_space": "normalized",
+      "reference_image": "ignition_02.jpg",
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.36,
+          0.84
+        ],
+        [
+          0.58,
+          0.84
+        ],
+        [
+          0.78,
+          0.78
+        ],
+        [
+          0.86,
+          0.62
+        ],
+        [
+          0.78,
+          0.44
+        ],
+        [
+          0.64,
+          0.42
+        ],
+        [
+          0.56,
+          0.28
+        ],
+        [
+          0.68,
+          0.16
+        ],
+        [
+          0.54,
+          0.12
+        ],
+        [
+          0.38,
+          0.18
+        ],
+        [
+          0.28,
+          0.3
+        ],
+        [
+          0.38,
+          0.44
+        ],
+        [
+          0.26,
+          0.5
+        ],
+        [
+          0.14,
+          0.42
+        ],
+        [
+          0.12,
+          0.58
+        ],
+        [
+          0.2,
+          0.72
+        ],
+        [
+          0.24,
+          0.82
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.26,
+          0.5
+        ],
+        [
+          0.28,
+          0.68
+        ],
+        [
+          0.36,
+          0.84
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 Harbor Pier Right",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 3,
+          "name": "T2 Hovercraft Crossing",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 5,
+          "name": "T3 Red-Truss Approach",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 7,
+          "name": "T4 Cliffside Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 9,
+          "name": "T5 Spiral Bridge Entry",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 11,
+          "name": "T6 Spiral Loop Apex",
+          "severity": "hairpin",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 13,
+          "name": "T7 Late Ramp Fork",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 15,
+          "name": "T8 Turquoise Sea Sweep",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 9,
+          "idx": 16,
+          "name": "T9 Promenade Return",
+          "severity": "medium",
+          "side": "in"
+        }
+      ],
+      "source_urls": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/577990/manuals/ignition_manual_en.pdf?t=1668618699",
+        "https://www.speedrun.com/ignition/runs/y8g91vxz",
+        "https://www.speedrun.com/ignition/runs/yd4q0kjy",
+        "https://www.youtube.com/watch?v=M2zF52G6xk4",
+        "https://cyberscore.me.uk/records?user_id=22270&games=1319&chartstatus=all"
+      ],
+      "lap_time_label": "36.3s WR / 36.7s avg (3L)"
+    },
+    {
+      "id": "ign_lost_ruins",
+      "name": "Lost Ruins",
+      "game": "Ignition",
+      "game_slug": "ignition",
+      "era": "Era 3 (1997-2013)",
+      "track_type": "Elevated 3D Hazard Sprint",
+      "analogue_tag": "shortcuts",
+      "inspiration": "Track 4 of Ignition (1997, Brazil / Amazon jungle with Aztec-style temple pyramids); longest circuit featuring narrow rocky canyon climbs (ignition_03.jpg), rolling spherical boulders, wooden-bridge shortcut & final chasm jump",
+      "surface": "Jungle Mud / Stone Temple / Timber Bridges",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 1240,
+      "typical_laps": 3,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 43.69,
+      "lap_time_pro_s": 42.8,
+      "corners": 10,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "No overhead minimap exists in Ignition (1997); normalized layout is an original Homage Spec reflecting Lost Ruins' long canyon-and-pyramid loop, early wooden-bridge shortcut, boulder chute, and final chasm jump. Verified speedrun.com/ignition WRs (The8arber): 3-lap Track 2:11.060 (43.687s/lap avg) and Best Lap 42.800s; casual Cyberscore benchmark 2:48.24 (56.08s/lap). Dashed green line marks wooden-bridge shortcut.",
+      "coord_space": "normalized",
+      "reference_image": "ignition_03.jpg",
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.24,
+          0.8
+        ],
+        [
+          0.14,
+          0.66
+        ],
+        [
+          0.14,
+          0.44
+        ],
+        [
+          0.24,
+          0.3
+        ],
+        [
+          0.34,
+          0.22
+        ],
+        [
+          0.22,
+          0.14
+        ],
+        [
+          0.38,
+          0.12
+        ],
+        [
+          0.58,
+          0.14
+        ],
+        [
+          0.74,
+          0.2
+        ],
+        [
+          0.86,
+          0.32
+        ],
+        [
+          0.82,
+          0.48
+        ],
+        [
+          0.66,
+          0.46
+        ],
+        [
+          0.54,
+          0.56
+        ],
+        [
+          0.72,
+          0.64
+        ],
+        [
+          0.84,
+          0.74
+        ],
+        [
+          0.74,
+          0.86
+        ],
+        [
+          0.54,
+          0.84
+        ],
+        [
+          0.38,
+          0.86
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.14,
+          0.44
+        ],
+        [
+          0.34,
+          0.42
+        ],
+        [
+          0.46,
+          0.28
+        ],
+        [
+          0.58,
+          0.14
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 1,
+          "name": "T1 Jungle Gate Climb",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 2,
+          "name": "T2 Timber Bridge Fork",
+          "severity": "fast",
+          "side": "in"
+        },
+        {
+          "num": 3,
+          "idx": 5,
+          "name": "T3 Temple Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 7,
+          "name": "T4 Pyramid Ridge",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 9,
+          "name": "T5 Rolling Boulder Bend",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 11,
+          "name": "T6 Inner Canyon Cut",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 12,
+          "name": "T7 Ravine Switchback",
+          "severity": "hairpin",
+          "side": "in"
+        },
+        {
+          "num": 8,
+          "idx": 14,
+          "name": "T8 Outer Cliff Sweep",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 9,
+          "idx": 15,
+          "name": "T9 Lower Mud Return",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 10,
+          "idx": 17,
+          "name": "T10 Final Chasm Jump",
+          "severity": "flat",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/577990/manuals/ignition_manual_en.pdf?t=1668618699",
+        "https://www.speedrun.com/ignition/runs/ydd86vvy",
+        "https://www.speedrun.com/ignition/runs/znpwrg7m",
+        "https://www.youtube.com/watch?v=Mzvrfl1vY44",
+        "https://cyberscore.me.uk/records?user_id=22270&games=1319&chartstatus=all"
+      ],
+      "lap_time_label": "42.8s WR / 43.7s avg (3L)"
+    },
+    {
+      "id": "ign_yodel_peaks",
+      "name": "Yodel Peaks",
+      "game": "Ignition",
+      "game_slug": "ignition",
+      "era": "Era 3 (1997-2013)",
+      "track_type": "Elevated 3D Hazard Sprint",
+      "analogue_tag": "low-grip",
+      "inspiration": "Track 5 of Ignition (1997, Austria — snowy Alps & ski lifts); slippery ice/snow roads, alpine village, opening downhill slide shortcut, steep S-curve ravine descents & mid-track snow avalanche",
+      "surface": "Snow / Ice / Alpine Cobble",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 1150,
+      "typical_laps": 3,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 42.61,
+      "lap_time_pro_s": 41.74,
+      "corners": 10,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "No overhead minimap exists in Ignition (1997); normalized layout is an original Homage Spec capturing Yodel Peaks' opening downhill slide shortcut, mid-track avalanche valley, and tight S-curve alpine descent. Verified speedrun.com/ignition WRs (The8arber): 3-lap Track 2:07.820 (42.607s/lap avg) and Best Lap 41.740s; Firen run 2:13.970; casual Cyberscore benchmark 2:43.88 (54.63s/lap). Dashed green line marks opening downhill slide cut.",
+      "coord_space": "normalized",
+      "reference_image": null,
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.42,
+          0.84
+        ],
+        [
+          0.64,
+          0.84
+        ],
+        [
+          0.82,
+          0.74
+        ],
+        [
+          0.84,
+          0.56
+        ],
+        [
+          0.68,
+          0.5
+        ],
+        [
+          0.78,
+          0.34
+        ],
+        [
+          0.86,
+          0.2
+        ],
+        [
+          0.66,
+          0.12
+        ],
+        [
+          0.44,
+          0.18
+        ],
+        [
+          0.24,
+          0.16
+        ],
+        [
+          0.14,
+          0.3
+        ],
+        [
+          0.28,
+          0.42
+        ],
+        [
+          0.16,
+          0.56
+        ],
+        [
+          0.32,
+          0.64
+        ],
+        [
+          0.18,
+          0.76
+        ],
+        [
+          0.28,
+          0.84
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.64,
+          0.84
+        ],
+        [
+          0.66,
+          0.66
+        ],
+        [
+          0.68,
+          0.5
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 1,
+          "name": "T1 Downhill Slide Fork",
+          "severity": "fast",
+          "side": "in"
+        },
+        {
+          "num": 2,
+          "idx": 3,
+          "name": "T2 Ski-Lift Bank",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 4,
+          "name": "T3 Avalanche Chute",
+          "severity": "hairpin",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 6,
+          "name": "T4 Upper Summit Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 8,
+          "name": "T5 Ridge Saddle",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 9,
+          "name": "T6 North Ravine Edge",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 11,
+          "name": "T7 Alpine S-Curve 1",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 8,
+          "idx": 12,
+          "name": "T8 Alpine S-Curve 2",
+          "severity": "chicane",
+          "side": "out"
+        },
+        {
+          "num": 9,
+          "idx": 13,
+          "name": "T9 Village Rail Entry",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 10,
+          "idx": 15,
+          "name": "T10 Finish Snow Sweep",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/577990/manuals/ignition_manual_en.pdf?t=1668618699",
+        "https://www.speedrun.com/ignition/runs/znvnn78m",
+        "https://www.speedrun.com/ignition/runs/ywr9909m",
+        "https://www.youtube.com/watch?v=XcrDMOjkKDk",
+        "https://cyberscore.me.uk/records?user_id=22270&games=1319&chartstatus=all"
+      ],
+      "lap_time_label": "41.7s WR / 42.6s avg (3L)"
+    },
+    {
+      "id": "ign_cape_thor",
+      "name": "Cape Thor",
+      "game": "Ignition",
+      "game_slug": "ignition",
+      "era": "Era 3 (1997-2013)",
+      "track_type": "Elevated 3D Hazard Sprint",
+      "analogue_tag": "shortcuts",
+      "inspiration": "Track 6 of Ignition (1997, Iceland — unlock after winning Novice); port town, icy greenbelt, steam geysers, erupting volcano crater with bouncing lava & official-manual 'Shortcut to Hell' leap",
+      "surface": "Volcanic Ash / Rutted Dirt / Ice Cliff",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 1080,
+      "typical_laps": 3,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 32.05,
+      "lap_time_pro_s": 30.9,
+      "corners": 9,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "No overhead minimap exists in Ignition (1997); normalized layout is an original Homage Spec featuring Cape Thor's greenbelt, steam geysers, snowy cliff edge, and volcano rim where the official manual's 'Shortcut to Hell' vaults straight over the erupting crater. Verified speedrun.com/ignition WRs (The8arber): 3-lap Track 1:36.140 (32.047s/lap avg) and Best Lap 30.900s; Firen run 1:40.850; casual Cyberscore benchmark 2:26.41 (48.80s/lap). Dashed green line marks 'Shortcut to Hell'.",
+      "coord_space": "normalized",
+      "reference_image": null,
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.24,
+          0.8
+        ],
+        [
+          0.14,
+          0.64
+        ],
+        [
+          0.18,
+          0.42
+        ],
+        [
+          0.2,
+          0.22
+        ],
+        [
+          0.36,
+          0.14
+        ],
+        [
+          0.52,
+          0.18
+        ],
+        [
+          0.58,
+          0.34
+        ],
+        [
+          0.74,
+          0.2
+        ],
+        [
+          0.86,
+          0.3
+        ],
+        [
+          0.86,
+          0.5
+        ],
+        [
+          0.72,
+          0.58
+        ],
+        [
+          0.78,
+          0.74
+        ],
+        [
+          0.64,
+          0.84
+        ],
+        [
+          0.46,
+          0.78
+        ],
+        [
+          0.34,
+          0.84
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.52,
+          0.18
+        ],
+        [
+          0.68,
+          0.14
+        ],
+        [
+          0.86,
+          0.3
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 1,
+          "name": "T1 Harbor Town Exit",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 3,
+          "name": "T2 Greenbelt Sweep",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 5,
+          "name": "T3 Volcano Vault Entry",
+          "severity": "flat",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 6,
+          "name": "T4 Crater Outer Detour",
+          "severity": "hairpin",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 8,
+          "name": "T5 Lava Field Bend",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 10,
+          "name": "T6 Steam Geyser Chicane",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 11,
+          "name": "T7 Snowy Cliff Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 13,
+          "name": "T8 Ash Switch",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 9,
+          "idx": 14,
+          "name": "T9 Port Straight Entry",
+          "severity": "fast",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/577990/manuals/ignition_manual_en.pdf?t=1668618699",
+        "https://www.speedrun.com/ignition/runs/z52ooqjz",
+        "https://www.speedrun.com/ignition/runs/m3731pwz",
+        "https://www.youtube.com/watch?v=Tf5w7BwY-Qk",
+        "https://cyberscore.me.uk/records?user_id=22270&games=1319&chartstatus=all"
+      ],
+      "lap_time_label": "30.9s WR / 32.0s avg (3L)"
+    },
+    {
+      "id": "ign_tokyo_bullet",
+      "name": "Tokyo Bullet",
+      "game": "Ignition",
+      "game_slug": "ignition",
+      "era": "Era 3 (1997-2013)",
+      "track_type": "Elevated 3D Hazard Sprint",
+      "analogue_tag": "high-speed",
+      "inspiration": "Track 7 of Ignition (1997, Japan — unlock after winning Amateur); wide multi-lane nighttime urban expressways, construction detours, neon skyline & airport runway shortcut patrolled by landing jets",
+      "surface": "Night Urban Expressway / Runway Tarmac",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 1180,
+      "typical_laps": 3,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 38.18,
+      "lap_time_pro_s": 31.66,
+      "corners": 8,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "No overhead minimap exists in Ignition (1997); normalized layout is an original Homage Spec reflecting Tokyo Bullet's wide nighttime expressways, construction-detour corners, and late-lap airport runway shortcut. Verified speedrun.com/ignition WRs (The8arber): 3-lap Track 1:54.530 (38.177s/lap avg) and flying Best Lap 31.660s (large WR avg-vs-lap gap reflects standing start + runway shortcut nitro timing); casual Cyberscore benchmark 2:55.22 (58.41s/lap). Dashed green line marks airport runway shortcut.",
+      "coord_space": "normalized",
+      "reference_image": null,
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.28,
+          0.84
+        ],
+        [
+          0.54,
+          0.84
+        ],
+        [
+          0.78,
+          0.82
+        ],
+        [
+          0.86,
+          0.68
+        ],
+        [
+          0.86,
+          0.42
+        ],
+        [
+          0.78,
+          0.22
+        ],
+        [
+          0.58,
+          0.14
+        ],
+        [
+          0.44,
+          0.24
+        ],
+        [
+          0.48,
+          0.44
+        ],
+        [
+          0.34,
+          0.48
+        ],
+        [
+          0.22,
+          0.3
+        ],
+        [
+          0.14,
+          0.42
+        ],
+        [
+          0.14,
+          0.68
+        ],
+        [
+          0.18,
+          0.82
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.44,
+          0.24
+        ],
+        [
+          0.28,
+          0.56
+        ],
+        [
+          0.28,
+          0.84
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 Bayfront Straight End",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "T2 Construction Detour",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 5,
+          "name": "T3 Port Overpass Right",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 6,
+          "name": "T4 Skyline Sweeper",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 7,
+          "name": "T5 Runway Shortcut Fork",
+          "severity": "flat",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 9,
+          "name": "T6 Inner Loop Chicane",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 11,
+          "name": "T7 Green Banner Launch",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 13,
+          "name": "T8 Terminal Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/577990/manuals/ignition_manual_en.pdf?t=1668618699",
+        "https://www.speedrun.com/ignition/runs/zx6p0jgz",
+        "https://www.speedrun.com/ignition/runs/yo98e05y",
+        "https://www.youtube.com/watch?v=u6j6C4UcKFs",
+        "https://en.namu.wiki/w/%EC%9D%B4%EA%B7%B8%EB%8B%88%EC%85%98(%EA%B2%8C%EC%9E%84)",
+        "https://cyberscore.me.uk/records?user_id=22270&games=1319&chartstatus=all"
+      ],
+      "lap_time_label": "31.7s WR lap / 38.2s avg (3L)"
     }
   ]
 }

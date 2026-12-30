@@ -189,6 +189,1473 @@
       "lap_time_label": "8.4s–11.5s"
     },
     {
+      "id": "ss_track2_ramp_jump",
+      "name": "Track 2 (Broken-Bridge Ramp)",
+      "game": "Super Sprint",
+      "game_slug": "super_sprint",
+      "era": "Era 1 (1974-1991)",
+      "track_type": "Single-Screen Arena + Ramp Jump",
+      "analogue_tag": "onboarding",
+      "inspiration": "Super Sprint arcade Track 2 (Easy, Cycle 5): broken-bridge jump over the northbound return chute",
+      "surface": "Tarmac",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 320,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 12.0,
+      "lap_time_pro_s": 9.6,
+      "corners": 8,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "4-lap arcade heat (0 bonus wrenches on Track 2 select; Cycle 5 breather after Track 6). Geometry traced 1:1 from the native 512x384 Track 2 (Easy, top-right panel, 1:30 clockwise from Track 1 on the arcade Track Select menu) in VGMaps' Arcade SuperSprint-Tracks.png sheet (CCW from the bottom start/finish line). Two red launch arrows guide cars westbound across the broken-bridge gap (u~0.562 to u~0.444); after looping the inner pocket, cars pass northbound directly beneath the jump gap to rejoin the top straight. Lap estimate interpolates spline arc length between Track 1 (10.5s, 1332px) and Track 8 (13.5s, 2398px) anchored to Retro Archives' ~10s typical lap baseline.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+      "reference_crop": "screenshots/ref_crops/ss_track2_ramp_jump.png",
+      "crop_size": [
+        512,
+        384
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.646,
+          0.862
+        ],
+        [
+          0.805,
+          0.862
+        ],
+        [
+          0.915,
+          0.82
+        ],
+        [
+          0.946,
+          0.695
+        ],
+        [
+          0.935,
+          0.525
+        ],
+        [
+          0.89,
+          0.452
+        ],
+        [
+          0.775,
+          0.44
+        ],
+        [
+          0.665,
+          0.422
+        ],
+        [
+          0.562,
+          0.388
+        ],
+        [
+          0.444,
+          0.388
+        ],
+        [
+          0.345,
+          0.42
+        ],
+        [
+          0.245,
+          0.44
+        ],
+        [
+          0.194,
+          0.502
+        ],
+        [
+          0.184,
+          0.6
+        ],
+        [
+          0.205,
+          0.68
+        ],
+        [
+          0.31,
+          0.708
+        ],
+        [
+          0.44,
+          0.704
+        ],
+        [
+          0.515,
+          0.648
+        ],
+        [
+          0.514,
+          0.54
+        ],
+        [
+          0.504,
+          0.41
+        ],
+        [
+          0.5,
+          0.248
+        ],
+        [
+          0.46,
+          0.144
+        ],
+        [
+          0.305,
+          0.14
+        ],
+        [
+          0.142,
+          0.158
+        ],
+        [
+          0.08,
+          0.275
+        ],
+        [
+          0.064,
+          0.475
+        ],
+        [
+          0.056,
+          0.695
+        ],
+        [
+          0.082,
+          0.822
+        ],
+        [
+          0.185,
+          0.862
+        ],
+        [
+          0.42,
+          0.862
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "SE Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "Ramp Entry Bend",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 8,
+          "name": "Broken-Bridge Jump",
+          "severity": "fast",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 11,
+          "name": "Inner NW Bend",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 14,
+          "name": "Inner SW Corner",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 17,
+          "name": "Under-Gap Chute",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 21,
+          "name": "Top-Mid Return",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 23,
+          "name": "NW Outer Sweeper",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://strategywiki.org/wiki/Super_Sprint/Walkthrough",
+        "https://strategywiki.org/wiki/Super_Sprint/Gameplay",
+        "https://retroarchives.fr/super-sprint/",
+        "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+        "https://www.vgmaps.com/Atlas/Arcade/index.htm"
+      ],
+      "lap_time_label": "9.6s–13.2s"
+    },
+    {
+      "id": "ss_track3_timed_gate",
+      "name": "Track 3 (Timed Gate Opener)",
+      "game": "Super Sprint",
+      "game_slug": "super_sprint",
+      "era": "Era 1 (1974-1991)",
+      "track_type": "Single-Screen Crossover + Gate",
+      "analogue_tag": "shortcuts",
+      "inspiration": "Super Sprint arcade Track 3 (Medium, Cycle 2): debut timed shortcut gate & lower teardrop X-crossover",
+      "surface": "Tarmac",
+      "direction": "Figure-8",
+      "closed": true,
+      "est_length_m": 330,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 12.3,
+      "lap_time_pro_s": 9.9,
+      "corners": 8,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "4-lap arcade heat (+1 bonus wrench on Track 3 select; Cycle 2 immediately after Track 1). Geometry traced 1:1 from the native 512x384 Track 3 (Medium, middle-right panel, 3:00 clockwise from Track 1 on the arcade Track Select menu) in VGMaps' Arcade SuperSprint-Tracks.png sheet (top grandstand S/F heading CCW west). Introduces the timed shortcut gate at u~0.428 (dashed green cut skipping the NW hairpin), then descends the center-right chute following two pairs of red SW arrows across an open X-junction around the CW lower-left teardrop island before returning via the east wall. Lap estimate interpolates spline arc length between Track 1 and Track 8 anchored to Retro Archives' ~10s typical lap baseline.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+      "reference_crop": "screenshots/ref_crops/ss_track3_timed_gate.png",
+      "crop_size": [
+        512,
+        384
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.617,
+          0.168
+        ],
+        [
+          0.428,
+          0.168
+        ],
+        [
+          0.24,
+          0.168
+        ],
+        [
+          0.105,
+          0.185
+        ],
+        [
+          0.078,
+          0.295
+        ],
+        [
+          0.108,
+          0.398
+        ],
+        [
+          0.24,
+          0.402
+        ],
+        [
+          0.428,
+          0.388
+        ],
+        [
+          0.615,
+          0.382
+        ],
+        [
+          0.72,
+          0.415
+        ],
+        [
+          0.735,
+          0.525
+        ],
+        [
+          0.68,
+          0.62
+        ],
+        [
+          0.555,
+          0.698
+        ],
+        [
+          0.41,
+          0.785
+        ],
+        [
+          0.285,
+          0.842
+        ],
+        [
+          0.145,
+          0.845
+        ],
+        [
+          0.072,
+          0.745
+        ],
+        [
+          0.094,
+          0.622
+        ],
+        [
+          0.215,
+          0.6
+        ],
+        [
+          0.355,
+          0.658
+        ],
+        [
+          0.488,
+          0.732
+        ],
+        [
+          0.64,
+          0.82
+        ],
+        [
+          0.785,
+          0.862
+        ],
+        [
+          0.902,
+          0.815
+        ],
+        [
+          0.922,
+          0.65
+        ],
+        [
+          0.918,
+          0.44
+        ],
+        [
+          0.896,
+          0.255
+        ],
+        [
+          0.84,
+          0.175
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.428,
+          0.168
+        ],
+        [
+          0.428,
+          0.278
+        ],
+        [
+          0.428,
+          0.388
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 1,
+          "name": "Timed Gate Fork",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "West Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 9,
+          "name": "Mid-Right Drop",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 12,
+          "name": "SW X-Crossover",
+          "severity": "fast",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 16,
+          "name": "Teardrop Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 18,
+          "name": "Island Return Bend",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 22,
+          "name": "SE Outer Sweeper",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 27,
+          "name": "NE Corner",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://strategywiki.org/wiki/Super_Sprint/Walkthrough",
+        "https://strategywiki.org/wiki/Super_Sprint/Gameplay",
+        "https://retroarchives.fr/super-sprint/",
+        "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+        "https://www.vgmaps.com/Atlas/Arcade/index.htm"
+      ],
+      "lap_time_label": "9.9s–13.5s"
+    },
+    {
+      "id": "ss_track4_spiral_underpass",
+      "name": "Track 4 (Spiral Underpass)",
+      "game": "Super Sprint",
+      "game_slug": "super_sprint",
+      "era": "Era 1 (1974-1991)",
+      "track_type": "Spiral Loop + Underpass",
+      "analogue_tag": "technical",
+      "inspiration": "Super Sprint arcade Track 4 (Medium, Cycle 8): nine-left-turn double spiral with occluded underpass tunnel",
+      "surface": "Tarmac",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 325,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 12.2,
+      "lap_time_pro_s": 9.8,
+      "corners": 9,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "4-lap arcade heat (+1 bonus wrench on Track 4 select; Cycle 8 finale closing the loop back to Track 1). Geometry traced 1:1 from the native 512x384 Track 4 (Medium, bottom-right panel, 4:30 clockwise from Track 1 on the arcade Track Select menu) in VGMaps' Arcade SuperSprint-Tracks.png sheet. Matches StrategyWiki's nine-left-turn CCW sequence: west through the arrow-guided left pylon loop (self-crossing into the SW pocket), east along the bottom straight, climbing into the chevron-marked right spiral deck, and exiting northbound through the dithered underpass tunnel (u~0.725, v~0.485 to v~0.205, occluded beneath the elevated deck). Hidden tunnel segment inferred directly from the portal arch and Track Select menu icon. Lap estimate interpolates spline arc length between Track 1 and Track 8.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+      "reference_crop": "screenshots/ref_crops/ss_track4_spiral_underpass.png",
+      "crop_size": [
+        512,
+        384
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.426,
+          0.162
+        ],
+        [
+          0.25,
+          0.162
+        ],
+        [
+          0.105,
+          0.18
+        ],
+        [
+          0.078,
+          0.335
+        ],
+        [
+          0.082,
+          0.515
+        ],
+        [
+          0.145,
+          0.625
+        ],
+        [
+          0.265,
+          0.635
+        ],
+        [
+          0.385,
+          0.595
+        ],
+        [
+          0.415,
+          0.485
+        ],
+        [
+          0.385,
+          0.402
+        ],
+        [
+          0.3,
+          0.378
+        ],
+        [
+          0.22,
+          0.44
+        ],
+        [
+          0.215,
+          0.555
+        ],
+        [
+          0.225,
+          0.695
+        ],
+        [
+          0.255,
+          0.838
+        ],
+        [
+          0.42,
+          0.858
+        ],
+        [
+          0.64,
+          0.858
+        ],
+        [
+          0.845,
+          0.848
+        ],
+        [
+          0.922,
+          0.755
+        ],
+        [
+          0.92,
+          0.56
+        ],
+        [
+          0.892,
+          0.385
+        ],
+        [
+          0.805,
+          0.355
+        ],
+        [
+          0.665,
+          0.365
+        ],
+        [
+          0.562,
+          0.46
+        ],
+        [
+          0.562,
+          0.575
+        ],
+        [
+          0.646,
+          0.65
+        ],
+        [
+          0.725,
+          0.612
+        ],
+        [
+          0.725,
+          0.485
+        ],
+        [
+          0.725,
+          0.335
+        ],
+        [
+          0.725,
+          0.205
+        ],
+        [
+          0.605,
+          0.162
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "NW Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "Arrow Entry Bend",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 8,
+          "name": "Pylon Loop East",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 10,
+          "name": "Pylon Loop Crest",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 14,
+          "name": "SW Pocket Bend",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 18,
+          "name": "SE Outer Sweeper",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 20,
+          "name": "Chevron Deck Entry",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 23,
+          "name": "Spiral Bowl Rim",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 9,
+          "idx": 26,
+          "name": "Underpass Portal",
+          "severity": "heavy",
+          "side": "in"
+        }
+      ],
+      "source_urls": [
+        "https://strategywiki.org/wiki/Super_Sprint/Walkthrough",
+        "https://strategywiki.org/wiki/Super_Sprint/Gameplay",
+        "https://retroarchives.fr/super-sprint/",
+        "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+        "https://www.vgmaps.com/Atlas/Arcade/index.htm"
+      ],
+      "lap_time_label": "9.8s–13.4s"
+    },
+    {
+      "id": "ss_track5_triple_gates",
+      "name": "Track 5 (Triple Shortcut Gates)",
+      "game": "Super Sprint",
+      "game_slug": "super_sprint",
+      "era": "Era 1 (1974-1991)",
+      "track_type": "Single-Screen Arena + 3 Gates",
+      "analogue_tag": "shortcuts",
+      "inspiration": "Super Sprint arcade Track 5 (Hard, Cycle 6): three stacked timed shortcut gates, banked SW bowl & scalloped east wall",
+      "surface": "Tarmac",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 315,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 12.1,
+      "lap_time_pro_s": 9.7,
+      "corners": 10,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "4-lap arcade heat (+2 bonus wrenches on Track 5 select; Cycle 6 after Track 2). Geometry traced 1:1 from the native 512x384 Track 5 (Hard, bottom-center panel, 6:00 clockwise from Track 1 on the arcade Track Select menu) in VGMaps' Arcade SuperSprint-Tracks.png sheet (CCW from top grandstand S/F). Features three separate timed shortcut gates: Gate 1 (u~0.328, v~0.270, skipping the NW hairpin), Gate 2 (u~0.445, v~0.495, shown as primary dashed green shortcut skipping the inner right chicane), and Gate 3 (u~0.328, v~0.710, skipping the banked SW bowl). Lap estimate interpolates spline arc length between Track 1 and Track 8 with a minor technical-corner adjustment.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+      "reference_crop": "screenshots/ref_crops/ss_track5_triple_gates.png",
+      "crop_size": [
+        512,
+        384
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.49,
+          0.168
+        ],
+        [
+          0.328,
+          0.168
+        ],
+        [
+          0.145,
+          0.172
+        ],
+        [
+          0.072,
+          0.245
+        ],
+        [
+          0.08,
+          0.345
+        ],
+        [
+          0.195,
+          0.382
+        ],
+        [
+          0.328,
+          0.382
+        ],
+        [
+          0.445,
+          0.382
+        ],
+        [
+          0.565,
+          0.39
+        ],
+        [
+          0.645,
+          0.44
+        ],
+        [
+          0.635,
+          0.538
+        ],
+        [
+          0.575,
+          0.608
+        ],
+        [
+          0.445,
+          0.608
+        ],
+        [
+          0.328,
+          0.608
+        ],
+        [
+          0.205,
+          0.598
+        ],
+        [
+          0.112,
+          0.64
+        ],
+        [
+          0.098,
+          0.745
+        ],
+        [
+          0.18,
+          0.812
+        ],
+        [
+          0.328,
+          0.816
+        ],
+        [
+          0.54,
+          0.816
+        ],
+        [
+          0.75,
+          0.816
+        ],
+        [
+          0.885,
+          0.782
+        ],
+        [
+          0.915,
+          0.675
+        ],
+        [
+          0.838,
+          0.592
+        ],
+        [
+          0.882,
+          0.495
+        ],
+        [
+          0.858,
+          0.408
+        ],
+        [
+          0.82,
+          0.34
+        ],
+        [
+          0.878,
+          0.258
+        ],
+        [
+          0.875,
+          0.172
+        ],
+        [
+          0.7,
+          0.165
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.445,
+          0.382
+        ],
+        [
+          0.445,
+          0.495
+        ],
+        [
+          0.445,
+          0.608
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 1,
+          "name": "Gate 1 Fork",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 2,
+          "idx": 3,
+          "name": "NW Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 7,
+          "name": "Gate 2 Fork",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 9,
+          "name": "Infield Chicane",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 13,
+          "name": "Gate 3 Fork",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 16,
+          "name": "Banked SW Bowl",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 21,
+          "name": "SE Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 23,
+          "name": "East Scallop South",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 9,
+          "idx": 26,
+          "name": "East Scallop North",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 10,
+          "idx": 28,
+          "name": "NE Corner",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://strategywiki.org/wiki/Super_Sprint/Walkthrough",
+        "https://strategywiki.org/wiki/Super_Sprint/Gameplay",
+        "https://retroarchives.fr/super-sprint/",
+        "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+        "https://www.vgmaps.com/Atlas/Arcade/index.htm"
+      ],
+      "lap_time_label": "9.7s–13.3s"
+    },
+    {
+      "id": "ss_track6_twin_overpass",
+      "name": "Track 6 (Overpass Crossings)",
+      "game": "Super Sprint",
+      "game_slug": "super_sprint",
+      "era": "Era 1 (1974-1991)",
+      "track_type": "Twin Overpass / Underpass",
+      "analogue_tag": "figure-8",
+      "inspiration": "Super Sprint arcade Track 6 (Hard, Cycle 4): symmetrical twin vertical bridges spanning one occluded horizontal tunnel",
+      "surface": "Tarmac",
+      "direction": "Figure-8",
+      "closed": true,
+      "est_length_m": 330,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 12.4,
+      "lap_time_pro_s": 10.0,
+      "corners": 10,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "4-lap arcade heat (+2 bonus wrenches on Track 6 select; Cycle 4 after Track 7). Geometry traced 1:1 from the native 512x384 Track 6 (Hard, bottom-left panel, 7:30 clockwise from Track 1 on the arcade Track Select menu) in VGMaps' Arcade SuperSprint-Tracks.png sheet (top-left S/F heading CCW west). Unlike Track 8's single bridge, Track 6 deploys two symmetrical vertical overpasses (u~0.390 southbound and u~0.610 northbound) spanning one horizontal twin-underpass tunnel (v~0.680) interrupted by a central open-air lightwell at u~0.500. Lap estimate interpolates spline arc length between Track 1 and Track 8 anchored to Retro Archives' ~10s typical lap baseline.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+      "reference_crop": "screenshots/ref_crops/ss_track6_twin_overpass.png",
+      "crop_size": [
+        512,
+        384
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.262,
+          0.155
+        ],
+        [
+          0.125,
+          0.17
+        ],
+        [
+          0.085,
+          0.295
+        ],
+        [
+          0.108,
+          0.438
+        ],
+        [
+          0.235,
+          0.468
+        ],
+        [
+          0.365,
+          0.515
+        ],
+        [
+          0.39,
+          0.68
+        ],
+        [
+          0.37,
+          0.808
+        ],
+        [
+          0.275,
+          0.86
+        ],
+        [
+          0.13,
+          0.84
+        ],
+        [
+          0.08,
+          0.725
+        ],
+        [
+          0.135,
+          0.655
+        ],
+        [
+          0.27,
+          0.68
+        ],
+        [
+          0.39,
+          0.68
+        ],
+        [
+          0.5,
+          0.68
+        ],
+        [
+          0.61,
+          0.68
+        ],
+        [
+          0.73,
+          0.68
+        ],
+        [
+          0.865,
+          0.655
+        ],
+        [
+          0.92,
+          0.73
+        ],
+        [
+          0.865,
+          0.842
+        ],
+        [
+          0.715,
+          0.86
+        ],
+        [
+          0.625,
+          0.805
+        ],
+        [
+          0.61,
+          0.68
+        ],
+        [
+          0.63,
+          0.515
+        ],
+        [
+          0.765,
+          0.468
+        ],
+        [
+          0.892,
+          0.432
+        ],
+        [
+          0.915,
+          0.285
+        ],
+        [
+          0.865,
+          0.165
+        ],
+        [
+          0.71,
+          0.155
+        ],
+        [
+          0.578,
+          0.205
+        ],
+        [
+          0.5,
+          0.305
+        ],
+        [
+          0.422,
+          0.205
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 1,
+          "name": "NW Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 3,
+          "name": "Upper-Left Wing",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 5,
+          "name": "West Bridge Drop",
+          "severity": "fast",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 10,
+          "name": "SW Lobe Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 14,
+          "name": "Twin Underpass",
+          "severity": "flat",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 18,
+          "name": "SE Lobe Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 23,
+          "name": "East Bridge Exit",
+          "severity": "fast",
+          "side": "in"
+        },
+        {
+          "num": 8,
+          "idx": 25,
+          "name": "Upper-Right Wing",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 9,
+          "idx": 27,
+          "name": "NE Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 10,
+          "idx": 30,
+          "name": "Top Center V-Dip",
+          "severity": "heavy",
+          "side": "in"
+        }
+      ],
+      "source_urls": [
+        "https://strategywiki.org/wiki/Super_Sprint/Walkthrough",
+        "https://strategywiki.org/wiki/Super_Sprint/Gameplay",
+        "https://retroarchives.fr/super-sprint/",
+        "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+        "https://www.vgmaps.com/Atlas/Arcade/index.htm"
+      ],
+      "lap_time_label": "10.0s–13.6s"
+    },
+    {
+      "id": "ss_track7_hairpin_switchbacks",
+      "name": "Track 7 (Technical Switchbacks)",
+      "game": "Super Sprint",
+      "game_slug": "super_sprint",
+      "era": "Era 1 (1974-1991)",
+      "track_type": "Technical Single-Screen Arena",
+      "analogue_tag": "technical",
+      "inspiration": "Super Sprint arcade Track 7 (Very Hard, Cycle 3): keyhole C-loop, undulating top straight & banked SW bowl",
+      "surface": "Tarmac",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 330,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 12.6,
+      "lap_time_pro_s": 10.1,
+      "corners": 10,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "4-lap arcade heat (+3 bonus wrenches on Track 7 select; Cycle 3 early difficulty spike right after Track 3). Geometry traced 1:1 from the native 512x384 Track 7 (Very Hard, middle-left panel, 9:00 clockwise from Track 1 on the arcade Track Select menu) in VGMaps' Arcade SuperSprint-Tracks.png sheet (CCW from bottom start/finish line). High-frequency left-right transitions thread the narrow east keyhole C-gap (u~0.775, v~0.50-0.63), undulating north kink, and chevron-marked banked left-hand bowl returning to S/F. Lap estimate interpolates spline arc length between Track 1 and Track 8 with a slight Very Hard cornering penalty.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+      "reference_crop": "screenshots/ref_crops/ss_track7_hairpin_switchbacks.png",
+      "crop_size": [
+        512,
+        384
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.525,
+          0.84
+        ],
+        [
+          0.72,
+          0.84
+        ],
+        [
+          0.875,
+          0.822
+        ],
+        [
+          0.935,
+          0.7
+        ],
+        [
+          0.925,
+          0.52
+        ],
+        [
+          0.872,
+          0.468
+        ],
+        [
+          0.785,
+          0.502
+        ],
+        [
+          0.775,
+          0.625
+        ],
+        [
+          0.732,
+          0.695
+        ],
+        [
+          0.658,
+          0.655
+        ],
+        [
+          0.642,
+          0.51
+        ],
+        [
+          0.648,
+          0.36
+        ],
+        [
+          0.715,
+          0.282
+        ],
+        [
+          0.835,
+          0.268
+        ],
+        [
+          0.89,
+          0.185
+        ],
+        [
+          0.78,
+          0.135
+        ],
+        [
+          0.58,
+          0.145
+        ],
+        [
+          0.405,
+          0.188
+        ],
+        [
+          0.24,
+          0.14
+        ],
+        [
+          0.105,
+          0.165
+        ],
+        [
+          0.072,
+          0.305
+        ],
+        [
+          0.102,
+          0.415
+        ],
+        [
+          0.215,
+          0.422
+        ],
+        [
+          0.355,
+          0.41
+        ],
+        [
+          0.468,
+          0.452
+        ],
+        [
+          0.44,
+          0.568
+        ],
+        [
+          0.32,
+          0.628
+        ],
+        [
+          0.185,
+          0.618
+        ],
+        [
+          0.112,
+          0.642
+        ],
+        [
+          0.092,
+          0.742
+        ],
+        [
+          0.168,
+          0.818
+        ],
+        [
+          0.34,
+          0.84
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "SE Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "Keyhole Entry",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 8,
+          "name": "Inner Bowl Turn",
+          "severity": "hairpin",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 12,
+          "name": "Chute Top Kink",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 14,
+          "name": "NE Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 17,
+          "name": "North Chicane Dip",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 19,
+          "name": "NW Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 24,
+          "name": "Banked Bowl Apex",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 9,
+          "idx": 26,
+          "name": "Chevron Return",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 10,
+          "idx": 29,
+          "name": "Banked SW Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://strategywiki.org/wiki/Super_Sprint/Walkthrough",
+        "https://strategywiki.org/wiki/Super_Sprint/Gameplay",
+        "https://retroarchives.fr/super-sprint/",
+        "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+        "https://www.vgmaps.com/Atlas/Arcade/index.htm"
+      ],
+      "lap_time_label": "10.1s–13.9s"
+    },
+    {
       "id": "ss_figure8_overpass",
       "name": "Track 8 (Underpass & Shortcut)",
       "game": "Super Sprint",

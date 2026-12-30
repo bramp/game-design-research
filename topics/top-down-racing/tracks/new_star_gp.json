@@ -5,1158 +5,6 @@
   "era": "Era 4 (2014-2026)",
   "tracks": [
     {
-      "id": "nsgp_cote_dazur_short",
-      "name": "Côte d'Azur (Short)",
-      "game": "New Star GP",
-      "game_slug": "new_star_gp",
-      "era": "Era 4 (2014-2026)",
-      "track_type": "Street Circuit",
-      "analogue_tag": "monaco",
-      "inspiration": "Circuit de Monaco (compressed harbor tribute)",
-      "surface": "Tarmac",
-      "direction": "CW",
-      "closed": true,
-      "est_length_m": 1680,
-      "typical_laps": 6,
-      "pit_delta_s": 12.5,
-      "lap_time_avg_s": 48.0,
-      "lap_time_pro_s": 42.96,
-      "corners": 10,
-      "layout_provenance": "HUD Trace",
-      "timing_provenance": "Verified Timing",
-      "timing_note": "42.96s best Championship lap vs ~52.00s Hot Lap (full fuel load) reported on r/NewStarGP (Jul 2025). Note: Steam capture store_04.jpg shows live 3/6 HUD splits 1:15.47 (L1) / 1:10.10 (L2), likely slower/heavy-load capture or Long configuration; store_05.jpg confirms identical harbor minimap.",
-      "coord_space": "crop_uv",
-      "reference_image": "new_star_gp/store_04.jpg",
-      "reference_crop": "screenshots/ref_crops/nsgp_cote_dazur_short.png",
-      "crop_size": [
-        323,
-        436
-      ],
-      "overlay_uv_transform": [
-        1.0,
-        1.0,
-        0.0,
-        0.0
-      ],
-      "sf_idx": 0,
-      "sector_splits": [
-        0.33,
-        0.67
-      ],
-      "points": [
-        [
-          0.665,
-          0.392
-        ],
-        [
-          0.734,
-          0.478
-        ],
-        [
-          0.807,
-          0.555
-        ],
-        [
-          0.83,
-          0.598
-        ],
-        [
-          0.785,
-          0.642
-        ],
-        [
-          0.695,
-          0.72
-        ],
-        [
-          0.59,
-          0.802
-        ],
-        [
-          0.478,
-          0.868
-        ],
-        [
-          0.395,
-          0.88
-        ],
-        [
-          0.33,
-          0.838
-        ],
-        [
-          0.315,
-          0.785
-        ],
-        [
-          0.368,
-          0.745
-        ],
-        [
-          0.47,
-          0.708
-        ],
-        [
-          0.548,
-          0.678
-        ],
-        [
-          0.555,
-          0.642
-        ],
-        [
-          0.505,
-          0.648
-        ],
-        [
-          0.44,
-          0.66
-        ],
-        [
-          0.415,
-          0.638
-        ],
-        [
-          0.448,
-          0.608
-        ],
-        [
-          0.532,
-          0.578
-        ],
-        [
-          0.618,
-          0.515
-        ],
-        [
-          0.638,
-          0.458
-        ],
-        [
-          0.595,
-          0.405
-        ],
-        [
-          0.535,
-          0.365
-        ],
-        [
-          0.488,
-          0.32
-        ],
-        [
-          0.495,
-          0.272
-        ],
-        [
-          0.462,
-          0.242
-        ],
-        [
-          0.378,
-          0.232
-        ],
-        [
-          0.318,
-          0.215
-        ],
-        [
-          0.318,
-          0.175
-        ],
-        [
-          0.392,
-          0.135
-        ],
-        [
-          0.468,
-          0.118
-        ],
-        [
-          0.525,
-          0.155
-        ],
-        [
-          0.585,
-          0.258
-        ]
-      ],
-      "pit_lane": [
-        [
-          0.502,
-          0.195
-        ],
-        [
-          0.548,
-          0.26
-        ],
-        [
-          0.602,
-          0.345
-        ]
-      ],
-      "shortcut": null,
-      "turn_markers": [
-        {
-          "num": 1,
-          "idx": 3,
-          "name": "Harbor Sweep",
-          "severity": "heavy",
-          "side": "out"
-        },
-        {
-          "num": 2,
-          "idx": 8,
-          "name": "Port Hairpin",
-          "severity": "hairpin",
-          "side": "out"
-        },
-        {
-          "num": 3,
-          "idx": 14,
-          "name": "Colonnade Chicane",
-          "severity": "chicane",
-          "side": "out"
-        },
-        {
-          "num": 4,
-          "idx": 21,
-          "name": "Mid-Town kink",
-          "severity": "medium",
-          "side": "in"
-        },
-        {
-          "num": 5,
-          "idx": 28,
-          "name": "Casino Hairpin",
-          "severity": "hairpin",
-          "side": "out"
-        },
-        {
-          "num": 6,
-          "idx": 31,
-          "name": "Sainte-Dévote Bend",
-          "severity": "medium",
-          "side": "out"
-        }
-      ],
-      "source_urls": [
-        "https://www.reddit.com/r/NewStarGP/comments/1lpeihw/hot_lap_mode_on_switch/",
-        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/",
-        "https://store.steampowered.com/app/2217580/New_Star_GP/"
-      ],
-      "lap_time_label": "43.0s–52.0s"
-    },
-    {
-      "id": "nsgp_vienna_short",
-      "name": "Vienna (Short)",
-      "game": "New Star GP",
-      "game_slug": "new_star_gp",
-      "era": "Era 4 (2014-2026)",
-      "track_type": "GP Circuit",
-      "analogue_tag": "high-speed",
-      "inspiration": "Red Bull Ring (Spielberg, compressed alpine tribute)",
-      "surface": "Tarmac",
-      "direction": "CW",
-      "closed": true,
-      "est_length_m": 1820,
-      "typical_laps": 6,
-      "pit_delta_s": 11.5,
-      "lap_time_avg_s": 48.0,
-      "lap_time_pro_s": 43.29,
-      "corners": 6,
-      "layout_provenance": "HUD Trace",
-      "timing_provenance": "Verified Timing",
-      "timing_note": "Traced directly from Easy Track Cup venue card explicitly labeled VIENNA in new_star_gp/comm_07.jpg. 43.29s Solo Time Trial lap verified via Xbox capture (YouTube ZFz0akCRTX0, Mar 2025). Pit lane placement estimated along main straight (cup icon omits [P] badge).",
-      "coord_space": "crop_uv",
-      "reference_image": "new_star_gp/comm_07.jpg",
-      "reference_crop": "screenshots/ref_crops/nsgp_vienna_short.png",
-      "crop_size": [
-        161,
-        157
-      ],
-      "overlay_uv_transform": [
-        1.0,
-        1.0,
-        0.0,
-        0.0
-      ],
-      "sf_idx": 0,
-      "sector_splits": [
-        0.33,
-        0.67
-      ],
-      "points": [
-        [
-          0.558,
-          0.605
-        ],
-        [
-          0.455,
-          0.698
-        ],
-        [
-          0.368,
-          0.762
-        ],
-        [
-          0.308,
-          0.752
-        ],
-        [
-          0.245,
-          0.695
-        ],
-        [
-          0.215,
-          0.632
-        ],
-        [
-          0.238,
-          0.568
-        ],
-        [
-          0.305,
-          0.495
-        ],
-        [
-          0.352,
-          0.44
-        ],
-        [
-          0.312,
-          0.402
-        ],
-        [
-          0.255,
-          0.362
-        ],
-        [
-          0.265,
-          0.305
-        ],
-        [
-          0.358,
-          0.258
-        ],
-        [
-          0.485,
-          0.22
-        ],
-        [
-          0.59,
-          0.205
-        ],
-        [
-          0.658,
-          0.238
-        ],
-        [
-          0.732,
-          0.308
-        ],
-        [
-          0.742,
-          0.382
-        ],
-        [
-          0.668,
-          0.478
-        ]
-      ],
-      "pit_lane": null,
-      "shortcut": null,
-      "turn_markers": [
-        {
-          "num": 1,
-          "idx": 2,
-          "name": "Turn 1",
-          "severity": "heavy",
-          "side": "out"
-        },
-        {
-          "num": 2,
-          "idx": 5,
-          "name": "Alpine Climb",
-          "severity": "medium",
-          "side": "out"
-        },
-        {
-          "num": 3,
-          "idx": 8,
-          "name": "Infield Notch",
-          "severity": "chicane",
-          "side": "in"
-        },
-        {
-          "num": 4,
-          "idx": 10,
-          "name": "Crest Left",
-          "severity": "heavy",
-          "side": "out"
-        },
-        {
-          "num": 5,
-          "idx": 14,
-          "name": "High-Speed Right",
-          "severity": "fast",
-          "side": "out"
-        },
-        {
-          "num": 6,
-          "idx": 17,
-          "name": "Final Sweep",
-          "severity": "medium",
-          "side": "out"
-        }
-      ],
-      "source_urls": [
-        "https://www.youtube.com/watch?v=ZFz0akCRTX0",
-        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/",
-        "https://www.thesixthaxis.com/2024/03/12/new-star-gp-review/"
-      ],
-      "lap_time_label": "43.3s–54.0s"
-    },
-    {
-      "id": "nsgp_northampton",
-      "name": "Northampton",
-      "game": "New Star GP",
-      "game_slug": "new_star_gp",
-      "era": "Era 4 (2014-2026)",
-      "track_type": "GP Circuit",
-      "analogue_tag": "high-speed",
-      "inspiration": "Silverstone Circuit (UK airfield tribute)",
-      "surface": "Tarmac",
-      "direction": "CW",
-      "closed": true,
-      "est_length_m": 2650,
-      "typical_laps": 6,
-      "pit_delta_s": 13.0,
-      "lap_time_avg_s": 62.5,
-      "lap_time_pro_s": 59.59,
-      "corners": 10,
-      "layout_provenance": "Homage Spec",
-      "timing_provenance": "Verified Timing",
-      "timing_note": "59.59s verified 1980s Pro Time Trial lap (YouTube GkE9lyvvz1Q, Jun 2026). Podium banner confirmed in new_star_gp/store_09.jpg; spline represents compressed Silverstone-style airfield homage since no labeled HUD minimap appears in the local screenshots.",
-      "coord_space": "normalized",
-      "reference_image": "new_star_gp/store_09.jpg",
-      "reference_crop": null,
-      "crop_size": null,
-      "overlay_uv_transform": null,
-      "sf_idx": 0,
-      "sector_splits": [
-        0.33,
-        0.67
-      ],
-      "points": [
-        [
-          0.315,
-          0.847
-        ],
-        [
-          0.511,
-          0.847
-        ],
-        [
-          0.619,
-          0.761
-        ],
-        [
-          0.663,
-          0.652
-        ],
-        [
-          0.598,
-          0.565
-        ],
-        [
-          0.706,
-          0.5
-        ],
-        [
-          0.837,
-          0.413
-        ],
-        [
-          0.88,
-          0.283
-        ],
-        [
-          0.771,
-          0.185
-        ],
-        [
-          0.576,
-          0.153
-        ],
-        [
-          0.402,
-          0.218
-        ],
-        [
-          0.315,
-          0.305
-        ],
-        [
-          0.229,
-          0.261
-        ],
-        [
-          0.142,
-          0.391
-        ],
-        [
-          0.12,
-          0.587
-        ],
-        [
-          0.163,
-          0.739
-        ],
-        [
-          0.229,
-          0.826
-        ]
-      ],
-      "pit_lane": [
-        [
-          0.229,
-          0.793
-        ],
-        [
-          0.359,
-          0.793
-        ],
-        [
-          0.489,
-          0.793
-        ]
-      ],
-      "shortcut": null,
-      "turn_markers": [
-        {
-          "num": 1,
-          "idx": 2,
-          "name": "Abbey Sweep",
-          "severity": "fast",
-          "side": "out"
-        },
-        {
-          "num": 2,
-          "idx": 4,
-          "name": "Village Loop",
-          "severity": "heavy",
-          "side": "in"
-        },
-        {
-          "num": 3,
-          "idx": 7,
-          "name": "Luffield Hairpin",
-          "severity": "hairpin",
-          "side": "out"
-        },
-        {
-          "num": 4,
-          "idx": 10,
-          "name": "Maggotts-Becketts",
-          "severity": "chicane",
-          "side": "out"
-        },
-        {
-          "num": 5,
-          "idx": 14,
-          "name": "Stowe",
-          "severity": "medium",
-          "side": "out"
-        },
-        {
-          "num": 6,
-          "idx": 16,
-          "name": "Vale Exit",
-          "severity": "chicane",
-          "side": "in"
-        }
-      ],
-      "source_urls": [
-        "https://www.youtube.com/watch?v=GkE9lyvvz1Q",
-        "https://www.thesixthaxis.com/2024/03/12/new-star-gp-review/",
-        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/"
-      ],
-      "lap_time_label": "59.6s–66.0s"
-    },
-    {
-      "id": "nsgp_brussels",
-      "name": "Brussels",
-      "game": "New Star GP",
-      "game_slug": "new_star_gp",
-      "era": "Era 4 (2014-2026)",
-      "track_type": "GP Circuit",
-      "analogue_tag": "high-speed",
-      "inspiration": "Circuit de Spa-Francorchamps (technical Ardennes tribute)",
-      "surface": "Tarmac",
-      "direction": "CW",
-      "closed": true,
-      "est_length_m": 2820,
-      "typical_laps": 6,
-      "pit_delta_s": 14.0,
-      "lap_time_avg_s": 63.5,
-      "lap_time_pro_s": 61.48,
-      "corners": 11,
-      "layout_provenance": "Homage Spec",
-      "timing_provenance": "Verified Timing",
-      "timing_note": "1:01.48 (61.48s) verified on r/NewStarGP (Aug 2025): 2020s race speed, no boost, pit stop disabled. Homage spline models Spa-Francorchamps's iconic sequence; community notes the in-game version adds tighter technical corners.",
-      "coord_space": "normalized",
-      "reference_image": "new_star_gp/store_06.jpg",
-      "reference_crop": null,
-      "crop_size": null,
-      "overlay_uv_transform": null,
-      "sf_idx": 0,
-      "sector_splits": [
-        0.33,
-        0.67
-      ],
-      "points": [
-        [
-          0.204,
-          0.764
-        ],
-        [
-          0.12,
-          0.658
-        ],
-        [
-          0.141,
-          0.574
-        ],
-        [
-          0.247,
-          0.511
-        ],
-        [
-          0.31,
-          0.426
-        ],
-        [
-          0.416,
-          0.299
-        ],
-        [
-          0.606,
-          0.173
-        ],
-        [
-          0.711,
-          0.152
-        ],
-        [
-          0.774,
-          0.236
-        ],
-        [
-          0.69,
-          0.321
-        ],
-        [
-          0.796,
-          0.405
-        ],
-        [
-          0.88,
-          0.511
-        ],
-        [
-          0.796,
-          0.616
-        ],
-        [
-          0.711,
-          0.637
-        ],
-        [
-          0.606,
-          0.785
-        ],
-        [
-          0.458,
-          0.848
-        ],
-        [
-          0.31,
-          0.848
-        ],
-        [
-          0.257,
-          0.796
-        ]
-      ],
-      "pit_lane": [
-        [
-          0.257,
-          0.753
-        ],
-        [
-          0.183,
-          0.669
-        ],
-        [
-          0.173,
-          0.595
-        ]
-      ],
-      "shortcut": null,
-      "turn_markers": [
-        {
-          "num": 1,
-          "idx": 2,
-          "name": "La Source Hairpin",
-          "severity": "hairpin",
-          "side": "out"
-        },
-        {
-          "num": 2,
-          "idx": 4,
-          "name": "Eau Rouge Sweep",
-          "severity": "fast",
-          "side": "in"
-        },
-        {
-          "num": 3,
-          "idx": 7,
-          "name": "Les Combes",
-          "severity": "chicane",
-          "side": "out"
-        },
-        {
-          "num": 4,
-          "idx": 9,
-          "name": "Rivage Hairpin",
-          "severity": "hairpin",
-          "side": "in"
-        },
-        {
-          "num": 5,
-          "idx": 11,
-          "name": "Pouhon Double-Left",
-          "severity": "fast",
-          "side": "out"
-        },
-        {
-          "num": 6,
-          "idx": 16,
-          "name": "Bus Stop Chicane",
-          "severity": "chicane",
-          "side": "out"
-        }
-      ],
-      "source_urls": [
-        "https://www.reddit.com/r/NewStarGP/comments/1mo8du8/brussels_10148_no_boost/",
-        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/",
-        "https://www.xtgamer.net/2024/03/07/review-new-star-gp/"
-      ],
-      "lap_time_label": "61.5s–66.5s"
-    },
-    {
-      "id": "nsgp_tokyo_ferris",
-      "name": "Tokyo (Inferred — comm_03 HUD)",
-      "game": "New Star GP",
-      "game_slug": "new_star_gp",
-      "era": "Era 4 (2014-2026)",
-      "track_type": "GP Circuit",
-      "analogue_tag": "technical",
-      "inspiration": "Suzuka-inspired parkland circuit (Ferris wheel landmark; no figure-8 crossover in this layout)",
-      "surface": "Tarmac",
-      "direction": "CW",
-      "closed": true,
-      "est_length_m": 2350,
-      "typical_laps": 6,
-      "pit_delta_s": 12.5,
-      "lap_time_avg_s": 57.5,
-      "lap_time_pro_s": 54.0,
-      "corners": 9,
-      "layout_provenance": "HUD Trace",
-      "timing_provenance": "Class-Adjusted Estimate",
-      "timing_note": "City name is NOT printed in comm_03.jpg HUD; tentatively matched to Tokyo via prominent white Ferris wheel behind the paddock grandstand and teal runoff. No verified Tokyo-specific stopwatch time found in public guides; anchored to Design Director John Dennis's ~60s lap budget (Nintendo Life, Feb 2024).",
-      "coord_space": "crop_uv",
-      "reference_image": "new_star_gp/comm_03.jpg",
-      "reference_crop": "screenshots/ref_crops/nsgp_tokyo_ferris.png",
-      "crop_size": [
-        282,
-        360
-      ],
-      "overlay_uv_transform": [
-        1.0,
-        1.0,
-        0.0,
-        0.0
-      ],
-      "sf_idx": 0,
-      "sector_splits": [
-        0.33,
-        0.67
-      ],
-      "points": [
-        [
-          0.342,
-          0.125
-        ],
-        [
-          0.422,
-          0.068
-        ],
-        [
-          0.495,
-          0.092
-        ],
-        [
-          0.562,
-          0.112
-        ],
-        [
-          0.63,
-          0.172
-        ],
-        [
-          0.692,
-          0.255
-        ],
-        [
-          0.708,
-          0.348
-        ],
-        [
-          0.678,
-          0.428
-        ],
-        [
-          0.618,
-          0.508
-        ],
-        [
-          0.545,
-          0.588
-        ],
-        [
-          0.47,
-          0.665
-        ],
-        [
-          0.405,
-          0.68
-        ],
-        [
-          0.368,
-          0.64
-        ],
-        [
-          0.405,
-          0.565
-        ],
-        [
-          0.428,
-          0.478
-        ],
-        [
-          0.418,
-          0.405
-        ],
-        [
-          0.375,
-          0.348
-        ],
-        [
-          0.312,
-          0.34
-        ],
-        [
-          0.255,
-          0.382
-        ],
-        [
-          0.198,
-          0.39
-        ],
-        [
-          0.165,
-          0.345
-        ],
-        [
-          0.162,
-          0.275
-        ],
-        [
-          0.175,
-          0.212
-        ],
-        [
-          0.248,
-          0.172
-        ]
-      ],
-      "pit_lane": [
-        [
-          0.188,
-          0.248
-        ],
-        [
-          0.188,
-          0.302
-        ],
-        [
-          0.195,
-          0.352
-        ]
-      ],
-      "shortcut": null,
-      "turn_markers": [
-        {
-          "num": 1,
-          "idx": 1,
-          "name": "Turn 1",
-          "severity": "fast",
-          "side": "out"
-        },
-        {
-          "num": 2,
-          "idx": 6,
-          "name": "Outer Sweep",
-          "severity": "fast",
-          "side": "out"
-        },
-        {
-          "num": 3,
-          "idx": 11,
-          "name": "South Hairpin",
-          "severity": "hairpin",
-          "side": "out"
-        },
-        {
-          "num": 4,
-          "idx": 17,
-          "name": "Infield Right",
-          "severity": "medium",
-          "side": "in"
-        },
-        {
-          "num": 5,
-          "idx": 19,
-          "name": "Bowl Left",
-          "severity": "heavy",
-          "side": "out"
-        },
-        {
-          "num": 6,
-          "idx": 22,
-          "name": "Final Bend",
-          "severity": "medium",
-          "side": "out"
-        }
-      ],
-      "source_urls": [
-        "https://www.nintendolife.com/features/werve-tried-to-do-something-very-different-rivalry-and-drama-in-arcade-racer-new-star-gp",
-        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/"
-      ],
-      "lap_time_label": "54.0s–60.0s (est.)"
-    },
-    {
-      "id": "nsgp_wet_power_circuit",
-      "name": "Power Circuit — Wet GP (store_08 HUD)",
-      "game": "New Star GP",
-      "game_slug": "new_star_gp",
-      "era": "Era 4 (2014-2026)",
-      "track_type": "GP Circuit",
-      "analogue_tag": "monza",
-      "inspiration": "High-speed power circuit silhouette (city unprinted; likely Naples/Rhine/Northampton-type)",
-      "surface": "Tarmac (Wet)",
-      "direction": "CW",
-      "closed": true,
-      "est_length_m": 2400,
-      "typical_laps": 6,
-      "pit_delta_s": 12.0,
-      "lap_time_avg_s": 59.5,
-      "lap_time_pro_s": 56.5,
-      "corners": 7,
-      "layout_provenance": "HUD Trace",
-      "timing_provenance": "Verified Timing",
-      "timing_note": "City name is NOT printed in store_08.jpg HUD (heavy rain, NEODYMIUM gantry). Live HUD shows 0:56.50 on Lap 1/6 as player approaches S/F line just ahead, directly verifying ~59–61s wet opening lap time (consistent with John Dennis's ~60s design target).",
-      "coord_space": "crop_uv",
-      "reference_image": "new_star_gp/store_08.jpg",
-      "reference_crop": "screenshots/ref_crops/nsgp_wet_power_circuit.png",
-      "crop_size": [
-        277,
-        464
-      ],
-      "overlay_uv_transform": [
-        1.0,
-        1.0,
-        0.0,
-        0.0
-      ],
-      "sf_idx": 0,
-      "sector_splits": [
-        0.33,
-        0.67
-      ],
-      "points": [
-        [
-          0.415,
-          0.32
-        ],
-        [
-          0.41,
-          0.235
-        ],
-        [
-          0.448,
-          0.202
-        ],
-        [
-          0.518,
-          0.248
-        ],
-        [
-          0.588,
-          0.312
-        ],
-        [
-          0.62,
-          0.358
-        ],
-        [
-          0.608,
-          0.402
-        ],
-        [
-          0.655,
-          0.438
-        ],
-        [
-          0.692,
-          0.482
-        ],
-        [
-          0.692,
-          0.565
-        ],
-        [
-          0.693,
-          0.655
-        ],
-        [
-          0.65,
-          0.732
-        ],
-        [
-          0.576,
-          0.77
-        ],
-        [
-          0.488,
-          0.807
-        ],
-        [
-          0.465,
-          0.858
-        ],
-        [
-          0.455,
-          0.908
-        ],
-        [
-          0.405,
-          0.922
-        ],
-        [
-          0.335,
-          0.892
-        ],
-        [
-          0.292,
-          0.835
-        ],
-        [
-          0.295,
-          0.725
-        ],
-        [
-          0.308,
-          0.605
-        ],
-        [
-          0.328,
-          0.565
-        ],
-        [
-          0.382,
-          0.535
-        ],
-        [
-          0.402,
-          0.472
-        ],
-        [
-          0.405,
-          0.398
-        ]
-      ],
-      "pit_lane": [
-        [
-          0.378,
-          0.512
-        ],
-        [
-          0.378,
-          0.458
-        ],
-        [
-          0.382,
-          0.405
-        ]
-      ],
-      "shortcut": null,
-      "turn_markers": [
-        {
-          "num": 1,
-          "idx": 2,
-          "name": "North Hairpin",
-          "severity": "hairpin",
-          "side": "out"
-        },
-        {
-          "num": 2,
-          "idx": 8,
-          "name": "East Sweep",
-          "severity": "fast",
-          "side": "out"
-        },
-        {
-          "num": 3,
-          "idx": 12,
-          "name": "South Chicane",
-          "severity": "chicane",
-          "side": "in"
-        },
-        {
-          "num": 4,
-          "idx": 16,
-          "name": "South Hairpin",
-          "severity": "hairpin",
-          "side": "out"
-        },
-        {
-          "num": 5,
-          "idx": 21,
-          "name": "Pit Entry Kink",
-          "severity": "flat",
-          "side": "in"
-        }
-      ],
-      "source_urls": [
-        "https://store.steampowered.com/app/2217580/New_Star_GP/",
-        "https://www.nintendolife.com/features/werve-tried-to-do-something-very-different-rivalry-and-drama-in-arcade-racer-new-star-gp"
-      ],
-      "lap_time_label": "~56.5s–62.0s (wet L1)"
-    },
-    {
       "id": "nsgp_adriatic_sea",
       "name": "Adriatic Sea",
       "game": "New Star GP",
@@ -1382,206 +230,6 @@
         "https://www.xtgamer.net/2024/03/07/review-new-star-gp/"
       ],
       "lap_time_label": "61.5s (est.)–70.0s"
-    },
-    {
-      "id": "nsgp_naples",
-      "name": "Naples",
-      "game": "New Star GP",
-      "game_slug": "new_star_gp",
-      "era": "Era 4 (2014-2026)",
-      "track_type": "GP Circuit",
-      "analogue_tag": "monza",
-      "inspiration": "Autodromo Nazionale Monza high-speed straights & twin chicanes",
-      "surface": "Tarmac",
-      "direction": "CW",
-      "closed": true,
-      "est_length_m": 2900,
-      "typical_laps": 6,
-      "pit_delta_s": 14.0,
-      "lap_time_avg_s": 67.56,
-      "lap_time_pro_s": 60.5,
-      "corners": 8,
-      "layout_provenance": "HUD Trace",
-      "timing_provenance": "Verified Timing",
-      "timing_note": "Verified unobstructed HUD bottom completed-lap timer on 6/6 LAP (1980s race) = 1:07.56 (67.56s, YouTube -ZK3Idcylq4); top HUD timer obscured by channel badge and omitted. lap_time_pro_s (60.5s) is a class-adjusted estimate for a clean 2020s flying lap. CW direction verified from barrier >>> chevrons pointing right and right-hand apex kerb at south-east corner. est_length_m ~2900m estimated high-speed Monza analogue.",
-      "coord_space": "crop_uv",
-      "reference_image": "crops_m1/yt2/nsgp_naples_yt2.jpg",
-      "reference_crop": "screenshots/ref_crops/nsgp_naples.png",
-      "crop_size": [
-        204,
-        346
-      ],
-      "overlay_uv_transform": [
-        1.0,
-        1.0,
-        0.0,
-        0.0
-      ],
-      "sf_idx": 0,
-      "sector_splits": [
-        0.33,
-        0.67
-      ],
-      "points": [
-        [
-          0.788,
-          0.555
-        ],
-        [
-          0.79,
-          0.675
-        ],
-        [
-          0.785,
-          0.78
-        ],
-        [
-          0.752,
-          0.818
-        ],
-        [
-          0.635,
-          0.855
-        ],
-        [
-          0.508,
-          0.875
-        ],
-        [
-          0.468,
-          0.84
-        ],
-        [
-          0.472,
-          0.725
-        ],
-        [
-          0.482,
-          0.635
-        ],
-        [
-          0.465,
-          0.605
-        ],
-        [
-          0.422,
-          0.592
-        ],
-        [
-          0.41,
-          0.542
-        ],
-        [
-          0.418,
-          0.455
-        ],
-        [
-          0.435,
-          0.422
-        ],
-        [
-          0.488,
-          0.408
-        ],
-        [
-          0.482,
-          0.365
-        ],
-        [
-          0.458,
-          0.305
-        ],
-        [
-          0.465,
-          0.255
-        ],
-        [
-          0.52,
-          0.248
-        ],
-        [
-          0.628,
-          0.282
-        ],
-        [
-          0.742,
-          0.32
-        ],
-        [
-          0.802,
-          0.365
-        ],
-        [
-          0.802,
-          0.44
-        ]
-      ],
-      "pit_lane": [
-        [
-          0.768,
-          0.398
-        ],
-        [
-          0.768,
-          0.458
-        ],
-        [
-          0.765,
-          0.528
-        ]
-      ],
-      "shortcut": null,
-      "turn_markers": [
-        {
-          "num": 1,
-          "idx": 3,
-          "name": "South Corner",
-          "severity": "heavy",
-          "side": "out"
-        },
-        {
-          "num": 2,
-          "idx": 6,
-          "name": "Southwest Curve",
-          "severity": "medium",
-          "side": "out"
-        },
-        {
-          "num": 3,
-          "idx": 10,
-          "name": "West Chicane",
-          "severity": "chicane",
-          "side": "out"
-        },
-        {
-          "num": 4,
-          "idx": 14,
-          "name": "North Chicane",
-          "severity": "chicane",
-          "side": "in"
-        },
-        {
-          "num": 5,
-          "idx": 17,
-          "name": "Northwest Bend",
-          "severity": "heavy",
-          "side": "out"
-        },
-        {
-          "num": 6,
-          "idx": 21,
-          "name": "Parabolica Entry",
-          "severity": "medium",
-          "side": "out"
-        }
-      ],
-      "source_urls": [
-        "https://www.youtube.com/watch?v=-ZK3Idcylq4",
-        "https://www.youtube.com/watch?v=ev_S3qFKVgA",
-        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/",
-        "https://www.xtgamer.net/2024/03/07/review-new-star-gp/"
-      ],
-      "lap_time_label": "60.5s (est.)–67.6s"
     },
     {
       "id": "nsgp_brasilia",
@@ -1828,6 +476,2913 @@
       "lap_time_label": "~59.5s–66.0s (est.)"
     },
     {
+      "id": "nsgp_brisbane",
+      "name": "Brisbane",
+      "game": "New Star GP",
+      "game_slug": "new_star_gp",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Street Circuit",
+      "analogue_tag": "albert-park",
+      "inspiration": "Albert Park Circuit (Melbourne lakeside street circuit)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 2580,
+      "typical_laps": 6,
+      "pit_delta_s": 12.5,
+      "lap_time_avg_s": 63.0,
+      "lap_time_pro_s": 59.5,
+      "corners": 10,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "Traced from crisp native 1920x1080 Steam store capture new_star_gp/store_01.jpg, confirmed 1:1 pixel-identical to labeled 1990s #1 Brisbane GP YouTube capture (9xGEonpbawM) and store_10.jpg cockpit view. Note store_01.jpg shows live 0:07.29 on Lap 1/6; Easy Cup Short YouTube capture (Z7Og6K15pH4) shows 1:08.12 with eastern kink bypassed. GP timing anchored to Design Director John Dennis's ~60s target (Nintendo Life, Feb 2024).",
+      "coord_space": "crop_uv",
+      "reference_image": "new_star_gp/store_01.jpg",
+      "reference_crop": "screenshots/ref_crops/nsgp_brisbane.png",
+      "crop_size": [
+        307,
+        529
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.422,
+          0.302
+        ],
+        [
+          0.458,
+          0.195
+        ],
+        [
+          0.505,
+          0.118
+        ],
+        [
+          0.575,
+          0.115
+        ],
+        [
+          0.665,
+          0.128
+        ],
+        [
+          0.755,
+          0.156
+        ],
+        [
+          0.715,
+          0.212
+        ],
+        [
+          0.735,
+          0.258
+        ],
+        [
+          0.788,
+          0.278
+        ],
+        [
+          0.862,
+          0.312
+        ],
+        [
+          0.915,
+          0.382
+        ],
+        [
+          0.935,
+          0.462
+        ],
+        [
+          0.892,
+          0.525
+        ],
+        [
+          0.822,
+          0.562
+        ],
+        [
+          0.775,
+          0.625
+        ],
+        [
+          0.805,
+          0.665
+        ],
+        [
+          0.79,
+          0.708
+        ],
+        [
+          0.708,
+          0.745
+        ],
+        [
+          0.618,
+          0.768
+        ],
+        [
+          0.558,
+          0.762
+        ],
+        [
+          0.526,
+          0.732
+        ],
+        [
+          0.452,
+          0.705
+        ],
+        [
+          0.378,
+          0.668
+        ],
+        [
+          0.342,
+          0.615
+        ],
+        [
+          0.378,
+          0.592
+        ],
+        [
+          0.428,
+          0.568
+        ],
+        [
+          0.428,
+          0.532
+        ],
+        [
+          0.365,
+          0.502
+        ],
+        [
+          0.352,
+          0.452
+        ],
+        [
+          0.385,
+          0.385
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.422,
+          0.588
+        ],
+        [
+          0.428,
+          0.542
+        ],
+        [
+          0.402,
+          0.492
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Turn 1-2 Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "Lakeside Chicane",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 3,
+          "idx": 11,
+          "name": "East Sweep",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 14,
+          "name": "South Notch",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 18,
+          "name": "South Loop",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 23,
+          "name": "Pit Entry Chicane",
+          "severity": "chicane",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://store.steampowered.com/app/2217580/New_Star_GP/",
+        "https://www.youtube.com/watch?v=9xGEonpbawM",
+        "https://www.youtube.com/watch?v=Z7Og6K15pH4",
+        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/",
+        "https://www.xtgamer.net/2024/03/07/review-new-star-gp/"
+      ],
+      "lap_time_label": "~59.5s–63.0s (est.)"
+    },
+    {
+      "id": "nsgp_brussels",
+      "name": "Brussels",
+      "game": "New Star GP",
+      "game_slug": "new_star_gp",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "high-speed",
+      "inspiration": "Circuit de Spa-Francorchamps (technical Ardennes tribute)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 2820,
+      "typical_laps": 6,
+      "pit_delta_s": 14.0,
+      "lap_time_avg_s": 63.5,
+      "lap_time_pro_s": 61.48,
+      "corners": 11,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Upgraded from Homage Spec to direct HUD Trace using labeled 1990s #4 Brussels GP capture (YouTube yiSYDp-1wvY, 1280x720). Verified 1:01.48 (61.48s) on r/NewStarGP (Aug 2025): 2020s race speed, no boost, pit stop disabled. CW orientation matches La Source hairpin (top-left) leading into Kemmel straight.",
+      "coord_space": "crop_uv",
+      "reference_image": "yt/brussels_yiSYDp-1wvY.jpg",
+      "reference_crop": "screenshots/ref_crops/nsgp_brussels.png",
+      "crop_size": [
+        269,
+        338
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.412,
+          0.212
+        ],
+        [
+          0.362,
+          0.13
+        ],
+        [
+          0.378,
+          0.085
+        ],
+        [
+          0.435,
+          0.105
+        ],
+        [
+          0.52,
+          0.185
+        ],
+        [
+          0.608,
+          0.275
+        ],
+        [
+          0.675,
+          0.365
+        ],
+        [
+          0.748,
+          0.435
+        ],
+        [
+          0.768,
+          0.495
+        ],
+        [
+          0.718,
+          0.558
+        ],
+        [
+          0.662,
+          0.605
+        ],
+        [
+          0.628,
+          0.67
+        ],
+        [
+          0.598,
+          0.722
+        ],
+        [
+          0.525,
+          0.725
+        ],
+        [
+          0.468,
+          0.735
+        ],
+        [
+          0.418,
+          0.768
+        ],
+        [
+          0.355,
+          0.762
+        ],
+        [
+          0.275,
+          0.725
+        ],
+        [
+          0.238,
+          0.682
+        ],
+        [
+          0.258,
+          0.648
+        ],
+        [
+          0.34,
+          0.64
+        ],
+        [
+          0.382,
+          0.618
+        ],
+        [
+          0.382,
+          0.555
+        ],
+        [
+          0.395,
+          0.498
+        ],
+        [
+          0.445,
+          0.455
+        ],
+        [
+          0.43,
+          0.42
+        ],
+        [
+          0.455,
+          0.395
+        ],
+        [
+          0.502,
+          0.368
+        ],
+        [
+          0.482,
+          0.315
+        ],
+        [
+          0.445,
+          0.262
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.522,
+          0.382
+        ],
+        [
+          0.498,
+          0.318
+        ],
+        [
+          0.458,
+          0.252
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "La Source Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 7,
+          "name": "East Sweep",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 12,
+          "name": "South Chicane",
+          "severity": "chicane",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 18,
+          "name": "West Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 22,
+          "name": "Infield S-Bend",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 25,
+          "name": "Bus Stop Chicane",
+          "severity": "chicane",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=yiSYDp-1wvY",
+        "https://www.reddit.com/r/NewStarGP/comments/1mo8du8/brussels_10148_no_boost/",
+        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/",
+        "https://www.xtgamer.net/2024/03/07/review-new-star-gp/"
+      ],
+      "lap_time_label": "61.5s–66.5s"
+    },
+    {
+      "id": "nsgp_caspian_sea",
+      "name": "Caspian Sea",
+      "game": "New Star GP",
+      "game_slug": "new_star_gp",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Street Circuit",
+      "analogue_tag": "street-circuit",
+      "inspiration": "Baku City Circuit (long straight & narrow walled castle section)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 2950,
+      "typical_laps": 6,
+      "pit_delta_s": 14.5,
+      "lap_time_avg_s": 85.48,
+      "lap_time_pro_s": 77.77,
+      "corners": 14,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Traced from Vic Colfari's Street Circuit Track Cup thumbnail (YouTube KXemMLJnbnY, 1280x720); by elimination across that cup's 4 venues (Brisbane, Caspian Sea, Côte d'Azur, Kraków) and matching Baku's long waterfront straight + walled 90-degree castle squiggle, this minimap uniquely depicts Caspian Sea. Live 6/6 HUD displays 1:17.77 (77.77s) best split alongside 1:33.19 (93.19s) and 1:41.57 (gearbox-damage race). Note separate Short WR title reports 0:50.115 (YouTube 0LoI_489--Y).",
+      "coord_space": "crop_uv",
+      "reference_image": "yt/streetcup_KXemMLJnbnY.jpg",
+      "reference_crop": "screenshots/ref_crops/nsgp_caspian_sea.png",
+      "crop_size": [
+        224,
+        342
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.7,
+          0.262
+        ],
+        [
+          0.725,
+          0.368
+        ],
+        [
+          0.762,
+          0.478
+        ],
+        [
+          0.732,
+          0.538
+        ],
+        [
+          0.665,
+          0.605
+        ],
+        [
+          0.622,
+          0.665
+        ],
+        [
+          0.668,
+          0.678
+        ],
+        [
+          0.715,
+          0.692
+        ],
+        [
+          0.748,
+          0.752
+        ],
+        [
+          0.742,
+          0.808
+        ],
+        [
+          0.672,
+          0.822
+        ],
+        [
+          0.592,
+          0.818
+        ],
+        [
+          0.518,
+          0.778
+        ],
+        [
+          0.502,
+          0.725
+        ],
+        [
+          0.475,
+          0.692
+        ],
+        [
+          0.405,
+          0.695
+        ],
+        [
+          0.315,
+          0.712
+        ],
+        [
+          0.258,
+          0.688
+        ],
+        [
+          0.258,
+          0.618
+        ],
+        [
+          0.305,
+          0.585
+        ],
+        [
+          0.382,
+          0.592
+        ],
+        [
+          0.462,
+          0.558
+        ],
+        [
+          0.475,
+          0.508
+        ],
+        [
+          0.428,
+          0.478
+        ],
+        [
+          0.402,
+          0.445
+        ],
+        [
+          0.435,
+          0.395
+        ],
+        [
+          0.452,
+          0.352
+        ],
+        [
+          0.528,
+          0.328
+        ],
+        [
+          0.538,
+          0.285
+        ],
+        [
+          0.51,
+          0.175
+        ],
+        [
+          0.482,
+          0.08
+        ],
+        [
+          0.538,
+          0.048
+        ],
+        [
+          0.618,
+          0.055
+        ],
+        [
+          0.668,
+          0.125
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.505,
+          0.135
+        ],
+        [
+          0.495,
+          0.085
+        ],
+        [
+          0.542,
+          0.068
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 5,
+          "name": "South Hairpin",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 2,
+          "idx": 10,
+          "name": "Boulevard Bend",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 18,
+          "name": "Castle West Loop",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 24,
+          "name": "Old Town Kink",
+          "severity": "chicane",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 27,
+          "name": "Tower 90",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 31,
+          "name": "Pit Exit Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=KXemMLJnbnY",
+        "https://www.youtube.com/watch?v=0LoI_489--Y",
+        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/",
+        "https://www.xtgamer.net/2024/03/07/review-new-star-gp/"
+      ],
+      "lap_time_label": "77.8s–93.2s (GP)"
+    },
+    {
+      "id": "nsgp_cote_dazur_short",
+      "name": "Côte d'Azur (Short)",
+      "game": "New Star GP",
+      "game_slug": "new_star_gp",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Street Circuit",
+      "analogue_tag": "monaco",
+      "inspiration": "Circuit de Monaco (compressed harbor tribute)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 1680,
+      "typical_laps": 6,
+      "pit_delta_s": 12.5,
+      "lap_time_avg_s": 48.0,
+      "lap_time_pro_s": 42.96,
+      "corners": 10,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "42.96s best Championship lap vs ~52.00s Hot Lap (full fuel load) reported on r/NewStarGP (Jul 2025). Note: Steam capture store_04.jpg shows live 3/6 HUD splits 1:15.47 (L1) / 1:10.10 (L2), likely slower/heavy-load capture or Long configuration; store_05.jpg confirms identical harbor minimap.",
+      "coord_space": "crop_uv",
+      "reference_image": "new_star_gp/store_04.jpg",
+      "reference_crop": "screenshots/ref_crops/nsgp_cote_dazur_short.png",
+      "crop_size": [
+        323,
+        436
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.665,
+          0.392
+        ],
+        [
+          0.734,
+          0.478
+        ],
+        [
+          0.807,
+          0.555
+        ],
+        [
+          0.83,
+          0.598
+        ],
+        [
+          0.785,
+          0.642
+        ],
+        [
+          0.695,
+          0.72
+        ],
+        [
+          0.59,
+          0.802
+        ],
+        [
+          0.478,
+          0.868
+        ],
+        [
+          0.395,
+          0.88
+        ],
+        [
+          0.33,
+          0.838
+        ],
+        [
+          0.315,
+          0.785
+        ],
+        [
+          0.368,
+          0.745
+        ],
+        [
+          0.47,
+          0.708
+        ],
+        [
+          0.548,
+          0.678
+        ],
+        [
+          0.555,
+          0.642
+        ],
+        [
+          0.505,
+          0.648
+        ],
+        [
+          0.44,
+          0.66
+        ],
+        [
+          0.415,
+          0.638
+        ],
+        [
+          0.448,
+          0.608
+        ],
+        [
+          0.532,
+          0.578
+        ],
+        [
+          0.618,
+          0.515
+        ],
+        [
+          0.638,
+          0.458
+        ],
+        [
+          0.595,
+          0.405
+        ],
+        [
+          0.535,
+          0.365
+        ],
+        [
+          0.488,
+          0.32
+        ],
+        [
+          0.495,
+          0.272
+        ],
+        [
+          0.462,
+          0.242
+        ],
+        [
+          0.378,
+          0.232
+        ],
+        [
+          0.318,
+          0.215
+        ],
+        [
+          0.318,
+          0.175
+        ],
+        [
+          0.392,
+          0.135
+        ],
+        [
+          0.468,
+          0.118
+        ],
+        [
+          0.525,
+          0.155
+        ],
+        [
+          0.585,
+          0.258
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.502,
+          0.195
+        ],
+        [
+          0.548,
+          0.26
+        ],
+        [
+          0.602,
+          0.345
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "Harbor Sweep",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 8,
+          "name": "Port Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 14,
+          "name": "Colonnade Chicane",
+          "severity": "chicane",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 21,
+          "name": "Mid-Town kink",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 28,
+          "name": "Casino Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 31,
+          "name": "Sainte-Dévote Bend",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.reddit.com/r/NewStarGP/comments/1lpeihw/hot_lap_mode_on_switch/",
+        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/",
+        "https://store.steampowered.com/app/2217580/New_Star_GP/"
+      ],
+      "lap_time_label": "43.0s–52.0s"
+    },
+    {
+      "id": "nsgp_danube",
+      "name": "Danube",
+      "game": "New Star GP",
+      "game_slug": "new_star_gp",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "technical",
+      "inspiration": "Hungaroring (twisty midfield stadium circuit near Budapest)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 2380,
+      "typical_laps": 6,
+      "pit_delta_s": 12.5,
+      "lap_time_avg_s": 63.0,
+      "lap_time_pro_s": 58.0,
+      "corners": 11,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "Traced from crisp un-watermarked Steam community capture new_star_gp/comm_05.jpg (1280x673), verified 1:1 pixel-identical to labeled Career Race #4 Danube GP capture (YouTube q_oleKxNeLw; matching minimap, orange stands, yellow crane, and barriers). Neither capture displays a completed lap timer (both 1/4 LAP); timing anchored to John Dennis's ~60s GP design budget (Nintendo Life, Feb 2024).",
+      "coord_space": "crop_uv",
+      "reference_image": "new_star_gp/comm_05.jpg",
+      "reference_crop": "screenshots/ref_crops/nsgp_danube.png",
+      "crop_size": [
+        275,
+        323
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.332,
+          0.415
+        ],
+        [
+          0.448,
+          0.295
+        ],
+        [
+          0.568,
+          0.178
+        ],
+        [
+          0.652,
+          0.118
+        ],
+        [
+          0.692,
+          0.155
+        ],
+        [
+          0.668,
+          0.235
+        ],
+        [
+          0.598,
+          0.318
+        ],
+        [
+          0.562,
+          0.378
+        ],
+        [
+          0.595,
+          0.422
+        ],
+        [
+          0.665,
+          0.388
+        ],
+        [
+          0.728,
+          0.335
+        ],
+        [
+          0.798,
+          0.328
+        ],
+        [
+          0.818,
+          0.368
+        ],
+        [
+          0.748,
+          0.398
+        ],
+        [
+          0.732,
+          0.43
+        ],
+        [
+          0.778,
+          0.488
+        ],
+        [
+          0.832,
+          0.562
+        ],
+        [
+          0.842,
+          0.638
+        ],
+        [
+          0.798,
+          0.692
+        ],
+        [
+          0.722,
+          0.722
+        ],
+        [
+          0.648,
+          0.768
+        ],
+        [
+          0.558,
+          0.755
+        ],
+        [
+          0.47,
+          0.728
+        ],
+        [
+          0.412,
+          0.688
+        ],
+        [
+          0.382,
+          0.635
+        ],
+        [
+          0.318,
+          0.652
+        ],
+        [
+          0.232,
+          0.638
+        ],
+        [
+          0.182,
+          0.595
+        ],
+        [
+          0.218,
+          0.532
+        ],
+        [
+          0.278,
+          0.478
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.405,
+          0.358
+        ],
+        [
+          0.475,
+          0.285
+        ],
+        [
+          0.542,
+          0.222
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "Turn 1 Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 7,
+          "name": "Inner Bowl",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 3,
+          "idx": 11,
+          "name": "East Chicane Loop",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 17,
+          "name": "South Sweep",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 20,
+          "name": "Arena Bend",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 27,
+          "name": "Final Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=q_oleKxNeLw",
+        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/",
+        "https://www.xtgamer.net/2024/03/07/review-new-star-gp/",
+        "https://www.nintendolife.com/features/werve-tried-to-do-something-very-different-rivalry-and-drama-in-arcade-racer-new-star-gp"
+      ],
+      "lap_time_label": "~58.0s–63.0s (est.)"
+    },
+    {
+      "id": "nsgp_krakow",
+      "name": "Krakow",
+      "game": "New Star GP",
+      "game_slug": "new_star_gp",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Street Circuit",
+      "analogue_tag": "street-circuit",
+      "inspiration": "Sochi Autodrom / Polish GP nod (added Dec 2023)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 2250,
+      "typical_laps": 6,
+      "pit_delta_s": 11.5,
+      "lap_time_avg_s": 48.04,
+      "lap_time_pro_s": 45.38,
+      "corners": 8,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Traced from crisp native 1920x1080 Steam store pit capture new_star_gp/store_02.jpg, verified 1:1 pixel-identical to labeled Cracovia Gameplay (YouTube Czo15DWPKKg, showing completed lap VUELTA 0:48.04 on 2/4) and 2000s #1 Kraków GP (YouTube 557C_CijH4Q). Live store_02.jpg shows LAP 0:45.38 on 3/6 entering the top-left [P] shortcut noted by r/NewStarGP players.",
+      "coord_space": "crop_uv",
+      "reference_image": "new_star_gp/store_02.jpg",
+      "reference_crop": "screenshots/ref_crops/nsgp_krakow.png",
+      "crop_size": [
+        307,
+        518
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.772,
+          0.388
+        ],
+        [
+          0.795,
+          0.488
+        ],
+        [
+          0.825,
+          0.585
+        ],
+        [
+          0.855,
+          0.648
+        ],
+        [
+          0.82,
+          0.712
+        ],
+        [
+          0.752,
+          0.758
+        ],
+        [
+          0.668,
+          0.768
+        ],
+        [
+          0.598,
+          0.725
+        ],
+        [
+          0.502,
+          0.685
+        ],
+        [
+          0.412,
+          0.648
+        ],
+        [
+          0.365,
+          0.615
+        ],
+        [
+          0.398,
+          0.562
+        ],
+        [
+          0.418,
+          0.505
+        ],
+        [
+          0.425,
+          0.472
+        ],
+        [
+          0.482,
+          0.47
+        ],
+        [
+          0.555,
+          0.448
+        ],
+        [
+          0.562,
+          0.388
+        ],
+        [
+          0.535,
+          0.295
+        ],
+        [
+          0.508,
+          0.205
+        ],
+        [
+          0.488,
+          0.14
+        ],
+        [
+          0.558,
+          0.118
+        ],
+        [
+          0.652,
+          0.112
+        ],
+        [
+          0.702,
+          0.155
+        ],
+        [
+          0.728,
+          0.235
+        ],
+        [
+          0.75,
+          0.312
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.515,
+          0.215
+        ],
+        [
+          0.512,
+          0.158
+        ],
+        [
+          0.562,
+          0.14
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "East Kink",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "Sochi Arc",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 10,
+          "name": "Southwest Turn",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 14,
+          "name": "Mid-Infield Dogleg",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 19,
+          "name": "Pit-Cut 90",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 21,
+          "name": "North Bend",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://store.steampowered.com/app/2217580/New_Star_GP/",
+        "https://www.youtube.com/watch?v=Czo15DWPKKg",
+        "https://www.youtube.com/watch?v=557C_CijH4Q",
+        "https://www.reddit.com/r/NewStarGP/comments/1s3rnf1/no_penalties/",
+        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/"
+      ],
+      "lap_time_label": "45.4s–48.0s"
+    },
+    {
+      "id": "nsgp_naples",
+      "name": "Naples",
+      "game": "New Star GP",
+      "game_slug": "new_star_gp",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "monza",
+      "inspiration": "Autodromo Nazionale Monza high-speed straights & twin chicanes",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 2900,
+      "typical_laps": 6,
+      "pit_delta_s": 14.0,
+      "lap_time_avg_s": 67.56,
+      "lap_time_pro_s": 60.5,
+      "corners": 8,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Verified unobstructed HUD bottom completed-lap timer on 6/6 LAP (1980s race) = 1:07.56 (67.56s, YouTube -ZK3Idcylq4); top HUD timer obscured by channel badge and omitted. lap_time_pro_s (60.5s) is a class-adjusted estimate for a clean 2020s flying lap. CW direction verified from barrier >>> chevrons pointing right and right-hand apex kerb at south-east corner. est_length_m ~2900m estimated high-speed Monza analogue.",
+      "coord_space": "crop_uv",
+      "reference_image": "crops_m1/yt2/nsgp_naples_yt2.jpg",
+      "reference_crop": "screenshots/ref_crops/nsgp_naples.png",
+      "crop_size": [
+        204,
+        346
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.788,
+          0.555
+        ],
+        [
+          0.79,
+          0.675
+        ],
+        [
+          0.785,
+          0.78
+        ],
+        [
+          0.752,
+          0.818
+        ],
+        [
+          0.635,
+          0.855
+        ],
+        [
+          0.508,
+          0.875
+        ],
+        [
+          0.468,
+          0.84
+        ],
+        [
+          0.472,
+          0.725
+        ],
+        [
+          0.482,
+          0.635
+        ],
+        [
+          0.465,
+          0.605
+        ],
+        [
+          0.422,
+          0.592
+        ],
+        [
+          0.41,
+          0.542
+        ],
+        [
+          0.418,
+          0.455
+        ],
+        [
+          0.435,
+          0.422
+        ],
+        [
+          0.488,
+          0.408
+        ],
+        [
+          0.482,
+          0.365
+        ],
+        [
+          0.458,
+          0.305
+        ],
+        [
+          0.465,
+          0.255
+        ],
+        [
+          0.52,
+          0.248
+        ],
+        [
+          0.628,
+          0.282
+        ],
+        [
+          0.742,
+          0.32
+        ],
+        [
+          0.802,
+          0.365
+        ],
+        [
+          0.802,
+          0.44
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.768,
+          0.398
+        ],
+        [
+          0.768,
+          0.458
+        ],
+        [
+          0.765,
+          0.528
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "South Corner",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "Southwest Curve",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 10,
+          "name": "West Chicane",
+          "severity": "chicane",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 14,
+          "name": "North Chicane",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 17,
+          "name": "Northwest Bend",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 21,
+          "name": "Parabolica Entry",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=-ZK3Idcylq4",
+        "https://www.youtube.com/watch?v=ev_S3qFKVgA",
+        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/",
+        "https://www.xtgamer.net/2024/03/07/review-new-star-gp/"
+      ],
+      "lap_time_label": "60.5s (est.)–67.6s"
+    },
+    {
+      "id": "nsgp_northampton",
+      "name": "Northampton",
+      "game": "New Star GP",
+      "game_slug": "new_star_gp",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "high-speed",
+      "inspiration": "Silverstone Circuit (UK airfield tribute)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 2650,
+      "typical_laps": 6,
+      "pit_delta_s": 13.0,
+      "lap_time_avg_s": 62.5,
+      "lap_time_pro_s": 59.59,
+      "corners": 10,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Upgraded from Homage Spec to direct HUD Trace using labeled 1990s #5 Northampton GP capture (YouTube fJfflWpL2nU, 1280x720), matching the identical silhouette in Pro Time Trial capture GkE9lyvvz1Q (1980s Pro TT verified 59.59s vs 1:05.00 target). Podium banner also confirmed in store_09.jpg.",
+      "coord_space": "crop_uv",
+      "reference_image": "yt/northampton_fJfflWpL2nU.jpg",
+      "reference_crop": "screenshots/ref_crops/nsgp_northampton.png",
+      "crop_size": [
+        269,
+        339
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.412,
+          0.145
+        ],
+        [
+          0.492,
+          0.09
+        ],
+        [
+          0.552,
+          0.112
+        ],
+        [
+          0.608,
+          0.132
+        ],
+        [
+          0.665,
+          0.122
+        ],
+        [
+          0.725,
+          0.185
+        ],
+        [
+          0.778,
+          0.258
+        ],
+        [
+          0.808,
+          0.342
+        ],
+        [
+          0.798,
+          0.425
+        ],
+        [
+          0.762,
+          0.492
+        ],
+        [
+          0.708,
+          0.558
+        ],
+        [
+          0.655,
+          0.638
+        ],
+        [
+          0.595,
+          0.715
+        ],
+        [
+          0.525,
+          0.758
+        ],
+        [
+          0.468,
+          0.742
+        ],
+        [
+          0.458,
+          0.668
+        ],
+        [
+          0.485,
+          0.578
+        ],
+        [
+          0.485,
+          0.482
+        ],
+        [
+          0.445,
+          0.405
+        ],
+        [
+          0.402,
+          0.362
+        ],
+        [
+          0.358,
+          0.405
+        ],
+        [
+          0.315,
+          0.438
+        ],
+        [
+          0.262,
+          0.412
+        ],
+        [
+          0.235,
+          0.342
+        ],
+        [
+          0.242,
+          0.268
+        ],
+        [
+          0.285,
+          0.215
+        ],
+        [
+          0.348,
+          0.182
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.258,
+          0.32
+        ],
+        [
+          0.262,
+          0.265
+        ],
+        [
+          0.312,
+          0.218
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Abbey Chicane",
+          "severity": "chicane",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 7,
+          "name": "Copse Sweep",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 13,
+          "name": "South Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 19,
+          "name": "Maggotts-Becketts",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 21,
+          "name": "Stowe Loop",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 24,
+          "name": "Club Exit",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=fJfflWpL2nU",
+        "https://www.youtube.com/watch?v=GkE9lyvvz1Q",
+        "https://www.thesixthaxis.com/2024/03/12/new-star-gp-review/",
+        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/"
+      ],
+      "lap_time_label": "59.6s–65.0s"
+    },
+    {
+      "id": "nsgp_persian_gulf",
+      "name": "Persian Gulf",
+      "game": "New Star GP",
+      "game_slug": "new_star_gp",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "modern-tilke",
+      "inspiration": "Yas Marina Circuit (Abu Dhabi twilight marina & long back straight)",
+      "surface": "Tarmac",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 2880,
+      "typical_laps": 6,
+      "pit_delta_s": 13.5,
+      "lap_time_avg_s": 87.05,
+      "lap_time_pro_s": 81.01,
+      "corners": 13,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Traced from labeled Easy Cup Persian Gulf PC capture (YouTube lcx47XB7nDQ, 1280x720). Live 3/4 HUD shows completed laps 1:21.01 (81.01s best), 1:28.07, and 1:27.05 in early Easy Cup spec. CCW orientation matches real Yas Marina (long straight down into tight south hairpin, returning north through twilight hotel/marina section). Pit lane omitted because the [P] badge is hidden beneath the player yellow circle.",
+      "coord_space": "crop_uv",
+      "reference_image": "yt/persian_lcx47XB7nDQ.jpg",
+      "reference_crop": "screenshots/ref_crops/nsgp_persian_gulf.png",
+      "crop_size": [
+        243,
+        338
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.258,
+          0.352
+        ],
+        [
+          0.202,
+          0.395
+        ],
+        [
+          0.222,
+          0.445
+        ],
+        [
+          0.288,
+          0.478
+        ],
+        [
+          0.378,
+          0.488
+        ],
+        [
+          0.445,
+          0.512
+        ],
+        [
+          0.465,
+          0.572
+        ],
+        [
+          0.492,
+          0.605
+        ],
+        [
+          0.562,
+          0.635
+        ],
+        [
+          0.588,
+          0.685
+        ],
+        [
+          0.582,
+          0.758
+        ],
+        [
+          0.585,
+          0.815
+        ],
+        [
+          0.622,
+          0.815
+        ],
+        [
+          0.642,
+          0.735
+        ],
+        [
+          0.658,
+          0.585
+        ],
+        [
+          0.672,
+          0.425
+        ],
+        [
+          0.682,
+          0.328
+        ],
+        [
+          0.735,
+          0.305
+        ],
+        [
+          0.808,
+          0.292
+        ],
+        [
+          0.828,
+          0.232
+        ],
+        [
+          0.818,
+          0.185
+        ],
+        [
+          0.742,
+          0.182
+        ],
+        [
+          0.695,
+          0.145
+        ],
+        [
+          0.678,
+          0.088
+        ],
+        [
+          0.628,
+          0.055
+        ],
+        [
+          0.525,
+          0.068
+        ],
+        [
+          0.428,
+          0.088
+        ],
+        [
+          0.395,
+          0.125
+        ],
+        [
+          0.435,
+          0.178
+        ],
+        [
+          0.498,
+          0.225
+        ],
+        [
+          0.525,
+          0.275
+        ],
+        [
+          0.455,
+          0.308
+        ],
+        [
+          0.355,
+          0.332
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Turn 1",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 7,
+          "name": "West Chicane",
+          "severity": "chicane",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 11,
+          "name": "South Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 19,
+          "name": "Marina Hotel Loop",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 24,
+          "name": "North Sweep",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 27,
+          "name": "Final Chicane",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=lcx47XB7nDQ",
+        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/",
+        "https://www.xtgamer.net/2024/03/07/review-new-star-gp/"
+      ],
+      "lap_time_label": "81.0s–88.1s (Easy Cup)"
+    },
+    {
+      "id": "nsgp_quebec",
+      "name": "Quebec",
+      "game": "New Star GP",
+      "game_slug": "new_star_gp",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Street Circuit",
+      "analogue_tag": "stop-and-go",
+      "inspiration": "Circuit Gilles Villeneuve (Montreal island circuit — wet Steam capture store_08.jpg)",
+      "surface": "Tarmac (Wet)",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 2450,
+      "typical_laps": 6,
+      "pit_delta_s": 12.5,
+      "lap_time_avg_s": 59.5,
+      "lap_time_pro_s": 56.5,
+      "corners": 8,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Replaces previously unidentified nsgp_wet_power_circuit: crisp native 1920x1080 Steam capture new_star_gp/store_08.jpg is pixel-matched to two labeled Quebec GP captures (YouTube 2QumbUYKafQ Career Race #5 and wT-URgpKTBg 1990s #10). Live wet HUD shows 0:56.50 on Lap 1/6 approaching S/F line (~59–61s wet opening lap, matching ~60s design target). CW direction verified from 2QumbUYKafQ early start positions.",
+      "coord_space": "crop_uv",
+      "reference_image": "new_star_gp/store_08.jpg",
+      "reference_crop": "screenshots/ref_crops/nsgp_quebec.png",
+      "crop_size": [
+        278,
+        518
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.508,
+          0.225
+        ],
+        [
+          0.508,
+          0.155
+        ],
+        [
+          0.532,
+          0.115
+        ],
+        [
+          0.592,
+          0.145
+        ],
+        [
+          0.682,
+          0.205
+        ],
+        [
+          0.728,
+          0.252
+        ],
+        [
+          0.692,
+          0.29
+        ],
+        [
+          0.7,
+          0.322
+        ],
+        [
+          0.778,
+          0.345
+        ],
+        [
+          0.808,
+          0.415
+        ],
+        [
+          0.788,
+          0.502
+        ],
+        [
+          0.752,
+          0.578
+        ],
+        [
+          0.695,
+          0.618
+        ],
+        [
+          0.622,
+          0.635
+        ],
+        [
+          0.548,
+          0.678
+        ],
+        [
+          0.585,
+          0.728
+        ],
+        [
+          0.568,
+          0.768
+        ],
+        [
+          0.495,
+          0.748
+        ],
+        [
+          0.405,
+          0.705
+        ],
+        [
+          0.368,
+          0.638
+        ],
+        [
+          0.392,
+          0.548
+        ],
+        [
+          0.41,
+          0.445
+        ],
+        [
+          0.478,
+          0.418
+        ],
+        [
+          0.505,
+          0.392
+        ],
+        [
+          0.505,
+          0.338
+        ],
+        [
+          0.505,
+          0.285
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.482,
+          0.388
+        ],
+        [
+          0.485,
+          0.332
+        ],
+        [
+          0.485,
+          0.278
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "North Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "East Chicane",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 3,
+          "idx": 10,
+          "name": "Casino Sweep",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 14,
+          "name": "South Chicane",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 16,
+          "name": "L'Épingle Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 22,
+          "name": "Wall of Champions",
+          "severity": "chicane",
+          "side": "in"
+        }
+      ],
+      "source_urls": [
+        "https://store.steampowered.com/app/2217580/New_Star_GP/",
+        "https://www.youtube.com/watch?v=2QumbUYKafQ",
+        "https://www.youtube.com/watch?v=wT-URgpKTBg",
+        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/",
+        "https://www.nintendolife.com/features/werve-tried-to-do-something-very-different-rivalry-and-drama-in-arcade-racer-new-star-gp"
+      ],
+      "lap_time_label": "~56.5s–62.0s (wet L1)"
+    },
+    {
+      "id": "nsgp_rhine",
+      "name": "Rhine",
+      "game": "New Star GP",
+      "game_slug": "new_star_gp",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "high-speed",
+      "inspiration": "Hockenheimring (modern GP layout — Parabolika hairpin & stadium section)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 2740,
+      "typical_laps": 4,
+      "pit_delta_s": 13.5,
+      "lap_time_avg_s": 75.53,
+      "lap_time_pro_s": 64.0,
+      "corners": 11,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Traced from labeled Rhine Long GP capture (YouTube gapKOyMpPLs, 1280x720, 'Ren Uzun Pist'). Live 2/4 TUR HUD verifies completed standing-start Lap 1 = 1:15.53 (75.53s); note shorter Rhine variant (YouTube UUnzra3t6h8 / bx3a-m1TjXw) bypasses the southern hairpin and posts 0:58.22 flying / 1:01.44 L1. lap_time_pro_s (64.0s) is a class-adjusted estimate for a clean 2020s flying lap.",
+      "coord_space": "crop_uv",
+      "reference_image": "yt/rhine_long_gapKOyMpPLs.jpg",
+      "reference_crop": "screenshots/ref_crops/nsgp_rhine.png",
+      "crop_size": [
+        250,
+        349
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.798,
+          0.22
+        ],
+        [
+          0.885,
+          0.275
+        ],
+        [
+          0.935,
+          0.325
+        ],
+        [
+          0.875,
+          0.365
+        ],
+        [
+          0.785,
+          0.395
+        ],
+        [
+          0.715,
+          0.412
+        ],
+        [
+          0.625,
+          0.412
+        ],
+        [
+          0.575,
+          0.452
+        ],
+        [
+          0.535,
+          0.528
+        ],
+        [
+          0.515,
+          0.632
+        ],
+        [
+          0.525,
+          0.732
+        ],
+        [
+          0.54,
+          0.8
+        ],
+        [
+          0.505,
+          0.822
+        ],
+        [
+          0.455,
+          0.788
+        ],
+        [
+          0.385,
+          0.688
+        ],
+        [
+          0.305,
+          0.575
+        ],
+        [
+          0.215,
+          0.465
+        ],
+        [
+          0.16,
+          0.372
+        ],
+        [
+          0.198,
+          0.32
+        ],
+        [
+          0.202,
+          0.265
+        ],
+        [
+          0.238,
+          0.225
+        ],
+        [
+          0.295,
+          0.225
+        ],
+        [
+          0.348,
+          0.268
+        ],
+        [
+          0.385,
+          0.322
+        ],
+        [
+          0.445,
+          0.332
+        ],
+        [
+          0.495,
+          0.282
+        ],
+        [
+          0.508,
+          0.215
+        ],
+        [
+          0.452,
+          0.162
+        ],
+        [
+          0.43,
+          0.115
+        ],
+        [
+          0.485,
+          0.07
+        ],
+        [
+          0.565,
+          0.095
+        ],
+        [
+          0.665,
+          0.152
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.455,
+          0.1
+        ],
+        [
+          0.495,
+          0.085
+        ],
+        [
+          0.548,
+          0.108
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Nordkurve",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "Mercedes Arena",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 3,
+          "idx": 12,
+          "name": "Parabolika Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 17,
+          "name": "West Kink",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 21,
+          "name": "Mobil 1 Kurve",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 29,
+          "name": "Südkurve",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=gapKOyMpPLs",
+        "https://www.youtube.com/watch?v=UUnzra3t6h8",
+        "https://www.youtube.com/watch?v=bx3a-m1TjXw",
+        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/",
+        "https://www.xtgamer.net/2024/03/07/review-new-star-gp/"
+      ],
+      "lap_time_label": "64.0s (est.)–75.5s"
+    },
+    {
+      "id": "nsgp_texas",
+      "name": "Texas",
+      "game": "New Star GP",
+      "game_slug": "new_star_gp",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "modern-tilke",
+      "inspiration": "Circuit of the Americas (Austin — T1 hairpin, Esses & long back straight)",
+      "surface": "Tarmac",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 2840,
+      "typical_laps": 6,
+      "pit_delta_s": 13.5,
+      "lap_time_avg_s": 74.42,
+      "lap_time_pro_s": 71.59,
+      "corners": 13,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Traced from labeled 2020s Texas GP capture (YouTube b4FuvEaT-ec, 1280x720). Live 5/6 HUD verifies completed laps 1:11.59 (71.59s best) and 1:17.25 (77.25s). CCW direction matches real COTA (Turn 1 uphill hairpin at southwest tip, winding Esses, long back straight into stadium loop).",
+      "coord_space": "crop_uv",
+      "reference_image": "yt/texas_b4FuvEaT-ec.jpg",
+      "reference_crop": "screenshots/ref_crops/nsgp_texas.png",
+      "crop_size": [
+        243,
+        345
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.402,
+          0.298
+        ],
+        [
+          0.338,
+          0.378
+        ],
+        [
+          0.292,
+          0.432
+        ],
+        [
+          0.34,
+          0.445
+        ],
+        [
+          0.422,
+          0.405
+        ],
+        [
+          0.488,
+          0.448
+        ],
+        [
+          0.472,
+          0.515
+        ],
+        [
+          0.515,
+          0.548
+        ],
+        [
+          0.542,
+          0.585
+        ],
+        [
+          0.532,
+          0.635
+        ],
+        [
+          0.568,
+          0.688
+        ],
+        [
+          0.635,
+          0.738
+        ],
+        [
+          0.712,
+          0.76
+        ],
+        [
+          0.722,
+          0.708
+        ],
+        [
+          0.678,
+          0.578
+        ],
+        [
+          0.625,
+          0.445
+        ],
+        [
+          0.592,
+          0.338
+        ],
+        [
+          0.665,
+          0.348
+        ],
+        [
+          0.762,
+          0.335
+        ],
+        [
+          0.818,
+          0.285
+        ],
+        [
+          0.802,
+          0.238
+        ],
+        [
+          0.72,
+          0.225
+        ],
+        [
+          0.662,
+          0.2
+        ],
+        [
+          0.695,
+          0.175
+        ],
+        [
+          0.775,
+          0.172
+        ],
+        [
+          0.812,
+          0.142
+        ],
+        [
+          0.765,
+          0.122
+        ],
+        [
+          0.685,
+          0.125
+        ],
+        [
+          0.618,
+          0.152
+        ],
+        [
+          0.558,
+          0.162
+        ],
+        [
+          0.495,
+          0.195
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.558,
+          0.192
+        ],
+        [
+          0.508,
+          0.228
+        ],
+        [
+          0.448,
+          0.275
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Turn 1 Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 7,
+          "name": "The Esses",
+          "severity": "chicane",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 12,
+          "name": "South Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 16,
+          "name": "Back-Straight Kink",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 19,
+          "name": "Stadium Loop",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 25,
+          "name": "Carousel Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=b4FuvEaT-ec",
+        "https://www.youtube.com/watch?v=FGEP-eStXus",
+        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/",
+        "https://www.xtgamer.net/2024/03/07/review-new-star-gp/"
+      ],
+      "lap_time_label": "71.6s–77.3s"
+    },
+    {
+      "id": "nsgp_tokyo_ferris",
+      "name": "Tokyo (Short)",
+      "game": "New Star GP",
+      "game_slug": "new_star_gp",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "technical",
+      "inspiration": "Suzuka-inspired parkland circuit (Ferris wheel landmark; no figure-8 crossover in this layout)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 2350,
+      "typical_laps": 6,
+      "pit_delta_s": 12.5,
+      "lap_time_avg_s": 57.5,
+      "lap_time_pro_s": 54.0,
+      "corners": 9,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "City name is NOT printed in comm_03.jpg HUD; tentatively matched to Tokyo via prominent white Ferris wheel behind the paddock grandstand and teal runoff. No verified Tokyo-specific stopwatch time found in public guides; anchored to Design Director John Dennis's ~60s lap budget (Nintendo Life, Feb 2024).",
+      "coord_space": "crop_uv",
+      "reference_image": "new_star_gp/comm_03.jpg",
+      "reference_crop": "screenshots/ref_crops/nsgp_tokyo_ferris.png",
+      "crop_size": [
+        282,
+        360
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.342,
+          0.125
+        ],
+        [
+          0.422,
+          0.068
+        ],
+        [
+          0.495,
+          0.092
+        ],
+        [
+          0.562,
+          0.112
+        ],
+        [
+          0.63,
+          0.172
+        ],
+        [
+          0.692,
+          0.255
+        ],
+        [
+          0.708,
+          0.348
+        ],
+        [
+          0.678,
+          0.428
+        ],
+        [
+          0.618,
+          0.508
+        ],
+        [
+          0.545,
+          0.588
+        ],
+        [
+          0.47,
+          0.665
+        ],
+        [
+          0.405,
+          0.68
+        ],
+        [
+          0.368,
+          0.64
+        ],
+        [
+          0.405,
+          0.565
+        ],
+        [
+          0.428,
+          0.478
+        ],
+        [
+          0.418,
+          0.405
+        ],
+        [
+          0.375,
+          0.348
+        ],
+        [
+          0.312,
+          0.34
+        ],
+        [
+          0.255,
+          0.382
+        ],
+        [
+          0.198,
+          0.39
+        ],
+        [
+          0.165,
+          0.345
+        ],
+        [
+          0.162,
+          0.275
+        ],
+        [
+          0.175,
+          0.212
+        ],
+        [
+          0.248,
+          0.172
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.188,
+          0.248
+        ],
+        [
+          0.188,
+          0.302
+        ],
+        [
+          0.195,
+          0.352
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 1,
+          "name": "Turn 1",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "Outer Sweep",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 11,
+          "name": "South Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 17,
+          "name": "Infield Right",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 19,
+          "name": "Bowl Left",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 22,
+          "name": "Final Bend",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.nintendolife.com/features/werve-tried-to-do-something-very-different-rivalry-and-drama-in-arcade-racer-new-star-gp",
+        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/"
+      ],
+      "lap_time_label": "54.0s–60.0s (est.)"
+    },
+    {
       "id": "nsgp_tokyo_long",
       "name": "Tokyo (Long)",
       "game": "New Star GP",
@@ -2072,6 +3627,375 @@
         "https://www.xtgamer.net/2024/03/07/review-new-star-gp/"
       ],
       "lap_time_label": "62.5s (est.)–68.5s"
+    },
+    {
+      "id": "nsgp_valencia",
+      "name": "Valencia",
+      "game": "New Star GP",
+      "game_slug": "new_star_gp",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "technical",
+      "inspiration": "Circuit de Barcelona-Catalunya (Spanish GP aero benchmark tribute)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 2620,
+      "typical_laps": 6,
+      "pit_delta_s": 13.0,
+      "lap_time_avg_s": 69.76,
+      "lap_time_pro_s": 63.0,
+      "corners": 10,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Traced from labeled Career Race #8 Valencia GP capture (YouTube kp5kQdbICMo, 1280x720), confirmed identical to 2020s Valence capture (YouTube QK3r4e-GiDY). Live 4/6 HUD displays completed lap 1:09.76 (69.76s). lap_time_pro_s (63.0s) is a class-adjusted estimate for a clean 2020s flying lap. Pit lane omitted because the [P] badge sits beneath the player yellow circle.",
+      "coord_space": "crop_uv",
+      "reference_image": "yt/valencia_kp5kQdbICMo.jpg",
+      "reference_crop": "screenshots/ref_crops/nsgp_valencia.png",
+      "crop_size": [
+        218,
+        338
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.682,
+          0.298
+        ],
+        [
+          0.715,
+          0.375
+        ],
+        [
+          0.752,
+          0.455
+        ],
+        [
+          0.71,
+          0.508
+        ],
+        [
+          0.648,
+          0.558
+        ],
+        [
+          0.592,
+          0.618
+        ],
+        [
+          0.525,
+          0.668
+        ],
+        [
+          0.525,
+          0.735
+        ],
+        [
+          0.482,
+          0.768
+        ],
+        [
+          0.428,
+          0.728
+        ],
+        [
+          0.378,
+          0.655
+        ],
+        [
+          0.342,
+          0.582
+        ],
+        [
+          0.375,
+          0.515
+        ],
+        [
+          0.452,
+          0.502
+        ],
+        [
+          0.532,
+          0.518
+        ],
+        [
+          0.585,
+          0.482
+        ],
+        [
+          0.578,
+          0.43
+        ],
+        [
+          0.505,
+          0.405
+        ],
+        [
+          0.415,
+          0.382
+        ],
+        [
+          0.365,
+          0.332
+        ],
+        [
+          0.36,
+          0.238
+        ],
+        [
+          0.372,
+          0.152
+        ],
+        [
+          0.425,
+          0.108
+        ],
+        [
+          0.508,
+          0.102
+        ],
+        [
+          0.565,
+          0.145
+        ],
+        [
+          0.615,
+          0.205
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Turn 1-2",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 8,
+          "name": "South Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 11,
+          "name": "West Sweep",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 15,
+          "name": "Infield Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 19,
+          "name": "Back-Straight Entry",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 23,
+          "name": "Final Sweep",
+          "severity": "fast",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=kp5kQdbICMo",
+        "https://www.youtube.com/watch?v=QK3r4e-GiDY",
+        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/",
+        "https://www.xtgamer.net/2024/03/07/review-new-star-gp/"
+      ],
+      "lap_time_label": "63.0s (est.)–69.8s"
+    },
+    {
+      "id": "nsgp_vienna_short",
+      "name": "Vienna (Short)",
+      "game": "New Star GP",
+      "game_slug": "new_star_gp",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "high-speed",
+      "inspiration": "Red Bull Ring (Spielberg, compressed alpine tribute)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 1820,
+      "typical_laps": 6,
+      "pit_delta_s": 11.5,
+      "lap_time_avg_s": 48.0,
+      "lap_time_pro_s": 43.29,
+      "corners": 6,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Traced directly from Easy Track Cup venue card explicitly labeled VIENNA in new_star_gp/comm_07.jpg. 43.29s Solo Time Trial lap verified via Xbox capture (YouTube ZFz0akCRTX0, Mar 2025). Pit lane placement estimated along main straight (cup icon omits [P] badge).",
+      "coord_space": "crop_uv",
+      "reference_image": "new_star_gp/comm_07.jpg",
+      "reference_crop": "screenshots/ref_crops/nsgp_vienna_short.png",
+      "crop_size": [
+        161,
+        157
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.558,
+          0.605
+        ],
+        [
+          0.455,
+          0.698
+        ],
+        [
+          0.368,
+          0.762
+        ],
+        [
+          0.308,
+          0.752
+        ],
+        [
+          0.245,
+          0.695
+        ],
+        [
+          0.215,
+          0.632
+        ],
+        [
+          0.238,
+          0.568
+        ],
+        [
+          0.305,
+          0.495
+        ],
+        [
+          0.352,
+          0.44
+        ],
+        [
+          0.312,
+          0.402
+        ],
+        [
+          0.255,
+          0.362
+        ],
+        [
+          0.265,
+          0.305
+        ],
+        [
+          0.358,
+          0.258
+        ],
+        [
+          0.485,
+          0.22
+        ],
+        [
+          0.59,
+          0.205
+        ],
+        [
+          0.658,
+          0.238
+        ],
+        [
+          0.732,
+          0.308
+        ],
+        [
+          0.742,
+          0.382
+        ],
+        [
+          0.668,
+          0.478
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Turn 1",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "Alpine Climb",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 8,
+          "name": "Infield Notch",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 10,
+          "name": "Crest Left",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 14,
+          "name": "High-Speed Right",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 17,
+          "name": "Final Sweep",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=ZFz0akCRTX0",
+        "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/",
+        "https://www.thesixthaxis.com/2024/03/12/new-star-gp-review/"
+      ],
+      "lap_time_label": "43.3s–54.0s"
     }
   ]
 }

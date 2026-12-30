@@ -12,7 +12,7 @@
       "era": "Era 2 (1991-1996)",
       "track_type": "Mode 7 Kart Circuit",
       "analogue_tag": "onboarding",
-      "inspiration": "Super Mario Kart (1992) Mushroom Cup Race 1 — franchise's inaugural course",
+      "inspiration": "Super Mario Kart (1992) Mushroom Cup Race 1 \u2014 franchise's inaugural course",
       "surface": "Tarmac + Sand Runoff",
       "direction": "CCW",
       "closed": true,
@@ -197,7 +197,4146 @@
         "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-MarioCircuit1.png",
         "https://www.mariowiki.com/Mario_Circuit_1"
       ],
-      "lap_time_label": "10.8s–15.0s"
+      "lap_time_label": "10.8s\u201315.0s"
+    },
+    {
+      "id": "smk_donut_plains_1",
+      "name": "Donut Plains 1",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Mode 7 Kart Circuit",
+      "analogue_tag": "shortcut-wall-gap",
+      "inspiration": "Super Mario Kart (1992) Mushroom Cup Race 2 \u2014 lakeside bridge & grass wall-gap cut",
+      "surface": "Dirt + Grass Runoff + Wood Bridge",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 385,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 16.8,
+      "lap_time_pro_s": 13.16,
+      "corners": 7,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 1'07\"54 (Firewaster, 2022-11); 13.51s/lap avg & Flap 0'13\"16 (ScouB, 2021-01); PAL 5-lap 1'09\"96 & Flap 0'13\"59. Avg 16.8s reflects typical 100cc GP pace (~1.28x Flap). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F sits on left straight heading N (CW). Dashed green line marks the Mushroom/Star wall-gap grass shortcut on the right side past the bridge.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-DonutPlains1.png",
+      "reference_crop": "screenshots/ref_crops/smk_donut_plains_1.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.105,
+          0.49
+        ],
+        [
+          0.095,
+          0.355
+        ],
+        [
+          0.125,
+          0.225
+        ],
+        [
+          0.215,
+          0.135
+        ],
+        [
+          0.34,
+          0.108
+        ],
+        [
+          0.485,
+          0.11
+        ],
+        [
+          0.64,
+          0.108
+        ],
+        [
+          0.79,
+          0.12
+        ],
+        [
+          0.88,
+          0.185
+        ],
+        [
+          0.895,
+          0.27
+        ],
+        [
+          0.835,
+          0.345
+        ],
+        [
+          0.765,
+          0.415
+        ],
+        [
+          0.775,
+          0.505
+        ],
+        [
+          0.845,
+          0.6
+        ],
+        [
+          0.915,
+          0.72
+        ],
+        [
+          0.905,
+          0.835
+        ],
+        [
+          0.81,
+          0.885
+        ],
+        [
+          0.7,
+          0.825
+        ],
+        [
+          0.615,
+          0.675
+        ],
+        [
+          0.545,
+          0.5
+        ],
+        [
+          0.465,
+          0.35
+        ],
+        [
+          0.375,
+          0.32
+        ],
+        [
+          0.335,
+          0.395
+        ],
+        [
+          0.365,
+          0.53
+        ],
+        [
+          0.415,
+          0.68
+        ],
+        [
+          0.415,
+          0.805
+        ],
+        [
+          0.345,
+          0.88
+        ],
+        [
+          0.225,
+          0.885
+        ],
+        [
+          0.13,
+          0.82
+        ],
+        [
+          0.098,
+          0.675
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.895,
+          0.27
+        ],
+        [
+          0.885,
+          0.39
+        ],
+        [
+          0.875,
+          0.475
+        ],
+        [
+          0.87,
+          0.58
+        ],
+        [
+          0.915,
+          0.72
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "T1 Bridge Sweep",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 8,
+          "name": "T2 Lake Right",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 11,
+          "name": "T3 Wall-Gap Bend",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 15,
+          "name": "T4 Mud Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 20,
+          "name": "T5 Upper Hairpin",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 25,
+          "name": "T6 Final Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 28,
+          "name": "T7 Home Sweep",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Donut_Plains_1",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-DonutPlains1.png"
+      ],
+      "lap_time_label": "13.2s\u201319.0s"
+    },
+    {
+      "id": "smk_ghost_valley_1",
+      "name": "Ghost Valley 1",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Boardwalk Abyss Gauntlet",
+      "analogue_tag": "feather-shortcut",
+      "inspiration": "Super Mario Kart (1992) Mushroom Cup Race 3 \u2014 destructible wooden rails & Feather cut",
+      "surface": "Wooden Boardwalk (Breakable Rails)",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 360,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 14.8,
+      "lap_time_pro_s": 11.63,
+      "corners": 9,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 0'59\"09 (KVD, 2021-03); 11.82s/lap avg & Flap 0'11\"63 (KVD, 2019-02); PAL 5-lap 1'01\"31 & Flap 0'12\"06 (tie). Avg 14.8s reflects typical 100cc GP pace (~1.27x Flap). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on right straight heading N (CCW). Dashed green line marks the iconic Feather jump over the abyss onto the narrow lower shortcut strip.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-GhostValley1.png",
+      "reference_crop": "screenshots/ref_crops/smk_ghost_valley_1.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.933,
+          0.555
+        ],
+        [
+          0.933,
+          0.36
+        ],
+        [
+          0.933,
+          0.215
+        ],
+        [
+          0.855,
+          0.135
+        ],
+        [
+          0.72,
+          0.105
+        ],
+        [
+          0.64,
+          0.11
+        ],
+        [
+          0.575,
+          0.17
+        ],
+        [
+          0.5,
+          0.215
+        ],
+        [
+          0.425,
+          0.17
+        ],
+        [
+          0.36,
+          0.11
+        ],
+        [
+          0.25,
+          0.105
+        ],
+        [
+          0.145,
+          0.135
+        ],
+        [
+          0.068,
+          0.215
+        ],
+        [
+          0.068,
+          0.45
+        ],
+        [
+          0.068,
+          0.675
+        ],
+        [
+          0.075,
+          0.715
+        ],
+        [
+          0.12,
+          0.728
+        ],
+        [
+          0.31,
+          0.728
+        ],
+        [
+          0.445,
+          0.728
+        ],
+        [
+          0.482,
+          0.735
+        ],
+        [
+          0.495,
+          0.775
+        ],
+        [
+          0.495,
+          0.855
+        ],
+        [
+          0.54,
+          0.91
+        ],
+        [
+          0.68,
+          0.915
+        ],
+        [
+          0.82,
+          0.915
+        ],
+        [
+          0.895,
+          0.885
+        ],
+        [
+          0.933,
+          0.805
+        ],
+        [
+          0.933,
+          0.685
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.445,
+          0.728
+        ],
+        [
+          0.56,
+          0.728
+        ],
+        [
+          0.72,
+          0.728
+        ],
+        [
+          0.88,
+          0.728
+        ],
+        [
+          0.933,
+          0.685
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "T1 NE Left",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "T2 Dip Entry",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 7,
+          "name": "T3 Center V",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 9,
+          "name": "T4 Dip Exit",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 11,
+          "name": "T5 NW Left",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 15,
+          "name": "T6 90\u00b0 Left",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 19,
+          "name": "T7 Feather Gap R",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 8,
+          "idx": 22,
+          "name": "T8 Abyss Left",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 9,
+          "idx": 25,
+          "name": "T9 Final Left",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Ghost_Valley_1",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-GhostValley1.png"
+      ],
+      "lap_time_label": "11.6s\u201316.5s"
+    },
+    {
+      "id": "smk_bowser_castle_1",
+      "name": "Bowser Castle 1",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "90\u00b0 Lava Corridor",
+      "analogue_tag": "lava-ramps",
+      "inspiration": "Super Mario Kart (1992) Mushroom Cup Race 4 \u2014 Thwomp corridors & lava-gap hops",
+      "surface": "Stone Bridge over Lava",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 475,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 21.2,
+      "lap_time_pro_s": 16.85,
+      "corners": 10,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 1'25\"00 (KVD, 2020-05); 17.00s/lap avg & Flap 0'16\"85 (KVD, 2020-04); PAL 5-lap 1'27\"81 & Flap 0'17\"37. Avg 21.2s reflects typical 100cc GP pace (~1.26x Flap). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on right straight heading N (CCW). First course introducing Thwomps (idle Lap 1, active Laps 2-5) and mandatory lava-gap hop ramps.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-BowserCastle1.png",
+      "reference_crop": "screenshots/ref_crops/smk_bowser_castle_1.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.915,
+          0.635
+        ],
+        [
+          0.915,
+          0.36
+        ],
+        [
+          0.915,
+          0.1
+        ],
+        [
+          0.905,
+          0.07
+        ],
+        [
+          0.87,
+          0.064
+        ],
+        [
+          0.5,
+          0.064
+        ],
+        [
+          0.195,
+          0.064
+        ],
+        [
+          0.165,
+          0.072
+        ],
+        [
+          0.158,
+          0.11
+        ],
+        [
+          0.158,
+          0.35
+        ],
+        [
+          0.158,
+          0.62
+        ],
+        [
+          0.158,
+          0.865
+        ],
+        [
+          0.166,
+          0.898
+        ],
+        [
+          0.205,
+          0.906
+        ],
+        [
+          0.32,
+          0.906
+        ],
+        [
+          0.41,
+          0.906
+        ],
+        [
+          0.436,
+          0.898
+        ],
+        [
+          0.442,
+          0.865
+        ],
+        [
+          0.442,
+          0.56
+        ],
+        [
+          0.442,
+          0.245
+        ],
+        [
+          0.452,
+          0.214
+        ],
+        [
+          0.485,
+          0.208
+        ],
+        [
+          0.648,
+          0.208
+        ],
+        [
+          0.678,
+          0.214
+        ],
+        [
+          0.688,
+          0.245
+        ],
+        [
+          0.688,
+          0.56
+        ],
+        [
+          0.688,
+          0.865
+        ],
+        [
+          0.696,
+          0.898
+        ],
+        [
+          0.73,
+          0.906
+        ],
+        [
+          0.875,
+          0.906
+        ],
+        [
+          0.905,
+          0.898
+        ],
+        [
+          0.915,
+          0.865
+        ],
+        [
+          0.915,
+          0.76
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "T1 90\u00b0 L",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 7,
+          "name": "T2 90\u00b0 L",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 12,
+          "name": "T3 90\u00b0 L",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 16,
+          "name": "T4 90\u00b0 L",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 20,
+          "name": "T5 90\u00b0 R",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 23,
+          "name": "T6 90\u00b0 R",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 27,
+          "name": "T7 90\u00b0 L",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 30,
+          "name": "T8 90\u00b0 L",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Bowser_Castle_1",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-BowserCastle1.png"
+      ],
+      "lap_time_label": "16.9s\u201324.5s"
+    },
+    {
+      "id": "smk_mario_circuit_2",
+      "name": "Mario Circuit 2",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Mode 7 Kart Circuit",
+      "analogue_tag": "crossover-jump",
+      "inspiration": "Super Mario Kart (1992) Mushroom Cup Race 5 \u2014 oil slicks & iconic Mode 7 crossover ramp",
+      "surface": "Tarmac + Sand + Oil Slicks",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 360,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 14.3,
+      "lap_time_pro_s": 11.12,
+      "corners": 9,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 0'59\"92 (Sami, 2025-10); 11.98s/lap avg & Flap 0'11\"12 (ScouB, 2017-09); PAL 5-lap 1'05\"63 & Flap 0'12\"02. Avg 14.3s reflects typical 100cc GP pace (~1.29x Flap). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on right straight heading N (CCW). Features the franchise's first simulated overpass jump (yellow zipper launches karts E over the earlier southbound straight at x=0.610, y=0.665). Dashed green line marks the early left sand cut.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-MarioCircuit2.png",
+      "reference_crop": "screenshots/ref_crops/smk_mario_circuit_2.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.892,
+          0.4
+        ],
+        [
+          0.892,
+          0.315
+        ],
+        [
+          0.825,
+          0.27
+        ],
+        [
+          0.695,
+          0.265
+        ],
+        [
+          0.6,
+          0.235
+        ],
+        [
+          0.578,
+          0.16
+        ],
+        [
+          0.545,
+          0.095
+        ],
+        [
+          0.44,
+          0.075
+        ],
+        [
+          0.24,
+          0.075
+        ],
+        [
+          0.115,
+          0.095
+        ],
+        [
+          0.078,
+          0.165
+        ],
+        [
+          0.078,
+          0.31
+        ],
+        [
+          0.08,
+          0.425
+        ],
+        [
+          0.118,
+          0.495
+        ],
+        [
+          0.215,
+          0.515
+        ],
+        [
+          0.32,
+          0.515
+        ],
+        [
+          0.435,
+          0.48
+        ],
+        [
+          0.535,
+          0.438
+        ],
+        [
+          0.598,
+          0.458
+        ],
+        [
+          0.608,
+          0.54
+        ],
+        [
+          0.608,
+          0.675
+        ],
+        [
+          0.585,
+          0.785
+        ],
+        [
+          0.505,
+          0.855
+        ],
+        [
+          0.35,
+          0.875
+        ],
+        [
+          0.2,
+          0.875
+        ],
+        [
+          0.105,
+          0.84
+        ],
+        [
+          0.095,
+          0.75
+        ],
+        [
+          0.155,
+          0.685
+        ],
+        [
+          0.275,
+          0.665
+        ],
+        [
+          0.44,
+          0.665
+        ],
+        [
+          0.555,
+          0.665
+        ],
+        [
+          0.675,
+          0.665
+        ],
+        [
+          0.815,
+          0.66
+        ],
+        [
+          0.88,
+          0.605
+        ],
+        [
+          0.892,
+          0.51
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.695,
+          0.265
+        ],
+        [
+          0.52,
+          0.265
+        ],
+        [
+          0.34,
+          0.275
+        ],
+        [
+          0.18,
+          0.295
+        ],
+        [
+          0.078,
+          0.31
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 Left",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "T2 Chicane R",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 3,
+          "idx": 6,
+          "name": "T3 Top Left",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 9,
+          "name": "T4 NW Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 12,
+          "name": "T5 Mid-Left L",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 18,
+          "name": "T6 S-Apex R",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 22,
+          "name": "T7 Lower Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 26,
+          "name": "T8 Overpass Entry",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 9,
+          "idx": 33,
+          "name": "T9 Home Left",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Mario_Circuit_2",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-MarioCircuit2.png"
+      ],
+      "lap_time_label": "11.1s\u201316.5s"
+    },
+    {
+      "id": "smk_choco_island_1",
+      "name": "Choco Island 1",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Bumpy Cocoa Dirt Sprint",
+      "analogue_tag": "short-sprint",
+      "inspiration": "Super Mario Kart (1992) Flower Cup Race 1 \u2014 shortest tarmac/dirt sprint with mud & Piranha Plants",
+      "surface": "Cocoa Dirt + Mud + Jump Bumps",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 300,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 12.4,
+      "lap_time_pro_s": 9.74,
+      "corners": 6,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 0'50\"49 (Lafungo, 2021-04); 10.10s/lap avg & Flap 0'09\"74 (tie: Firewaster 2022-10 / KVD 2021-03); PAL 5-lap 0'53\"13 & Flap 0'10\"29. Avg 12.4s reflects typical 100cc GP pace (~1.27x Flap). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on right straight heading N (CCW). Very compact rhythm course featuring sticky bottom mud patch and rhythmic vertical hop bumps.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-ChocoIsland1.png",
+      "reference_crop": "screenshots/ref_crops/smk_choco_island_1.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.86,
+          0.535
+        ],
+        [
+          0.86,
+          0.37
+        ],
+        [
+          0.878,
+          0.22
+        ],
+        [
+          0.82,
+          0.115
+        ],
+        [
+          0.69,
+          0.088
+        ],
+        [
+          0.54,
+          0.108
+        ],
+        [
+          0.39,
+          0.138
+        ],
+        [
+          0.265,
+          0.195
+        ],
+        [
+          0.205,
+          0.305
+        ],
+        [
+          0.215,
+          0.415
+        ],
+        [
+          0.195,
+          0.485
+        ],
+        [
+          0.11,
+          0.535
+        ],
+        [
+          0.088,
+          0.635
+        ],
+        [
+          0.105,
+          0.785
+        ],
+        [
+          0.18,
+          0.875
+        ],
+        [
+          0.305,
+          0.875
+        ],
+        [
+          0.425,
+          0.79
+        ],
+        [
+          0.535,
+          0.775
+        ],
+        [
+          0.64,
+          0.855
+        ],
+        [
+          0.76,
+          0.875
+        ],
+        [
+          0.855,
+          0.805
+        ],
+        [
+          0.87,
+          0.68
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "T1 Top Right",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 7,
+          "name": "T2 Bump Sweep",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 10,
+          "name": "T3 West Bend",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 14,
+          "name": "T4 SW Curve",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 17,
+          "name": "T5 Mud Crest",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 19,
+          "name": "T6 SE Left",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Choco_Island_1",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-ChocoIsland1.png"
+      ],
+      "lap_time_label": "9.7s\u201314.5s"
+    },
+    {
+      "id": "smk_ghost_valley_2",
+      "name": "Ghost Valley 2",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Boardwalk Abyss Gauntlet",
+      "analogue_tag": "feather-shortcut",
+      "inspiration": "Super Mario Kart (1992) Flower Cup Race 2 \u2014 tighter boardwalk with zipper-ramp bonus panel",
+      "surface": "Wooden Boardwalk (Breakable Rails)",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 345,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 14.4,
+      "lap_time_pro_s": 11.33,
+      "corners": 10,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 0'57\"78 (ScouB, 2022-04); 11.56s/lap avg & Flap 0'11\"33 (ScouB, 2016-12); PAL 5-lap 1'00\"47 & Flap 0'11\"76 (tie). Avg 14.4s reflects typical 100cc GP pace (~1.27x Flap). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on left straight heading N (CW). Dashed green line marks the Feather gap jump past the first turn cutting straight onto the east boardwalk.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-GhostValley2.png",
+      "reference_crop": "screenshots/ref_crops/smk_ghost_valley_2.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.08,
+          0.27
+        ],
+        [
+          0.08,
+          0.145
+        ],
+        [
+          0.12,
+          0.082
+        ],
+        [
+          0.22,
+          0.072
+        ],
+        [
+          0.32,
+          0.095
+        ],
+        [
+          0.355,
+          0.2
+        ],
+        [
+          0.355,
+          0.32
+        ],
+        [
+          0.395,
+          0.365
+        ],
+        [
+          0.52,
+          0.365
+        ],
+        [
+          0.675,
+          0.365
+        ],
+        [
+          0.725,
+          0.335
+        ],
+        [
+          0.725,
+          0.24
+        ],
+        [
+          0.77,
+          0.175
+        ],
+        [
+          0.87,
+          0.175
+        ],
+        [
+          0.93,
+          0.22
+        ],
+        [
+          0.935,
+          0.36
+        ],
+        [
+          0.935,
+          0.53
+        ],
+        [
+          0.915,
+          0.625
+        ],
+        [
+          0.82,
+          0.65
+        ],
+        [
+          0.69,
+          0.65
+        ],
+        [
+          0.61,
+          0.69
+        ],
+        [
+          0.595,
+          0.79
+        ],
+        [
+          0.575,
+          0.88
+        ],
+        [
+          0.5,
+          0.905
+        ],
+        [
+          0.35,
+          0.9
+        ],
+        [
+          0.23,
+          0.855
+        ],
+        [
+          0.125,
+          0.84
+        ],
+        [
+          0.08,
+          0.77
+        ],
+        [
+          0.08,
+          0.6
+        ],
+        [
+          0.08,
+          0.43
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.355,
+          0.2
+        ],
+        [
+          0.54,
+          0.2
+        ],
+        [
+          0.725,
+          0.2
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 NW Right",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "T2 Drop Right",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 7,
+          "name": "T3 Abyss Left",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 10,
+          "name": "T4 Mid Left",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 12,
+          "name": "T5 East Right",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 14,
+          "name": "T6 NE Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 17,
+          "name": "T7 SE Right",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 20,
+          "name": "T8 Zigzag L",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 9,
+          "idx": 23,
+          "name": "T9 South Bend",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 10,
+          "idx": 27,
+          "name": "T10 Home Right",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Ghost_Valley_2",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-GhostValley2.png"
+      ],
+      "lap_time_label": "11.3s\u201316.5s"
+    },
+    {
+      "id": "smk_donut_plains_2",
+      "name": "Donut Plains 2",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Mode 7 Kart Circuit",
+      "analogue_tag": "hazard-gauntlet",
+      "inspiration": "Super Mario Kart (1992) Flower Cup Race 3 \u2014 Monty Mole burrows & sweeping lake hairpin",
+      "surface": "Dirt + Grass + Lake Bank",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 460,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 20.4,
+      "lap_time_pro_s": 16.13,
+      "corners": 7,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 1'21\"93 (Firewaster, 2023-12); 16.39s/lap avg & Flap 0'16\"13 (tie: KVD 2020-11 / Firewaster 2023-01); PAL 5-lap 1'24\"81 & Flap 0'16\"66. Avg 20.4s reflects typical 100cc GP pace (~1.26x Flap). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on right straight heading N (CCW). Monty Moles (gophers) leap across the straightaways and final corners; no major sanctioned wall-gap shortcut.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-DonutPlains2.png",
+      "reference_crop": "screenshots/ref_crops/smk_donut_plains_2.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.89,
+          0.555
+        ],
+        [
+          0.89,
+          0.34
+        ],
+        [
+          0.865,
+          0.165
+        ],
+        [
+          0.77,
+          0.095
+        ],
+        [
+          0.58,
+          0.088
+        ],
+        [
+          0.37,
+          0.105
+        ],
+        [
+          0.245,
+          0.185
+        ],
+        [
+          0.175,
+          0.27
+        ],
+        [
+          0.105,
+          0.37
+        ],
+        [
+          0.095,
+          0.48
+        ],
+        [
+          0.145,
+          0.565
+        ],
+        [
+          0.26,
+          0.605
+        ],
+        [
+          0.355,
+          0.65
+        ],
+        [
+          0.34,
+          0.72
+        ],
+        [
+          0.22,
+          0.77
+        ],
+        [
+          0.165,
+          0.855
+        ],
+        [
+          0.235,
+          0.915
+        ],
+        [
+          0.37,
+          0.895
+        ],
+        [
+          0.475,
+          0.805
+        ],
+        [
+          0.515,
+          0.63
+        ],
+        [
+          0.545,
+          0.415
+        ],
+        [
+          0.595,
+          0.275
+        ],
+        [
+          0.675,
+          0.275
+        ],
+        [
+          0.7,
+          0.43
+        ],
+        [
+          0.71,
+          0.64
+        ],
+        [
+          0.725,
+          0.825
+        ],
+        [
+          0.8,
+          0.9
+        ],
+        [
+          0.885,
+          0.85
+        ],
+        [
+          0.9,
+          0.71
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 Top Right L",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "T2 Lake Entry",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 8,
+          "name": "T3 West Lake",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 10,
+          "name": "T4 Lake Exit L",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 14,
+          "name": "T5 Mole Hairpin",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 21,
+          "name": "T6 North Hairpin",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 26,
+          "name": "T7 Home Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Donut_Plains_2",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-DonutPlains2.png"
+      ],
+      "lap_time_label": "16.1s\u201323.5s"
+    },
+    {
+      "id": "smk_bowser_castle_2",
+      "name": "Bowser Castle 2",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "90\u00b0 Lava Corridor",
+      "analogue_tag": "dead-end-fork",
+      "inspiration": "Super Mario Kart (1992) Flower Cup Race 4 \u2014 infamous STOP dead-end fork & lava jumps",
+      "surface": "Stone Bridge over Lava",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 540,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 24.3,
+      "lap_time_pro_s": 19.19,
+      "corners": 10,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 1'37\"44 (KVD, 2022-01); 19.49s/lap avg & Flap 0'19\"19 (KVD, 2017-01); PAL 5-lap 1'40\"73 & Flap 0'19\"78. Avg 24.3s reflects typical 100cc GP pace (~1.27x Flap); longest 5-lap WR in SMK (1'37\"44 NTSC). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on left straight heading N (CW). Features the notorious STOP dead-end corridor above the central fork (0.44, 0.43); dashed green line shows the shorter lower stone fork past the lava blocks.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-BowserCastle2.png",
+      "reference_crop": "screenshots/ref_crops/smk_bowser_castle_2.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.066,
+          0.34
+        ],
+        [
+          0.066,
+          0.16
+        ],
+        [
+          0.07,
+          0.068
+        ],
+        [
+          0.105,
+          0.06
+        ],
+        [
+          0.5,
+          0.06
+        ],
+        [
+          0.875,
+          0.06
+        ],
+        [
+          0.908,
+          0.068
+        ],
+        [
+          0.912,
+          0.1
+        ],
+        [
+          0.912,
+          0.235
+        ],
+        [
+          0.906,
+          0.262
+        ],
+        [
+          0.87,
+          0.268
+        ],
+        [
+          0.6,
+          0.268
+        ],
+        [
+          0.34,
+          0.268
+        ],
+        [
+          0.31,
+          0.278
+        ],
+        [
+          0.304,
+          0.312
+        ],
+        [
+          0.304,
+          0.52
+        ],
+        [
+          0.304,
+          0.695
+        ],
+        [
+          0.312,
+          0.72
+        ],
+        [
+          0.345,
+          0.725
+        ],
+        [
+          0.415,
+          0.725
+        ],
+        [
+          0.44,
+          0.718
+        ],
+        [
+          0.445,
+          0.688
+        ],
+        [
+          0.445,
+          0.608
+        ],
+        [
+          0.475,
+          0.592
+        ],
+        [
+          0.66,
+          0.592
+        ],
+        [
+          0.81,
+          0.592
+        ],
+        [
+          0.835,
+          0.602
+        ],
+        [
+          0.84,
+          0.635
+        ],
+        [
+          0.84,
+          0.88
+        ],
+        [
+          0.834,
+          0.912
+        ],
+        [
+          0.8,
+          0.92
+        ],
+        [
+          0.5,
+          0.92
+        ],
+        [
+          0.105,
+          0.92
+        ],
+        [
+          0.072,
+          0.912
+        ],
+        [
+          0.066,
+          0.875
+        ],
+        [
+          0.066,
+          0.6
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.44,
+          0.725
+        ],
+        [
+          0.59,
+          0.725
+        ],
+        [
+          0.725,
+          0.725
+        ],
+        [
+          0.84,
+          0.725
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 90\u00b0 R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "T2 90\u00b0 R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 9,
+          "name": "T3 90\u00b0 R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 13,
+          "name": "T4 90\u00b0 L",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 17,
+          "name": "T5 90\u00b0 L",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 20,
+          "name": "T6 Fork L",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 22,
+          "name": "T7 STOP Junction R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 26,
+          "name": "T8 90\u00b0 R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 9,
+          "idx": 29,
+          "name": "T9 90\u00b0 R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 10,
+          "idx": 33,
+          "name": "T10 90\u00b0 R",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Bowser_Castle_2",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-BowserCastle2.png"
+      ],
+      "lap_time_label": "19.2s\u201328.0s"
+    },
+    {
+      "id": "smk_mario_circuit_3",
+      "name": "Mario Circuit 3",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Mode 7 Kart Circuit",
+      "analogue_tag": "shortcut-wall-gap",
+      "inspiration": "Super Mario Kart (1992) Flower Cup Race 5 \u2014 first course coded (CIRCUIT-01) & classic hairpins",
+      "surface": "Tarmac + Sand + Oil Slicks",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 470,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 20.4,
+      "lap_time_pro_s": 16.16,
+      "corners": 11,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 1'22\"50 (Humanoidgale, 2026-01); 16.50s/lap avg & Flap 0'16\"16 (ScouB, 2018-12); PAL 5-lap 1'25\"43 & Flap 0'16\"67. Avg 20.4s reflects typical 100cc GP pace (~1.26x Flap). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on left straight heading N (CW). Note: local screenshot super_mario_kart_yt_AlAmXXNz5ac.jpg depicts this track. Dashed green line marks the classic Mushroom wall-gap shortcut across the penultimate sand curve.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-MarioCircuit3.png",
+      "reference_crop": "screenshots/ref_crops/smk_mario_circuit_3.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.072,
+          0.415
+        ],
+        [
+          0.072,
+          0.215
+        ],
+        [
+          0.105,
+          0.095
+        ],
+        [
+          0.195,
+          0.072
+        ],
+        [
+          0.28,
+          0.095
+        ],
+        [
+          0.32,
+          0.18
+        ],
+        [
+          0.33,
+          0.295
+        ],
+        [
+          0.375,
+          0.355
+        ],
+        [
+          0.49,
+          0.36
+        ],
+        [
+          0.585,
+          0.33
+        ],
+        [
+          0.615,
+          0.235
+        ],
+        [
+          0.625,
+          0.125
+        ],
+        [
+          0.7,
+          0.072
+        ],
+        [
+          0.82,
+          0.075
+        ],
+        [
+          0.91,
+          0.125
+        ],
+        [
+          0.925,
+          0.22
+        ],
+        [
+          0.915,
+          0.32
+        ],
+        [
+          0.845,
+          0.41
+        ],
+        [
+          0.7,
+          0.475
+        ],
+        [
+          0.55,
+          0.495
+        ],
+        [
+          0.42,
+          0.525
+        ],
+        [
+          0.365,
+          0.562
+        ],
+        [
+          0.395,
+          0.605
+        ],
+        [
+          0.55,
+          0.605
+        ],
+        [
+          0.72,
+          0.605
+        ],
+        [
+          0.855,
+          0.64
+        ],
+        [
+          0.915,
+          0.725
+        ],
+        [
+          0.905,
+          0.835
+        ],
+        [
+          0.83,
+          0.905
+        ],
+        [
+          0.71,
+          0.915
+        ],
+        [
+          0.6,
+          0.88
+        ],
+        [
+          0.525,
+          0.82
+        ],
+        [
+          0.435,
+          0.805
+        ],
+        [
+          0.345,
+          0.845
+        ],
+        [
+          0.285,
+          0.895
+        ],
+        [
+          0.155,
+          0.915
+        ],
+        [
+          0.085,
+          0.85
+        ],
+        [
+          0.072,
+          0.72
+        ],
+        [
+          0.072,
+          0.56
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.6,
+          0.88
+        ],
+        [
+          0.48,
+          0.82
+        ],
+        [
+          0.35,
+          0.805
+        ],
+        [
+          0.215,
+          0.835
+        ],
+        [
+          0.085,
+          0.85
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 NW Right",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "T2 Hairpin R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 6,
+          "name": "T3 Bowl Left",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 11,
+          "name": "T4 NE Sweeper",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 15,
+          "name": "T5 East Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 20,
+          "name": "T6 Classic Hairpin",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 25,
+          "name": "T7 SE Sweeper",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 28,
+          "name": "T8 Bottom Right",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 9,
+          "idx": 31,
+          "name": "T9 Chicane Left",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 10,
+          "idx": 35,
+          "name": "T10 Wall-Gap Bend",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Mario_Circuit_3",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-MarioCircuit3.png"
+      ],
+      "lap_time_label": "16.2s\u201323.5s"
+    },
+    {
+      "id": "smk_koopa_beach_1",
+      "name": "Koopa Beach 1",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Multi-Island Beach Loop",
+      "analogue_tag": "water-shortcut",
+      "inspiration": "Super Mario Kart (1992) Star Cup Race 1 \u2014 island sandbars, deep-water hazard & Cheep Cheeps",
+      "surface": "Sand + Shallow/Deep Water",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 285,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 11.4,
+      "lap_time_pro_s": 8.73,
+      "corners": 4,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 0'45\"63 (Firewaster, 2024-07); 9.13s/lap avg & Flap 0'08\"73 (tie: KVD 2021-04 / Firewaster 2024-07); PAL 5-lap 0'47\"56 & Flap 0'09\"04. Avg 11.4s reflects typical 100cc GP pace (~1.30x Flap); one of the shortest laps in SMK (45.63s 5-lap WR). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on NW sandbar heading N (CW). Main line curves around the eastern sandbars; dashed green line shows the fast shallow-water cut across the inner lagoon.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-KoopaBeach1.png",
+      "reference_crop": "screenshots/ref_crops/smk_koopa_beach_1.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.16,
+          0.245
+        ],
+        [
+          0.21,
+          0.16
+        ],
+        [
+          0.32,
+          0.11
+        ],
+        [
+          0.48,
+          0.105
+        ],
+        [
+          0.64,
+          0.125
+        ],
+        [
+          0.785,
+          0.175
+        ],
+        [
+          0.865,
+          0.275
+        ],
+        [
+          0.895,
+          0.425
+        ],
+        [
+          0.89,
+          0.59
+        ],
+        [
+          0.855,
+          0.725
+        ],
+        [
+          0.745,
+          0.78
+        ],
+        [
+          0.575,
+          0.79
+        ],
+        [
+          0.41,
+          0.805
+        ],
+        [
+          0.27,
+          0.77
+        ],
+        [
+          0.195,
+          0.675
+        ],
+        [
+          0.165,
+          0.55
+        ],
+        [
+          0.145,
+          0.415
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.64,
+          0.125
+        ],
+        [
+          0.695,
+          0.285
+        ],
+        [
+          0.69,
+          0.47
+        ],
+        [
+          0.645,
+          0.645
+        ],
+        [
+          0.575,
+          0.79
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 North Bar",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "T2 East Lagoon",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 9,
+          "name": "T3 SE Sandbar",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 13,
+          "name": "T4 Palm Island R",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Koopa_Beach_1",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-KoopaBeach1.png"
+      ],
+      "lap_time_label": "8.7s\u201313.5s"
+    },
+    {
+      "id": "smk_choco_island_2",
+      "name": "Choco Island 2",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Mud Basin Kart Circuit",
+      "analogue_tag": "mud-basin",
+      "inspiration": "Super Mario Kart (1992) Star Cup Race 2 \u2014 road-spanning chocolate mud pool & walled ramp pen",
+      "surface": "Cocoa Dirt + Deep Mud Basin",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 345,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 15.6,
+      "lap_time_pro_s": 12.05,
+      "corners": 5,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 1'01\"56 (tie: ScouB 2020-12 / Firewaster 2026-09); 12.31s/lap avg & Flap 0'12\"05 (Firewaster, 2026-03); PAL 5-lap 1'03\"97 & Flap 0'12\"52. Avg 15.6s reflects typical 100cc GP pace (~1.29x Flap). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on left straight heading N (CW). Notorious right-side deep mud lake spans the entire road width, dropping speed sharply without Mushrooms/Stars.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-ChocoIsland2.png",
+      "reference_crop": "screenshots/ref_crops/smk_choco_island_2.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.08,
+          0.63
+        ],
+        [
+          0.08,
+          0.44
+        ],
+        [
+          0.095,
+          0.26
+        ],
+        [
+          0.145,
+          0.145
+        ],
+        [
+          0.235,
+          0.108
+        ],
+        [
+          0.36,
+          0.112
+        ],
+        [
+          0.475,
+          0.115
+        ],
+        [
+          0.585,
+          0.102
+        ],
+        [
+          0.72,
+          0.102
+        ],
+        [
+          0.835,
+          0.165
+        ],
+        [
+          0.878,
+          0.27
+        ],
+        [
+          0.86,
+          0.38
+        ],
+        [
+          0.815,
+          0.48
+        ],
+        [
+          0.82,
+          0.61
+        ],
+        [
+          0.83,
+          0.745
+        ],
+        [
+          0.775,
+          0.848
+        ],
+        [
+          0.645,
+          0.88
+        ],
+        [
+          0.5,
+          0.878
+        ],
+        [
+          0.335,
+          0.882
+        ],
+        [
+          0.195,
+          0.892
+        ],
+        [
+          0.11,
+          0.848
+        ],
+        [
+          0.082,
+          0.75
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "T1 NW Right",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 9,
+          "name": "T2 Mud Entry R",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 12,
+          "name": "T3 Mud Basin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 14,
+          "name": "T4 Mud Exit R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 19,
+          "name": "T5 Home Sweep",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Choco_Island_2",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-ChocoIsland2.png"
+      ],
+      "lap_time_label": "12.1s\u201318.0s"
+    },
+    {
+      "id": "smk_vanilla_lake_1",
+      "name": "Vanilla Lake 1",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Ice Lake Oval",
+      "analogue_tag": "ice-ring",
+      "inspiration": "Super Mario Kart (1992) Star Cup Race 3 \u2014 slickest surface (class 4) & destructible ice blocks",
+      "surface": "Ice + Snow + Water Gaps",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 270,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 11.9,
+      "lap_time_pro_s": 9.13,
+      "corners": 4,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 0'46\"87 (Firewaster, 2026-12); 9.37s/lap avg & Flap 0'09\"13 (Firewaster, 2026-12); PAL 5-lap 0'48\"53 & Flap 0'09\"45 (tie). Avg 11.9s reflects typical 100cc GP pace (~1.30x Flap). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on left straight heading N (CW). Features class-4 ice physics, breakable snow/ice blocks along the ring, and two open-water gaps along the east/bottom shores.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-VanillaLake1.png",
+      "reference_crop": "screenshots/ref_crops/smk_vanilla_lake_1.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.155,
+          0.51
+        ],
+        [
+          0.152,
+          0.35
+        ],
+        [
+          0.205,
+          0.22
+        ],
+        [
+          0.305,
+          0.145
+        ],
+        [
+          0.45,
+          0.125
+        ],
+        [
+          0.625,
+          0.13
+        ],
+        [
+          0.775,
+          0.17
+        ],
+        [
+          0.865,
+          0.275
+        ],
+        [
+          0.875,
+          0.425
+        ],
+        [
+          0.865,
+          0.575
+        ],
+        [
+          0.815,
+          0.71
+        ],
+        [
+          0.705,
+          0.79
+        ],
+        [
+          0.555,
+          0.822
+        ],
+        [
+          0.39,
+          0.825
+        ],
+        [
+          0.245,
+          0.795
+        ],
+        [
+          0.165,
+          0.705
+        ],
+        [
+          0.155,
+          0.61
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 NW Ice Sweep",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "T2 NE Block Bend",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 10,
+          "name": "T3 East Water Gap",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 14,
+          "name": "T4 SW Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Vanilla_Lake_1",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-VanillaLake1.png"
+      ],
+      "lap_time_label": "9.1s\u201314.0s"
+    },
+    {
+      "id": "smk_bowser_castle_3",
+      "name": "Bowser Castle 3",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "90\u00b0 Lava Corridor",
+      "analogue_tag": "three-way-fork",
+      "inspiration": "Super Mario Kart (1992) Star Cup Race 4 \u2014 island ramp hops & iconic 3-way split fork",
+      "surface": "Stone Bridge over Lava",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 490,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 21.7,
+      "lap_time_pro_s": 17.03,
+      "corners": 8,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 1'26\"46 (KVD, 2023-02); 17.29s/lap avg & Flap 0'17\"03 (KVD, 2023-01); PAL 5-lap 1'28\"93 & Flap 0'17\"51. Avg 21.7s reflects typical 100cc GP pace (~1.27x Flap). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on right straight heading N (CCW). Note the 2026-12-05 NTSC WR update (KVD 1'26\"46 / Flap 0'17\"03). Main line takes the center fork lane (with ? panels); dashed green line shows the right zipper lane.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-BowserCastle3.png",
+      "reference_crop": "screenshots/ref_crops/smk_bowser_castle_3.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.906,
+          0.29
+        ],
+        [
+          0.906,
+          0.14
+        ],
+        [
+          0.9,
+          0.068
+        ],
+        [
+          0.87,
+          0.06
+        ],
+        [
+          0.64,
+          0.06
+        ],
+        [
+          0.37,
+          0.06
+        ],
+        [
+          0.18,
+          0.06
+        ],
+        [
+          0.16,
+          0.145
+        ],
+        [
+          0.18,
+          0.265
+        ],
+        [
+          0.18,
+          0.42
+        ],
+        [
+          0.18,
+          0.59
+        ],
+        [
+          0.155,
+          0.745
+        ],
+        [
+          0.14,
+          0.875
+        ],
+        [
+          0.15,
+          0.91
+        ],
+        [
+          0.185,
+          0.918
+        ],
+        [
+          0.37,
+          0.918
+        ],
+        [
+          0.41,
+          0.91
+        ],
+        [
+          0.418,
+          0.875
+        ],
+        [
+          0.418,
+          0.56
+        ],
+        [
+          0.418,
+          0.285
+        ],
+        [
+          0.428,
+          0.245
+        ],
+        [
+          0.468,
+          0.236
+        ],
+        [
+          0.61,
+          0.236
+        ],
+        [
+          0.642,
+          0.245
+        ],
+        [
+          0.648,
+          0.285
+        ],
+        [
+          0.648,
+          0.56
+        ],
+        [
+          0.648,
+          0.875
+        ],
+        [
+          0.656,
+          0.91
+        ],
+        [
+          0.695,
+          0.918
+        ],
+        [
+          0.87,
+          0.918
+        ],
+        [
+          0.9,
+          0.91
+        ],
+        [
+          0.906,
+          0.875
+        ],
+        [
+          0.906,
+          0.6
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.648,
+          0.245
+        ],
+        [
+          0.678,
+          0.285
+        ],
+        [
+          0.678,
+          0.56
+        ],
+        [
+          0.678,
+          0.875
+        ],
+        [
+          0.695,
+          0.918
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 90\u00b0 L",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "T2 Lava Hop Grid",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 13,
+          "name": "T3 90\u00b0 L",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 16,
+          "name": "T4 90\u00b0 L",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 20,
+          "name": "T5 90\u00b0 R",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 23,
+          "name": "T6 3-Way Fork",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 27,
+          "name": "T7 90\u00b0 L",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 30,
+          "name": "T8 90\u00b0 L",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Bowser_Castle_3",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-BowserCastle3.png"
+      ],
+      "lap_time_label": "17.0s\u201325.0s"
+    },
+    {
+      "id": "smk_mario_circuit_4",
+      "name": "Mario Circuit 4",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Mode 7 Kart Circuit",
+      "analogue_tag": "mirrored-technical",
+      "inspiration": "Super Mario Kart (1992) Star Cup Race 5 \u2014 longest Mario Circuit (Feathers disabled)",
+      "surface": "Tarmac + Sand + Oil Slicks",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 505,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 22.0,
+      "lap_time_pro_s": 17.39,
+      "corners": 9,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 1'28\"19 (KVD, 2021-09); 17.64s/lap avg & Flap 0'17\"39 (tie: KVD 2021-09 / ScouB 2020-05); PAL 5-lap 1'32\"05 & Flap 0'18\"09. Avg 22.0s reflects typical 100cc GP pace (~1.26x Flap). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on right straight heading N (CCW). Originally slotted as the Special Cup finale before Rainbow Road; Feathers are disabled to prevent wall-jump skips. Dashed green line marks the late sand wall-gap cut.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-MarioCircuit4.png",
+      "reference_crop": "screenshots/ref_crops/smk_mario_circuit_4.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.918,
+          0.545
+        ],
+        [
+          0.918,
+          0.25
+        ],
+        [
+          0.885,
+          0.125
+        ],
+        [
+          0.795,
+          0.08
+        ],
+        [
+          0.695,
+          0.115
+        ],
+        [
+          0.64,
+          0.235
+        ],
+        [
+          0.6,
+          0.365
+        ],
+        [
+          0.52,
+          0.46
+        ],
+        [
+          0.42,
+          0.46
+        ],
+        [
+          0.32,
+          0.425
+        ],
+        [
+          0.275,
+          0.32
+        ],
+        [
+          0.3,
+          0.195
+        ],
+        [
+          0.335,
+          0.115
+        ],
+        [
+          0.26,
+          0.072
+        ],
+        [
+          0.15,
+          0.08
+        ],
+        [
+          0.082,
+          0.14
+        ],
+        [
+          0.078,
+          0.28
+        ],
+        [
+          0.082,
+          0.435
+        ],
+        [
+          0.115,
+          0.515
+        ],
+        [
+          0.235,
+          0.545
+        ],
+        [
+          0.45,
+          0.545
+        ],
+        [
+          0.665,
+          0.545
+        ],
+        [
+          0.768,
+          0.578
+        ],
+        [
+          0.775,
+          0.635
+        ],
+        [
+          0.675,
+          0.655
+        ],
+        [
+          0.48,
+          0.655
+        ],
+        [
+          0.295,
+          0.675
+        ],
+        [
+          0.185,
+          0.72
+        ],
+        [
+          0.125,
+          0.805
+        ],
+        [
+          0.125,
+          0.885
+        ],
+        [
+          0.215,
+          0.915
+        ],
+        [
+          0.335,
+          0.875
+        ],
+        [
+          0.45,
+          0.805
+        ],
+        [
+          0.525,
+          0.805
+        ],
+        [
+          0.625,
+          0.87
+        ],
+        [
+          0.725,
+          0.905
+        ],
+        [
+          0.845,
+          0.905
+        ],
+        [
+          0.912,
+          0.825
+        ],
+        [
+          0.918,
+          0.68
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.335,
+          0.875
+        ],
+        [
+          0.455,
+          0.815
+        ],
+        [
+          0.6,
+          0.795
+        ],
+        [
+          0.76,
+          0.825
+        ],
+        [
+          0.912,
+          0.825
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 NE Left",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 7,
+          "name": "T2 ?-Panel Bowl R",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 3,
+          "idx": 12,
+          "name": "T3 NW Hairpin L",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 18,
+          "name": "T4 West Sweep L",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 22,
+          "name": "T5 East Hairpin R",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 26,
+          "name": "T6 S-Apex L",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 29,
+          "name": "T7 SW Sweeper L",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 32,
+          "name": "T8 Wall-Gap Chicane",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 9,
+          "idx": 36,
+          "name": "T9 Home Left",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Mario_Circuit_4",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-MarioCircuit4.png"
+      ],
+      "lap_time_label": "17.4s\u201325.5s"
+    },
+    {
+      "id": "smk_donut_plains_3",
+      "name": "Donut Plains 3",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Broken-Bridge Circuit",
+      "analogue_tag": "broken-bridges",
+      "inspiration": "Super Mario Kart (1992) Special Cup Race 1 \u2014 unrailed broken bridges & Monty Moles",
+      "surface": "Dirt + Grass + Broken Wood Bridges",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 410,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 18.2,
+      "lap_time_pro_s": 14.19,
+      "corners": 7,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 1'12\"34 (KVD, 2024-04); 14.47s/lap avg & Flap 0'14\"19 (KVD, 2019-02); PAL 5-lap 1'14\"98 & Flap 0'14\"64. Avg 18.2s reflects typical 100cc GP pace (~1.28x Flap). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on left straight heading N (CW). Requires precise hops across the broken second bridge (dashed green Mushroom speed-jump). Note Monty Moles along outer southern bank.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-DonutPlains3.png",
+      "reference_crop": "screenshots/ref_crops/smk_donut_plains_3.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.125,
+          0.505
+        ],
+        [
+          0.125,
+          0.35
+        ],
+        [
+          0.18,
+          0.215
+        ],
+        [
+          0.2,
+          0.13
+        ],
+        [
+          0.28,
+          0.105
+        ],
+        [
+          0.44,
+          0.105
+        ],
+        [
+          0.62,
+          0.105
+        ],
+        [
+          0.8,
+          0.112
+        ],
+        [
+          0.905,
+          0.17
+        ],
+        [
+          0.918,
+          0.275
+        ],
+        [
+          0.855,
+          0.342
+        ],
+        [
+          0.72,
+          0.355
+        ],
+        [
+          0.52,
+          0.355
+        ],
+        [
+          0.375,
+          0.372
+        ],
+        [
+          0.342,
+          0.44
+        ],
+        [
+          0.415,
+          0.515
+        ],
+        [
+          0.53,
+          0.58
+        ],
+        [
+          0.625,
+          0.64
+        ],
+        [
+          0.73,
+          0.665
+        ],
+        [
+          0.88,
+          0.675
+        ],
+        [
+          0.922,
+          0.75
+        ],
+        [
+          0.865,
+          0.822
+        ],
+        [
+          0.72,
+          0.812
+        ],
+        [
+          0.56,
+          0.755
+        ],
+        [
+          0.415,
+          0.76
+        ],
+        [
+          0.335,
+          0.845
+        ],
+        [
+          0.23,
+          0.908
+        ],
+        [
+          0.125,
+          0.855
+        ],
+        [
+          0.105,
+          0.7
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.72,
+          0.355
+        ],
+        [
+          0.52,
+          0.355
+        ],
+        [
+          0.375,
+          0.372
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 Bridge 1 Entry",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 8,
+          "name": "T2 NE Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 10,
+          "name": "T3 Broken Bridge",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 13,
+          "name": "T4 Lake Left",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 19,
+          "name": "T5 East Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 23,
+          "name": "T6 Mole Crest",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 26,
+          "name": "T7 Home Sweep",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Donut_Plains_3",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-DonutPlains3.png"
+      ],
+      "lap_time_label": "14.2s\u201321.5s"
+    },
+    {
+      "id": "smk_koopa_beach_2",
+      "name": "Koopa Beach 2",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Single-Island Beach Sprint",
+      "analogue_tag": "water-shortcut",
+      "inspiration": "Super Mario Kart (1992) Special Cup Race 2 \u2014 anticlockwise island ring with deep-water pockets",
+      "surface": "Sand + Deep-Water Pockets",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 315,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 12.8,
+      "lap_time_pro_s": 9.91,
+      "corners": 6,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 0'52\"73 (Firewaster, 2021-05); 10.55s/lap avg & Flap 0'09\"91 (Firewaster, 2020-10); PAL 5-lap 0'54\"66 & Flap 0'10\"25. Avg 12.8s reflects typical 100cc GP pace (~1.29x Flap). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on right beach heading N (CCW). Anticlockwise sprint weaving around palms, Cheep Cheeps, and deep-blue interior water holes.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-KoopaBeach2.png",
+      "reference_crop": "screenshots/ref_crops/smk_koopa_beach_2.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.69,
+          0.27
+        ],
+        [
+          0.64,
+          0.145
+        ],
+        [
+          0.52,
+          0.095
+        ],
+        [
+          0.36,
+          0.095
+        ],
+        [
+          0.215,
+          0.145
+        ],
+        [
+          0.145,
+          0.265
+        ],
+        [
+          0.22,
+          0.37
+        ],
+        [
+          0.3,
+          0.42
+        ],
+        [
+          0.295,
+          0.525
+        ],
+        [
+          0.255,
+          0.645
+        ],
+        [
+          0.155,
+          0.745
+        ],
+        [
+          0.165,
+          0.855
+        ],
+        [
+          0.285,
+          0.895
+        ],
+        [
+          0.435,
+          0.855
+        ],
+        [
+          0.61,
+          0.825
+        ],
+        [
+          0.785,
+          0.8
+        ],
+        [
+          0.865,
+          0.685
+        ],
+        [
+          0.855,
+          0.525
+        ],
+        [
+          0.785,
+          0.38
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 North Sweep",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "T2 NW Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 6,
+          "name": "T3 Palm Bend",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 8,
+          "name": "T4 Inner Chicane",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 10,
+          "name": "T5 SW Beach Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 15,
+          "name": "T6 SE Sweep",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Koopa_Beach_2",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-KoopaBeach2.png"
+      ],
+      "lap_time_label": "9.9s\u201315.0s"
+    },
+    {
+      "id": "smk_ghost_valley_3",
+      "name": "Ghost Valley 3",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Boardwalk Abyss Gauntlet",
+      "analogue_tag": "feather-shortcut",
+      "inspiration": "Super Mario Kart (1992) Special Cup Race 3 \u2014 floor holes, tight zigzag & Feather U-turn skip",
+      "surface": "Wooden Boardwalk + Floor Holes",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 420,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 18.2,
+      "lap_time_pro_s": 14.19,
+      "corners": 10,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 1'11\"87 (Sami, 2023-07); 14.37s/lap avg & Flap 0'14\"19 (Sami, 2023-07); PAL 5-lap 1'14\"48 & Flap 0'14\"67. Avg 18.2s reflects typical 100cc GP pace (~1.28x Flap). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on left straight heading N (CW). Dashed green line marks the iconic early Feather/hop jump cutting straight SE across the abyss to skip the upper U-turn.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-GhostValley3.png",
+      "reference_crop": "screenshots/ref_crops/smk_ghost_valley_3.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.08,
+          0.27
+        ],
+        [
+          0.08,
+          0.145
+        ],
+        [
+          0.12,
+          0.08
+        ],
+        [
+          0.35,
+          0.072
+        ],
+        [
+          0.64,
+          0.072
+        ],
+        [
+          0.885,
+          0.085
+        ],
+        [
+          0.93,
+          0.155
+        ],
+        [
+          0.93,
+          0.255
+        ],
+        [
+          0.895,
+          0.305
+        ],
+        [
+          0.79,
+          0.305
+        ],
+        [
+          0.73,
+          0.33
+        ],
+        [
+          0.715,
+          0.395
+        ],
+        [
+          0.675,
+          0.435
+        ],
+        [
+          0.52,
+          0.435
+        ],
+        [
+          0.39,
+          0.435
+        ],
+        [
+          0.345,
+          0.475
+        ],
+        [
+          0.345,
+          0.565
+        ],
+        [
+          0.345,
+          0.655
+        ],
+        [
+          0.395,
+          0.695
+        ],
+        [
+          0.54,
+          0.695
+        ],
+        [
+          0.73,
+          0.712
+        ],
+        [
+          0.885,
+          0.728
+        ],
+        [
+          0.925,
+          0.775
+        ],
+        [
+          0.925,
+          0.875
+        ],
+        [
+          0.89,
+          0.92
+        ],
+        [
+          0.68,
+          0.92
+        ],
+        [
+          0.44,
+          0.92
+        ],
+        [
+          0.275,
+          0.855
+        ],
+        [
+          0.165,
+          0.795
+        ],
+        [
+          0.085,
+          0.73
+        ],
+        [
+          0.08,
+          0.6
+        ],
+        [
+          0.08,
+          0.44
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.2,
+          0.072
+        ],
+        [
+          0.3,
+          0.25
+        ],
+        [
+          0.39,
+          0.435
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 NW Right",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "T2 NE Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 8,
+          "name": "T3 Back Right",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 10,
+          "name": "T4 Inner Step L",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 12,
+          "name": "T5 Inner Step R",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 15,
+          "name": "T6 Drop Left",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 18,
+          "name": "T7 Return Left",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 8,
+          "idx": 22,
+          "name": "T8 SE Right",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 9,
+          "idx": 24,
+          "name": "T9 Hole Straight",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 10,
+          "idx": 29,
+          "name": "T10 Home Right",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Ghost_Valley_3",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-GhostValley3.png"
+      ],
+      "lap_time_label": "14.2s\u201321.5s"
+    },
+    {
+      "id": "smk_vanilla_lake_2",
+      "name": "Vanilla Lake 2",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Ice Lake Oval",
+      "analogue_tag": "shortcut-wall-gap",
+      "inspiration": "Super Mario Kart (1992) Special Cup Race 4 \u2014 anticlockwise ice lake with dense block barrier",
+      "surface": "Ice + Snow + Water Gaps",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 255,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 11.0,
+      "lap_time_pro_s": 8.39,
+      "corners": 4,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 0'45\"93 (Sami, 2023-11); 9.19s/lap avg & Flap 0'08\"39 (KVD, 2026-01); PAL 5-lap 0'47\"89 & Flap 0'08\"69. Avg 11.0s reflects typical 100cc GP pace (~1.31x Flap); fastest single lap in SMK (8.39s Flap WR). Layout traced 1:1 from 1024x1024 VGMaps SNES Mode 7 map. S/F on right straight heading N (CCW). Dashed green line marks the Mushroom/Star snow wall-gap shortcut just before the final turn.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-VanillaLake2.png",
+      "reference_crop": "screenshots/ref_crops/smk_vanilla_lake_2.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.83,
+          0.48
+        ],
+        [
+          0.822,
+          0.3
+        ],
+        [
+          0.755,
+          0.16
+        ],
+        [
+          0.59,
+          0.11
+        ],
+        [
+          0.415,
+          0.118
+        ],
+        [
+          0.245,
+          0.185
+        ],
+        [
+          0.135,
+          0.335
+        ],
+        [
+          0.118,
+          0.515
+        ],
+        [
+          0.14,
+          0.7
+        ],
+        [
+          0.24,
+          0.84
+        ],
+        [
+          0.42,
+          0.885
+        ],
+        [
+          0.61,
+          0.87
+        ],
+        [
+          0.77,
+          0.79
+        ],
+        [
+          0.838,
+          0.64
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.61,
+          0.87
+        ],
+        [
+          0.725,
+          0.835
+        ],
+        [
+          0.82,
+          0.76
+        ],
+        [
+          0.838,
+          0.64
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 NE Ice Bend",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "T2 Block Wall Entry",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 8,
+          "name": "T3 SW Water Cut",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 12,
+          "name": "T4 SE Wall-Gap Cut",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Vanilla_Lake_2",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-VanillaLake2.png"
+      ],
+      "lap_time_label": "8.4s\u201313.0s"
     },
     {
       "id": "smk_rainbow_road",
@@ -207,7 +4346,7 @@
       "era": "Era 2 (1991-1996)",
       "track_type": "Zero-Rail Mode 7 Gauntlet",
       "analogue_tag": "zero-rail",
-      "inspiration": "Super Mario Kart (1992) Special Cup Race 5 — guardrail-free 90° angles & 16 Star Thwomps",
+      "inspiration": "Super Mario Kart (1992) Special Cup Race 5 \u2014 guardrail-free 90\u00b0 angles & 16 Star Thwomps",
       "surface": "Rainbow Tiles (No Guardrails)",
       "direction": "CW",
       "closed": true,
@@ -219,7 +4358,7 @@
       "corners": 8,
       "layout_provenance": "Tilemap Trace",
       "timing_provenance": "Verified Timing",
-      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 1'23\"29 (KVD, May 2025; 16.66s/lap avg) & Flap 0'16\"47 (KVD, Dec 2023); PAL 5-lap 1'26\"36 & Flap 0'17\"06. Dashed green arc marks the Mushroom ramp jump over the split void gap. Avg 20.8s reflects casual GP pace incl. Star Thwomp dodges/rescues. Layout traced 1:1 from the 1024x1024 stitched SNES Mode 7 map on VGMaps.com (37 control points keep all eight 90° bends crisp under Catmull-Rom). Corrections vs. old Homage Spec: the S/F grid sits on the LEFT straight heading north (CW), the central S-bend is far wider vertically, and the bottom split is a twin-lane fork around a rectangular void gap (dashed green line shows the north ?-panel lane; south lane is open)—not a Mushroom ramp jumping diagonally across a chasm. Yellow beveled strips before the fork, on the top straight, and on the upper-mid straight are hop/jump ramps (Super Mario Wiki).",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 1'23\"29 (KVD, May 2025; 16.66s/lap avg) & Flap 0'16\"47 (KVD, Dec 2023); PAL 5-lap 1'26\"36 & Flap 0'17\"06. Dashed green arc marks the Mushroom ramp jump over the split void gap. Avg 20.8s reflects casual GP pace incl. Star Thwomp dodges/rescues. Layout traced 1:1 from the 1024x1024 stitched SNES Mode 7 map on VGMaps.com (37 control points keep all eight 90\u00b0 bends crisp under Catmull-Rom). Corrections vs. old Homage Spec: the S/F grid sits on the LEFT straight heading north (CW), the central S-bend is far wider vertically, and the bottom split is a twin-lane fork around a rectangular void gap (dashed green line shows the north ?-panel lane; south lane is open)\u2014not a Mushroom ramp jumping diagonally across a chasm. Yellow beveled strips before the fork, on the top straight, and on the upper-mid straight are hop/jump ramps (Super Mario Wiki).",
       "coord_space": "crop_uv",
       "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-RainbowRoad.png",
       "reference_crop": "screenshots/ref_crops/smk_rainbow_road.png",
@@ -415,56 +4554,56 @@
         {
           "num": 1,
           "idx": 3,
-          "name": "T1 90° R",
+          "name": "T1 90\u00b0 R",
           "severity": "heavy",
           "side": "out"
         },
         {
           "num": 2,
           "idx": 7,
-          "name": "T2 90° R",
+          "name": "T2 90\u00b0 R",
           "severity": "heavy",
           "side": "out"
         },
         {
           "num": 3,
           "idx": 11,
-          "name": "T3 90° R",
+          "name": "T3 90\u00b0 R",
           "severity": "heavy",
           "side": "out"
         },
         {
           "num": 4,
           "idx": 15,
-          "name": "T4 90° L",
+          "name": "T4 90\u00b0 L",
           "severity": "heavy",
           "side": "in"
         },
         {
           "num": 5,
           "idx": 18,
-          "name": "T5 90° L",
+          "name": "T5 90\u00b0 L",
           "severity": "heavy",
           "side": "in"
         },
         {
           "num": 6,
           "idx": 22,
-          "name": "T6 90° R",
+          "name": "T6 90\u00b0 R",
           "severity": "heavy",
           "side": "out"
         },
         {
           "num": 7,
           "idx": 25,
-          "name": "T7 90° R",
+          "name": "T7 90\u00b0 R",
           "severity": "heavy",
           "side": "out"
         },
         {
           "num": 8,
           "idx": 34,
-          "name": "T8 90° R",
+          "name": "T8 90\u00b0 R",
           "severity": "heavy",
           "side": "out"
         }
@@ -477,7 +4616,7 @@
         "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-RainbowRoad.png",
         "https://www.mariowiki.com/Ramp"
       ],
-      "lap_time_label": "16.5s–24.0s"
+      "lap_time_label": "16.5s\u201324.0s"
     }
   ]
 }
