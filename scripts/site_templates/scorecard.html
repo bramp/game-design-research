@@ -1,0 +1,309 @@
+<main class="content-col">
+  <div class="sc-wrap">
+    <nav class="breadcrumbs"><a href="../index.html">Catalog</a><span>/</span><a href="./index.html">point-and-click</a><span>/</span><span>Interactive Scorecard</span></nav>
+    <div class="sc-card">
+      <div class="sc-head-row">
+        <div>
+          <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.05em;color:var(--text-muted);font-weight:700;">100-Point BARS Methodology · <a href="./chapters/42_comparative_game_evaluation_scorecard.html">Chapter 16 Spec</a></div>
+          <h1>Point-and-Click Comparative Evaluation Scorecard</h1>
+          <p style="margin:0;color:var(--text-muted);font-size:0.9rem;">Rate any adventure title across 10 weighted pillars (30 sub-criteria, 0–5 scale), apply Red-Flag deductions, and compare live against 17 calibrated benchmarks.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button id="sc-new" type="button" class="sc-btn-sm">Reset Blank</button>
+          <button id="sc-save" type="button" class="sc-btn-sm sc-btn-pri">Save Title</button>
+        </div>
+      </div>
+      <div class="sc-meta-grid">
+        <label class="sc-label">Game Title<input id="sc-title" class="sc-input" type="text" value="My New Review Title"></label>
+        <label class="sc-label">Year<input id="sc-year" class="sc-input" type="number" value="2026"></label>
+        <label class="sc-label">Studio / Platform<input id="sc-dev" class="sc-input" type="text" placeholder="Indie Studio / PC"></label>
+        <label class="sc-label">Subgenre Weight Profile
+          <select id="sc-profile" class="sc-select">
+            <option value="balanced">Balanced (Default)</option>
+            <option value="classic">Classic Inventory</option>
+            <option value="deduction">Deduction Mystery</option>
+            <option value="narrative">Narrative Drama</option>
+            <option value="hybrid">Procedural / Time-Loop</option>
+          </select>
+        </label>
+      </div>
+      <div class="sc-toolbar">
+        <label style="color:var(--text-muted);">Load Preset: <select id="sc-preset" class="sc-select"></select></label>
+        <button id="sc-load-preset" type="button" class="sc-btn-sm">Load</button>
+        <span style="color:var(--border);">|</span>
+        <label style="color:var(--text-muted);">Saved Reviews: <select id="sc-saved" class="sc-select"><option value="">(None saved yet)</option></select></label>
+        <button id="sc-load-saved" type="button" class="sc-btn-sm">Open</button>
+        <button id="sc-del-saved" type="button" class="sc-btn-sm sc-btn-del">Delete</button>
+      </div>
+    </div>
+
+    <div class="sc-grid">
+      <div class="sc-sticky">
+        <section class="sc-card">
+          <div class="sc-head-row" style="align-items:center;">
+            <div>
+              <div style="font-size:0.74rem;text-transform:uppercase;letter-spacing:0.05em;color:var(--text-muted);font-weight:700;">Final Calibrated Score</div>
+              <div style="display:flex;align-items:baseline;gap:6px;"><span id="sc-final" class="sc-score-big">0.0</span><span style="color:var(--text-muted);font-size:0.9rem;">/ 100</span></div>
+            </div>
+            <div style="text-align:right;">
+              <span id="sc-tier" class="sc-tier">Tier D</span>
+              <div id="sc-tier-desc" style="font-size:0.76rem;color:var(--text-muted);margin-top:4px;">Systemic friction</div>
+            </div>
+          </div>
+          <div class="sc-kpis">
+            <div class="sc-kpi"><div id="sc-raw" class="sc-kpi-val">0.0</div><div class="sc-kpi-lbl">Raw Sum</div></div>
+            <div class="sc-kpi"><div id="sc-rf" class="sc-kpi-val" style="color:var(--sc-bad);">0</div><div class="sc-kpi-lbl">Red Flags</div></div>
+            <div class="sc-kpi"><div id="sc-mean" class="sc-kpi-val">0.00</div><div class="sc-kpi-lbl">Mean / 5</div></div>
+          </div>
+          <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border);">
+            <label class="sc-label">Compare Overlay Against:<select id="sc-compare" class="sc-select"></select></label>
+            <div class="sc-legend">
+              <span><span class="sc-swatch" style="background:var(--sc-c1);"></span><span id="sc-leg-cur">Current</span></span>
+              <span><span class="sc-swatch" style="background:var(--sc-c2);"></span><span id="sc-leg-ben">Benchmark</span></span>
+              <strong id="sc-delta" style="font-family:var(--font-mono);"></strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="sc-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <strong style="font-size:0.92rem;">10-Pillar Radar Profile</strong>
+            <span style="font-size:0.75rem;color:var(--text-muted);">0–5 scale</span>
+          </div>
+          <svg id="sc-radar" viewBox="0 0 380 340" class="sc-radar" role="img" aria-label="10-pillar comparison radar chart"></svg>
+        </section>
+
+        <section class="sc-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <strong style="font-size:0.92rem;">Pillar-by-Pillar Delta</strong>
+            <span style="font-size:0.75rem;color:var(--text-muted);">Current vs. Overlay</span>
+          </div>
+          <div id="sc-bars"></div>
+        </section>
+
+        <section class="sc-card">
+          <strong style="font-size:0.92rem;display:block;margin-bottom:8px;">Export Evaluation</strong>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button id="sc-copy-md" type="button" class="sc-btn-sm sc-btn-pri">Copy Markdown</button>
+            <button id="sc-dl-json" type="button" class="sc-btn-sm">Download JSON</button>
+            <button id="sc-dl-csv" type="button" class="sc-btn-sm">Download CSV</button>
+          </div>
+          <div id="sc-toast" class="sc-toast"></div>
+        </section>
+      </div>
+
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+          <h2 style="margin:0;font-size:1.1rem;">10 Craft &amp; Product Pillars (30 Sub-Criteria)</h2>
+          <div style="display:flex;gap:6px;">
+            <button id="sc-exp" type="button" class="sc-btn-sm">Expand All</button>
+            <button id="sc-col" type="button" class="sc-btn-sm">Collapse All</button>
+          </div>
+        </div>
+        <div id="sc-pillars"></div>
+
+        <section class="sc-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+            <div>
+              <h2 style="margin:0;font-size:1.05rem;">Critical Red-Flag Deductions</h2>
+              <div style="font-size:0.8rem;color:var(--text-muted);">Subtracted after weighted sum; capped at &minus;25 pts.</div>
+            </div>
+            <strong id="sc-rf-badge" style="font-family:var(--font-mono);font-size:0.86rem;">0 pts</strong>
+          </div>
+          <div id="sc-rfs"></div>
+        </section>
+
+        <section class="sc-card">
+          <h2 style="margin:0 0 10px;font-size:1.05rem;">Qualitative Synthesis Notes</h2>
+          <div class="sc-anchors">
+            <label class="sc-label">Top 3 Things That Worked<textarea id="sc-works" class="sc-textarea" rows="3" placeholder="e.g., Fair Three-Clue puzzles, fast-travel map…"></textarea></label>
+            <label class="sc-label">Top 3 Friction Points<textarea id="sc-fails" class="sc-textarea" rows="3" placeholder="e.g., Act 2 chokepoint, camouflaged hotspot…"></textarea></label>
+          </div>
+          <label class="sc-label">One Lesson Worth Stealing (PM Takeaway)<input id="sc-takeaway" class="sc-input" type="text" placeholder="Distill the sharpest lesson for future titles…"></label>
+        </section>
+
+        <section class="sc-card">
+          <h2 style="margin:0 0 4px;font-size:1.05rem;">17 Calibrated Historical Benchmarks</h2>
+          <p style="margin:0 0 10px;font-size:0.8rem;color:var(--text-muted);">Ranked live by active subgenre profile. Click any row to overlay on the radar chart.</p>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Calibrated benchmarks table" style="margin:0;">
+            <table class="sc-table">
+              <thead><tr><th style="text-align:left;">Title (Year)</th><th style="text-align:left;">Profile</th><th style="text-align:right;">RF</th><th style="text-align:right;">Score</th><th style="text-align:center;">Tier</th></tr></thead>
+              <tbody id="sc-lb"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </div>
+    <footer class="site-footer">
+      <a href="./index.html">Point-and-Click Monograph Index</a> · <a href="./chapters/42_comparative_game_evaluation_scorecard.html">Read Chapter 16 Methodology</a> · <a href="../index.html">Catalog</a>
+    </footer>
+  </div>
+</main>
+<script>
+(function () {
+  const WEIGHTS = {
+    balanced:[18,12,12,12,10,10,10,6,5,5],
+    classic:[20,14,13,12,10,10,9,5,3,4],
+    deduction:[24,12,9,12,10,8,10,5,5,5],
+    narrative:[8,8,20,13,9,12,16,5,5,4],
+    hybrid:[18,14,9,10,10,7,9,6,11,6],
+  };
+  const PLABELS = { balanced:"Balanced", classic:"Classic Inventory", deduction:"Deduction Mystery", narrative:"Narrative Drama", hybrid:"Procedural / Time-Loop" };
+  const PILLARS = [
+    { id:"P1", short:"Puzzles", name:"Puzzle Craft & Deductive Fairness", subs:["1a Problem-Before-Solution Signposting & Goal Clarity","1b Causal/Deductive Synthesis vs. Moon Logic","1c Multi-Clue Redundancy (Three-Clue Rule) & Aha! Payoff"], good:"5/5: Earned 'Of course!' epiphanies; fair Three-Clue redundancy (Obra Dinn, Day of the Tentacle).", bad:"1/5: Moon logic, retroactive clue spawning, or brute-force combination spraying." },
+    { id:"P2", short:"Pacing", name:"Spatial Pacing & Dependency Topology", subs:["2a Parallel Thread Width (3–5 Open Leads)","2b Act-Boundary Inventory & State Culling","2c Traversal Economy & Minimal Empty Backtracking"], good:"5/5: Open 3–5 concurrent leads, clean Act culling, fast-travel map (Day of the Tentacle, Foolish Mortals).", bad:"1/5: Single-lock cage syndrome, 20+ dead items, or empty screen-to-screen slog." },
+    { id:"P3", short:"Writing", name:"Writing, Humor/Tone & Character Voice", subs:["3a Distinct Character Voices & Tone Precision","3b Contextual Failure/Inspection Depth (No Bloat)","3c Non-Telegraphing Prose & Translation Durability"], good:"5/5: Unmistakable voices, earned wrong-item gags, subtle prose (Disco Elysium, Monkey Island, Grim Fandango).", bad:"1/5: Interchangeable NPCs, unlikeable protagonist, untranslatable puns, or hint-telegraphing barks." },
+    { id:"P4", short:"Art", name:"Visual Art Direction & Hotspot Readability", subs:["4a Aesthetic Cohesion & Human-Craft Identity","4b Figure-Ground Hotspot Separation","4c Staging, Silhouettes & Expressive Animation"], good:"5/5: Cohesive human-crafted style; interactive props pop naturally (Machinarium, Broken Sword, Foolish Mortals).", bad:"1/5: Clashing assets, smeared AI-upscaled textures, or camouflaged pixel hunts." },
+    { id:"P5", short:"UX/UI", name:"Interface, Input Parity & Hint Ergonomics", subs:["5a Verb/Cursor Economy & Low Click Friction","5b Progressive, Spoiler-Safe Diegetic Hint System","5c Cross-Platform Parity (Mouse/Pad/Touch/Deck)"], good:"5/5: Smart 1–2 verb cursor, hotspot toggle, escalating Hint Book (Return to MI, Foolish Mortals).", bad:"1/5: Tank controls, cryptic 15-verb guesswork, or broken console/touch ergonomics." },
+    { id:"P6", short:"Audio", name:"Audio Architecture, Voice & Dual-Coding", subs:["6a Musical Identity & Dynamic State Transitions","6b Voice Acting Direction (or Wordless Craft)","6c Tactile Foley & Visual Dual-Coding of Audio Clues"], good:"5/5: Dynamic leitmotifs, crisp directed human VO, dual-coded audio clues (Grim Fandango, Obra Dinn).", bad:"1/5: Repetitive loops, synthetic GenAI voices, or un-captioned audio-only gates." },
+    { id:"P7", short:"Narrative", name:"Narrative Architecture, Failure & Ending", subs:["7a First-30-Min Inciting Hook & Momentum","7b Respectful Failure Philosophy & Zero Soft-Locks","7c Act III Pacing & Earned Resolution"], good:"5/5: Hook lands early, respectful/deathless failure, rewarding finale (Unavowed, Lucy Dreaming).", bad:"1/5: Silent soft-locks, arbitrary trial-and-error death traps, or flat/broken ending." },
+    { id:"P8", short:"Tech/A11y", name:"Technical Polish, Save Hygiene & Accessibility", subs:["8a Stability, Skip/Fast-Walk & Save Slots","8b Multi-Distance Typography & Color/Hearing A11y","8c Localization Quality & Port Fidelity"], good:"5/5: Rock-solid saves, instant skips, 10-ft legible fonts, colorblind-safe clues (Blue Prince v1.7+).", bad:"1/5: Crashes, unskippable cutscenes, tiny fonts, or color-only puzzle blockers." },
+    { id:"P9", short:"Scope", name:"Scope Discipline, Density & Replay Value", subs:["9a Content-to-Runtime Density (No Padding)","9b Branching, Companions or Run Replayability","9c Price-to-Satisfaction Value Proposition"], good:"5/5: Tight zero-filler pacing plus rich replayability (Unavowed, Blue Prince).", bad:"1/5: Bloated filler stretching a thin premise or poor value-for-price." },
+    { id:"P10", short:"Hook", name:"Concept Hook & Genre Advancement", subs:["10a High-Concept Pitch & Capsule Clarity","10b Mechanical/Thematic Genre Advancement","10c Crossover Appeal Beyond Nostalgia"], good:"5/5: One-sentence hook, fresh structure, expands the audience (Obra Dinn, Disco Elysium, Blue Prince).", bad:"1/5: Derivative nostalgia clone indistinguishable from dozens of launches." },
+  ];
+  const RED_FLAGS = [
+    { id:"RF1", pts:10, name:"Undocumented Silent Soft-Lock / Unwinnable Save State", desc:"Critical item can be missed or wasted without warning, forcing a full restart." },
+    { id:"RF2", pts:5, name:"Trigger-Gated 'Runaway Syndrome' or Severe Pixel Hunting", desc:"Items stay invisible until unrelated dialogue fires or hide in camouflaged pixels." },
+    { id:"RF3", pts:4, name:"Unskippable Repeat Cutscenes / Slow Traversal / Loop Chore", desc:"Repeated unskippable dialogue, sluggish walks, or un-scrubbable loop re-clicking." },
+    { id:"RF4", pts:4, name:"Single-Sense Accessibility Hard-Lock", desc:"Critical puzzle demands un-captioned audio pitch or color discrimination alone." },
+    { id:"RF5", pts:5, name:"Jarring Shipped GenAI Slop, Hallucinated Logic, or Severe Bugs", desc:"Visible low-craft GenAI seams, broken live-LLM mystery testimony, or major crashes." },
+  ];
+  const BENCHMARKS = [
+    { id:"dott", title:"Day of the Tentacle", year:1993, dev:"LucasArts", profile:"classic", scores:[4.8,5.0,4.9,4.7,4.2,4.6,4.6,4.2,4.2,4.9], rf:[] },
+    { id:"fm", title:"Foolish Mortals", year:2025, dev:"Inklingwood Studios", profile:"classic", scores:[4.4,4.6,4.6,4.9,4.6,4.7,4.6,4.5,4.4,4.3], rf:[] },
+    { id:"od", title:"Return of the Obra Dinn", year:2018, dev:"Lucas Pope (3909)", profile:"deduction", scores:[5.0,4.4,4.2,4.8,4.0,4.8,4.6,4.1,4.5,5.0], rf:[] },
+    { id:"de", title:"Disco Elysium: The Final Cut", year:2019, dev:"ZA/UM", profile:"narrative", scores:[3.8,4.4,5.0,4.8,4.1,4.9,4.8,4.0,4.7,5.0], rf:[] },
+    { id:"smi", title:"The Secret of Monkey Island", year:1990, dev:"Lucasfilm Games", profile:"classic", scores:[4.5,4.6,4.9,4.3,4.1,4.5,4.7,3.8,4.0,5.0], rf:[] },
+    { id:"bp", title:"Blue Prince", year:2025, dev:"Dogubomb / Raw Fury", profile:"hybrid", scores:[4.6,4.3,4.2,4.7,4.1,4.2,4.3,3.9,4.8,5.0], rf:[] },
+    { id:"rtmi", title:"Return to Monkey Island", year:2022, dev:"Terrible Toybox", profile:"classic", scores:[4.2,4.3,4.6,4.1,4.9,4.6,4.0,4.7,4.2,4.0], rf:[] },
+    { id:"ld", title:"Lucy Dreaming", year:2022, dev:"Tall Story Games", profile:"classic", scores:[4.3,4.2,4.6,4.3,4.3,4.3,4.5,4.4,4.3,3.8], rf:[] },
+    { id:"mac", title:"Machinarium", year:2009, dev:"Amanita Design", profile:"classic", scores:[4.1,4.0,4.0,4.9,4.3,4.7,4.2,4.0,4.1,4.7], rf:[] },
+    { id:"una", title:"Unavowed", year:2018, dev:"Wadjet Eye Games", profile:"narrative", scores:[3.9,4.2,4.7,4.1,4.2,4.3,4.7,4.4,4.6,4.1], rf:[] },
+    { id:"bs1", title:"Broken Sword: Shadow of the Templars", year:1996, dev:"Revolution Software", profile:"classic", scores:[3.9,4.0,4.5,4.8,4.2,4.6,4.4,3.9,4.0,4.4], rf:[] },
+    { id:"gi", title:"The Case of the Golden Idol", year:2022, dev:"Color Gray Games", profile:"deduction", scores:[4.8,4.3,4.1,3.9,4.1,3.6,4.1,4.0,4.4,4.8], rf:[] },
+    { id:"gf", title:"Grim Fandango (1998 Orig.)", year:1998, dev:"LucasArts", profile:"classic", scores:[3.2,3.8,5.0,4.9,2.0,5.0,4.8,2.6,4.0,4.8], rf:["RF3"] },
+    { id:"tlj", title:"The Longest Journey", year:1999, dev:"Funcom", profile:"narrative", scores:[3.3,3.5,4.6,4.0,3.6,4.4,4.6,3.0,3.7,4.3], rf:["RF3"] },
+    { id:"dep", title:"Deponia", year:2012, dev:"Daedalic", profile:"classic", scores:[3.3,3.5,3.4,4.3,3.7,3.8,3.4,3.8,3.6,3.2], rf:[] },
+    { id:"run", title:"Runaway: A Road Adventure", year:2001, dev:"Pendulo Studios", profile:"classic", scores:[2.5,2.8,3.0,4.2,3.2,3.4,3.1,3.2,3.2,2.9], rf:["RF2"] },
+    { id:"sg", title:"Shadowgate", year:1987, dev:"ICOM Simulations", profile:"classic", scores:[3.2,3.0,3.2,3.6,2.8,3.0,2.6,2.5,3.2,4.2], rf:["RF1"] },
+  ];
+  const STORE_KEY = "gdr-saved-scorecards-v1";
+  const rfPts = Object.fromEntries(RED_FLAGS.map(r => [r.id, r.pts]));
+  const st = {
+    title:"My New Review Title", year:2026, dev:"", profile:"balanced", compareId:"fm",
+    subs:PILLARS.reduce((a,p)=>{a[p.id]=[3.5,3.5,3.5];return a;},{}),
+    rf:new Set(), notes:PILLARS.reduce((a,p)=>{a[p.id]="";return a;},{}),
+    works:"", fails:"", takeaway:"",
+  };
+  const $ = (id) => document.getElementById(id);
+  const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+  const esc = (s) => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c]));
+  const meansOf = (subs) => PILLARS.map(p => (subs[p.id][0]+subs[p.id][1]+subs[p.id][2])/3);
+  const calc = (ms, prof, rfs) => {
+    const w = WEIGHTS[prof];
+    const raw = ms.reduce((s,m,i)=>s+w[i]*(m/5),0);
+    const pen = Math.min(25, Array.from(rfs).reduce((s,id)=>s+(rfPts[id]||0),0));
+    return { raw, pen, final: Math.max(0, raw - pen) };
+  };
+  const tierOf = (s) => s>=90?["Tier S","Genre-defining masterwork","var(--sc-ok)"]:s>=80?["Tier A","Benchmark craft / essential","var(--sc-c1)"]:s>=70?["Tier B","Strong with localized friction","var(--accent)"]:s>=60?["Tier C","Flawed cult / curio","var(--sc-warn)"]:["Tier D","Systemic friction / postmortem","var(--sc-bad)"];
+  const toast = (m) => { const t=$("sc-toast"); t.textContent=m; clearTimeout(t._t); t._t=setTimeout(()=>t.textContent="",2600); };
+  const loadSaved = () => { try { return JSON.parse(localStorage.getItem(STORE_KEY)||"[]"); } catch { return []; } };
+  const refreshSaved = () => {
+    const list = loadSaved();
+    $("sc-saved").innerHTML = list.length ? list.map((it,i)=>`<option value="${i}">${esc(it.title)} (${it.year}) — ${it.final_score.toFixed(1)}</option>`).join("") : '<option value="">(None saved yet)</option>';
+  };
+  const renderRadar = (cm, bm) => {
+    const cx=190, cy=170, R=112, bc=css("--border")||"#aaa", tc=css("--text")||"#222", mc=css("--text-muted")||"#666", c1=css("--sc-c1")||"#1d4e89", c2=css("--sc-c2")||"#b45309";
+    const ang = (i) => -Math.PI/2 + i*2*Math.PI/10;
+    const pt = (i,v) => [cx+Math.cos(ang(i))*(v/5)*R, cy+Math.sin(ang(i))*(v/5)*R];
+    const poly = (vs) => vs.map((v,i)=>pt(i,v).map(n=>n.toFixed(1)).join(",")).join(" ");
+    let g="", ax="", lb="";
+    for(let r=1;r<=5;r++) g+=`<polygon points="${poly(Array(10).fill(r))}" fill="none" stroke="${bc}" stroke-width="${r===5?1.4:0.9}" stroke-dasharray="${r<5?'3,3':''}"/>`;
+    for(let i=0;i<10;i++){
+      const [x,y]=pt(i,5); ax+=`<line x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="${bc}" stroke-width="0.9"/>`;
+      const [lx,ly]=pt(i,6.28); const an=Math.abs(lx-cx)<12?"middle":(lx>cx?"start":"end");
+      lb+=`<text x="${lx.toFixed(1)}" y="${(ly+4).toFixed(1)}" text-anchor="${an}" fill="${tc}" font-size="12" font-weight="600">${PILLARS[i].short}</text>`;
+    }
+    const dots = cm.map((v,i)=>{ const [x,y]=pt(i,v); return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.2" fill="${c1}"/>`; }).join("");
+    $("sc-radar").innerHTML = `${g}${ax}<polygon points="${poly(bm)}" fill="${c2}" fill-opacity="0.16" stroke="${c2}" stroke-width="2" stroke-dasharray="5,3"/><polygon points="${poly(cm)}" fill="${c1}" fill-opacity="0.24" stroke="${c1}" stroke-width="2.4"/>${dots}${lb}<text x="${cx+4}" y="${cy-R*0.6+4}" fill="${mc}" font-size="11">3</text><text x="${cx+4}" y="${cy-R+12}" fill="${mc}" font-size="11">5</text>`;
+  };
+  const update = () => {
+    const ms = meansOf(st.subs), w = WEIGHTS[st.profile], cur = calc(ms, st.profile, st.rf);
+    const ben = BENCHMARKS.find(b=>b.id===st.compareId)||BENCHMARKS[0], br = calc(ben.scores, st.profile, ben.rf);
+    const [tl, td, tc] = tierOf(cur.final);
+    $("sc-final").textContent = cur.final.toFixed(1);
+    $("sc-raw").textContent = cur.raw.toFixed(1);
+    $("sc-rf").textContent = cur.pen ? `-${cur.pen}` : "0";
+    $("sc-rf-badge").textContent = cur.pen ? `-${cur.pen} pts` : "0 pts";
+    $("sc-mean").textContent = (ms.reduce((a,b)=>a+b,0)/10).toFixed(2);
+    $("sc-tier").textContent = tl; $("sc-tier").style.borderColor = tc; $("sc-tier").style.color = tc; $("sc-tier-desc").textContent = td;
+    $("sc-leg-cur").textContent = st.title || "Current"; $("sc-leg-ben").textContent = `${ben.title} (${ben.year})`;
+    const df = cur.final - br.final;
+    $("sc-delta").textContent = `${df>=0?"+":""}${df.toFixed(1)} vs ${br.final.toFixed(1)}`;
+    $("sc-delta").style.color = df>=0 ? "var(--sc-ok)" : "var(--sc-bad)";
+    PILLARS.forEach((p,i)=>{ $(`${p.id}-m`).textContent = `${ms[i].toFixed(2)}/5`; $(`${p.id}-p`).textContent = `${(w[i]*ms[i]/5).toFixed(1)}/${w[i]}`; });
+    renderRadar(ms, ben.scores);
+    $("sc-bars").innerHTML = PILLARS.map((p,i)=>{
+      const d=ms[i]-ben.scores[i], dc=d>0.04?"var(--sc-ok)":(d<-0.04?"var(--sc-bad)":"var(--text-muted)");
+      return `<div class="sc-bar-row"><div class="sc-bar-head"><span><strong>${p.id}</strong> ${p.short} (w${w[i]})</span><span style="font-family:var(--font-mono);">${ms[i].toFixed(1)} vs ${ben.scores[i].toFixed(1)} <strong style="color:${dc};">(${d>=0?"+":""}${d.toFixed(1)})</strong></span></div><div class="sc-bar-track"><div class="sc-bar-bench" style="width:${(ben.scores[i]/5)*100}%;"></div><div class="sc-bar-cur" style="width:${(ms[i]/5)*100}%;"></div></div></div>`;
+    }).join("");
+    const rows = BENCHMARKS.map(b=>({b,r:calc(b.scores,st.profile,b.rf)})).sort((a,b)=>b.r.final-a.r.final);
+    $("sc-lb").innerHTML = rows.map(({b,r})=>{
+      const [btl,,btc]=tierOf(r.final);
+      return `<tr class="${b.id===st.compareId?'sc-active':''}" data-bid="${b.id}"><td>${esc(b.title)} <span style="color:var(--text-muted);">(${b.year})</span></td><td style="color:var(--text-muted);">${PLABELS[b.profile]}</td><td style="text-align:right;font-family:var(--font-mono);color:var(--sc-bad);">${r.pen?'-'+r.pen:'0'}</td><td style="text-align:right;font-family:var(--font-mono);">${r.final.toFixed(1)}</td><td style="text-align:center;font-weight:700;color:${btc};">${btl.replace("Tier ","")}</td></tr>`;
+    }).join("");
+    $("sc-lb").querySelectorAll("tr[data-bid]").forEach(tr=>tr.addEventListener("click",()=>{ st.compareId=tr.dataset.bid; $("sc-compare").value=st.compareId; update(); }));
+  };
+  window.__rerenderScorecard = update;
+
+  $("sc-preset").innerHTML = BENCHMARKS.map(b=>`<option value="${b.id}">${esc(b.title)} (${b.year})</option>`).join("");
+  $("sc-compare").innerHTML = BENCHMARKS.map(b=>`<option value="${b.id}">${esc(b.title)} (${b.year})</option>`).join("");
+  $("sc-compare").value = st.compareId;
+  refreshSaved();
+
+  $("sc-pillars").innerHTML = PILLARS.map((p,i)=>`<details class="sc-pillar" ${i<2?"open":""}><summary><span><code style="color:var(--accent);margin-right:6px;">${p.id}</code>${esc(p.name)}</span><span style="font-family:var(--font-mono);font-size:0.8rem;"><span id="${p.id}-m" style="color:var(--text-muted);margin-right:8px;">3.50/5</span><span id="${p.id}-p">0/0</span></span></summary><div class="sc-pillar-body"><div class="sc-anchors"><div class="sc-anchor-box"><strong style="color:var(--sc-ok);">Works:</strong> ${esc(p.good)}</div><div class="sc-anchor-box"><strong style="color:var(--sc-bad);">Fails:</strong> ${esc(p.bad)}</div></div>${p.subs.map((lb,si)=>`<div class="sc-sub-row"><label for="${p.id}-s${si}">${esc(lb)}</label><div class="sc-slider-wrap"><input id="${p.id}-s${si}" data-pid="${p.id}" data-si="${si}" type="range" min="0" max="5" step="0.5" value="${st.subs[p.id][si]}"><span id="${p.id}-sv${si}" style="width:28px;text-align:right;font-family:var(--font-mono);font-weight:700;">${st.subs[p.id][si].toFixed(1)}</span></div></div>`).join("")}<input id="${p.id}-n" data-npid="${p.id}" class="sc-input" style="width:100%;margin-top:6px;font-size:0.8rem;" type="text" placeholder="Notes: what worked / what didn't in ${p.short.toLowerCase()}…"></div></details>`).join("");
+  $("sc-pillars").querySelectorAll('input[type="range"]').forEach(el=>el.addEventListener("input",()=>{ const p=el.dataset.pid, s=Number(el.dataset.si); st.subs[p][s]=parseFloat(el.value); $(`${p}-sv${s}`).textContent=st.subs[p][s].toFixed(1); update(); }));
+  $("sc-pillars").querySelectorAll("input[data-npid]").forEach(el=>el.addEventListener("input",()=>{ st.notes[el.dataset.npid]=el.value; }));
+
+  $("sc-rfs").innerHTML = RED_FLAGS.map(r=>`<label class="sc-rf-item"><input type="checkbox" data-rf="${r.id}"><div style="flex:1;"><div style="display:flex;justify-content:space-between;gap:8px;font-weight:600;"><span><code>${r.id}</code> — ${esc(r.name)}</span><span style="color:var(--sc-bad);font-family:var(--font-mono);">&minus;${r.pts} pts</span></div><div style="color:var(--text-muted);font-size:0.77rem;">${esc(r.desc)}</div></div></label>`).join("");
+  $("sc-rfs").querySelectorAll("input[data-rf]").forEach(el=>el.addEventListener("change",()=>{ if(el.checked) st.rf.add(el.dataset.rf); else st.rf.delete(el.dataset.rf); update(); }));
+
+  const sync = () => {
+    $("sc-title").value=st.title; $("sc-year").value=st.year; $("sc-dev").value=st.dev; $("sc-profile").value=st.profile;
+    $("sc-works").value=st.works; $("sc-fails").value=st.fails; $("sc-takeaway").value=st.takeaway;
+    PILLARS.forEach(p=>{ p.subs.forEach((_,si)=>{ $(`${p.id}-s${si}`).value=st.subs[p.id][si]; $(`${p.id}-sv${si}`).textContent=st.subs[p.id][si].toFixed(1); }); $(`${p.id}-n`).value=st.notes[p.id]||""; });
+    $("sc-rfs").querySelectorAll("input[data-rf]").forEach(el=>{ el.checked=st.rf.has(el.dataset.rf); });
+    update();
+  };
+  const rec = () => {
+    const ms=meansOf(st.subs), tot=calc(ms,st.profile,st.rf);
+    return { schema_version:1, title:st.title, year:Number(st.year)||2026, developer:st.dev, evaluated_at:new Date().toISOString().slice(0,10), profile:st.profile, sub_scores:JSON.parse(JSON.stringify(st.subs)), red_flags:Array.from(st.rf), notes:{...st.notes}, summary:{works:st.works,fails:st.fails,takeaway:st.takeaway}, raw_score:Number(tot.raw.toFixed(1)), penalty:tot.pen, final_score:Number(tot.final.toFixed(1)), tier:tierOf(tot.final)[0].replace("Tier ","") };
+  };
+  const dl = (n,c,m) => { const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([c],{type:m})); a.download=n; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),500); };
+
+  $("sc-title").addEventListener("input",e=>{st.title=e.target.value;update();});
+  $("sc-year").addEventListener("input",e=>{st.year=e.target.value;});
+  $("sc-dev").addEventListener("input",e=>{st.dev=e.target.value;});
+  $("sc-profile").addEventListener("change",e=>{st.profile=e.target.value;update();});
+  $("sc-compare").addEventListener("change",e=>{st.compareId=e.target.value;update();});
+  $("sc-works").addEventListener("input",e=>{st.works=e.target.value;});
+  $("sc-fails").addEventListener("input",e=>{st.fails=e.target.value;});
+  $("sc-takeaway").addEventListener("input",e=>{st.takeaway=e.target.value;});
+  $("sc-exp").addEventListener("click",()=>document.querySelectorAll(".sc-pillar").forEach(d=>d.open=true));
+  $("sc-col").addEventListener("click",()=>document.querySelectorAll(".sc-pillar").forEach(d=>d.open=false));
+  $("sc-new").addEventListener("click",()=>{ st.title="Untitled Adventure";st.year=2026;st.dev="";st.profile="balanced";PILLARS.forEach(p=>{st.subs[p.id]=[3,3,3];st.notes[p.id]="";});st.rf.clear();st.works="";st.fails="";st.takeaway="";sync();toast("Reset to blank 3.0 baseline."); });
+  $("sc-load-preset").addEventListener("click",()=>{ const b=BENCHMARKS.find(x=>x.id===$("sc-preset").value); if(!b)return; st.title=b.title;st.year=b.year;st.dev=b.dev;st.profile=b.profile;PILLARS.forEach((p,i)=>{st.subs[p.id]=[b.scores[i],b.scores[i],b.scores[i]];st.notes[p.id]="";});st.rf=new Set(b.rf);sync();toast(`Loaded preset: ${b.title}`); });
+  $("sc-save").addEventListener("click",()=>{ const r=rec(), list=loadSaved(), i=list.findIndex(x=>x.title===r.title&&x.year===r.year); if(i>=0)list[i]=r; else list.push(r); localStorage.setItem(STORE_KEY,JSON.stringify(list)); refreshSaved(); toast(`Saved "${r.title}" (${r.final_score.toFixed(1)}).`); });
+  $("sc-load-saved").addEventListener("click",()=>{ const r=loadSaved()[Number($("sc-saved").value)]; if(!r)return; st.title=r.title;st.year=r.year;st.dev=r.developer||"";st.profile=r.profile||"balanced";st.subs=JSON.parse(JSON.stringify(r.sub_scores));st.rf=new Set(r.red_flags||[]);st.notes={...(r.notes||{})};st.works=r.summary?.works||"";st.fails=r.summary?.fails||"";st.takeaway=r.summary?.takeaway||"";sync();toast(`Opened "${r.title}".`); });
+  $("sc-del-saved").addEventListener("click",()=>{ const list=loadSaved(), i=Number($("sc-saved").value); if(isNaN(i)||!list[i])return; const nm=list[i].title; list.splice(i,1); localStorage.setItem(STORE_KEY,JSON.stringify(list)); refreshSaved(); toast(`Deleted "${nm}".`); });
+  $("sc-copy-md").addEventListener("click",async()=>{
+    const r=rec(), w=WEIGHTS[r.profile], ms=meansOf(r.sub_scores);
+    const rows=PILLARS.map((p,i)=>`| ${p.id} ${p.name} | ${r.sub_scores[p.id].map(x=>x.toFixed(1)).join(" | ")} | ${ms[i].toFixed(2)} | ${w[i]} | ${(w[i]*ms[i]/5).toFixed(1)} | ${(r.notes[p.id]||"").replace(/\|/g,"\\|")} |`).join("\n");
+    const md=`# Game Evaluation Scorecard: ${r.title} (${r.year})\n\n- **Studio / Platform:** ${r.developer||"—"}\n- **Profile:** ${PLABELS[r.profile]} · **Evaluated:** ${r.evaluated_at}\n- **Raw:** ${r.raw_score.toFixed(1)} · **Red Flags:** ${r.red_flags.length?r.red_flags.join(", "):"None"} (-${r.penalty}) · **Final:** **${r.final_score.toFixed(1)} / 100 (Tier ${r.tier})**\n\n| Pillar | Sub-1 | Sub-2 | Sub-3 | Mean | Weight | Pts | Notes |\n| :--- | :-: | :-: | :-: | :-: | :-: | :-: | :--- |\n${rows}\n\n- **What Worked:** ${r.summary.works||"—"}\n- **Friction Points:** ${r.summary.fails||"—"}\n- **PM Takeaway:** ${r.summary.takeaway||"—"}\n`;
+    try { await navigator.clipboard.writeText(md); toast("Copied Markdown scorecard."); } catch { dl("scorecard.md",md,"text/markdown"); toast("Downloaded scorecard.md."); }
+  });
+  $("sc-dl-json").addEventListener("click",()=>{ const r=rec(), s=(r.title||"scorecard").toLowerCase().replace(/[^a-z0-9]+/g,"_"); dl(`${s}_scorecard.json`,JSON.stringify(r,null,2),"application/json"); toast("Downloaded JSON."); });
+  $("sc-dl-csv").addEventListener("click",()=>{ const r=rec(), ms=meansOf(r.sub_scores), w=WEIGHTS[r.profile], q=v=>`"${String(v).replace(/"/g,'""')}"`; const body=PILLARS.map((p,i)=>[q(r.title),r.year,r.profile,p.id,...r.sub_scores[p.id],ms[i].toFixed(2),w[i],(w[i]*ms[i]/5).toFixed(2),q(r.notes[p.id]||"")].join(",")).join("\n"); const s=(r.title||"scorecard").toLowerCase().replace(/[^a-z0-9]+/g,"_"); dl(`${s}_scorecard.csv`,"Title,Year,Profile,Pillar,Sub1,Sub2,Sub3,Mean,Weight,WeightedPts,Notes\n"+body+"\n","text/csv"); toast("Downloaded CSV."); });
+  update();
+})();
+</script>
