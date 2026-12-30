@@ -15,8 +15,10 @@ import json
 import math
 import re
 import shutil
+import subprocess
 import sys
 import xml.etree.ElementTree as ET
+from datetime import datetime
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -26,7 +28,12 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 TOPICS_DIR = REPO_ROOT / "topics"
 REPO_URL = "https://github.com/bramp/game-design-research"
 SITE_BASE_URL = "https://bramp.net/game-design-research/"
+SITE_NAME = "Video Game Design Research"
+AUTHOR_NAME = "Andrew Brampton"
 SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
+W3C_DATETIME_RE = re.compile(
+    r"^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:\d{2}))?$"
+)
 
 INLINE_MATH_RE = re.compile(r"(?<!\\)\$(?!\s)([^$\n]*[\\_^=][^$\n]*?)(?<!\s)(?<!\\)\$")
 FENCE_START_RE = re.compile(r"^```(\S*)\s*$")
@@ -2805,11 +2812,199 @@ GA4_HEAD_SNIPPET = f"""<!-- Google tag (gtag.js) -->
   </script>"""
 
 
+_CITATION_PAREN_RE = re.compile(
+    r"\s*\((?:[^()\[\]]*\[[^\]]+\]\(https?://(?:[^()]|\([^()]*\))+\)[^()\[\]]*(?:[;,]\s*)?)+\)"
+)
+_MD_LINK_NESTED_RE = re.compile(r"\[([^\]]+)\]\((?:[^()]|\([^()]*\))+\)")
+_THESIS_PREFIX_RE = re.compile(
+    r"^(?:Executive\s+Thesis|Core\s+Thesis|Thesis\s+Statement|Thesis\s+Position|Thesis|Instrument\s+Purpose)\s*[:.]\s*",
+    re.IGNORECASE,
+)
+_SKIP_DESC_PREFIX_RE = re.compile(
+    r"^(?:\[!(?:NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]|"
+    r"Verified\s+YouTube\s+References|"
+    r"Re-?read\s+(?:primary\s+)?corpus|"
+    r"Primary\s+(?:source\s+)?corpus|"
+    r"Disclaimer\b|"
+    r"Cross-?Reference\s*(?:&|and)\s*Scope|"
+    r"Edition\s+Note\b|"
+    r"Version\s*(?:&|and)\s*Geography\s+Clarification)",
+    re.IGNORECASE,
+)
+
+
+def _md_to_clean_prose(text: str) -> str:
+    s = re.sub(r"```.*?```", " ", text, flags=re.DOTALL)
+    s = re.sub(r"!\[[^\]]*\]\([^)]+\)", "", s)
+    s = _MD_LINK_NESTED_RE.sub(r"\1", s)
+    s = re.sub(r"<https?://[^>]+>", "", s)
+    s = re.sub(r"\*\*\*([^*]+)\*\*\*", r"\1", s)
+    s = re.sub(r"\*\*((?:(?!\*\*).)+)\*\*", r"\1", s)
+    s = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"\1", s)
+    s = re.sub(r"`([^`]+)`", r"\1", s)
+    s = s.replace(r"\$", "$")
+    s = re.sub(r"\s*\(\s*\)", "", s)
+    s = re.sub(r"\s+([,.;:!?])", r"\1", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _truncate_description(text: str, max_len: int = 160) -> str:
+    cleaned = re.sub(r"\s+", " ", text).strip()
+    cleaned = re.sub(r"\s+([,.;:!?])", r"\1", cleaned)
+    if not cleaned:
+        return ""
+    if len(cleaned) <= max_len:
+        return cleaned
+    # Prefer a complete first sentence (skipping common abbreviations like "vs.") within 180 chars.
+    for m in re.finditer(r"[.!?](?:\s|$)", cleaned):
+        end = m.end()
+        if end < 55:
+            continue
+        if end > 181:
+            break
+        cand = cleaned[:end].strip()
+        if re.search(r"\b(?:vs|e\.g|i\.e|etc|Mr|Mrs|Ms|Dr|St|No|Ch|Fig|Ep)\.$", cand, re.IGNORECASE):
+            continue
+        if cand.count("(") == cand.count(")"):
+            return cand
+    cut = cleaned[: max_len - 1].rsplit(" ", 1)[0].rstrip(",;:-–—(")
+    return f"{cut}…"
+
+
+def extract_chapter_description(raw_md: str, fallback: str) -> str:
+    """Extract a concise plain-text description from the opening thesis or prose paragraph."""
+    lines = strip_nav_bars(raw_md).splitlines()
+    in_fence = False
+    skip_quote_block = False
+    para_lines: list[str] = []
+
+    def _flush_candidate() -> str | None:
+        if not para_lines:
+            return None
+        raw_joined = " ".join(para_lines)
+        para_lines.clear()
+        if raw_joined.count("](http") >= 4 and len(raw_joined.split()) < 160:
+            return None
+        if re.match(r"^(?:\[!(?:NOTE|TIP|IMPORTANT|WARNING|CAUTION)\])", raw_joined.strip(), re.IGNORECASE):
+            return None
+        joined = _CITATION_PAREN_RE.sub("", raw_joined)
+        plain = _md_to_clean_prose(joined)
+        if _SKIP_DESC_PREFIX_RE.match(plain):
+            return None
+        plain = _THESIS_PREFIX_RE.sub("", plain).strip()
+        if len(plain) >= 55:
+            return _truncate_description(plain)
+        return None
+
+    for line in lines:
+        st = line.strip()
+        if FENCE_START_RE.match(st):
+            cand = _flush_candidate()
+            if cand:
+                return cand
+            in_fence = not in_fence
+            continue
+        if in_fence:
+            continue
+        if not st:
+            skip_quote_block = False
+            cand = _flush_candidate()
+            if cand:
+                return cand
+            continue
+        if st.startswith(">"):
+            inner = st.lstrip(">").strip()
+            if not para_lines and re.match(r"^\[!(?:NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]", inner, re.IGNORECASE):
+                skip_quote_block = True
+                continue
+            if skip_quote_block:
+                continue
+            if inner:
+                para_lines.append(inner)
+            continue
+        skip_quote_block = False
+        if (
+            ATX_HEADING_RE.match(st)
+            or HR_RE.match(st)
+            or IMG_ONLY_RE.match(st)
+            or st.startswith("|")
+            or st.startswith("$$")
+            or UL_RE.match(st)
+            or OL_RE.match(st)
+        ):
+            cand = _flush_candidate()
+            if cand:
+                return cand
+            continue
+        if not para_lines and CAPTION_ONLY_RE.match(st):
+            continue
+        para_lines.append(st)
+
+    cand = _flush_candidate()
+    if cand:
+        return cand
+    return _truncate_description(fallback)
+
+
+def _load_git_lastmods(repo_root: Path = REPO_ROOT) -> dict[str, datetime]:
+    """Return latest git committer timestamp per repo-relative POSIX path."""
+    try:
+        res = subprocess.run(
+            ["git", "-c", "core.quotepath=false", "log", "--format=%x1e%cI", "--name-only"],
+            cwd=repo_root,
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+    except (OSError, subprocess.CalledProcessError) as exc:
+        print(f"WARNING: unable to read git history for sitemap lastmod ({exc})", file=sys.stderr)
+        return {}
+    lastmods: dict[str, datetime] = {}
+    for block in res.stdout.split("\x1e"):
+        block = block.strip()
+        if not block:
+            continue
+        lines = block.splitlines()
+        try:
+            ts = datetime.fromisoformat(lines[0].strip())
+        except ValueError:
+            continue
+        for line in lines[1:]:
+            rel = line.strip()
+            if rel and rel not in lastmods:
+                lastmods[rel] = ts
+    return lastmods
+
+
+def _max_lastmod(
+    paths: list[Path],
+    git_lastmods: dict[str, datetime],
+    repo_root: Path = REPO_ROOT,
+) -> str | None:
+    root_resolved = repo_root.resolve()
+    dates: list[datetime] = []
+    for p in paths:
+        try:
+            rel = p.resolve().relative_to(root_resolved).as_posix()
+        except ValueError:
+            continue
+        dt = git_lastmods.get(rel)
+        if dt is not None:
+            dates.append(dt)
+    if not dates:
+        return None
+    return max(dates).isoformat()
+
+
 def page_shell(
     *,
     title: str,
     rel_root: str,
     body_html: str,
+    description: str = "",
+    canonical_url: str = "",
+    og_type: str = "website",
+    json_ld: dict | None = None,
     layout_class: str = "",
     sidebar_html: str = "",
     toc_html: str = "",
@@ -2837,6 +3032,31 @@ window.__mermaid = mermaid;
 if (window.__rerenderMermaid) window.__rerenderMermaid();
 </script>"""
 
+    seo_head_lines: list[str] = []
+    esc_title = html.escape(title, quote=True)
+    esc_site_name = html.escape(SITE_NAME, quote=True)
+    if description:
+        esc_desc = html.escape(description, quote=True)
+        seo_head_lines.append(f'  <meta name="description" content="{esc_desc}">')
+    if canonical_url:
+        esc_url = html.escape(canonical_url, quote=True)
+        seo_head_lines.append(f'  <link rel="canonical" href="{esc_url}">')
+    seo_head_lines.append(f'  <meta property="og:type" content="{html.escape(og_type, quote=True)}">')
+    seo_head_lines.append(f'  <meta property="og:site_name" content="{esc_site_name}">')
+    seo_head_lines.append(f'  <meta property="og:title" content="{esc_title}">')
+    if description:
+        seo_head_lines.append(f'  <meta property="og:description" content="{html.escape(description, quote=True)}">')
+    if canonical_url:
+        seo_head_lines.append(f'  <meta property="og:url" content="{html.escape(canonical_url, quote=True)}">')
+    seo_head_lines.append('  <meta name="twitter:card" content="summary">')
+    seo_head_lines.append(f'  <meta name="twitter:title" content="{esc_title}">')
+    if description:
+        seo_head_lines.append(f'  <meta name="twitter:description" content="{html.escape(description, quote=True)}">')
+    if json_ld is not None:
+        json_ld_str = json.dumps(json_ld, indent=2, ensure_ascii=False).replace("</", r"<\/")
+        seo_head_lines.append(f'  <script type="application/ld+json">\n{json_ld_str}\n  </script>')
+    seo_head_block = "\n".join(seo_head_lines)
+
     menu_btn = (
         f'<button id="menu-toggle" class="icon-btn" type="button" aria-label="Toggle chapter menu" aria-expanded="false" aria-controls="sidebar">{SVG_MENU}<span class="btn-label">Menu</span></button>'
         if sidebar_html
@@ -2861,6 +3081,7 @@ if (window.__rerenderMermaid) window.__rerenderMermaid();
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
   <title>{html.escape(title)}</title>
+{seo_head_block}
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c2610c'/%3E%3Crect x='5' y='10' width='22' height='12' rx='4' fill='none' stroke='%23ffffff' stroke-width='2.2'/%3E%3Cline x1='9' y1='16' x2='13' y2='16' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='round'/%3E%3Cline x1='11' y1='14' x2='11' y2='18' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='19' cy='15' r='1.3' fill='%23ffffff'/%3E%3Ccircle cx='22' cy='17' r='1.3' fill='%23ffffff'/%3E%3C/svg%3E">
   {THEME_INIT_SCRIPT}
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -3293,7 +3514,34 @@ def build_scorecard_page(
     *,
     has_publishing_playbook: bool = False,
     book_downloads: dict | None = None,
+    lastmod: str | None = None,
 ) -> None:
+    slug = meta.get("slug", "point-and-click")
+    sc_url = f"{SITE_BASE_URL}{slug}/scorecard.html"
+    topic_url = f"{SITE_BASE_URL}{slug}/"
+    sc_title = f'Interactive 100-Pt Evaluation Scorecard — {meta["title"]}'
+    sc_desc = (
+        "Rate any point-and-click adventure title across 10 weighted pillars "
+        "(30 sub-criteria, 0–5 scale), apply Red-Flag deductions, and compare "
+        "live against 17 calibrated benchmarks."
+    )
+    sc_ld: dict = {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": sc_title,
+        "description": sc_desc,
+        "url": sc_url,
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "Any",
+        "author": {"@type": "Person", "name": AUTHOR_NAME},
+        "isPartOf": {
+            "@type": "Book",
+            "name": meta["title"],
+            "url": topic_url,
+        },
+    }
+    if lastmod:
+        sc_ld["dateModified"] = lastmod
     sidebar_html = build_sidebar(
         meta,
         "__scorecard__",
@@ -3302,15 +3550,19 @@ def build_scorecard_page(
         book_downloads=book_downloads,
     )
     out_html = page_shell(
-        title=f'Interactive 100-Pt Evaluation Scorecard — {meta["title"]}',
+        title=sc_title,
         rel_root="../",
         body_html=SCORECARD_BODY,
+        description=sc_desc,
+        canonical_url=sc_url,
+        og_type="website",
+        json_ld=sc_ld,
         layout_class="no-toc",
         sidebar_html=sidebar_html,
         search_index_rel="./search-index.json",
         site_base_rel="./",
         scorecard_href="./scorecard.html",
-        topic_slug=meta.get("slug", "point-and-click"),
+        topic_slug=slug,
     )
     (t_out / "scorecard.html").write_text(out_html, encoding="utf-8")
 
@@ -4138,7 +4390,33 @@ def build_tracks_atlas_page(
     *,
     has_publishing_playbook: bool = False,
     book_downloads: dict | None = None,
+    lastmod: str | None = None,
 ) -> None:
+    slug = meta.get("slug", "top-down-racing")
+    ta_url = f"{SITE_BASE_URL}{slug}/tracks.html"
+    topic_url = f"{SITE_BASE_URL}{slug}/"
+    ta_title = f'Interactive F1 Track Atlas — {meta["title"]}'
+    ta_desc = (
+        "Explore and filter canonical top-down racing circuit layouts across eras "
+        "from 1974–2026, inspect geometry metrics, and open tracks in the spline editor."
+    )
+    ta_ld: dict = {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": ta_title,
+        "description": ta_desc,
+        "url": ta_url,
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "Any",
+        "author": {"@type": "Person", "name": AUTHOR_NAME},
+        "isPartOf": {
+            "@type": "Book",
+            "name": meta["title"],
+            "url": topic_url,
+        },
+    }
+    if lastmod:
+        ta_ld["dateModified"] = lastmod
     tracks_dir = td / "tracks"
     if tracks_dir.is_dir():
         raw_json = json.dumps(load_tracks_data(tracks_dir), ensure_ascii=False)
@@ -4156,15 +4434,19 @@ def build_tracks_atlas_page(
         book_downloads=book_downloads,
     )
     out_html = page_shell(
-        title=f'Interactive F1 Track Atlas — {meta["title"]}',
+        title=ta_title,
         rel_root="../",
         body_html=body_html,
+        description=ta_desc,
+        canonical_url=ta_url,
+        og_type="website",
+        json_ld=ta_ld,
         layout_class="no-toc",
         sidebar_html=sidebar_html,
         search_index_rel="./search-index.json",
         site_base_rel="./",
         scorecard_href="./tracks.html",
-        topic_slug=meta.get("slug", "top-down-racing"),
+        topic_slug=slug,
         tool_label="Track Atlas",
     )
     (t_out / "tracks.html").write_text(out_html, encoding="utf-8")
@@ -5299,7 +5581,33 @@ def build_track_editor_page(
     *,
     has_publishing_playbook: bool = False,
     book_downloads: dict | None = None,
+    lastmod: str | None = None,
 ) -> None:
+    slug = meta.get("slug", "top-down-racing")
+    te_url = f"{SITE_BASE_URL}{slug}/track-editor.html"
+    topic_url = f"{SITE_BASE_URL}{slug}/"
+    te_title = f'Interactive Track Spline Editor — {meta["title"]}'
+    te_desc = (
+        "Interactive browser-based spline editor for tracing and refining top-down "
+        "racing circuit centerlines against source reference overlays."
+    )
+    te_ld: dict = {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": te_title,
+        "description": te_desc,
+        "url": te_url,
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "Any",
+        "author": {"@type": "Person", "name": AUTHOR_NAME},
+        "isPartOf": {
+            "@type": "Book",
+            "name": meta["title"],
+            "url": topic_url,
+        },
+    }
+    if lastmod:
+        te_ld["dateModified"] = lastmod
     tracks_dir = td / "tracks"
     bundles = load_game_bundles(tracks_dir)
     payload = {
@@ -5318,15 +5626,19 @@ def build_track_editor_page(
         book_downloads=book_downloads,
     )
     out_html = page_shell(
-        title=f'Interactive Track Spline Editor — {meta["title"]}',
+        title=te_title,
         rel_root="../",
         body_html=body_html,
+        description=te_desc,
+        canonical_url=te_url,
+        og_type="website",
+        json_ld=te_ld,
         layout_class="no-toc",
         sidebar_html=sidebar_html,
         search_index_rel="./search-index.json",
         site_base_rel="./",
         scorecard_href="./tracks.html",
-        topic_slug=meta.get("slug", "top-down-racing"),
+        topic_slug=slug,
         tool_label="Track Atlas",
     )
     (t_out / "track-editor.html").write_text(out_html, encoding="utf-8")
@@ -5389,6 +5701,11 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
     total_pages = 0
     total_chapters_all = 0
     total_shots_all = 0
+    git_lastmods = _load_git_lastmods(REPO_ROOT)
+    page_lastmods: dict[str, str] = {}
+    all_root_source_paths: list[Path] = []
+    if (REPO_ROOT / "README.md").exists():
+        all_root_source_paths.append(REPO_ROOT / "README.md")
 
     for td in topic_dirs:
         slug = td.name
@@ -5570,10 +5887,38 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
             )
             toc_html = build_toc(toc_entries)
             layout_cls = "" if toc_entries else "no-toc"
+            ch_url = f"{SITE_BASE_URL}{slug}/chapters/{stem}.html"
+            topic_url = f"{SITE_BASE_URL}{slug}/"
+            ch_lastmod = _max_lastmod([src_md], git_lastmods)
+            if ch_lastmod:
+                page_lastmods[ch_url] = ch_lastmod
+            ch_desc = extract_chapter_description(raw, fallback=f'{ch["title"]} — {meta["title"]}')
+            ch_ld: dict = {
+                "@context": "https://schema.org",
+                "@type": "Article",
+                "headline": ch["title"],
+                "description": ch_desc,
+                "url": ch_url,
+                "author": {"@type": "Person", "name": AUTHOR_NAME},
+                "inLanguage": "en",
+                "wordCount": wc,
+                "articleSection": part_title,
+                "isPartOf": {
+                    "@type": "Book",
+                    "name": meta["title"],
+                    "url": topic_url,
+                },
+            }
+            if ch_lastmod:
+                ch_ld["dateModified"] = ch_lastmod
             out_html = page_shell(
                 title=f'{ch["title"]} — {meta["title"]}',
                 rel_root="../../",
                 body_html=main_html,
+                description=ch_desc,
+                canonical_url=ch_url,
+                og_type="article",
+                json_ld=ch_ld,
                 layout_class=layout_cls,
                 sidebar_html=sidebar_html,
                 toc_html=toc_html,
@@ -5590,15 +5935,29 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
 
         (t_out / "search-index.json").write_text(json.dumps(search_docs, ensure_ascii=False), encoding="utf-8")
         if slug == "point-and-click":
+            sc_spec = td / "chapters" / "42_comparative_game_evaluation_scorecard.md"
+            sc_lastmod = _max_lastmod([sc_spec], git_lastmods)
+            if sc_lastmod:
+                page_lastmods[f"{SITE_BASE_URL}{slug}/scorecard.html"] = sc_lastmod
             build_scorecard_page(
                 t_out,
                 meta,
                 has_publishing_playbook=has_publishing_playbook,
                 book_downloads=book_dl,
+                lastmod=sc_lastmod,
             )
             total_pages += 1
         elif has_tracks:
+            track_sources: list[Path] = []
+            track_spec = td / "chapters" / "34_modern_track_layout_atlas_and_ideal_track_blueprint.md"
+            if track_spec.exists():
+                track_sources.append(track_spec)
             if (td / "tracks").is_dir():
+                track_sources.extend(sorted((td / "tracks").glob("*.json")))
+                tracks_lastmod = _max_lastmod(track_sources, git_lastmods)
+                if tracks_lastmod:
+                    page_lastmods[f"{SITE_BASE_URL}{slug}/tracks.html"] = tracks_lastmod
+                    page_lastmods[f"{SITE_BASE_URL}{slug}/track-editor.html"] = tracks_lastmod
                 shutil.copytree(td / "tracks", t_out / "tracks")
                 assembled = load_tracks_data(td / "tracks")
                 (t_out / "tracks_data.json").write_text(
@@ -5606,17 +5965,37 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
                     encoding="utf-8",
                 )
                 build_tracks_atlas_page(
-                    t_out, meta, td, has_publishing_playbook=has_publishing_playbook, book_downloads=book_dl
+                    t_out,
+                    meta,
+                    td,
+                    has_publishing_playbook=has_publishing_playbook,
+                    book_downloads=book_dl,
+                    lastmod=tracks_lastmod,
                 )
                 total_pages += 1
                 build_track_editor_page(
-                    t_out, meta, td, has_publishing_playbook=has_publishing_playbook, book_downloads=book_dl
+                    t_out,
+                    meta,
+                    td,
+                    has_publishing_playbook=has_publishing_playbook,
+                    book_downloads=book_dl,
+                    lastmod=tracks_lastmod,
                 )
                 total_pages += 1
             else:
+                if (td / "tracks_data.json").exists():
+                    track_sources.append(td / "tracks_data.json")
+                tracks_lastmod = _max_lastmod(track_sources, git_lastmods)
+                if tracks_lastmod:
+                    page_lastmods[f"{SITE_BASE_URL}{slug}/tracks.html"] = tracks_lastmod
                 shutil.copy2(td / "tracks_data.json", t_out / "tracks_data.json")
                 build_tracks_atlas_page(
-                    t_out, meta, td, has_publishing_playbook=has_publishing_playbook, book_downloads=book_dl
+                    t_out,
+                    meta,
+                    td,
+                    has_publishing_playbook=has_publishing_playbook,
+                    book_downloads=book_dl,
+                    lastmod=tracks_lastmod,
                 )
                 total_pages += 1
 
@@ -5762,11 +6141,47 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
             has_publishing_playbook=has_publishing_playbook,
             book_downloads=book_dl,
         )
+        topic_url = f"{SITE_BASE_URL}{slug}/"
+        topic_source_paths = [td / "topic.json"] + [td / "chapters" / ch["file"] for _, ch in ordered]
+        if (td / "README.md").exists():
+            topic_source_paths.append(td / "README.md")
+        if has_cover_jpg:
+            topic_source_paths.append(cover_src)
+        if has_tracks:
+            if (td / "tracks").is_dir():
+                topic_source_paths.extend(sorted((td / "tracks").glob("*.json")))
+            elif (td / "tracks_data.json").exists():
+                topic_source_paths.append(td / "tracks_data.json")
+        all_root_source_paths.extend(topic_source_paths)
+        topic_lastmod = _max_lastmod(topic_source_paths, git_lastmods)
+        if topic_lastmod:
+            page_lastmods[topic_url] = topic_lastmod
+        topic_desc = meta.get("subtitle") or f'{meta["title"]} — {len(ordered)}-chapter research monograph.'
+        book_ld: dict = {
+            "@context": "https://schema.org",
+            "@type": "Book",
+            "name": meta["title"],
+            "description": topic_desc,
+            "url": topic_url,
+            "author": {"@type": "Person", "name": AUTHOR_NAME},
+            "inLanguage": "en",
+            "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": SITE_BASE_URL},
+        }
+        if meta.get("compiled_date"):
+            book_ld["datePublished"] = meta["compiled_date"]
+        if topic_lastmod:
+            book_ld["dateModified"] = topic_lastmod
+        if has_cover_jpg:
+            book_ld["image"] = f"{topic_url}cover.jpg"
         (t_out / "index.html").write_text(
             page_shell(
                 title=meta["title"],
                 rel_root="../",
                 body_html=topic_main,
+                description=topic_desc,
+                canonical_url=topic_url,
+                og_type="book",
+                json_ld=book_ld,
                 layout_class="no-toc",
                 sidebar_html=t_sidebar,
                 search_index_rel="./search-index.json",
@@ -5935,11 +6350,40 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
     Multi-topic research catalog · Built with pure Python 3 &amp; deployed keyless via GitHub Pages · <a href="{REPO_URL}" target="_blank" rel="noopener">bramp/game-design-research</a>
   </footer>
 </main>"""
+    root_desc = (
+        "Illustrated, source-cited monographs on game design history, walkthrough-grounded "
+        "case studies, mechanical taxonomies, tooling pipelines, and indie publishing strategy."
+    )
+    root_lastmod = _max_lastmod(all_root_source_paths, git_lastmods)
+    if root_lastmod:
+        page_lastmods[SITE_BASE_URL] = root_lastmod
+    root_ld: dict = {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": SITE_NAME,
+        "url": SITE_BASE_URL,
+        "description": root_desc,
+        "author": {"@type": "Person", "name": AUTHOR_NAME},
+        "hasPart": [
+            {
+                "@type": "Book",
+                "name": metas[td.name]["title"],
+                "url": f"{SITE_BASE_URL}{td.name}/",
+            }
+            for td in topic_dirs
+        ],
+    }
+    if root_lastmod:
+        root_ld["dateModified"] = root_lastmod
     (out_dir / "index.html").write_text(
         page_shell(
-            title="Video Game Design Research",
+            title=SITE_NAME,
             rel_root="./",
             body_html=root_body,
+            description=root_desc,
+            canonical_url=SITE_BASE_URL,
+            og_type="website",
+            json_ld=root_ld,
             layout_class="catalog",
             search_index_rel="./search-index.json",
             site_base_rel="./",
@@ -5949,7 +6393,7 @@ def build_site(out_dir: Path, books_dir: Path | None = None) -> int:
         encoding="utf-8",
     )
     total_pages += 1
-    sitemap_count = write_sitemap(out_dir)
+    sitemap_count = write_sitemap(out_dir, page_lastmods=page_lastmods)
     print(
         f"BUILT SITE -> {out_dir} ({total_pages} HTML pages across {len(topic_dirs)} topic(s); sitemap.xml with {sitemap_count} URLs)"
     )
@@ -5965,9 +6409,14 @@ def _canonical_page_url(rel: Path, base_url: str = SITE_BASE_URL) -> str:
     return f"{base_url}{rel_posix}"
 
 
-def write_sitemap(out_dir: Path, base_url: str = SITE_BASE_URL) -> int:
+def write_sitemap(
+    out_dir: Path,
+    base_url: str = SITE_BASE_URL,
+    page_lastmods: dict[str, str] | None = None,
+) -> int:
     all_urls = {_canonical_page_url(hf.relative_to(out_dir), base_url) for hf in out_dir.rglob("*.html")}
     ordered = ([base_url] if base_url in all_urls else []) + sorted(all_urls - {base_url})
+    lastmods = page_lastmods or {}
 
     ET.register_namespace("", SITEMAP_NS)
     urlset = ET.Element(f"{{{SITEMAP_NS}}}urlset")
@@ -5975,6 +6424,10 @@ def write_sitemap(out_dir: Path, base_url: str = SITE_BASE_URL) -> int:
         url_el = ET.SubElement(urlset, f"{{{SITEMAP_NS}}}url")
         loc_el = ET.SubElement(url_el, f"{{{SITEMAP_NS}}}loc")
         loc_el.text = url
+        lm = lastmods.get(url)
+        if lm:
+            lm_el = ET.SubElement(url_el, f"{{{SITEMAP_NS}}}lastmod")
+            lm_el.text = lm
 
     ET.indent(urlset, space="  ")
     sitemap_path = out_dir / "sitemap.xml"
@@ -5996,6 +6449,11 @@ def verify_site(out_dir: Path) -> int:
     img_tag_re = re.compile(r"<img\b[^>]*>", re.IGNORECASE)
     code_strip_re = re.compile(r"<pre class=\"code-block\">.*?</pre>|<code>.*?</code>", re.DOTALL)
     attr_strip_re = re.compile(r'data-mermaid-src="[^"]*"')
+    json_ld_re = re.compile(
+        r'<script type="application/ld\+json">\s*(.*?)\s*</script>',
+        re.DOTALL,
+    )
+    meta_desc_re = re.compile(r'<meta name="description" content="([^"]+)">')
 
     for hf in html_files:
         rel = hf.relative_to(out_dir)
@@ -6031,6 +6489,33 @@ def verify_site(out_dir: Path) -> int:
             errs.append(f"{rel}: missing GA4 gtag.js snippet ({GA4_MEASUREMENT_ID})")
         if f"gtag('config', '{GA4_MEASUREMENT_ID}', {{ content_group: '{GA4_CONTENT_GROUP}' }})" not in text:
             errs.append(f"{rel}: missing GA4 config call for {GA4_MEASUREMENT_ID} ({GA4_CONTENT_GROUP})")
+        expected_url = _canonical_page_url(rel)
+        if not meta_desc_re.search(text):
+            errs.append(f"{rel}: missing or empty meta description")
+        if f'<link rel="canonical" href="{html.escape(expected_url, quote=True)}">' not in text:
+            errs.append(f"{rel}: missing canonical link for {expected_url}")
+        for prop in ("og:type", "og:site_name", "og:title", "og:description", "og:url"):
+            if f'property="{prop}"' not in text:
+                errs.append(f"{rel}: missing {prop} meta tag")
+        if f'<meta property="og:url" content="{html.escape(expected_url, quote=True)}">' not in text:
+            errs.append(f"{rel}: og:url does not match canonical {expected_url}")
+        for name in ("twitter:card", "twitter:title", "twitter:description"):
+            if f'name="{name}"' not in text:
+                errs.append(f"{rel}: missing {name} meta tag")
+        ld_match = json_ld_re.search(text)
+        if not ld_match:
+            errs.append(f"{rel}: missing JSON-LD script block")
+        else:
+            ld_raw = ld_match.group(1)
+            if "</" in ld_raw:
+                errs.append(f"{rel}: JSON-LD contains unescaped '</'")
+            try:
+                ld_obj = json.loads(ld_raw)
+            except json.JSONDecodeError as exc:
+                errs.append(f"{rel}: invalid JSON-LD ({exc})")
+            else:
+                if not isinstance(ld_obj, dict) or not ld_obj.get("@context") or not ld_obj.get("@type"):
+                    errs.append(f"{rel}: JSON-LD missing @context or @type")
         body_no_code = code_strip_re.sub("", attr_strip_re.sub("", text))
         if r"\$" in body_no_code:
             idx = body_no_code.index(r"\$")
@@ -6048,13 +6533,16 @@ def verify_site(out_dir: Path) -> int:
         else:
             if sm_root.tag != f"{{{SITEMAP_NS}}}urlset":
                 errs.append(f"sitemap.xml: expected root tag <urlset>, got {sm_root.tag!r}")
+            url_els = sm_root.findall(f"{{{SITEMAP_NS}}}url")
             found_urls = [
                 el.text.strip()
-                for el in sm_root.findall(f"{{{SITEMAP_NS}}}url/{{{SITEMAP_NS}}}loc")
-                if el.text
+                for url_el in url_els
+                if (el := url_el.find(f"{{{SITEMAP_NS}}}loc")) is not None and el.text
             ]
             if len(found_urls) != len(set(found_urls)):
                 errs.append("sitemap.xml: contains duplicate <loc> entries")
+            if SITE_BASE_URL not in found_urls:
+                errs.append(f"sitemap.xml: missing root URL {SITE_BASE_URL}")
             out_of_scope = sorted(u for u in found_urls if not u.startswith(SITE_BASE_URL))
             if out_of_scope:
                 errs.append(f"sitemap.xml: out-of-scope URLs -> {out_of_scope[:5]}")
@@ -6064,6 +6552,31 @@ def verify_site(out_dir: Path) -> int:
             if missing_urls or extra_urls:
                 errs.append(
                     f"sitemap.xml: URL mismatch (missing={len(missing_urls)}, extra={len(extra_urls)})"
+                )
+            if sm_root.findall(f".//{{{SITEMAP_NS}}}priority") or sm_root.findall(
+                f".//{{{SITEMAP_NS}}}changefreq"
+            ):
+                errs.append("sitemap.xml: should omit <priority> and <changefreq>")
+            invalid_lastmods: list[str] = []
+            lastmod_count = 0
+            for url_el in url_els:
+                lm_el = url_el.find(f"{{{SITEMAP_NS}}}lastmod")
+                if lm_el is None or not lm_el.text:
+                    continue
+                lastmod_count += 1
+                lm_text = lm_el.text.strip()
+                if not W3C_DATETIME_RE.match(lm_text):
+                    invalid_lastmods.append(lm_text)
+                else:
+                    try:
+                        datetime.fromisoformat(lm_text)
+                    except ValueError:
+                        invalid_lastmods.append(lm_text)
+            if invalid_lastmods:
+                errs.append(f"sitemap.xml: invalid <lastmod> values -> {invalid_lastmods[:5]}")
+            if (REPO_ROOT / ".git").exists() and lastmod_count != len(found_urls):
+                errs.append(
+                    f"sitemap.xml: expected {len(found_urls)} <lastmod> entries, found {lastmod_count}"
                 )
 
     print(f"Verified {len(html_files)} HTML pages in {out_dir}.")
