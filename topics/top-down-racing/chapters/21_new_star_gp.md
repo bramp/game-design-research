@@ -154,29 +154,40 @@ Three spatial engineering choices separate *New Star GP*'s circuit design from b
 
 ### F1 Broadcast-Style Track Layout Atlas
 
-Across *New Star GP*'s 17-venue calendar (including its December 2023 17th-venue addition, **Krakow**, listed at row #8 alphabetically in the venue roster above), ten representative layouts are plotted below: **8 `HUD Trace`** minimap vectorizations (*Côte d'Azur*, *Vienna*, *Tokyo Ferris*, *Power Circuit Wet GP*, *Adriatic Sea*, *Naples*, *Brasilia*, *Tokyo Long*) and **2 `Homage Spec`** splines (*Northampton* and *Brussels*, whose screenshots lack labeled HUD minimaps). Eight timings are **`Verified Timing`** from live HUD captures, YouTube runs, or community threads; two (*Tokyo Ferris* and *Brasilia*) are **`Class-Adjusted Estimate`** values anchored to John Dennis's `~60s` lap budget ([Nintendo Life, 2024a](https://www.nintendolife.com/features/werve-tried-to-do-something-very-different-rivalry-and-drama-in-arcade-racer-new-star-gp)).
+Across *New Star GP*'s **complete 17-venue global calendar** (including **Tokyo Short** and **Tokyo Long**, which have distinct non-crossing vs. figure-8 bridge geometry, for **18 named entries total**), **18 of 18 layouts (100%) are direct `HUD Trace` minimap vectorizations**—zero `Homage Spec` entries remain! Forensic pixel matching also resolved the previously unlabeled Steam Store screenshots: `store_01.jpg` & `store_10.jpg` match **`Brisbane`**, `store_02.jpg` matches **`Krakow`**, `comm_05.jpg` matches **`Danube`**, and `store_08.jpg` (formerly `Power Circuit — Wet GP`) matches **`Quebec`**. Fourteen entries carry **`Verified Timing`** from live HUD captures, YouTube runs, or community threads; four (`Brasilia`, `Brisbane`, `Danube`, `Tokyo (Short)`) carry **`Class-Adjusted Estimate`** values anchored to John Dennis's `~60s` lap budget ([Nintendo Life, 2024a](https://www.nintendolife.com/features/werve-tried-to-do-something-very-different-rivalry-and-drama-in-arcade-racer-new-star-gp)).
 
-![New Star GP — 10-Venue F1 Compression Atlas (F1 Broadcast Vector Grid)](../screenshots/f1_grid_21_new_star_gp.svg)
-*Figure 4.1 — F1 broadcast-style vector grid (`CASE STUDY 18`) compressing ten New Star GP circuits side by side with S1 (red) / S2 (cyan) / S3 (gold) sector coloring and dashed slate pit lanes (`[P]`). Eight cards carry **`HUD Trace`** badges—including Adriatic Sea (`1:10.0`, `10c`, `CCW`), Naples (`1:07.6`, `8c`, `CW`), Brasilia (`1:06.0`, `10c`, `CCW`), and Tokyo (Long) (`1:08.5`, `12c`, `CW` figure-8 crossover)—while Northampton (`1:02.5`, `10c`) and Brussels (`1:03.5`, `11c`) are explicitly labeled **`Homage Spec`**. Two unlabeled captures (Tokyo (Inferred — comm_03 HUD) and Power Circuit — Wet GP (store_08 HUD)) are flagged directly in their card titles.*
+![New Star GP — Complete 17-Venue Atlas 1/2: Adriatic Sea to Naples](../screenshots/f1_grid_21a_new_star_gp_part1.svg)
+*Figure 4.1a — F1 broadcast-style vector grid (`CASE STUDY 18 · 1/2`, `f1_grid_21a_new_star_gp_part1.svg`) covering the first 9 venues alphabetically (`Adriatic Sea`, `Brasilia`, `Brisbane`, `Brussels`, `Caspian Sea`, `Côte d'Azur (Short)`, `Danube`, `Krakow`, `Naples`)—all **9/9 `HUD Trace`** extractions with sector coloring and visible pit lanes (`[P]`).*
 
-| Track | Type / Analogue | Dir. | Corners | Est. Length | Avg Lap | Pro / Best | Range Label | Pit Delta (Laps) | Provenance (Layout / Timing) | Primary Sources |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| **Côte d'Azur (Short)** | Street / Monaco | CW | 10 | ~1,680 m | 48.0s | 42.96s | `43.0s–52.0s` | +12.5s (6L) | `HUD Trace` / `Verified Timing` | [r/NewStarGP `1lpeihw`](https://www.reddit.com/r/NewStarGP/comments/1lpeihw/hot_lap_mode_on_switch/); [Equiv.](https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/); [Steam](https://store.steampowered.com/app/2217580/New_Star_GP/) |
-| **Vienna (Short)** | GP / Red Bull Ring | CW | 6 | ~1,820 m | 48.0s | 43.29s | `43.3s–54.0s` | +11.5s (6L) | `HUD Trace` / `Verified Timing` | [YT `ZFz0akCRTX0`](https://www.youtube.com/watch?v=ZFz0akCRTX0); [Equiv.](https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/); [TheSixthAxis](https://www.thesixthaxis.com/2024/03/12/new-star-gp-review/) |
-| **Northampton** | GP / Silverstone | CW | 10 | ~2,650 m | 62.5s | 59.59s | `59.6s–66.0s` | +13.0s (6L) | `Homage Spec` / `Verified Timing` | [YT `GkE9lyvvz1Q`](https://www.youtube.com/watch?v=GkE9lyvvz1Q); [TheSixthAxis](https://www.thesixthaxis.com/2024/03/12/new-star-gp-review/); [Equiv.](https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/) |
-| **Brussels** | GP / Spa | CW | 11 | ~2,820 m | 63.5s | 61.48s | `61.5s–66.5s` | +14.0s (6L) | `Homage Spec` / `Verified Timing` | [r/NewStarGP `1mo8du8`](https://www.reddit.com/r/NewStarGP/comments/1mo8du8/brussels_10148_no_boost/); [Equiv.](https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/); [XTgamer](https://www.xtgamer.net/2024/03/07/review-new-star-gp/) |
-| **Tokyo (Inferred — `comm_03`)** | GP / Suzuka (Short) | CW | 9 | ~2,350 m | ~57.5s | ~54.0s | `54.0s–60.0s (est.)` | +12.5s (6L) | `HUD Trace` / `Class-Adjusted Estimate` | [Nintendo Life](https://www.nintendolife.com/features/werve-tried-to-do-something-very-different-rivalry-and-drama-in-arcade-racer-new-star-gp); [Equiv.](https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/) |
-| **Power Circuit — Wet GP (`store_08`)** | GP (Wet) / Monza-type | CW | 7 | ~2,400 m | 59.5s | 56.50s | `~56.5s–62.0s (wet L1)` | +12.0s (6L) | `HUD Trace` / `Verified Timing` | [Steam](https://store.steampowered.com/app/2217580/New_Star_GP/); [Nintendo Life](https://www.nintendolife.com/features/werve-tried-to-do-something-very-different-rivalry-and-drama-in-arcade-racer-new-star-gp) |
-| **Adriatic Sea** | GP / Imola | CCW | 10 | ~2,680 m | 69.96s | ~61.5s | `61.5s (est.)–70.0s` | +13.0s (6L) | `HUD Trace` / `Verified Timing` | [YT `L3Nt6uTgPzA`](https://www.youtube.com/watch?v=L3Nt6uTgPzA); [Equiv.](https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/); [XTgamer](https://www.xtgamer.net/2024/03/07/review-new-star-gp/) |
-| **Naples** | GP / Monza | CW | 8 | ~2,900 m | 67.56s | ~60.5s | `60.5s (est.)–67.6s` | +14.0s (6L) | `HUD Trace` / `Verified Timing` | [YT `-ZK3Idcylq4`](https://www.youtube.com/watch?v=-ZK3Idcylq4); [YT `ev_S3qFKVgA`](https://www.youtube.com/watch?v=ev_S3qFKVgA); [Equiv.](https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/); [XTgamer](https://www.xtgamer.net/2024/03/07/review-new-star-gp/) |
-| **Brasilia** | GP / Interlagos | CCW | 10 | ~2,550 m | ~66.0s | ~59.5s | `~59.5s–66.0s (est.)` | +13.0s (6L) | `HUD Trace` / `Class-Adjusted Estimate` | [YT `DE5lzp-3YWg`](https://www.youtube.com/watch?v=DE5lzp-3YWg); [YT `GsQTCnco120`](https://www.youtube.com/watch?v=GsQTCnco120); [Equiv.](https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/); [XTgamer](https://www.xtgamer.net/2024/03/07/review-new-star-gp/) |
-| **Tokyo (Long)** | Fig-8 GP / Suzuka | CW | 12 | ~2,780 m | 68.54s | ~62.5s | `62.5s (est.)–68.5s` | +13.5s (4L) | `HUD Trace` / `Verified Timing` | [YT `qmAbpZuYIVo`](https://www.youtube.com/watch?v=qmAbpZuYIVo); [Equiv.](https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/); [XTgamer](https://www.xtgamer.net/2024/03/07/review-new-star-gp/) |
+![New Star GP — Complete 17-Venue Atlas 2/2: Northampton to Vienna](../screenshots/f1_grid_21b_new_star_gp_part2.svg)
+*Figure 4.1b — F1 broadcast-style vector grid (`CASE STUDY 18 · 2/2`, `f1_grid_21b_new_star_gp_part2.svg`) covering the remaining 9 entries (`Northampton`, `Persian Gulf`, `Quebec`, `Rhine`, `Texas`, `Tokyo (Short)`, `Tokyo (Long)`, `Valencia`, `Vienna (Short)`), all **9/9 `HUD Trace`** extractions (omitting `[P]` only where occluded on `Persian Gulf`, `Valencia`, and `Vienna (Short)`).*
+
+| Track (`SVG` Card) | Type / Analogue | Dir. | Corners | Est. Len | Avg Lap | Pro / Best | Range Label | Pit Delta (Laps) | Provenance (Layout / Timing) |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| [**Adriatic Sea**](../screenshots/tracks/nsgp_adriatic_sea.svg) | GP / Imola | CCW | 10 | ~2,680 m | `1:10.0` | `~1:01.5` | `61.5s (est.)–70.0s` | +13.0s (6L) | `HUD Trace` / `Verified` |
+| [**Brasilia**](../screenshots/tracks/nsgp_brasilia.svg) | GP / Interlagos | CCW | 10 | ~2,550 m | `~1:06.0` | `~59.5s` | `~59.5s–66.0s (est.)` | +13.0s (6L) | `HUD Trace` / `Class-Adj.` |
+| [**Brisbane**](../screenshots/tracks/nsgp_brisbane.svg) | GP / Albert Park | CW | 10 | ~2,580 m | `~1:03.0` | `~59.5s` | `~59.5s–63.0s (est.)` | +12.5s (6L) | `HUD Trace` / `Class-Adj.` |
+| [**Brussels**](../screenshots/tracks/nsgp_brussels.svg) | GP / Spa | CW | 11 | ~2,820 m | `1:03.5` | `1:01.5` | `61.5s–66.5s` | +14.0s (6L) | `HUD Trace` / `Verified` |
+| [**Caspian Sea**](../screenshots/tracks/nsgp_caspian_sea.svg) | Street / Baku | CW | 14 | ~2,950 m | `1:25.5` | `1:17.8` | `77.8s–93.2s (GP)` | +14.5s (6L) | `HUD Trace` / `Verified` |
+| [**Côte d'Azur (Short)**](../screenshots/tracks/nsgp_cote_dazur_short.svg) | Street / Monaco | CW | 10 | ~1,680 m | `48.0s` | `42.96s` | `43.0s–52.0s` | +12.5s (6L) | `HUD Trace` / `Verified` |
+| [**Danube**](../screenshots/tracks/nsgp_danube.svg) | GP / Hungaroring | CW | 11 | ~2,380 m | `~1:03.0` | `~58.0s` | `~58.0s–63.0s (est.)` | +12.5s (6L) | `HUD Trace` / `Class-Adj.` |
+| [**Krakow**](../screenshots/tracks/nsgp_krakow.svg) | GP / Sochi / Polish nod | CW | 8 | ~2,250 m | `48.04s` | `45.38s` | `45.4s–48.0s` | +11.5s (6L) | `HUD Trace` / `Verified` |
+| [**Naples**](../screenshots/tracks/nsgp_naples.svg) | GP / Monza | CW | 8 | ~2,900 m | `1:07.6` | `~1:00.5` | `60.5s (est.)–67.6s` | +14.0s (6L) | `HUD Trace` / `Verified` |
+| [**Northampton**](../screenshots/tracks/nsgp_northampton.svg) | GP / Silverstone | CW | 10 | ~2,650 m | `1:02.5` | `59.59s` | `59.6s–65.0s` | +13.0s (6L) | `HUD Trace` / `Verified` |
+| [**Persian Gulf**](../screenshots/tracks/nsgp_persian_gulf.svg) | GP / Yas Marina | CCW | 13 | ~2,880 m | `1:27.0` | `1:21.0` | `81.0s–88.1s (Easy Cup)` | +13.5s (6L) | `HUD Trace` / `Verified` |
+| [**Quebec**](../screenshots/tracks/nsgp_quebec.svg) | GP / Montreal | CW | 8 | ~2,450 m | `59.5s` | `56.50s` | `~56.5s–62.0s (wet L1)` | +12.5s (6L) | `HUD Trace` / `Verified` |
+| [**Rhine**](../screenshots/tracks/nsgp_rhine.svg) | GP / Hockenheim | CW | 11 | ~2,740 m | `1:15.5` | `~1:04.0` | `64.0s (est.)–75.5s` | +13.5s (4L) | `HUD Trace` / `Verified` |
+| [**Texas**](../screenshots/tracks/nsgp_texas.svg) | GP / COTA | CCW | 13 | ~2,840 m | `1:14.4` | `1:11.6` | `71.6s–77.3s` | +13.5s (6L) | `HUD Trace` / `Verified` |
+| [**Tokyo (Short)**](../screenshots/tracks/nsgp_tokyo_ferris.svg) | GP / Suzuka (Short) | CW | 9 | ~2,350 m | `~57.5s` | `~54.0s` | `54.0s–60.0s (est.)` | +12.5s (6L) | `HUD Trace` / `Class-Adj.` |
+| [**Tokyo (Long)**](../screenshots/tracks/nsgp_tokyo_long.svg) | Fig-8 GP / Suzuka | CW | 12 | ~2,780 m | `1:08.5` | `~1:02.5` | `62.5s (est.)–68.5s` | +13.5s (4L) | `HUD Trace` / `Verified` |
+| [**Valencia**](../screenshots/tracks/nsgp_valencia.svg) | GP / Barcelona-Catalunya | CW | 10 | ~2,620 m | `1:09.8` | `~1:03.0` | `63.0s (est.)–69.8s` | +13.0s (6L) | `HUD Trace` / `Verified` |
+| [**Vienna (Short)**](../screenshots/tracks/nsgp_vienna_short.svg) | GP / Red Bull Ring | CW | 6 | ~1,820 m | `48.0s` | `43.29s` | `43.3s–54.0s` | +11.5s (6L) | `HUD Trace` / `Verified` |
 
 ![Adriatic Sea F1 Broadcast Track Callout](../screenshots/tracks/nsgp_adriatic_sea.svg)
 *Figure 4.2 — Featured callout: **Adriatic Sea** (`HUD Trace` / `Verified Timing`). Pairing directly with Circuit Superstars' Faenza as a second **CCW** Imola analogue, Adriatic Sea doubles the lap duration (`1:10.0` verified 1980s standing-start Lap 1 with crash visible; `~61.5s` class-adjusted estimate for a clean 2020s lap) across `10` corners (`7.00s/c`, `S1 23.1s` / `S2 23.8s` / `S3 23.1s`, `+13.0s` pit delta). Six landmarks—North Chicane, West Kink, Minerali Hairpin, Alta Chicane, South Hairpin, and Final Bend—reveal how chase-cam F1 compression elongates straights relative to top-down miniatures.*
 
 ![Tokyo (Long) F1 Broadcast Track Callout](../screenshots/tracks/nsgp_tokyo_long.svg)
-*Figure 4.3 — Featured callout: **Tokyo (Long)** (`HUD Trace` / `Verified Timing`). Distinct from the shorter Ferris-wheel comm_03 layout, the Long configuration preserves Suzuka's iconic **figure-8 bridge crossover** (CW east loop / CCW west loop), running `12` corners over `~2,780 m` (`1:08.54` verified standing-start Lap 1 on `2/4 TUR`, `~62.5s` est. flying lap, `5.71s/c`, `S1 22.6s` / `S2 23.3s` / `S3 22.6s`, `+13.5s` pit). Seven annotated turns—Turn 1 Hairpin, Esses Exit, Degner Bend, Bridge Crossover, Spoon Curve, East Hairpin, and Pit Chicane—demonstrate how retaining a single unmistakable spatial landmark preserves instant circuit recognition even under aggressive arcade scaling.*
+*Figure 4.3 — Featured callout: **Tokyo (Long)** (`HUD Trace` / `Verified Timing`). Distinct from `Tokyo (Short)` (`comm_03` Ferris-wheel layout), the Long configuration preserves Suzuka's iconic **figure-8 bridge crossover** (CW east loop / CCW west loop), running `12` corners over `~2,780 m` (`1:08.54` verified standing-start Lap 1 on `2/4 TUR`, `~62.5s` est. flying lap, `5.71s/c`, `S1 22.6s` / `S2 23.3s` / `S3 22.6s`, `+13.5s` pit). Seven annotated turns—Turn 1 Hairpin, Esses Exit, Degner Bend, Bridge Crossover, Spoon Curve, East Hairpin, and Pit Chicane—demonstrate how retaining a single unmistakable spatial landmark preserves instant circuit recognition even under aggressive arcade scaling.*
 
 For the side-by-side Imola matchup (*Adriatic Sea* vs. *Faenza*), Suzuka crossover comparisons, and full Era 1–4 scaling curves, see [Chapter 16](./34_modern_track_layout_atlas_and_ideal_track_blueprint.md) and the interactive comparator in `tracks.html`.
 
@@ -389,6 +400,30 @@ For a Senior Product Manager scoping an indie or AA racing product in 2026+, *Ne
 52. YouTube (`DE5lzp-3YWg`). *NSGP 2020s Brasilia GP*. https://www.youtube.com/watch?v=DE5lzp-3YWg
 53. YouTube (`GsQTCnco120`). *NSGP 1980s Brasilia GP*. https://www.youtube.com/watch?v=GsQTCnco120
 54. YouTube (`qmAbpZuYIVo`). *NSGP Tokyo Long Figure-8 GP*. https://www.youtube.com/watch?v=qmAbpZuYIVo
+
+
+### Additional Track Atlas Primary Sources (New Star GP)
+
+- [YouTube (9xGEonpbawM) — New Star GP Brisbane](https://www.youtube.com/watch?v=9xGEonpbawM)
+- [YouTube (Z7Og6K15pH4) — New Star GP Brisbane](https://www.youtube.com/watch?v=Z7Og6K15pH4)
+- [YouTube (yiSYDp-1wvY) — New Star GP Brussels](https://www.youtube.com/watch?v=yiSYDp-1wvY)
+- [YouTube (KXemMLJnbnY) — New Star GP Caspian Sea](https://www.youtube.com/watch?v=KXemMLJnbnY)
+- [YouTube (0LoI_489--Y) — New Star GP Caspian Sea](https://www.youtube.com/watch?v=0LoI_489--Y)
+- [YouTube (q_oleKxNeLw) — New Star GP Danube](https://www.youtube.com/watch?v=q_oleKxNeLw)
+- [YouTube (Czo15DWPKKg) — New Star GP Krakow](https://www.youtube.com/watch?v=Czo15DWPKKg)
+- [YouTube (557C_CijH4Q) — New Star GP Krakow](https://www.youtube.com/watch?v=557C_CijH4Q)
+- [Reddit r/NewStarGP — Krakow](https://www.reddit.com/r/NewStarGP/comments/1s3rnf1/no_penalties/)
+- [YouTube (fJfflWpL2nU) — New Star GP Northampton](https://www.youtube.com/watch?v=fJfflWpL2nU)
+- [YouTube (lcx47XB7nDQ) — New Star GP Persian Gulf](https://www.youtube.com/watch?v=lcx47XB7nDQ)
+- [YouTube (2QumbUYKafQ) — New Star GP Quebec](https://www.youtube.com/watch?v=2QumbUYKafQ)
+- [YouTube (wT-URgpKTBg) — New Star GP Quebec](https://www.youtube.com/watch?v=wT-URgpKTBg)
+- [YouTube (gapKOyMpPLs) — New Star GP Rhine](https://www.youtube.com/watch?v=gapKOyMpPLs)
+- [YouTube (UUnzra3t6h8) — New Star GP Rhine](https://www.youtube.com/watch?v=UUnzra3t6h8)
+- [YouTube (bx3a-m1TjXw) — New Star GP Rhine](https://www.youtube.com/watch?v=bx3a-m1TjXw)
+- [YouTube (b4FuvEaT-ec) — New Star GP Texas](https://www.youtube.com/watch?v=b4FuvEaT-ec)
+- [YouTube (FGEP-eStXus) — New Star GP Texas](https://www.youtube.com/watch?v=FGEP-eStXus)
+- [YouTube (kp5kQdbICMo) — New Star GP Valencia](https://www.youtube.com/watch?v=kp5kQdbICMo)
+- [YouTube (QK3r4e-GiDY) — New Star GP Valencia](https://www.youtube.com/watch?v=QK3r4e-GiDY)
 
 ---
 

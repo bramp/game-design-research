@@ -113,26 +113,36 @@ As *Circuit Superstars* evolved from Early Access to its final content patch, st
 
 ### F1 Broadcast-Style Track Layout Atlas
 
-Ten of the eleven plotted *Circuit Superstars* layouts below are direct **`HUD Trace`** vectorizations from in-game minimaps and galeforce97's annotated layout album ([Imgur, 2021](https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy)), while the delisted licensed *Top Gear Test Track* carries **`Homage Spec`** geometry modeled on Dunsfold Aerodrome ([Wikipedia, 2026](https://en.wikipedia.org/wiki/Top_Gear_test_track)). All eleven carry **`Verified Timing`** anchored to YouTube Time Trials, Steam store HUD captures, and the official 2021 *Top Gear* Invitational report.
+**All 18 plotted *Circuit Superstars* venues** (17 official locations plus the delisted *Top Gear Test Track*) are now direct **`HUD Trace`** vectorizations traced from in-game minimaps and galeforce97's annotated layout album ([Imgur, 2021](https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy)), paired with **`Verified Timing`** anchored to YouTube Time Trials, Steam store HUD captures, and the official 2021 *Top Gear* Invitational report.
 
-![Circuit Superstars — Complete 11-Track Atlas (F1 Broadcast Vector Grid)](../screenshots/f1_grid_18_circuit_superstars.svg)
-*Figure 4.1 — F1 broadcast-style vector grid (`CASE STUDY 15`) assembling 11 Circuit Superstars circuits plus a telemetry summary tile (`Avg lap span: 18.0s – 40.5s`, `Corner count span: 4 – 12`, `Median s/corner: 3.2s/c`). Ten cards display **`HUD Trace`** badges—Maple Ridge (GP), Sugar Hill (GP), Faenza, Rennvoort (GP), Whistle Valley, Bullseye Speedway, Copperwood, Tilksport, Siena, and Interstate (Rallycross)—with dashed slate pit lanes and `[P]` markers clearly separating racing lines from manual pit stops. One card (Top Gear Test Track) carries **`Homage Spec`** provenance to reflect Dunsfold's figure-8 aerodrome layout without an active storefront HUD capture.*
+![Circuit Superstars — Complete Venue Atlas 1/2: 9 Launch Road Courses](../screenshots/f1_grid_18a_circuit_superstars_launch.svg)
+*Figure 4.1a — F1 broadcast-style vector grid (`CASE STUDY 15 · 1/2`, `f1_grid_18a_circuit_superstars_launch.svg`) assembling the **9 launch/EA tarmac road courses** (`Whistle Valley`, `Sugar Hill (GP)`, `Maple Ridge (GP)`, `Magdalena`, `Copperwood`, `Rennvoort (GP)`, `Lost Lagoons`, `Faenza`, `Siena`)—every single card carrying **`HUD Trace`** + **`Verified Timing`** badges and dashed slate manual pit lanes (`[P]`).*
 
-| Track | Type / Surface | Dir. | Corners | Est. Length | Avg Lap | Pro / Best TT | Range Label | Pit Delta (Laps) | Provenance (Layout / Timing) | Timing & Layout Sources |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| **Maple Ridge (GP)** | GP / Tarmac | CW | 11 | ~1,020 m | 31.5s | 28.243s | `28.2s–33.0s` | +13.0s (5L) | `HUD Trace` / `Verified Timing` | [Imgur](https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy); [YT `gz7ZWvOTk0w`](https://www.youtube.com/watch?v=gz7ZWvOTk0w); [YT `HfGzmstYUGk`](https://www.youtube.com/watch?v=HfGzmstYUGk); [v1.1.0](https://store.steampowered.com/news/app/1097130/view/3113671649272104378) |
-| **Sugar Hill (GP)** | GP / Tarmac | CW | 8 | ~910 m | 28.5s | 25.087s | `25.1s–29.5s` | +12.5s (5L) | `HUD Trace` / `Verified Timing` | [Imgur](https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy); [YT `q-Y0fo_JHnc`](https://www.youtube.com/watch?v=q-Y0fo_JHnc); [YT `SJ4K9hlw9HM`](https://www.youtube.com/watch?v=SJ4K9hlw9HM); [Steam](https://store.steampowered.com/app/1097130/Circuit_Superstars/) |
-| **Faenza** | GP / Tarmac | CCW | 10 | ~960 m | 29.8s | 26.070s | `26.1s–32.7s` | +13.5s (5L) | `HUD Trace` / `Verified Timing` | [Imgur](https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy); [YT `YAVpxj10MOQ`](https://www.youtube.com/watch?v=YAVpxj10MOQ); [YT `K6kA1ONq0J8`](https://www.youtube.com/watch?v=K6kA1ONq0J8); [YT `-kYHVk3wLBQ`](https://www.youtube.com/watch?v=-kYHVk3wLBQ); [YT `prWtne0ZEBg`](https://www.youtube.com/watch?v=prWtne0ZEBg) |
-| **Rennvoort (GP)** | GP / Tarmac | CW | 10 | ~1,060 m | 32.5s | 30.576s | `30.6s–34.0s` | +13.5s (5L) | `HUD Trace` / `Verified Timing` | [Imgur](https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy); [YT `sSznNQOGAgE`](https://www.youtube.com/watch?v=sSznNQOGAgE); [YT `XpTu8Vf1UAg`](https://www.youtube.com/watch?v=XpTu8Vf1UAg); [v1.1.0](https://store.steampowered.com/news/app/1097130/view/3113671649272104378) |
-| **Top Gear Test Track** | Figure-8 / Tarmac | CW | 8 | 2,820 m* | 33.6s | 29.454s | `29.5s–39.9s` | — (1L) | `Homage Spec` / `Verified Timing` | [SE Race Report](https://www.square-enix-games.com/en_US/news/circuit-superstars-race-report); [RacingGames.gg](https://racinggames.gg/article/circuit-superstars-review-a-beautiful-experience); [Wikipedia](https://en.wikipedia.org/wiki/Top_Gear_test_track) |
-| **Whistle Valley** | GP / Tarmac | CW | 9 | ~880 m | 28.0s | 25.153s | `25.2s–36.0s` | +12.5s (5L) | `HUD Trace` / `Verified Timing` | [Imgur](https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy); [YT `ClNf_yl3k0M`](https://www.youtube.com/watch?v=ClNf_yl3k0M); [Steam](https://store.steampowered.com/app/1097130/Circuit_Superstars/) |
-| **Bullseye Speedway** | Banked Oval / Tarmac | CCW | 4 | ~580 m | 18.0s | 17.615s | `17.6s–18.5s` | +10.5s (15L) | `HUD Trace` / `Verified Timing` | [YT `l_CYDNJq5Fc`](https://www.youtube.com/watch?v=l_CYDNJq5Fc); [ORD](https://www.onlineracedriver.com/2021/12/19/circuit-superstars-winter-patch-adds-a-new-car-and-track/); [SteamDB v1.2](https://steamdb.info/patchnotes/7851670/) |
-| **Copperwood** | GP / Tarmac | CCW | 10 | ~940 m | 31.0s | 26.408s | `26.4s–33.1s` | +12.5s (5L) | `HUD Trace` / `Verified Timing` | [Imgur](https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy); [YT `QssExoHcIoI`](https://www.youtube.com/watch?v=QssExoHcIoI); [YT `P8iPuiSeeTE`](https://www.youtube.com/watch?v=P8iPuiSeeTE); [YT `I_zV7LNMzQY`](https://www.youtube.com/watch?v=I_zV7LNMzQY) |
-| **Tilksport** | GP / Tarmac | CW | 12 | ~1,220 m | 37.9s | 34.125s | `34.1s–39.5s` | +13.5s (5L) | `HUD Trace` / `Verified Timing` | [Imgur](https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy); [YT `JyoY9B_3la0`](https://www.youtube.com/watch?v=JyoY9B_3la0); [YT `dDkviVS90Y8`](https://www.youtube.com/watch?v=dDkviVS90Y8) |
-| **Siena** | GP / Tarmac | CCW | 11 | ~1,120 m | 35.5s | 33.754s | `33.8s–37.6s` | +13.0s (5L) | `HUD Trace` / `Verified Timing` | [Imgur](https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy); [v1.1.0](https://store.steampowered.com/news/app/1097130/view/3113671649272104378); [YT `q_9SCWyxakU`](https://www.youtube.com/watch?v=q_9SCWyxakU); [YT `EsoQmIWyaYA`](https://www.youtube.com/watch?v=EsoQmIWyaYA); [YT `Xo-fXchUpqw`](https://www.youtube.com/watch?v=Xo-fXchUpqw); [YT `bbL_4WPTLrk`](https://www.youtube.com/watch?v=bbL_4WPTLrk); [YT `n9WfYEj96_M`](https://www.youtube.com/watch?v=n9WfYEj96_M) |
-| **Interstate (Rallycross)** | RX / Tarmac + Dirt | CCW | 10 | ~1,180 m | 40.5s | 36.024s | `36.0s–42.9s` | +13.0s (8L) | `HUD Trace` / `Verified Timing` | [YT `1BLJyh_XVJU`](https://www.youtube.com/watch?v=1BLJyh_XVJU); [YT `TIedM8SJWeY`](https://www.youtube.com/watch?v=TIedM8SJWeY); [YT `sy7Ks2bOoWc`](https://www.youtube.com/watch?v=sy7Ks2bOoWc); [YT `QYxBklIrIVE`](https://www.youtube.com/watch?v=QYxBklIrIVE); [YT `lzGYGYNQxTA`](https://www.youtube.com/watch?v=lzGYGYNQxTA); [EA Reveal](https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=1097130&enddate=1619715061) |
+![Circuit Superstars — Complete Venue Atlas 2/2: 9 RX, Oval, Expansion & Top Gear Venues](../screenshots/f1_grid_18b_circuit_superstars_expansions.svg)
+*Figure 4.1b — F1 broadcast-style vector grid (`CASE STUDY 15 · 2/2`, `f1_grid_18b_circuit_superstars_expansions.svg`) assembling the **remaining 9 venues** (`Interstate (Rallycross)`, `Buffalo Hill`, `Tilksport`, `Top Gear Test Track` [now upgraded to **`HUD Trace`**], `Bullseye Speedway`, `Speedopolis`, `Thunder Point`, `Poke Bowl`, `Sunny Side Park`).*
 
-*\*Real-world Dunsfold Aerodrome length (`2.82 km`), miniaturized in-game. Note `Siena` camera orientation rotated in Patch v1.1.0 while preserving CCW chirality; `Bullseye Speedway`'s `17.615s` capture includes `+3.000s` Wall Assist penalty.*
+| Venue (`SVG` Card) | Type / Surface | Dir. | Corners | Est. Len | Avg Lap | Pro / Best TT | Range Label | Pit Delta (Laps) | Provenance |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| [**Whistle Valley**](../screenshots/tracks/cs_whistle_valley.svg) | GP / Tarmac | CW | 9 | ~880 m | 28.0s | 25.15s | `25.2s–36.0s` | +12.5s (5L) | `HUD Trace` / `Verified` |
+| [**Sugar Hill (GP)**](../screenshots/tracks/cs_sugar_hill_gp.svg) | GP / Tarmac | CW | 8 | ~910 m | 28.5s | 25.09s | `25.1s–29.5s` | +12.5s (5L) | `HUD Trace` / `Verified` |
+| [**Maple Ridge (GP)**](../screenshots/tracks/cs_maple_ridge_gp.svg) | GP / Tarmac | CW | 11 | ~1,020 m | 31.5s | 28.24s | `28.2s–33.0s` | +13.0s (5L) | `HUD Trace` / `Verified` |
+| [**Magdalena**](../screenshots/tracks/cs_magdalena.svg) | GP / Tarmac | CW | 9 | ~780 m | 25.0s | 22.44s | `22.4s–27.7s` | +12.0s (6L) | `HUD Trace` / `Verified` |
+| [**Copperwood**](../screenshots/tracks/cs_copperwood.svg) | GP / Tarmac | CCW | 10 | ~940 m | 31.0s | 26.41s | `26.4s–33.1s` | +12.5s (5L) | `HUD Trace` / `Verified` |
+| [**Rennvoort (GP)**](../screenshots/tracks/cs_rennvoort_gp.svg) | GP / Tarmac | CW | 10 | ~1,060 m | 32.5s | 30.58s | `30.6s–34.0s` | +13.5s (5L) | `HUD Trace` / `Verified` |
+| [**Lost Lagoons**](../screenshots/tracks/cs_lost_lagoons.svg) | Fig-8 GP / Tarmac | CCW | 13 | ~1,350 m | 48.0s | 43.68s | `43.7s–51.6s` | +13.5s (5L) | `HUD Trace` / `Verified` |
+| [**Faenza**](../screenshots/tracks/cs_faenza.svg) | GP / Tarmac | CCW | 10 | ~960 m | 29.8s | 26.07s | `26.1s–32.7s` | +13.5s (5L) | `HUD Trace` / `Verified` |
+| [**Siena**](../screenshots/tracks/cs_siena.svg) | GP / Tarmac | CCW | 11 | ~1,120 m | 35.5s | 33.75s | `33.8s–37.6s` | +13.0s (5L) | `HUD Trace` / `Verified` |
+| [**Interstate (Rallycross)**](../screenshots/tracks/cs_interstate_rx.svg) | RX / Tarmac + Dirt | CCW | 10 | ~1,180 m | 40.5s | 36.02s | `36.0s–42.9s` | +13.0s (8L) | `HUD Trace` / `Verified` |
+| [**Buffalo Hill**](../screenshots/tracks/cs_buffalo_hill.svg) | RX / Tarmac + Gravel | CCW | 10 | ~880 m | 32.1s | 27.91s | `27.9s–34.1s` | +12.0s (6L) | `HUD Trace` / `Verified` |
+| [**Tilksport**](../screenshots/tracks/cs_tilksport.svg) | GP / Tarmac | CW | 12 | ~1,220 m | 37.9s | 34.12s | `34.1s–39.5s` | +13.5s (5L) | `HUD Trace` / `Verified` |
+| [**Top Gear Test Track**](../screenshots/tracks/cs_top_gear.svg) | Figure-8 / Tarmac | CW | 8 | 2,820 m* | 33.6s | 29.45s | `28.1s–39.9s` | — (1L) | `HUD Trace` / `Verified` |
+| [**Bullseye Speedway**](../screenshots/tracks/cs_bullseye_speedway.svg) | Banked Oval / Tarmac | CCW | 4 | ~580 m | 18.0s | 17.62s | `17.6s–18.5s` | +10.5s (15L) | `HUD Trace` / `Verified` |
+| [**Speedopolis**](../screenshots/tracks/cs_speedopolis.svg) | High-Speed Oval | CCW | 4 | ~650 m | 18.2s | 16.04s | `16.0s–20.6s` | +10.5s (15L) | `HUD Trace` / `Verified` |
+| [**Thunder Point**](../screenshots/tracks/cs_thunder_point.svg) | Technical GP / Tarmac | CW | 13 | ~1,280 m | 41.5s | 37.35s | `37.4s–45.1s` | +13.5s (5L) | `HUD Trace` / `Verified` |
+| [**Poke Bowl**](../screenshots/tracks/cs_poke_bowl.svg) | Dirt Oval | CCW | 4 | ~380 m | 11.5s | 10.30s | `10.3s–12.5s` | — (20L) | `HUD Trace` / `Verified` |
+| [**Sunny Side Park**](../screenshots/tracks/cs_sunny_side_park.svg) | Didactic GP / Tarmac | CW | 6 | ~510 m | 16.5s | 13.72s | `13.7s–18.1s` | +11.0s (8L) | `HUD Trace` / `Verified` |
+
+*\*Real-world Dunsfold Aerodrome length (`2.82 km`), miniaturized in-game. Note `Siena` camera orientation rotated in Patch v1.1.0 while preserving CCW chirality; `Bullseye Speedway`'s `17.615s` capture includes `+3.000s` Wall Assist penalty; `Top Gear Test Track` preserves the 2021 Invitational GT Time Attack `29.454s` alongside community Clean% (`28.133s`) and PS5 WR (`29.277s`).*
 
 ![Faenza F1 Broadcast Track Callout](../screenshots/tracks/cs_faenza.svg)
 *Figure 4.2 — Featured callout: **Faenza** (`HUD Trace` / `Verified Timing`). A compressed **CCW** homage to Imola rotated 180°, Faenza packs `10` corners into `~960 m` (`29.8s` avg, `2.98s/c`, `S1 10.4s` / `S2 10.1s` / `S3 9.2s`) with a `+13.5s` pit-lane loop curving beneath S1 and the start/finish line. Multi-class verified TT runs span `26.070s` (Storm), `29.655s` (Touring Car, #4 World), `30.890s` (Osprey), and `32.686s` (Feather)—demonstrating how a crisp `T1 → T2 Chicane → T4 Hairpin → T5 Infield Loop → T7 Final Hairpin` cadence creates clean overtaking zones at a `~30s` lap heartbeat while pairing directly with New Star GP's Imola analogue (Adriatic Sea).*
@@ -337,6 +347,49 @@ All four reference frames below are **1920×1080 Steam PC edition** captures (Ap
 77. YouTube — *CS Interstate RX Agitator Race*: [https://www.youtube.com/watch?v=sy7Ks2bOoWc](https://www.youtube.com/watch?v=sy7Ks2bOoWc)
 78. YouTube — *CS Interstate RX Reversed*: [https://www.youtube.com/watch?v=QYxBklIrIVE](https://www.youtube.com/watch?v=QYxBklIrIVE)
 79. YouTube — *CS Interstate RX Canon Reference*: [https://www.youtube.com/watch?v=lzGYGYNQxTA](https://www.youtube.com/watch?v=lzGYGYNQxTA)
+
+
+### Additional Track Atlas Primary Sources (Circuit Superstars)
+
+- [YouTube (sruLHOsV7jU) — Circuit Superstars Magdalena](https://www.youtube.com/watch?v=sruLHOsV7jU)
+- [YouTube (FuTOASY9FxI) — Circuit Superstars Magdalena](https://www.youtube.com/watch?v=FuTOASY9FxI)
+- [YouTube (Nk-V6a6PAIw) — Circuit Superstars Magdalena](https://www.youtube.com/watch?v=Nk-V6a6PAIw)
+- [YouTube (FTukAy2OPXc) — Circuit Superstars Magdalena](https://www.youtube.com/watch?v=FTukAy2OPXc)
+- [YouTube (H3o5PxjU204) — Circuit Superstars Magdalena](https://www.youtube.com/watch?v=H3o5PxjU204)
+- [YouTube (T0AJYeOIyVc) — Circuit Superstars Magdalena](https://www.youtube.com/watch?v=T0AJYeOIyVc)
+- [YouTube (pKz69b-gnig) — Circuit Superstars Lost Lagoons](https://www.youtube.com/watch?v=pKz69b-gnig)
+- [YouTube (U0-CrEmq1rg) — Circuit Superstars Lost Lagoons](https://www.youtube.com/watch?v=U0-CrEmq1rg)
+- [YouTube (NqRTuwC7AT0) — Circuit Superstars Lost Lagoons](https://www.youtube.com/watch?v=NqRTuwC7AT0)
+- [YouTube (D6VyEMDzayM) — Circuit Superstars Lost Lagoons](https://www.youtube.com/watch?v=D6VyEMDzayM)
+- [YouTube (tsGDY42BwHg) — Circuit Superstars Lost Lagoons](https://www.youtube.com/watch?v=tsGDY42BwHg)
+- [YouTube (LDmTvumsPNI) — Circuit Superstars Lost Lagoons](https://www.youtube.com/watch?v=LDmTvumsPNI)
+- [YouTube (7npef3wbwcY) — Circuit Superstars Buffalo Hill](https://www.youtube.com/watch?v=7npef3wbwcY)
+- [YouTube (jzBFP7ZPuKg) — Circuit Superstars Buffalo Hill](https://www.youtube.com/watch?v=jzBFP7ZPuKg)
+- [YouTube (9Iz4LxIIHHs) — Circuit Superstars Buffalo Hill](https://www.youtube.com/watch?v=9Iz4LxIIHHs)
+- [YouTube (oi8JGZBc2v8) — Circuit Superstars Buffalo Hill](https://www.youtube.com/watch?v=oi8JGZBc2v8)
+- [YouTube (omuGwf_peqA) — Circuit Superstars Buffalo Hill](https://www.youtube.com/watch?v=omuGwf_peqA)
+- [Steam News / Announcement — Circuit Superstars (Buffalo Hill)](https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=1097130&enddate=1634074547)
+- [YouTube (RpPqz-2SCGs) — Circuit Superstars Top Gear Test Track](https://www.youtube.com/watch?v=RpPqz-2SCGs)
+- [YouTube (rq0qSGPSSVA) — Circuit Superstars Top Gear Test Track](https://www.youtube.com/watch?v=rq0qSGPSSVA)
+- [YouTube (koWsg33stSo) — Circuit Superstars Speedopolis](https://www.youtube.com/watch?v=koWsg33stSo)
+- [YouTube (b_4znDNmBOU) — Circuit Superstars Speedopolis](https://www.youtube.com/watch?v=b_4znDNmBOU)
+- [YouTube (Yrwru3Wuruk) — Circuit Superstars Speedopolis](https://www.youtube.com/watch?v=Yrwru3Wuruk)
+- [YouTube (X_KkCr0wpyI) — Circuit Superstars Speedopolis](https://www.youtube.com/watch?v=X_KkCr0wpyI)
+- [Saving Content — Circuit Superstars Spring Update (Mar 2022)](https://www.savingcontent.com/2022/03/25/circuit-superstars-improves-physics-adds-private-custom-lobbies-new-vehicles-and-tracks-in-the-spring-update/)
+- [YouTube (ILy8D8Edw4Q) — Circuit Superstars Thunder Point](https://www.youtube.com/watch?v=ILy8D8Edw4Q)
+- [YouTube (Ct1yjtyoDFQ) — Circuit Superstars Thunder Point](https://www.youtube.com/watch?v=Ct1yjtyoDFQ)
+- [YouTube (8lm4TaXIsy4) — Circuit Superstars Thunder Point](https://www.youtube.com/watch?v=8lm4TaXIsy4)
+- [YouTube (V6ML2nFk97I) — Circuit Superstars Thunder Point](https://www.youtube.com/watch?v=V6ML2nFk97I)
+- [Steam News / Announcement — Circuit Superstars (Thunder Point)](https://store.steampowered.com/news/app/1097130/view/3645149037656527330)
+- [YouTube (UIBt7LaTXYk) — Circuit Superstars Poke Bowl](https://www.youtube.com/watch?v=UIBt7LaTXYk)
+- [YouTube (tsGcgj83r6k) — Circuit Superstars Poke Bowl](https://www.youtube.com/watch?v=tsGcgj83r6k)
+- [YouTube (UiKzXen0UX4) — Circuit Superstars Poke Bowl](https://www.youtube.com/watch?v=UiKzXen0UX4)
+- [YouTube (DcBiw9I2iOo) — Circuit Superstars Poke Bowl](https://www.youtube.com/watch?v=DcBiw9I2iOo)
+- [Steam News / Announcement — Circuit Superstars (Poke Bowl)](https://store.steampowered.com/news/app/1097130/view/3372652726359979640)
+- [YouTube (ePAIvLLSoI4) — Circuit Superstars Sunny Side Park](https://www.youtube.com/watch?v=ePAIvLLSoI4)
+- [YouTube (dtFv8wanoBw) — Circuit Superstars Sunny Side Park](https://www.youtube.com/watch?v=dtFv8wanoBw)
+- [YouTube (TeSV9OBldvo) — Circuit Superstars Sunny Side Park](https://www.youtube.com/watch?v=TeSV9OBldvo)
+- [YouTube (dwPSMiia2XI) — Circuit Superstars Sunny Side Park](https://www.youtube.com/watch?v=dwPSMiia2XI)
 
 ---
 

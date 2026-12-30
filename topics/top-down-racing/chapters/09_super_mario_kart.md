@@ -140,15 +140,36 @@ Technically, every course is a single **1024×1024 pixel flat affine plane** com
 
 ### F1 Broadcast-Style Track Layout Benchmarks
 
-The grid below flanks *Super Mario Kart*'s entire difficulty arc inside a single Mode 7 plane: **Mario Circuit 1** (Mushroom Cup opener, onboarding gold standard) beside **Rainbow Road** (Special Cup finale, zero-rail gauntlet). Both track shapes are now **`Tilemap Trace`** extractions traced directly from stitched SNES maps ([VGMaps SNES — MC1](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-MarioCircuit1.png); [Rainbow Road](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-RainbowRoad.png); [SNES Index](https://www.vgmaps.com/Atlas/SuperNES/index.htm)), paired with **`Verified Timing`** anchored to December 2026 `mkwrs.com` 100cc Time Trial world records ([Mario Kart World Records, 2026](https://mkwrs.com/smk/); [Super Mario Wiki — MC1](https://www.mariowiki.com/Mario_Circuit_1); [Super Mario Wiki — Rainbow Road](https://www.mariowiki.com/Rainbow_Road_(Super_Mario_Kart)); [Ramp](https://www.mariowiki.com/Ramp)). Note that the local screenshot `super_mario_kart_yt_AlAmXXNz5ac.jpg` in Section 9 depicts *Mario Circuit 3*, not *Mario Circuit 1*.
+The two paired `5×2` vector plates below trace *Super Mario Kart*'s **complete 20-course SNES Championship roster** across all four cups (**Mushroom**, **Flower**, **Star**, and **Special**). Every layout is a **`Tilemap Trace`** extracted 1:1 from native `1024×1024` Mode 7 stitched course maps ([VGMaps SNES Index](https://www.vgmaps.com/Atlas/SuperNES/index.htm)), paired with **`Verified Timing`** anchored to December 2026 `mkwrs.com` 100cc Time Trial world records ([Mario Kart World Records, 2026](https://mkwrs.com/smk/); [Super Mario Wiki](https://www.mariowiki.com/Super_Mario_Kart)). All 20 races launch heading north—so a right-side checkered line yields **CCW** and a left-side line yields **CW**. Note that the local screenshot `super_mario_kart_yt_AlAmXXNz5ac.jpg` in Section 9 depicts *Mario Circuit 3*, not *Mario Circuit 1*.
 
-![Super Mario Kart (1992) F1 broadcast-style track layout benchmarks comparing Mario Circuit 1 and Rainbow Road](../screenshots/f1_grid_09_super_mario_kart.svg)
-*Track Layout Benchmark Grid — Super Mario Kart (1992) (`f1_grid_09_super_mario_kart.svg`; `Tilemap Trace` geometry from SNES maps, `Verified Timing` from `mkwrs.com`). Left panel (`Mario Circuit 1`, CCW, 5c): traced from the stitched SNES map confirming the grid below the right-hand checkered line, straight NW backstretch, and the dashed green **inner sand shortcut cutting across Turn 4's sharp right apex**. Right panel (`Rainbow Road`, CW, 8c): verified grid heading north on the left straight, taller central S-bend, yellow beveled hop ramps, and a bottom **twin-lane split fork** around a rectangular void gap (south open lane vs. north `?`-panel lane in dashed green).*
+![Super Mario Kart (1992) Mushroom & Flower Cups — 10 SNES Mode 7 tilemap traces (Plate 1/2)](../screenshots/f1_grid_09a_super_mario_kart_mushroom_flower.svg)
+*Complete Championship Atlas — Plate 1/2 (`f1_grid_09a_super_mario_kart_mushroom_flower.svg`; `Tilemap Trace` / `Verified Timing`). Covers **Mushroom Cup** (`Mario Circuit 1`, `Donut Plains 1`, `Ghost Valley 1`, `Bowser Castle 1`, `Mario Circuit 2`) and **Flower Cup** (`Choco Island 1`, `Ghost Valley 2`, `Donut Plains 2`, `Bowser Castle 2`, `Mario Circuit 3`), highlighting dashed green sand, wall-gap, Feather, and fork shortcuts directly from SNES ROM tiles.*
 
-| Track | Dir | Corners | Avg Lap | Pro/Fast | Laps | Sec/Corner | Provenance | Analogue / Key Notes |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| **Mario Circuit 1** (`smk_mario_circuit_1.svg`) | CCW | 5 | 13.6 s | 10.79 s | 5 | 2.72 s/c | `Tilemap Trace` / `Verified Timing` | `onboarding` · ~340 m est.; inner T4 sand cut; NTSC 100cc WR `0'55"87` / Flap `0'10"79`; PAL `0'57"90` / `0'11"22` |
-| **Rainbow Road** (`smk_rainbow_road.svg`) | CW | 8 | 20.8 s | 16.47 s | 5 | 2.60 s/c | `Tilemap Trace` / `Verified Timing` | `zero-rail` · ~490 m est.; twin-lane void fork; NTSC 100cc WR `1'23"29` / Flap `0'16"47`; PAL `1'26"36` / `0'17"06` |
+![Super Mario Kart (1992) Star & Special Cups — 10 SNES Mode 7 tilemap traces (Plate 2/2)](../screenshots/f1_grid_09b_super_mario_kart_star_special.svg)
+*Complete Championship Atlas — Plate 2/2 (`f1_grid_09b_super_mario_kart_star_special.svg`; `Tilemap Trace` / `Verified Timing`). Covers **Star Cup** (`Koopa Beach 1`, `Choco Island 2`, `Vanilla Lake 1`, `Bowser Castle 3`, `Mario Circuit 4`) and **Special Cup** (`Donut Plains 3`, `Koopa Beach 2`, `Ghost Valley 3`, `Vanilla Lake 2`, `Rainbow Road`), contrasting compact 4-corner ice/beach loops (`11.0–11.9 s`) against zero-rail `Rainbow Road` (`20.8 s`, `8c`).*
+
+| Cup | Course (`SVG` Card) | Dir | Corners | Avg Lap | Flap WR (NTSC) | NTSC 5L WR | Sec/Corner | Shortcut / Key Feature |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| Mushroom 1 | [**Mario Circuit 1**](../screenshots/tracks/smk_mario_circuit_1.svg) | CCW | 5 | 13.6 s | `0'10"79` | `0'55"87` | 2.72 s/c | T4 inner sand cut (`onboarding`) |
+| Mushroom 2 | [**Donut Plains 1**](../screenshots/tracks/smk_donut_plains_1.svg) | CW | 7 | 16.8 s | `0'13"16` | `1'07"54` | 2.40 s/c | Grass wall-gap cut past bridge |
+| Mushroom 3 | [**Ghost Valley 1**](../screenshots/tracks/smk_ghost_valley_1.svg) | CCW | 9 | 14.8 s | `0'11"63` | `0'59"09` | 1.64 s/c | Feather abyss jump across final bends |
+| Mushroom 4 | [**Bowser Castle 1**](../screenshots/tracks/smk_bowser_castle_1.svg) | CCW | 10 | 21.2 s | `0'16"85` | `1'25"00` | 2.12 s/c | Right-angle lava walkways, Thwomps |
+| Mushroom 5 | [**Mario Circuit 2**](../screenshots/tracks/smk_mario_circuit_2.svg) | CCW | 9 | 14.3 s | `0'11"12` | `0'59"92` | 1.59 s/c | Iconic overpass jump + sand cut |
+| Flower 1 | [**Choco Island 1**](../screenshots/tracks/smk_choco_island_1.svg) | CCW | 6 | 12.4 s | `0'09"74` | `0'50"49` | 2.07 s/c | Compact bumpy mud loop |
+| Flower 2 | [**Ghost Valley 2**](../screenshots/tracks/smk_ghost_valley_2.svg) | CW | 10 | 14.4 s | `0'11"33` | `0'57"78` | 1.44 s/c | Feather gap jump across inner void |
+| Flower 3 | [**Donut Plains 2**](../screenshots/tracks/smk_donut_plains_2.svg) | CCW | 7 | 20.4 s | `0'16"13` | `1'21"93` | 2.91 s/c | Monty Mole hazard straights |
+| Flower 4 | [**Bowser Castle 2**](../screenshots/tracks/smk_bowser_castle_2.svg) | CW | 10 | 24.3 s | `0'19"19` | `1'37"44` | 2.43 s/c | Longest SMK lap; lower fork + STOP trap |
+| Flower 5 | [**Mario Circuit 3**](../screenshots/tracks/smk_mario_circuit_3.svg) | CW | 11 | 20.4 s | `0'16"16` | `1'22"50` | 1.85 s/c | Wall-gap sand cut (`CIRCUIT-01`) |
+| Star 1 | [**Koopa Beach 1**](../screenshots/tracks/smk_koopa_beach_1.svg) | CW | 4 | 11.4 s | `0'08"73` | `0'45"63` | 2.85 s/c | Shallow-water lagoon cut |
+| Star 2 | [**Choco Island 2**](../screenshots/tracks/smk_choco_island_2.svg) | CW | 5 | 15.6 s | `0'12"05` | `1'01"56` | 3.12 s/c | Massive mud lake + jump ramp pen |
+| Star 3 | [**Vanilla Lake 1**](../screenshots/tracks/smk_vanilla_lake_1.svg) | CW | 4 | 11.9 s | `0'09"13` | `0'46"87` | 2.98 s/c | Slickest ice surface; breakable blocks |
+| Star 4 | [**Bowser Castle 3**](../screenshots/tracks/smk_bowser_castle_3.svg) | CCW | 8 | 21.7 s | `0'17"03` | `1'26"46` | 2.71 s/c | 3-way fork right zipper lane |
+| Star 5 | [**Mario Circuit 4**](../screenshots/tracks/smk_mario_circuit_4.svg) | CCW | 9 | 22.0 s | `0'17"39` | `1'28"19` | 2.44 s/c | Late wall-gap cut; Feathers disabled |
+| Special 1 | [**Donut Plains 3**](../screenshots/tracks/smk_donut_plains_3.svg) | CW | 7 | 18.2 s | `0'14"19` | `1'12"34` | 2.60 s/c | Broken bridge hop shortcut |
+| Special 2 | [**Koopa Beach 2**](../screenshots/tracks/smk_koopa_beach_2.svg) | CCW | 6 | 12.8 s | `0'09"91` | `0'52"73` | 2.13 s/c | Single-island deep-water weave |
+| Special 3 | [**Ghost Valley 3**](../screenshots/tracks/smk_ghost_valley_3.svg) | CW | 10 | 18.2 s | `0'14"19` | `1'11"87` | 1.82 s/c | Early Feather abyss skip |
+| Special 4 | [**Vanilla Lake 2**](../screenshots/tracks/smk_vanilla_lake_2.svg) | CCW | 4 | 11.0 s | `0'08"39` | `0'45"93` | 2.75 s/c | Shortest avg lap; final snow wall-gap |
+| Special 5 | [**Rainbow Road**](../screenshots/tracks/smk_rainbow_road.svg) | CW | 8 | 20.8 s | `0'16"47` | `1'23"29` | 2.60 s/c | Zero rails (`zero-rail`), twin-lane void fork |
 
 ![Super Mario Kart Mario Circuit 1 individual F1 telemetry card](../screenshots/tracks/smk_mario_circuit_1.svg)
 *Featured Track Callout 1 — Mario Circuit 1 (`smk_mario_circuit_1.svg`; `Tilemap Trace` / `Verified Timing`). Five corners spread across ~340 m yield an unhurried `2.72 s/c` rhythm (balanced `S1` 4.5 s / `S2` 4.6 s / `S3` 4.5 s splits): the straight NW backstretch runs cleanly from T1 to T2, while the Mushroom sand shortcut slices directly inside **T4's sharp right apex** rather than the outer SW verge ([VGMaps SNES MC1](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-MarioCircuit1.png); [Super Mario Wiki](https://www.mariowiki.com/Mario_Circuit_1)).*
@@ -346,6 +367,46 @@ For contemporary product leaders building arcade, party, or top-down/chase hybri
 31. VGMaps SNES — *Super Mario Kart* *Rainbow Road* stitched map: https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-RainbowRoad.png
 32. VGMaps SNES Index: https://www.vgmaps.com/Atlas/SuperNES/index.htm
 33. Super Mario Wiki — *Mario Circuit 1* & *Ramp*: https://www.mariowiki.com/Mario_Circuit_1 | https://www.mariowiki.com/Ramp
+
+
+### Additional Track Atlas Primary Sources (Super Mario Kart)
+
+- [Super Mario Wiki — Donut Plains 1](https://www.mariowiki.com/SNES_Donut_Plains_1)
+- [VGMaps SNES — Donut Plains 1](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-DonutPlains1.png)
+- [Super Mario Wiki — Ghost Valley 1](https://www.mariowiki.com/SNES_Ghost_Valley_1)
+- [VGMaps SNES — Ghost Valley 1](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-GhostValley1.png)
+- [Super Mario Wiki — Bowser Castle 1](https://www.mariowiki.com/SNES_Bowser_Castle_1)
+- [VGMaps SNES — Bowser Castle 1](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-BowserCastle1.png)
+- [Super Mario Wiki — Mario Circuit 2](https://www.mariowiki.com/SNES_Mario_Circuit_2)
+- [VGMaps SNES — Mario Circuit 2](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-MarioCircuit2.png)
+- [Super Mario Wiki — Choco Island 1](https://www.mariowiki.com/SNES_Choco_Island_1)
+- [VGMaps SNES — Choco Island 1](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-ChocoIsland1.png)
+- [Super Mario Wiki — Ghost Valley 2](https://www.mariowiki.com/SNES_Ghost_Valley_2)
+- [VGMaps SNES — Ghost Valley 2](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-GhostValley2.png)
+- [Super Mario Wiki — Donut Plains 2](https://www.mariowiki.com/SNES_Donut_Plains_2)
+- [VGMaps SNES — Donut Plains 2](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-DonutPlains2.png)
+- [Super Mario Wiki — Bowser Castle 2](https://www.mariowiki.com/SNES_Bowser_Castle_2)
+- [VGMaps SNES — Bowser Castle 2](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-BowserCastle2.png)
+- [Super Mario Wiki — Mario Circuit 3](https://www.mariowiki.com/SNES_Mario_Circuit_3)
+- [VGMaps SNES — Mario Circuit 3](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-MarioCircuit3.png)
+- [Super Mario Wiki — Koopa Beach 1](https://www.mariowiki.com/SNES_Koopa_Beach_1)
+- [VGMaps SNES — Koopa Beach 1](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-KoopaBeach1.png)
+- [Super Mario Wiki — Choco Island 2](https://www.mariowiki.com/SNES_Choco_Island_2)
+- [VGMaps SNES — Choco Island 2](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-ChocoIsland2.png)
+- [Super Mario Wiki — Vanilla Lake 1](https://www.mariowiki.com/SNES_Vanilla_Lake_1)
+- [VGMaps SNES — Vanilla Lake 1](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-VanillaLake1.png)
+- [Super Mario Wiki — Bowser Castle 3](https://www.mariowiki.com/SNES_Bowser_Castle_3)
+- [VGMaps SNES — Bowser Castle 3](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-BowserCastle3.png)
+- [Super Mario Wiki — Mario Circuit 4](https://www.mariowiki.com/SNES_Mario_Circuit_4)
+- [VGMaps SNES — Mario Circuit 4](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-MarioCircuit4.png)
+- [Super Mario Wiki — Donut Plains 3](https://www.mariowiki.com/SNES_Donut_Plains_3)
+- [VGMaps SNES — Donut Plains 3](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-DonutPlains3.png)
+- [Super Mario Wiki — Koopa Beach 2](https://www.mariowiki.com/SNES_Koopa_Beach_2)
+- [VGMaps SNES — Koopa Beach 2](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-KoopaBeach2.png)
+- [Super Mario Wiki — Ghost Valley 3](https://www.mariowiki.com/SNES_Ghost_Valley_3)
+- [VGMaps SNES — Ghost Valley 3](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-GhostValley3.png)
+- [Super Mario Wiki — Vanilla Lake 2](https://www.mariowiki.com/SNES_Vanilla_Lake_2)
+- [VGMaps SNES — Vanilla Lake 2](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-VanillaLake2.png)
 
 ---
 

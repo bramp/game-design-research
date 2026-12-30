@@ -97,9 +97,9 @@ A Senior PM greenlighting a top-down, isometric, or arcade racing game should de
 
 ## Master Consolidated Bibliography & Source Index
 
-Every URL below was extracted and deduplicated automatically from the compiled monograph's inline citations, chapter reference blocks, and verified screenshot provenance manifest (**1400 unique verified sources**).
+Every URL below was extracted and deduplicated automatically from the compiled monograph's inline citations, chapter reference blocks, and verified screenshot provenance manifest (**1535 unique verified sources**).
 
-### A. YouTube Walkthroughs, Longplays & Video References (181)
+### A. YouTube Walkthroughs, Longplays & Video References (256)
 
 - **`[R0001]`** https://www.youtube.com/watch?v=-0gWPf4qeD0 — <https://www.youtube.com/watch?v=-0gWPf4qeD0>
 - **`[R0002]`** https://www.youtube.com/watch?v=-8Ta0o21Y0A — <https://www.youtube.com/watch?v=-8Ta0o21Y0A>
@@ -110,1406 +110,1541 @@ Every URL below was extracted and deduplicated automatically from the compiled m
 - **`[R0007]`** *SWGP2 Is Gran Turismo With a Retro Arcade Twist* — <https://www.youtube.com/watch?v=03DD3XZXQJA>
 - **`[R0008]`** `03HsSJFaUVQ` — <https://www.youtube.com/watch?v=03HsSJFaUVQ>
 - **`[R0009]`** https://www.youtube.com/watch?v=05JRZfJiwBc — <https://www.youtube.com/watch?v=05JRZfJiwBc>
-- **`[R0010]`** `0oFGD1C4p60` — <https://www.youtube.com/watch?v=0oFGD1C4p60>
-- **`[R0011]`** YouTube — Circuit Superstars Interstate (Rallycross) Storm TT 36.024s — <https://www.youtube.com/watch?v=1BLJyh_XVJU>
-- **`[R0012]`** *GeneRally 2 - All Tracks Gameplay Racing PC Steam 4K* — <https://www.youtube.com/watch?v=1h4czJ7HRLU>
-- **`[R0013]`** `20KZPkLbXxE` — <https://www.youtube.com/watch?v=20KZPkLbXxE>
-- **`[R0014]`** https://www.youtube.com/watch?v=24iEA4P7v-w — <https://www.youtube.com/watch?v=24iEA4P7v-w>
-- **`[R0015]`** https://www.youtube.com/watch?v=2C5vvt6YgMY — <https://www.youtube.com/watch?v=2C5vvt6YgMY>
-- **`[R0016]`** https://www.youtube.com/watch?v=2ZXpvhXPpd4 — <https://www.youtube.com/watch?v=2ZXpvhXPpd4>
-- **`[R0017]`** https://www.youtube.com/watch?v=35_q81pyYsU — <https://www.youtube.com/watch?v=35_q81pyYsU>
-- **`[R0018]`** youtube.com — <https://www.youtube.com/watch?v=3ciYgVYQ8sg>
-- **`[R0019]`** chessjerk, 2026 — <https://www.youtube.com/watch?v=3OKVzVGQ-kk>
-- **`[R0020]`** AL82 Retrogaming Longplays, YouTube — <https://www.youtube.com/watch?v=4hm2QayyRAk>
-- **`[R0021]`** YT `4n_R8ynt0YE` — <https://www.youtube.com/watch?v=4n_R8ynt0YE>
-- **`[R0022]`** `4sqb5o9C4U8` — <https://www.youtube.com/watch?v=4sqb5o9C4U8>
-- **`[R0023]`** Watch `55Pk2qNVvKk` — <https://www.youtube.com/watch?v=55Pk2qNVvKk>
-- **`[R0024]`** `5iagxv1Pgeo` — <https://www.youtube.com/watch?v=5iagxv1Pgeo>
-- **`[R0025]`** `5NiV9Q0_9gM` — <https://www.youtube.com/watch?v=5NiV9Q0_9gM>
-- **`[R0026]`** *Art of Rally - One Stage in every Location (Top Leaderboard Runs)* — <https://www.youtube.com/watch?v=5U1zDJ3pjv4>
-- **`[R0027]`** YouTube `64zdgxamzcA` — <https://www.youtube.com/watch?v=64zdgxamzcA>
-- **`[R0028]`** https://www.youtube.com/watch?v=6OOfRl0-AJY — <https://www.youtube.com/watch?v=6OOfRl0-AJY>
-- **`[R0029]`** `6Rm90eITA_c` — <https://www.youtube.com/watch?v=6Rm90eITA_c>
-- **`[R0030]`** Super Cars II - Atari ST (1991) — <https://www.youtube.com/watch?v=7IJ9u93fM48>
-- **`[R0031]`** https://www.youtube.com/watch?v=7lcQt1RlpmI — <https://www.youtube.com/watch?v=7lcQt1RlpmI>
-- **`[R0032]`** `7LskINepCc8` — <https://www.youtube.com/watch?v=7LskINepCc8>
-- **`[R0033]`** `7W2dRir2uzE` — <https://www.youtube.com/watch?v=7W2dRir2uzE>
-- **`[R0034]`** YouTube `8CXpv_8GARA`, 2020 — <https://www.youtube.com/watch?v=8CXpv_8GARA>
-- **`[R0035]`** YouTube `90QbWHAro5U`, 2020 — <https://www.youtube.com/watch?v=90QbWHAro5U>
-- **`[R0036]`** https://www.youtube.com/watch?v=9ZqKFdu0nrA — <https://www.youtube.com/watch?v=9ZqKFdu0nrA>
-- **`[R0037]`** YouTube `_gcsA5kx6QM`, 2020 — <https://www.youtube.com/watch?v=_gcsA5kx6QM>
-- **`[R0038]`** `_s4LJqoYAvI` — <https://www.youtube.com/watch?v=_s4LJqoYAvI>
-- **`[R0039]`** https://www.youtube.com/watch?v=_teWotojjX0 — <https://www.youtube.com/watch?v=_teWotojjX0>
-- **`[R0040]`** YouTube — PGRC MT Rushmore Ultra (00:52.100) — <https://www.youtube.com/watch?v=a1ozACsmXYs>
-- **`[R0041]`** World-of-Longplays, `AlAmXXNz5ac` — <https://www.youtube.com/watch?v=AlAmXXNz5ac>
-- **`[R0042]`** Watch on YouTube — <https://www.youtube.com/watch?v=avsBrAbom2c>
-- **`[R0043]`** `b9OLGXou_o8` — <https://www.youtube.com/watch?v=b9OLGXou_o8>
-- **`[R0044]`** https://www.youtube.com/watch?v=bbL_4WPTLrk — <https://www.youtube.com/watch?v=bbL_4WPTLrk>
-- **`[R0045]`** *Australia DLC Launch Trailer* — <https://www.youtube.com/watch?v=bQjhP0uGc8I>
-- **`[R0046]`** https://www.youtube.com/watch?v=BTVbtuN0nRY — <https://www.youtube.com/watch?v=BTVbtuN0nRY>
-- **`[R0047]`** https://www.youtube.com/watch?v=C7307qRmlMI — <https://www.youtube.com/watch?v=C7307qRmlMI>
-- **`[R0048]`** `CHMWuBV8lUI` — <https://www.youtube.com/watch?v=CHMWuBV8lUI>
-- **`[R0049]`** YouTube `CIElhN1sfa0`, 2020 — <https://www.youtube.com/watch?v=CIElhN1sfa0>
-- **`[R0050]`** YouTube `cLHIszUWkJ8` — <https://www.youtube.com/watch?v=cLHIszUWkJ8>
-- **`[R0051]`** https://www.youtube.com/watch?v=ClNf_yl3k0M — <https://www.youtube.com/watch?v=ClNf_yl3k0M>
-- **`[R0052]`** *Super Woden GP 2 - Junior Cup & Weekend Trophies - Gameplay Walkthrough #1* — <https://www.youtube.com/watch?v=cNirgjhEgZE>
-- **`[R0053]`** *23 Year Old Top-Down Racer Still Beats All the New Ones* — <https://www.youtube.com/watch?v=Co6jyBX7VT0>
-- **`[R0054]`** https://www.youtube.com/watch?v=COVpSm5VjtI — <https://www.youtube.com/watch?v=COVpSm5VjtI>
-- **`[R0055]`** https://www.youtube.com/watch?v=ddKb4FG5T7I — <https://www.youtube.com/watch?v=ddKb4FG5T7I>
-- **`[R0056]`** https://www.youtube.com/watch?v=dDkviVS90Y8 — <https://www.youtube.com/watch?v=dDkviVS90Y8>
-- **`[R0057]`** YouTube — New Star GP Brasilia GP Reference — <https://www.youtube.com/watch?v=DE5lzp-3YWg>
-- **`[R0058]`** https://www.youtube.com/watch?v=DoRFIn7Leu0 — <https://www.youtube.com/watch?v=DoRFIn7Leu0>
-- **`[R0059]`** `dprpXUWrH3Y` — <https://www.youtube.com/watch?v=dprpXUWrH3Y>
-- **`[R0060]`** *Super Woden GP II - Launch Trailer \| PS5 & PS4 Games* — <https://www.youtube.com/watch?v=EEI0YLCGj1Q>
-- **`[R0061]`** chessjerk any%, 2026 — <https://www.youtube.com/watch?v=ELQZpsMMSGE>
-- **`[R0062]`** World-of-Longplays, `ePzwMEdrkh0` — <https://www.youtube.com/watch?v=ePzwMEdrkh0>
-- **`[R0063]`** *ALL Super Woden GP 2 REAL Life Racetracks!* — <https://www.youtube.com/watch?v=eRCPBwiVcDU>
-- **`[R0064]`** https://www.youtube.com/watch?v=EsoQmIWyaYA — <https://www.youtube.com/watch?v=EsoQmIWyaYA>
-- **`[R0065]`** YT `ev_S3qFKVgA` — <https://www.youtube.com/watch?v=ev_S3qFKVgA>
-- **`[R0066]`** https://www.youtube.com/watch?v=evwliBBgERI — <https://www.youtube.com/watch?v=evwliBBgERI>
-- **`[R0067]`** RetroGamer. biz, 2011 — <https://www.youtube.com/watch?v=F3DAkHLrJb0>
-- **`[R0068]`** World-of-Longplays, YouTube — <https://www.youtube.com/watch?v=F3gvfxHBiWc>
-- **`[R0069]`** `FoHdXdMg9QI` — <https://www.youtube.com/watch?v=FoHdXdMg9QI>
-- **`[R0070]`** YouTube — art of rally WR: Kenya Lake Nakuru Group B (01:06.800) — <https://www.youtube.com/watch?v=gCx9iQksdbI>
-- **`[R0071]`** `GE9BsU_1E90` — <https://www.youtube.com/watch?v=GE9BsU_1E90>
-- **`[R0072]`** WaltekGkay Speedrun, 2026 — <https://www.youtube.com/watch?v=giRPMDFWoa4>
-- **`[R0073]`** YT `GkE9lyvvz1Q` — <https://www.youtube.com/watch?v=GkE9lyvvz1Q>
-- **`[R0074]`** *ART OF RALLY \| ONLY 1 PLACE \| 0 RESTARTS \| Gameplay Walkthrough FULL GAME* — <https://www.youtube.com/watch?v=gKk-aBQ-z00>
-- **`[R0075]`** `gpy4wqboTtk` — <https://www.youtube.com/watch?v=gpy4wqboTtk>
-- **`[R0076]`** YT `GsQTCnco120` — <https://www.youtube.com/watch?v=GsQTCnco120>
-- **`[R0077]`** https://www.youtube.com/watch?v=gz7ZWvOTk0w — <https://www.youtube.com/watch?v=gz7ZWvOTk0w>
-- **`[R0078]`** YT `h0iZp0YLkBA` — <https://www.youtube.com/watch?v=h0iZp0YLkBA>
-- **`[R0079]`** YouTube — art of rally WR: Sardinia Portu Maga Group A (03:13.967) — <https://www.youtube.com/watch?v=h0N5BlTJEOU>
-- **`[R0080]`** Amiga music: Super Cars II (menu - Dolby Headphone) — <https://www.youtube.com/watch?v=hAN1ole9WnU>
-- **`[R0081]`** YouTube `hAxzj4EVb_Q` — <https://www.youtube.com/watch?v=hAxzj4EVb_Q>
-- **`[R0082]`** YouTube — Super Woden GP 2 Plattsburg 24H — <https://www.youtube.com/watch?v=HDttCYjdsbk>
-- **`[R0083]`** YT `HebBHuEJleI` — <https://www.youtube.com/watch?v=HebBHuEJleI>
-- **`[R0084]`** https://www.youtube.com/watch?v=HfGzmstYUGk — <https://www.youtube.com/watch?v=HfGzmstYUGk>
-- **`[R0085]`** `hfXyVTUqqMA` — <https://www.youtube.com/watch?v=hfXyVTUqqMA>
-- **`[R0086]`** Watch on YouTube — <https://www.youtube.com/watch?v=hgT3h1KRSYs>
-- **`[R0087]`** https://www.youtube.com/watch?v=I_zV7LNMzQY — <https://www.youtube.com/watch?v=I_zV7LNMzQY>
-- **`[R0088]`** YT `iPmilqFa2cY` — <https://www.youtube.com/watch?v=iPmilqFa2cY>
-- **`[R0089]`** *Indonesia Launch Trailer* — <https://www.youtube.com/watch?v=jAjm1y_3se4>
-- **`[R0090]`** https://www.youtube.com/watch?v=jdqMAuJCqqM — <https://www.youtube.com/watch?v=jdqMAuJCqqM>
-- **`[R0091]`** Firen Run `JJiHijmZDy0` — <https://www.youtube.com/watch?v=JJiHijmZDy0>
-- **`[R0092]`** https://www.youtube.com/watch?v=jpSpOn8IJC8 — <https://www.youtube.com/watch?v=jpSpOn8IJC8>
-- **`[R0093]`** YouTube — Circuit Superstars Tilksport Track Reference — <https://www.youtube.com/watch?v=JyoY9B_3la0>
-- **`[R0094]`** https://www.youtube.com/watch?v=K6kA1ONq0J8 — <https://www.youtube.com/watch?v=K6kA1ONq0J8>
-- **`[R0095]`** Watch `KusvcKJLCOg` — <https://www.youtube.com/watch?v=KusvcKJLCOg>
-- **`[R0096]`** https://www.youtube.com/watch?v=KYcNvAAeu6k — <https://www.youtube.com/watch?v=KYcNvAAeu6k>
-- **`[R0097]`** YouTube — New Star GP Adriatic Sea HUD Lap 1 (1:09.96) — <https://www.youtube.com/watch?v=L3Nt6uTgPzA>
-- **`[R0098]`** https://www.youtube.com/watch?v=l_CYDNJq5Fc — <https://www.youtube.com/watch?v=l_CYDNJq5Fc>
-- **`[R0099]`** https://www.youtube.com/watch?v=LG1CtlFRmpU — <https://www.youtube.com/watch?v=LG1CtlFRmpU>
-- **`[R0100]`** *GeneRally Gameplay 1080p60* (`LJ4zi7UaEAU`) — <https://www.youtube.com/watch?v=LJ4zi7UaEAU>
-- **`[R0101]`** https://www.youtube.com/watch?v=LS3LWOtaJkw — <https://www.youtube.com/watch?v=LS3LWOtaJkw>
-- **`[R0102]`** https://www.youtube.com/watch?v=lzGYGYNQxTA — <https://www.youtube.com/watch?v=lzGYGYNQxTA>
-- **`[R0103]`** `m3zAA-zpRWU` — <https://www.youtube.com/watch?v=m3zAA-zpRWU>
-- **`[R0104]`** `m8L-3aEFJcc` — <https://www.youtube.com/watch?v=m8L-3aEFJcc>
-- **`[R0105]`** `Mc9xnwou0JE` — <https://www.youtube.com/watch?v=Mc9xnwou0JE>
-- **`[R0106]`** https://www.youtube.com/watch?v=MS-QLG5SkPE — <https://www.youtube.com/watch?v=MS-QLG5SkPE>
-- **`[R0107]`** `Mun0ypf8dTs` — <https://www.youtube.com/watch?v=Mun0ypf8dTs>
-- **`[R0108]`** *How Camera Perspectives Affect Your Favorite Games* — <https://www.youtube.com/watch?v=myX5qqhENSo>
-- **`[R0109]`** https://www.youtube.com/watch?v=n9WfYEj96_M — <https://www.youtube.com/watch?v=n9WfYEj96_M>
-- **`[R0110]`** https://www.youtube.com/watch?v=nMEg-xMxCXk — <https://www.youtube.com/watch?v=nMEg-xMxCXk>
-- **`[R0111]`** https://www.youtube.com/watch?v=NxlEs_32KL0 — <https://www.youtube.com/watch?v=NxlEs_32KL0>
-- **`[R0112]`** `o74RMJRCo1c` — <https://www.youtube.com/watch?v=o74RMJRCo1c>
-- **`[R0113]`** https://www.youtube.com/watch?v=o79YFgTGvvQ — <https://www.youtube.com/watch?v=o79YFgTGvvQ>
-- **`[R0114]`** YouTube `oA5jWVayA2Y`, 2020 — <https://www.youtube.com/watch?v=oA5jWVayA2Y>
-- **`[R0115]`** World-of-Longplays SNES, `oFobNkUwkEM` — <https://www.youtube.com/watch?v=oFobNkUwkEM>
-- **`[R0116]`** YT `Ok8G_OtvgZ8` — <https://www.youtube.com/watch?v=Ok8G_OtvgZ8>
-- **`[R0117]`** chessjerk rageless%, 2025 — <https://www.youtube.com/watch?v=OlJ70VFEsZE>
-- **`[R0118]`** https://www.youtube.com/watch?v=osiujH6XIRQ — <https://www.youtube.com/watch?v=osiujH6XIRQ>
-- **`[R0119]`** *GeneRally 2 has added GeneRally 1 track importing and its a game changer!* — <https://www.youtube.com/watch?v=oWgBHWRlgeI>
-- **`[R0120]`** https://www.youtube.com/watch?v=p7SqCMR0Hus — <https://www.youtube.com/watch?v=p7SqCMR0Hus>
-- **`[R0121]`** https://www.youtube.com/watch?v=P8iPuiSeeTE — <https://www.youtube.com/watch?v=P8iPuiSeeTE>
-- **`[R0122]`** https://www.youtube.com/watch?v=p9NbdYmHLT0 — <https://www.youtube.com/watch?v=p9NbdYmHLT0>
-- **`[R0123]`** `PI7kZf9QSac` — <https://www.youtube.com/watch?v=PI7kZf9QSac>
-- **`[R0124]`** `pLa8CAoZz4U` — <https://www.youtube.com/watch?v=pLa8CAoZz4U>
-- **`[R0125]`** https://www.youtube.com/watch?v=prWtne0ZEBg — <https://www.youtube.com/watch?v=prWtne0ZEBg>
-- **`[R0126]`** https://www.youtube.com/watch?v=pybSQmwIP5E — <https://www.youtube.com/watch?v=pybSQmwIP5E>
-- **`[R0127]`** https://www.youtube.com/watch?v=q-Y0fo_JHnc — <https://www.youtube.com/watch?v=q-Y0fo_JHnc>
-- **`[R0128]`** https://www.youtube.com/watch?v=q_9SCWyxakU — <https://www.youtube.com/watch?v=q_9SCWyxakU>
-- **`[R0129]`** YouTube — New Star GP Tokyo (Long) HUD Lap 1 (1:08.54) — <https://www.youtube.com/watch?v=qmAbpZuYIVo>
-- **`[R0130]`** https://www.youtube.com/watch?v=qNmfBSt6qtc — <https://www.youtube.com/watch?v=qNmfBSt6qtc>
-- **`[R0131]`** https://www.youtube.com/watch?v=QssExoHcIoI — <https://www.youtube.com/watch?v=QssExoHcIoI>
-- **`[R0132]`** https://www.youtube.com/watch?v=QYxBklIrIVE — <https://www.youtube.com/watch?v=QYxBklIrIVE>
-- **`[R0133]`** World-of-Longplays GBA Notes, 2021 — <https://www.youtube.com/watch?v=r-3MDGTk6DU>
-- **`[R0134]`** https://www.youtube.com/watch?v=r-GZ-cWj2GM — <https://www.youtube.com/watch?v=r-GZ-cWj2GM>
-- **`[R0135]`** https://www.youtube.com/watch?v=r1E10UfUz_Q — <https://www.youtube.com/watch?v=r1E10UfUz_Q>
-- **`[R0136]`** https://www.youtube.com/watch?v=R5x547gzU_g — <https://www.youtube.com/watch?v=R5x547gzU_g>
-- **`[R0137]`** Watch `r7DGvBFxYVM` — <https://www.youtube.com/watch?v=r7DGvBFxYVM>
-- **`[R0138]`** YouTube — PGRC Seattle Airport Ultra (1:22.716) — <https://www.youtube.com/watch?v=r8Y_g8wmd40>
-- **`[R0139]`** https://www.youtube.com/watch?v=rAMgFgCweZg — <https://www.youtube.com/watch?v=rAMgFgCweZg>
-- **`[R0140]`** `rFo2Hgb4s3k` — <https://www.youtube.com/watch?v=rFo2Hgb4s3k>
-- **`[R0141]`** *What Are The Best Cars In Super Woden GP 2 ? I Tested Them All - Introduction* — <https://www.youtube.com/watch?v=RHmBN_iICtM>
-- **`[R0142]`** https://www.youtube.com/watch?v=RlMUGVvGyR8 — <https://www.youtube.com/watch?v=RlMUGVvGyR8>
-- **`[R0143]`** https://www.youtube.com/watch?v=s3XDt-XMKgI — <https://www.youtube.com/watch?v=s3XDt-XMKgI>
-- **`[R0144]`** https://www.youtube.com/watch?v=SJ4K9hlw9HM — <https://www.youtube.com/watch?v=SJ4K9hlw9HM>
-- **`[R0145]`** https://www.youtube.com/watch?v=sSznNQOGAgE — <https://www.youtube.com/watch?v=sSznNQOGAgE>
-- **`[R0146]`** https://www.youtube.com/watch?v=sy7Ks2bOoWc — <https://www.youtube.com/watch?v=sy7Ks2bOoWc>
-- **`[R0147]`** https://www.youtube.com/watch?v=T5UwbqFdPKc — <https://www.youtube.com/watch?v=T5UwbqFdPKc>
-- **`[R0148]`** https://www.youtube.com/watch?v=TIedM8SJWeY — <https://www.youtube.com/watch?v=TIedM8SJWeY>
-- **`[R0149]`** Secret Mode Video, 2026 — <https://www.youtube.com/watch?v=TMP9zBg95Xo>
-- **`[R0150]`** https://www.youtube.com/watch?v=tPPpypebxYE — <https://www.youtube.com/watch?v=tPPpypebxYE>
-- **`[R0151]`** *Art of Rally \| Review in 3 Minutes* — <https://www.youtube.com/watch?v=txqblwMoLrM>
-- **`[R0152]`** https://www.youtube.com/watch?v=uB-SZ_BPEbs — <https://www.youtube.com/watch?v=uB-SZ_BPEbs>
-- **`[R0153]`** Watch on YouTube — <https://www.youtube.com/watch?v=UifEs1AJRkU>
-- **`[R0154]`** YouTube — GeneRally (2002) Canada World Tour v1.05 Reference — <https://www.youtube.com/watch?v=UnV5tF0WRpI>
-- **`[R0155]`** https://www.youtube.com/watch?v=UORSPe1TkXk — <https://www.youtube.com/watch?v=UORSPe1TkXk>
-- **`[R0156]`** YouTube oEmbed `usvMmZrE9BM` — <https://www.youtube.com/watch?v=usvMmZrE9BM>
-- **`[R0157]`** https://www.youtube.com/watch?v=uT390bS0hmE — <https://www.youtube.com/watch?v=uT390bS0hmE>
-- **`[R0158]`** Watch on YouTube — <https://www.youtube.com/watch?v=UwPFY4071-g>
-- **`[R0159]`** Watch on YouTube — <https://www.youtube.com/watch?v=v0np3Oce58M>
-- **`[R0160]`** https://www.youtube.com/watch?v=VhwzqNum3UI — <https://www.youtube.com/watch?v=VhwzqNum3UI>
-- **`[R0161]`** https://www.youtube.com/watch?v=Vq1qHlubr_M — <https://www.youtube.com/watch?v=Vq1qHlubr_M>
-- **`[R0162]`** https://www.youtube.com/watch?v=vRmVC9AVRBs — <https://www.youtube.com/watch?v=vRmVC9AVRBs>
-- **`[R0163]`** YouTube `vssV5ebkMzk`, 2020 — <https://www.youtube.com/watch?v=vssV5ebkMzk>
-- **`[R0164]`** YT `XDsoXVz3X4c` — <https://www.youtube.com/watch?v=XDsoXVz3X4c>
-- **`[R0165]`** https://www.youtube.com/watch?v=Xo-fXchUpqw — <https://www.youtube.com/watch?v=Xo-fXchUpqw>
-- **`[R0166]`** https://www.youtube.com/watch?v=XpTu8Vf1UAg — <https://www.youtube.com/watch?v=XpTu8Vf1UAg>
-- **`[R0167]`** YouTube — Circuit Superstars Faenza GP Storm TT 26.070s — <https://www.youtube.com/watch?v=YAVpxj10MOQ>
-- **`[R0168]`** TASVideosChannel, 2013 — <https://www.youtube.com/watch?v=ybb0Yjrebmk>
-- **`[R0169]`** https://www.youtube.com/watch?v=ycyVhopyNVg — <https://www.youtube.com/watch?v=ycyVhopyNVg>
-- **`[R0170]`** Watch `YE3YXyYQabE` — <https://www.youtube.com/watch?v=YE3YXyYQabE>
-- **`[R0171]`** YouTube — PGRC Chicago Marina Ultra (1:19.383) — <https://www.youtube.com/watch?v=ye9zhBqXCVM>
-- **`[R0172]`** `YfsXFxGQ7_Q` — <https://www.youtube.com/watch?v=YfsXFxGQ7_Q>
-- **`[R0173]`** https://www.youtube.com/watch?v=yR9AK1ChaZ0 — <https://www.youtube.com/watch?v=yR9AK1ChaZ0>
-- **`[R0174]`** *art of rally Gameplay (PC HD)* — <https://www.youtube.com/watch?v=ySZOV5e23bM>
-- **`[R0175]`** YouTube `YuHI9U4elNc`, 2020 — <https://www.youtube.com/watch?v=YuHI9U4elNc>
-- **`[R0176]`** `yW9Vn7_hGTw` — <https://www.youtube.com/watch?v=yW9Vn7_hGTw>
-- **`[R0177]`** YT `ZFz0akCRTX0` — <https://www.youtube.com/watch?v=ZFz0akCRTX0>
-- **`[R0178]`** `ZI95_nmJ3vA` — <https://www.youtube.com/watch?v=ZI95_nmJ3vA>
-- **`[R0179]`** YouTube — PGRC Liberty Island Ultra (1:41.116) — <https://www.youtube.com/watch?v=zm1IsS3ZXBs>
-- **`[R0180]`** YouTube `ZzMzUJxJGEo` — <https://www.youtube.com/watch?v=ZzMzUJxJGEo>
-- **`[R0181]`** Firen Companion `M622gviQ7w8` — <https://youtu.be/M622gviQ7w8>
+- **`[R0010]`** YouTube (0_Qn-XAA5qY) — Parking Garage Rally Circuit Liberty Island — <https://www.youtube.com/watch?v=0_Qn-XAA5qY>
+- **`[R0011]`** YouTube (0LoI_489--Y) — New Star GP Caspian Sea — <https://www.youtube.com/watch?v=0LoI_489--Y>
+- **`[R0012]`** `0oFGD1C4p60` — <https://www.youtube.com/watch?v=0oFGD1C4p60>
+- **`[R0013]`** YouTube — Circuit Superstars Interstate (Rallycross) Storm TT 36.024s — <https://www.youtube.com/watch?v=1BLJyh_XVJU>
+- **`[R0014]`** *GeneRally 2 - All Tracks Gameplay Racing PC Steam 4K* — <https://www.youtube.com/watch?v=1h4czJ7HRLU>
+- **`[R0015]`** `20KZPkLbXxE` — <https://www.youtube.com/watch?v=20KZPkLbXxE>
+- **`[R0016]`** https://www.youtube.com/watch?v=24iEA4P7v-w — <https://www.youtube.com/watch?v=24iEA4P7v-w>
+- **`[R0017]`** https://www.youtube.com/watch?v=2C5vvt6YgMY — <https://www.youtube.com/watch?v=2C5vvt6YgMY>
+- **`[R0018]`** YouTube (2L5NLl9jLLI) — Ignition Gold Rush — <https://www.youtube.com/watch?v=2L5NLl9jLLI>
+- **`[R0019]`** YouTube (2lywgSiHbqc) — Parking Garage Rally Circuit Learning Lot — <https://www.youtube.com/watch?v=2lywgSiHbqc>
+- **`[R0020]`** YouTube (2QumbUYKafQ) — New Star GP Quebec — <https://www.youtube.com/watch?v=2QumbUYKafQ>
+- **`[R0021]`** https://www.youtube.com/watch?v=2ZXpvhXPpd4 — <https://www.youtube.com/watch?v=2ZXpvhXPpd4>
+- **`[R0022]`** https://www.youtube.com/watch?v=35_q81pyYsU — <https://www.youtube.com/watch?v=35_q81pyYsU>
+- **`[R0023]`** youtube.com — <https://www.youtube.com/watch?v=3ciYgVYQ8sg>
+- **`[R0024]`** chessjerk, 2026 — <https://www.youtube.com/watch?v=3OKVzVGQ-kk>
+- **`[R0025]`** YouTube (3US7C69unO8) — Parking Garage Rally Circuit Minnesota Mega Mall — <https://www.youtube.com/watch?v=3US7C69unO8>
+- **`[R0026]`** AL82 Retrogaming Longplays, YouTube — <https://www.youtube.com/watch?v=4hm2QayyRAk>
+- **`[R0027]`** YT `4n_R8ynt0YE` — <https://www.youtube.com/watch?v=4n_R8ynt0YE>
+- **`[R0028]`** `4sqb5o9C4U8` — <https://www.youtube.com/watch?v=4sqb5o9C4U8>
+- **`[R0029]`** YouTube (557C_CijH4Q) — New Star GP Krakow — <https://www.youtube.com/watch?v=557C_CijH4Q>
+- **`[R0030]`** Watch `55Pk2qNVvKk` — <https://www.youtube.com/watch?v=55Pk2qNVvKk>
+- **`[R0031]`** `5iagxv1Pgeo` — <https://www.youtube.com/watch?v=5iagxv1Pgeo>
+- **`[R0032]`** `5NiV9Q0_9gM` — <https://www.youtube.com/watch?v=5NiV9Q0_9gM>
+- **`[R0033]`** *Art of Rally - One Stage in every Location (Top Leaderboard Runs)* — <https://www.youtube.com/watch?v=5U1zDJ3pjv4>
+- **`[R0034]`** YouTube `64zdgxamzcA` — <https://www.youtube.com/watch?v=64zdgxamzcA>
+- **`[R0035]`** https://www.youtube.com/watch?v=6OOfRl0-AJY — <https://www.youtube.com/watch?v=6OOfRl0-AJY>
+- **`[R0036]`** `6Rm90eITA_c` — <https://www.youtube.com/watch?v=6Rm90eITA_c>
+- **`[R0037]`** Super Cars II - Atari ST (1991) — <https://www.youtube.com/watch?v=7IJ9u93fM48>
+- **`[R0038]`** https://www.youtube.com/watch?v=7lcQt1RlpmI — <https://www.youtube.com/watch?v=7lcQt1RlpmI>
+- **`[R0039]`** `7LskINepCc8` — <https://www.youtube.com/watch?v=7LskINepCc8>
+- **`[R0040]`** YouTube (7npef3wbwcY) — Circuit Superstars Buffalo Hill — <https://www.youtube.com/watch?v=7npef3wbwcY>
+- **`[R0041]`** `7W2dRir2uzE` — <https://www.youtube.com/watch?v=7W2dRir2uzE>
+- **`[R0042]`** YouTube `8CXpv_8GARA`, 2020 — <https://www.youtube.com/watch?v=8CXpv_8GARA>
+- **`[R0043]`** YouTube (8lm4TaXIsy4) — Circuit Superstars Thunder Point — <https://www.youtube.com/watch?v=8lm4TaXIsy4>
+- **`[R0044]`** YouTube `90QbWHAro5U`, 2020 — <https://www.youtube.com/watch?v=90QbWHAro5U>
+- **`[R0045]`** YouTube (9gF3AApU4j8) — Parking Garage Rally Circuit Chicago Marina — <https://www.youtube.com/watch?v=9gF3AApU4j8>
+- **`[R0046]`** YouTube (9Iz4LxIIHHs) — Circuit Superstars Buffalo Hill — <https://www.youtube.com/watch?v=9Iz4LxIIHHs>
+- **`[R0047]`** YouTube (9xGEonpbawM) — New Star GP Brisbane — <https://www.youtube.com/watch?v=9xGEonpbawM>
+- **`[R0048]`** https://www.youtube.com/watch?v=9ZqKFdu0nrA — <https://www.youtube.com/watch?v=9ZqKFdu0nrA>
+- **`[R0049]`** YouTube `_gcsA5kx6QM`, 2020 — <https://www.youtube.com/watch?v=_gcsA5kx6QM>
+- **`[R0050]`** `_s4LJqoYAvI` — <https://www.youtube.com/watch?v=_s4LJqoYAvI>
+- **`[R0051]`** https://www.youtube.com/watch?v=_teWotojjX0 — <https://www.youtube.com/watch?v=_teWotojjX0>
+- **`[R0052]`** YouTube — PGRC MT Rushmore Ultra (00:52.100) — <https://www.youtube.com/watch?v=a1ozACsmXYs>
+- **`[R0053]`** World-of-Longplays, `AlAmXXNz5ac` — <https://www.youtube.com/watch?v=AlAmXXNz5ac>
+- **`[R0054]`** Watch on YouTube — <https://www.youtube.com/watch?v=avsBrAbom2c>
+- **`[R0055]`** YouTube (b4FuvEaT-ec) — New Star GP Texas — <https://www.youtube.com/watch?v=b4FuvEaT-ec>
+- **`[R0056]`** `b9OLGXou_o8` — <https://www.youtube.com/watch?v=b9OLGXou_o8>
+- **`[R0057]`** YouTube (b_4znDNmBOU) — Circuit Superstars Speedopolis — <https://www.youtube.com/watch?v=b_4znDNmBOU>
+- **`[R0058]`** https://www.youtube.com/watch?v=bbL_4WPTLrk — <https://www.youtube.com/watch?v=bbL_4WPTLrk>
+- **`[R0059]`** *Australia DLC Launch Trailer* — <https://www.youtube.com/watch?v=bQjhP0uGc8I>
+- **`[R0060]`** YouTube (bS5QP6j5u1A) — Parking Garage Rally Circuit New Orleans Stadium — <https://www.youtube.com/watch?v=bS5QP6j5u1A>
+- **`[R0061]`** https://www.youtube.com/watch?v=BTVbtuN0nRY — <https://www.youtube.com/watch?v=BTVbtuN0nRY>
+- **`[R0062]`** YouTube (bx3a-m1TjXw) — New Star GP Rhine — <https://www.youtube.com/watch?v=bx3a-m1TjXw>
+- **`[R0063]`** YouTube (C4X3xTttFvE) — Parking Garage Rally Circuit Minnesota Mega Mall — <https://www.youtube.com/watch?v=C4X3xTttFvE>
+- **`[R0064]`** https://www.youtube.com/watch?v=C7307qRmlMI — <https://www.youtube.com/watch?v=C7307qRmlMI>
+- **`[R0065]`** `CHMWuBV8lUI` — <https://www.youtube.com/watch?v=CHMWuBV8lUI>
+- **`[R0066]`** YouTube `CIElhN1sfa0`, 2020 — <https://www.youtube.com/watch?v=CIElhN1sfa0>
+- **`[R0067]`** YouTube `cLHIszUWkJ8` — <https://www.youtube.com/watch?v=cLHIszUWkJ8>
+- **`[R0068]`** https://www.youtube.com/watch?v=ClNf_yl3k0M — <https://www.youtube.com/watch?v=ClNf_yl3k0M>
+- **`[R0069]`** *Super Woden GP 2 - Junior Cup & Weekend Trophies - Gameplay Walkthrough #1* — <https://www.youtube.com/watch?v=cNirgjhEgZE>
+- **`[R0070]`** *23 Year Old Top-Down Racer Still Beats All the New Ones* — <https://www.youtube.com/watch?v=Co6jyBX7VT0>
+- **`[R0071]`** https://www.youtube.com/watch?v=COVpSm5VjtI — <https://www.youtube.com/watch?v=COVpSm5VjtI>
+- **`[R0072]`** YouTube (Ct1yjtyoDFQ) — Circuit Superstars Thunder Point — <https://www.youtube.com/watch?v=Ct1yjtyoDFQ>
+- **`[R0073]`** YouTube (Czo15DWPKKg) — New Star GP Krakow — <https://www.youtube.com/watch?v=Czo15DWPKKg>
+- **`[R0074]`** YouTube (D6VyEMDzayM) — Circuit Superstars Lost Lagoons — <https://www.youtube.com/watch?v=D6VyEMDzayM>
+- **`[R0075]`** YouTube (DcBiw9I2iOo) — Circuit Superstars Poke Bowl — <https://www.youtube.com/watch?v=DcBiw9I2iOo>
+- **`[R0076]`** https://www.youtube.com/watch?v=ddKb4FG5T7I — <https://www.youtube.com/watch?v=ddKb4FG5T7I>
+- **`[R0077]`** https://www.youtube.com/watch?v=dDkviVS90Y8 — <https://www.youtube.com/watch?v=dDkviVS90Y8>
+- **`[R0078]`** YouTube — New Star GP Brasilia GP Reference — <https://www.youtube.com/watch?v=DE5lzp-3YWg>
+- **`[R0079]`** https://www.youtube.com/watch?v=DoRFIn7Leu0 — <https://www.youtube.com/watch?v=DoRFIn7Leu0>
+- **`[R0080]`** `dprpXUWrH3Y` — <https://www.youtube.com/watch?v=dprpXUWrH3Y>
+- **`[R0081]`** YouTube (dtFv8wanoBw) — Circuit Superstars Sunny Side Park — <https://www.youtube.com/watch?v=dtFv8wanoBw>
+- **`[R0082]`** YouTube (dwPSMiia2XI) — Circuit Superstars Sunny Side Park — <https://www.youtube.com/watch?v=dwPSMiia2XI>
+- **`[R0083]`** *Super Woden GP II - Launch Trailer \| PS5 & PS4 Games* — <https://www.youtube.com/watch?v=EEI0YLCGj1Q>
+- **`[R0084]`** chessjerk any%, 2026 — <https://www.youtube.com/watch?v=ELQZpsMMSGE>
+- **`[R0085]`** YouTube (ePAIvLLSoI4) — Circuit Superstars Sunny Side Park — <https://www.youtube.com/watch?v=ePAIvLLSoI4>
+- **`[R0086]`** World-of-Longplays, `ePzwMEdrkh0` — <https://www.youtube.com/watch?v=ePzwMEdrkh0>
+- **`[R0087]`** *ALL Super Woden GP 2 REAL Life Racetracks!* — <https://www.youtube.com/watch?v=eRCPBwiVcDU>
+- **`[R0088]`** https://www.youtube.com/watch?v=EsoQmIWyaYA — <https://www.youtube.com/watch?v=EsoQmIWyaYA>
+- **`[R0089]`** youtube.com — <https://www.youtube.com/watch?v=ev_S3qFKVgA>
+- **`[R0090]`** https://www.youtube.com/watch?v=evwliBBgERI — <https://www.youtube.com/watch?v=evwliBBgERI>
+- **`[R0091]`** RetroGamer. biz, 2011 — <https://www.youtube.com/watch?v=F3DAkHLrJb0>
+- **`[R0092]`** World-of-Longplays, YouTube — <https://www.youtube.com/watch?v=F3gvfxHBiWc>
+- **`[R0093]`** YouTube (FGEP-eStXus) — New Star GP Texas — <https://www.youtube.com/watch?v=FGEP-eStXus>
+- **`[R0094]`** YouTube (fJfflWpL2nU) — New Star GP Northampton — <https://www.youtube.com/watch?v=fJfflWpL2nU>
+- **`[R0095]`** `FoHdXdMg9QI` — <https://www.youtube.com/watch?v=FoHdXdMg9QI>
+- **`[R0096]`** YouTube (FTukAy2OPXc) — Circuit Superstars Magdalena — <https://www.youtube.com/watch?v=FTukAy2OPXc>
+- **`[R0097]`** YouTube (FuTOASY9FxI) — Circuit Superstars Magdalena — <https://www.youtube.com/watch?v=FuTOASY9FxI>
+- **`[R0098]`** YouTube (gapKOyMpPLs) — New Star GP Rhine — <https://www.youtube.com/watch?v=gapKOyMpPLs>
+- **`[R0099]`** YouTube — art of rally WR: Kenya Lake Nakuru Group B (01:06.800) — <https://www.youtube.com/watch?v=gCx9iQksdbI>
+- **`[R0100]`** `GE9BsU_1E90` — <https://www.youtube.com/watch?v=GE9BsU_1E90>
+- **`[R0101]`** WaltekGkay Speedrun, 2026 — <https://www.youtube.com/watch?v=giRPMDFWoa4>
+- **`[R0102]`** youtube.com — <https://www.youtube.com/watch?v=GkE9lyvvz1Q>
+- **`[R0103]`** *ART OF RALLY \| ONLY 1 PLACE \| 0 RESTARTS \| Gameplay Walkthrough FULL GAME* — <https://www.youtube.com/watch?v=gKk-aBQ-z00>
+- **`[R0104]`** `gpy4wqboTtk` — <https://www.youtube.com/watch?v=gpy4wqboTtk>
+- **`[R0105]`** youtube.com — <https://www.youtube.com/watch?v=GsQTCnco120>
+- **`[R0106]`** https://www.youtube.com/watch?v=gz7ZWvOTk0w — <https://www.youtube.com/watch?v=gz7ZWvOTk0w>
+- **`[R0107]`** YT `h0iZp0YLkBA` — <https://www.youtube.com/watch?v=h0iZp0YLkBA>
+- **`[R0108]`** YouTube — art of rally WR: Sardinia Portu Maga Group A (03:13.967) — <https://www.youtube.com/watch?v=h0N5BlTJEOU>
+- **`[R0109]`** YouTube (H3o5PxjU204) — Circuit Superstars Magdalena — <https://www.youtube.com/watch?v=H3o5PxjU204>
+- **`[R0110]`** Amiga music: Super Cars II (menu - Dolby Headphone) — <https://www.youtube.com/watch?v=hAN1ole9WnU>
+- **`[R0111]`** YouTube `hAxzj4EVb_Q` — <https://www.youtube.com/watch?v=hAxzj4EVb_Q>
+- **`[R0112]`** YouTube — Super Woden GP 2 Plattsburg 24H — <https://www.youtube.com/watch?v=HDttCYjdsbk>
+- **`[R0113]`** YT `HebBHuEJleI` — <https://www.youtube.com/watch?v=HebBHuEJleI>
+- **`[R0114]`** https://www.youtube.com/watch?v=HfGzmstYUGk — <https://www.youtube.com/watch?v=HfGzmstYUGk>
+- **`[R0115]`** `hfXyVTUqqMA` — <https://www.youtube.com/watch?v=hfXyVTUqqMA>
+- **`[R0116]`** Watch on YouTube — <https://www.youtube.com/watch?v=hgT3h1KRSYs>
+- **`[R0117]`** https://www.youtube.com/watch?v=I_zV7LNMzQY — <https://www.youtube.com/watch?v=I_zV7LNMzQY>
+- **`[R0118]`** YouTube (ILy8D8Edw4Q) — Circuit Superstars Thunder Point — <https://www.youtube.com/watch?v=ILy8D8Edw4Q>
+- **`[R0119]`** YT `iPmilqFa2cY` — <https://www.youtube.com/watch?v=iPmilqFa2cY>
+- **`[R0120]`** *Indonesia Launch Trailer* — <https://www.youtube.com/watch?v=jAjm1y_3se4>
+- **`[R0121]`** https://www.youtube.com/watch?v=jdqMAuJCqqM — <https://www.youtube.com/watch?v=jdqMAuJCqqM>
+- **`[R0122]`** Firen `JJiHijmZDy0` — <https://www.youtube.com/watch?v=JJiHijmZDy0>
+- **`[R0123]`** https://www.youtube.com/watch?v=jpSpOn8IJC8 — <https://www.youtube.com/watch?v=jpSpOn8IJC8>
+- **`[R0124]`** YouTube (JqgAUubui7Q) — Parking Garage Rally Circuit San Francisco — <https://www.youtube.com/watch?v=JqgAUubui7Q>
+- **`[R0125]`** YouTube — Circuit Superstars Tilksport Track Reference — <https://www.youtube.com/watch?v=JyoY9B_3la0>
+- **`[R0126]`** YouTube (jzBFP7ZPuKg) — Circuit Superstars Buffalo Hill — <https://www.youtube.com/watch?v=jzBFP7ZPuKg>
+- **`[R0127]`** https://www.youtube.com/watch?v=K6kA1ONq0J8 — <https://www.youtube.com/watch?v=K6kA1ONq0J8>
+- **`[R0128]`** YouTube (koWsg33stSo) — Circuit Superstars Speedopolis — <https://www.youtube.com/watch?v=koWsg33stSo>
+- **`[R0129]`** YouTube (kp5kQdbICMo) — New Star GP Valencia — <https://www.youtube.com/watch?v=kp5kQdbICMo>
+- **`[R0130]`** Watch `KusvcKJLCOg` — <https://www.youtube.com/watch?v=KusvcKJLCOg>
+- **`[R0131]`** YouTube (KXemMLJnbnY) — New Star GP Caspian Sea — <https://www.youtube.com/watch?v=KXemMLJnbnY>
+- **`[R0132]`** https://www.youtube.com/watch?v=KYcNvAAeu6k — <https://www.youtube.com/watch?v=KYcNvAAeu6k>
+- **`[R0133]`** YouTube — New Star GP Adriatic Sea HUD Lap 1 (1:09.96) — <https://www.youtube.com/watch?v=L3Nt6uTgPzA>
+- **`[R0134]`** YouTube (L6l4HBtfYqw) — Parking Garage Rally Circuit Learning Lot — <https://www.youtube.com/watch?v=L6l4HBtfYqw>
+- **`[R0135]`** https://www.youtube.com/watch?v=l_CYDNJq5Fc — <https://www.youtube.com/watch?v=l_CYDNJq5Fc>
+- **`[R0136]`** YouTube (lcx47XB7nDQ) — New Star GP Persian Gulf — <https://www.youtube.com/watch?v=lcx47XB7nDQ>
+- **`[R0137]`** YouTube (LDmTvumsPNI) — Circuit Superstars Lost Lagoons — <https://www.youtube.com/watch?v=LDmTvumsPNI>
+- **`[R0138]`** https://www.youtube.com/watch?v=LG1CtlFRmpU — <https://www.youtube.com/watch?v=LG1CtlFRmpU>
+- **`[R0139]`** *GeneRally Gameplay 1080p60* (`LJ4zi7UaEAU`) — <https://www.youtube.com/watch?v=LJ4zi7UaEAU>
+- **`[R0140]`** https://www.youtube.com/watch?v=LS3LWOtaJkw — <https://www.youtube.com/watch?v=LS3LWOtaJkw>
+- **`[R0141]`** https://www.youtube.com/watch?v=lzGYGYNQxTA — <https://www.youtube.com/watch?v=lzGYGYNQxTA>
+- **`[R0142]`** YouTube (M2zF52G6xk4) — Ignition Snake Island — <https://www.youtube.com/watch?v=M2zF52G6xk4>
+- **`[R0143]`** `m3zAA-zpRWU` — <https://www.youtube.com/watch?v=m3zAA-zpRWU>
+- **`[R0144]`** `m8L-3aEFJcc` — <https://www.youtube.com/watch?v=m8L-3aEFJcc>
+- **`[R0145]`** `Mc9xnwou0JE` — <https://www.youtube.com/watch?v=Mc9xnwou0JE>
+- **`[R0146]`** https://www.youtube.com/watch?v=MS-QLG5SkPE — <https://www.youtube.com/watch?v=MS-QLG5SkPE>
+- **`[R0147]`** `Mun0ypf8dTs` — <https://www.youtube.com/watch?v=Mun0ypf8dTs>
+- **`[R0148]`** *How Camera Perspectives Affect Your Favorite Games* — <https://www.youtube.com/watch?v=myX5qqhENSo>
+- **`[R0149]`** YouTube (Mzvrfl1vY44) — Ignition Lost Ruins — <https://www.youtube.com/watch?v=Mzvrfl1vY44>
+- **`[R0150]`** https://www.youtube.com/watch?v=n9WfYEj96_M — <https://www.youtube.com/watch?v=n9WfYEj96_M>
+- **`[R0151]`** YouTube (Nk-V6a6PAIw) — Circuit Superstars Magdalena — <https://www.youtube.com/watch?v=Nk-V6a6PAIw>
+- **`[R0152]`** https://www.youtube.com/watch?v=nMEg-xMxCXk — <https://www.youtube.com/watch?v=nMEg-xMxCXk>
+- **`[R0153]`** YouTube (NqRTuwC7AT0) — Circuit Superstars Lost Lagoons — <https://www.youtube.com/watch?v=NqRTuwC7AT0>
+- **`[R0154]`** https://www.youtube.com/watch?v=NxlEs_32KL0 — <https://www.youtube.com/watch?v=NxlEs_32KL0>
+- **`[R0155]`** `o74RMJRCo1c` — <https://www.youtube.com/watch?v=o74RMJRCo1c>
+- **`[R0156]`** https://www.youtube.com/watch?v=o79YFgTGvvQ — <https://www.youtube.com/watch?v=o79YFgTGvvQ>
+- **`[R0157]`** YouTube (O8bOC3BQJT8) — Parking Garage Rally Circuit Minnesota Mega Mall — <https://www.youtube.com/watch?v=O8bOC3BQJT8>
+- **`[R0158]`** YouTube `oA5jWVayA2Y`, 2020 — <https://www.youtube.com/watch?v=oA5jWVayA2Y>
+- **`[R0159]`** World-of-Longplays SNES, `oFobNkUwkEM` — <https://www.youtube.com/watch?v=oFobNkUwkEM>
+- **`[R0160]`** YouTube (oHqr4E9eE-Y) — Parking Garage Rally Circuit MT Rushmore — <https://www.youtube.com/watch?v=oHqr4E9eE-Y>
+- **`[R0161]`** YouTube (oi8JGZBc2v8) — Circuit Superstars Buffalo Hill — <https://www.youtube.com/watch?v=oi8JGZBc2v8>
+- **`[R0162]`** YT `Ok8G_OtvgZ8` — <https://www.youtube.com/watch?v=Ok8G_OtvgZ8>
+- **`[R0163]`** chessjerk rageless%, 2025 — <https://www.youtube.com/watch?v=OlJ70VFEsZE>
+- **`[R0164]`** YouTube (omuGwf_peqA) — Circuit Superstars Buffalo Hill — <https://www.youtube.com/watch?v=omuGwf_peqA>
+- **`[R0165]`** https://www.youtube.com/watch?v=osiujH6XIRQ — <https://www.youtube.com/watch?v=osiujH6XIRQ>
+- **`[R0166]`** *GeneRally 2 has added GeneRally 1 track importing and its a game changer!* — <https://www.youtube.com/watch?v=oWgBHWRlgeI>
+- **`[R0167]`** YouTube (p5JWmK-exRg) — Parking Garage Rally Circuit San Francisco — <https://www.youtube.com/watch?v=p5JWmK-exRg>
+- **`[R0168]`** https://www.youtube.com/watch?v=p7SqCMR0Hus — <https://www.youtube.com/watch?v=p7SqCMR0Hus>
+- **`[R0169]`** https://www.youtube.com/watch?v=P8iPuiSeeTE — <https://www.youtube.com/watch?v=P8iPuiSeeTE>
+- **`[R0170]`** https://www.youtube.com/watch?v=p9NbdYmHLT0 — <https://www.youtube.com/watch?v=p9NbdYmHLT0>
+- **`[R0171]`** `PI7kZf9QSac` — <https://www.youtube.com/watch?v=PI7kZf9QSac>
+- **`[R0172]`** YouTube (pKz69b-gnig) — Circuit Superstars Lost Lagoons — <https://www.youtube.com/watch?v=pKz69b-gnig>
+- **`[R0173]`** `pLa8CAoZz4U` — <https://www.youtube.com/watch?v=pLa8CAoZz4U>
+- **`[R0174]`** https://www.youtube.com/watch?v=prWtne0ZEBg — <https://www.youtube.com/watch?v=prWtne0ZEBg>
+- **`[R0175]`** https://www.youtube.com/watch?v=pybSQmwIP5E — <https://www.youtube.com/watch?v=pybSQmwIP5E>
+- **`[R0176]`** https://www.youtube.com/watch?v=q-Y0fo_JHnc — <https://www.youtube.com/watch?v=q-Y0fo_JHnc>
+- **`[R0177]`** YouTube (Q3Npfei7YKw) — Parking Garage Rally Circuit San Francisco — <https://www.youtube.com/watch?v=Q3Npfei7YKw>
+- **`[R0178]`** https://www.youtube.com/watch?v=q_9SCWyxakU — <https://www.youtube.com/watch?v=q_9SCWyxakU>
+- **`[R0179]`** YouTube (q_oleKxNeLw) — New Star GP Danube — <https://www.youtube.com/watch?v=q_oleKxNeLw>
+- **`[R0180]`** YouTube (QK3r4e-GiDY) — New Star GP Valencia — <https://www.youtube.com/watch?v=QK3r4e-GiDY>
+- **`[R0181]`** YouTube — New Star GP Tokyo (Long) HUD Lap 1 (1:08.54) — <https://www.youtube.com/watch?v=qmAbpZuYIVo>
+- **`[R0182]`** https://www.youtube.com/watch?v=qNmfBSt6qtc — <https://www.youtube.com/watch?v=qNmfBSt6qtc>
+- **`[R0183]`** https://www.youtube.com/watch?v=QssExoHcIoI — <https://www.youtube.com/watch?v=QssExoHcIoI>
+- **`[R0184]`** https://www.youtube.com/watch?v=QYxBklIrIVE — <https://www.youtube.com/watch?v=QYxBklIrIVE>
+- **`[R0185]`** World-of-Longplays GBA Notes, 2021 — <https://www.youtube.com/watch?v=r-3MDGTk6DU>
+- **`[R0186]`** https://www.youtube.com/watch?v=r-GZ-cWj2GM — <https://www.youtube.com/watch?v=r-GZ-cWj2GM>
+- **`[R0187]`** https://www.youtube.com/watch?v=r1E10UfUz_Q — <https://www.youtube.com/watch?v=r1E10UfUz_Q>
+- **`[R0188]`** https://www.youtube.com/watch?v=R5x547gzU_g — <https://www.youtube.com/watch?v=R5x547gzU_g>
+- **`[R0189]`** Watch `r7DGvBFxYVM` — <https://www.youtube.com/watch?v=r7DGvBFxYVM>
+- **`[R0190]`** YouTube — PGRC Seattle Airport Ultra (1:22.716) — <https://www.youtube.com/watch?v=r8Y_g8wmd40>
+- **`[R0191]`** https://www.youtube.com/watch?v=rAMgFgCweZg — <https://www.youtube.com/watch?v=rAMgFgCweZg>
+- **`[R0192]`** `rFo2Hgb4s3k` — <https://www.youtube.com/watch?v=rFo2Hgb4s3k>
+- **`[R0193]`** *What Are The Best Cars In Super Woden GP 2 ? I Tested Them All - Introduction* — <https://www.youtube.com/watch?v=RHmBN_iICtM>
+- **`[R0194]`** https://www.youtube.com/watch?v=RlMUGVvGyR8 — <https://www.youtube.com/watch?v=RlMUGVvGyR8>
+- **`[R0195]`** YouTube (RpPqz-2SCGs) — Circuit Superstars Top Gear Test Track — <https://www.youtube.com/watch?v=RpPqz-2SCGs>
+- **`[R0196]`** YouTube (rq0qSGPSSVA) — Circuit Superstars Top Gear Test Track — <https://www.youtube.com/watch?v=rq0qSGPSSVA>
+- **`[R0197]`** YouTube (rWD8Y4O3Olg) — Parking Garage Rally Circuit New Orleans Stadium — <https://www.youtube.com/watch?v=rWD8Y4O3Olg>
+- **`[R0198]`** https://www.youtube.com/watch?v=s3XDt-XMKgI — <https://www.youtube.com/watch?v=s3XDt-XMKgI>
+- **`[R0199]`** https://www.youtube.com/watch?v=SJ4K9hlw9HM — <https://www.youtube.com/watch?v=SJ4K9hlw9HM>
+- **`[R0200]`** YouTube (sruLHOsV7jU) — Circuit Superstars Magdalena — <https://www.youtube.com/watch?v=sruLHOsV7jU>
+- **`[R0201]`** https://www.youtube.com/watch?v=sSznNQOGAgE — <https://www.youtube.com/watch?v=sSznNQOGAgE>
+- **`[R0202]`** https://www.youtube.com/watch?v=sy7Ks2bOoWc — <https://www.youtube.com/watch?v=sy7Ks2bOoWc>
+- **`[R0203]`** YouTube (T0AJYeOIyVc) — Circuit Superstars Magdalena — <https://www.youtube.com/watch?v=T0AJYeOIyVc>
+- **`[R0204]`** https://www.youtube.com/watch?v=T5UwbqFdPKc — <https://www.youtube.com/watch?v=T5UwbqFdPKc>
+- **`[R0205]`** YouTube (TeSV9OBldvo) — Circuit Superstars Sunny Side Park — <https://www.youtube.com/watch?v=TeSV9OBldvo>
+- **`[R0206]`** YouTube (Tf5w7BwY-Qk) — Ignition Cape Thor — <https://www.youtube.com/watch?v=Tf5w7BwY-Qk>
+- **`[R0207]`** https://www.youtube.com/watch?v=TIedM8SJWeY — <https://www.youtube.com/watch?v=TIedM8SJWeY>
+- **`[R0208]`** Secret Mode Video, 2026 — <https://www.youtube.com/watch?v=TMP9zBg95Xo>
+- **`[R0209]`** https://www.youtube.com/watch?v=tPPpypebxYE — <https://www.youtube.com/watch?v=tPPpypebxYE>
+- **`[R0210]`** YouTube (tsGcgj83r6k) — Circuit Superstars Poke Bowl — <https://www.youtube.com/watch?v=tsGcgj83r6k>
+- **`[R0211]`** YouTube (tsGDY42BwHg) — Circuit Superstars Lost Lagoons — <https://www.youtube.com/watch?v=tsGDY42BwHg>
+- **`[R0212]`** YouTube (TX8v0WjaCmA) — Parking Garage Rally Circuit MT Rushmore — <https://www.youtube.com/watch?v=TX8v0WjaCmA>
+- **`[R0213]`** *Art of Rally \| Review in 3 Minutes* — <https://www.youtube.com/watch?v=txqblwMoLrM>
+- **`[R0214]`** YouTube (U0-CrEmq1rg) — Circuit Superstars Lost Lagoons — <https://www.youtube.com/watch?v=U0-CrEmq1rg>
+- **`[R0215]`** YouTube (u6j6C4UcKFs) — Ignition Tokyo Bullet — <https://www.youtube.com/watch?v=u6j6C4UcKFs>
+- **`[R0216]`** https://www.youtube.com/watch?v=uB-SZ_BPEbs — <https://www.youtube.com/watch?v=uB-SZ_BPEbs>
+- **`[R0217]`** YouTube (UIBt7LaTXYk) — Circuit Superstars Poke Bowl — <https://www.youtube.com/watch?v=UIBt7LaTXYk>
+- **`[R0218]`** Watch on YouTube — <https://www.youtube.com/watch?v=UifEs1AJRkU>
+- **`[R0219]`** YouTube (UiKzXen0UX4) — Circuit Superstars Poke Bowl — <https://www.youtube.com/watch?v=UiKzXen0UX4>
+- **`[R0220]`** YouTube — GeneRally (2002) Canada World Tour v1.05 Reference — <https://www.youtube.com/watch?v=UnV5tF0WRpI>
+- **`[R0221]`** https://www.youtube.com/watch?v=UORSPe1TkXk — <https://www.youtube.com/watch?v=UORSPe1TkXk>
+- **`[R0222]`** YouTube oEmbed `usvMmZrE9BM` — <https://www.youtube.com/watch?v=usvMmZrE9BM>
+- **`[R0223]`** https://www.youtube.com/watch?v=uT390bS0hmE — <https://www.youtube.com/watch?v=uT390bS0hmE>
+- **`[R0224]`** YouTube (UUnzra3t6h8) — New Star GP Rhine — <https://www.youtube.com/watch?v=UUnzra3t6h8>
+- **`[R0225]`** Watch on YouTube — <https://www.youtube.com/watch?v=UwPFY4071-g>
+- **`[R0226]`** Watch on YouTube — <https://www.youtube.com/watch?v=v0np3Oce58M>
+- **`[R0227]`** YouTube (V6ML2nFk97I) — Circuit Superstars Thunder Point — <https://www.youtube.com/watch?v=V6ML2nFk97I>
+- **`[R0228]`** https://www.youtube.com/watch?v=VhwzqNum3UI — <https://www.youtube.com/watch?v=VhwzqNum3UI>
+- **`[R0229]`** https://www.youtube.com/watch?v=Vq1qHlubr_M — <https://www.youtube.com/watch?v=Vq1qHlubr_M>
+- **`[R0230]`** https://www.youtube.com/watch?v=vRmVC9AVRBs — <https://www.youtube.com/watch?v=vRmVC9AVRBs>
+- **`[R0231]`** YouTube `vssV5ebkMzk`, 2020 — <https://www.youtube.com/watch?v=vssV5ebkMzk>
+- **`[R0232]`** YouTube (wT-URgpKTBg) — New Star GP Quebec — <https://www.youtube.com/watch?v=wT-URgpKTBg>
+- **`[R0233]`** YouTube (X46-C6KHdwA) — Parking Garage Rally Circuit Seattle Airport — <https://www.youtube.com/watch?v=X46-C6KHdwA>
+- **`[R0234]`** YouTube (X_KkCr0wpyI) — Circuit Superstars Speedopolis — <https://www.youtube.com/watch?v=X_KkCr0wpyI>
+- **`[R0235]`** YouTube (XcrDMOjkKDk) — Ignition Yodel Peaks — <https://www.youtube.com/watch?v=XcrDMOjkKDk>
+- **`[R0236]`** YT `XDsoXVz3X4c` — <https://www.youtube.com/watch?v=XDsoXVz3X4c>
+- **`[R0237]`** https://www.youtube.com/watch?v=Xo-fXchUpqw — <https://www.youtube.com/watch?v=Xo-fXchUpqw>
+- **`[R0238]`** https://www.youtube.com/watch?v=XpTu8Vf1UAg — <https://www.youtube.com/watch?v=XpTu8Vf1UAg>
+- **`[R0239]`** YouTube — Circuit Superstars Faenza GP Storm TT 26.070s — <https://www.youtube.com/watch?v=YAVpxj10MOQ>
+- **`[R0240]`** TASVideosChannel, 2013 — <https://www.youtube.com/watch?v=ybb0Yjrebmk>
+- **`[R0241]`** https://www.youtube.com/watch?v=ycyVhopyNVg — <https://www.youtube.com/watch?v=ycyVhopyNVg>
+- **`[R0242]`** Watch `YE3YXyYQabE` — <https://www.youtube.com/watch?v=YE3YXyYQabE>
+- **`[R0243]`** YouTube — PGRC Chicago Marina Ultra (1:19.383) — <https://www.youtube.com/watch?v=ye9zhBqXCVM>
+- **`[R0244]`** `YfsXFxGQ7_Q` — <https://www.youtube.com/watch?v=YfsXFxGQ7_Q>
+- **`[R0245]`** YouTube (yiSYDp-1wvY) — New Star GP Brussels — <https://www.youtube.com/watch?v=yiSYDp-1wvY>
+- **`[R0246]`** https://www.youtube.com/watch?v=yR9AK1ChaZ0 — <https://www.youtube.com/watch?v=yR9AK1ChaZ0>
+- **`[R0247]`** YouTube (Yrwru3Wuruk) — Circuit Superstars Speedopolis — <https://www.youtube.com/watch?v=Yrwru3Wuruk>
+- **`[R0248]`** *art of rally Gameplay (PC HD)* — <https://www.youtube.com/watch?v=ySZOV5e23bM>
+- **`[R0249]`** YouTube `YuHI9U4elNc`, 2020 — <https://www.youtube.com/watch?v=YuHI9U4elNc>
+- **`[R0250]`** `yW9Vn7_hGTw` — <https://www.youtube.com/watch?v=yW9Vn7_hGTw>
+- **`[R0251]`** YouTube (Z7Og6K15pH4) — New Star GP Brisbane — <https://www.youtube.com/watch?v=Z7Og6K15pH4>
+- **`[R0252]`** youtube.com — <https://www.youtube.com/watch?v=ZFz0akCRTX0>
+- **`[R0253]`** `ZI95_nmJ3vA` — <https://www.youtube.com/watch?v=ZI95_nmJ3vA>
+- **`[R0254]`** YouTube — PGRC Liberty Island Ultra (1:41.116) — <https://www.youtube.com/watch?v=zm1IsS3ZXBs>
+- **`[R0255]`** YouTube `ZzMzUJxJGEo` — <https://www.youtube.com/watch?v=ZzMzUJxJGEo>
+- **`[R0256]`** youtu.be — <https://youtu.be/M622gviQ7w8>
 
-### B. Encyclopedias, Wikis, Manuals & Walkthrough Archives (228)
+### B. Encyclopedias, Wikis, Manuals & Walkthrough Archives (264)
 
-- **`[R0182]`** https://amiga.abime.net/2124 — <https://amiga.abime.net/2124>
-- **`[R0183]`** https://amiga.abime.net/2462 — <https://amiga.abime.net/2462>
-- **`[R0184]`** Hall of Light, 2026 — <https://amiga.abime.net/games/view/super-cars-ii>
-- **`[R0185]`** https://amiga.abime.net/games/view/super-skidmarks — <https://amiga.abime.net/games/view/super-skidmarks>
-- **`[R0186]`** Hall of Light Interview — <https://amiga.abime.net/interviews/view/interview/id/79>
-- **`[R0187]`** https://amr.abime.net/amr_amiga_power_top_100.php?year=1996 — <https://amr.abime.net/amr_amiga_power_top_100.php?year=1996>
-- **`[R0188]`** https://amr.abime.net/review_29082 — <https://amr.abime.net/review_29082>
-- **`[R0189]`** AMR, 1994 — <https://amr.abime.net/review_32289>
-- **`[R0190]`** https://art-of-rally.fandom.com/wiki/Sardinia — <https://art-of-rally.fandom.com/wiki/Sardinia>
-- **`[R0191]`** Catalan Wikipedia, 2026 — <https://ca.wikipedia.org/wiki/Ignition>
-- **`[R0192]`** Wikipedia — Bleifuss Fun, 2026 — <https://de.wikipedia.org/wiki/Bleifuss_Fun>
-- **`[R0193]`** https://de.wikipedia.org/wiki/GeneRally — <https://de.wikipedia.org/wiki/GeneRally>
-- **`[R0194]`** EAB, 2021 — <https://eab.abime.net/showthread.php?t=108164>
-- **`[R0195]`** https://eab.abime.net/showthread.php?t=122583 — <https://eab.abime.net/showthread.php?t=122583>
-- **`[R0196]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/1974_in_video_games>
-- **`[R0197]`** Wikipedia 1989, 2026 — <https://en.wikipedia.org/wiki/1989_in_video_games>
-- **`[R0198]`** https://en.wikipedia.org/wiki/Absolute_Drift — <https://en.wikipedia.org/wiki/Absolute_Drift>
-- **`[R0199]`** Wikipedia — Allen Adham, 2026 — <https://en.wikipedia.org/wiki/Allen_Adham>
-- **`[R0200]`** Wikipedia — Apple Arcade (Pricing & Platforms) — <https://en.wikipedia.org/wiki/Apple_Arcade>
-- **`[R0201]`** https://en.wikipedia.org/wiki/Art_of_Rally — <https://en.wikipedia.org/wiki/Art_of_Rally>
-- **`[R0202]`** https://en.wikipedia.org/wiki/Badlands_(1990_video_game) — <https://en.wikipedia.org/wiki/Badlands_(1990_video_game>
-- **`[R0203]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Barry_Leitch>
-- **`[R0204]`** https://en.wikipedia.org/wiki/Blazerush — <https://en.wikipedia.org/wiki/Blazerush>
-- **`[R0205]`** https://en.wikipedia.org/wiki/Blitz_BASIC — <https://en.wikipedia.org/wiki/Blitz_BASIC>
-- **`[R0206]`** Blizzard Entertainment — Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Blizzard_Entertainment>
-- **`[R0207]`** Wikipedia — Blue shell — <https://en.wikipedia.org/wiki/Blue_shell>
-- **`[R0208]`** https://en.wikipedia.org/wiki/Bump_%27n%27_Jump — <https://en.wikipedia.org/wiki/Bump_%27n%27_Jump>
-- **`[R0209]`** https://en.wikipedia.org/wiki/Camerica — <https://en.wikipedia.org/wiki/Camerica>
-- **`[R0210]`** https://en.wikipedia.org/wiki/Circuit_Breakers_(video_game) — <https://en.wikipedia.org/wiki/Circuit_Breakers_(video_game>
-- **`[R0211]`** https://en.wikipedia.org/wiki/Circuit_Superstars — <https://en.wikipedia.org/wiki/Circuit_Superstars>
-- **`[R0212]`** https://en.wikipedia.org/wiki/Codemasters — <https://en.wikipedia.org/wiki/Codemasters>
-- **`[R0213]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Danny_Sullivan%27s_Indy_Heat>
-- **`[R0214]`** https://en.wikipedia.org/wiki/Death_Rally — <https://en.wikipedia.org/wiki/Death_Rally>
-- **`[R0215]`** Diddy Kong Racing — Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Diddy_Kong_Racing>
-- **`[R0216]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/F-Zero>
-- **`[R0217]`** Wikipedia — Game controller — <https://en.wikipedia.org/wiki/Game_controller>
-- **`[R0218]`** https://en.wikipedia.org/wiki/GGPO — <https://en.wikipedia.org/wiki/GGPO>
-- **`[R0219]`** https://en.wikipedia.org/wiki/Gran_Trak_10 — <https://en.wikipedia.org/wiki/Gran_Trak_10>
-- **`[R0220]`** https://en.wikipedia.org/wiki/Hans_B._Pacejka — <https://en.wikipedia.org/wiki/Hans_B._Pacejka>
-- **`[R0221]`** Wikipedia — Horizon Chase (incl. 2026 Delisting & Sequel) — <https://en.wikipedia.org/wiki/Horizon_Chase>
-- **`[R0222]`** https://en.wikipedia.org/wiki/Hot_Rod_(video_game) — <https://en.wikipedia.org/wiki/Hot_Rod_(video_game>
-- **`[R0223]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Hotshot_Racing>
-- **`[R0224]`** https://en.wikipedia.org/wiki/Ignition_(video_game) — <https://en.wikipedia.org/wiki/Ignition_(video_game>
-- **`[R0225]`** https://en.wikipedia.org/wiki/Indy_800 — <https://en.wikipedia.org/wiki/Indy_800>
-- **`[R0226]`** Wikipedia — It Takes Two (Sales Figures & Friend's Pass) — <https://en.wikipedia.org/wiki/It_Takes_Two_(video_game>
-- **`[R0227]`** Ivan Stewart Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Ivan_Stewart>
-- **`[R0228]`** https://en.wikipedia.org/wiki/J-Cart — <https://en.wikipedia.org/wiki/J-Cart>
-- **`[R0229]`** https://en.wikipedia.org/wiki/Jonne_Valtonen — <https://en.wikipedia.org/wiki/Jonne_Valtonen>
-- **`[R0230]`** https://en.wikipedia.org/wiki/Kee_Games — <https://en.wikipedia.org/wiki/Kee_Games>
-- **`[R0231]`** Wikipedia, Key rollover — <https://en.wikipedia.org/wiki/Key_rollover>
-- **`[R0232]`** https://en.wikipedia.org/wiki/Lewis_Galoob_Toys,_Inc._v._Nintendo_of_America,_Inc. — <https://en.wikipedia.org/wiki/Lewis_Galoob_Toys,_Inc._v._Nintendo_of_America,_Inc>
-- **`[R0233]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips>
-- **`[R0234]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Magnetic_Fields_(video_game_developer>
-- **`[R0235]`** Wikipedia — Mario Kart Franchise — <https://en.wikipedia.org/wiki/Mario_Kart>
-- **`[R0236]`** Wikipedia — Mario Kart World — <https://en.wikipedia.org/wiki/Mario_Kart_World>
-- **`[R0237]`** https://en.wikipedia.org/wiki/Mashed_(video_game) — <https://en.wikipedia.org/wiki/Mashed_(video_game>
-- **`[R0238]`** https://en.wikipedia.org/wiki/Micro_Machines_(video_game) — <https://en.wikipedia.org/wiki/Micro_Machines_(video_game>
-- **`[R0239]`** https://en.wikipedia.org/wiki/Micro_Machines_(video_game_series) — <https://en.wikipedia.org/wiki/Micro_Machines_(video_game_series>
-- **`[R0240]`** https://en.wikipedia.org/wiki/Micro_Machines_2:_Turbo_Tournament — <https://en.wikipedia.org/wiki/Micro_Machines_2:_Turbo_Tournament>
-- **`[R0241]`** https://en.wikipedia.org/wiki/Micro_Machines_V3 — <https://en.wikipedia.org/wiki/Micro_Machines_V3>
-- **`[R0242]`** Wikipedia MMV4, 2026 — <https://en.wikipedia.org/wiki/Micro_Machines_V4>
-- **`[R0243]`** https://en.wikipedia.org/wiki/Micro_Machines_World_Series — <https://en.wikipedia.org/wiki/Micro_Machines_World_Series>
-- **`[R0244]`** Origins Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Midway_Arcade_Origins>
-- **`[R0245]`** MAT 3 Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Midway_Arcade_Treasures_3>
-- **`[R0246]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Mini_Motor_Racing>
-- **`[R0247]`** https://en.wikipedia.org/wiki/Monaco_GP_(video_game) — <https://en.wikipedia.org/wiki/Monaco_GP_(video_game>
-- **`[R0248]`** https://en.wikipedia.org/wiki/MotorStorm:_RC — <https://en.wikipedia.org/wiki/MotorStorm:_RC>
-- **`[R0249]`** https://en.wikipedia.org/wiki/Neo_Drift_Out:_New_Technology — <https://en.wikipedia.org/wiki/Neo_Drift_Out:_New_Technology>
-- **`[R0250]`** Wikipedia — New Star Games, 2026 — <https://en.wikipedia.org/wiki/New_Star_Games>
-- **`[R0251]`** https://en.wikipedia.org/wiki/New_Star_GP — <https://en.wikipedia.org/wiki/New_Star_GP>
-- **`[R0252]`** https://en.wikipedia.org/wiki/Out_Run — <https://en.wikipedia.org/wiki/Out_Run>
-- **`[R0253]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Over_Top>
-- **`[R0254]`** Wikipedia — Pit stop — <https://en.wikipedia.org/wiki/Pit_stop>
-- **`[R0255]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Power_Drive_(1994_video_game>
-- **`[R0256]`** https://en.wikipedia.org/wiki/R.C._Pro-Am — <https://en.wikipedia.org/wiki/R.C._Pro-Am>
-- **`[R0257]`** R.C. Pro-Am II — Wikipedia, 2026 — <https://en.wikipedia.org/wiki/R.C._Pro-Am_II>
-- **`[R0258]`** https://en.wikipedia.org/wiki/Rally-X — <https://en.wikipedia.org/wiki/Rally-X>
-- **`[R0259]`** https://en.wikipedia.org/wiki/Rally_Speedway — <https://en.wikipedia.org/wiki/Rally_Speedway>
-- **`[R0260]`** https://en.wikipedia.org/wiki/Re-Volt — <https://en.wikipedia.org/wiki/Re-Volt>
-- **`[R0261]`** https://en.wikipedia.org/wiki/Real_Racing_3 — <https://en.wikipedia.org/wiki/Real_Racing_3>
-- **`[R0262]`** Wikipedia — Remedy Entertainment (Death Rally 2011 Remake Metrics) — <https://en.wikipedia.org/wiki/Remedy_Entertainment>
-- **`[R0263]`** Wikipedia — Red Asphalt, 2026 — <https://en.wikipedia.org/wiki/Rock_%26_Roll_Racing_2:_Red_Asphalt>
-- **`[R0264]`** Wikipedia — Rock n' Roll Racing (Music Licensing & Re-Releases) — <https://en.wikipedia.org/wiki/Rock_n%27_Roll_Racing>
-- **`[R0265]`** Wikipedia — RPM Racing, 2026 — <https://en.wikipedia.org/wiki/RPM_Racing>
-- **`[R0266]`** https://en.wikipedia.org/wiki/Sam_Lake — <https://en.wikipedia.org/wiki/Sam_Lake>
-- **`[R0267]`** https://en.wikipedia.org/wiki/Scandinavian_flick — <https://en.wikipedia.org/wiki/Scandinavian_flick>
-- **`[R0268]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Scrap_Metal_(video_game>
-- **`[R0269]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Simple_DirectMedia_Layer>
-- **`[R0270]`** https://en.wikipedia.org/wiki/Sprint_2 — <https://en.wikipedia.org/wiki/Sprint_2>
-- **`[R0271]`** Stamper Brothers — Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Stamper_brothers>
-- **`[R0272]`** https://en.wikipedia.org/wiki/Sumo_Digital — <https://en.wikipedia.org/wiki/Sumo_Digital>
-- **`[R0273]`** https://en.wikipedia.org/wiki/Super_Cars — <https://en.wikipedia.org/wiki/Super_Cars>
-- **`[R0274]`** https://en.wikipedia.org/wiki/Super_Cars_II — <https://en.wikipedia.org/wiki/Super_Cars_II>
-- **`[R0275]`** https://en.wikipedia.org/wiki/Super_Mario_Kart — <https://en.wikipedia.org/wiki/Super_Mario_Kart>
-- **`[R0276]`** https://en.wikipedia.org/wiki/Super_Off_Road — <https://en.wikipedia.org/wiki/Super_Off_Road>
-- **`[R0277]`** Super R.C. Pro-Am — Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Super_R.C._Pro-Am>
-- **`[R0278]`** https://en.wikipedia.org/wiki/Super_Skidmarks — <https://en.wikipedia.org/wiki/Super_Skidmarks>
-- **`[R0279]`** https://en.wikipedia.org/wiki/Super_Sprint — <https://en.wikipedia.org/wiki/Super_Sprint>
-- **`[R0280]`** https://en.wikipedia.org/wiki/Super_Woden_GP — <https://en.wikipedia.org/wiki/Super_Woden_GP>
-- **`[R0281]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Table_Top_Racing>
-- **`[R0282]`** THQ San Diego Wikipedia, 2026 — <https://en.wikipedia.org/wiki/THQ_San_Diego>
-- **`[R0283]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Thrash_Rally>
-- **`[R0284]`** Wikipedia — Tim Follin, 2026 — <https://en.wikipedia.org/wiki/Tim_Follin>
-- **`[R0285]`** https://en.wikipedia.org/wiki/Top_Gear_test_track — <https://en.wikipedia.org/wiki/Top_Gear_test_track>
-- **`[R0286]`** https://en.wikipedia.org/wiki/Toybox_Turbos — <https://en.wikipedia.org/wiki/Toybox_Turbos>
-- **`[R0287]`** https://en.wikipedia.org/wiki/TrackMania — <https://en.wikipedia.org/wiki/TrackMania>
-- **`[R0288]`** https://en.wikipedia.org/wiki/Trackmania_(2020_video_game) — <https://en.wikipedia.org/wiki/Trackmania_(2020_video_game>
-- **`[R0289]`** https://en.wikipedia.org/wiki/TrackMania_Nations — <https://en.wikipedia.org/wiki/TrackMania_Nations>
-- **`[R0290]`** Tradewest Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Tradewest>
-- **`[R0291]`** Wikipedia Wrecked, 2026 — <https://en.wikipedia.org/wiki/Wrecked:_Revenge_Revisited>
-- **`[R0292]`** Spanish Wikipedia, 2026 — <https://es.wikipedia.org/wiki/Ignition_(videojuego>
-- **`[R0293]`** https://fi.wikipedia.org/wiki/GeneRally — <https://fi.wikipedia.org/wiki/GeneRally>
-- **`[R0294]`** https://fi.wikipedia.org/wiki/Luettelo_suomalaisista_shareware-_ja_freewarepeleist%C3%A4 — <https://fi.wikipedia.org/wiki/Luettelo_suomalaisista_shareware-_ja_freewarepeleist%C3%A4>
-- **`[R0295]`** Wikipedia FI, 2026 — <https://fi.wikipedia.org/wiki/Slicks_%E2%80%99n%E2%80%99_Slide>
-- **`[R0296]`** https://fr.wikipedia.org/wiki/Circuit_Superstars — <https://fr.wikipedia.org/wiki/Circuit_Superstars>
-- **`[R0297]`** French Wikipedia, 2025 — <https://fr.wikipedia.org/wiki/Fun_Tracks>
-- **`[R0298]`** Wikipedia FR, 2025 — <https://fr.wikipedia.org/wiki/Super_Cars_II>
-- **`[R0299]`** Super Skidmarks, Wikipedia — <https://fr.wikipedia.org/wiki/Super_Skidmarks>
-- **`[R0300]`** GameFAQs C64 Review, 2006 — <https://gamefaqs.gamespot.com/c64/571938-super-sprint/reviews/105499>
-- **`[R0301]`** https://gamefaqs.gamespot.com/genesis/566285-micro-machines-turbo-tournament-96/reviews/53994 — <https://gamefaqs.gamespot.com/genesis/566285-micro-machines-turbo-tournament-96/reviews/53994>
-- **`[R0302]`** https://gamefaqs.gamespot.com/genesis/586320-micro-machines/faqs/27720 — <https://gamefaqs.gamespot.com/genesis/586320-micro-machines/faqs/27720>
-- **`[R0303]`** GameFAQs, 2011 — <https://gamefaqs.gamespot.com/iphone/652586-mini-motor-racing/reviews>
-- **`[R0304]`** https://gamefaqs.gamespot.com/nes/587455-micro-machines/faqs/55994 — <https://gamefaqs.gamespot.com/nes/587455-micro-machines/faqs/55994>
-- **`[R0305]`** GameFAQs / Sulpher, 2007 — <https://gamefaqs.gamespot.com/nes/587546-rc-pro-am/faqs/19264>
-- **`[R0306]`** GameFAQs NES FAQ, 1999 — <https://gamefaqs.gamespot.com/nes/587666-ivan-ironman-stewarts-super-off-road/faqs/3104>
-- **`[R0307]`** https://gamefaqs.gamespot.com/pc/197072-death-rally/faqs/1718 — <https://gamefaqs.gamespot.com/pc/197072-death-rally/faqs/1718>
-- **`[R0308]`** https://gamefaqs.gamespot.com/pc/197072-death-rally/reviews/142421 — <https://gamefaqs.gamespot.com/pc/197072-death-rally/reviews/142421>
-- **`[R0309]`** GameFAQs, n.d. — <https://gamefaqs.gamespot.com/pc/197611-ignition/cheats>
-- **`[R0310]`** https://gamefaqs.gamespot.com/pc/197917-micro-machines-2-turbo-tournament/faqs/16129 — <https://gamefaqs.gamespot.com/pc/197917-micro-machines-2-turbo-tournament/faqs/16129>
-- **`[R0311]`** GameFAQs MMV3 Credits, 1997 — <https://gamefaqs.gamespot.com/ps/197919-micro-machines-v3/credit>
-- **`[R0312]`** GameFAQs msephton, 1997 — <https://gamefaqs.gamespot.com/ps/197919-micro-machines-v3/faqs/4032>
-- **`[R0313]`** GameFAQs — Mashed / Drive to Survive Polar Wharf Track Guide — <https://gamefaqs.gamespot.com/ps2/926909-drive-to-survive/faqs/44850>
-- **`[R0314]`** https://gamefaqs.gamespot.com/snes/588623-rock-n-roll-racing/faqs/17521 — <https://gamefaqs.gamespot.com/snes/588623-rock-n-roll-racing/faqs/17521>
-- **`[R0315]`** GameFAQs — Warrior Guide, 2005 — <https://gamefaqs.gamespot.com/snes/588623-rock-n-roll-racing/faqs/40619>
-- **`[R0316]`** GameFAQs, 2021 — <https://gamefaqs.gamespot.com/snes/588738-super-mario-kart/faqs/78534>
-- **`[R0317]`** GameFAQs, SSBB Guide — <https://gamefaqs.gamespot.com/wii/928518-super-smash-bros-brawl/faqs/52752>
-- **`[R0318]`** GameFAQs, 2012 — <https://gamefaqs.gamespot.com/xbox360/624142-wrecked-revenge-revisited/reviews>
-- **`[R0319]`** GameFAQs, 2014 — <https://gamefaqs.gamespot.com/xbox360/874407-toybox-turbos/reviews>
-- **`[R0320]`** GameFAQs, 2010 — <https://gamefaqs.gamespot.com/xbox360/984916-scrap-metal/reviews>
-- **`[R0321]`** https://gamicus.fandom.com/wiki/Death_Rally — <https://gamicus.fandom.com/wiki/Death_Rally>
-- **`[R0322]`** Codex Gamicus, n.d. — <https://gamicus.fandom.com/wiki/Ignition>
-- **`[R0323]`** https://gamicus.fandom.com/wiki/Mashed — <https://gamicus.fandom.com/wiki/Mashed>
-- **`[R0324]`** Codex Gamicus, 2026 — <https://gamicus.fandom.com/wiki/Rock_n%27_Roll_Racing>
-- **`[R0325]`** https://gene-rally.fandom.com/wiki/Cars — <https://gene-rally.fandom.com/wiki/Cars>
-- **`[R0326]`** https://gene-rally.fandom.com/wiki/Default_Tracks — <https://gene-rally.fandom.com/wiki/Default_Tracks>
-- **`[R0327]`** https://gene-rally.fandom.com/wiki/Default_Tracks/Estio — <https://gene-rally.fandom.com/wiki/Default_Tracks/Estio>
-- **`[R0328]`** https://gene-rally.fandom.com/wiki/Ferrari_Series/MIG-U1_Gembl — <https://gene-rally.fandom.com/wiki/Ferrari_Series/MIG-U1_Gembl>
-- **`[R0329]`** https://gene-rally.fandom.com/wiki/GeneRally_%28Trackpack%29 — <https://gene-rally.fandom.com/wiki/GeneRally_%28Trackpack%29>
-- **`[R0330]`** https://gene-rally.fandom.com/wiki/GeneRally_%28Trackpack%29/Pargy — <https://gene-rally.fandom.com/wiki/GeneRally_%28Trackpack%29/Pargy>
-- **`[R0331]`** hr.wikipedia, 2026 — <https://hr.wikipedia.org/wiki/Re-Volt>
-- **`[R0332]`** https://it.wikipedia.org/wiki/GeneRally — <https://it.wikipedia.org/wiki/GeneRally>
-- **`[R0333]`** Italian Wikipedia, 2025 — <https://it.wikipedia.org/wiki/Ignition_(videogioco>
-- **`[R0334]`** Wikipedia IT, 2026 — <https://it.wikipedia.org/wiki/Super_Cars_II>
-- **`[R0335]`** https://mariokart.fandom.com/wiki/Blooper — <https://mariokart.fandom.com/wiki/Blooper>
-- **`[R0336]`** https://mariokart.fandom.com/wiki/Bullet_Bill — <https://mariokart.fandom.com/wiki/Bullet_Bill>
-- **`[R0337]`** Mario Kart Wiki, n.d. — <https://mariokart.fandom.com/wiki/CPU>
-- **`[R0338]`** https://mariokart.fandom.com/wiki/Spiny_Shell — <https://mariokart.fandom.com/wiki/Spiny_Shell>
-- **`[R0339]`** MMV3 Wiki — <https://micro-machines-v3.fandom.com/wiki/Breakfast_at_Cherry%27s>
-- **`[R0340]`** https://micro-machines-v3.fandom.com/wiki/Courses — <https://micro-machines-v3.fandom.com/wiki/Courses>
-- **`[R0341]`** MMV3 Wiki Power Ups, 2026 — <https://micro-machines-v3.fandom.com/wiki/Power_Ups>
-- **`[R0342]`** MMV3 Wiki Vehicles, 2026 — <https://micro-machines-v3.fandom.com/wiki/Vehicles>
-- **`[R0343]`** MotorStorm Wiki, 2012b — <https://motorstorm.fandom.com/wiki/RC_Carnival_Expansion_Pack>
-- **`[R0344]`** MotorStorm Wiki, 2012a — <https://motorstorm.fandom.com/wiki/RC_Pro-Am_Expansion_Pack>
-- **`[R0345]`** NesCartDB, 2005 — <https://nescartdb-mirror.netlify.app/profiles/24/rc-pro-am>
-- **`[R0346]`** https://pt.wikipedia.org/wiki/GeneRally — <https://pt.wikipedia.org/wiki/GeneRally>
-- **`[R0347]`** https://rare.fandom.com/wiki/R.C._Pro-Am — <https://rare.fandom.com/wiki/R.C._Pro-Am>
-- **`[R0348]`** https://ru.wikipedia.org/wiki/Death_Rally — <https://ru.wikipedia.org/wiki/Death_Rally>
-- **`[R0349]`** Russian Wikipedia, 2026 — <https://ru.wikipedia.org/wiki/Ignition>
-- **`[R0350]`** StrategyWiki, 2026 — <https://strategywiki.org/wiki/Ivan_%27Ironman%27_Stewart%27s_Super_Off_Road>
-- **`[R0351]`** StrategyWiki Overview, 2026 — <https://strategywiki.org/wiki/R.C._Pro-Am>
-- **`[R0352]`** StrategyWiki Items, 2012 — <https://strategywiki.org/wiki/R.C._Pro-Am/Items>
-- **`[R0353]`** StrategyWiki Tracks, 2015 — <https://strategywiki.org/wiki/R.C._Pro-Am/Tracks>
-- **`[R0354]`** StrategyWiki, 2026 — <https://strategywiki.org/wiki/Rock_N%27_Roll_Racing>
-- **`[R0355]`** StrategyWiki — Cars, 2026 — <https://strategywiki.org/wiki/Rock_N%27_Roll_Racing/Cars>
-- **`[R0356]`** StrategyWiki — Characters, 2026 — <https://strategywiki.org/wiki/Rock_N%27_Roll_Racing/Characters>
-- **`[R0357]`** StrategyWiki — Controls, 2026 — <https://strategywiki.org/wiki/Rock_N%27_Roll_Racing/Controls>
-- **`[R0358]`** StrategyWiki — Equipment, 2026 — <https://strategywiki.org/wiki/Rock_N%27_Roll_Racing/Equipment>
-- **`[R0359]`** StrategyWiki — Secrets, 2026 — <https://strategywiki.org/wiki/Rock_N%27_Roll_Racing/Secrets>
-- **`[R0360]`** StrategyWiki — Walkthrough, 2026 — <https://strategywiki.org/wiki/Rock_N%27_Roll_Racing/Walkthrough>
-- **`[R0361]`** StrategyWiki, 2022 — <https://strategywiki.org/wiki/Sprint_2>
-- **`[R0362]`** StrategyWiki, 2026 — <https://strategywiki.org/wiki/Super_Mario_Kart/Game_modes>
-- **`[R0363]`** https://strategywiki.org/wiki/Super_Sprint/Gameplay — <https://strategywiki.org/wiki/Super_Sprint/Gameplay>
-- **`[R0364]`** StrategyWiki — Super Sprint Walkthrough — <https://strategywiki.org/wiki/Super_Sprint/Walkthrough>
-- **`[R0365]`** StrategyWiki, 2014 — <https://strategywiki.org/wiki/Super_Sprint/Walkthrough_(NES>
-- **`[R0366]`** Wikipedia SV, 2022 — <https://sv.wikipedia.org/wiki/Super_Cars_II>
-- **`[R0367]`** Swedish Wikipedia — UDS — <https://sv.wikipedia.org/wiki/Unique_Development_Studios>
-- **`[R0368]`** TrackMania Wiki, 2026 — <https://trackmania.fandom.com/wiki/Trackmania_Nations>
-- **`[R0369]`** https://tropedia.fandom.com/wiki/Death_Rally — <https://tropedia.fandom.com/wiki/Death_Rally>
-- **`[R0370]`** Video Game Sales Wiki, 2026 — <https://vgsales.fandom.com/wiki/1980s>
-- **`[R0371]`** https://wiki.trackmania.io/en/content-creation/map-editor — <https://wiki.trackmania.io/en/content-creation/map-editor>
-- **`[R0372]`** Gaming Alexandria / NES Manual, 1988 — <https://www.gamingalexandria.com/highquality/NES/R.C.%20Pro-Am/R.C.%20Pro-Am%20-%20Manual.pdf>
-- **`[R0373]`** https://www.mariowiki.com/Choco_Island_1 — <https://www.mariowiki.com/Choco_Island_1>
-- **`[R0374]`** MarioWiki — Drift — <https://www.mariowiki.com/Drift>
-- **`[R0375]`** https://www.mariowiki.com/Ghost_Valley_1 — <https://www.mariowiki.com/Ghost_Valley_1>
-- **`[R0376]`** https://www.mariowiki.com/Ghost_Valley_3 — <https://www.mariowiki.com/Ghost_Valley_3>
-- **`[R0377]`** MarioWiki — Koopa Shell — <https://www.mariowiki.com/Koopa_Shell>
-- **`[R0378]`** https://www.mariowiki.com/Lightning — <https://www.mariowiki.com/Lightning>
-- **`[R0379]`** Super Mario Wiki — Mario Circuit, 2026 — <https://www.mariowiki.com/Mario_Circuit_(Super_Mario_Kart_theme>
-- **`[R0380]`** Super Mario Wiki — Mario Circuit 1 — <https://www.mariowiki.com/Mario_Circuit_1>
-- **`[R0381]`** Super Mario Wiki, 2026 — <https://www.mariowiki.com/Mario_Circuit_3>
-- **`[R0382]`** Super Mario Wiki, 2026 — <https://www.mariowiki.com/Mario_Circuit_4>
-- **`[R0383]`** https://www.mariowiki.com/Mario_Kart_8_item_probability_distributions — <https://www.mariowiki.com/Mario_Kart_8_item_probability_distributions>
-- **`[R0384]`** https://www.mariowiki.com/Mini-Turbo — <https://www.mariowiki.com/Mini-Turbo>
-- **`[R0385]`** Super Mario Wiki, 2026 — <https://www.mariowiki.com/Poison_Mushroom>
-- **`[R0386]`** Super Mario Wiki — Rainbow Road (Super Mario Kart) — <https://www.mariowiki.com/Rainbow_Road_(Super_Mario_Kart>
-- **`[R0387]`** Ramp — <https://www.mariowiki.com/Ramp>
-- **`[R0388]`** Super Mario Wiki — SNES Mario Circuit 1 — <https://www.mariowiki.com/SNES_Mario_Circuit_1>
-- **`[R0389]`** MarioWiki — Spiny Shell (blue) — <https://www.mariowiki.com/Spiny_Shell_(blue>
-- **`[R0390]`** Super Mario Wiki, 2026 — <https://www.mariowiki.com/Super_Mario_Kart>
-- **`[R0391]`** Super Mario Wiki — Timer Warning, 2026 — <https://www.mariowiki.com/Timer_Warning>
-- **`[R0392]`** Arcade Index — <https://www.vgmaps.com/Atlas/Arcade/index.htm>
-- **`[R0393]`** VGMaps Arcade — Super Sprint Stitched Arcade Track Sheet — <https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png>
-- **`[R0394]`** GB-GBC Index — <https://www.vgmaps.com/Atlas/GB-GBC/index.htm>
-- **`[R0395]`** VGMaps GB-GBC — Micro Machines V3 Breakfast at Cherry's (GBC 2D Port) — <https://www.vgmaps.com/Atlas/GB-GBC/MicroMachinesV3-BreakfastAtCherry%27s.png>
-- **`[R0396]`** VGMaps Genesis — <https://www.vgmaps.com/Atlas/Genesis/index.htm>
-- **`[R0397]`** VGMaps Genesis — Micro Machines 2 Ferry Fiasco — <https://www.vgmaps.com/Atlas/Genesis/MicroMachines2-TurboTournament-FerryFiasco.png>
-- **`[R0398]`** NES Index — <https://www.vgmaps.com/Atlas/NES/index.htm>
-- **`[R0399]`** VGMaps NES — <https://www.vgmaps.com/Atlas/NES/IvanIronmanStewart%27sSuperOffRoad-RacingTracks.png>
-- **`[R0400]`** VGMaps NES — Micro Machines Race 1 Breakfast Bends — <https://www.vgmaps.com/Atlas/NES/MicroMachines-Race1-BreakfastBends.png>
-- **`[R0401]`** VGMaps NES — Level 1 — <https://www.vgmaps.com/Atlas/NES/RCPro-Am-Level1.png>
-- **`[R0402]`** VGMaps NES Level 8 — <https://www.vgmaps.com/Atlas/NES/RCPro-Am-Level8.png>
-- **`[R0403]`** SNES Index — <https://www.vgmaps.com/Atlas/SuperNES/index.htm>
-- **`[R0404]`** VGMaps SNES — Rock n' Roll Racing Chem VI Track 1 (Divisions B & A) — <https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-ChemVI-DivisionsB&A-Track1.png>
-- **`[R0405]`** VGMaps SNES — Rock n' Roll Racing Drakonis Track 3 (Divisions B & A) — <https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-Drakonis-DivisionsB&A-Track3.png>
-- **`[R0406]`** VGMaps SNES — In-Game Maps — <https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-Tracks(In-GameMaps>
-- **`[R0407]`** VGMaps SNES — Super Mario Kart Mario Circuit 1 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-MarioCircuit1.png>
-- **`[R0408]`** VGMaps SNES — Super Mario Kart Rainbow Road — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-RainbowRoad.png>
-- **`[R0409]`** VGMaps SNES — Super Off Road Racing Tracks (port disclosure; Huevos Grande) — <https://www.vgmaps.com/Atlas/SuperNES/SuperOffRoad-RacingTracks.png>
+- **`[R0257]`** https://amiga.abime.net/2124 — <https://amiga.abime.net/2124>
+- **`[R0258]`** https://amiga.abime.net/2462 — <https://amiga.abime.net/2462>
+- **`[R0259]`** Hall of Light, 2026 — <https://amiga.abime.net/games/view/super-cars-ii>
+- **`[R0260]`** https://amiga.abime.net/games/view/super-skidmarks — <https://amiga.abime.net/games/view/super-skidmarks>
+- **`[R0261]`** Hall of Light Interview — <https://amiga.abime.net/interviews/view/interview/id/79>
+- **`[R0262]`** https://amr.abime.net/amr_amiga_power_top_100.php?year=1996 — <https://amr.abime.net/amr_amiga_power_top_100.php?year=1996>
+- **`[R0263]`** https://amr.abime.net/review_29082 — <https://amr.abime.net/review_29082>
+- **`[R0264]`** AMR, 1994 — <https://amr.abime.net/review_32289>
+- **`[R0265]`** https://art-of-rally.fandom.com/wiki/Sardinia — <https://art-of-rally.fandom.com/wiki/Sardinia>
+- **`[R0266]`** Catalan Wikipedia, 2026 — <https://ca.wikipedia.org/wiki/Ignition>
+- **`[R0267]`** Wikipedia — Bleifuss Fun, 2026 — <https://de.wikipedia.org/wiki/Bleifuss_Fun>
+- **`[R0268]`** https://de.wikipedia.org/wiki/GeneRally — <https://de.wikipedia.org/wiki/GeneRally>
+- **`[R0269]`** EAB, 2021 — <https://eab.abime.net/showthread.php?t=108164>
+- **`[R0270]`** https://eab.abime.net/showthread.php?t=122583 — <https://eab.abime.net/showthread.php?t=122583>
+- **`[R0271]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/1974_in_video_games>
+- **`[R0272]`** Wikipedia 1989, 2026 — <https://en.wikipedia.org/wiki/1989_in_video_games>
+- **`[R0273]`** https://en.wikipedia.org/wiki/Absolute_Drift — <https://en.wikipedia.org/wiki/Absolute_Drift>
+- **`[R0274]`** Wikipedia — Allen Adham, 2026 — <https://en.wikipedia.org/wiki/Allen_Adham>
+- **`[R0275]`** Wikipedia — Apple Arcade (Pricing & Platforms) — <https://en.wikipedia.org/wiki/Apple_Arcade>
+- **`[R0276]`** https://en.wikipedia.org/wiki/Art_of_Rally — <https://en.wikipedia.org/wiki/Art_of_Rally>
+- **`[R0277]`** https://en.wikipedia.org/wiki/Badlands_(1990_video_game) — <https://en.wikipedia.org/wiki/Badlands_(1990_video_game>
+- **`[R0278]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Barry_Leitch>
+- **`[R0279]`** https://en.wikipedia.org/wiki/Blazerush — <https://en.wikipedia.org/wiki/Blazerush>
+- **`[R0280]`** https://en.wikipedia.org/wiki/Blitz_BASIC — <https://en.wikipedia.org/wiki/Blitz_BASIC>
+- **`[R0281]`** Blizzard Entertainment — Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Blizzard_Entertainment>
+- **`[R0282]`** Wikipedia — Blue shell — <https://en.wikipedia.org/wiki/Blue_shell>
+- **`[R0283]`** https://en.wikipedia.org/wiki/Bump_%27n%27_Jump — <https://en.wikipedia.org/wiki/Bump_%27n%27_Jump>
+- **`[R0284]`** https://en.wikipedia.org/wiki/Camerica — <https://en.wikipedia.org/wiki/Camerica>
+- **`[R0285]`** https://en.wikipedia.org/wiki/Circuit_Breakers_(video_game) — <https://en.wikipedia.org/wiki/Circuit_Breakers_(video_game>
+- **`[R0286]`** https://en.wikipedia.org/wiki/Circuit_Superstars — <https://en.wikipedia.org/wiki/Circuit_Superstars>
+- **`[R0287]`** https://en.wikipedia.org/wiki/Codemasters — <https://en.wikipedia.org/wiki/Codemasters>
+- **`[R0288]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Danny_Sullivan%27s_Indy_Heat>
+- **`[R0289]`** https://en.wikipedia.org/wiki/Death_Rally — <https://en.wikipedia.org/wiki/Death_Rally>
+- **`[R0290]`** Diddy Kong Racing — Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Diddy_Kong_Racing>
+- **`[R0291]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/F-Zero>
+- **`[R0292]`** Wikipedia — Game controller — <https://en.wikipedia.org/wiki/Game_controller>
+- **`[R0293]`** https://en.wikipedia.org/wiki/GGPO — <https://en.wikipedia.org/wiki/GGPO>
+- **`[R0294]`** https://en.wikipedia.org/wiki/Gran_Trak_10 — <https://en.wikipedia.org/wiki/Gran_Trak_10>
+- **`[R0295]`** https://en.wikipedia.org/wiki/Hans_B._Pacejka — <https://en.wikipedia.org/wiki/Hans_B._Pacejka>
+- **`[R0296]`** Wikipedia — Horizon Chase (incl. 2026 Delisting & Sequel) — <https://en.wikipedia.org/wiki/Horizon_Chase>
+- **`[R0297]`** https://en.wikipedia.org/wiki/Hot_Rod_(video_game) — <https://en.wikipedia.org/wiki/Hot_Rod_(video_game>
+- **`[R0298]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Hotshot_Racing>
+- **`[R0299]`** https://en.wikipedia.org/wiki/Ignition_(video_game) — <https://en.wikipedia.org/wiki/Ignition_(video_game>
+- **`[R0300]`** https://en.wikipedia.org/wiki/Indy_800 — <https://en.wikipedia.org/wiki/Indy_800>
+- **`[R0301]`** Wikipedia — It Takes Two (Sales Figures & Friend's Pass) — <https://en.wikipedia.org/wiki/It_Takes_Two_(video_game>
+- **`[R0302]`** Ivan Stewart Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Ivan_Stewart>
+- **`[R0303]`** https://en.wikipedia.org/wiki/J-Cart — <https://en.wikipedia.org/wiki/J-Cart>
+- **`[R0304]`** https://en.wikipedia.org/wiki/Jonne_Valtonen — <https://en.wikipedia.org/wiki/Jonne_Valtonen>
+- **`[R0305]`** https://en.wikipedia.org/wiki/Kee_Games — <https://en.wikipedia.org/wiki/Kee_Games>
+- **`[R0306]`** Wikipedia, Key rollover — <https://en.wikipedia.org/wiki/Key_rollover>
+- **`[R0307]`** https://en.wikipedia.org/wiki/Lewis_Galoob_Toys,_Inc._v._Nintendo_of_America,_Inc. — <https://en.wikipedia.org/wiki/Lewis_Galoob_Toys,_Inc._v._Nintendo_of_America,_Inc>
+- **`[R0308]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips>
+- **`[R0309]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Magnetic_Fields_(video_game_developer>
+- **`[R0310]`** Wikipedia — Mario Kart Franchise — <https://en.wikipedia.org/wiki/Mario_Kart>
+- **`[R0311]`** Wikipedia — Mario Kart World — <https://en.wikipedia.org/wiki/Mario_Kart_World>
+- **`[R0312]`** https://en.wikipedia.org/wiki/Mashed_(video_game) — <https://en.wikipedia.org/wiki/Mashed_(video_game>
+- **`[R0313]`** https://en.wikipedia.org/wiki/Micro_Machines_(video_game) — <https://en.wikipedia.org/wiki/Micro_Machines_(video_game>
+- **`[R0314]`** https://en.wikipedia.org/wiki/Micro_Machines_(video_game_series) — <https://en.wikipedia.org/wiki/Micro_Machines_(video_game_series>
+- **`[R0315]`** https://en.wikipedia.org/wiki/Micro_Machines_2:_Turbo_Tournament — <https://en.wikipedia.org/wiki/Micro_Machines_2:_Turbo_Tournament>
+- **`[R0316]`** https://en.wikipedia.org/wiki/Micro_Machines_V3 — <https://en.wikipedia.org/wiki/Micro_Machines_V3>
+- **`[R0317]`** Wikipedia MMV4, 2026 — <https://en.wikipedia.org/wiki/Micro_Machines_V4>
+- **`[R0318]`** https://en.wikipedia.org/wiki/Micro_Machines_World_Series — <https://en.wikipedia.org/wiki/Micro_Machines_World_Series>
+- **`[R0319]`** Origins Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Midway_Arcade_Origins>
+- **`[R0320]`** MAT 3 Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Midway_Arcade_Treasures_3>
+- **`[R0321]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Mini_Motor_Racing>
+- **`[R0322]`** https://en.wikipedia.org/wiki/Monaco_GP_(video_game) — <https://en.wikipedia.org/wiki/Monaco_GP_(video_game>
+- **`[R0323]`** https://en.wikipedia.org/wiki/MotorStorm:_RC — <https://en.wikipedia.org/wiki/MotorStorm:_RC>
+- **`[R0324]`** https://en.wikipedia.org/wiki/Neo_Drift_Out:_New_Technology — <https://en.wikipedia.org/wiki/Neo_Drift_Out:_New_Technology>
+- **`[R0325]`** Wikipedia — New Star Games, 2026 — <https://en.wikipedia.org/wiki/New_Star_Games>
+- **`[R0326]`** https://en.wikipedia.org/wiki/New_Star_GP — <https://en.wikipedia.org/wiki/New_Star_GP>
+- **`[R0327]`** https://en.wikipedia.org/wiki/Out_Run — <https://en.wikipedia.org/wiki/Out_Run>
+- **`[R0328]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Over_Top>
+- **`[R0329]`** Wikipedia — Pit stop — <https://en.wikipedia.org/wiki/Pit_stop>
+- **`[R0330]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Power_Drive_(1994_video_game>
+- **`[R0331]`** https://en.wikipedia.org/wiki/R.C._Pro-Am — <https://en.wikipedia.org/wiki/R.C._Pro-Am>
+- **`[R0332]`** R.C. Pro-Am II — Wikipedia, 2026 — <https://en.wikipedia.org/wiki/R.C._Pro-Am_II>
+- **`[R0333]`** https://en.wikipedia.org/wiki/Rally-X — <https://en.wikipedia.org/wiki/Rally-X>
+- **`[R0334]`** https://en.wikipedia.org/wiki/Rally_Speedway — <https://en.wikipedia.org/wiki/Rally_Speedway>
+- **`[R0335]`** https://en.wikipedia.org/wiki/Re-Volt — <https://en.wikipedia.org/wiki/Re-Volt>
+- **`[R0336]`** https://en.wikipedia.org/wiki/Real_Racing_3 — <https://en.wikipedia.org/wiki/Real_Racing_3>
+- **`[R0337]`** Wikipedia — Remedy Entertainment (Death Rally 2011 Remake Metrics) — <https://en.wikipedia.org/wiki/Remedy_Entertainment>
+- **`[R0338]`** Wikipedia — Red Asphalt, 2026 — <https://en.wikipedia.org/wiki/Rock_%26_Roll_Racing_2:_Red_Asphalt>
+- **`[R0339]`** Wikipedia — Rock n' Roll Racing (Music Licensing & Re-Releases) — <https://en.wikipedia.org/wiki/Rock_n%27_Roll_Racing>
+- **`[R0340]`** Wikipedia — RPM Racing, 2026 — <https://en.wikipedia.org/wiki/RPM_Racing>
+- **`[R0341]`** https://en.wikipedia.org/wiki/Sam_Lake — <https://en.wikipedia.org/wiki/Sam_Lake>
+- **`[R0342]`** https://en.wikipedia.org/wiki/Scandinavian_flick — <https://en.wikipedia.org/wiki/Scandinavian_flick>
+- **`[R0343]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Scrap_Metal_(video_game>
+- **`[R0344]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Simple_DirectMedia_Layer>
+- **`[R0345]`** https://en.wikipedia.org/wiki/Sprint_2 — <https://en.wikipedia.org/wiki/Sprint_2>
+- **`[R0346]`** Stamper Brothers — Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Stamper_brothers>
+- **`[R0347]`** https://en.wikipedia.org/wiki/Sumo_Digital — <https://en.wikipedia.org/wiki/Sumo_Digital>
+- **`[R0348]`** https://en.wikipedia.org/wiki/Super_Cars — <https://en.wikipedia.org/wiki/Super_Cars>
+- **`[R0349]`** https://en.wikipedia.org/wiki/Super_Cars_II — <https://en.wikipedia.org/wiki/Super_Cars_II>
+- **`[R0350]`** https://en.wikipedia.org/wiki/Super_Mario_Kart — <https://en.wikipedia.org/wiki/Super_Mario_Kart>
+- **`[R0351]`** https://en.wikipedia.org/wiki/Super_Off_Road — <https://en.wikipedia.org/wiki/Super_Off_Road>
+- **`[R0352]`** Super R.C. Pro-Am — Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Super_R.C._Pro-Am>
+- **`[R0353]`** https://en.wikipedia.org/wiki/Super_Skidmarks — <https://en.wikipedia.org/wiki/Super_Skidmarks>
+- **`[R0354]`** https://en.wikipedia.org/wiki/Super_Sprint — <https://en.wikipedia.org/wiki/Super_Sprint>
+- **`[R0355]`** https://en.wikipedia.org/wiki/Super_Woden_GP — <https://en.wikipedia.org/wiki/Super_Woden_GP>
+- **`[R0356]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Table_Top_Racing>
+- **`[R0357]`** THQ San Diego Wikipedia, 2026 — <https://en.wikipedia.org/wiki/THQ_San_Diego>
+- **`[R0358]`** Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Thrash_Rally>
+- **`[R0359]`** Wikipedia — Tim Follin, 2026 — <https://en.wikipedia.org/wiki/Tim_Follin>
+- **`[R0360]`** https://en.wikipedia.org/wiki/Top_Gear_test_track — <https://en.wikipedia.org/wiki/Top_Gear_test_track>
+- **`[R0361]`** https://en.wikipedia.org/wiki/Toybox_Turbos — <https://en.wikipedia.org/wiki/Toybox_Turbos>
+- **`[R0362]`** https://en.wikipedia.org/wiki/TrackMania — <https://en.wikipedia.org/wiki/TrackMania>
+- **`[R0363]`** https://en.wikipedia.org/wiki/Trackmania_(2020_video_game) — <https://en.wikipedia.org/wiki/Trackmania_(2020_video_game>
+- **`[R0364]`** https://en.wikipedia.org/wiki/TrackMania_Nations — <https://en.wikipedia.org/wiki/TrackMania_Nations>
+- **`[R0365]`** Tradewest Wikipedia, 2026 — <https://en.wikipedia.org/wiki/Tradewest>
+- **`[R0366]`** Wikipedia Wrecked, 2026 — <https://en.wikipedia.org/wiki/Wrecked:_Revenge_Revisited>
+- **`[R0367]`** Spanish Wikipedia, 2026 — <https://es.wikipedia.org/wiki/Ignition_(videojuego>
+- **`[R0368]`** https://fi.wikipedia.org/wiki/GeneRally — <https://fi.wikipedia.org/wiki/GeneRally>
+- **`[R0369]`** https://fi.wikipedia.org/wiki/Luettelo_suomalaisista_shareware-_ja_freewarepeleist%C3%A4 — <https://fi.wikipedia.org/wiki/Luettelo_suomalaisista_shareware-_ja_freewarepeleist%C3%A4>
+- **`[R0370]`** Wikipedia FI, 2026 — <https://fi.wikipedia.org/wiki/Slicks_%E2%80%99n%E2%80%99_Slide>
+- **`[R0371]`** https://fr.wikipedia.org/wiki/Circuit_Superstars — <https://fr.wikipedia.org/wiki/Circuit_Superstars>
+- **`[R0372]`** French Wikipedia, 2025 — <https://fr.wikipedia.org/wiki/Fun_Tracks>
+- **`[R0373]`** Wikipedia FR, 2025 — <https://fr.wikipedia.org/wiki/Super_Cars_II>
+- **`[R0374]`** Super Skidmarks, Wikipedia — <https://fr.wikipedia.org/wiki/Super_Skidmarks>
+- **`[R0375]`** GameFAQs C64 Review, 2006 — <https://gamefaqs.gamespot.com/c64/571938-super-sprint/reviews/105499>
+- **`[R0376]`** https://gamefaqs.gamespot.com/genesis/566285-micro-machines-turbo-tournament-96/reviews/53994 — <https://gamefaqs.gamespot.com/genesis/566285-micro-machines-turbo-tournament-96/reviews/53994>
+- **`[R0377]`** https://gamefaqs.gamespot.com/genesis/586320-micro-machines/faqs/27720 — <https://gamefaqs.gamespot.com/genesis/586320-micro-machines/faqs/27720>
+- **`[R0378]`** GameFAQs, 2011 — <https://gamefaqs.gamespot.com/iphone/652586-mini-motor-racing/reviews>
+- **`[R0379]`** https://gamefaqs.gamespot.com/nes/587455-micro-machines/faqs/55994 — <https://gamefaqs.gamespot.com/nes/587455-micro-machines/faqs/55994>
+- **`[R0380]`** GameFAQs / Sulpher, 2007 — <https://gamefaqs.gamespot.com/nes/587546-rc-pro-am/faqs/19264>
+- **`[R0381]`** GameFAQs NES FAQ, 1999 — <https://gamefaqs.gamespot.com/nes/587666-ivan-ironman-stewarts-super-off-road/faqs/3104>
+- **`[R0382]`** https://gamefaqs.gamespot.com/pc/197072-death-rally/faqs/1718 — <https://gamefaqs.gamespot.com/pc/197072-death-rally/faqs/1718>
+- **`[R0383]`** https://gamefaqs.gamespot.com/pc/197072-death-rally/reviews/142421 — <https://gamefaqs.gamespot.com/pc/197072-death-rally/reviews/142421>
+- **`[R0384]`** GameFAQs, n.d. — <https://gamefaqs.gamespot.com/pc/197611-ignition/cheats>
+- **`[R0385]`** https://gamefaqs.gamespot.com/pc/197917-micro-machines-2-turbo-tournament/faqs/16129 — <https://gamefaqs.gamespot.com/pc/197917-micro-machines-2-turbo-tournament/faqs/16129>
+- **`[R0386]`** GameFAQs MMV3 Credits, 1997 — <https://gamefaqs.gamespot.com/ps/197919-micro-machines-v3/credit>
+- **`[R0387]`** GameFAQs msephton, 1997 — <https://gamefaqs.gamespot.com/ps/197919-micro-machines-v3/faqs/4032>
+- **`[R0388]`** GameFAQs — Mashed / Drive to Survive Polar Wharf Track Guide — <https://gamefaqs.gamespot.com/ps2/926909-drive-to-survive/faqs/44850>
+- **`[R0389]`** https://gamefaqs.gamespot.com/snes/588623-rock-n-roll-racing/faqs/17521 — <https://gamefaqs.gamespot.com/snes/588623-rock-n-roll-racing/faqs/17521>
+- **`[R0390]`** GameFAQs — Warrior Guide, 2005 — <https://gamefaqs.gamespot.com/snes/588623-rock-n-roll-racing/faqs/40619>
+- **`[R0391]`** GameFAQs, 2021 — <https://gamefaqs.gamespot.com/snes/588738-super-mario-kart/faqs/78534>
+- **`[R0392]`** GameFAQs, SSBB Guide — <https://gamefaqs.gamespot.com/wii/928518-super-smash-bros-brawl/faqs/52752>
+- **`[R0393]`** GameFAQs, 2012 — <https://gamefaqs.gamespot.com/xbox360/624142-wrecked-revenge-revisited/reviews>
+- **`[R0394]`** GameFAQs, 2014 — <https://gamefaqs.gamespot.com/xbox360/874407-toybox-turbos/reviews>
+- **`[R0395]`** GameFAQs, 2010 — <https://gamefaqs.gamespot.com/xbox360/984916-scrap-metal/reviews>
+- **`[R0396]`** https://gamicus.fandom.com/wiki/Death_Rally — <https://gamicus.fandom.com/wiki/Death_Rally>
+- **`[R0397]`** Codex Gamicus, n.d. — <https://gamicus.fandom.com/wiki/Ignition>
+- **`[R0398]`** https://gamicus.fandom.com/wiki/Mashed — <https://gamicus.fandom.com/wiki/Mashed>
+- **`[R0399]`** Codex Gamicus, 2026 — <https://gamicus.fandom.com/wiki/Rock_n%27_Roll_Racing>
+- **`[R0400]`** https://gene-rally.fandom.com/wiki/Cars — <https://gene-rally.fandom.com/wiki/Cars>
+- **`[R0401]`** https://gene-rally.fandom.com/wiki/Default_Tracks — <https://gene-rally.fandom.com/wiki/Default_Tracks>
+- **`[R0402]`** https://gene-rally.fandom.com/wiki/Default_Tracks/Estio — <https://gene-rally.fandom.com/wiki/Default_Tracks/Estio>
+- **`[R0403]`** https://gene-rally.fandom.com/wiki/Ferrari_Series/MIG-U1_Gembl — <https://gene-rally.fandom.com/wiki/Ferrari_Series/MIG-U1_Gembl>
+- **`[R0404]`** https://gene-rally.fandom.com/wiki/GeneRally_%28Trackpack%29 — <https://gene-rally.fandom.com/wiki/GeneRally_%28Trackpack%29>
+- **`[R0405]`** https://gene-rally.fandom.com/wiki/GeneRally_%28Trackpack%29/Pargy — <https://gene-rally.fandom.com/wiki/GeneRally_%28Trackpack%29/Pargy>
+- **`[R0406]`** hr.wikipedia, 2026 — <https://hr.wikipedia.org/wiki/Re-Volt>
+- **`[R0407]`** https://it.wikipedia.org/wiki/GeneRally — <https://it.wikipedia.org/wiki/GeneRally>
+- **`[R0408]`** Italian Wikipedia, 2025 — <https://it.wikipedia.org/wiki/Ignition_(videogioco>
+- **`[R0409]`** Wikipedia IT, 2026 — <https://it.wikipedia.org/wiki/Super_Cars_II>
+- **`[R0410]`** https://mariokart.fandom.com/wiki/Blooper — <https://mariokart.fandom.com/wiki/Blooper>
+- **`[R0411]`** https://mariokart.fandom.com/wiki/Bullet_Bill — <https://mariokart.fandom.com/wiki/Bullet_Bill>
+- **`[R0412]`** Mario Kart Wiki, n.d. — <https://mariokart.fandom.com/wiki/CPU>
+- **`[R0413]`** https://mariokart.fandom.com/wiki/Spiny_Shell — <https://mariokart.fandom.com/wiki/Spiny_Shell>
+- **`[R0414]`** MMV3 Wiki — <https://micro-machines-v3.fandom.com/wiki/Breakfast_at_Cherry%27s>
+- **`[R0415]`** https://micro-machines-v3.fandom.com/wiki/Courses — <https://micro-machines-v3.fandom.com/wiki/Courses>
+- **`[R0416]`** MMV3 Wiki Power Ups, 2026 — <https://micro-machines-v3.fandom.com/wiki/Power_Ups>
+- **`[R0417]`** MMV3 Wiki Vehicles, 2026 — <https://micro-machines-v3.fandom.com/wiki/Vehicles>
+- **`[R0418]`** MotorStorm Wiki, 2012b — <https://motorstorm.fandom.com/wiki/RC_Carnival_Expansion_Pack>
+- **`[R0419]`** MotorStorm Wiki, 2012a — <https://motorstorm.fandom.com/wiki/RC_Pro-Am_Expansion_Pack>
+- **`[R0420]`** NesCartDB, 2005 — <https://nescartdb-mirror.netlify.app/profiles/24/rc-pro-am>
+- **`[R0421]`** https://pt.wikipedia.org/wiki/GeneRally — <https://pt.wikipedia.org/wiki/GeneRally>
+- **`[R0422]`** https://rare.fandom.com/wiki/R.C._Pro-Am — <https://rare.fandom.com/wiki/R.C._Pro-Am>
+- **`[R0423]`** https://ru.wikipedia.org/wiki/Death_Rally — <https://ru.wikipedia.org/wiki/Death_Rally>
+- **`[R0424]`** Russian Wikipedia, 2026 — <https://ru.wikipedia.org/wiki/Ignition>
+- **`[R0425]`** StrategyWiki, 2026 — <https://strategywiki.org/wiki/Ivan_%27Ironman%27_Stewart%27s_Super_Off_Road>
+- **`[R0426]`** StrategyWiki Overview, 2026 — <https://strategywiki.org/wiki/R.C._Pro-Am>
+- **`[R0427]`** StrategyWiki Items, 2012 — <https://strategywiki.org/wiki/R.C._Pro-Am/Items>
+- **`[R0428]`** StrategyWiki Tracks, 2015 — <https://strategywiki.org/wiki/R.C._Pro-Am/Tracks>
+- **`[R0429]`** StrategyWiki, 2026 — <https://strategywiki.org/wiki/Rock_N%27_Roll_Racing>
+- **`[R0430]`** StrategyWiki — Cars, 2026 — <https://strategywiki.org/wiki/Rock_N%27_Roll_Racing/Cars>
+- **`[R0431]`** StrategyWiki — Characters, 2026 — <https://strategywiki.org/wiki/Rock_N%27_Roll_Racing/Characters>
+- **`[R0432]`** StrategyWiki — Controls, 2026 — <https://strategywiki.org/wiki/Rock_N%27_Roll_Racing/Controls>
+- **`[R0433]`** StrategyWiki — Equipment, 2026 — <https://strategywiki.org/wiki/Rock_N%27_Roll_Racing/Equipment>
+- **`[R0434]`** StrategyWiki — Secrets, 2026 — <https://strategywiki.org/wiki/Rock_N%27_Roll_Racing/Secrets>
+- **`[R0435]`** StrategyWiki — Walkthrough, 2026 — <https://strategywiki.org/wiki/Rock_N%27_Roll_Racing/Walkthrough>
+- **`[R0436]`** StrategyWiki, 2022 — <https://strategywiki.org/wiki/Sprint_2>
+- **`[R0437]`** StrategyWiki, 2026 — <https://strategywiki.org/wiki/Super_Mario_Kart/Game_modes>
+- **`[R0438]`** https://strategywiki.org/wiki/Super_Sprint/Gameplay — <https://strategywiki.org/wiki/Super_Sprint/Gameplay>
+- **`[R0439]`** StrategyWiki — Super Sprint Walkthrough — <https://strategywiki.org/wiki/Super_Sprint/Walkthrough>
+- **`[R0440]`** StrategyWiki, 2014 — <https://strategywiki.org/wiki/Super_Sprint/Walkthrough_(NES>
+- **`[R0441]`** Wikipedia SV, 2022 — <https://sv.wikipedia.org/wiki/Super_Cars_II>
+- **`[R0442]`** Swedish Wikipedia — UDS — <https://sv.wikipedia.org/wiki/Unique_Development_Studios>
+- **`[R0443]`** TrackMania Wiki, 2026 — <https://trackmania.fandom.com/wiki/Trackmania_Nations>
+- **`[R0444]`** https://tropedia.fandom.com/wiki/Death_Rally — <https://tropedia.fandom.com/wiki/Death_Rally>
+- **`[R0445]`** Video Game Sales Wiki, 2026 — <https://vgsales.fandom.com/wiki/1980s>
+- **`[R0446]`** https://wiki.trackmania.io/en/content-creation/map-editor — <https://wiki.trackmania.io/en/content-creation/map-editor>
+- **`[R0447]`** Gaming Alexandria / NES Manual, 1988 — <https://www.gamingalexandria.com/highquality/NES/R.C.%20Pro-Am/R.C.%20Pro-Am%20-%20Manual.pdf>
+- **`[R0448]`** https://www.mariowiki.com/Choco_Island_1 — <https://www.mariowiki.com/Choco_Island_1>
+- **`[R0449]`** MarioWiki — Drift — <https://www.mariowiki.com/Drift>
+- **`[R0450]`** https://www.mariowiki.com/Ghost_Valley_1 — <https://www.mariowiki.com/Ghost_Valley_1>
+- **`[R0451]`** https://www.mariowiki.com/Ghost_Valley_3 — <https://www.mariowiki.com/Ghost_Valley_3>
+- **`[R0452]`** MarioWiki — Koopa Shell — <https://www.mariowiki.com/Koopa_Shell>
+- **`[R0453]`** https://www.mariowiki.com/Lightning — <https://www.mariowiki.com/Lightning>
+- **`[R0454]`** Super Mario Wiki — Mario Circuit, 2026 — <https://www.mariowiki.com/Mario_Circuit_(Super_Mario_Kart_theme>
+- **`[R0455]`** Super Mario Wiki — Mario Circuit 1 — <https://www.mariowiki.com/Mario_Circuit_1>
+- **`[R0456]`** Super Mario Wiki, 2026 — <https://www.mariowiki.com/Mario_Circuit_3>
+- **`[R0457]`** Super Mario Wiki, 2026 — <https://www.mariowiki.com/Mario_Circuit_4>
+- **`[R0458]`** https://www.mariowiki.com/Mario_Kart_8_item_probability_distributions — <https://www.mariowiki.com/Mario_Kart_8_item_probability_distributions>
+- **`[R0459]`** https://www.mariowiki.com/Mini-Turbo — <https://www.mariowiki.com/Mini-Turbo>
+- **`[R0460]`** Super Mario Wiki, 2026 — <https://www.mariowiki.com/Poison_Mushroom>
+- **`[R0461]`** Super Mario Wiki — Rainbow Road (Super Mario Kart) — <https://www.mariowiki.com/Rainbow_Road_(Super_Mario_Kart>
+- **`[R0462]`** mariowiki.com — <https://www.mariowiki.com/Ramp>
+- **`[R0463]`** Super Mario Wiki — Bowser Castle 1 — <https://www.mariowiki.com/SNES_Bowser_Castle_1>
+- **`[R0464]`** Super Mario Wiki — Bowser Castle 2 — <https://www.mariowiki.com/SNES_Bowser_Castle_2>
+- **`[R0465]`** Super Mario Wiki — Bowser Castle 3 — <https://www.mariowiki.com/SNES_Bowser_Castle_3>
+- **`[R0466]`** Super Mario Wiki — Choco Island 1 — <https://www.mariowiki.com/SNES_Choco_Island_1>
+- **`[R0467]`** Super Mario Wiki — Choco Island 2 — <https://www.mariowiki.com/SNES_Choco_Island_2>
+- **`[R0468]`** Super Mario Wiki — Donut Plains 1 — <https://www.mariowiki.com/SNES_Donut_Plains_1>
+- **`[R0469]`** Super Mario Wiki — Donut Plains 2 — <https://www.mariowiki.com/SNES_Donut_Plains_2>
+- **`[R0470]`** Super Mario Wiki — Donut Plains 3 — <https://www.mariowiki.com/SNES_Donut_Plains_3>
+- **`[R0471]`** Super Mario Wiki — Ghost Valley 1 — <https://www.mariowiki.com/SNES_Ghost_Valley_1>
+- **`[R0472]`** Super Mario Wiki — Ghost Valley 2 — <https://www.mariowiki.com/SNES_Ghost_Valley_2>
+- **`[R0473]`** Super Mario Wiki — Ghost Valley 3 — <https://www.mariowiki.com/SNES_Ghost_Valley_3>
+- **`[R0474]`** Super Mario Wiki — Koopa Beach 1 — <https://www.mariowiki.com/SNES_Koopa_Beach_1>
+- **`[R0475]`** Super Mario Wiki — Koopa Beach 2 — <https://www.mariowiki.com/SNES_Koopa_Beach_2>
+- **`[R0476]`** Super Mario Wiki — SNES Mario Circuit 1 — <https://www.mariowiki.com/SNES_Mario_Circuit_1>
+- **`[R0477]`** Super Mario Wiki — Mario Circuit 2 — <https://www.mariowiki.com/SNES_Mario_Circuit_2>
+- **`[R0478]`** Super Mario Wiki — Mario Circuit 3 — <https://www.mariowiki.com/SNES_Mario_Circuit_3>
+- **`[R0479]`** Super Mario Wiki — Mario Circuit 4 — <https://www.mariowiki.com/SNES_Mario_Circuit_4>
+- **`[R0480]`** Super Mario Wiki — Vanilla Lake 1 — <https://www.mariowiki.com/SNES_Vanilla_Lake_1>
+- **`[R0481]`** Super Mario Wiki — Vanilla Lake 2 — <https://www.mariowiki.com/SNES_Vanilla_Lake_2>
+- **`[R0482]`** MarioWiki — Spiny Shell (blue) — <https://www.mariowiki.com/Spiny_Shell_(blue>
+- **`[R0483]`** Super Mario Wiki, 2026 — <https://www.mariowiki.com/Super_Mario_Kart>
+- **`[R0484]`** Super Mario Wiki — Timer Warning, 2026 — <https://www.mariowiki.com/Timer_Warning>
+- **`[R0485]`** Arcade Index — <https://www.vgmaps.com/Atlas/Arcade/index.htm>
+- **`[R0486]`** VGMaps Arcade — Super Sprint Stitched Arcade Track Sheet — <https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png>
+- **`[R0487]`** GB-GBC Index — <https://www.vgmaps.com/Atlas/GB-GBC/index.htm>
+- **`[R0488]`** VGMaps GB-GBC — Micro Machines V3 Breakfast at Cherry's (GBC 2D Port) — <https://www.vgmaps.com/Atlas/GB-GBC/MicroMachinesV3-BreakfastAtCherry%27s.png>
+- **`[R0489]`** VGMaps Genesis — <https://www.vgmaps.com/Atlas/Genesis/index.htm>
+- **`[R0490]`** VGMaps Genesis — Micro Machines 2 Ferry Fiasco — <https://www.vgmaps.com/Atlas/Genesis/MicroMachines2-TurboTournament-FerryFiasco.png>
+- **`[R0491]`** NES Index — <https://www.vgmaps.com/Atlas/NES/index.htm>
+- **`[R0492]`** VGMaps NES — <https://www.vgmaps.com/Atlas/NES/IvanIronmanStewart%27sSuperOffRoad-RacingTracks.png>
+- **`[R0493]`** VGMaps NES — Micro Machines Race 1 Breakfast Bends — <https://www.vgmaps.com/Atlas/NES/MicroMachines-Race1-BreakfastBends.png>
+- **`[R0494]`** VGMaps NES — Level 1 — <https://www.vgmaps.com/Atlas/NES/RCPro-Am-Level1.png>
+- **`[R0495]`** VGMaps NES Level 8 — <https://www.vgmaps.com/Atlas/NES/RCPro-Am-Level8.png>
+- **`[R0496]`** VGMaps SNES Index — <https://www.vgmaps.com/Atlas/SuperNES/index.htm>
+- **`[R0497]`** VGMaps SNES — Rock n' Roll Racing Chem VI Track 1 (Divisions B & A) — <https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-ChemVI-DivisionsB&A-Track1.png>
+- **`[R0498]`** VGMaps SNES — Rock n' Roll Racing Drakonis Track 3 (Divisions B & A) — <https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-Drakonis-DivisionsB&A-Track3.png>
+- **`[R0499]`** VGMaps SNES — In-Game Maps — <https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-Tracks(In-GameMaps>
+- **`[R0500]`** VGMaps SNES — Bowser Castle 2 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-BowserCastle2.png>
+- **`[R0501]`** VGMaps SNES — Choco Island 1 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-ChocoIsland1.png>
+- **`[R0502]`** VGMaps SNES — Donut Plains 2 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-DonutPlains2.png>
+- **`[R0503]`** VGMaps SNES — Ghost Valley 2 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-GhostValley2.png>
+- **`[R0504]`** VGMaps SNES — Mario Circuit 3 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-FlowerCup-MarioCircuit3.png>
+- **`[R0505]`** VGMaps SNES — Bowser Castle 1 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-BowserCastle1.png>
+- **`[R0506]`** VGMaps SNES — Donut Plains 1 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-DonutPlains1.png>
+- **`[R0507]`** VGMaps SNES — Ghost Valley 1 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-GhostValley1.png>
+- **`[R0508]`** VGMaps SNES — Super Mario Kart Mario Circuit 1 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-MarioCircuit1.png>
+- **`[R0509]`** VGMaps SNES — Mario Circuit 2 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-MarioCircuit2.png>
+- **`[R0510]`** VGMaps SNES — Donut Plains 3 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-DonutPlains3.png>
+- **`[R0511]`** VGMaps SNES — Ghost Valley 3 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-GhostValley3.png>
+- **`[R0512]`** VGMaps SNES — Koopa Beach 2 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-KoopaBeach2.png>
+- **`[R0513]`** VGMaps SNES — Super Mario Kart Rainbow Road — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-RainbowRoad.png>
+- **`[R0514]`** VGMaps SNES — Vanilla Lake 2 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-VanillaLake2.png>
+- **`[R0515]`** VGMaps SNES — Bowser Castle 3 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-BowserCastle3.png>
+- **`[R0516]`** VGMaps SNES — Choco Island 2 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-ChocoIsland2.png>
+- **`[R0517]`** VGMaps SNES — Koopa Beach 1 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-KoopaBeach1.png>
+- **`[R0518]`** VGMaps SNES — Mario Circuit 4 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-MarioCircuit4.png>
+- **`[R0519]`** VGMaps SNES — Vanilla Lake 1 — <https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-StarCup-VanillaLake1.png>
+- **`[R0520]`** VGMaps SNES — Super Off Road Racing Tracks (port disclosure; Huevos Grande) — <https://www.vgmaps.com/Atlas/SuperNES/SuperOffRoad-RacingTracks.png>
 
-### C. Reviews, Retrospectives, Interviews, Postmortems & Academic Papers (710)
+### C. Reviews, Retrospectives, Interviews, Postmortems & Academic Papers (731)
 
-- **`[R0410]`** Tarantola Sound Test Archive, 2003 — <http://alexandre.tarantola.free.fr/rnrr/RNRR.htm>
-- **`[R0411]`** Smith, 2012 — <http://allincolorforaquarter.blogspot.com/2012/08/what-was-best-selling-us-arcade-video.html>
-- **`[R0412]`** Golden Age Pt. 11, 2013 — <http://allincolorforaquarter.blogspot.com/2013/02/the-ultimate-so-far-history-of_15.html>
-- **`[R0413]`** Golden Age Pt. 12, 2013 — <http://allincolorforaquarter.blogspot.com/2013/02/the-ultimate-so-far-history-of_19.html>
-- **`[R0414]`** Hardcore Gaming 101, 2012 — <http://blog.hardcoregaming101.net/2012/05/magazine-reviews-nintendo-fun-club-3.html>
-- **`[R0415]`** Lost Chocolate Lab, 2012 — <http://blog.lostchocolatelab.com/2012/05/racing-game-sound-study.html>
-- **`[R0416]`** http://engineeringdotnet.blogspot.com/2010/04/simple-2d-car-physics-in-games.html — <http://engineeringdotnet.blogspot.com/2010/04/simple-2d-car-physics-in-games.html>
-- **`[R0417]`** http://forceofhab.it/blog/mashed — <http://forceofhab.it/blog/mashed>
-- **`[R0418]`** http://frgcb.blogspot.com/2019/12/frgr-11-slicks-n-slide-digital-footmark.html — <http://frgcb.blogspot.com/2019/12/frgr-11-slicks-n-slide-digital-footmark.html>
-- **`[R0419]`** http://frgcb.blogspot.com/2022/07/ivan-ironman-stewarts-super-off-road.html — <http://frgcb.blogspot.com/2022/07/ivan-ironman-stewarts-super-off-road.html>
-- **`[R0420]`** FRGCB Pt. 2, 2022 — <http://frgcb.blogspot.com/2022/07/ivan-ironman-stewarts-super-off-road_24.html>
-- **`[R0421]`** http://ijeei.org/docs-1545694805886d69b7e8a7.pdf — <http://ijeei.org/docs-1545694805886d69b7e8a7.pdf>
-- **`[R0422]`** Nerdly Pleasures, 2014 — <http://nerdlypleasures.blogspot.com/2014/10/nes-lists.html>
-- **`[R0423]`** Prince Scott, 2022 — <http://princescott.com/videogames/rcproam>
-- **`[R0424]`** http://trackdb.planet-generally.de/index.php?page=tracks&trackpage=61 — <http://trackdb.planet-generally.de/index.php?page=tracks&trackpage=61>
-- **`[R0425]`** Defunct Games, 2014 — <http://www.defunctgames.com/reviewcrew/73/rock-n-roll-racing-what-did-critics-say-back-in-1993>
-- **`[R0426]`** Skooldays, n.d. — <http://www.skooldays.com/categories/arcade/ag1066.htm>
-- **`[R0427]`** Walaber Entertainment — PGRC DX Press Kit — <http://www.walaber.com/pgrc-dx-presskit>
-- **`[R0428]`** Adapty, 2026 — <https://adapty.io/glossary/app-size/>
-- **`[R0429]`** Arcade Italia, 2026 — <https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=offroad>
-- **`[R0430]`** https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ssprint — <https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ssprint>
-- **`[R0431]`** https://agateau.itch.io/pixelwheels/devlog/797458/pixel-wheels-0260-is-out — <https://agateau.itch.io/pixelwheels/devlog/797458/pixel-wheels-0260-is-out>
-- **`[R0432]`** AI Game Dev, 2026 — <https://ai-game.dev/blog/unity-pricing-unreal-royalties-2026>
-- **`[R0433]`** Sony AI, 2023 — <https://ai.sony/archive/from-research-to-deployment-in-one-year-gt-sophy-is-now-available-to-all-gt7-players>
-- **`[R0434]`** Almar's Guides — <https://almarsguides.com/retro/walkthroughs/genesis/games/micromachines2turbotournament/misc/controls/>
-- **`[R0435]`** AMA, 2024 — <https://americanmotorcyclist.com/ama-motorcycle-hall-of-famer-larry-huffman-passes/>
-- **`[R0436]`** https://amigareviews.leveluphost.com/skidmark.htm — <https://amigareviews.leveluphost.com/skidmark.htm>
-- **`[R0437]`** A Most Agreeable Pastime, 2020 — <https://amostagreeablepastime.com/2020/03/30/the-story-behind-the-classic-amiga-racing-game-skidmarks/>
-- **`[R0438]`** AppAgent — Mobile Game Retention Benchmarks: D1, D7, D30 & LTV:CAC (2026) — <https://appagent.com/blog/mobile-game-retention-benchmarks/>
-- **`[R0439]`** AppInstitute — App Store Fees 2026 — <https://appinstitute.com/app-store-fees/>
-- **`[R0440]`** https://appshunter.io/ios/compare-apps/480956504-6459581344/smash-cops-vs-art-of-rally — <https://appshunter.io/ios/compare-apps/480956504-6459581344/smash-cops-vs-art-of-rally>
-- **`[R0441]`** Internet Archive, 2016 — <https://archive.org/details/IGNITION_201606>
-- **`[R0442]`** https://archive.org/details/micro-machines-2 — <https://archive.org/details/micro-machines-2>
-- **`[R0443]`** Fuchs et al., 2021 — <https://arxiv.org/abs/2008.07971>
-- **`[R0444]`** https://arxiv.org/html/2203.01075v1 — <https://arxiv.org/html/2203.01075v1>
-- **`[R0445]`** https://arxiv.org/html/2207.07198v1 — <https://arxiv.org/html/2207.07198v1>
-- **`[R0446]`** Song et al., 2023 — <https://arxiv.org/html/2310.10943v2>
-- **`[R0447]`** Evans et al., 2024 — <https://arxiv.org/html/2402.18558v2>
-- **`[R0448]`** arXiv, 2026 — <https://arxiv.org/html/2610.35980>
-- **`[R0449]`** https://arxiv.org/html/2612.05164 — <https://arxiv.org/html/2612.05164>
-- **`[R0450]`** MeriStation, 2023 — <https://as.com/meristation/analisis/analisis-de-super-woden-gp-ii-una-oda-a-la-conduccion-isometrica-n/>
-- **`[R0451]`** BDTechTalks, 2021 — <https://bdtechtalks.com/2021/10/04/ea-reinforcement-learning-game-testing/>
-- **`[R0452]`** Black Screen Records, 2026 — <https://blackscreenrecords.com/products/horizon-chase-turbo>
-- **`[R0453]`** https://blog.amigaguru.com/retrospective-super-skidmarks/ — <https://blog.amigaguru.com/retrospective-super-skidmarks/>
-- **`[R0454]`** Photon Engine, Quantum 3, 2024 — <https://blog.photonengine.com/the-evolution-of-deterministic-multiplayer-photon-quantum-now-a-unity-verified-solution/>
-- **`[R0455]`** Playio — Mobile Game IPM & CPI Benchmarks (Oct 2026) — <https://blog.playio.co/ipm-benchmarks-mobile-games>
-- **`[R0456]`** Playio — What Steam Capsule Art Has to Do: 2026 Sizes and Valve's Rules (Oct 20, 2026) — <https://blog.playio.co/steam-capsule-art-wishlist-conversion>
-- **`[R0457]`** Bloody Disgusting, 2026 — <https://bloody-disgusting.com/video-games/3966500/death-rally-turns-30-looking-back-at-remedys-bloody-vehicular-combat-debut/>
-- **`[R0458]`** https://boxthislap.org/super-woden-gp-2-review/ — <https://boxthislap.org/super-woden-gp-2-review/>
-- **`[R0459]`** https://classicreload.com/slicks-n-slide.html — <https://classicreload.com/slicks-n-slide.html>
-- **`[R0460]`** CMS Scoop — Circuit Superstars: Nothing But Niche — A Review — <https://cms.colonialsd.org/story/~board/cms-scoop/post/circuit-superstars-nothing-but-niche-a-review>
-- **`[R0461]`** The Collection Chamber, 2015 — <https://collectionchamber.blogspot.com/2015/05/ignition.html>
-- **`[R0462]`** Complete XBOX — Super Woden GP 2 Review (2024) — <https://completexbox.co.uk/reviews/super-woden-gp-2-review/>
-- **`[R0463]`** https://conceptviz.app/blog/okabe-ito-palette-hex-codes-complete-reference — <https://conceptviz.app/blog/okabe-ito-palette-hex-codes-complete-reference>
-- **`[R0464]`** Confere Rock, 2023 — <https://confererock.com.br/rock-n-roll-racing-completa-30-anos-o-rock-no-super-nintendo/>
-- **`[R0465]`** Crowdin, 2026 — <https://crowdin.com/blog/game-localization>
-- **`[R0466]`** DarkZero, 2012 — <https://darkzero.co.uk/game-reviews/wrecked-revenge-revisited-xbox-360/>
-- **`[R0467]`** Dataintelo — Global Mobile Entertainment Market Report — <https://dataintelo.com/report/global-mobile-entertainment-market>
-- **`[R0468]`** Demozoo, 2021 — <https://demozoo.org/music/267408/>
-- **`[R0469]`** Designing Sound, 2012 — <https://designingsound.org/2012/01/18/procedural-audio-interview-with-andy-farnell/>
-- **`[R0470]`** Android Developers, 2026 — <https://developer.android.com/guide/app-bundle/faq>
-- **`[R0471]`** SDL Discourse, 2025 — <https://discourse.libsdl.org/t/announcing-the-sdl-3-official-release/57149>
-- **`[R0472]`** LibreCorsa Docs, 2026 — <https://docs.librecorsa.org/modding/>
-- **`[R0473]`** TMInterface Docs, 2024 — <https://donadigo.com/tminterface/>
-- **`[R0474]`** https://donadigo.com/tmtracknn — <https://donadigo.com/tmtracknn>
-- **`[R0475]`** https://donadigo.com/tmx1 — <https://donadigo.com/tmx1>
-- **`[R0476]`** Drawk — Store Payout Schedules & Commissions Across Steam, Epic, Consoles (Dec 2026) — <https://drawk.com/es/posts/store-payout-schedules-commissions-apple-google-steam-epic>
-- **`[R0477]`** Fries, 2017a — <https://edfries.wordpress.com/2017/06/14/fixing-gran-trak-10/>
-- **`[R0478]`** Fries, 2017b — <https://edfries.wordpress.com/2017/10/23/finding-the-first-videogame-rom/>
-- **`[R0479]`** https://en.namu.wiki/w/%EC%95%84%ED%8A%B8%20%EC%98%A4%EB%B8%8C%20%EB%9E%A0%EB%A6%AC — <https://en.namu.wiki/w/%EC%95%84%ED%8A%B8%20%EC%98%A4%EB%B8%8C%20%EB%9E%A0%EB%A6%AC>
-- **`[R0480]`** NamuWiki — Ignition (Game) — <https://en.namu.wiki/w/%EC%9D%B4%EA%B7%B8%EB%8B%88%EC%85%98(%EA%B2%8C%EC%9E%84>
-- **`[R0481]`** https://erikonarheim.com/posts/understanding-collision-constraint-solvers/ — <https://erikonarheim.com/posts/understanding-collision-constraint-solvers/>
-- **`[R0482]`** eShopperReviews, 2024 — <https://eshopperreviews.com/2024/06/06/new-star-gp-for-nintendo-switch-review/>
-- **`[R0483]`** https://evercade.co.uk/cartridges/codemasters-collection-1-cartridge/ — <https://evercade.co.uk/cartridges/codemasters-collection-1-cartridge/>
-- **`[R0484]`** https://explosionnetwork.com/circuit-superstars-review/ — <https://explosionnetwork.com/circuit-superstars-review/>
-- **`[R0485]`** Fonts In Use, 2023 — <https://fontsinuse.com/uses/49774/super-off-road-arcade-game>
-- **`[R0486]`** https://forum.generally-racers.com/viewtopic.php?t=1299 — <https://forum.generally-racers.com/viewtopic.php?t=1299>
-- **`[R0487]`** https://forum.generally-racers.com/viewtopic.php?t=142 — <https://forum.generally-racers.com/viewtopic.php?t=142>
-- **`[R0488]`** https://forum.generally-racers.com/viewtopic.php?t=1679 — <https://forum.generally-racers.com/viewtopic.php?t=1679>
-- **`[R0489]`** GeneRally International Forum — The Official Unofficial GeneRally FAQ v4.2 (2010) — <https://forum.generally-racers.com/viewtopic.php?t=236>
-- **`[R0490]`** https://forum.generally-racers.com/viewtopic.php?t=302 — <https://forum.generally-racers.com/viewtopic.php?t=302>
-- **`[R0491]`** https://forum.generally-racers.com/viewtopic.php?t=3387 — <https://forum.generally-racers.com/viewtopic.php?t=3387>
-- **`[R0492]`** GeneRally Forum, 2014 — <https://forum.generally-racers.com/viewtopic.php?t=3697>
-- **`[R0493]`** https://forum.generally-racers.com/viewtopic.php?t=450 — <https://forum.generally-racers.com/viewtopic.php?t=450>
-- **`[R0494]`** https://forum.generally-racers.com/viewtopic.php?t=5448 — <https://forum.generally-racers.com/viewtopic.php?t=5448>
-- **`[R0495]`** https://forum.generally-racers.com/viewtopic.php?t=5776 — <https://forum.generally-racers.com/viewtopic.php?t=5776>
-- **`[R0496]`** https://forum.generally-racers.com/viewtopic.php?t=733 — <https://forum.generally-racers.com/viewtopic.php?t=733>
-- **`[R0497]`** https://forum.generally-racers.com/viewtopic.php?t=886 — <https://forum.generally-racers.com/viewtopic.php?t=886>
-- **`[R0498]`** https://forza.net/news/in-the-garage-frr-discord-ama — <https://forza.net/news/in-the-garage-frr-discord-ama>
-- **`[R0499]`** Founden.ai — App Store vs Google Play Fees 2026 (Dec 2026) — <https://founden.ai/articles/app-store-vs-google-play-fees-2026-what-you-keep-per-sale>
-- **`[R0500]`** Funbox Media, 2024 — <https://funboxmedia.co.uk/super-woden-gp-podium-edition-ps5/>
-- **`[R0501]`** Futigo, 2026 — <https://futigo.io/insights/steam-generative-ai-disclosure-statistics-2026>
-- **`[R0502]`** https://gafferongames.com/post/deterministic_lockstep/ — <https://gafferongames.com/post/deterministic_lockstep/>
-- **`[R0503]`** https://gafferongames.com/post/fix_your_timestep/ — <https://gafferongames.com/post/fix_your_timestep/>
-- **`[R0504]`** https://gafferongames.com/post/floating_point_determinism/ — <https://gafferongames.com/post/floating_point_determinism/>
-- **`[R0505]`** https://gafferongames.com/post/snapshot_interpolation/ — <https://gafferongames.com/post/snapshot_interpolation/>
-- **`[R0506]`** https://gafferongames.com/post/state_synchronization/ — <https://gafferongames.com/post/state_synchronization/>
-- **`[R0507]`** Galaxy4Games — Mobile Game Retention Benchmarks 2026 (GA P50 Data) — <https://galaxy4games.com/en/knowledgebase/blog/mobile-game-retention-benchmarks-2026-d1-d7-d30-data-for-publishers>
-- **`[R0508]`** Game Accessibility Guidelines, Color — <https://gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-a-fixed-colour-alone/>
-- **`[R0509]`** Game Accessibility Guidelines, 2026 — <https://gameaccessibilityguidelines.com/full-list/>
-- **`[R0510]`** https://gameaccessibilityguidelines.com/use-an-easily-readable-default-font-size/ — <https://gameaccessibilityguidelines.com/use-an-easily-readable-default-font-size/>
-- **`[R0511]`** GameDesignerX, Thin Queues, 2026 — <https://gamedesignerx.com/blog/thin-queues-matchmaking-and-skill-rating-when-you-only-have-200-players-online>
-- **`[R0512]`** GameMarketer, 2026 — <https://gamemarketer.gg/game/926860-bloody-rally-show>
-- **`[R0513]`** GamerMatters, 2025 — <https://gamermatters.com/stampede-racing-royale-shutting-down-this-summer/>
-- **`[R0514]`** Games That I Play, 2019 — <https://gamesthatiplay.wordpress.com/2019/04/04/ivan-ironman-stewarts-super-off-road-nes-review/>
-- **`[R0515]`** Game World Observer — Steam Wishlist-to-Sales Ratio (GameDiscoverCo Dec 2024) — <https://gameworldobserver.com/2024/12/06/wishlist-to-sales-ratio-steam-gamediscoverco-benchmark>
-- **`[R0516]`** Arqade MK8DX Community Data, 2025 — <https://gaming.stackexchange.com/questions/410623/pull-chances-for-powerups-in-mario-kart-8-deluxe>
-- **`[R0517]`** https://gamingbolt.com/art-of-rally-interview-art-style-development-and-more — <https://gamingbolt.com/art-of-rally-interview-art-style-development-and-more>
-- **`[R0518]`** https://gamingbolt.com/horizon-chase-turbo-interview-recovering-the-retro-arcade-racer — <https://gamingbolt.com/horizon-chase-turbo-interview-recovering-the-retro-arcade-racer>
-- **`[R0519]`** GamingBolt interview — <https://gamingbolt.com/make-way-interview-vehicles-track-building-progression-and-more>
-- **`[R0520]`** https://gamingboulevard.com/2021/10/review-the-art-of-rally/ — <https://gamingboulevard.com/2021/10/review-the-art-of-rally/>
-- **`[R0521]`** Gaming Respawn, 2024 — <https://gamingrespawn.com/reviews/60776/super-woden-gp-ii-review/>
-- **`[R0522]`** GeneRally Official Site, 2023 — <https://gene-rally.com/>
-- **`[R0523]`** https://gene-rally.com/changelog/ — <https://gene-rally.com/changelog/>
-- **`[R0524]`** GeneRally Official History, 2023 — <https://gene-rally.com/history/>
-- **`[R0525]`** GeneRally Blog, 2014 — <https://gene-rally.com/update/2014/06/generally-2-ai-update/>
-- **`[R0526]`** https://gene-rally.com/update/2014/06/generally-2-on-kickstarter/ — <https://gene-rally.com/update/2014/06/generally-2-on-kickstarter/>
-- **`[R0527]`** https://gene-rally.com/update/2014/07/a-kickstarter-analysis/ — <https://gene-rally.com/update/2014/07/a-kickstarter-analysis/>
-- **`[R0528]`** GeneRally 2 Official Site, 2026 — <https://gene-rally2.com/>
-- **`[R0529]`** https://gene-rally2.com/blog/2022/12/track-editor-painting-tools/ — <https://gene-rally2.com/blog/2022/12/track-editor-painting-tools/>
-- **`[R0530]`** GeneRally 2 — Celebrating 1,000 Steam Workshop Tracks (Nov 2025) — <https://gene-rally2.com/blog/2025/11/celebrating-1000-tracks/>
-- **`[R0531]`** https://gene-rally2.com/patch-notes/ — <https://gene-rally2.com/patch-notes/>
-- **`[R0532]`** https://gene-rally2.com/press/ — <https://gene-rally2.com/press/>
-- **`[R0533]`** Gocdkeys/Steam snapshot, 2026 — <https://gocdkeys.com/buy-victory-heat-rally-pc-cd-key>
-- **`[R0534]`** https://godisageek.com/reviews/circuit-superstars-review/ — <https://godisageek.com/reviews/circuit-superstars-review/>
-- **`[R0535]`** https://godotshaders.com/shader/depth-based-tilt-shift/ — <https://godotshaders.com/shader/depth-based-tilt-shift/>
-- **`[R0536]`** Google Play Console — Google Play Pass Overview — <https://google.play/business/programs/googleplaypass/>
-- **`[R0537]`** Goood Games, 2026 — <https://goood.games/game/parking-garage-rally-circuit>
-- **`[R0538]`** Grishakof — How Much Do Mobile Games Make? Sensor Tower, Newzoo & Liftoff Data (Oct 22, 2026) — <https://grishakof.com/blog/en/guides/how-much-do-mobile-games-make/>
-- **`[R0539]`** Growththerapist — Mobile Game User Acquisition: What to Prove Before You Scale (2026) — <https://growththerapist.com/mobile-game-user-acquisition>
-- **`[R0540]`** guiguilegui, 2016 — <https://guiguilegui.wordpress.com/2016/11/16/rubber-banding-in-super-mario-kart/>
-- **`[R0541]`** Funsen, 2026 — <https://gz-funsen.com/steering-wheel-arcade-guide/>
-- **`[R0542]`** Hackaday, 2016 — <https://hackaday.com/2016/04/28/forty-year-old-arcade-game-reveals-secrets-of-robot-path-planning/>
-- **`[R0543]`** Twitch Help — DMCA & Copyright FAQs — <https://help.twitch.tv/s/article/dmca-and-copyright-faqs>
-- **`[R0544]`** https://higherplaingames.com/pc/circuit-superstars-top-gear-the-stig-challenge-dlc-review/ — <https://higherplaingames.com/pc/circuit-superstars-top-gear-the-stig-challenge-dlc-review/>
-- **`[R0545]`** https://higherplaingames.com/switch/art-of-rally-game-review/ — <https://higherplaingames.com/switch/art-of-rally-game-review/>
-- **`[R0546]`** Highway Forever — Arcade Survey: Super Sprint, Super Off Road & Indy Heat — <https://highwayforever.wordpress.com/category/arcade/>
-- **`[R0547]`** FHWA, 2012 — <https://highways.dot.gov/safety/other/visibility/fhwa-lighting-handbook-august-2012/3-vision-and-fundamental-concepts>
-- **`[R0548]`** Download.it, Horizon Chase — <https://horizon-chase.en.download.it/android>
-- **`[R0549]`** HowLongToBeat, 2026 — <https://howlongtobeat.com/game/16963>
-- **`[R0550]`** HowLongToBeat, n.d. — <https://howlongtobeat.com/game/7501/reviews/latest/1>
-- **`[R0551]`** https://hpwizard.com/tire-friction-coefficient.html — <https://hpwizard.com/tire-friction-coefficient.html>
-- **`[R0552]`** IEEE CoG, 2020 — <https://ieee-cog.org/2020/papers/paper_215.pdf>
-- **`[R0553]`** I Old Games — Review: Ignition (2019) — <https://iheartoldgames.wordpress.com/2019/08/09/review-ignition/>
-- **`[R0554]`** Circuit Superstars Tracks — Imgur Gallery (galeforce97, Oct 2021) — <https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy>
-- **`[R0555]`** IndiePump — How to Price an Indie Game on Steam in 2027 (Dec 16, 2026) — <https://indiepump.com/how-to-price-an-indie-game/>
-- **`[R0556]`** IsThereAnyDeal, 2026 — <https://isthereanydeal.com/game/new-star-gp/history/>
-- **`[R0557]`** https://jakubtomsu.github.io/posts/input_in_fixed_timestep/ — <https://jakubtomsu.github.io/posts/input_in_fixed_timestep/>
-- **`[R0558]`** https://jfly.uni-koeln.de/color/ — <https://jfly.uni-koeln.de/color/>
-- **`[R0559]`** https://joesiegler.blog/2020/11/my-story-of-3d-realms-apogee-part-iv/ — <https://joesiegler.blog/2020/11/my-story-of-3d-realms-apogee-part-iv/>
-- **`[R0560]`** https://jonnevaltonen.com/bio/ — <https://jonnevaltonen.com/bio/>
-- **`[R0561]`** jotd666 itch.io, 2026 — <https://jotd666.itch.io/supercars-2-aga>
-- **`[R0562]`** PLOS ONE, 2025 — <https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0321217>
-- **`[R0563]`** Jolt Physics Docs, 2026 — <https://jrouwe.github.io/JoltPhysics/>
-- **`[R0564]`** https://julian.togelius.com/Togelius2011Searchbased.pdf — <https://julian.togelius.com/Togelius2011Searchbased.pdf>
-- **`[R0565]`** Jumbo Jelly — Steam Revenue Calculator: Gross to Net Methodology (2026) — <https://jumbojelly.com/tools/steam-revenue-calculator/>
-- **`[R0566]`** https://kartphysics.com/docs/race-track — <https://kartphysics.com/docs/race-track>
-- **`[R0567]`** https://kidscancode.org/godot_recipes/4.x/2d/car_steering/ — <https://kidscancode.org/godot_recipes/4.x/2d/car_steering/>
-- **`[R0568]`** Knoef's PS5 Trophy Guide — <https://knoef.info/trophy-guides/ps5/super-woden-gp-2-trophy-guide/>
-- **`[R0569]`** Kotaku, 2010 — <https://kotaku.com/games/reckless-racing>
-- **`[R0570]`** KOTIK, 2026 — <https://kotiktech.eu/ignition-1997-seven-tracks-tiny-cars-big-chaos/>
-- **`[R0571]`** Liftoff — 2025 Casual Gaming Apps Report Highlights (Jul 2025) — <https://liftoff.ai/blog/highlights-2025-casual-gaming-apps-report/>
-- **`[R0572]`** Limited Run Games, 2025 — <https://limitedrungames.com/blogs/news/development-interview-with-randal-linden-and-john-linneman>
-- **`[R0573]`** https://lindenreidblog.com/2018/03/17/x-ray-shader-tutorial-in-unity/ — <https://lindenreidblog.com/2018/03/17/x-ray-shader-tutorial-in-unity/>
-- **`[R0574]`** Virgin Manual / Load64, 1990 — <https://load64.com/tapbank/C64/I/Ivan_%27Ironman%27_Stewart%27s_Super_Off_Road_%281990_Virgin%29_%5B6113%5D/Extras/Instructions.pdf>
-- **`[R0575]`** Lokalise, 2024 — <https://lokalise.com/blog/internationalization-vs-localization/>
-- **`[R0576]`** https://manual.gene-rally2.com/track-editor/gr1-importing/ — <https://manual.gene-rally2.com/track-editor/gr1-importing/>
-- **`[R0577]`** GR2 Manual, 2023 — <https://manual.gene-rally2.com/track-editor/tools/ai-lines/>
-- **`[R0578]`** Manuals+, NES Manual — <https://manuals.plus/m/571b9710cf2fc4b4a0747caa3c577e5bb588da70c88a99cb6a0eb9e17743081e>
-- **`[R0579]`** Manuals.plus Archive — <https://manuals.plus/m/f4392ab7436cde4e3b5b722152d2acccff05977e751de081f70812dcb9cd429a>
-- **`[R0580]`** https://markan.games/companies/2741-funselektor/ — <https://markan.games/companies/2741-funselektor/>
-- **`[R0581]`** https://markan.games/games/2104920-generally-2/ — <https://markan.games/games/2104920-generally-2/>
-- **`[R0582]`** Markan, 2026 — <https://markan.games/games/2217580-new-star-gp/>
-- **`[R0583]`** Markan Games — art of rally Sales & Revenue Estimate (2026) — <https://markan.games/games/550320-art-of-rally/>
-- **`[R0584]`** Mars Rally Championship, 2026 — <https://marsrallychampionship.com/blog/handbrake-turn-rally-games>
-- **`[R0585]`** Mars Rally Championship — Top-Down Racing Games Price & Status Comparison (Nov 18, 2026) — <https://marsrallychampionship.com/blog/top-down-racing-games>
-- **`[R0586]`** MCV, 2015 — <https://mcvuk.com/development-news/return-of-a-legend-rare-co-founder-tim-stamper-on-the-past-present-and-future/>
-- **`[R0587]`** https://media.gdcvault.com/gdc2018/presentations/Cone_Jared_It_Is_Rocket.pdf — <https://media.gdcvault.com/gdc2018/presentations/Cone_Jared_It_Is_Rocket.pdf>
-- **`[R0588]`** https://media.gdcvault.com/gdc2019/presentations/Young_Hamish_Vehicle_Physics_And.pdf — <https://media.gdcvault.com/gdc2019/presentations/Young_Hamish_Vehicle_Physics_And.pdf>
-- **`[R0589]`** Vogt, 2019 — <https://medium.com/@davogt/welcoming-players-into-data-wing-92c6587091ef>
-- **`[R0590]`** https://megadrivecodex.com/games/super-skidmarks/ — <https://megadrivecodex.com/games/super-skidmarks/>
-- **`[R0591]`** https://meteorbytestudios.com/deckrx/ — <https://meteorbytestudios.com/deckrx/>
-- **`[R0592]`** https://mightyprofessionalgaming.com/tutorials/physics-from-scratch.html — <https://mightyprofessionalgaming.com/tutorials/physics-from-scratch.html>
-- **`[R0593]`** Mario Kart World Records — Super Mario Kart 100cc Time Trials (mkwrs.com) — <https://mkwrs.com/smk/>
-- **`[R0594]`** MobileGamer.biz — Apple Arcade 'Unlikely to Be Profitable' Standalone (Mar 2025) — <https://mobilegamer.biz/apple-arcade-unlikely-to-be-profitable-as-standalone-service-says-report/>
-- **`[R0595]`** MobileGamer.biz — Around 60 Netflix Games Staff Affected (Oct 2026) — <https://mobilegamer.biz/around-60-netflix-games-staff-affected-amid-company-wide-layoffs/>
-- **`[R0596]`** MobileGamer.biz — Inside Apple Arcade (Again): Bonus Pool & Support (Jul 2024) — <https://mobilegamer.biz/inside-apple-arcade-again-late-payments-stonewalled-studios-terrible-tech-support-and-vision-pro-woes/>
-- **`[R0597]`** MobileGamer.biz — Inside Apple Arcade: Declining Payouts (Feb 2024) — <https://mobilegamer.biz/inside-apple-arcade-axed-games-declining-payouts-disillusioned-studios-and-an-uncertain-future/>
-- **`[R0598]`** MobileGamer.biz — Netflix to Close Night School & Moonloot (Aug 2026) — <https://mobilegamer.biz/netflix-to-close-la-studio-night-school-helsinkis-moonloot-and-cut-internal-game-teams/>
-- **`[R0599]`** MobileSyrup — Circuit Superstars Is a Welcome Addition to the Isometric Racing Genre (2021) — <https://mobilesyrup.com/2021/11/04/circuit-superstars-xbox-steam-review/>
-- **`[R0600]`** MyNintendoNews, 2017 — <https://mynintendonews.com/2017/04/22/hideki-konno-tadashi-sugiyama-talked-about-the-origins-of-the-snes-f-zero-title/>
-- **`[R0601]`** Naavik — The Future of Kids Gaming: Netflix Playground & Subscription Models (Aug 30, 2026) — <https://naavik.co/weekly-digest/the-future-of-kids-gaming/>
-- **`[R0602]`** NES Directory, n.d. — <https://nesdir.github.io/DD062F9C_USA.html>
-- **`[R0603]`** Hoz's 8-bit NES Quest, 2019 — <https://nesquest.blog/2019/07/04/r-c-pro-am/>
-- **`[R0604]`** Blizzard News, 2025 — <https://news.blizzard.com/article/23622602/rock-n-roll-racings-unmistakable-influence-on-the-blizzard-style>
-- **`[R0605]`** Blizzard News, 2021 — <https://news.blizzard.com/en-us/article/23658924/the-blizzard-arcade-collection-levels-up-two-more-games-new-features>
-- **`[R0606]`** Blizzard News — Game Pass, 2025 — <https://news.blizzard.com/en-us/article/24191046/the-blizzard-arcade-collection-is-now-available-on-game-pass>
-- **`[R0607]`** Nostalgia Central, 2026 — <https://nostalgiacentral.com/pop-culture/toys-games/sprint-series/>
-- **`[R0608]`** note.com, Nov 2023 — <https://note.com/maoh_moricchi/n/n9cff3336cad8?hl=en>
-- **`[R0609]`** https://nuhuo08.github.io/control/IV_KinematicMPC_jason.pdf — <https://nuhuo08.github.io/control/IV_KinematicMPC_jason.pdf>
-- **`[R0610]`** Chips and Cheese, 2023 — <https://old.chipsandcheese.com/2023/12/12/cortex-a57-nintendo-switchs-cpu/>
-- **`[R0611]`** https://opencritic.com/game/10188/art-of-rally — <https://opencritic.com/game/10188/art-of-rally>
-- **`[R0612]`** https://opencritic.com/game/12135/circuit-superstars — <https://opencritic.com/game/12135/circuit-superstars>
-- **`[R0613]`** OpenCritic — Super Woden GP 2 Reviews — <https://opencritic.com/game/15824/super-woden-gp-2>
-- **`[R0614]`** OpenCritic, 2024 — <https://opencritic.com/game/15824/super-woden-gp-2/reviews>
-- **`[R0615]`** OpenCritic, 2026 — <https://opencritic.com/game/15926/make-way>
-- **`[R0616]`** OpenCritic, 2026 — <https://opencritic.com/game/16423/new-star-gp>
-- **`[R0617]`** OpenCritic, 2024 — <https://opencritic.com/game/17427/victory-heat-rally>
-- **`[R0618]`** OpenRetro, 2026 — <https://openretro.org/amiga/nitro>
-- **`[R0619]`** OpenRetro, 2026 — <https://openretro.org/amiga/super-cars>
-- **`[R0620]`** PileCue, 2026 — <https://pilecue.com/games/hotshot-racing>
-- **`[R0621]`** Pixelated Audio, 2015 — <https://pixelatedaudio.com/horizon-chase-barry-leitch/>
-- **`[R0622]`** Plarium, 2026 — <https://plarium.com/en/blog/best-free-mobile-games/>
-- **`[R0623]`** https://player.gg/explore/search?developer=Acid+Software — <https://player.gg/explore/search?developer=Acid+Software>
-- **`[R0624]`** https://pmc.ncbi.nlm.nih.gov/articles/PMC10288216/ — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10288216/>
-- **`[R0625]`** https://pmc.ncbi.nlm.nih.gov/articles/PMC11522100/ — <https://pmc.ncbi.nlm.nih.gov/articles/PMC11522100/>
-- **`[R0626]`** https://pmc.ncbi.nlm.nih.gov/articles/PMC11618617/ — <https://pmc.ncbi.nlm.nih.gov/articles/PMC11618617/>
-- **`[R0627]`** https://pmc.ncbi.nlm.nih.gov/articles/PMC13008247/ — <https://pmc.ncbi.nlm.nih.gov/articles/PMC13008247/>
-- **`[R0628]`** PMC, 2016 — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4792708/>
-- **`[R0629]`** PortMaster Wiki — Super Off Road — <https://portmaster.games/port/?name=superoffroad>
-- **`[R0630]`** Square Enix Press — Circuit Superstars Launch Release (Oct 12, 2021) — <https://press.na.square-enix.com/START-YOUR-ENGINES-CIRCUIT-SUPERSTARS-FROM-SQUARE-ENIX-COLLECTIVE-IS-A>
-- **`[R0631]`** Prima Games, 2015 — <https://primagames.com/eguides/quantum-break-eguide/remedy-retrospective/death-ralley-to-max-payne>
-- **`[R0632]`** Nocash NES Specs, n.d. — <https://problemkaputt.de/everynes.htm>
-- **`[R0633]`** https://psxdatacenter.com/psx2/games2/SLES-52446.html — <https://psxdatacenter.com/psx2/games2/SLES-52446.html>
-- **`[R0634]`** Pure Dead Gaming, 2022 — <https://puredeadgaming.com/2022/02/22/circuit-superstars-review/>
-- **`[R0635]`** https://purplemotion.net/demoscene/ — <https://purplemotion.net/demoscene/>
-- **`[R0636]`** Christian Björklund Portfolio — <https://qaw.se/games.html>
-- **`[R0637]`** https://racetrackdesigner.com/fia-circuit-grades-explained.html — <https://racetrackdesigner.com/fia-circuit-grades-explained.html>
-- **`[R0638]`** RacingGames.gg, 2026 — <https://racinggames.gg/article/art-of-rallys-group-b-and-group-a-cars-and-the-real-ones-behind-them>
-- **`[R0639]`** https://racinggames.gg/article/circuit-superstars-review-a-beautiful-experience — <https://racinggames.gg/article/circuit-superstars-review-a-beautiful-experience>
-- **`[R0640]`** RacingGames.gg, 2022 — <https://racinggames.gg/article/circuit-superstars-spring-update-improves-physics-adds-new-cars-tracks-and-private-lobbies>
-- **`[R0641]`** RacingGames.gg, 2022 — <https://racinggames.gg/article/forza-horizon-5-adds-audio-features-requested-by-streamers>
-- **`[R0642]`** RacingGames.gg, 2024a — <https://racinggames.gg/article/new-star-gp-release-date-revealed>
-- **`[R0643]`** RacingGames.gg — New Star GP Review (2024) — <https://racinggames.gg/article/new-star-gp-review>
-- **`[R0644]`** Dawson, 2013 — <https://randomascii.wordpress.com/2013/07/16/floating-point-determinism/>
-- **`[R0645]`** Rapier Docs, 2026 — <https://rapier.rs/docs/user_guides/javascript/determinism/>
-- **`[R0646]`** Retro Archives, 2023 — <https://retroarchives.fr/super-sprint/>
-- **`[R0647]`** Retrolike.net, 2024 — <https://retrolike.net/2024/08/01/super-woden-2-gp-review-switch/>
-- **`[R0648]`** https://retronintendovault.wordpress.com/2018/03/23/rock-n-roll-racing-retro-review/ — <https://retronintendovault.wordpress.com/2018/03/23/rock-n-roll-racing-retro-review/>
-- **`[R0649]`** Retrovolve, 2014 — <https://retrovolve.com/video-review-super-off-road-arcade/>
-- **`[R0650]`** Retro XP, 2025 — <https://retroxp.beehiiv.com/p/xp-arcade-super-sprint>
-- **`[R0651]`** Savepoint Gaming — Classics Reign as Steam Replay 2026 Shows New Releases Share (Dec 22, 2026) — <https://savepointgaming.co/games/steam-replay-2026-new-releases-playtime/>
-- **`[R0652]`** SEGAbits, 2024 — <https://segabits.com/blog/2024/08/22/special-interview-with-tim-of-walaber-entertainment-creator-of-parking-garage-rally-circuit/>
-- **`[R0653]`** https://shmuplations.com/supermariokart/ — <https://shmuplations.com/supermariokart/>
-- **`[R0654]`** https://solhsa.com/dr_gdm.html — <https://solhsa.com/dr_gdm.html>
-- **`[R0655]`** Spillhistorie.no, 2025 — <https://spillhistorie.no/2025/07/31/maybe-we-should-do-an-updated-version/>
-- **`[R0656]`** Starchild Music, 2026 — <https://starchild.music/blog/why-does-game-music-speed-up-when-time-is-running-out>
-- **`[R0657]`** GeneRally Wiki (Fandom CDN) — Xupong Full-Track Diorama — <https://static.wikia.nocookie.net/gene-rally/images/0/04/Xupong.png>
-- **`[R0658]`** https://stiggyblog.wordpress.com/2010/09/21/retro-gaming-super-skidmarks-amiga-cd32/ — <https://stiggyblog.wordpress.com/2010/09/21/retro-gaming-super-skidmarks-amiga-cd32/>
-- **`[R0659]`** AlgoSyntax, 2026 — <https://store.algosyntax.com/blog/car-engine-sound-record-buy-or-synthesize/>
-- **`[R0660]`** StoryMode — Hazelight 50M Units Milestone (Apr 2026) — <https://storymodeinfo.substack.com/p/rockstar-hacked-again-a-barrage-of>
-- **`[R0661]`** https://superluigibros.com/super-mario-kart/ — <https://superluigibros.com/super-mario-kart/>
-- **`[R0662]`** SuperScale — Mobile Game CPI Explained (Liftoff / Singular Data) — <https://superscale.com/cpi-for-mobile-games>
-- **`[R0663]`** Google Play Console Help, 2026 — <https://support.google.com/googleplay/android-developer/answer/16954621?hl=en>
-- **`[R0664]`** Google Play Help, 2026 — <https://support.google.com/googleplay/android-developer/answer/9859372?hl=en>
-- **`[R0665]`** TaoGames, 2026 — <https://taogames.es/analisis/super-woden-rally-edge-la-jugabilidad-mas-satisfactoria/>
-- **`[R0666]`** Tenjin — Ad Monetization in Mobile Games Benchmark Report 2026 (Oct 2026) — <https://tenjin.com/blog/ad-mon-gaming-2026/>
-- **`[R0667]`** https://thenvm.org/games/micro-machines-v3/ — <https://thenvm.org/games/micro-machines-v3/>
-- **`[R0668]`** https://tomlooman.com/unreal-engine-outline-multi-color-post-process/ — <https://tomlooman.com/unreal-engine-outline-multi-color-post-process/>
-- **`[R0669]`** TouchArcade, 2012 — <https://toucharcade.com/2012/09/05/freebie-alert-drift-heavy-racer-reckless-racing-2-goes-free/>
-- **`[R0670]`** TouchArcade — 'Data Wing' Is a Ridiculously Stylish 2D Racer (2017) — <https://toucharcade.com/2017/06/09/data-wing-is-a-ridiculously-stylish-2d-racer-that-needs-beta-testers/>
-- **`[R0671]`** MyTracker — Soft Launch Mobile Game IAP Payer Acquisition Costs (2021) — <https://tracker.my.com/blog/all-you-need-to-know-about-how-to-soft-launch-a-game-app?lang=en>
-- **`[R0672]`** Tsugi Studio, 2022 — <https://tsugi-studio.com/blog/2022/05/19/from-engine-plug-in-to-fmod-studio/>
-- **`[R0673]`** TV Tropes, n.d. — <https://tvtropes.org/pmwiki/pmwiki.php/Main/RubberBandAI>
-- **`[R0674]`** TV Tropes, n.d. — <https://tvtropes.org/pmwiki/pmwiki.php/Main/WatchForRollingObjects>
-- **`[R0675]`** UKNESBoy, 2016 — <https://uknesboy.wordpress.com/tag/racing/>
-- **`[R0676]`** Unity, 2024 — <https://unity-technologies.github.io/ml-agents/>
-- **`[R0677]`** ux.center, 2026 — <https://ux.center/en/patterns/thumb-zone/>
-- **`[R0678]`** Vandal, 2023 — <https://vandal.elespanol.com/analisis/pc/super-woden-gp-2/128408>
-- **`[R0679]`** VFS, 2019 — <https://vfs.edu/press-room/2019/07/04/emerging-indie-developer-original-fire-games-opens-new-studio-hq-at-vancouver>
-- **`[R0680]`** VGMRips, 2022 — <https://vgmrips.net/packs/pack/rock-n-roll-racing-mega-drive-genesis>
-- **`[R0681]`** Video Chums — BlazeRush Review (2015) — <https://videochums.com/review/blazerush>
-- **`[R0682]`** https://vintagearcade.net/shop/arcade-games/super-off-road-arcade-game/ — <https://vintagearcade.net/shop/arcade-games/super-off-road-arcade-game/>
-- **`[R0683]`** Vinte / Praza.gal (Sep 2025) — <https://vinte.praza.gal/artigo/victor-justo-creador-de-videoxogos-poder-vivir-do-teu-hobby-e-o-sono-de-calquera-persoa>
-- **`[R0684]`** Voyager, 2026 — <https://voyager.so/blog/godot-vs-unity>
-- **`[R0685]`** WayTooManyGames, 2018 — <https://waytoomany.games/2018/05/15/review-horizon-chase-turbo-ps4/>
-- **`[R0686]`** WayTooManyGames, 2023 — <https://waytoomany.games/2023/09/19/review-horizon-chase-2/>
-- **`[R0687]`** https://web-archive.southampton.ac.uk/cogprints.org/5221/index.html — <https://web-archive.southampton.ac.uk/cogprints.org/5221/index.html>
-- **`[R0688]`** WHDLoad, 2021 — <https://whdload.de/games/SuperCars2.html>
-- **`[R0689]`** WN Hub / GameDiscoverCo — Heroes of Hammerwatch II 302K Units & 7.1% Refund Rate (Mar 12, 2025) — <https://wnhub.io/news/investment/item-47329>
-- **`[R0690]`** WN Hub — Gamalytic 41K Games Steam Report (Oct 2023) — <https://wnhub.io/news/other/item-42170>
-- **`[R0691]`** WN Hub — Steam Median Revenue Trends & Lowest-Earning Genres (Sep 2026) — <https://wnhub.io/news/stores-and-publishing/item-51948>
-- **`[R0692]`** https://worthplaying.com/article/2024/5/6/reviews/141875-pc-review-new-star-gp/ — <https://worthplaying.com/article/2024/5/6/reviews/141875-pc-review-new-star-gp/>
-- **`[R0693]`** 148Apps, 2010a — <https://www.148apps.com/news/handson-reckless-racing-polarbit/>
-- **`[R0694]`** 148Apps, 2012 — <https://www.148apps.com/racer/reckless-racing-2-review/>
-- **`[R0695]`** 148Apps, 2014 — <https://www.148apps.com/reckless-racing-3/reckless-racing-3/>
-- **`[R0696]`** 148Apps, 2010b — <https://www.148apps.com/reckless-racing/reckless-racing-review/>
-- **`[R0697]`** AlanWake.info — The Twentieth Anniversary of Death Rally (2016) — <https://www.alanwake.info/2016/09/6th-september-2016-retrospective.html>
-- **`[R0698]`** AmigaPD Interview — <https://www.amigapd.com/interview-andrew-morris.html>
-- **`[R0699]`** https://www.amigarealm.com/archives/agm/sskidmak.htm — <https://www.amigarealm.com/archives/agm/sskidmak.htm>
-- **`[R0700]`** Amiga Reviews — Super Cars 2 Contemporary Magazine Review Anthology (1991) — <https://www.amigareviews.leveluphost.com/superca2.htm>
-- **`[R0701]`** https://www.amigareviews.leveluphost.com/superskd.htm — <https://www.amigareviews.leveluphost.com/superskd.htm>
-- **`[R0702]`** AppBrain — Reckless Racing HD (iOS) — <https://www.appbrain.com/appstore/reckless-racing-hd/ios-386239683>
-- **`[R0703]`** Arcade History, 2026 — <https://www.arcade-history.com/game/2596/sprint-2>
-- **`[R0704]`** Arcade History, 2026 — <https://www.arcade-history.com/game/2761/super-sprint>
-- **`[R0705]`** Arcade History, 2026 — <https://www.arcade-history.com/game/3376/gran-trak-10>
-- **`[R0706]`** Arcade History, 2026 — <https://www.arcade-history.com/game/438/championship-sprint>
-- **`[R0707]`** Arcade Attack, 2019 — <https://www.arcadeattack.co.uk/a-return-to-super-cars/>
-- **`[R0708]`** https://www.arcadeattack.co.uk/codemasters/ — <https://www.arcadeattack.co.uk/codemasters/>
-- **`[R0709]`** https://www.arcarc.xmission.com/PDF_Arcade_Manuals_and_Schematics/Super%20Off%20Road.pdf — <https://www.arcarc.xmission.com/PDF_Arcade_Manuals_and_Schematics/Super%20Off%20Road.pdf>
-- **`[R0710]`** https://www.asawicki.info/Mirror/Car%20Physics%20for%20Games/Car%20Physics%20for%20Games.html — <https://www.asawicki.info/Mirror/Car%20Physics%20for%20Games/Car%20Physics%20for%20Games.html>
-- **`[R0711]`** Asohot — Mobile Game Retention Rate Benchmarks (Dec 2026) — <https://www.asohot.com/blog/mobile-game-retention-rate-strategies/>
-- **`[R0712]`** Atari Compendium, 2017 — <https://www.ataricompendium.com/archives/interviews/dennis_koble/interview_dennis_koble.html>
-- **`[R0713]`** Atari Legend, 2026 — <https://www.atarilegend.com/games/super-cars-2>
-- **`[R0714]`** AutoGuide, 2025 — <https://www.autoguide.com/auto/featured-articles/retro-gaming-the-shady-past-of-nes-super-sprint-44625676>
-- **`[R0715]`** Baker Donelson, 2026 — <https://www.bakerdonelson.com/supreme-court-denies-certiorari-in-thaler-v-perlmutter-ai-cannot-be-an-author-under-the-copyright-act>
-- **`[R0716]`** BBC Studios, 2021 — <https://www.bbcstudios.com/news/square-enix-collective-announce-circuit-superstars-partnership-with-bbc-studios-and-top-gear/>
-- **`[R0717]`** BOOM Library, 2026 — <https://www.boomlibrary.com/blog/the-car-engine-sound-primer-mike-caviezel/>
-- **`[R0718]`** https://www.brownmonster.co.uk/blog/category/rush_rally_origins/index.html — <https://www.brownmonster.co.uk/blog/category/rush_rally_origins/index.html>
-- **`[R0719]`** Business of Apps — Cost per Install (CPI) Rates (2025 Report) — <https://www.businessofapps.com/marketplace/user-acquisition/research/cost-per-install/>
-- **`[R0720]`** https://www.carsales.com.au/editorial/details/ios-racing-games-31275/ — <https://www.carsales.com.au/editorial/details/ios-racing-games-31275/>
-- **`[R0721]`** https://www.cgmagonline.com/review/game/death-rally/ — <https://www.cgmagonline.com/review/game/death-rally/>
-- **`[R0722]`** https://www.cheekycommodoregamer.co.uk/games/skidmarks/ — <https://www.cheekycommodoregamer.co.uk/games/skidmarks/>
-- **`[R0723]`** Cheeky Commodore Gamer, 2026 — <https://www.cheekycommodoregamer.co.uk/games/super-cars-2/>
-- **`[R0724]`** Clásicos Básicos, 2026 — <https://www.clasicosbasicos.org/en/juegos/carreras/ignition>
-- **`[R0725]`** CNET, 2010 — <https://www.cnet.com/tech/mobile/reckless-racing-my-favorite-iphone-racer-to-date/>
-- **`[R0726]`** U.S. Copyright Office, 2025 — <https://www.copyright.gov/newsnet/2025/1060.html>
-- **`[R0727]`** https://www.curiouschicken.com/ — <https://www.curiouschicken.com/>
-- **`[R0728]`** https://www.destructoid.com/reviews/review-death-rally/ — <https://www.destructoid.com/reviews/review-death-rally/>
-- **`[R0729]`** Destructoid MMWS, 2017 — <https://www.destructoid.com/reviews/review-micro-machines-world-series/>
-- **`[R0730]`** Digital Applied, 2026 — <https://www.digitalapplied.com/blog/mobile-app-marketing-statistics-2026-install-data>
-- **`[R0731]`** Digital Foundry, 2022 — <https://www.digitalfoundry.net/articles/digitalfoundry-2022-df-retro-the-motorstorm-saga-the-driving-festival-that-should-never-have-ended>
-- **`[R0732]`** https://www.dosdays.co.uk/topics/Games/game_drally.php — <https://www.dosdays.co.uk/topics/Games/game_drally.php>
-- **`[R0733]`** https://www.dualshockers.com/racing-game-hidden-gems/ — <https://www.dualshockers.com/racing-game-hidden-gems/>
-- **`[R0734]`** https://www.ea.com/games/it-takes-two/it-takes-two/features/itt-friends-pass — <https://www.ea.com/games/it-takes-two/it-takes-two/features/itt-friends-pass>
-- **`[R0735]`** Eastasiasoft, 2024 — <https://www.eastasiasoft.com/games/Super-Woden-GP-II>
-- **`[R0736]`** Eastasiasoft News, 2024 — <https://www.eastasiasoft.com/news/638/Funbox-Media-Ltd-announce-the-upcoming-physical-release-of-Super-Woden-GP-Podium-Edition>
-- **`[R0737]`** Eastasiasoft News, 2026 — <https://www.eastasiasoft.com/news/790/Arcade-racing-game-Super-Woden-Rally-Edge-out-now-for-consoles-worldwide>
-- **`[R0738]`** https://www.edy.es/dev/docs/pacejka-94-parameters-explained-a-comprehensive-guide/ — <https://www.edy.es/dev/docs/pacejka-94-parameters-explained-a-comprehensive-guide/>
-- **`[R0739]`** El Español / Treintayseis (Nov 2025) — <https://www.elespanol.com/treintayseis/economia/tecnologia/20251107/victor-justo-desarrollador-gallego-videojuegos-inventado-puede-dar-vuelta-tuerca/1003744001456_0.html>
-- **`[R0740]`** https://www.engadget.com/2010-10-24-reckless-racing-review-iphone.html — <https://www.engadget.com/2010-10-24-reckless-racing-review-iphone.html>
-- **`[R0741]`** https://www.engadget.com/2011-06-09-death-rally-recouped-remedys-dev-costs-in-three-days.html — <https://www.engadget.com/2011-06-09-death-rally-recouped-remedys-dev-costs-in-three-days.html>
-- **`[R0742]`** Engadget — Netflix Sells Spry Fox Back to Founders (Dec 2025) — <https://www.engadget.com/gaming/netflix-is-getting-rid-of-another-of-its-game-studios-by-selling-it-back-to-its-founders-203645232.html>
-- **`[R0743]`** https://www.engineeringtoolbox.com/tractive-effort-d_1783.html — <https://www.engineeringtoolbox.com/tractive-effort-d_1783.html>
-- **`[R0744]`** Eurogamer, 2021 — <https://www.eurogamer.net/acclaimed-top-down-racer-art-of-rally-comes-to-xbox-and-switch-and-next-week>
-- **`[R0745]`** Eurogamer, 2012c — <https://www.eurogamer.net/app-of-the-day-reckless-racing-2>
-- **`[R0746]`** Eurogamer, 2021 — <https://www.eurogamer.net/arcade-racers-are-having-another-moment-led-by-an-authentic-take-on-90s-f1>
-- **`[R0747]`** https://www.eurogamer.net/art-of-rally-review-a-slight-yet-stylish-take-on-off-road-driving — <https://www.eurogamer.net/art-of-rally-review-a-slight-yet-stylish-take-on-off-road-driving>
-- **`[R0748]`** https://www.eurogamer.net/death-rally-announced-for-pc — <https://www.eurogamer.net/death-rally-announced-for-pc>
-- **`[R0749]`** Eurogamer, 2025 — <https://www.eurogamer.net/fans-slam-the-alters-after-discovering-evidence-of-undisclosed-gen-ai-in-images-text-and-translation>
-- **`[R0750]`** Eurogamer, 2012b — <https://www.eurogamer.net/game-of-the-week-motorstorm-rc>
-- **`[R0751]`** Eurogamer — Love It or Hate It, It Sounds Like Mario Kart's Blue Shell Is Here to Stay (2017) — <https://www.eurogamer.net/love-it-or-hate-it-it-sounds-like-the-blue-shell-is-here-to-stay>
-- **`[R0752]`** Eurogamer's preview — <https://www.eurogamer.net/make-way-offers-fishtailing-horror-across-a-race-track-that-you-build-as-you-go>
-- **`[R0753]`** https://www.eurogamer.net/micro-machines-world-series-review — <https://www.eurogamer.net/micro-machines-world-series-review>
-- **`[R0754]`** Eurogamer — MotorStorm RC Review (2012) — <https://www.eurogamer.net/motorstorm-rc-review>
-- **`[R0755]`** Eurogamer FL News, 2005 — <https://www.eurogamer.net/news250105mashed>
-- **`[R0756]`** Eurogamer Demo, 2004 — <https://www.eurogamer.net/news270704mashed>
-- **`[R0757]`** Eurogamer FL Review, 2005 — <https://www.eurogamer.net/r-mashedfullyloaded-x>
-- **`[R0758]`** Eurogamer — Virtual Console Roundup: Motoroader (2007) — <https://www.eurogamer.net/r-virtualconsole-080607?page=3>
-- **`[R0759]`** Eurogamer Mashed, 2004 — <https://www.eurogamer.net/review-180604-mashed>
-- **`[R0760]`** Eurogamer — Just 10 Percent of Steam Playtime in 2026 Went to New Releases (Dec 20, 2026) — <https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime>
-- **`[R0761]`** Eurogamer, 2014 — <https://www.eurogamer.net/the-lost-vikings-is-now-free-on-battle-net>
-- **`[R0762]`** Eurogamer Toybox, 2014 — <https://www.eurogamer.net/toybox-turbos-review>
-- **`[R0763]`** Eurogamer, 2025 — <https://www.eurogamer.net/ubisoft-admits-ai-generated-loading-screen-slipped-through-into-final-build-of-anno-117-pax-romana>
-- **`[R0764]`** Eurogamer Wrecked Announce, 2011 — <https://www.eurogamer.net/wrecked-revenge-revisited-announced>
-- **`[R0765]`** Eurogamer Wrecked Date, 2012 — <https://www.eurogamer.net/wrecked-revenge-revisited-release-date-announced>
-- **`[R0766]`** Eurogamer Wrecked Review, 2012 — <https://www.eurogamer.net/wrecked-revenge-revisited-review>
-- **`[R0767]`** https://www.everythingamiga.com/2016/06/exclusive-interview-super-skidmarks.html — <https://www.everythingamiga.com/2016/06/exclusive-interview-super-skidmarks.html>
-- **`[R0768]`** ExxosForum — Super Cars II Decoded Atari ST Tilemap: Bagley Marsh (`SC2_5.PNG`) — <https://www.exxosforum.co.uk/forum/download/file.php?id=48712>
-- **`[R0769]`** `SC2ROUTE.PNG` — <https://www.exxosforum.co.uk/forum/download/file.php?id=48736>
-- **`[R0770]`** ExxosForum Thread `t=8736` — <https://www.exxosforum.co.uk/forum/viewtopic.php?t=8736>
-- **`[R0771]`** Fatherly, 2018 — <https://www.fatherly.com/play/greatest-rc-video-games-of-all-time>
-- **`[R0772]`** Forbes, 2020 — <https://www.forbes.com/sites/mattgardner1/2020/10/01/review-art-of-rally-is-a-beautiful-love-letter-to-classic-racing/>
-- **`[R0773]`** Forbes, 2024 — <https://www.forbes.com/sites/mattgardner1/2024/09/20/parking-garage-rally-circuit-review-2024s-best-arcade-racer/>
-- **`[R0774]`** Forbes, 2012 — <https://www.forbes.com/sites/terokuittinen/2012/02/01/how-to-create-a-1m-app-with-a-10k-marketing-budget/>
-- **`[R0775]`** Frontiers in Psychology, 2020 — <https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.604762/full>
-- **`[R0776]`** https://www.funselektor.com/ — <https://www.funselektor.com/>
-- **`[R0777]`** https://www.funselektor.com/about — <https://www.funselektor.com/about>
-- **`[R0778]`** https://www.gabrielgambetta.com/client-side-prediction-server-reconciliation.html — <https://www.gabrielgambetta.com/client-side-prediction-server-reconciliation.html>
-- **`[R0779]`** Tomlinson & Melder, 2013a — <https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter38_An_Architecture_Overview_for_AI_in_Racing_Games.pdf>
-- **`[R0780]`** Tomlinson & Melder, 2013b — <https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter39_Representing_and_Driving_a_Race_Track_for_AI_Controlled_Vehicles.pdf>
-- **`[R0781]`** Melder & Tomlinson, 2013 — <https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter40_Racing_Vehicle_Control_Systems_using_PID_Controllers.pdf>
-- **`[R0782]`** Fray, 2015 — <https://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter18_Context_Steering_Behavior-Driven_Steering_at_the_Macro_Scale.pdf>
-- **`[R0783]`** Game Developer — Baker, 2020 — <https://www.gamedeveloper.com/audio/deaf-accessibility-in-video-games>
-- **`[R0784]`** Game Developer, 2008 — <https://www.gamedeveloper.com/audio/ieza-a-framework-for-game-audio>
-- **`[R0785]`** Game Developer — Barry Leitch, 2015 — <https://www.gamedeveloper.com/audio/interviewing-veteran-composer-barry-leitch-part-i-sound-chips-from-zx-81-to-the-snes->
-- **`[R0786]`** Game Developer, 2014 — <https://www.gamedeveloper.com/business/-i-rock-n-roll-racing-i-i-the-lost-vikings-i-now-free-on-battle-net>
-- **`[R0787]`** Game Developer (2024) — <https://www.gamedeveloper.com/business/art-of-rally-developer-funselektor-has-made-some-employees-redundant>
-- **`[R0788]`** Game Developer, 2024 — <https://www.gamedeveloper.com/business/hooded-horse-co-founder-says-publishers-should-ditch-horrible-recoup-clauses-to-help-devs>
-- **`[R0789]`** https://www.gamedeveloper.com/business/the-history-of-atari-1971-1977 — <https://www.gamedeveloper.com/business/the-history-of-atari-1971-1977>
-- **`[R0790]`** Game Developer, 2026 — <https://www.gamedeveloper.com/business/valve-tweaks-and-clarifies-ai-disclosure-rules-for-steam>
-- **`[R0791]`** https://www.gamedeveloper.com/design/game-design-essentials-20-atari-games — <https://www.gamedeveloper.com/design/game-design-essentials-20-atari-games>
-- **`[R0792]`** Game Developer, 2019 — <https://www.gamedeveloper.com/design/more-than-meets-the-eye-the-secrets-of-dynamic-difficulty-adjustment>
-- **`[R0793]`** Game Developer, 2015 — <https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers>
-- **`[R0794]`** Adams, 2008 — <https://www.gamedeveloper.com/design/the-designer-s-notebook-difficulty-modes-and-dynamic-difficulty-adjustment>
-- **`[R0795]`** https://www.gamedeveloper.com/design/the-poor-man-s-3d-camera — <https://www.gamedeveloper.com/design/the-poor-man-s-3d-camera>
-- **`[R0796]`** Jimenez, 2009 — <https://www.gamedeveloper.com/design/the-pure-advantage-advanced-racing-game-ai>
-- **`[R0797]`** Game Developer — Ruskin, 2013 — <https://www.gamedeveloper.com/design/video-valve-s-system-for-creating-ai-driven-dynamic-dialog>
-- **`[R0798]`** https://www.gamedevs.org/uploads/latency-compensation-in-client-server-protocols.pdf — <https://www.gamedevs.org/uploads/latency-compensation-in-client-server-protocols.pdf>
-- **`[R0799]`** GameGeniusLab, 2026 — <https://www.gamegeniuslab.com/best-game-engines-indie-developers/>
-- **`[R0800]`** GameGrin (10/10) — <https://www.gamegrin.com/reviews/make-way-review/>
-- **`[R0801]`** https://www.gamegrin.com/reviews/micro-machines-world-series-review/ — <https://www.gamegrin.com/reviews/micro-machines-world-series-review/>
-- **`[R0802]`** GameGrin, 2016 — <https://www.gamegrin.com/reviews/table-top-racing-world-tour-review/>
-- **`[R0803]`** GAMES.CH, 2024 — <https://www.games.ch/super-woden-gp-2/test/review-lh9b/>
-- **`[R0804]`** https://www.gamesfreezer.co.uk/2023/07/circuit-superstars-nintendo-switch.html — <https://www.gamesfreezer.co.uk/2023/07/circuit-superstars-nintendo-switch.html>
-- **`[R0805]`** Games Freezer, 2024 — <https://www.gamesfreezer.co.uk/2024/08/super-woden-gp-ii-review-910-no-wooden.html>
-- **`[R0806]`** GamesIndustry.biz — A Closer Look at Raw Fury's Publisher Agreement (Jan 5, 2021) — <https://www.gamesindustry.biz/a-closer-look-at-raw-furys-publisher-agreement>
-- **`[R0807]`** GamesIndustry.biz, 2024 — <https://www.gamesindustry.biz/itchio-now-requires-creators-to-declare-if-their-work-uses-generative-ai>
-- **`[R0808]`** GamesIndustry.biz, 2010 — <https://www.gamesindustry.biz/reckless-racing-top-down-rally-game-released-for-android-powered-gadgets-and-iphone-ipad-too>
-- **`[R0809]`** GamesIndustry.biz — Valve Cancels February 2027's Steam Next Fest (Dec 1, 2026) — <https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes>
-- **`[R0810]`** GamesIndustry.biz, 2008 — <https://www.gamesindustry.biz/virtual-skipper-online-free-to-download-pc-sailing-based-on-the-trackmania-nations-model>
-- **`[R0811]`** GameSpew, 2021 — <https://www.gamespew.com/2021/10/art-of-rally-review/>
-- **`[R0812]`** GameSpew (8/10) — <https://www.gamespew.com/2023/12/make-way-review/>
-- **`[R0813]`** GameSpot — Empire Gets Mashed (2004) — <https://www.gamespot.com/articles/empire-gets-mashed/1100-6092434/>
-- **`[R0814]`** GameSpot, 2026 — <https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/>
-- **`[R0815]`** GameSpot — Xbox Clarifies Admission That Game Pass Cannibalizes Sales (Feb 2023) — <https://www.gamespot.com/articles/xbox-clarifies-its-own-admission-that-game-pass-cannibalizes-some-game-sales/1100-6511503/>
-- **`[R0816]`** https://www.gamespot.com/reviews/death-rally-review/1900-6391167/ — <https://www.gamespot.com/reviews/death-rally-review/1900-6391167/>
-- **`[R0817]`** GameSpot DTS, 2007 — <https://www.gamespot.com/reviews/drive-to-survive-review/1900-6164477/>
-- **`[R0818]`** https://www.gamespot.com/reviews/micro-machines-2-review/1900-2542540/ — <https://www.gamespot.com/reviews/micro-machines-2-review/1900-2542540/>
-- **`[R0819]`** GameSpot MMV3, 1998 — <https://www.gamespot.com/reviews/micro-machines-v3-review/1900-2548387/>
-- **`[R0820]`** GameSpot, 2003 — <https://www.gamespot.com/reviews/rock-n-roll-racing-review/1900-6030920/>
-- **`[R0821]`** Games Press, 2012 — <https://www.gamespress.com/A-Lot-Can-Happen-in-a-MotorStorm-Minute>
-- **`[R0822]`** Games Press, 2025 — <https://www.gamespress.com/Heading-Out---the-gritty-narrative-driven-racing-rogu-Crunching-Koalas>
-- **`[R0823]`** GamesPress — art of rally iOS Release Date Announcement (Dec 2023) — <https://www.gamespress.com/Indie-hit-art-of-rally-gets-new-release-date-on-iOS-January-18-2024>
-- **`[R0824]`** GamesPress — Indie hit 'art of rally' races to iOS (Jan 18, 2024) — <https://www.gamespress.com/Indie-hit-art-of-rally-races-to-iOS-today-from-the-developers-of-Absol>
-- **`[R0825]`** Games Press — Make Way Adds Free World Tour Update & Legends Pack DLC (May 14, 2026) — <https://www.gamespress.com/Make-Way-adds-more-chaos-with-massive-free-update-and-nostalgic-paid-D>
-- **`[R0826]`** https://www.gamespress.com/Make-Way-demo-smashes-into-Steam-Next-Fest — <https://www.gamespress.com/Make-Way-demo-smashes-into-Steam-Next-Fest>
-- **`[R0827]`** Games Press, 2025 — <https://www.gamespress.com/Make-Way-offers-up-the-joy-of-six-in-major-free-update>
-- **`[R0828]`** Games Press, 2009b — <https://www.gamespress.com/NEW-STAR-GP-ONLINE>
-- **`[R0829]`** Games Press, 2009a — <https://www.gamespress.com/NEW-STAR-GP-UPDATED>
-- **`[R0830]`** GamesRadar+, 2017 — <https://www.gamesradar.com/super-mario-kart-began-life-as-an-f-zero-multiplayer-prototype-reveals-retro-gamer-interview/>
-- **`[R0831]`** GamesRadar / Retro Gamer #228, 2022 — <https://www.gamesradar.com/the-latest-retro-gamer-outlines-how-pub-breaks-led-to-micro-machines-best-levels/>
-- **`[R0832]`** https://www.gamewatcher.com/interviews/mantis-burn-racing-interview/12697 — <https://www.gamewatcher.com/interviews/mantis-burn-racing-interview/12697>
-- **`[R0833]`** Gamezebo — DATA WING Review: Sheer Delight (2017) — <https://www.gamezebo.com/the-best/data-wing-review-sheer-delight/>
-- **`[R0834]`** https://www.gamingonlinux.com/2022/09/the-free-indonesia-update-for-art-of-rally-is-out-now/ — <https://www.gamingonlinux.com/2022/09/the-free-indonesia-update-for-art-of-rally-is-out-now/>
-- **`[R0835]`** GDC Vault, 2012 — <https://www.gdcvault.com/play/1015317/ai-driven-dynamic-dialog-through>
-- **`[R0836]`** https://www.gdcvault.com/play/1025295/Vehicle-Feel-Masterclass-Balancing-Arcade — <https://www.gdcvault.com/play/1025295/Vehicle-Feel-Masterclass-Balancing-Arcade>
-- **`[R0837]`** https://www.gematsu.com/games/parking-garage-rally-circuit-dx — <https://www.gematsu.com/games/parking-garage-rally-circuit-dx>
-- **`[R0838]`** God is a Geek (8.5/10) — <https://www.godisageek.com/reviews/make-way-review/>
-- **`[R0839]`** Gogglebob, 2021 — <https://www.gogglebob.com/2021/04/19/fgc-577-rock-n-roll-racing/>
-- **`[R0840]`** The Good Old Days, 2015 — <https://www.goodolddays.net/en/game/Ignition/>
-- **`[R0841]`** Sony/GT, 2022 — <https://www.gran-turismo.com/us/gran-turismo-sophy/project/>
-- **`[R0842]`** Grand View Research — Mobile Gaming Market Size Report 2025–2030 — <https://www.grandviewresearch.com/industry-analysis/mobile-games-market>
-- **`[R0843]`** https://www.grospixels.com/site/sprint.php — <https://www.grospixels.com/site/sprint.php>
-- **`[R0844]`** GTPlanet Community Thread, 2021 — <https://www.gtplanet.net/forum/threads/circuit-superstars-hits-steam-early-access-coming-to-consoles-later.398303/page-7>
-- **`[R0845]`** GTPlanet, 2004 — <https://www.gtplanet.net/forum/threads/looks-like-wall-riding-is-extinct-in-gt4.50417/>
-- **`[R0846]`** https://www.gtplanet.net/improve-maintain-good-sportsmanship-rating-gt-sport/ — <https://www.gtplanet.net/improve-maintain-good-sportsmanship-rating-gt-sport/>
-- **`[R0847]`** Hey Poor Player, 2024 — <https://www.heypoorplayer.com/2024/10/06/victory-heat-rally-review-pc/>
-- **`[R0848]`** Horror Geek Life, 2021 — <https://www.horrorgeeklife.com/2021/12/20/retro-amiga-a500-mini/>
-- **`[R0849]`** iDownloadBlog, 2014 — <https://www.idownloadblog.com/2014/10/08/reckless-racing-3-app-store/>
-- **`[R0850]`** https://www.iforce2d.net/b2dtut/top-down-car — <https://www.iforce2d.net/b2dtut/top-down-car>
-- **`[R0851]`** https://www.igcd.net/game.php?id=1000013210 — <https://www.igcd.net/game.php?id=1000013210>
-- **`[R0852]`** https://www.igcd.net/game.php?id=1000013286 — <https://www.igcd.net/game.php?id=1000013286>
-- **`[R0853]`** IGCD.net, 2026 — <https://www.igcd.net/game.php?id=1000016776>
-- **`[R0854]`** IGN MMV3, 1998 — <https://www.ign.com/articles/1998/01/10/micro-machines-v3-4>
-- **`[R0855]`** IGN MM64, 1999 — <https://www.ign.com/articles/1999/03/25/micro-machines-64-turbo>
-- **`[R0856]`** IGN, 2003 — <https://www.ign.com/articles/2003/06/12/rock-n-roll-racing>
-- **`[R0857]`** IGN, 2004 — <https://www.ign.com/articles/2004/01/28/midway-arcade-treasures-7>
-- **`[R0858]`** IGN MAT 3, 2005 — <https://www.ign.com/articles/2005/10/26/midway-arcade-treasures-3>
-- **`[R0859]`** IGN, 2010 — <https://www.ign.com/articles/2010/03/10/scrap-metal-review>
-- **`[R0860]`** IGN, 2010 — <https://www.ign.com/articles/2010/05/25/splitsecond-review>
-- **`[R0861]`** IGN, 2010 — <https://www.ign.com/articles/2010/10/21/reckless-racing-iphone-review>
-- **`[R0862]`** https://www.ign.com/articles/2011/04/01/death-rally-iphone-review — <https://www.ign.com/articles/2011/04/01/death-rally-iphone-review>
-- **`[R0863]`** IGN, 2012a — <https://www.ign.com/articles/2012/02/02/app-store-update-february-2>
-- **`[R0864]`** IGN, 2012b — <https://www.ign.com/articles/2012/02/20/motorstorm-rc-review>
-- **`[R0865]`** https://www.ign.com/articles/2012/03/27/wrecked-revenge-revisited-review — <https://www.ign.com/articles/2012/03/27/wrecked-revenge-revisited-review>
-- **`[R0866]`** IGN Origins, 2012 — <https://www.ign.com/articles/2012/11/14/midway-arcade-origins-review>
-- **`[R0867]`** https://www.ign.com/articles/2013/02/28/real-racing-3-review — <https://www.ign.com/articles/2013/02/28/real-racing-3-review>
-- **`[R0868]`** IGN MMWS Feature, 2017 — <https://www.ign.com/articles/2017/05/08/micro-machines-world-series-the-resurrection-of-racing-royalty>
-- **`[R0869]`** IGN, 2023 — <https://www.ign.com/articles/mario-kart-8-update-30-removes-controversial-bagging-strategy-after-nearly-a-decade>
-- **`[R0870]`** https://www.ign.com/articles/mario-kart-world-update-to-add-classic-tracks-for-free-later-today — <https://www.ign.com/articles/mario-kart-world-update-to-add-classic-tracks-for-free-later-today>
-- **`[R0871]`** IGN — The Best Racing Games of All Time (Mashed / Micro Machines lineage) — <https://www.ign.com/articles/the-best-racing-games-of-all-time>
-- **`[R0872]`** IGN User Reviews, n.d. — <https://www.ign.com/games/rc-pro-am/user-reviews>
-- **`[R0873]`** IGN Wiki, 2013e — <https://www.ign.com/wikis/motorstorm-rc/Apocalypse>
-- **`[R0874]`** IGN Wiki, 2013d — <https://www.ign.com/wikis/motorstorm-rc/Arctic_Edge>
-- **`[R0875]`** IGN Wiki, 2013a — <https://www.ign.com/wikis/motorstorm-rc/Events>
-- **`[R0876]`** IGN Wiki, 2013b — <https://www.ign.com/wikis/motorstorm-rc/Monument_Valley>
-- **`[R0877]`** IGN Wiki, 2013c — <https://www.ign.com/wikis/motorstorm-rc/Pacific_Rift>
-- **`[R0878]`** IGN Rare Replay Wiki, 2015 — <https://www.ign.com/wikis/rare-replay-collection/R._C._Pro-Am>
-- **`[R0879]`** Immutable — Game Analytics for Indie Developers: 2026 Guide — <https://www.immutable.com/guides/game-analytics-for-indie-developers>
-- **`[R0880]`** Indie Retro News, 2023 — <https://www.indieretronews.com/2023/03/supercars-2-aga-rebuilt-adapted-to.html>
-- **`[R0881]`** https://www.innovecsgames.com/blog/cross-platform-game-development/ — <https://www.innovecsgames.com/blog/cross-platform-game-development/>
-- **`[R0882]`** Innovecs Games, 2026 — <https://www.innovecsgames.com/blog/indie-game-development-cost/>
-- **`[R0883]`** Innovecs Games, 2026 — <https://www.innovecsgames.com/blog/unity-game-development-cost/>
-- **`[R0884]`** Instructables, 2023 — <https://www.instructables.com/CoinOp-Connect-Multi-Arcade-Cabinet-Control-Interf/>
-- **`[R0885]`** https://www.iracing.com/iracing-101-incident-points/ — <https://www.iracing.com/iracing-101-incident-points/>
-- **`[R0886]`** iRacing, 2024 — <https://www.iracing.com/iracing-and-original-fire-games-sign-exclusive-developing-and-publishing-partnership/>
-- **`[R0887]`** https://www.iracing.com/road-new-damage/ — <https://www.iracing.com/road-new-damage/>
-- **`[R0888]`** https://www.jalopnik.com/how-a-small-change-in-camera-angle-completely-transform-1849152549/ — <https://www.jalopnik.com/how-a-small-change-in-camera-angle-completely-transform-1849152549/>
-- **`[R0889]`** Joystuck, 2025 — <https://www.joystuck.co.uk/blog/super-skidmarks-an-amiga-classic-with-a-comedic-twist-on-racing>
-- **`[R0890]`** Kultboy, n.d. — <https://www.kultboy.com/testbericht-uebersicht/4945/>
-- **`[R0891]`** Letem svetem Applem, 2026 — <https://www.letemsvetemapplem.eu/en/2026/03/29/hra-ignition/>
-- **`[R0892]`** https://www.lifeisxbox.eu/review-circuit-superstars/ — <https://www.lifeisxbox.eu/review-circuit-superstars/>
-- **`[R0893]`** LynxByte Games, 2026 — <https://www.lynxbytegames.com/blog/switch-memory-budgets-in-numbers>
-- **`[R0894]`** MacTrast — Review: Reckless Racing 2 (2012) — <https://www.mactrast.com/2012/02/review-reckless-racing-2-pocket-racing-at-its-finest/>
-- **`[R0895]`** https://www.mathworks.com/help/sdl/ref/tiremagicformula.html — <https://www.mathworks.com/help/sdl/ref/tiremagicformula.html>
-- **`[R0896]`** https://www.mdpi.com/2076-3417/14/10/4012 — <https://www.mdpi.com/2076-3417/14/10/4012>
-- **`[R0897]`** Mental Health Gaming, 2023 — <https://www.mentalhealthgaming.com/super-woden-gp-2/>
-- **`[R0898]`** Pixelbite, Metacritic — <https://www.metacritic.com/company/pixelbite/>
-- **`[R0899]`** Metacritic, 2020 — <https://www.metacritic.com/game/absolute-drift/>
-- **`[R0900]`** https://www.metacritic.com/game/art-of-rally/ — <https://www.metacritic.com/game/art-of-rally/>
-- **`[R0901]`** Metacritic, 2021 — <https://www.metacritic.com/game/bloody-rally-show/>
-- **`[R0902]`** https://www.metacritic.com/game/circuit-superstars/ — <https://www.metacritic.com/game/circuit-superstars/>
-- **`[R0903]`** Metacritic, 2020 — <https://www.metacritic.com/game/hotshot-racing/>
-- **`[R0904]`** https://www.metacritic.com/game/make-way/ — <https://www.metacritic.com/game/make-way/>
-- **`[R0905]`** Metacritic, 2017 — <https://www.metacritic.com/game/mantis-burn-racing/>
-- **`[R0906]`** Metacritic, 2020 — <https://www.metacritic.com/game/mini-motor-racing-x/>
-- **`[R0907]`** MotorStorm RC, Metacritic — <https://www.metacritic.com/game/motorstorm-rc/>
-- **`[R0908]`** https://www.metacritic.com/game/new-star-gp/ — <https://www.metacritic.com/game/new-star-gp/>
-- **`[R0909]`** Metacritic, 2012 — <https://www.metacritic.com/game/reckless-racing-2/>
-- **`[R0910]`** Metacritic, 2014 — <https://www.metacritic.com/game/reckless-racing-3/>
-- **`[R0911]`** Metacritic, 2010 — <https://www.metacritic.com/game/reckless-racing/>
-- **`[R0912]`** https://www.metacritic.com/game/rush-rally-origins/ — <https://www.metacritic.com/game/rush-rally-origins/>
-- **`[R0913]`** Metacritic, 2010 — <https://www.metacritic.com/game/scrap-metal/>
-- **`[R0914]`** Metacritic, 2024 — <https://www.metacritic.com/game/super-woden-gp-ii/>
-- **`[R0915]`** Metacritic, 2016 — <https://www.metacritic.com/game/table-top-racing-world-tour/>
-- **`[R0916]`** Metacritic, 2012 — <https://www.metacritic.com/game/wrecked-revenge-revisited/user-reviews/>
-- **`[R0917]`** Microsoft Applied Sciences — <https://www.microsoft.com/applied-sciences/projects/anti-ghosting-demo>
-- **`[R0918]`** The Strong, 2019 — <https://www.museumofplay.org/blog/2019-class-of-the-world-video-game-hall-of-fame/>
-- **`[R0919]`** https://www.nettosgameroom.com/2024/09/victory-heat-rally-interview-with.html — <https://www.nettosgameroom.com/2024/09/victory-heat-rally-interview-with.html>
-- **`[R0920]`** New Star Games, 2025 — <https://www.newstargames.com/post/12-mar-2025-it-s-go-go-go-for-new-star-gp-on-mobile>
-- **`[R0921]`** Nintendo Life, 2026 — <https://www.nintendolife.com/features/the-master-of-multiplayer-finally-playing-n64s-only-8-player-game>
-- **`[R0922]`** Nintendo Life, 2024a — <https://www.nintendolife.com/features/werve-tried-to-do-something-very-different-rivalry-and-drama-in-arcade-racer-new-star-gp>
-- **`[R0923]`** https://www.nintendolife.com/games/nintendo-switch/circuit_superstars — <https://www.nintendolife.com/games/nintendo-switch/circuit_superstars>
-- **`[R0924]`** Nintendo Life, 2024 — <https://www.nintendolife.com/games/switch-eshop/super_woden_gp_ii>
-- **`[R0925]`** Nintendo Life / Time Extension, 2014/2022 — <https://www.nintendolife.com/news/2014/02/month_of_kong_the_making_of_diddy_kong_racing>
-- **`[R0926]`** Nintendo Life, 2014 — <https://www.nintendolife.com/news/2014/03/super_mario_kart_action_replay_code_discovered_which_grants_access_to_cpu_weapons>
-- **`[R0927]`** Nintendo Life — PSA, 2021 — <https://www.nintendolife.com/news/2021/02/psa_turn_off_the_music_in_rock_n_roll_racing_if_you_stream_the_blizzard_arcade_collection_online>
-- **`[R0928]`** Nintendo Life, 2023 — <https://www.nintendolife.com/news/2023/06/make-way-is-a-micro-machines-inspired-racer-where-you-build-your-own-tracks>
-- **`[R0929]`** Nintendo Life, 2025 — <https://www.nintendolife.com/news/2025/05/switch-eshop-racer-new-star-gp-unlocks-frame-rate-ahead-of-switch-2s-launch>
-- **`[R0930]`** Nintendo Life — Horizon Chase Turbo Being Delisted From Switch eShop (Mar 24, 2026) — <https://www.nintendolife.com/news/2026/03/acclaimed-arcade-racer-horizon-chase-turbo-being-delisted-from-switch-eshop>
-- **`[R0931]`** Nintendo Life, 2009 — <https://www.nintendolife.com/reviews/2009/09/midway_arcade_treasures_retro>
-- **`[R0932]`** Nintendo Life, 2009 — <https://www.nintendolife.com/reviews/snes/rock_n_roll_racing>
-- **`[R0933]`** https://www.nintendolife.com/reviews/switch-eshop/art_of_rally — <https://www.nintendolife.com/reviews/switch-eshop/art_of_rally>
-- **`[R0934]`** Nintendo Life — BAC, 2021 — <https://www.nintendolife.com/reviews/switch-eshop/blizzard_arcade_collection>
-- **`[R0935]`** Nintendo Life, 2024 — <https://www.nintendolife.com/reviews/switch-eshop/neosprint>
-- **`[R0936]`** https://www.nintendolife.com/reviews/switch-eshop/new-star-gp — <https://www.nintendolife.com/reviews/switch-eshop/new-star-gp>
-- **`[R0937]`** https://www.nintendolife.com/reviews/switch-eshop/victory-heat-rally — <https://www.nintendolife.com/reviews/switch-eshop/victory-heat-rally>
-- **`[R0938]`** https://www.nngroup.com/articles/participation-inequality/ — <https://www.nngroup.com/articles/participation-inequality/>
-- **`[R0939]`** https://www.nostalgianerd.com/skidmarks-amiga-review/ — <https://www.nostalgianerd.com/skidmarks-amiga-review/>
-- **`[R0940]`** Notebookcheck, 2025 — <https://www.notebookcheck.net/Epic-Games-Store-reveals-new-free-game-giveaway-plans-to-end-August-2025-with-time-to-spare.1093365.0.html>
-- **`[R0941]`** NRG, 2026 — <https://www.nrgmr.com/our-thinking/gaming/gamers-are-warming-to-ai-just-as-long-as-its-not-in-the-drivers-seat/>
-- **`[R0942]`** OldGame.cz, 2026 — <https://www.oldgame.cz/en/ignition>
-- **`[R0943]`** https://www.oldschoolgamermagazine.com/micro-machines-pocket-sized-racing/ — <https://www.oldschoolgamermagazine.com/micro-machines-pocket-sized-racing/>
-- **`[R0944]`** ORD, 2021 — <https://www.onlineracedriver.com/2021/12/19/circuit-superstars-winter-patch-adds-a-new-car-and-track/>
-- **`[R0945]`** OnlineRaceDriver, 2023 — <https://www.onlineracedriver.com/2023/11/10/art-of-rally-australia-dlc-due-out-on-november-16th-2023/>
-- **`[R0946]`** https://www.onlineracedriver.com/2023/11/13/super-woden-gp-2-is-released-on-steam/ — <https://www.onlineracedriver.com/2023/11/13/super-woden-gp-2-is-released-on-steam/>
-- **`[R0947]`** OnlineRaceDriver, 2024 — <https://www.onlineracedriver.com/2024/04/30/stampede-racing-royale-will-be-available-in-summer-2024/>
-- **`[R0948]`** OnlineRaceDriver, 2024 — <https://www.onlineracedriver.com/2024/06/05/new-star-gp-adds-a-hot-lap-game-mode/>
-- **`[R0949]`** OnlineRaceDriver — Stampede: Racing Royale Will Close Down (Mar 13, 2025) — <https://www.onlineracedriver.com/2025/03/13/stampede-racing-royale-will-close-down-in-summer-2025/>
-- **`[R0950]`** OnlineRaceDriver — Toybox Turbos Has Been Delisted From Digital Storefronts (Mar 16, 2025) — <https://www.onlineracedriver.com/2025/03/16/toybox-turbos-has-been-delisted-from-digital-storefronts/>
-- **`[R0951]`** Operation Sports — art of rally PlayStation Release & Launch Content (Sep 27, 2021) — <https://www.operationsports.com/art-of-rally-coming-to-playstation-4-playstation-5-on-october-6/>
-- **`[R0952]`** Operation Sports, 2026 — <https://www.operationsports.com/art-of-rally-expeditions-mudrunner-and-ridge-racer-coming-to-ps-plus-extra-and-premium-tomorrow/>
-- **`[R0953]`** Operation Sports, 2024 — <https://www.operationsports.com/new-star-gp-review-old-school-arcade-fun/>
-- **`[R0954]`** Operation Sports, 2026 — <https://www.operationsports.com/new-star-gp-update-makes-championship-mode-free-on-ios-and-android/>
-- **`[R0955]`** https://www.originalfiregames.com/ — <https://www.originalfiregames.com/>
-- **`[R0956]`** https://www.overtake.gg/news/2023-racedepartment-overtake-awards-presenting-your-winners.1785/ — <https://www.overtake.gg/news/2023-racedepartment-overtake-awards-presenting-your-winners.1785/>
-- **`[R0957]`** https://www.overtake.gg/news/3-automotive-games-to-fight-sim-racing-burnout.2408/ — <https://www.overtake.gg/news/3-automotive-games-to-fight-sim-racing-burnout.2408/>
-- **`[R0958]`** https://www.overtake.gg/news/after-iracing-arcades-launch-revisting-circuit-superstars.4244/ — <https://www.overtake.gg/news/after-iracing-arcades-launch-revisting-circuit-superstars.4244/>
-- **`[R0959]`** https://www.overtake.gg/news/circuit-superstars-review.242/ — <https://www.overtake.gg/news/circuit-superstars-review.242/>
-- **`[R0960]`** OverTake.gg — Formula Legends Review: Oozing With Charm vs. Untapped Potential (2025) — <https://www.overtake.gg/news/formula-legends-review-oozing-with-charm-vs-untapped-potential.3644/>
-- **`[R0961]`** https://www.overtake.gg/news/generally-2-drift-car-track-arrive-in-cherry-blossom-update.2082/ — <https://www.overtake.gg/news/generally-2-drift-car-track-arrive-in-cherry-blossom-update.2082/>
-- **`[R0962]`** OverTake.gg — iRacing Arcade Review: Solid, But Not Very Deep, Page 1 (2026) — <https://www.overtake.gg/news/iracing-arcade-a-solid-arcade-racer-with-less-depth-than-expected.4219/>
-- **`[R0963]`** OverTake.gg — iRacing Arcade Review: Solid, But Not Very Deep, Page 2 (2026) — <https://www.overtake.gg/news/iracing-arcade-a-solid-arcade-racer-with-less-depth-than-expected.4219/?page=2>
-- **`[R0964]`** https://www.overtake.gg/news/original-fire-games-scales-back-studio-after-seven-years.4927/ — <https://www.overtake.gg/news/original-fire-games-scales-back-studio-after-seven-years.4927/>
-- **`[R0965]`** OverTake.gg developer interview — <https://www.overtake.gg/news/shared-passion-and-excitement-for-the-progress-of-generally-2-interview-with-james-burgess.1100/page/console-versions-vr.210/>
-- **`[R0966]`** OverTake.gg, 2023 — <https://www.overtake.gg/news/super-woden-gp-2-gran-turismo-meets-circuit-superstars.1489/>
-- **`[R0967]`** https://www.overtake.gg/threads/generally-2.186778/ — <https://www.overtake.gg/threads/generally-2.186778/>
-- **`[R0968]`** PC Gamer — Art of Rally Is a Stylized Racing Game From the Maker of Absolute Drift (2019) — <https://www.pcgamer.com/art-of-rally-is-a-stylized-racing-game-from-the-maker-of-absolute-drift/>
-- **`[R0969]`** https://www.pcgamer.com/circuit-superstars-review/ — <https://www.pcgamer.com/circuit-superstars-review/>
-- **`[R0970]`** PC Gamer — Horizon Chase Turbo Is Being Delisted in June (Mar 25, 2026) — <https://www.pcgamer.com/games/racing/horizon-chase-turbo-a-great-arcade-racer-with-no-online-functionality-or-licensed-vehicles-is-being-delisted-in-june/>
-- **`[R0971]`** PC Gamer, PGRC, 2024 — <https://www.pcgamer.com/games/racing/parking-garage-rally-circuit-is-a-tightly-designed-shot-of-drifting-ps1-era-graphics-and-ska-music-straight-to-the-veins/>
-- **`[R0972]`** PC Gamer (2025) — <https://www.pcgamer.com/games/racing/real-life-rally-racing-is-dying-and-triple-a-rally-games-are-dead-but-the-sports-gotten-a-second-life-thanks-to-these-excellent-indie-racers/>
-- **`[R0973]`** PC Gamer, 2025b — <https://www.pcgamer.com/games/racing/the-new-off-road-exploration-game-from-the-makers-of-art-of-rally-looks-like-mudrunner-meets-firewatch-and-i-cant-wait-to-get-behind-the-wheel/>
-- **`[R0974]`** PCMag — Microsoft Reduces Its PC Game Sales Cut From 30% to 12% (Apr 2021) — <https://www.pcmag.com/news/microsoft-reduces-its-pc-game-sales-cut-from-30-to-12>
-- **`[R0975]`** https://www.pelicanparts.com/techarticles/physics_racing/part1.htm — <https://www.pelicanparts.com/techarticles/physics_racing/part1.htm>
-- **`[R0976]`** PixelatedArcade, 2026 — <https://www.pixelatedarcade.com/games/super-sprint/techspecs>
-- **`[R0977]`** Pixelbite, 2014a — <https://www.pixelbite.se/category/reckless-racing-3/page/2/>
-- **`[R0978]`** Pixelbite, 2014b — <https://www.pixelbite.se/landing-page/blog/page/10/>
-- **`[R0979]`** Pixelbite, 2026a — <https://www.pixelbite.se/more-games/reckless-racing-2/>
-- **`[R0980]`** Pixelbite, 2026b — <https://www.pixelbite.se/more-games/reckless-racing-3-2/>
-- **`[R0981]`** https://www.pixelbite.se/more-games/reckless-racing/ — <https://www.pixelbite.se/more-games/reckless-racing/>
-- **`[R0982]`** https://www.playstationtrophies.org/game/motorstorm-rc/guide/ — <https://www.playstationtrophies.org/game/motorstorm-rc/guide/>
-- **`[R0983]`** PST `rc-champion` — <https://www.playstationtrophies.org/game/motorstorm-rc/trophy/43421-rc-champion.html>
-- **`[R0984]`** PocketGamer.biz — Horizon Chase Hits 50 Million Downloads (Aug 21, 2020) — <https://www.pocketgamer.biz/horizon-chase-50-million-downloads/>
-- **`[R0985]`** PocketGamer.biz — MotorStorm: RC Clocking Up 19 Downloads Every Minute (Apr 2012) — <https://www.pocketgamer.biz/motorstorm-rc-clocking-up-19-downloads-every-minute/>
-- **`[R0986]`** https://www.pocketgamer.com/death-rally/review/ — <https://www.pocketgamer.com/death-rally/review/>
-- **`[R0987]`** Pocket Gamer, 2015 — <https://www.pocketgamer.com/horizon-chase-world-tour/horizon-chase-brings-back-the-childhood-glee-of-arcade-racing/>
-- **`[R0988]`** Pocket Gamer, 2022 — <https://www.pocketgamer.com/hot-lap-league-racing-mania/official-launch-android-ios/>
-- **`[R0989]`** Pocket Gamer, 2025 — <https://www.pocketgamer.com/new-star-gp-mobile/out-now/>
-- **`[R0990]`** Pocket Gamer, 2012a — <https://www.pocketgamer.com/reckless-racing-2/reckless-racing-2-swerves-onto-ios-from-midnight-tonight/>
-- **`[R0991]`** https://www.pocketgamer.com/reckless-racing-2/review/ — <https://www.pocketgamer.com/reckless-racing-2/review/>
-- **`[R0992]`** Pocket Gamer, 2014a — <https://www.pocketgamer.com/reckless-racing-3/out-at-midnight-reckless-racing-3-is-a-dirt-splattered-arcade-racer-for-ipad-and/>
-- **`[R0993]`** Pocket Gamer, 2014b — <https://www.pocketgamer.com/reckless-racing-3/review/>
-- **`[R0994]`** Pocket Gamer, 2014c — <https://www.pocketgamer.com/reckless-racing-3/slick-racer-reckless-racing-3-has-been-discounted-for-the-first-time-on-ios-and/>
-- **`[R0995]`** https://www.pocketgamer.com/reckless-racing/eas-top-down-reckless-racing-coming-to-iphone-ipad/ — <https://www.pocketgamer.com/reckless-racing/eas-top-down-reckless-racing-coming-to-iphone-ipad/>
-- **`[R0996]`** Pocket Gamer, 2010 — <https://www.pocketgamer.com/reckless-racing/hands-on-with-reckless-racing-for-the-iphone-and-ipad/>
-- **`[R0997]`** Pocket Gamer, 2010b — <https://www.pocketgamer.com/reckless-racing/review-1849/>
-- **`[R0998]`** Pocket Gamer — Reckless Racing Review, Xperia Play (2011) — <https://www.pocketgamer.com/reckless-racing/review-8618/>
-- **`[R0999]`** Pocket Gamer, 2010a — <https://www.pocketgamer.com/reckless-racing/review/>
-- **`[R1000]`** Pocket Gamer, 2021 — <https://www.pocketgamer.com/rush-rally-origins/app-army-assemble-rush-rally-origins-is-this-new-racer-worth-taking-for-a-spin/>
-- **`[R1001]`** https://www.pushsquare.com/news/2012/01/interview_evolution_studios_motorstorm_rc — <https://www.pushsquare.com/news/2012/01/interview_evolution_studios_motorstorm_rc>
-- **`[R1002]`** Push Square, 2012b — <https://www.pushsquare.com/news/2012/12/store_update_24th_december_2012_north_america>
-- **`[R1003]`** Push Square — Make Way Is Micro Machines With DIY Race Tracks (2024) — <https://www.pushsquare.com/news/2024/06/make-way-is-micro-machines-with-diy-race-tracks-and-its-out-now-on-ps5-ps4>
-- **`[R1004]`** https://www.pushsquare.com/reviews/ps4/circuit-superstars — <https://www.pushsquare.com/reviews/ps4/circuit-superstars>
-- **`[R1005]`** https://www.pushsquare.com/reviews/ps4/micro_machines_world_series — <https://www.pushsquare.com/reviews/ps4/micro_machines_world_series>
-- **`[R1006]`** Push Square — New Star GP Review (2024) — <https://www.pushsquare.com/reviews/ps4/new-star-gp>
-- **`[R1007]`** Push Square, 2012a — <https://www.pushsquare.com/reviews/psnvita/motorstorm_rc>
-- **`[R1008]`** Reynolds, 1999 — <https://www.red3d.com/cwr/steer/gdc99/>
-- **`[R1009]`** r/artofrally, 2025 — <https://www.reddit.com/r/artofrally/comments/1jzuuhz/control_reccomendation_for_beginner_pclaptop/>
-- **`[R1010]`** Reddit Console Patch, 2025 — <https://www.reddit.com/r/artofrally/comments/1ndpk0n/major_art_of_rally_console_update_live_now/>
-- **`[R1011]`** Suspension damage & assists — <https://www.reddit.com/r/artofrally/comments/1xtxxct/art_off_rally_new_player/>
-- **`[R1012]`** https://www.reddit.com/r/artofrally/comments/kvlvba/art_of_rally_optimization_guide/ — <https://www.reddit.com/r/artofrally/comments/kvlvba/art_of_rally_optimization_guide/>
-- **`[R1013]`** Reddit r/GamePreservationists, 2026 — <https://www.reddit.com/r/GamePreservationists/comments/1snapvt/horizon_chase_turbo_will_be_delisted_on_every/>
-- **`[R1014]`** New Star GP — Reddit r/NewStarGP Real-World Track Equivalents (Apr 2024) — <https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/>
-- **`[R1015]`** r/NewStarGP `1lpeihw` — <https://www.reddit.com/r/NewStarGP/comments/1lpeihw/hot_lap_mode_on_switch/>
-- **`[R1016]`** r/NewStarGP `1mo8du8` — <https://www.reddit.com/r/NewStarGP/comments/1mo8du8/brussels_10148_no_boost/>
-- **`[R1017]`** Reddit r/NewStarGP, 2025 — <https://www.reddit.com/r/NewStarGP/comments/1n09ibl/auto_pit_stops_are_the_worst_perk_right/>
-- **`[R1018]`** Reddit — Targem Games AMA: BlazeRush Developers (2015) — <https://www.reddit.com/r/oculus/comments/2se5nz/ama_we_are_targem_games_devs_of_blazerush_and/>
-- **`[R1019]`** Wheel/sim impressions — <https://www.reddit.com/r/simracing/comments/iyrst6/art_of_rally_just_got_a_full_release_its_quite/>
-- **`[R1020]`** https://www.reddit.com/r/Unity3D/comments/kci3vc/i_recently_gave_the_pitstops_of_circuit/ — <https://www.reddit.com/r/Unity3D/comments/kci3vc/i_recently_gave_the_pitstops_of_circuit/>
-- **`[R1021]`** r/vita Player Thread, 2012 — <https://www.reddit.com/r/vita/comments/ql845/is_it_just_me_or_does_motorstorm_rc_have_the/>
-- **`[R1022]`** Reddit / Xennials, 2024 — <https://www.reddit.com/r/Xennials/comments/1djmoep/rc_pro_am_who_else_played_the_hell_out_of_this/>
-- **`[R1023]`** Hunicke, 2005 — <https://www.researchgate.net/publication/220982524_The_case_for_dynamic_difficulty_adjustment_in_games>
-- **`[R1024]`** ResearchGate, 2017 — <https://www.researchgate.net/publication/318679405_Telemetry-based_Optimisation_for_User_Training_in_Racing_Simulators>
-- **`[R1025]`** ResearchGate, 2022 — <https://www.researchgate.net/publication/357207258_Procedural_Generation_of_Isometric_Racetracks_Using_Chain_Code_for_Racing_Games>
-- **`[R1026]`** ResearchGate, 2004/2026 — <https://www.researchgate.net/publication/8503984_Mixing_compatible_and_incompatible_mappings_Elimination_reduction_and_enhancement_of_spatial_compatibility_effects>
-- **`[R1027]`** Retro32, 2020 — <https://www.retro32.com/blogs/articles/super-cars-ii-magnetic-fields-gremlin-1991-amiga-500-commodore>
-- **`[R1028]`** Retro Reversing, 2026 — <https://www.retroreversing.com/super-mario-kart-source-code>
-- **`[R1029]`** https://www.ryanjuckett.com/damped-springs/ — <https://www.ryanjuckett.com/damped-springs/>
-- **`[R1030]`** Saving Content — Circuit Superstars Review (2021) — <https://www.savingcontent.com/2021/10/18/circuit-superstars-review/>
-- **`[R1031]`** ScrapeTable, 2026 — <https://www.scrapetable.com/mobile-games/game/882453590>
-- **`[R1032]`** https://www.scribd.com/document/1092729935/Blitz-User-4-pdf — <https://www.scribd.com/document/1092729935/Blitz-User-4-pdf>
-- **`[R1033]`** Seanet / SWAT HQ Salvage Yard — Death Rally Driver's Survival Guide (1998) — <https://www.seanet.com/~owenmp/death-rally/index.html>
-- **`[R1034]`** Sega-16, 2005 — <https://www.sega-16.com/2005/09/championship-pro-am/>
-- **`[R1035]`** https://www.sega-16.com/2006/08/micro-machines-turbo-tournament-%E2%80%9896/ — <https://www.sega-16.com/2006/08/micro-machines-turbo-tournament-%E2%80%9896/>
-- **`[R1036]`** Sega-16, 2008 — <https://www.sega-16.com/2008/10/rock-n-roll-racing/>
-- **`[R1037]`** https://www.sega-16.com/2009/09/micro-machines-2-turbo-tournament/ — <https://www.sega-16.com/2009/09/micro-machines-2-turbo-tournament/>
-- **`[R1038]`** https://www.sega-16.com/2012/01/super-skidmarks/ — <https://www.sega-16.com/2012/01/super-skidmarks/>
-- **`[R1039]`** Shacknews interview — <https://www.shacknews.com/article/138571/make-way-secret-mode-video-interview>
-- **`[R1040]`** Kehrer, 2016 — <https://www.slideshare.net/slideshow/sprint-exciting-insights-from-translating-a-classic-car-racing-game-to-javascript/60469075>
-- **`[R1041]`** https://www.snapnet.dev/blog/netcode-architectures-part-2-rollback/ — <https://www.snapnet.dev/blog/netcode-architectures-part-2-rollback/>
-- **`[R1042]`** Sound House, 2023 — <https://www.soundhouse.co.jp/en/contents/column/index?post=3456>
-- **`[R1043]`** https://www.square-enix-games.com/en_GB/news/interview-original-fire-games-circuit-superstars — <https://www.square-enix-games.com/en_GB/news/interview-original-fire-games-circuit-superstars>
-- **`[R1044]`** https://www.square-enix-games.com/en_US/news/circuit-superstars-race-report — <https://www.square-enix-games.com/en_US/news/circuit-superstars-race-report>
-- **`[R1045]`** https://www.square-enix-games.com/en_US/news/interview-original-fire-games-circuit-superstars — <https://www.square-enix-games.com/en_US/news/interview-original-fire-games-circuit-superstars>
-- **`[R1046]`** Stack Up, 2021 — <https://www.stackup.org/post/review-art-of-rally>
-- **`[R1047]`** Valve, Steam Deck Tech Specs — <https://www.steamdeck.com/en/tech>
-- **`[R1048]`** SteamPageAnalyzer — After Steam Next Fest: Converting the Wishlist Spike (Sep 30, 2026) — <https://www.steampageanalyzer.com/blog/after-steam-next-fest>
-- **`[R1049]`** Steam Page Analyzer — Gamalytic Alternatives & Error Studies (Aug 2026) — <https://www.steampageanalyzer.com/blog/gamalytic-alternatives>
-- **`[R1050]`** Steam Page Analyzer — Gamalytic vs VG Insights: Accuracy and Price (Aug 2026) — <https://www.steampageanalyzer.com/blog/gamalytic-vs-vg-insights>
-- **`[R1051]`** Steam Page Analyzer — The Median Steam Game in 2026 — <https://www.steampageanalyzer.com/blog/median-steam-game-2026>
-- **`[R1052]`** Steam Page Analyzer — Steam Wishlist Conversion Rate: 10.5% Median (Feb 2026) — <https://www.steampageanalyzer.com/blog/steam-wishlist-conversion-rates>
-- **`[R1053]`** Steam Page Analyzer — SteamDB vs SteamSpy vs VG Insights vs Gamalytic (Sep 2026) — <https://www.steampageanalyzer.com/blog/steamdb-vs-steamspy-vs-vginsights>
-- **`[R1054]`** SteamPageAnalyzer — Video Game Advertising Costs: What Indies Pay in 2026 (Oct 14, 2026) — <https://www.steampageanalyzer.com/blog/video-game-advertising-costs>
-- **`[R1055]`** https://www.steamscore.io/game/make-way-1445790 — <https://www.steamscore.io/game/make-way-1445790>
-- **`[R1056]`** https://www.switchaboo.com/circuit-superstars-switch-review/ — <https://www.switchaboo.com/circuit-superstars-switch-review/>
-- **`[R1057]`** https://www.teamvvv.com/interviews/art-of-rally-gameplay-and-developer-interview/ — <https://www.teamvvv.com/interviews/art-of-rally-gameplay-and-developer-interview/>
-- **`[R1058]`** Tech-Gaming, 2024 — <https://www.tech-gaming.com/indiego-32-new-star-john-dennis/>
-- **`[R1059]`** https://www.tech-gaming.com/parking-garage-rally-circuit/ — <https://www.tech-gaming.com/parking-garage-rally-circuit/>
-- **`[R1060]`** https://www.techradar.com/gaming/consoles-pc/make-way-preview — <https://www.techradar.com/gaming/consoles-pc/make-way-preview>
-- **`[R1061]`** https://www.techradar.com/gaming/make-way-review — <https://www.techradar.com/gaming/make-way-review>
-- **`[R1062]`** TechRadar, 2025 — <https://www.techradar.com/gaming/nintendo/joy-con-2-review>
-- **`[R1063]`** https://www.the-race.com/gaming/the-unique-racing-game-genre-with-huge-potential/ — <https://www.the-race.com/gaming/the-unique-racing-game-genre-with-huge-potential/>
-- **`[R1064]`** https://www.the-undercut.com/blog/devlog-003/ — <https://www.the-undercut.com/blog/devlog-003/>
-- **`[R1065]`** The Average Gamer, 2012 — <https://www.theaveragegamer.com/2012/04/22/motorstorm-rc-pro-am-and-carnival-dlc-review-ps-vita/>
-- **`[R1066]`** The Guardian, 2023 — <https://www.theguardian.com/games/2023/sep/12/unity-engine-fees-backlash-response>
-- **`[R1067]`** TNW, Dec 1, 2026 — <https://www.thenextweb.com/news/valve-cancels-steam-next-fest-february-2027-review-delays>
-- **`[R1068]`** https://www.theouterhaven.net/2017/08/micro-machines-world-series-review-ps4/ — <https://www.theouterhaven.net/2017/08/micro-machines-world-series-review-ps4/>
-- **`[R1069]`** The Pixel Empire, 2025 — <https://www.thepixelempire.net/neo-drift-out-new-technology-ngcd-review.html>
-- **`[R1070]`** TheSixthAxis, 2017 — <https://www.thesixthaxis.com/2017/06/30/micro-machines-world-series-review/>
-- **`[R1071]`** TheSixthAxis, 2024 — <https://www.thesixthaxis.com/2024/03/12/new-star-gp-review/>
-- **`[R1072]`** TheXboxHub, 2024 — <https://www.thexboxhub.com/new-star-gp-achievements/>
-- **`[R1073]`** Tilted Pinball, 2026 — <https://www.tiltedpinball.com/the-garage/video-arcades/off-road-3-player/>
-- **`[R1074]`** Time Extension, 2024 — <https://www.timeextension.com/features/interview-no-one-is-doing-saturn-how-parking-garage-rally-circuit-brings-the-spirit-of-segas-32-bit-console-to-pc>
-- **`[R1075]`** Time Extension, 2024 — <https://www.timeextension.com/features/interview-super-mario-kart-and-simcity-composer-soyo-oka-on-her-most-iconic-nintendo-soundtracks>
-- **`[R1076]`** https://www.timeextension.com/features/the-making-of-micro-machines-the-best-racer-on-the-nes — <https://www.timeextension.com/features/the-making-of-micro-machines-the-best-racer-on-the-nes>
-- **`[R1077]`** Time Extension, 2026 — <https://www.timeextension.com/games/browse?system=neogeo&genre=arcade&sort=score>
-- **`[R1078]`** Time Extension, 2023 — <https://www.timeextension.com/guides/best-amiga-games-of-all-time>
-- **`[R1079]`** https://www.timeextension.com/news/2024/08/super-skidmarks-comes-pre-loaded-on-the-amiga-a600gs — <https://www.timeextension.com/news/2024/08/super-skidmarks-comes-pre-loaded-on-the-amiga-a600gs>
-- **`[R1080]`** Tom's Hardware, 2017 — <https://www.tomshardware.com/news/nintendo-switch-console-hands-on,33836.html>
-- **`[R1081]`** Totally Human Media, 2025 — <https://www.totallyhuman.io/blog/the-surprising-new-number-of-genai-games-on-steam>
-- **`[R1082]`** Trapster — Steam Fees for Developers: Revenue Share and Payouts (Nov 2026) — <https://www.trapster.gg/blog/steam-fees-for-developers>
-- **`[R1083]`** Trapster — Steam Wishlist Deletions & Inflation Context (Nov 2026) — <https://www.trapster.gg/blog/steam-wishlist-deletions>
-- **`[R1084]`** TrueAchievements, 2013 — <https://www.trueachievements.com/a171402/superior-sprint-achievement>
-- **`[R1085]`** https://www.trueachievements.com/a335179/maximum-attack-achievement — <https://www.trueachievements.com/a335179/maximum-attack-achievement>
-- **`[R1086]`** TrueAchievements, 2024 — <https://www.trueachievements.com/a418858/hammer-time-achievement>
-- **`[R1087]`** TrueAchievements guides — <https://www.trueachievements.com/a418859/devious-achievement>
-- **`[R1088]`** TrueAchievements, 2024 — <https://www.trueachievements.com/a435158/mechanic-apprentice-achievement>
-- **`[R1089]`** TrueAchievements, 2024 — <https://www.trueachievements.com/a435162/wash-me-please-achievement>
-- **`[R1090]`** https://www.trueachievements.com/game/Art-of-Rally/walkthrough/3 — <https://www.trueachievements.com/game/Art-of-Rally/walkthrough/3>
-- **`[R1091]`** https://www.trueachievements.com/game/Art-of-Rally/walkthrough/4 — <https://www.trueachievements.com/game/Art-of-Rally/walkthrough/4>
-- **`[R1092]`** TrueAchievements, 2015 — <https://www.trueachievements.com/game/Rare-Replay/walkthrough/10>
-- **`[R1093]`** TrueAchievements, 2012 — <https://www.trueachievements.com/n10439/reckless-racing-ultimate-edition-detailed>
-- **`[R1094]`** TrueAchievements — Micro Machines World Series Review (2017) — <https://www.trueachievements.com/n28855/micro-machines-world-series-review>
-- **`[R1095]`** TrueAchievements — Servers for Seven EA Xbox Games Closing in 2024 — <https://www.trueachievements.com/news/ea-server-closures-2024>
-- **`[R1096]`** TrueAchievements — Horizon Chase Turbo Delisted From Xbox Store (Mar 24, 2026) — <https://www.trueachievements.com/news/horizon-chase-turbo-delisting>
-- **`[R1097]`** TrueAchievements — Stampede: Racing Royale Official Server Closure Date (Jun 10, 2025) — <https://www.trueachievements.com/news/stampede-racing-royale-servers>
-- **`[R1098]`** TrueAchievements, 2024 — <https://www.trueachievements.com/viewcomment.aspx?commentid=1874621>
-- **`[R1099]`** TweakTown, 2026 — <https://www.tweaktown.com/news/115393/steam-saw-34000-new-releases-in-2026-but-they-accounted-for-just-10-percent-of-total-playtime/index.html>
-- **`[R1100]`** TweakTown — Epic Store Tier 3 MG Recoupment Data (Dec 2021) — <https://www.tweaktown.com/news/83508/epic-store-is-losing-money-betting-on-smaller-indies-data-suggests/index.html>
-- **`[R1101]`** TweakTown — Xbox Game Pass & Epic Store Funding Deals Fizzle Out (Mar 2024) — <https://www.tweaktown.com/news/97245/xbox-game-pass-and-epic-store-funding-deals-reportedly-fizzle-out/index.html>
-- **`[R1102]`** UXmatters, 2013 — <https://www.uxmatters.com/mt/archives/2013/02/how-do-users-really-hold-mobile-devices.php>
-- **`[R1103]`** VG247, 2024 — <https://www.vg247.com/new-star-gp-review>
-- **`[R1104]`** VGChartz, 2017 — <https://www.vgchartz.com/article/269113/micro-machines-world-series-sells-an-estimated-54k-units-first-week-on-consoles-at-retail/>
-- **`[R1105]`** VGFacts, 2026 — <https://www.vgfacts.com/game/supermariokart/>
-- **`[R1106]`** VGMPF — Tim Follin, 2026 — <https://www.vgmpf.com/Wiki/index.php/Tim_Follin>
-- **`[R1107]`** https://www.vice.com/en/article/forza-motorsport-surprises-players-with-a-massive-update/ — <https://www.vice.com/en/article/forza-motorsport-surprises-players-with-a-massive-update/>
-- **`[R1108]`** Nintendo Instruction Booklet, 1992 — <https://www.videogamemanual.com/snes/Super%20Mario%20Kart%20(USA>
-- **`[R1109]`** Video Games Chronicle, 2024 — <https://www.videogameschronicle.com/news/classic-rare-games-have-been-added-to-nintendo-switch-online/>
-- **`[R1110]`** VGC, 2023 — <https://www.videogameschronicle.com/news/the-epic-games-stores-latest-free-game-is-art-of-rally/>
-- **`[R1111]`** https://www.wearesecretmode.com/news/make-way-builds-its-own-road-to-pc-and-consoles-in-2023 — <https://www.wearesecretmode.com/news/make-way-builds-its-own-road-to-pc-and-consoles-in-2023>
-- **`[R1112]`** Secret Mode — Make Way PlayStation & Patch 1.2 Online Bots Release (Jun 2024) — <https://www.wearesecretmode.com/news/make-way-for-make-way-as-it-makes-way-to-playstation>
-- **`[R1113]`** Windows Central, 2018 — <https://www.windowscentral.com/reckless-racing-ultimatate-windows-8-feeling-need-xbox-speed>
-- **`[R1114]`** Xbox Tavern, 2021 — <https://www.xboxtavern.com/art-of-rally-review/>
-- **`[R1115]`** Xbox Tavern, 2021 — <https://www.xboxtavern.com/bloody-rally-show-review/>
-- **`[R1116]`** Xbox Tavern (7.9/10) — <https://www.xboxtavern.com/make-way-review/>
-- **`[R1117]`** XTgamer, 2024 — <https://www.xtgamer.net/2024/03/07/review-new-star-gp/>
-- **`[R1118]`** Zophar's Domain, 2026 — <https://www.zophar.net/music/amiga/super-cars-ii>
-- **`[R1119]`** https://yestermade.com/video-game-review-circuit-superstars/ — <https://yestermade.com/video-game-review-circuit-superstars/>
+- **`[R0521]`** Tarantola Sound Test Archive, 2003 — <http://alexandre.tarantola.free.fr/rnrr/RNRR.htm>
+- **`[R0522]`** Smith, 2012 — <http://allincolorforaquarter.blogspot.com/2012/08/what-was-best-selling-us-arcade-video.html>
+- **`[R0523]`** Golden Age Pt. 11, 2013 — <http://allincolorforaquarter.blogspot.com/2013/02/the-ultimate-so-far-history-of_15.html>
+- **`[R0524]`** Golden Age Pt. 12, 2013 — <http://allincolorforaquarter.blogspot.com/2013/02/the-ultimate-so-far-history-of_19.html>
+- **`[R0525]`** Hardcore Gaming 101, 2012 — <http://blog.hardcoregaming101.net/2012/05/magazine-reviews-nintendo-fun-club-3.html>
+- **`[R0526]`** Lost Chocolate Lab, 2012 — <http://blog.lostchocolatelab.com/2012/05/racing-game-sound-study.html>
+- **`[R0527]`** http://engineeringdotnet.blogspot.com/2010/04/simple-2d-car-physics-in-games.html — <http://engineeringdotnet.blogspot.com/2010/04/simple-2d-car-physics-in-games.html>
+- **`[R0528]`** http://forceofhab.it/blog/mashed — <http://forceofhab.it/blog/mashed>
+- **`[R0529]`** http://frgcb.blogspot.com/2019/12/frgr-11-slicks-n-slide-digital-footmark.html — <http://frgcb.blogspot.com/2019/12/frgr-11-slicks-n-slide-digital-footmark.html>
+- **`[R0530]`** http://frgcb.blogspot.com/2022/07/ivan-ironman-stewarts-super-off-road.html — <http://frgcb.blogspot.com/2022/07/ivan-ironman-stewarts-super-off-road.html>
+- **`[R0531]`** FRGCB Pt. 2, 2022 — <http://frgcb.blogspot.com/2022/07/ivan-ironman-stewarts-super-off-road_24.html>
+- **`[R0532]`** http://ijeei.org/docs-1545694805886d69b7e8a7.pdf — <http://ijeei.org/docs-1545694805886d69b7e8a7.pdf>
+- **`[R0533]`** Nerdly Pleasures, 2014 — <http://nerdlypleasures.blogspot.com/2014/10/nes-lists.html>
+- **`[R0534]`** Prince Scott, 2022 — <http://princescott.com/videogames/rcproam>
+- **`[R0535]`** http://trackdb.planet-generally.de/index.php?page=tracks&trackpage=61 — <http://trackdb.planet-generally.de/index.php?page=tracks&trackpage=61>
+- **`[R0536]`** Defunct Games, 2014 — <http://www.defunctgames.com/reviewcrew/73/rock-n-roll-racing-what-did-critics-say-back-in-1993>
+- **`[R0537]`** Skooldays, n.d. — <http://www.skooldays.com/categories/arcade/ag1066.htm>
+- **`[R0538]`** Walaber Entertainment — PGRC DX Press Kit — <http://www.walaber.com/pgrc-dx-presskit>
+- **`[R0539]`** Adapty, 2026 — <https://adapty.io/glossary/app-size/>
+- **`[R0540]`** Arcade Italia, 2026 — <https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=offroad>
+- **`[R0541]`** https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ssprint — <https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ssprint>
+- **`[R0542]`** https://agateau.itch.io/pixelwheels/devlog/797458/pixel-wheels-0260-is-out — <https://agateau.itch.io/pixelwheels/devlog/797458/pixel-wheels-0260-is-out>
+- **`[R0543]`** AI Game Dev, 2026 — <https://ai-game.dev/blog/unity-pricing-unreal-royalties-2026>
+- **`[R0544]`** Sony AI, 2023 — <https://ai.sony/archive/from-research-to-deployment-in-one-year-gt-sophy-is-now-available-to-all-gt7-players>
+- **`[R0545]`** Almar's Guides — <https://almarsguides.com/retro/walkthroughs/genesis/games/micromachines2turbotournament/misc/controls/>
+- **`[R0546]`** AMA, 2024 — <https://americanmotorcyclist.com/ama-motorcycle-hall-of-famer-larry-huffman-passes/>
+- **`[R0547]`** https://amigareviews.leveluphost.com/skidmark.htm — <https://amigareviews.leveluphost.com/skidmark.htm>
+- **`[R0548]`** A Most Agreeable Pastime, 2020 — <https://amostagreeablepastime.com/2020/03/30/the-story-behind-the-classic-amiga-racing-game-skidmarks/>
+- **`[R0549]`** AppAgent — Mobile Game Retention Benchmarks: D1, D7, D30 & LTV:CAC (2026) — <https://appagent.com/blog/mobile-game-retention-benchmarks/>
+- **`[R0550]`** AppInstitute — App Store Fees 2026 — <https://appinstitute.com/app-store-fees/>
+- **`[R0551]`** https://appshunter.io/ios/compare-apps/480956504-6459581344/smash-cops-vs-art-of-rally — <https://appshunter.io/ios/compare-apps/480956504-6459581344/smash-cops-vs-art-of-rally>
+- **`[R0552]`** Internet Archive, 2016 — <https://archive.org/details/IGNITION_201606>
+- **`[R0553]`** https://archive.org/details/micro-machines-2 — <https://archive.org/details/micro-machines-2>
+- **`[R0554]`** Fuchs et al., 2021 — <https://arxiv.org/abs/2008.07971>
+- **`[R0555]`** https://arxiv.org/html/2203.01075v1 — <https://arxiv.org/html/2203.01075v1>
+- **`[R0556]`** https://arxiv.org/html/2207.07198v1 — <https://arxiv.org/html/2207.07198v1>
+- **`[R0557]`** Song et al., 2023 — <https://arxiv.org/html/2310.10943v2>
+- **`[R0558]`** Evans et al., 2024 — <https://arxiv.org/html/2402.18558v2>
+- **`[R0559]`** arXiv, 2026 — <https://arxiv.org/html/2610.35980>
+- **`[R0560]`** https://arxiv.org/html/2612.05164 — <https://arxiv.org/html/2612.05164>
+- **`[R0561]`** MeriStation, 2023 — <https://as.com/meristation/analisis/analisis-de-super-woden-gp-ii-una-oda-a-la-conduccion-isometrica-n/>
+- **`[R0562]`** BDTechTalks, 2021 — <https://bdtechtalks.com/2021/10/04/ea-reinforcement-learning-game-testing/>
+- **`[R0563]`** Black Screen Records, 2026 — <https://blackscreenrecords.com/products/horizon-chase-turbo>
+- **`[R0564]`** https://blog.amigaguru.com/retrospective-super-skidmarks/ — <https://blog.amigaguru.com/retrospective-super-skidmarks/>
+- **`[R0565]`** Photon Engine, Quantum 3, 2024 — <https://blog.photonengine.com/the-evolution-of-deterministic-multiplayer-photon-quantum-now-a-unity-verified-solution/>
+- **`[R0566]`** Playio — Mobile Game IPM & CPI Benchmarks (Oct 2026) — <https://blog.playio.co/ipm-benchmarks-mobile-games>
+- **`[R0567]`** Playio — What Steam Capsule Art Has to Do: 2026 Sizes and Valve's Rules (Oct 20, 2026) — <https://blog.playio.co/steam-capsule-art-wishlist-conversion>
+- **`[R0568]`** Bloody Disgusting, 2026 — <https://bloody-disgusting.com/video-games/3966500/death-rally-turns-30-looking-back-at-remedys-bloody-vehicular-combat-debut/>
+- **`[R0569]`** https://boxthislap.org/super-woden-gp-2-review/ — <https://boxthislap.org/super-woden-gp-2-review/>
+- **`[R0570]`** https://classicreload.com/slicks-n-slide.html — <https://classicreload.com/slicks-n-slide.html>
+- **`[R0571]`** CMS Scoop — Circuit Superstars: Nothing But Niche — A Review — <https://cms.colonialsd.org/story/~board/cms-scoop/post/circuit-superstars-nothing-but-niche-a-review>
+- **`[R0572]`** The Collection Chamber, 2015 — <https://collectionchamber.blogspot.com/2015/05/ignition.html>
+- **`[R0573]`** Complete XBOX — Super Woden GP 2 Review (2024) — <https://completexbox.co.uk/reviews/super-woden-gp-2-review/>
+- **`[R0574]`** https://conceptviz.app/blog/okabe-ito-palette-hex-codes-complete-reference — <https://conceptviz.app/blog/okabe-ito-palette-hex-codes-complete-reference>
+- **`[R0575]`** Confere Rock, 2023 — <https://confererock.com.br/rock-n-roll-racing-completa-30-anos-o-rock-no-super-nintendo/>
+- **`[R0576]`** Crowdin, 2026 — <https://crowdin.com/blog/game-localization>
+- **`[R0577]`** Cyberscore — Ignition Records — <https://cyberscore.me.uk/records?user_id=22270&games=1319&chartstatus=all>
+- **`[R0578]`** DarkZero, 2012 — <https://darkzero.co.uk/game-reviews/wrecked-revenge-revisited-xbox-360/>
+- **`[R0579]`** Dataintelo — Global Mobile Entertainment Market Report — <https://dataintelo.com/report/global-mobile-entertainment-market>
+- **`[R0580]`** Demozoo, 2021 — <https://demozoo.org/music/267408/>
+- **`[R0581]`** Designing Sound, 2012 — <https://designingsound.org/2012/01/18/procedural-audio-interview-with-andy-farnell/>
+- **`[R0582]`** Android Developers, 2026 — <https://developer.android.com/guide/app-bundle/faq>
+- **`[R0583]`** SDL Discourse, 2025 — <https://discourse.libsdl.org/t/announcing-the-sdl-3-official-release/57149>
+- **`[R0584]`** LibreCorsa Docs, 2026 — <https://docs.librecorsa.org/modding/>
+- **`[R0585]`** TMInterface Docs, 2024 — <https://donadigo.com/tminterface/>
+- **`[R0586]`** https://donadigo.com/tmtracknn — <https://donadigo.com/tmtracknn>
+- **`[R0587]`** https://donadigo.com/tmx1 — <https://donadigo.com/tmx1>
+- **`[R0588]`** Drawk — Store Payout Schedules & Commissions Across Steam, Epic, Consoles (Dec 2026) — <https://drawk.com/es/posts/store-payout-schedules-commissions-apple-google-steam-epic>
+- **`[R0589]`** Fries, 2017a — <https://edfries.wordpress.com/2017/06/14/fixing-gran-trak-10/>
+- **`[R0590]`** Fries, 2017b — <https://edfries.wordpress.com/2017/10/23/finding-the-first-videogame-rom/>
+- **`[R0591]`** https://en.namu.wiki/w/%EC%95%84%ED%8A%B8%20%EC%98%A4%EB%B8%8C%20%EB%9E%A0%EB%A6%AC — <https://en.namu.wiki/w/%EC%95%84%ED%8A%B8%20%EC%98%A4%EB%B8%8C%20%EB%9E%A0%EB%A6%AC>
+- **`[R0592]`** NamuWiki — Ignition (Game) — <https://en.namu.wiki/w/%EC%9D%B4%EA%B7%B8%EB%8B%88%EC%85%98(%EA%B2%8C%EC%9E%84>
+- **`[R0593]`** https://erikonarheim.com/posts/understanding-collision-constraint-solvers/ — <https://erikonarheim.com/posts/understanding-collision-constraint-solvers/>
+- **`[R0594]`** eShopperReviews, 2024 — <https://eshopperreviews.com/2024/06/06/new-star-gp-for-nintendo-switch-review/>
+- **`[R0595]`** https://evercade.co.uk/cartridges/codemasters-collection-1-cartridge/ — <https://evercade.co.uk/cartridges/codemasters-collection-1-cartridge/>
+- **`[R0596]`** https://explosionnetwork.com/circuit-superstars-review/ — <https://explosionnetwork.com/circuit-superstars-review/>
+- **`[R0597]`** Fonts In Use, 2023 — <https://fontsinuse.com/uses/49774/super-off-road-arcade-game>
+- **`[R0598]`** https://forum.generally-racers.com/viewtopic.php?t=1299 — <https://forum.generally-racers.com/viewtopic.php?t=1299>
+- **`[R0599]`** https://forum.generally-racers.com/viewtopic.php?t=142 — <https://forum.generally-racers.com/viewtopic.php?t=142>
+- **`[R0600]`** https://forum.generally-racers.com/viewtopic.php?t=1679 — <https://forum.generally-racers.com/viewtopic.php?t=1679>
+- **`[R0601]`** GeneRally International Forum — The Official Unofficial GeneRally FAQ v4.2 (2010) — <https://forum.generally-racers.com/viewtopic.php?t=236>
+- **`[R0602]`** https://forum.generally-racers.com/viewtopic.php?t=302 — <https://forum.generally-racers.com/viewtopic.php?t=302>
+- **`[R0603]`** https://forum.generally-racers.com/viewtopic.php?t=3387 — <https://forum.generally-racers.com/viewtopic.php?t=3387>
+- **`[R0604]`** GeneRally Forum, 2014 — <https://forum.generally-racers.com/viewtopic.php?t=3697>
+- **`[R0605]`** https://forum.generally-racers.com/viewtopic.php?t=450 — <https://forum.generally-racers.com/viewtopic.php?t=450>
+- **`[R0606]`** https://forum.generally-racers.com/viewtopic.php?t=5448 — <https://forum.generally-racers.com/viewtopic.php?t=5448>
+- **`[R0607]`** https://forum.generally-racers.com/viewtopic.php?t=5776 — <https://forum.generally-racers.com/viewtopic.php?t=5776>
+- **`[R0608]`** https://forum.generally-racers.com/viewtopic.php?t=733 — <https://forum.generally-racers.com/viewtopic.php?t=733>
+- **`[R0609]`** https://forum.generally-racers.com/viewtopic.php?t=886 — <https://forum.generally-racers.com/viewtopic.php?t=886>
+- **`[R0610]`** https://forza.net/news/in-the-garage-frr-discord-ama — <https://forza.net/news/in-the-garage-frr-discord-ama>
+- **`[R0611]`** Founden.ai — App Store vs Google Play Fees 2026 (Dec 2026) — <https://founden.ai/articles/app-store-vs-google-play-fees-2026-what-you-keep-per-sale>
+- **`[R0612]`** Funbox Media, 2024 — <https://funboxmedia.co.uk/super-woden-gp-podium-edition-ps5/>
+- **`[R0613]`** Futigo, 2026 — <https://futigo.io/insights/steam-generative-ai-disclosure-statistics-2026>
+- **`[R0614]`** https://gafferongames.com/post/deterministic_lockstep/ — <https://gafferongames.com/post/deterministic_lockstep/>
+- **`[R0615]`** https://gafferongames.com/post/fix_your_timestep/ — <https://gafferongames.com/post/fix_your_timestep/>
+- **`[R0616]`** https://gafferongames.com/post/floating_point_determinism/ — <https://gafferongames.com/post/floating_point_determinism/>
+- **`[R0617]`** https://gafferongames.com/post/snapshot_interpolation/ — <https://gafferongames.com/post/snapshot_interpolation/>
+- **`[R0618]`** https://gafferongames.com/post/state_synchronization/ — <https://gafferongames.com/post/state_synchronization/>
+- **`[R0619]`** Galaxy4Games — Mobile Game Retention Benchmarks 2026 (GA P50 Data) — <https://galaxy4games.com/en/knowledgebase/blog/mobile-game-retention-benchmarks-2026-d1-d7-d30-data-for-publishers>
+- **`[R0620]`** Game Accessibility Guidelines, Color — <https://gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-a-fixed-colour-alone/>
+- **`[R0621]`** Game Accessibility Guidelines, 2026 — <https://gameaccessibilityguidelines.com/full-list/>
+- **`[R0622]`** https://gameaccessibilityguidelines.com/use-an-easily-readable-default-font-size/ — <https://gameaccessibilityguidelines.com/use-an-easily-readable-default-font-size/>
+- **`[R0623]`** GameDesignerX, Thin Queues, 2026 — <https://gamedesignerx.com/blog/thin-queues-matchmaking-and-skill-rating-when-you-only-have-200-players-online>
+- **`[R0624]`** GameMarketer, 2026 — <https://gamemarketer.gg/game/926860-bloody-rally-show>
+- **`[R0625]`** GamerMatters, 2025 — <https://gamermatters.com/stampede-racing-royale-shutting-down-this-summer/>
+- **`[R0626]`** Games That I Play, 2019 — <https://gamesthatiplay.wordpress.com/2019/04/04/ivan-ironman-stewarts-super-off-road-nes-review/>
+- **`[R0627]`** Game World Observer — Steam Wishlist-to-Sales Ratio (GameDiscoverCo Dec 2024) — <https://gameworldobserver.com/2024/12/06/wishlist-to-sales-ratio-steam-gamediscoverco-benchmark>
+- **`[R0628]`** Arqade MK8DX Community Data, 2025 — <https://gaming.stackexchange.com/questions/410623/pull-chances-for-powerups-in-mario-kart-8-deluxe>
+- **`[R0629]`** https://gamingbolt.com/art-of-rally-interview-art-style-development-and-more — <https://gamingbolt.com/art-of-rally-interview-art-style-development-and-more>
+- **`[R0630]`** https://gamingbolt.com/horizon-chase-turbo-interview-recovering-the-retro-arcade-racer — <https://gamingbolt.com/horizon-chase-turbo-interview-recovering-the-retro-arcade-racer>
+- **`[R0631]`** GamingBolt interview — <https://gamingbolt.com/make-way-interview-vehicles-track-building-progression-and-more>
+- **`[R0632]`** https://gamingboulevard.com/2021/10/review-the-art-of-rally/ — <https://gamingboulevard.com/2021/10/review-the-art-of-rally/>
+- **`[R0633]`** Gaming Respawn, 2024 — <https://gamingrespawn.com/reviews/60776/super-woden-gp-ii-review/>
+- **`[R0634]`** GeneRally Official Site, 2023 — <https://gene-rally.com/>
+- **`[R0635]`** https://gene-rally.com/changelog/ — <https://gene-rally.com/changelog/>
+- **`[R0636]`** GeneRally Official History, 2023 — <https://gene-rally.com/history/>
+- **`[R0637]`** GeneRally Blog, 2014 — <https://gene-rally.com/update/2014/06/generally-2-ai-update/>
+- **`[R0638]`** https://gene-rally.com/update/2014/06/generally-2-on-kickstarter/ — <https://gene-rally.com/update/2014/06/generally-2-on-kickstarter/>
+- **`[R0639]`** https://gene-rally.com/update/2014/07/a-kickstarter-analysis/ — <https://gene-rally.com/update/2014/07/a-kickstarter-analysis/>
+- **`[R0640]`** GeneRally 2 Official Site, 2026 — <https://gene-rally2.com/>
+- **`[R0641]`** https://gene-rally2.com/blog/2022/12/track-editor-painting-tools/ — <https://gene-rally2.com/blog/2022/12/track-editor-painting-tools/>
+- **`[R0642]`** GeneRally 2 — Celebrating 1,000 Steam Workshop Tracks (Nov 2025) — <https://gene-rally2.com/blog/2025/11/celebrating-1000-tracks/>
+- **`[R0643]`** https://gene-rally2.com/patch-notes/ — <https://gene-rally2.com/patch-notes/>
+- **`[R0644]`** https://gene-rally2.com/press/ — <https://gene-rally2.com/press/>
+- **`[R0645]`** Gocdkeys/Steam snapshot, 2026 — <https://gocdkeys.com/buy-victory-heat-rally-pc-cd-key>
+- **`[R0646]`** https://godisageek.com/reviews/circuit-superstars-review/ — <https://godisageek.com/reviews/circuit-superstars-review/>
+- **`[R0647]`** https://godotshaders.com/shader/depth-based-tilt-shift/ — <https://godotshaders.com/shader/depth-based-tilt-shift/>
+- **`[R0648]`** Google Play Console — Google Play Pass Overview — <https://google.play/business/programs/googleplaypass/>
+- **`[R0649]`** Goood Games, 2026 — <https://goood.games/game/parking-garage-rally-circuit>
+- **`[R0650]`** Grishakof — How Much Do Mobile Games Make? Sensor Tower, Newzoo & Liftoff Data (Oct 22, 2026) — <https://grishakof.com/blog/en/guides/how-much-do-mobile-games-make/>
+- **`[R0651]`** Growththerapist — Mobile Game User Acquisition: What to Prove Before You Scale (2026) — <https://growththerapist.com/mobile-game-user-acquisition>
+- **`[R0652]`** guiguilegui, 2016 — <https://guiguilegui.wordpress.com/2016/11/16/rubber-banding-in-super-mario-kart/>
+- **`[R0653]`** Funsen, 2026 — <https://gz-funsen.com/steering-wheel-arcade-guide/>
+- **`[R0654]`** Hackaday, 2016 — <https://hackaday.com/2016/04/28/forty-year-old-arcade-game-reveals-secrets-of-robot-path-planning/>
+- **`[R0655]`** Twitch Help — DMCA & Copyright FAQs — <https://help.twitch.tv/s/article/dmca-and-copyright-faqs>
+- **`[R0656]`** https://higherplaingames.com/pc/circuit-superstars-top-gear-the-stig-challenge-dlc-review/ — <https://higherplaingames.com/pc/circuit-superstars-top-gear-the-stig-challenge-dlc-review/>
+- **`[R0657]`** https://higherplaingames.com/switch/art-of-rally-game-review/ — <https://higherplaingames.com/switch/art-of-rally-game-review/>
+- **`[R0658]`** Highway Forever — Arcade Survey: Super Sprint, Super Off Road & Indy Heat — <https://highwayforever.wordpress.com/category/arcade/>
+- **`[R0659]`** FHWA, 2012 — <https://highways.dot.gov/safety/other/visibility/fhwa-lighting-handbook-august-2012/3-vision-and-fundamental-concepts>
+- **`[R0660]`** DarkRula Media — <https://home.darkrulamedia.uk/gaming/parking-garage-rally-circuit-first-impressions/>
+- **`[R0661]`** Download.it, Horizon Chase — <https://horizon-chase.en.download.it/android>
+- **`[R0662]`** HowLongToBeat, 2026 — <https://howlongtobeat.com/game/16963>
+- **`[R0663]`** HowLongToBeat, n.d. — <https://howlongtobeat.com/game/7501/reviews/latest/1>
+- **`[R0664]`** https://hpwizard.com/tire-friction-coefficient.html — <https://hpwizard.com/tire-friction-coefficient.html>
+- **`[R0665]`** IEEE CoG, 2020 — <https://ieee-cog.org/2020/papers/paper_215.pdf>
+- **`[R0666]`** I Old Games — Review: Ignition (2019) — <https://iheartoldgames.wordpress.com/2019/08/09/review-ignition/>
+- **`[R0667]`** Circuit Superstars Tracks — Imgur Gallery (galeforce97, Oct 2021) — <https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy>
+- **`[R0668]`** IndiePump — How to Price an Indie Game on Steam in 2027 (Dec 16, 2026) — <https://indiepump.com/how-to-price-an-indie-game/>
+- **`[R0669]`** IsThereAnyDeal, 2026 — <https://isthereanydeal.com/game/new-star-gp/history/>
+- **`[R0670]`** https://jakubtomsu.github.io/posts/input_in_fixed_timestep/ — <https://jakubtomsu.github.io/posts/input_in_fixed_timestep/>
+- **`[R0671]`** https://jfly.uni-koeln.de/color/ — <https://jfly.uni-koeln.de/color/>
+- **`[R0672]`** https://joesiegler.blog/2020/11/my-story-of-3d-realms-apogee-part-iv/ — <https://joesiegler.blog/2020/11/my-story-of-3d-realms-apogee-part-iv/>
+- **`[R0673]`** https://jonnevaltonen.com/bio/ — <https://jonnevaltonen.com/bio/>
+- **`[R0674]`** jotd666 itch.io, 2026 — <https://jotd666.itch.io/supercars-2-aga>
+- **`[R0675]`** PLOS ONE, 2025 — <https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0321217>
+- **`[R0676]`** Jolt Physics Docs, 2026 — <https://jrouwe.github.io/JoltPhysics/>
+- **`[R0677]`** https://julian.togelius.com/Togelius2011Searchbased.pdf — <https://julian.togelius.com/Togelius2011Searchbased.pdf>
+- **`[R0678]`** Jumbo Jelly — Steam Revenue Calculator: Gross to Net Methodology (2026) — <https://jumbojelly.com/tools/steam-revenue-calculator/>
+- **`[R0679]`** https://kartphysics.com/docs/race-track — <https://kartphysics.com/docs/race-track>
+- **`[R0680]`** https://kidscancode.org/godot_recipes/4.x/2d/car_steering/ — <https://kidscancode.org/godot_recipes/4.x/2d/car_steering/>
+- **`[R0681]`** Knoef's PS5 Trophy Guide — <https://knoef.info/trophy-guides/ps5/super-woden-gp-2-trophy-guide/>
+- **`[R0682]`** Kotaku, 2010 — <https://kotaku.com/games/reckless-racing>
+- **`[R0683]`** KOTIK, 2026 — <https://kotiktech.eu/ignition-1997-seven-tracks-tiny-cars-big-chaos/>
+- **`[R0684]`** Liftoff — 2025 Casual Gaming Apps Report Highlights (Jul 2025) — <https://liftoff.ai/blog/highlights-2025-casual-gaming-apps-report/>
+- **`[R0685]`** Limited Run Games, 2025 — <https://limitedrungames.com/blogs/news/development-interview-with-randal-linden-and-john-linneman>
+- **`[R0686]`** https://lindenreidblog.com/2018/03/17/x-ray-shader-tutorial-in-unity/ — <https://lindenreidblog.com/2018/03/17/x-ray-shader-tutorial-in-unity/>
+- **`[R0687]`** Virgin Manual / Load64, 1990 — <https://load64.com/tapbank/C64/I/Ivan_%27Ironman%27_Stewart%27s_Super_Off_Road_%281990_Virgin%29_%5B6113%5D/Extras/Instructions.pdf>
+- **`[R0688]`** Lokalise, 2024 — <https://lokalise.com/blog/internationalization-vs-localization/>
+- **`[R0689]`** https://manual.gene-rally2.com/track-editor/gr1-importing/ — <https://manual.gene-rally2.com/track-editor/gr1-importing/>
+- **`[R0690]`** GR2 Manual, 2023 — <https://manual.gene-rally2.com/track-editor/tools/ai-lines/>
+- **`[R0691]`** Manuals+, NES Manual — <https://manuals.plus/m/571b9710cf2fc4b4a0747caa3c577e5bb588da70c88a99cb6a0eb9e17743081e>
+- **`[R0692]`** Manuals.plus Archive — <https://manuals.plus/m/f4392ab7436cde4e3b5b722152d2acccff05977e751de081f70812dcb9cd429a>
+- **`[R0693]`** https://markan.games/companies/2741-funselektor/ — <https://markan.games/companies/2741-funselektor/>
+- **`[R0694]`** https://markan.games/games/2104920-generally-2/ — <https://markan.games/games/2104920-generally-2/>
+- **`[R0695]`** Markan, 2026 — <https://markan.games/games/2217580-new-star-gp/>
+- **`[R0696]`** Markan Games — art of rally Sales & Revenue Estimate (2026) — <https://markan.games/games/550320-art-of-rally/>
+- **`[R0697]`** Mars Rally Championship, 2026 — <https://marsrallychampionship.com/blog/handbrake-turn-rally-games>
+- **`[R0698]`** Mars Rally Championship — Top-Down Racing Games Price & Status Comparison (Nov 18, 2026) — <https://marsrallychampionship.com/blog/top-down-racing-games>
+- **`[R0699]`** MCV, 2015 — <https://mcvuk.com/development-news/return-of-a-legend-rare-co-founder-tim-stamper-on-the-past-present-and-future/>
+- **`[R0700]`** https://media.gdcvault.com/gdc2018/presentations/Cone_Jared_It_Is_Rocket.pdf — <https://media.gdcvault.com/gdc2018/presentations/Cone_Jared_It_Is_Rocket.pdf>
+- **`[R0701]`** https://media.gdcvault.com/gdc2019/presentations/Young_Hamish_Vehicle_Physics_And.pdf — <https://media.gdcvault.com/gdc2019/presentations/Young_Hamish_Vehicle_Physics_And.pdf>
+- **`[R0702]`** Vogt, 2019 — <https://medium.com/@davogt/welcoming-players-into-data-wing-92c6587091ef>
+- **`[R0703]`** https://megadrivecodex.com/games/super-skidmarks/ — <https://megadrivecodex.com/games/super-skidmarks/>
+- **`[R0704]`** https://meteorbytestudios.com/deckrx/ — <https://meteorbytestudios.com/deckrx/>
+- **`[R0705]`** https://mightyprofessionalgaming.com/tutorials/physics-from-scratch.html — <https://mightyprofessionalgaming.com/tutorials/physics-from-scratch.html>
+- **`[R0706]`** Mario Kart World Records — Super Mario Kart 100cc Time Trials (mkwrs.com) — <https://mkwrs.com/smk/>
+- **`[R0707]`** MobileGamer.biz — Apple Arcade 'Unlikely to Be Profitable' Standalone (Mar 2025) — <https://mobilegamer.biz/apple-arcade-unlikely-to-be-profitable-as-standalone-service-says-report/>
+- **`[R0708]`** MobileGamer.biz — Around 60 Netflix Games Staff Affected (Oct 2026) — <https://mobilegamer.biz/around-60-netflix-games-staff-affected-amid-company-wide-layoffs/>
+- **`[R0709]`** MobileGamer.biz — Inside Apple Arcade (Again): Bonus Pool & Support (Jul 2024) — <https://mobilegamer.biz/inside-apple-arcade-again-late-payments-stonewalled-studios-terrible-tech-support-and-vision-pro-woes/>
+- **`[R0710]`** MobileGamer.biz — Inside Apple Arcade: Declining Payouts (Feb 2024) — <https://mobilegamer.biz/inside-apple-arcade-axed-games-declining-payouts-disillusioned-studios-and-an-uncertain-future/>
+- **`[R0711]`** MobileGamer.biz — Netflix to Close Night School & Moonloot (Aug 2026) — <https://mobilegamer.biz/netflix-to-close-la-studio-night-school-helsinkis-moonloot-and-cut-internal-game-teams/>
+- **`[R0712]`** MobileSyrup — Circuit Superstars Is a Welcome Addition to the Isometric Racing Genre (2021) — <https://mobilesyrup.com/2021/11/04/circuit-superstars-xbox-steam-review/>
+- **`[R0713]`** MyNintendoNews, 2017 — <https://mynintendonews.com/2017/04/22/hideki-konno-tadashi-sugiyama-talked-about-the-origins-of-the-snes-f-zero-title/>
+- **`[R0714]`** Naavik — The Future of Kids Gaming: Netflix Playground & Subscription Models (Aug 30, 2026) — <https://naavik.co/weekly-digest/the-future-of-kids-gaming/>
+- **`[R0715]`** NES Directory, n.d. — <https://nesdir.github.io/DD062F9C_USA.html>
+- **`[R0716]`** Hoz's 8-bit NES Quest, 2019 — <https://nesquest.blog/2019/07/04/r-c-pro-am/>
+- **`[R0717]`** Blizzard News, 2025 — <https://news.blizzard.com/article/23622602/rock-n-roll-racings-unmistakable-influence-on-the-blizzard-style>
+- **`[R0718]`** Blizzard News, 2021 — <https://news.blizzard.com/en-us/article/23658924/the-blizzard-arcade-collection-levels-up-two-more-games-new-features>
+- **`[R0719]`** Blizzard News — Game Pass, 2025 — <https://news.blizzard.com/en-us/article/24191046/the-blizzard-arcade-collection-is-now-available-on-game-pass>
+- **`[R0720]`** Nostalgia Central, 2026 — <https://nostalgiacentral.com/pop-culture/toys-games/sprint-series/>
+- **`[R0721]`** note.com, Nov 2023 — <https://note.com/maoh_moricchi/n/n9cff3336cad8?hl=en>
+- **`[R0722]`** https://nuhuo08.github.io/control/IV_KinematicMPC_jason.pdf — <https://nuhuo08.github.io/control/IV_KinematicMPC_jason.pdf>
+- **`[R0723]`** Chips and Cheese, 2023 — <https://old.chipsandcheese.com/2023/12/12/cortex-a57-nintendo-switchs-cpu/>
+- **`[R0724]`** https://opencritic.com/game/10188/art-of-rally — <https://opencritic.com/game/10188/art-of-rally>
+- **`[R0725]`** https://opencritic.com/game/12135/circuit-superstars — <https://opencritic.com/game/12135/circuit-superstars>
+- **`[R0726]`** OpenCritic — Super Woden GP 2 Reviews — <https://opencritic.com/game/15824/super-woden-gp-2>
+- **`[R0727]`** OpenCritic, 2024 — <https://opencritic.com/game/15824/super-woden-gp-2/reviews>
+- **`[R0728]`** OpenCritic, 2026 — <https://opencritic.com/game/15926/make-way>
+- **`[R0729]`** OpenCritic, 2026 — <https://opencritic.com/game/16423/new-star-gp>
+- **`[R0730]`** OpenCritic, 2024 — <https://opencritic.com/game/17427/victory-heat-rally>
+- **`[R0731]`** OpenRetro, 2026 — <https://openretro.org/amiga/nitro>
+- **`[R0732]`** OpenRetro, 2026 — <https://openretro.org/amiga/super-cars>
+- **`[R0733]`** PileCue, 2026 — <https://pilecue.com/games/hotshot-racing>
+- **`[R0734]`** Pixelated Audio, 2015 — <https://pixelatedaudio.com/horizon-chase-barry-leitch/>
+- **`[R0735]`** Plarium, 2026 — <https://plarium.com/en/blog/best-free-mobile-games/>
+- **`[R0736]`** https://player.gg/explore/search?developer=Acid+Software — <https://player.gg/explore/search?developer=Acid+Software>
+- **`[R0737]`** https://pmc.ncbi.nlm.nih.gov/articles/PMC10288216/ — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10288216/>
+- **`[R0738]`** https://pmc.ncbi.nlm.nih.gov/articles/PMC11522100/ — <https://pmc.ncbi.nlm.nih.gov/articles/PMC11522100/>
+- **`[R0739]`** https://pmc.ncbi.nlm.nih.gov/articles/PMC11618617/ — <https://pmc.ncbi.nlm.nih.gov/articles/PMC11618617/>
+- **`[R0740]`** https://pmc.ncbi.nlm.nih.gov/articles/PMC13008247/ — <https://pmc.ncbi.nlm.nih.gov/articles/PMC13008247/>
+- **`[R0741]`** PMC, 2016 — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4792708/>
+- **`[R0742]`** PortMaster Wiki — Super Off Road — <https://portmaster.games/port/?name=superoffroad>
+- **`[R0743]`** Square Enix Press — Circuit Superstars Launch Release (Oct 12, 2021) — <https://press.na.square-enix.com/START-YOUR-ENGINES-CIRCUIT-SUPERSTARS-FROM-SQUARE-ENIX-COLLECTIVE-IS-A>
+- **`[R0744]`** Prima Games, 2015 — <https://primagames.com/eguides/quantum-break-eguide/remedy-retrospective/death-ralley-to-max-payne>
+- **`[R0745]`** Nocash NES Specs, n.d. — <https://problemkaputt.de/everynes.htm>
+- **`[R0746]`** https://psxdatacenter.com/psx2/games2/SLES-52446.html — <https://psxdatacenter.com/psx2/games2/SLES-52446.html>
+- **`[R0747]`** Pure Dead Gaming, 2022 — <https://puredeadgaming.com/2022/02/22/circuit-superstars-review/>
+- **`[R0748]`** https://purplemotion.net/demoscene/ — <https://purplemotion.net/demoscene/>
+- **`[R0749]`** Christian Björklund Portfolio — <https://qaw.se/games.html>
+- **`[R0750]`** https://racetrackdesigner.com/fia-circuit-grades-explained.html — <https://racetrackdesigner.com/fia-circuit-grades-explained.html>
+- **`[R0751]`** RacingGames.gg, 2026 — <https://racinggames.gg/article/art-of-rallys-group-b-and-group-a-cars-and-the-real-ones-behind-them>
+- **`[R0752]`** https://racinggames.gg/article/circuit-superstars-review-a-beautiful-experience — <https://racinggames.gg/article/circuit-superstars-review-a-beautiful-experience>
+- **`[R0753]`** RacingGames.gg, 2022 — <https://racinggames.gg/article/circuit-superstars-spring-update-improves-physics-adds-new-cars-tracks-and-private-lobbies>
+- **`[R0754]`** RacingGames.gg, 2022 — <https://racinggames.gg/article/forza-horizon-5-adds-audio-features-requested-by-streamers>
+- **`[R0755]`** RacingGames.gg, 2024a — <https://racinggames.gg/article/new-star-gp-release-date-revealed>
+- **`[R0756]`** RacingGames.gg — New Star GP Review (2024) — <https://racinggames.gg/article/new-star-gp-review>
+- **`[R0757]`** Dawson, 2013 — <https://randomascii.wordpress.com/2013/07/16/floating-point-determinism/>
+- **`[R0758]`** Rapier Docs, 2026 — <https://rapier.rs/docs/user_guides/javascript/determinism/>
+- **`[R0759]`** Retro Archives, 2023 — <https://retroarchives.fr/super-sprint/>
+- **`[R0760]`** Retrolike.net, 2024 — <https://retrolike.net/2024/08/01/super-woden-2-gp-review-switch/>
+- **`[R0761]`** https://retronintendovault.wordpress.com/2018/03/23/rock-n-roll-racing-retro-review/ — <https://retronintendovault.wordpress.com/2018/03/23/rock-n-roll-racing-retro-review/>
+- **`[R0762]`** Retrovolve, 2014 — <https://retrovolve.com/video-review-super-off-road-arcade/>
+- **`[R0763]`** Retro XP, 2025 — <https://retroxp.beehiiv.com/p/xp-arcade-super-sprint>
+- **`[R0764]`** Savepoint Gaming — Classics Reign as Steam Replay 2026 Shows New Releases Share (Dec 22, 2026) — <https://savepointgaming.co/games/steam-replay-2026-new-releases-playtime/>
+- **`[R0765]`** SEGAbits, 2024 — <https://segabits.com/blog/2024/08/22/special-interview-with-tim-of-walaber-entertainment-creator-of-parking-garage-rally-circuit/>
+- **`[R0766]`** https://shmuplations.com/supermariokart/ — <https://shmuplations.com/supermariokart/>
+- **`[R0767]`** https://solhsa.com/dr_gdm.html — <https://solhsa.com/dr_gdm.html>
+- **`[R0768]`** Spillhistorie.no, 2025 — <https://spillhistorie.no/2025/07/31/maybe-we-should-do-an-updated-version/>
+- **`[R0769]`** Starchild Music, 2026 — <https://starchild.music/blog/why-does-game-music-speed-up-when-time-is-running-out>
+- **`[R0770]`** GeneRally Wiki (Fandom CDN) — Xupong Full-Track Diorama — <https://static.wikia.nocookie.net/gene-rally/images/0/04/Xupong.png>
+- **`[R0771]`** https://stiggyblog.wordpress.com/2010/09/21/retro-gaming-super-skidmarks-amiga-cd32/ — <https://stiggyblog.wordpress.com/2010/09/21/retro-gaming-super-skidmarks-amiga-cd32/>
+- **`[R0772]`** AlgoSyntax, 2026 — <https://store.algosyntax.com/blog/car-engine-sound-record-buy-or-synthesize/>
+- **`[R0773]`** StoryMode — Hazelight 50M Units Milestone (Apr 2026) — <https://storymodeinfo.substack.com/p/rockstar-hacked-again-a-barrage-of>
+- **`[R0774]`** https://superluigibros.com/super-mario-kart/ — <https://superluigibros.com/super-mario-kart/>
+- **`[R0775]`** SuperScale — Mobile Game CPI Explained (Liftoff / Singular Data) — <https://superscale.com/cpi-for-mobile-games>
+- **`[R0776]`** Google Play Console Help, 2026 — <https://support.google.com/googleplay/android-developer/answer/16954621?hl=en>
+- **`[R0777]`** Google Play Help, 2026 — <https://support.google.com/googleplay/android-developer/answer/9859372?hl=en>
+- **`[R0778]`** TaoGames, 2026 — <https://taogames.es/analisis/super-woden-rally-edge-la-jugabilidad-mas-satisfactoria/>
+- **`[R0779]`** Tenjin — Ad Monetization in Mobile Games Benchmark Report 2026 (Oct 2026) — <https://tenjin.com/blog/ad-mon-gaming-2026/>
+- **`[R0780]`** https://thenvm.org/games/micro-machines-v3/ — <https://thenvm.org/games/micro-machines-v3/>
+- **`[R0781]`** https://tomlooman.com/unreal-engine-outline-multi-color-post-process/ — <https://tomlooman.com/unreal-engine-outline-multi-color-post-process/>
+- **`[R0782]`** TouchArcade, 2012 — <https://toucharcade.com/2012/09/05/freebie-alert-drift-heavy-racer-reckless-racing-2-goes-free/>
+- **`[R0783]`** TouchArcade — 'Data Wing' Is a Ridiculously Stylish 2D Racer (2017) — <https://toucharcade.com/2017/06/09/data-wing-is-a-ridiculously-stylish-2d-racer-that-needs-beta-testers/>
+- **`[R0784]`** MyTracker — Soft Launch Mobile Game IAP Payer Acquisition Costs (2021) — <https://tracker.my.com/blog/all-you-need-to-know-about-how-to-soft-launch-a-game-app?lang=en>
+- **`[R0785]`** Tsugi Studio, 2022 — <https://tsugi-studio.com/blog/2022/05/19/from-engine-plug-in-to-fmod-studio/>
+- **`[R0786]`** TV Tropes, n.d. — <https://tvtropes.org/pmwiki/pmwiki.php/Main/RubberBandAI>
+- **`[R0787]`** TV Tropes, n.d. — <https://tvtropes.org/pmwiki/pmwiki.php/Main/WatchForRollingObjects>
+- **`[R0788]`** UKNESBoy, 2016 — <https://uknesboy.wordpress.com/tag/racing/>
+- **`[R0789]`** Unity, 2024 — <https://unity-technologies.github.io/ml-agents/>
+- **`[R0790]`** ux.center, 2026 — <https://ux.center/en/patterns/thumb-zone/>
+- **`[R0791]`** Vandal, 2023 — <https://vandal.elespanol.com/analisis/pc/super-woden-gp-2/128408>
+- **`[R0792]`** VFS, 2019 — <https://vfs.edu/press-room/2019/07/04/emerging-indie-developer-original-fire-games-opens-new-studio-hq-at-vancouver>
+- **`[R0793]`** VGMRips, 2022 — <https://vgmrips.net/packs/pack/rock-n-roll-racing-mega-drive-genesis>
+- **`[R0794]`** Video Chums — BlazeRush Review (2015) — <https://videochums.com/review/blazerush>
+- **`[R0795]`** https://vintagearcade.net/shop/arcade-games/super-off-road-arcade-game/ — <https://vintagearcade.net/shop/arcade-games/super-off-road-arcade-game/>
+- **`[R0796]`** Vinte / Praza.gal (Sep 2025) — <https://vinte.praza.gal/artigo/victor-justo-creador-de-videoxogos-poder-vivir-do-teu-hobby-e-o-sono-de-calquera-persoa>
+- **`[R0797]`** Voyager, 2026 — <https://voyager.so/blog/godot-vs-unity>
+- **`[R0798]`** WayTooManyGames, 2018 — <https://waytoomany.games/2018/05/15/review-horizon-chase-turbo-ps4/>
+- **`[R0799]`** WayTooManyGames, 2023 — <https://waytoomany.games/2023/09/19/review-horizon-chase-2/>
+- **`[R0800]`** https://web-archive.southampton.ac.uk/cogprints.org/5221/index.html — <https://web-archive.southampton.ac.uk/cogprints.org/5221/index.html>
+- **`[R0801]`** WHDLoad, 2021 — <https://whdload.de/games/SuperCars2.html>
+- **`[R0802]`** WN Hub / GameDiscoverCo — Heroes of Hammerwatch II 302K Units & 7.1% Refund Rate (Mar 12, 2025) — <https://wnhub.io/news/investment/item-47329>
+- **`[R0803]`** WN Hub — Gamalytic 41K Games Steam Report (Oct 2023) — <https://wnhub.io/news/other/item-42170>
+- **`[R0804]`** WN Hub — Steam Median Revenue Trends & Lowest-Earning Genres (Sep 2026) — <https://wnhub.io/news/stores-and-publishing/item-51948>
+- **`[R0805]`** https://worthplaying.com/article/2024/5/6/reviews/141875-pc-review-new-star-gp/ — <https://worthplaying.com/article/2024/5/6/reviews/141875-pc-review-new-star-gp/>
+- **`[R0806]`** 148Apps, 2010a — <https://www.148apps.com/news/handson-reckless-racing-polarbit/>
+- **`[R0807]`** 148Apps, 2012 — <https://www.148apps.com/racer/reckless-racing-2-review/>
+- **`[R0808]`** 148Apps, 2014 — <https://www.148apps.com/reckless-racing-3/reckless-racing-3/>
+- **`[R0809]`** 148Apps, 2010b — <https://www.148apps.com/reckless-racing/reckless-racing-review/>
+- **`[R0810]`** AlanWake.info — The Twentieth Anniversary of Death Rally (2016) — <https://www.alanwake.info/2016/09/6th-september-2016-retrospective.html>
+- **`[R0811]`** AmigaPD Interview — <https://www.amigapd.com/interview-andrew-morris.html>
+- **`[R0812]`** https://www.amigarealm.com/archives/agm/sskidmak.htm — <https://www.amigarealm.com/archives/agm/sskidmak.htm>
+- **`[R0813]`** Amiga Reviews — Super Cars 2 Contemporary Magazine Review Anthology (1991) — <https://www.amigareviews.leveluphost.com/superca2.htm>
+- **`[R0814]`** https://www.amigareviews.leveluphost.com/superskd.htm — <https://www.amigareviews.leveluphost.com/superskd.htm>
+- **`[R0815]`** AppBrain — Reckless Racing HD (iOS) — <https://www.appbrain.com/appstore/reckless-racing-hd/ios-386239683>
+- **`[R0816]`** Arcade History, 2026 — <https://www.arcade-history.com/game/2596/sprint-2>
+- **`[R0817]`** Arcade History, 2026 — <https://www.arcade-history.com/game/2761/super-sprint>
+- **`[R0818]`** Arcade History, 2026 — <https://www.arcade-history.com/game/3376/gran-trak-10>
+- **`[R0819]`** Arcade History, 2026 — <https://www.arcade-history.com/game/438/championship-sprint>
+- **`[R0820]`** Arcade Attack, 2019 — <https://www.arcadeattack.co.uk/a-return-to-super-cars/>
+- **`[R0821]`** https://www.arcadeattack.co.uk/codemasters/ — <https://www.arcadeattack.co.uk/codemasters/>
+- **`[R0822]`** https://www.arcarc.xmission.com/PDF_Arcade_Manuals_and_Schematics/Super%20Off%20Road.pdf — <https://www.arcarc.xmission.com/PDF_Arcade_Manuals_and_Schematics/Super%20Off%20Road.pdf>
+- **`[R0823]`** https://www.asawicki.info/Mirror/Car%20Physics%20for%20Games/Car%20Physics%20for%20Games.html — <https://www.asawicki.info/Mirror/Car%20Physics%20for%20Games/Car%20Physics%20for%20Games.html>
+- **`[R0824]`** Asohot — Mobile Game Retention Rate Benchmarks (Dec 2026) — <https://www.asohot.com/blog/mobile-game-retention-rate-strategies/>
+- **`[R0825]`** Atari Compendium, 2017 — <https://www.ataricompendium.com/archives/interviews/dennis_koble/interview_dennis_koble.html>
+- **`[R0826]`** Atari Legend, 2026 — <https://www.atarilegend.com/games/super-cars-2>
+- **`[R0827]`** AutoGuide, 2025 — <https://www.autoguide.com/auto/featured-articles/retro-gaming-the-shady-past-of-nes-super-sprint-44625676>
+- **`[R0828]`** Baker Donelson, 2026 — <https://www.bakerdonelson.com/supreme-court-denies-certiorari-in-thaler-v-perlmutter-ai-cannot-be-an-author-under-the-copyright-act>
+- **`[R0829]`** BBC Studios, 2021 — <https://www.bbcstudios.com/news/square-enix-collective-announce-circuit-superstars-partnership-with-bbc-studios-and-top-gear/>
+- **`[R0830]`** BOOM Library, 2026 — <https://www.boomlibrary.com/blog/the-car-engine-sound-primer-mike-caviezel/>
+- **`[R0831]`** https://www.brownmonster.co.uk/blog/category/rush_rally_origins/index.html — <https://www.brownmonster.co.uk/blog/category/rush_rally_origins/index.html>
+- **`[R0832]`** Business of Apps — Cost per Install (CPI) Rates (2025 Report) — <https://www.businessofapps.com/marketplace/user-acquisition/research/cost-per-install/>
+- **`[R0833]`** https://www.carsales.com.au/editorial/details/ios-racing-games-31275/ — <https://www.carsales.com.au/editorial/details/ios-racing-games-31275/>
+- **`[R0834]`** https://www.cgmagonline.com/review/game/death-rally/ — <https://www.cgmagonline.com/review/game/death-rally/>
+- **`[R0835]`** https://www.cheekycommodoregamer.co.uk/games/skidmarks/ — <https://www.cheekycommodoregamer.co.uk/games/skidmarks/>
+- **`[R0836]`** Cheeky Commodore Gamer, 2026 — <https://www.cheekycommodoregamer.co.uk/games/super-cars-2/>
+- **`[R0837]`** Clásicos Básicos, 2026 — <https://www.clasicosbasicos.org/en/juegos/carreras/ignition>
+- **`[R0838]`** CNET, 2010 — <https://www.cnet.com/tech/mobile/reckless-racing-my-favorite-iphone-racer-to-date/>
+- **`[R0839]`** U.S. Copyright Office, 2025 — <https://www.copyright.gov/newsnet/2025/1060.html>
+- **`[R0840]`** https://www.curiouschicken.com/ — <https://www.curiouschicken.com/>
+- **`[R0841]`** https://www.destructoid.com/reviews/review-death-rally/ — <https://www.destructoid.com/reviews/review-death-rally/>
+- **`[R0842]`** Destructoid MMWS, 2017 — <https://www.destructoid.com/reviews/review-micro-machines-world-series/>
+- **`[R0843]`** Digital Applied, 2026 — <https://www.digitalapplied.com/blog/mobile-app-marketing-statistics-2026-install-data>
+- **`[R0844]`** Digital Foundry, 2022 — <https://www.digitalfoundry.net/articles/digitalfoundry-2022-df-retro-the-motorstorm-saga-the-driving-festival-that-should-never-have-ended>
+- **`[R0845]`** https://www.dosdays.co.uk/topics/Games/game_drally.php — <https://www.dosdays.co.uk/topics/Games/game_drally.php>
+- **`[R0846]`** https://www.dualshockers.com/racing-game-hidden-gems/ — <https://www.dualshockers.com/racing-game-hidden-gems/>
+- **`[R0847]`** https://www.ea.com/games/it-takes-two/it-takes-two/features/itt-friends-pass — <https://www.ea.com/games/it-takes-two/it-takes-two/features/itt-friends-pass>
+- **`[R0848]`** Eastasiasoft, 2024 — <https://www.eastasiasoft.com/games/Super-Woden-GP-II>
+- **`[R0849]`** Eastasiasoft News, 2024 — <https://www.eastasiasoft.com/news/638/Funbox-Media-Ltd-announce-the-upcoming-physical-release-of-Super-Woden-GP-Podium-Edition>
+- **`[R0850]`** Eastasiasoft News, 2026 — <https://www.eastasiasoft.com/news/790/Arcade-racing-game-Super-Woden-Rally-Edge-out-now-for-consoles-worldwide>
+- **`[R0851]`** https://www.edy.es/dev/docs/pacejka-94-parameters-explained-a-comprehensive-guide/ — <https://www.edy.es/dev/docs/pacejka-94-parameters-explained-a-comprehensive-guide/>
+- **`[R0852]`** El Español / Treintayseis (Nov 2025) — <https://www.elespanol.com/treintayseis/economia/tecnologia/20251107/victor-justo-desarrollador-gallego-videojuegos-inventado-puede-dar-vuelta-tuerca/1003744001456_0.html>
+- **`[R0853]`** https://www.engadget.com/2010-10-24-reckless-racing-review-iphone.html — <https://www.engadget.com/2010-10-24-reckless-racing-review-iphone.html>
+- **`[R0854]`** https://www.engadget.com/2011-06-09-death-rally-recouped-remedys-dev-costs-in-three-days.html — <https://www.engadget.com/2011-06-09-death-rally-recouped-remedys-dev-costs-in-three-days.html>
+- **`[R0855]`** Engadget — Netflix Sells Spry Fox Back to Founders (Dec 2025) — <https://www.engadget.com/gaming/netflix-is-getting-rid-of-another-of-its-game-studios-by-selling-it-back-to-its-founders-203645232.html>
+- **`[R0856]`** https://www.engineeringtoolbox.com/tractive-effort-d_1783.html — <https://www.engineeringtoolbox.com/tractive-effort-d_1783.html>
+- **`[R0857]`** Eurogamer, 2021 — <https://www.eurogamer.net/acclaimed-top-down-racer-art-of-rally-comes-to-xbox-and-switch-and-next-week>
+- **`[R0858]`** Eurogamer, 2012c — <https://www.eurogamer.net/app-of-the-day-reckless-racing-2>
+- **`[R0859]`** Eurogamer, 2021 — <https://www.eurogamer.net/arcade-racers-are-having-another-moment-led-by-an-authentic-take-on-90s-f1>
+- **`[R0860]`** https://www.eurogamer.net/art-of-rally-review-a-slight-yet-stylish-take-on-off-road-driving — <https://www.eurogamer.net/art-of-rally-review-a-slight-yet-stylish-take-on-off-road-driving>
+- **`[R0861]`** https://www.eurogamer.net/death-rally-announced-for-pc — <https://www.eurogamer.net/death-rally-announced-for-pc>
+- **`[R0862]`** Eurogamer, 2025 — <https://www.eurogamer.net/fans-slam-the-alters-after-discovering-evidence-of-undisclosed-gen-ai-in-images-text-and-translation>
+- **`[R0863]`** Eurogamer, 2012b — <https://www.eurogamer.net/game-of-the-week-motorstorm-rc>
+- **`[R0864]`** Eurogamer — Love It or Hate It, It Sounds Like Mario Kart's Blue Shell Is Here to Stay (2017) — <https://www.eurogamer.net/love-it-or-hate-it-it-sounds-like-the-blue-shell-is-here-to-stay>
+- **`[R0865]`** Eurogamer's preview — <https://www.eurogamer.net/make-way-offers-fishtailing-horror-across-a-race-track-that-you-build-as-you-go>
+- **`[R0866]`** https://www.eurogamer.net/micro-machines-world-series-review — <https://www.eurogamer.net/micro-machines-world-series-review>
+- **`[R0867]`** Eurogamer — MotorStorm RC Review (2012) — <https://www.eurogamer.net/motorstorm-rc-review>
+- **`[R0868]`** Eurogamer FL News, 2005 — <https://www.eurogamer.net/news250105mashed>
+- **`[R0869]`** Eurogamer Demo, 2004 — <https://www.eurogamer.net/news270704mashed>
+- **`[R0870]`** Eurogamer FL Review, 2005 — <https://www.eurogamer.net/r-mashedfullyloaded-x>
+- **`[R0871]`** Eurogamer — Virtual Console Roundup: Motoroader (2007) — <https://www.eurogamer.net/r-virtualconsole-080607?page=3>
+- **`[R0872]`** Eurogamer Mashed, 2004 — <https://www.eurogamer.net/review-180604-mashed>
+- **`[R0873]`** Eurogamer — Just 10 Percent of Steam Playtime in 2026 Went to New Releases (Dec 20, 2026) — <https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime>
+- **`[R0874]`** Eurogamer, 2014 — <https://www.eurogamer.net/the-lost-vikings-is-now-free-on-battle-net>
+- **`[R0875]`** Eurogamer Toybox, 2014 — <https://www.eurogamer.net/toybox-turbos-review>
+- **`[R0876]`** Eurogamer, 2025 — <https://www.eurogamer.net/ubisoft-admits-ai-generated-loading-screen-slipped-through-into-final-build-of-anno-117-pax-romana>
+- **`[R0877]`** Eurogamer Wrecked Announce, 2011 — <https://www.eurogamer.net/wrecked-revenge-revisited-announced>
+- **`[R0878]`** Eurogamer Wrecked Date, 2012 — <https://www.eurogamer.net/wrecked-revenge-revisited-release-date-announced>
+- **`[R0879]`** Eurogamer Wrecked Review, 2012 — <https://www.eurogamer.net/wrecked-revenge-revisited-review>
+- **`[R0880]`** https://www.everythingamiga.com/2016/06/exclusive-interview-super-skidmarks.html — <https://www.everythingamiga.com/2016/06/exclusive-interview-super-skidmarks.html>
+- **`[R0881]`** ExxosForum — Super Cars II Decoded Atari ST Tilemap: Bagley Marsh (`SC2_5.PNG`) — <https://www.exxosforum.co.uk/forum/download/file.php?id=48712>
+- **`[R0882]`** `SC2ROUTE.PNG` — <https://www.exxosforum.co.uk/forum/download/file.php?id=48736>
+- **`[R0883]`** ExxosForum Thread `t=8736` — <https://www.exxosforum.co.uk/forum/viewtopic.php?t=8736>
+- **`[R0884]`** Fatherly, 2018 — <https://www.fatherly.com/play/greatest-rc-video-games-of-all-time>
+- **`[R0885]`** Forbes, 2020 — <https://www.forbes.com/sites/mattgardner1/2020/10/01/review-art-of-rally-is-a-beautiful-love-letter-to-classic-racing/>
+- **`[R0886]`** Forbes, 2024 — <https://www.forbes.com/sites/mattgardner1/2024/09/20/parking-garage-rally-circuit-review-2024s-best-arcade-racer/>
+- **`[R0887]`** Forbes, 2012 — <https://www.forbes.com/sites/terokuittinen/2012/02/01/how-to-create-a-1m-app-with-a-10k-marketing-budget/>
+- **`[R0888]`** Frontiers in Psychology, 2020 — <https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.604762/full>
+- **`[R0889]`** https://www.funselektor.com/ — <https://www.funselektor.com/>
+- **`[R0890]`** https://www.funselektor.com/about — <https://www.funselektor.com/about>
+- **`[R0891]`** https://www.gabrielgambetta.com/client-side-prediction-server-reconciliation.html — <https://www.gabrielgambetta.com/client-side-prediction-server-reconciliation.html>
+- **`[R0892]`** Tomlinson & Melder, 2013a — <https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter38_An_Architecture_Overview_for_AI_in_Racing_Games.pdf>
+- **`[R0893]`** Tomlinson & Melder, 2013b — <https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter39_Representing_and_Driving_a_Race_Track_for_AI_Controlled_Vehicles.pdf>
+- **`[R0894]`** Melder & Tomlinson, 2013 — <https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter40_Racing_Vehicle_Control_Systems_using_PID_Controllers.pdf>
+- **`[R0895]`** Fray, 2015 — <https://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter18_Context_Steering_Behavior-Driven_Steering_at_the_Macro_Scale.pdf>
+- **`[R0896]`** Game Developer — Baker, 2020 — <https://www.gamedeveloper.com/audio/deaf-accessibility-in-video-games>
+- **`[R0897]`** Game Developer, 2008 — <https://www.gamedeveloper.com/audio/ieza-a-framework-for-game-audio>
+- **`[R0898]`** Game Developer — Barry Leitch, 2015 — <https://www.gamedeveloper.com/audio/interviewing-veteran-composer-barry-leitch-part-i-sound-chips-from-zx-81-to-the-snes->
+- **`[R0899]`** Game Developer, 2014 — <https://www.gamedeveloper.com/business/-i-rock-n-roll-racing-i-i-the-lost-vikings-i-now-free-on-battle-net>
+- **`[R0900]`** Game Developer (2024) — <https://www.gamedeveloper.com/business/art-of-rally-developer-funselektor-has-made-some-employees-redundant>
+- **`[R0901]`** Game Developer, 2024 — <https://www.gamedeveloper.com/business/hooded-horse-co-founder-says-publishers-should-ditch-horrible-recoup-clauses-to-help-devs>
+- **`[R0902]`** https://www.gamedeveloper.com/business/the-history-of-atari-1971-1977 — <https://www.gamedeveloper.com/business/the-history-of-atari-1971-1977>
+- **`[R0903]`** Game Developer, 2026 — <https://www.gamedeveloper.com/business/valve-tweaks-and-clarifies-ai-disclosure-rules-for-steam>
+- **`[R0904]`** https://www.gamedeveloper.com/design/game-design-essentials-20-atari-games — <https://www.gamedeveloper.com/design/game-design-essentials-20-atari-games>
+- **`[R0905]`** Game Developer, 2019 — <https://www.gamedeveloper.com/design/more-than-meets-the-eye-the-secrets-of-dynamic-difficulty-adjustment>
+- **`[R0906]`** Game Developer, 2015 — <https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers>
+- **`[R0907]`** Adams, 2008 — <https://www.gamedeveloper.com/design/the-designer-s-notebook-difficulty-modes-and-dynamic-difficulty-adjustment>
+- **`[R0908]`** https://www.gamedeveloper.com/design/the-poor-man-s-3d-camera — <https://www.gamedeveloper.com/design/the-poor-man-s-3d-camera>
+- **`[R0909]`** Jimenez, 2009 — <https://www.gamedeveloper.com/design/the-pure-advantage-advanced-racing-game-ai>
+- **`[R0910]`** Game Developer — Ruskin, 2013 — <https://www.gamedeveloper.com/design/video-valve-s-system-for-creating-ai-driven-dynamic-dialog>
+- **`[R0911]`** https://www.gamedevs.org/uploads/latency-compensation-in-client-server-protocols.pdf — <https://www.gamedevs.org/uploads/latency-compensation-in-client-server-protocols.pdf>
+- **`[R0912]`** GameGeniusLab, 2026 — <https://www.gamegeniuslab.com/best-game-engines-indie-developers/>
+- **`[R0913]`** GameGrin (10/10) — <https://www.gamegrin.com/reviews/make-way-review/>
+- **`[R0914]`** https://www.gamegrin.com/reviews/micro-machines-world-series-review/ — <https://www.gamegrin.com/reviews/micro-machines-world-series-review/>
+- **`[R0915]`** GameGrin, 2016 — <https://www.gamegrin.com/reviews/table-top-racing-world-tour-review/>
+- **`[R0916]`** GAMES.CH, 2024 — <https://www.games.ch/super-woden-gp-2/test/review-lh9b/>
+- **`[R0917]`** https://www.gamesfreezer.co.uk/2023/07/circuit-superstars-nintendo-switch.html — <https://www.gamesfreezer.co.uk/2023/07/circuit-superstars-nintendo-switch.html>
+- **`[R0918]`** Games Freezer, 2024 — <https://www.gamesfreezer.co.uk/2024/08/super-woden-gp-ii-review-910-no-wooden.html>
+- **`[R0919]`** GamesIndustry.biz — A Closer Look at Raw Fury's Publisher Agreement (Jan 5, 2021) — <https://www.gamesindustry.biz/a-closer-look-at-raw-furys-publisher-agreement>
+- **`[R0920]`** GamesIndustry.biz, 2024 — <https://www.gamesindustry.biz/itchio-now-requires-creators-to-declare-if-their-work-uses-generative-ai>
+- **`[R0921]`** GamesIndustry.biz, 2010 — <https://www.gamesindustry.biz/reckless-racing-top-down-rally-game-released-for-android-powered-gadgets-and-iphone-ipad-too>
+- **`[R0922]`** GamesIndustry.biz — Valve Cancels February 2027's Steam Next Fest (Dec 1, 2026) — <https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes>
+- **`[R0923]`** GamesIndustry.biz, 2008 — <https://www.gamesindustry.biz/virtual-skipper-online-free-to-download-pc-sailing-based-on-the-trackmania-nations-model>
+- **`[R0924]`** GameSpew, 2021 — <https://www.gamespew.com/2021/10/art-of-rally-review/>
+- **`[R0925]`** GameSpew (8/10) — <https://www.gamespew.com/2023/12/make-way-review/>
+- **`[R0926]`** GameSpot — Empire Gets Mashed (2004) — <https://www.gamespot.com/articles/empire-gets-mashed/1100-6092434/>
+- **`[R0927]`** GameSpot, 2026 — <https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/>
+- **`[R0928]`** GameSpot — Xbox Clarifies Admission That Game Pass Cannibalizes Sales (Feb 2023) — <https://www.gamespot.com/articles/xbox-clarifies-its-own-admission-that-game-pass-cannibalizes-some-game-sales/1100-6511503/>
+- **`[R0929]`** https://www.gamespot.com/reviews/death-rally-review/1900-6391167/ — <https://www.gamespot.com/reviews/death-rally-review/1900-6391167/>
+- **`[R0930]`** GameSpot DTS, 2007 — <https://www.gamespot.com/reviews/drive-to-survive-review/1900-6164477/>
+- **`[R0931]`** https://www.gamespot.com/reviews/micro-machines-2-review/1900-2542540/ — <https://www.gamespot.com/reviews/micro-machines-2-review/1900-2542540/>
+- **`[R0932]`** GameSpot MMV3, 1998 — <https://www.gamespot.com/reviews/micro-machines-v3-review/1900-2548387/>
+- **`[R0933]`** GameSpot, 2003 — <https://www.gamespot.com/reviews/rock-n-roll-racing-review/1900-6030920/>
+- **`[R0934]`** Games Press, 2012 — <https://www.gamespress.com/A-Lot-Can-Happen-in-a-MotorStorm-Minute>
+- **`[R0935]`** Games Press, 2025 — <https://www.gamespress.com/Heading-Out---the-gritty-narrative-driven-racing-rogu-Crunching-Koalas>
+- **`[R0936]`** GamesPress — art of rally iOS Release Date Announcement (Dec 2023) — <https://www.gamespress.com/Indie-hit-art-of-rally-gets-new-release-date-on-iOS-January-18-2024>
+- **`[R0937]`** GamesPress — Indie hit 'art of rally' races to iOS (Jan 18, 2024) — <https://www.gamespress.com/Indie-hit-art-of-rally-races-to-iOS-today-from-the-developers-of-Absol>
+- **`[R0938]`** Games Press — Make Way Adds Free World Tour Update & Legends Pack DLC (May 14, 2026) — <https://www.gamespress.com/Make-Way-adds-more-chaos-with-massive-free-update-and-nostalgic-paid-D>
+- **`[R0939]`** https://www.gamespress.com/Make-Way-demo-smashes-into-Steam-Next-Fest — <https://www.gamespress.com/Make-Way-demo-smashes-into-Steam-Next-Fest>
+- **`[R0940]`** Games Press, 2025 — <https://www.gamespress.com/Make-Way-offers-up-the-joy-of-six-in-major-free-update>
+- **`[R0941]`** Games Press, 2009b — <https://www.gamespress.com/NEW-STAR-GP-ONLINE>
+- **`[R0942]`** Games Press, 2009a — <https://www.gamespress.com/NEW-STAR-GP-UPDATED>
+- **`[R0943]`** GamesRadar+, 2017 — <https://www.gamesradar.com/super-mario-kart-began-life-as-an-f-zero-multiplayer-prototype-reveals-retro-gamer-interview/>
+- **`[R0944]`** GamesRadar / Retro Gamer #228, 2022 — <https://www.gamesradar.com/the-latest-retro-gamer-outlines-how-pub-breaks-led-to-micro-machines-best-levels/>
+- **`[R0945]`** https://www.gamewatcher.com/interviews/mantis-burn-racing-interview/12697 — <https://www.gamewatcher.com/interviews/mantis-burn-racing-interview/12697>
+- **`[R0946]`** Gamezebo — DATA WING Review: Sheer Delight (2017) — <https://www.gamezebo.com/the-best/data-wing-review-sheer-delight/>
+- **`[R0947]`** https://www.gamingonlinux.com/2022/09/the-free-indonesia-update-for-art-of-rally-is-out-now/ — <https://www.gamingonlinux.com/2022/09/the-free-indonesia-update-for-art-of-rally-is-out-now/>
+- **`[R0948]`** GDC Vault, 2012 — <https://www.gdcvault.com/play/1015317/ai-driven-dynamic-dialog-through>
+- **`[R0949]`** https://www.gdcvault.com/play/1025295/Vehicle-Feel-Masterclass-Balancing-Arcade — <https://www.gdcvault.com/play/1025295/Vehicle-Feel-Masterclass-Balancing-Arcade>
+- **`[R0950]`** https://www.gematsu.com/games/parking-garage-rally-circuit-dx — <https://www.gematsu.com/games/parking-garage-rally-circuit-dx>
+- **`[R0951]`** God is a Geek (8.5/10) — <https://www.godisageek.com/reviews/make-way-review/>
+- **`[R0952]`** Gogglebob, 2021 — <https://www.gogglebob.com/2021/04/19/fgc-577-rock-n-roll-racing/>
+- **`[R0953]`** The Good Old Days, 2015 — <https://www.goodolddays.net/en/game/Ignition/>
+- **`[R0954]`** Sony/GT, 2022 — <https://www.gran-turismo.com/us/gran-turismo-sophy/project/>
+- **`[R0955]`** Grand View Research — Mobile Gaming Market Size Report 2025–2030 — <https://www.grandviewresearch.com/industry-analysis/mobile-games-market>
+- **`[R0956]`** https://www.grospixels.com/site/sprint.php — <https://www.grospixels.com/site/sprint.php>
+- **`[R0957]`** GTPlanet Community Thread, 2021 — <https://www.gtplanet.net/forum/threads/circuit-superstars-hits-steam-early-access-coming-to-consoles-later.398303/page-7>
+- **`[R0958]`** GTPlanet, 2004 — <https://www.gtplanet.net/forum/threads/looks-like-wall-riding-is-extinct-in-gt4.50417/>
+- **`[R0959]`** https://www.gtplanet.net/improve-maintain-good-sportsmanship-rating-gt-sport/ — <https://www.gtplanet.net/improve-maintain-good-sportsmanship-rating-gt-sport/>
+- **`[R0960]`** Hey Poor Player, 2024 — <https://www.heypoorplayer.com/2024/10/06/victory-heat-rally-review-pc/>
+- **`[R0961]`** Horror Geek Life, 2021 — <https://www.horrorgeeklife.com/2021/12/20/retro-amiga-a500-mini/>
+- **`[R0962]`** iDownloadBlog, 2014 — <https://www.idownloadblog.com/2014/10/08/reckless-racing-3-app-store/>
+- **`[R0963]`** https://www.iforce2d.net/b2dtut/top-down-car — <https://www.iforce2d.net/b2dtut/top-down-car>
+- **`[R0964]`** https://www.igcd.net/game.php?id=1000013210 — <https://www.igcd.net/game.php?id=1000013210>
+- **`[R0965]`** https://www.igcd.net/game.php?id=1000013286 — <https://www.igcd.net/game.php?id=1000013286>
+- **`[R0966]`** IGCD.net, 2026 — <https://www.igcd.net/game.php?id=1000016776>
+- **`[R0967]`** IGN MMV3, 1998 — <https://www.ign.com/articles/1998/01/10/micro-machines-v3-4>
+- **`[R0968]`** IGN MM64, 1999 — <https://www.ign.com/articles/1999/03/25/micro-machines-64-turbo>
+- **`[R0969]`** IGN, 2003 — <https://www.ign.com/articles/2003/06/12/rock-n-roll-racing>
+- **`[R0970]`** IGN, 2004 — <https://www.ign.com/articles/2004/01/28/midway-arcade-treasures-7>
+- **`[R0971]`** IGN MAT 3, 2005 — <https://www.ign.com/articles/2005/10/26/midway-arcade-treasures-3>
+- **`[R0972]`** IGN, 2010 — <https://www.ign.com/articles/2010/03/10/scrap-metal-review>
+- **`[R0973]`** IGN, 2010 — <https://www.ign.com/articles/2010/05/25/splitsecond-review>
+- **`[R0974]`** IGN, 2010 — <https://www.ign.com/articles/2010/10/21/reckless-racing-iphone-review>
+- **`[R0975]`** https://www.ign.com/articles/2011/04/01/death-rally-iphone-review — <https://www.ign.com/articles/2011/04/01/death-rally-iphone-review>
+- **`[R0976]`** IGN, 2012a — <https://www.ign.com/articles/2012/02/02/app-store-update-february-2>
+- **`[R0977]`** IGN, 2012b — <https://www.ign.com/articles/2012/02/20/motorstorm-rc-review>
+- **`[R0978]`** https://www.ign.com/articles/2012/03/27/wrecked-revenge-revisited-review — <https://www.ign.com/articles/2012/03/27/wrecked-revenge-revisited-review>
+- **`[R0979]`** IGN Origins, 2012 — <https://www.ign.com/articles/2012/11/14/midway-arcade-origins-review>
+- **`[R0980]`** https://www.ign.com/articles/2013/02/28/real-racing-3-review — <https://www.ign.com/articles/2013/02/28/real-racing-3-review>
+- **`[R0981]`** IGN MMWS Feature, 2017 — <https://www.ign.com/articles/2017/05/08/micro-machines-world-series-the-resurrection-of-racing-royalty>
+- **`[R0982]`** IGN, 2023 — <https://www.ign.com/articles/mario-kart-8-update-30-removes-controversial-bagging-strategy-after-nearly-a-decade>
+- **`[R0983]`** https://www.ign.com/articles/mario-kart-world-update-to-add-classic-tracks-for-free-later-today — <https://www.ign.com/articles/mario-kart-world-update-to-add-classic-tracks-for-free-later-today>
+- **`[R0984]`** IGN — The Best Racing Games of All Time (Mashed / Micro Machines lineage) — <https://www.ign.com/articles/the-best-racing-games-of-all-time>
+- **`[R0985]`** IGN User Reviews, n.d. — <https://www.ign.com/games/rc-pro-am/user-reviews>
+- **`[R0986]`** IGN Wiki, 2013e — <https://www.ign.com/wikis/motorstorm-rc/Apocalypse>
+- **`[R0987]`** IGN Wiki, 2013d — <https://www.ign.com/wikis/motorstorm-rc/Arctic_Edge>
+- **`[R0988]`** IGN Wiki, 2013a — <https://www.ign.com/wikis/motorstorm-rc/Events>
+- **`[R0989]`** IGN Wiki, 2013b — <https://www.ign.com/wikis/motorstorm-rc/Monument_Valley>
+- **`[R0990]`** IGN Wiki, 2013c — <https://www.ign.com/wikis/motorstorm-rc/Pacific_Rift>
+- **`[R0991]`** IGN Rare Replay Wiki, 2015 — <https://www.ign.com/wikis/rare-replay-collection/R._C._Pro-Am>
+- **`[R0992]`** Immutable — Game Analytics for Indie Developers: 2026 Guide — <https://www.immutable.com/guides/game-analytics-for-indie-developers>
+- **`[R0993]`** Indie Retro News, 2023 — <https://www.indieretronews.com/2023/03/supercars-2-aga-rebuilt-adapted-to.html>
+- **`[R0994]`** https://www.innovecsgames.com/blog/cross-platform-game-development/ — <https://www.innovecsgames.com/blog/cross-platform-game-development/>
+- **`[R0995]`** Innovecs Games, 2026 — <https://www.innovecsgames.com/blog/indie-game-development-cost/>
+- **`[R0996]`** Innovecs Games, 2026 — <https://www.innovecsgames.com/blog/unity-game-development-cost/>
+- **`[R0997]`** Instructables, 2023 — <https://www.instructables.com/CoinOp-Connect-Multi-Arcade-Cabinet-Control-Interf/>
+- **`[R0998]`** https://www.iracing.com/iracing-101-incident-points/ — <https://www.iracing.com/iracing-101-incident-points/>
+- **`[R0999]`** iRacing, 2024 — <https://www.iracing.com/iracing-and-original-fire-games-sign-exclusive-developing-and-publishing-partnership/>
+- **`[R1000]`** https://www.iracing.com/road-new-damage/ — <https://www.iracing.com/road-new-damage/>
+- **`[R1001]`** https://www.jalopnik.com/how-a-small-change-in-camera-angle-completely-transform-1849152549/ — <https://www.jalopnik.com/how-a-small-change-in-camera-angle-completely-transform-1849152549/>
+- **`[R1002]`** Joystuck, 2025 — <https://www.joystuck.co.uk/blog/super-skidmarks-an-amiga-classic-with-a-comedic-twist-on-racing>
+- **`[R1003]`** Kultboy, n.d. — <https://www.kultboy.com/testbericht-uebersicht/4945/>
+- **`[R1004]`** Letem svetem Applem, 2026 — <https://www.letemsvetemapplem.eu/en/2026/03/29/hra-ignition/>
+- **`[R1005]`** https://www.lifeisxbox.eu/review-circuit-superstars/ — <https://www.lifeisxbox.eu/review-circuit-superstars/>
+- **`[R1006]`** LynxByte Games, 2026 — <https://www.lynxbytegames.com/blog/switch-memory-budgets-in-numbers>
+- **`[R1007]`** MacTrast — Review: Reckless Racing 2 (2012) — <https://www.mactrast.com/2012/02/review-reckless-racing-2-pocket-racing-at-its-finest/>
+- **`[R1008]`** https://www.mathworks.com/help/sdl/ref/tiremagicformula.html — <https://www.mathworks.com/help/sdl/ref/tiremagicformula.html>
+- **`[R1009]`** https://www.mdpi.com/2076-3417/14/10/4012 — <https://www.mdpi.com/2076-3417/14/10/4012>
+- **`[R1010]`** Mental Health Gaming, 2023 — <https://www.mentalhealthgaming.com/super-woden-gp-2/>
+- **`[R1011]`** Pixelbite, Metacritic — <https://www.metacritic.com/company/pixelbite/>
+- **`[R1012]`** Metacritic, 2020 — <https://www.metacritic.com/game/absolute-drift/>
+- **`[R1013]`** https://www.metacritic.com/game/art-of-rally/ — <https://www.metacritic.com/game/art-of-rally/>
+- **`[R1014]`** Metacritic, 2021 — <https://www.metacritic.com/game/bloody-rally-show/>
+- **`[R1015]`** https://www.metacritic.com/game/circuit-superstars/ — <https://www.metacritic.com/game/circuit-superstars/>
+- **`[R1016]`** Metacritic, 2020 — <https://www.metacritic.com/game/hotshot-racing/>
+- **`[R1017]`** https://www.metacritic.com/game/make-way/ — <https://www.metacritic.com/game/make-way/>
+- **`[R1018]`** Metacritic, 2017 — <https://www.metacritic.com/game/mantis-burn-racing/>
+- **`[R1019]`** Metacritic, 2020 — <https://www.metacritic.com/game/mini-motor-racing-x/>
+- **`[R1020]`** MotorStorm RC, Metacritic — <https://www.metacritic.com/game/motorstorm-rc/>
+- **`[R1021]`** https://www.metacritic.com/game/new-star-gp/ — <https://www.metacritic.com/game/new-star-gp/>
+- **`[R1022]`** Metacritic, 2012 — <https://www.metacritic.com/game/reckless-racing-2/>
+- **`[R1023]`** Metacritic, 2014 — <https://www.metacritic.com/game/reckless-racing-3/>
+- **`[R1024]`** Metacritic, 2010 — <https://www.metacritic.com/game/reckless-racing/>
+- **`[R1025]`** https://www.metacritic.com/game/rush-rally-origins/ — <https://www.metacritic.com/game/rush-rally-origins/>
+- **`[R1026]`** Metacritic, 2010 — <https://www.metacritic.com/game/scrap-metal/>
+- **`[R1027]`** Metacritic, 2024 — <https://www.metacritic.com/game/super-woden-gp-ii/>
+- **`[R1028]`** Metacritic, 2016 — <https://www.metacritic.com/game/table-top-racing-world-tour/>
+- **`[R1029]`** Metacritic, 2012 — <https://www.metacritic.com/game/wrecked-revenge-revisited/user-reviews/>
+- **`[R1030]`** Microsoft Applied Sciences — <https://www.microsoft.com/applied-sciences/projects/anti-ghosting-demo>
+- **`[R1031]`** The Strong, 2019 — <https://www.museumofplay.org/blog/2019-class-of-the-world-video-game-hall-of-fame/>
+- **`[R1032]`** https://www.nettosgameroom.com/2024/09/victory-heat-rally-interview-with.html — <https://www.nettosgameroom.com/2024/09/victory-heat-rally-interview-with.html>
+- **`[R1033]`** New Star Games, 2025 — <https://www.newstargames.com/post/12-mar-2025-it-s-go-go-go-for-new-star-gp-on-mobile>
+- **`[R1034]`** Nintendo Life, 2026 — <https://www.nintendolife.com/features/the-master-of-multiplayer-finally-playing-n64s-only-8-player-game>
+- **`[R1035]`** Nintendo Life, 2024a — <https://www.nintendolife.com/features/werve-tried-to-do-something-very-different-rivalry-and-drama-in-arcade-racer-new-star-gp>
+- **`[R1036]`** https://www.nintendolife.com/games/nintendo-switch/circuit_superstars — <https://www.nintendolife.com/games/nintendo-switch/circuit_superstars>
+- **`[R1037]`** Nintendo Life, 2024 — <https://www.nintendolife.com/games/switch-eshop/super_woden_gp_ii>
+- **`[R1038]`** Nintendo Life / Time Extension, 2014/2022 — <https://www.nintendolife.com/news/2014/02/month_of_kong_the_making_of_diddy_kong_racing>
+- **`[R1039]`** Nintendo Life, 2014 — <https://www.nintendolife.com/news/2014/03/super_mario_kart_action_replay_code_discovered_which_grants_access_to_cpu_weapons>
+- **`[R1040]`** Nintendo Life — PSA, 2021 — <https://www.nintendolife.com/news/2021/02/psa_turn_off_the_music_in_rock_n_roll_racing_if_you_stream_the_blizzard_arcade_collection_online>
+- **`[R1041]`** Nintendo Life, 2023 — <https://www.nintendolife.com/news/2023/06/make-way-is-a-micro-machines-inspired-racer-where-you-build-your-own-tracks>
+- **`[R1042]`** Nintendo Life, 2025 — <https://www.nintendolife.com/news/2025/05/switch-eshop-racer-new-star-gp-unlocks-frame-rate-ahead-of-switch-2s-launch>
+- **`[R1043]`** Nintendo Life — Horizon Chase Turbo Being Delisted From Switch eShop (Mar 24, 2026) — <https://www.nintendolife.com/news/2026/03/acclaimed-arcade-racer-horizon-chase-turbo-being-delisted-from-switch-eshop>
+- **`[R1044]`** Nintendo Life, 2009 — <https://www.nintendolife.com/reviews/2009/09/midway_arcade_treasures_retro>
+- **`[R1045]`** Nintendo Life, 2009 — <https://www.nintendolife.com/reviews/snes/rock_n_roll_racing>
+- **`[R1046]`** https://www.nintendolife.com/reviews/switch-eshop/art_of_rally — <https://www.nintendolife.com/reviews/switch-eshop/art_of_rally>
+- **`[R1047]`** Nintendo Life — BAC, 2021 — <https://www.nintendolife.com/reviews/switch-eshop/blizzard_arcade_collection>
+- **`[R1048]`** Nintendo Life, 2024 — <https://www.nintendolife.com/reviews/switch-eshop/neosprint>
+- **`[R1049]`** https://www.nintendolife.com/reviews/switch-eshop/new-star-gp — <https://www.nintendolife.com/reviews/switch-eshop/new-star-gp>
+- **`[R1050]`** https://www.nintendolife.com/reviews/switch-eshop/victory-heat-rally — <https://www.nintendolife.com/reviews/switch-eshop/victory-heat-rally>
+- **`[R1051]`** https://www.nngroup.com/articles/participation-inequality/ — <https://www.nngroup.com/articles/participation-inequality/>
+- **`[R1052]`** https://www.nostalgianerd.com/skidmarks-amiga-review/ — <https://www.nostalgianerd.com/skidmarks-amiga-review/>
+- **`[R1053]`** Notebookcheck, 2025 — <https://www.notebookcheck.net/Epic-Games-Store-reveals-new-free-game-giveaway-plans-to-end-August-2025-with-time-to-spare.1093365.0.html>
+- **`[R1054]`** NRG, 2026 — <https://www.nrgmr.com/our-thinking/gaming/gamers-are-warming-to-ai-just-as-long-as-its-not-in-the-drivers-seat/>
+- **`[R1055]`** OldGame.cz, 2026 — <https://www.oldgame.cz/en/ignition>
+- **`[R1056]`** https://www.oldschoolgamermagazine.com/micro-machines-pocket-sized-racing/ — <https://www.oldschoolgamermagazine.com/micro-machines-pocket-sized-racing/>
+- **`[R1057]`** ORD, 2021 — <https://www.onlineracedriver.com/2021/12/19/circuit-superstars-winter-patch-adds-a-new-car-and-track/>
+- **`[R1058]`** OnlineRaceDriver, 2023 — <https://www.onlineracedriver.com/2023/11/10/art-of-rally-australia-dlc-due-out-on-november-16th-2023/>
+- **`[R1059]`** https://www.onlineracedriver.com/2023/11/13/super-woden-gp-2-is-released-on-steam/ — <https://www.onlineracedriver.com/2023/11/13/super-woden-gp-2-is-released-on-steam/>
+- **`[R1060]`** OnlineRaceDriver, 2024 — <https://www.onlineracedriver.com/2024/04/30/stampede-racing-royale-will-be-available-in-summer-2024/>
+- **`[R1061]`** OnlineRaceDriver, 2024 — <https://www.onlineracedriver.com/2024/06/05/new-star-gp-adds-a-hot-lap-game-mode/>
+- **`[R1062]`** OnlineRaceDriver — Stampede: Racing Royale Will Close Down (Mar 13, 2025) — <https://www.onlineracedriver.com/2025/03/13/stampede-racing-royale-will-close-down-in-summer-2025/>
+- **`[R1063]`** OnlineRaceDriver — Toybox Turbos Has Been Delisted From Digital Storefronts (Mar 16, 2025) — <https://www.onlineracedriver.com/2025/03/16/toybox-turbos-has-been-delisted-from-digital-storefronts/>
+- **`[R1064]`** Operation Sports — art of rally PlayStation Release & Launch Content (Sep 27, 2021) — <https://www.operationsports.com/art-of-rally-coming-to-playstation-4-playstation-5-on-october-6/>
+- **`[R1065]`** Operation Sports, 2026 — <https://www.operationsports.com/art-of-rally-expeditions-mudrunner-and-ridge-racer-coming-to-ps-plus-extra-and-premium-tomorrow/>
+- **`[R1066]`** Operation Sports, 2024 — <https://www.operationsports.com/new-star-gp-review-old-school-arcade-fun/>
+- **`[R1067]`** Operation Sports, 2026 — <https://www.operationsports.com/new-star-gp-update-makes-championship-mode-free-on-ios-and-android/>
+- **`[R1068]`** https://www.originalfiregames.com/ — <https://www.originalfiregames.com/>
+- **`[R1069]`** https://www.overtake.gg/news/2023-racedepartment-overtake-awards-presenting-your-winners.1785/ — <https://www.overtake.gg/news/2023-racedepartment-overtake-awards-presenting-your-winners.1785/>
+- **`[R1070]`** https://www.overtake.gg/news/3-automotive-games-to-fight-sim-racing-burnout.2408/ — <https://www.overtake.gg/news/3-automotive-games-to-fight-sim-racing-burnout.2408/>
+- **`[R1071]`** https://www.overtake.gg/news/after-iracing-arcades-launch-revisting-circuit-superstars.4244/ — <https://www.overtake.gg/news/after-iracing-arcades-launch-revisting-circuit-superstars.4244/>
+- **`[R1072]`** https://www.overtake.gg/news/circuit-superstars-review.242/ — <https://www.overtake.gg/news/circuit-superstars-review.242/>
+- **`[R1073]`** OverTake.gg — Formula Legends Review: Oozing With Charm vs. Untapped Potential (2025) — <https://www.overtake.gg/news/formula-legends-review-oozing-with-charm-vs-untapped-potential.3644/>
+- **`[R1074]`** https://www.overtake.gg/news/generally-2-drift-car-track-arrive-in-cherry-blossom-update.2082/ — <https://www.overtake.gg/news/generally-2-drift-car-track-arrive-in-cherry-blossom-update.2082/>
+- **`[R1075]`** OverTake.gg — iRacing Arcade Review: Solid, But Not Very Deep, Page 1 (2026) — <https://www.overtake.gg/news/iracing-arcade-a-solid-arcade-racer-with-less-depth-than-expected.4219/>
+- **`[R1076]`** OverTake.gg — iRacing Arcade Review: Solid, But Not Very Deep, Page 2 (2026) — <https://www.overtake.gg/news/iracing-arcade-a-solid-arcade-racer-with-less-depth-than-expected.4219/?page=2>
+- **`[R1077]`** https://www.overtake.gg/news/original-fire-games-scales-back-studio-after-seven-years.4927/ — <https://www.overtake.gg/news/original-fire-games-scales-back-studio-after-seven-years.4927/>
+- **`[R1078]`** OverTake.gg developer interview — <https://www.overtake.gg/news/shared-passion-and-excitement-for-the-progress-of-generally-2-interview-with-james-burgess.1100/page/console-versions-vr.210/>
+- **`[R1079]`** OverTake.gg, 2023 — <https://www.overtake.gg/news/super-woden-gp-2-gran-turismo-meets-circuit-superstars.1489/>
+- **`[R1080]`** https://www.overtake.gg/threads/generally-2.186778/ — <https://www.overtake.gg/threads/generally-2.186778/>
+- **`[R1081]`** PC Gamer — Art of Rally Is a Stylized Racing Game From the Maker of Absolute Drift (2019) — <https://www.pcgamer.com/art-of-rally-is-a-stylized-racing-game-from-the-maker-of-absolute-drift/>
+- **`[R1082]`** https://www.pcgamer.com/circuit-superstars-review/ — <https://www.pcgamer.com/circuit-superstars-review/>
+- **`[R1083]`** PC Gamer — Horizon Chase Turbo Is Being Delisted in June (Mar 25, 2026) — <https://www.pcgamer.com/games/racing/horizon-chase-turbo-a-great-arcade-racer-with-no-online-functionality-or-licensed-vehicles-is-being-delisted-in-june/>
+- **`[R1084]`** PC Gamer, PGRC, 2024 — <https://www.pcgamer.com/games/racing/parking-garage-rally-circuit-is-a-tightly-designed-shot-of-drifting-ps1-era-graphics-and-ska-music-straight-to-the-veins/>
+- **`[R1085]`** PC Gamer (2025) — <https://www.pcgamer.com/games/racing/real-life-rally-racing-is-dying-and-triple-a-rally-games-are-dead-but-the-sports-gotten-a-second-life-thanks-to-these-excellent-indie-racers/>
+- **`[R1086]`** PC Gamer, 2025b — <https://www.pcgamer.com/games/racing/the-new-off-road-exploration-game-from-the-makers-of-art-of-rally-looks-like-mudrunner-meets-firewatch-and-i-cant-wait-to-get-behind-the-wheel/>
+- **`[R1087]`** PCMag — Microsoft Reduces Its PC Game Sales Cut From 30% to 12% (Apr 2021) — <https://www.pcmag.com/news/microsoft-reduces-its-pc-game-sales-cut-from-30-to-12>
+- **`[R1088]`** https://www.pelicanparts.com/techarticles/physics_racing/part1.htm — <https://www.pelicanparts.com/techarticles/physics_racing/part1.htm>
+- **`[R1089]`** PixelatedArcade, 2026 — <https://www.pixelatedarcade.com/games/super-sprint/techspecs>
+- **`[R1090]`** Pixelbite, 2014a — <https://www.pixelbite.se/category/reckless-racing-3/page/2/>
+- **`[R1091]`** Pixelbite, 2014b — <https://www.pixelbite.se/landing-page/blog/page/10/>
+- **`[R1092]`** Pixelbite, 2026a — <https://www.pixelbite.se/more-games/reckless-racing-2/>
+- **`[R1093]`** Pixelbite, 2026b — <https://www.pixelbite.se/more-games/reckless-racing-3-2/>
+- **`[R1094]`** https://www.pixelbite.se/more-games/reckless-racing/ — <https://www.pixelbite.se/more-games/reckless-racing/>
+- **`[R1095]`** https://www.playstationtrophies.org/game/motorstorm-rc/guide/ — <https://www.playstationtrophies.org/game/motorstorm-rc/guide/>
+- **`[R1096]`** PST `rc-champion` — <https://www.playstationtrophies.org/game/motorstorm-rc/trophy/43421-rc-champion.html>
+- **`[R1097]`** PocketGamer.biz — Horizon Chase Hits 50 Million Downloads (Aug 21, 2020) — <https://www.pocketgamer.biz/horizon-chase-50-million-downloads/>
+- **`[R1098]`** PocketGamer.biz — MotorStorm: RC Clocking Up 19 Downloads Every Minute (Apr 2012) — <https://www.pocketgamer.biz/motorstorm-rc-clocking-up-19-downloads-every-minute/>
+- **`[R1099]`** https://www.pocketgamer.com/death-rally/review/ — <https://www.pocketgamer.com/death-rally/review/>
+- **`[R1100]`** Pocket Gamer, 2015 — <https://www.pocketgamer.com/horizon-chase-world-tour/horizon-chase-brings-back-the-childhood-glee-of-arcade-racing/>
+- **`[R1101]`** Pocket Gamer, 2022 — <https://www.pocketgamer.com/hot-lap-league-racing-mania/official-launch-android-ios/>
+- **`[R1102]`** Pocket Gamer, 2025 — <https://www.pocketgamer.com/new-star-gp-mobile/out-now/>
+- **`[R1103]`** Pocket Gamer, 2012a — <https://www.pocketgamer.com/reckless-racing-2/reckless-racing-2-swerves-onto-ios-from-midnight-tonight/>
+- **`[R1104]`** https://www.pocketgamer.com/reckless-racing-2/review/ — <https://www.pocketgamer.com/reckless-racing-2/review/>
+- **`[R1105]`** Pocket Gamer, 2014a — <https://www.pocketgamer.com/reckless-racing-3/out-at-midnight-reckless-racing-3-is-a-dirt-splattered-arcade-racer-for-ipad-and/>
+- **`[R1106]`** Pocket Gamer, 2014b — <https://www.pocketgamer.com/reckless-racing-3/review/>
+- **`[R1107]`** Pocket Gamer, 2014c — <https://www.pocketgamer.com/reckless-racing-3/slick-racer-reckless-racing-3-has-been-discounted-for-the-first-time-on-ios-and/>
+- **`[R1108]`** https://www.pocketgamer.com/reckless-racing/eas-top-down-reckless-racing-coming-to-iphone-ipad/ — <https://www.pocketgamer.com/reckless-racing/eas-top-down-reckless-racing-coming-to-iphone-ipad/>
+- **`[R1109]`** Pocket Gamer, 2010 — <https://www.pocketgamer.com/reckless-racing/hands-on-with-reckless-racing-for-the-iphone-and-ipad/>
+- **`[R1110]`** Pocket Gamer, 2010b — <https://www.pocketgamer.com/reckless-racing/review-1849/>
+- **`[R1111]`** Pocket Gamer — Reckless Racing Review, Xperia Play (2011) — <https://www.pocketgamer.com/reckless-racing/review-8618/>
+- **`[R1112]`** Pocket Gamer, 2010a — <https://www.pocketgamer.com/reckless-racing/review/>
+- **`[R1113]`** Pocket Gamer, 2021 — <https://www.pocketgamer.com/rush-rally-origins/app-army-assemble-rush-rally-origins-is-this-new-racer-worth-taking-for-a-spin/>
+- **`[R1114]`** https://www.pushsquare.com/news/2012/01/interview_evolution_studios_motorstorm_rc — <https://www.pushsquare.com/news/2012/01/interview_evolution_studios_motorstorm_rc>
+- **`[R1115]`** Push Square, 2012b — <https://www.pushsquare.com/news/2012/12/store_update_24th_december_2012_north_america>
+- **`[R1116]`** Push Square — Make Way Is Micro Machines With DIY Race Tracks (2024) — <https://www.pushsquare.com/news/2024/06/make-way-is-micro-machines-with-diy-race-tracks-and-its-out-now-on-ps5-ps4>
+- **`[R1117]`** https://www.pushsquare.com/reviews/ps4/circuit-superstars — <https://www.pushsquare.com/reviews/ps4/circuit-superstars>
+- **`[R1118]`** https://www.pushsquare.com/reviews/ps4/micro_machines_world_series — <https://www.pushsquare.com/reviews/ps4/micro_machines_world_series>
+- **`[R1119]`** Push Square — New Star GP Review (2024) — <https://www.pushsquare.com/reviews/ps4/new-star-gp>
+- **`[R1120]`** Push Square, 2012a — <https://www.pushsquare.com/reviews/psnvita/motorstorm_rc>
+- **`[R1121]`** Reynolds, 1999 — <https://www.red3d.com/cwr/steer/gdc99/>
+- **`[R1122]`** r/artofrally, 2025 — <https://www.reddit.com/r/artofrally/comments/1jzuuhz/control_reccomendation_for_beginner_pclaptop/>
+- **`[R1123]`** Reddit Console Patch, 2025 — <https://www.reddit.com/r/artofrally/comments/1ndpk0n/major_art_of_rally_console_update_live_now/>
+- **`[R1124]`** Suspension damage & assists — <https://www.reddit.com/r/artofrally/comments/1xtxxct/art_off_rally_new_player/>
+- **`[R1125]`** https://www.reddit.com/r/artofrally/comments/kvlvba/art_of_rally_optimization_guide/ — <https://www.reddit.com/r/artofrally/comments/kvlvba/art_of_rally_optimization_guide/>
+- **`[R1126]`** Reddit r/GamePreservationists, 2026 — <https://www.reddit.com/r/GamePreservationists/comments/1snapvt/horizon_chase_turbo_will_be_delisted_on_every/>
+- **`[R1127]`** New Star GP — Reddit r/NewStarGP Real-World Track Equivalents (Apr 2024) — <https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/>
+- **`[R1128]`** reddit.com — <https://www.reddit.com/r/NewStarGP/comments/1lpeihw/hot_lap_mode_on_switch/>
+- **`[R1129]`** reddit.com — <https://www.reddit.com/r/NewStarGP/comments/1mo8du8/brussels_10148_no_boost/>
+- **`[R1130]`** Reddit r/NewStarGP, 2025 — <https://www.reddit.com/r/NewStarGP/comments/1n09ibl/auto_pit_stops_are_the_worst_perk_right/>
+- **`[R1131]`** Reddit r/NewStarGP — Krakow — <https://www.reddit.com/r/NewStarGP/comments/1s3rnf1/no_penalties/>
+- **`[R1132]`** Reddit — Targem Games AMA: BlazeRush Developers (2015) — <https://www.reddit.com/r/oculus/comments/2se5nz/ama_we_are_targem_games_devs_of_blazerush_and/>
+- **`[R1133]`** Wheel/sim impressions — <https://www.reddit.com/r/simracing/comments/iyrst6/art_of_rally_just_got_a_full_release_its_quite/>
+- **`[R1134]`** https://www.reddit.com/r/Unity3D/comments/kci3vc/i_recently_gave_the_pitstops_of_circuit/ — <https://www.reddit.com/r/Unity3D/comments/kci3vc/i_recently_gave_the_pitstops_of_circuit/>
+- **`[R1135]`** r/vita Player Thread, 2012 — <https://www.reddit.com/r/vita/comments/ql845/is_it_just_me_or_does_motorstorm_rc_have_the/>
+- **`[R1136]`** Reddit / Xennials, 2024 — <https://www.reddit.com/r/Xennials/comments/1djmoep/rc_pro_am_who_else_played_the_hell_out_of_this/>
+- **`[R1137]`** Hunicke, 2005 — <https://www.researchgate.net/publication/220982524_The_case_for_dynamic_difficulty_adjustment_in_games>
+- **`[R1138]`** ResearchGate, 2017 — <https://www.researchgate.net/publication/318679405_Telemetry-based_Optimisation_for_User_Training_in_Racing_Simulators>
+- **`[R1139]`** ResearchGate, 2022 — <https://www.researchgate.net/publication/357207258_Procedural_Generation_of_Isometric_Racetracks_Using_Chain_Code_for_Racing_Games>
+- **`[R1140]`** ResearchGate, 2004/2026 — <https://www.researchgate.net/publication/8503984_Mixing_compatible_and_incompatible_mappings_Elimination_reduction_and_enhancement_of_spatial_compatibility_effects>
+- **`[R1141]`** Retro32, 2020 — <https://www.retro32.com/blogs/articles/super-cars-ii-magnetic-fields-gremlin-1991-amiga-500-commodore>
+- **`[R1142]`** Retro Reversing, 2026 — <https://www.retroreversing.com/super-mario-kart-source-code>
+- **`[R1143]`** https://www.ryanjuckett.com/damped-springs/ — <https://www.ryanjuckett.com/damped-springs/>
+- **`[R1144]`** Saving Content — Circuit Superstars Review (2021) — <https://www.savingcontent.com/2021/10/18/circuit-superstars-review/>
+- **`[R1145]`** Saving Content — Circuit Superstars Spring Update (Mar 2022) — <https://www.savingcontent.com/2022/03/25/circuit-superstars-improves-physics-adds-private-custom-lobbies-new-vehicles-and-tracks-in-the-spring-update/>
+- **`[R1146]`** ScrapeTable, 2026 — <https://www.scrapetable.com/mobile-games/game/882453590>
+- **`[R1147]`** https://www.scribd.com/document/1092729935/Blitz-User-4-pdf — <https://www.scribd.com/document/1092729935/Blitz-User-4-pdf>
+- **`[R1148]`** Seanet / SWAT HQ Salvage Yard — Death Rally Driver's Survival Guide (1998) — <https://www.seanet.com/~owenmp/death-rally/index.html>
+- **`[R1149]`** Sega-16, 2005 — <https://www.sega-16.com/2005/09/championship-pro-am/>
+- **`[R1150]`** https://www.sega-16.com/2006/08/micro-machines-turbo-tournament-%E2%80%9896/ — <https://www.sega-16.com/2006/08/micro-machines-turbo-tournament-%E2%80%9896/>
+- **`[R1151]`** Sega-16, 2008 — <https://www.sega-16.com/2008/10/rock-n-roll-racing/>
+- **`[R1152]`** https://www.sega-16.com/2009/09/micro-machines-2-turbo-tournament/ — <https://www.sega-16.com/2009/09/micro-machines-2-turbo-tournament/>
+- **`[R1153]`** https://www.sega-16.com/2012/01/super-skidmarks/ — <https://www.sega-16.com/2012/01/super-skidmarks/>
+- **`[R1154]`** Shacknews interview — <https://www.shacknews.com/article/138571/make-way-secret-mode-video-interview>
+- **`[R1155]`** Kehrer, 2016 — <https://www.slideshare.net/slideshow/sprint-exciting-insights-from-translating-a-classic-car-racing-game-to-javascript/60469075>
+- **`[R1156]`** https://www.snapnet.dev/blog/netcode-architectures-part-2-rollback/ — <https://www.snapnet.dev/blog/netcode-architectures-part-2-rollback/>
+- **`[R1157]`** Sound House, 2023 — <https://www.soundhouse.co.jp/en/contents/column/index?post=3456>
+- **`[R1158]`** Speedrun.com — Ignition — <https://www.speedrun.com/ignition>
+- **`[R1159]`** Speedrun.com — Ignition (Cape Thor) — <https://www.speedrun.com/ignition/runs/m3731pwz>
+- **`[R1160]`** Speedrun.com — Ignition (Gold Rush) — <https://www.speedrun.com/ignition/runs/me4ex59y>
+- **`[R1161]`** Speedrun.com — Ignition (Snake Island) — <https://www.speedrun.com/ignition/runs/y8g91vxz>
+- **`[R1162]`** Speedrun.com — Ignition (Snake Island) — <https://www.speedrun.com/ignition/runs/yd4q0kjy>
+- **`[R1163]`** Speedrun.com — Ignition (Lost Ruins) — <https://www.speedrun.com/ignition/runs/ydd86vvy>
+- **`[R1164]`** Speedrun.com — Ignition (Tokyo Bullet) — <https://www.speedrun.com/ignition/runs/yo98e05y>
+- **`[R1165]`** Speedrun.com — Ignition (Yodel Peaks) — <https://www.speedrun.com/ignition/runs/ywr9909m>
+- **`[R1166]`** Speedrun.com — Ignition (Cape Thor) — <https://www.speedrun.com/ignition/runs/z52ooqjz>
+- **`[R1167]`** Speedrun.com — Ignition (Gold Rush) — <https://www.speedrun.com/ignition/runs/zn0k7dvy>
+- **`[R1168]`** Speedrun.com — Ignition (Lost Ruins) — <https://www.speedrun.com/ignition/runs/znpwrg7m>
+- **`[R1169]`** Speedrun.com — Ignition (Yodel Peaks) — <https://www.speedrun.com/ignition/runs/znvnn78m>
+- **`[R1170]`** Speedrun.com — Ignition (Tokyo Bullet) — <https://www.speedrun.com/ignition/runs/zx6p0jgz>
+- **`[R1171]`** SRC `y8g96owz` — <https://www.speedrun.com/PGRC/runs/y8g96owz>
+- **`[R1172]`** SRC `y9ejognz` — <https://www.speedrun.com/PGRC/runs/y9ejognz>
+- **`[R1173]`** SRC `z1e1v99y` — <https://www.speedrun.com/PGRC/runs/z1e1v99y>
+- **`[R1174]`** SRC `zg0n5x0m` — <https://www.speedrun.com/PGRC/runs/zg0n5x0m>
+- **`[R1175]`** https://www.square-enix-games.com/en_GB/news/interview-original-fire-games-circuit-superstars — <https://www.square-enix-games.com/en_GB/news/interview-original-fire-games-circuit-superstars>
+- **`[R1176]`** https://www.square-enix-games.com/en_US/news/circuit-superstars-race-report — <https://www.square-enix-games.com/en_US/news/circuit-superstars-race-report>
+- **`[R1177]`** https://www.square-enix-games.com/en_US/news/interview-original-fire-games-circuit-superstars — <https://www.square-enix-games.com/en_US/news/interview-original-fire-games-circuit-superstars>
+- **`[R1178]`** Stack Up, 2021 — <https://www.stackup.org/post/review-art-of-rally>
+- **`[R1179]`** Valve, Steam Deck Tech Specs — <https://www.steamdeck.com/en/tech>
+- **`[R1180]`** SteamPageAnalyzer — After Steam Next Fest: Converting the Wishlist Spike (Sep 30, 2026) — <https://www.steampageanalyzer.com/blog/after-steam-next-fest>
+- **`[R1181]`** Steam Page Analyzer — Gamalytic Alternatives & Error Studies (Aug 2026) — <https://www.steampageanalyzer.com/blog/gamalytic-alternatives>
+- **`[R1182]`** Steam Page Analyzer — Gamalytic vs VG Insights: Accuracy and Price (Aug 2026) — <https://www.steampageanalyzer.com/blog/gamalytic-vs-vg-insights>
+- **`[R1183]`** Steam Page Analyzer — The Median Steam Game in 2026 — <https://www.steampageanalyzer.com/blog/median-steam-game-2026>
+- **`[R1184]`** Steam Page Analyzer — Steam Wishlist Conversion Rate: 10.5% Median (Feb 2026) — <https://www.steampageanalyzer.com/blog/steam-wishlist-conversion-rates>
+- **`[R1185]`** Steam Page Analyzer — SteamDB vs SteamSpy vs VG Insights vs Gamalytic (Sep 2026) — <https://www.steampageanalyzer.com/blog/steamdb-vs-steamspy-vs-vginsights>
+- **`[R1186]`** SteamPageAnalyzer — Video Game Advertising Costs: What Indies Pay in 2026 (Oct 14, 2026) — <https://www.steampageanalyzer.com/blog/video-game-advertising-costs>
+- **`[R1187]`** https://www.steamscore.io/game/make-way-1445790 — <https://www.steamscore.io/game/make-way-1445790>
+- **`[R1188]`** https://www.switchaboo.com/circuit-superstars-switch-review/ — <https://www.switchaboo.com/circuit-superstars-switch-review/>
+- **`[R1189]`** https://www.teamvvv.com/interviews/art-of-rally-gameplay-and-developer-interview/ — <https://www.teamvvv.com/interviews/art-of-rally-gameplay-and-developer-interview/>
+- **`[R1190]`** Tech-Gaming, 2024 — <https://www.tech-gaming.com/indiego-32-new-star-john-dennis/>
+- **`[R1191]`** https://www.tech-gaming.com/parking-garage-rally-circuit/ — <https://www.tech-gaming.com/parking-garage-rally-circuit/>
+- **`[R1192]`** https://www.techradar.com/gaming/consoles-pc/make-way-preview — <https://www.techradar.com/gaming/consoles-pc/make-way-preview>
+- **`[R1193]`** https://www.techradar.com/gaming/make-way-review — <https://www.techradar.com/gaming/make-way-review>
+- **`[R1194]`** TechRadar, 2025 — <https://www.techradar.com/gaming/nintendo/joy-con-2-review>
+- **`[R1195]`** https://www.the-race.com/gaming/the-unique-racing-game-genre-with-huge-potential/ — <https://www.the-race.com/gaming/the-unique-racing-game-genre-with-huge-potential/>
+- **`[R1196]`** https://www.the-undercut.com/blog/devlog-003/ — <https://www.the-undercut.com/blog/devlog-003/>
+- **`[R1197]`** The Average Gamer, 2012 — <https://www.theaveragegamer.com/2012/04/22/motorstorm-rc-pro-am-and-carnival-dlc-review-ps-vita/>
+- **`[R1198]`** The Guardian, 2023 — <https://www.theguardian.com/games/2023/sep/12/unity-engine-fees-backlash-response>
+- **`[R1199]`** TNW, Dec 1, 2026 — <https://www.thenextweb.com/news/valve-cancels-steam-next-fest-february-2027-review-delays>
+- **`[R1200]`** https://www.theouterhaven.net/2017/08/micro-machines-world-series-review-ps4/ — <https://www.theouterhaven.net/2017/08/micro-machines-world-series-review-ps4/>
+- **`[R1201]`** The Pixel Empire, 2025 — <https://www.thepixelempire.net/neo-drift-out-new-technology-ngcd-review.html>
+- **`[R1202]`** TheSixthAxis, 2017 — <https://www.thesixthaxis.com/2017/06/30/micro-machines-world-series-review/>
+- **`[R1203]`** TheSixthAxis, 2024 — <https://www.thesixthaxis.com/2024/03/12/new-star-gp-review/>
+- **`[R1204]`** TheXboxHub, 2024 — <https://www.thexboxhub.com/new-star-gp-achievements/>
+- **`[R1205]`** Tilted Pinball, 2026 — <https://www.tiltedpinball.com/the-garage/video-arcades/off-road-3-player/>
+- **`[R1206]`** Time Extension, 2024 — <https://www.timeextension.com/features/interview-no-one-is-doing-saturn-how-parking-garage-rally-circuit-brings-the-spirit-of-segas-32-bit-console-to-pc>
+- **`[R1207]`** Time Extension, 2024 — <https://www.timeextension.com/features/interview-super-mario-kart-and-simcity-composer-soyo-oka-on-her-most-iconic-nintendo-soundtracks>
+- **`[R1208]`** https://www.timeextension.com/features/the-making-of-micro-machines-the-best-racer-on-the-nes — <https://www.timeextension.com/features/the-making-of-micro-machines-the-best-racer-on-the-nes>
+- **`[R1209]`** Time Extension, 2026 — <https://www.timeextension.com/games/browse?system=neogeo&genre=arcade&sort=score>
+- **`[R1210]`** Time Extension, 2023 — <https://www.timeextension.com/guides/best-amiga-games-of-all-time>
+- **`[R1211]`** https://www.timeextension.com/news/2024/08/super-skidmarks-comes-pre-loaded-on-the-amiga-a600gs — <https://www.timeextension.com/news/2024/08/super-skidmarks-comes-pre-loaded-on-the-amiga-a600gs>
+- **`[R1212]`** Tom's Hardware, 2017 — <https://www.tomshardware.com/news/nintendo-switch-console-hands-on,33836.html>
+- **`[R1213]`** Totally Human Media, 2025 — <https://www.totallyhuman.io/blog/the-surprising-new-number-of-genai-games-on-steam>
+- **`[R1214]`** Trapster — Steam Fees for Developers: Revenue Share and Payouts (Nov 2026) — <https://www.trapster.gg/blog/steam-fees-for-developers>
+- **`[R1215]`** Trapster — Steam Wishlist Deletions & Inflation Context (Nov 2026) — <https://www.trapster.gg/blog/steam-wishlist-deletions>
+- **`[R1216]`** TrueAchievements, 2013 — <https://www.trueachievements.com/a171402/superior-sprint-achievement>
+- **`[R1217]`** https://www.trueachievements.com/a335179/maximum-attack-achievement — <https://www.trueachievements.com/a335179/maximum-attack-achievement>
+- **`[R1218]`** TrueAchievements, 2024 — <https://www.trueachievements.com/a418858/hammer-time-achievement>
+- **`[R1219]`** TrueAchievements guides — <https://www.trueachievements.com/a418859/devious-achievement>
+- **`[R1220]`** TrueAchievements, 2024 — <https://www.trueachievements.com/a435158/mechanic-apprentice-achievement>
+- **`[R1221]`** TrueAchievements, 2024 — <https://www.trueachievements.com/a435162/wash-me-please-achievement>
+- **`[R1222]`** https://www.trueachievements.com/game/Art-of-Rally/walkthrough/3 — <https://www.trueachievements.com/game/Art-of-Rally/walkthrough/3>
+- **`[R1223]`** https://www.trueachievements.com/game/Art-of-Rally/walkthrough/4 — <https://www.trueachievements.com/game/Art-of-Rally/walkthrough/4>
+- **`[R1224]`** TrueAchievements, 2015 — <https://www.trueachievements.com/game/Rare-Replay/walkthrough/10>
+- **`[R1225]`** TrueAchievements, 2012 — <https://www.trueachievements.com/n10439/reckless-racing-ultimate-edition-detailed>
+- **`[R1226]`** TrueAchievements — Micro Machines World Series Review (2017) — <https://www.trueachievements.com/n28855/micro-machines-world-series-review>
+- **`[R1227]`** TrueAchievements — Servers for Seven EA Xbox Games Closing in 2024 — <https://www.trueachievements.com/news/ea-server-closures-2024>
+- **`[R1228]`** TrueAchievements — Horizon Chase Turbo Delisted From Xbox Store (Mar 24, 2026) — <https://www.trueachievements.com/news/horizon-chase-turbo-delisting>
+- **`[R1229]`** TrueAchievements — Stampede: Racing Royale Official Server Closure Date (Jun 10, 2025) — <https://www.trueachievements.com/news/stampede-racing-royale-servers>
+- **`[R1230]`** TrueAchievements, 2024 — <https://www.trueachievements.com/viewcomment.aspx?commentid=1874621>
+- **`[R1231]`** TweakTown, 2026 — <https://www.tweaktown.com/news/115393/steam-saw-34000-new-releases-in-2026-but-they-accounted-for-just-10-percent-of-total-playtime/index.html>
+- **`[R1232]`** TweakTown — Epic Store Tier 3 MG Recoupment Data (Dec 2021) — <https://www.tweaktown.com/news/83508/epic-store-is-losing-money-betting-on-smaller-indies-data-suggests/index.html>
+- **`[R1233]`** TweakTown — Xbox Game Pass & Epic Store Funding Deals Fizzle Out (Mar 2024) — <https://www.tweaktown.com/news/97245/xbox-game-pass-and-epic-store-funding-deals-reportedly-fizzle-out/index.html>
+- **`[R1234]`** UXmatters, 2013 — <https://www.uxmatters.com/mt/archives/2013/02/how-do-users-really-hold-mobile-devices.php>
+- **`[R1235]`** VG247, 2024 — <https://www.vg247.com/new-star-gp-review>
+- **`[R1236]`** VGChartz, 2017 — <https://www.vgchartz.com/article/269113/micro-machines-world-series-sells-an-estimated-54k-units-first-week-on-consoles-at-retail/>
+- **`[R1237]`** VGFacts, 2026 — <https://www.vgfacts.com/game/supermariokart/>
+- **`[R1238]`** VGMPF — Tim Follin, 2026 — <https://www.vgmpf.com/Wiki/index.php/Tim_Follin>
+- **`[R1239]`** https://www.vice.com/en/article/forza-motorsport-surprises-players-with-a-massive-update/ — <https://www.vice.com/en/article/forza-motorsport-surprises-players-with-a-massive-update/>
+- **`[R1240]`** Nintendo Instruction Booklet, 1992 — <https://www.videogamemanual.com/snes/Super%20Mario%20Kart%20(USA>
+- **`[R1241]`** Video Games Chronicle, 2024 — <https://www.videogameschronicle.com/news/classic-rare-games-have-been-added-to-nintendo-switch-online/>
+- **`[R1242]`** VGC, 2023 — <https://www.videogameschronicle.com/news/the-epic-games-stores-latest-free-game-is-art-of-rally/>
+- **`[R1243]`** https://www.wearesecretmode.com/news/make-way-builds-its-own-road-to-pc-and-consoles-in-2023 — <https://www.wearesecretmode.com/news/make-way-builds-its-own-road-to-pc-and-consoles-in-2023>
+- **`[R1244]`** Secret Mode — Make Way PlayStation & Patch 1.2 Online Bots Release (Jun 2024) — <https://www.wearesecretmode.com/news/make-way-for-make-way-as-it-makes-way-to-playstation>
+- **`[R1245]`** Windows Central, 2018 — <https://www.windowscentral.com/reckless-racing-ultimatate-windows-8-feeling-need-xbox-speed>
+- **`[R1246]`** Xbox Tavern, 2021 — <https://www.xboxtavern.com/art-of-rally-review/>
+- **`[R1247]`** Xbox Tavern, 2021 — <https://www.xboxtavern.com/bloody-rally-show-review/>
+- **`[R1248]`** Xbox Tavern (7.9/10) — <https://www.xboxtavern.com/make-way-review/>
+- **`[R1249]`** XTgamer, 2024 — <https://www.xtgamer.net/2024/03/07/review-new-star-gp/>
+- **`[R1250]`** Zophar's Domain, 2026 — <https://www.zophar.net/music/amiga/super-cars-ii>
+- **`[R1251]`** https://yestermade.com/video-game-review-circuit-superstars/ — <https://yestermade.com/video-game-review-circuit-superstars/>
 
-### D. Storefronts, Market Telemetry, Engine Docs & Standards (281)
+### D. Storefronts, Market Telemetry, Engine Docs & Standards (284)
 
-- **`[R1120]`** Sensor Tower / Video Game Insights — art of rally Steam Stats — <https://app.sensortower.com/vgi/game/art-of-rally>
-- **`[R1121]`** Sensor Tower / VGI — Circuit Superstars Steam Stats — <https://app.sensortower.com/vgi/game/circuit-superstars>
-- **`[R1122]`** Sensor Tower / VGI — Horizon Chase Turbo Steam Stats — <https://app.sensortower.com/vgi/game/horizon-chase-turbo>
-- **`[R1123]`** Sensor Tower / VGI — Make Way Steam Stats — <https://app.sensortower.com/vgi/game/make-way>
-- **`[R1124]`** Sensor Tower / VGI — Mantis Burn Racing Steam Stats — <https://app.sensortower.com/vgi/game/mantis-burn-racing>
-- **`[R1125]`** Sensor Tower / VGI — Micro Machines World Series Steam Stats — <https://app.sensortower.com/vgi/game/micro-machines-world-series>
-- **`[R1126]`** Sensor Tower / VGI — Parking Garage Rally Circuit Steam Stats — <https://app.sensortower.com/vgi/game/parking-garage-rally-circuit>
-- **`[R1127]`** Sensor Tower / VGI — Victory Heat Rally Steam Stats — <https://app.sensortower.com/vgi/game/victory-heat-rally>
-- **`[R1128]`** Apple App Store, 2025 — <https://apps.apple.com/ae/app/new-star-gp/id1624667058>
-- **`[R1129]`** App Store, DATA WING — <https://apps.apple.com/au/app/data-wing/id1206723870>
-- **`[R1130]`** https://apps.apple.com/ga/app/skidz-retro-top-down-racing/id6835037940 — <https://apps.apple.com/ga/app/skidz-retro-top-down-racing/id6835037940>
-- **`[R1131]`** App Store UK, 2026 — <https://apps.apple.com/gb/app/reckless-racing-3/id882453590>
-- **`[R1132]`** App Store GB, 2025 — <https://apps.apple.com/gb/app/rush-rally-origins/id1557502285?see-all=reviews>
-- **`[R1133]`** https://apps.apple.com/id/app/hot-lap-league/id1526090084 — <https://apps.apple.com/id/app/hot-lap-league/id1526090084>
-- **`[R1134]`** https://apps.apple.com/se/app/art-of-rally/id6459581344?l=en-GB&platform=mac — <https://apps.apple.com/se/app/art-of-rally/id6459581344?l=en-GB&platform=mac>
-- **`[R1135]`** https://apps.apple.com/sg/app/new-star-gp/id1624667058 — <https://apps.apple.com/sg/app/new-star-gp/id1624667058>
-- **`[R1136]`** App Store RR2, 2020 — <https://apps.apple.com/ua/app/reckless-racing-2/id476274173>
-- **`[R1137]`** App Store, Art of Rally — <https://apps.apple.com/us/app/art-of-rally/id6459581344>
-- **`[R1138]`** https://apps.apple.com/us/app/data-wing/id1206723870 — <https://apps.apple.com/us/app/data-wing/id1206723870>
-- **`[R1139]`** https://apps.apple.com/us/app/death-rally/id422020153 — <https://apps.apple.com/us/app/death-rally/id422020153>
-- **`[R1140]`** Apple App Store, 2025 — <https://apps.apple.com/us/app/new-star-gp/id1624667058?l=es-MX>
-- **`[R1141]`** App Store US, 2026 — <https://apps.apple.com/us/app/reckless-racing-3/id882453590>
-- **`[R1142]`** App Store RR HD, 2026 — <https://apps.apple.com/us/app/reckless-racing-hd/id386239683>
-- **`[R1143]`** PlayStation.Blog, 2011 — <https://blog.playstation.com/2011/11/22/introducing-motorstorm-rc-for-psn-and-ps-vita/>
-- **`[R1144]`** PlayStation.Blog, 2012a — <https://blog.playstation.com/2012/02/22/motorstorm-rc-comes-to-ps-vita-ps3-on-march-6th/>
-- **`[R1145]`** PlayStation.Blog, 2012b — <https://blog.playstation.com/2012/03/05/motorstorm-rc-driving-to-ps-vita-for-free-courtesy-of-scion/>
-- **`[R1146]`** PlayStation.Blog, 2012c — <https://blog.playstation.com/2012/04/02/motorstorm-rc-carnival-expansion-hits-tomorrow/>
-- **`[R1147]`** PlayStation.Blog, 2021 — <https://blog.playstation.com/2021/02/19/blizzard-arcade-collection-arrives-today-on-ps4-and-ps5/>
-- **`[R1148]`** https://box2d.org/documentation/md_simulation.html — <https://box2d.org/documentation/md_simulation.html>
-- **`[R1149]`** https://box2d.org/files/ErinCatto_ModelingAndSolvingConstraints_GDC2009.pdf — <https://box2d.org/files/ErinCatto_ModelingAndSolvingConstraints_GDC2009.pdf>
-- **`[R1150]`** https://box2d.org/posts/2020/06/ghost-collisions/ — <https://box2d.org/posts/2020/06/ghost-collisions/>
-- **`[R1151]`** Box2D, 2024 — <https://box2d.org/posts/2024/08/determinism/>
-- **`[R1152]`** Box2D, 2025 — <https://box2d.org/posts/2025/04/box2d-3.1/>
-- **`[R1153]`** *Ignition* Official Manual, 1997 — <https://cdn.akamai.steamstatic.com/steam/apps/577990/manuals/ignition_manual_en.pdf?t=1668618699>
-- **`[R1154]`** Epic Dev Docs, 2026 — <https://dev.epicgames.com/community/learning/tutorials/lMxR/unreal-engine-car-skid-marks-tutorial>
-- **`[R1155]`** Epic Games Docs, Landscape Splines — <https://dev.epicgames.com/documentation/unreal-engine/landscape-splines-in-unreal-engine?lang=en-US>
-- **`[R1156]`** Epic Games, 2026 — <https://dev.epicgames.com/documentation/unreal-engine/physics-in-unreal-engine>
-- **`[R1157]`** Epic Games UE 4.27 Docs, n.d. — <https://dev.epicgames.com/documentation/unreal-engine/stylized-rendering-materials?application_version=4.27>
-- **`[R1158]`** Apple Developer — App Store Small Business Program (15% Commission) — <https://developer.apple.com/app-store/small-business-program/>
-- **`[R1159]`** Apple HIG, Buttons — <https://developer.apple.com/design/human-interface-guidelines/buttons>
-- **`[R1160]`** Nintendo Developer Portal — Developing for Nintendo Switch 2 — <https://developer.nintendo.com/home/developing-for-switch2>
-- **`[R1161]`** Unity Discussions, 2026 — <https://discussions.unity.com/t/render-pipelines-strategy-for-2026/1710004/print>
-- **`[R1162]`** Unity URP Docs, 2026 — <https://docs.unity.com/en-us/engine/6000.0/manual/visual-effects/decals/renderer-feature-decal/decal>
-- **`[R1163]`** Unity GPU Instancing Docs, 2026 — <https://docs.unity.com/en-us/engine/6000.6/manual/analysis/graphics-performance-profiling/reduce-draw-calls/gpuinstancing/gpuinstancing>
-- **`[R1164]`** Unity Documentation, n.d. — <https://docs.unity3d.com/Packages/com.unity.cinemachine@2.9/manual/CinemachineBodyFramingTransposer.html>
-- **`[R1165]`** https://docs.unity3d.com/Packages/com.unity.cinemachine@3.1/manual/CinemachineGroupFraming.html — <https://docs.unity3d.com/Packages/com.unity.cinemachine@3.1/manual/CinemachineGroupFraming.html>
-- **`[R1166]`** Unity Splines Docs, 2024 — <https://docs.unity3d.com/Packages/com.unity.splines@2.3/changelog/CHANGELOG.html>
-- **`[R1167]`** Gamalytic — Developer Profile: Funselektor — <https://gamalytic.com/developer/Funselektor>
-- **`[R1168]`** Gamalytic peer table, 2026 — <https://gamalytic.com/game/1329500>
-- **`[R1169]`** Gamalytic — Bloody Rally Show: Prologue Steam Stats — <https://gamalytic.com/game/1435090>
-- **`[R1170]`** Gamalytic — Forza Horizon 5 Steam Stats — <https://gamalytic.com/game/1551360>
-- **`[R1171]`** Gamalytic — Rush Rally 3 Steam Stats — <https://gamalytic.com/game/2020860>
-- **`[R1172]`** Gamalytic — Super Woden GP 2 Steam Stats — <https://gamalytic.com/game/2083210>
-- **`[R1173]`** Gamalytic, 2026 — <https://gamalytic.com/game/2083210?utm_source=SteamDB>
-- **`[R1174]`** Gamalytic — Assetto Corsa Steam Stats — <https://gamalytic.com/game/244210>
-- **`[R1175]`** Gamalytic — Forza Horizon 6 Steam Stats — <https://gamalytic.com/game/2483190>
-- **`[R1176]`** Gamalytic — Karting Superstars Steam Stats — <https://gamalytic.com/game/2503220/>
-- **`[R1177]`** Gamalytic — over the hill Steam Stats — <https://gamalytic.com/game/2929250>
-- **`[R1178]`** Gamalytic — Make Way: Legends Pack Steam Stats — <https://gamalytic.com/game/4060690>
-- **`[R1179]`** https://gamalytic.com/game/711540 — <https://gamalytic.com/game/711540>
-- **`[R1180]`** Gentlemen of Science, n.d. — <https://gentsci.com/app/dev-assistance/>
-- **`[R1181]`** GitHub — nsgp-vr, 2026 — <https://github.com/drowhunter/nsgp-vr>
-- **`[R1182]`** `Karlos-fr/fun-tracks-recomp-releases`, 2026 — <https://github.com/Karlos-fr/fun-tracks-recomp-releases>
-- **`[R1183]`** https://github.com/MiSTer-devel/Arcade-AtariSystem2_MiSTer — <https://github.com/MiSTer-devel/Arcade-AtariSystem2_MiSTer>
-- **`[R1184]`** plasticbugs, 2026 — <https://github.com/plasticbugs/analogue-pocket-atarisy2/blob/main/README.md>
-- **`[R1185]`** https://github.com/spacejack/carphysics2d — <https://github.com/spacejack/carphysics2d>
-- **`[R1186]`** `xesf/ignition`, 2026 — <https://github.com/xesf/ignition>
-- **`[R1187]`** `xesf/ignition`, 2026 — <https://github.com/xesf/ignition/releases>
-- **`[R1188]`** `Zeusthenen/Ignition-Vita`, 2026 — <https://github.com/Zeusthenen/Ignition-Vita>
-- **`[R1189]`** Godot Engine Home, 2026 — <https://godotengine.org/>
-- **`[R1190]`** Godot Foundation, 2026 — <https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/>
-- **`[R1191]`** Godot Engine, 2026 — <https://godotengine.org/releases/4.6/>
-- **`[R1192]`** How To Market A Game (Chris Zukowski) — What the hell happened in 2024? (Jan 2025) — <https://howtomarketagame.com/2025/01/15/what-the-hell-happened-in-2024/>
-- **`[R1193]`** How To Market A Game (Chris Zukowski) — What the hell happened in 2025? (Jan 2026) — <https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/>
-- **`[R1194]`** Zukowski, Apr 2026 — <https://howtomarketagame.com/2026/04/13/making-sense-of-the-february-2026-steam-next-fest/>
-- **`[R1195]`** Zukowski, Jul 2026 — <https://howtomarketagame.com/2026/07/13/did-ai-slop-ruin-steam-next-fest-june-2026/>
-- **`[R1196]`** How To Market A Game (Chris Zukowski) — State of Virtual 3rd-Party Festivals 2026 (Aug 2026) — <https://howtomarketagame.com/2026/08/11/the-state-of-virtual-3rd-party-festivals-2026/>
-- **`[R1197]`** How To Market A Game (Chris Zukowski) — Wishlist Inflation Is Real (Oct 2026) — <https://howtomarketagame.com/2026/10/13/wishlist-inflation-is-real-but-they-are-still-important/>
-- **`[R1198]`** Zukowski, Oct 2026 — <https://howtomarketagame.com/2026/10/21/how-sloppy-is-the-october-2026-steam-next-fest/>
-- **`[R1199]`** Nintendo *Iwata Asks*, 2008 — <https://iwataasks.nintendo.com/interviews/wii/mariokart/0/0/>
-- **`[R1200]`** Microsoft Learn, XINPUT_GAMEPAD — <https://learn.microsoft.com/en-us/windows/win32/api/xinput/ns-xinput-xinput_gamepad>
-- **`[R1201]`** Microsoft Learn, XInput — <https://learn.microsoft.com/en-us/windows/win32/xinput/getting-started-with-xinput>
-- **`[R1202]`** https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/101 — <https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/101>
-- **`[R1203]`** https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/102 — <https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/102>
-- **`[R1204]`** Microsoft XAG 103 — <https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103>
-- **`[R1205]`** Microsoft XAG 107 — <https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/107>
-- **`[R1206]`** Material Design 3, Structure — <https://m3.material.io/foundations/designing/structure>
-- **`[R1207]`** Xbox Wire, 2023 — <https://news.xbox.com/en-us/2023/04/27/forza-motorsport-accessibility-features-blind-driving/>
-- **`[R1208]`** GameDiscoverCo — Steam Refunds: How Many Should You Expect? (Feb 4, 2025) — <https://newsletter.gamediscover.co/p/steam-refunds-how-many-should-you>
-- **`[R1209]`** GameDiscoverCo — The State of Steam Wishlist Conversions: 2024–2025 (Oct 2025) — <https://newsletter.gamediscover.co/p/the-state-of-steam-wishlist-conversions>
-- **`[R1210]`** Steamworks Documentation — Steam Remote Play & Remote Play Together — <https://partner.steamgames.com/doc/features/remoteplay>
-- **`[R1211]`** Steamworks, In-Game Actions File — <https://partner.steamgames.com/doc/features/steam_controller/iga_file?l=romanian>
-- **`[R1212]`** Steamworks, Input Source Modes — <https://partner.steamgames.com/doc/features/steam_controller/input_source_modes>
-- **`[R1213]`** Steamworks, Input Best Practices — <https://partner.steamgames.com/doc/features/steam_controller/steam_input_gamepad_emulation_bestpractices>
-- **`[R1214]`** Steamworks Documentation — Discounting Rules & 30-Day Cooldowns — <https://partner.steamgames.com/doc/marketing/discounts>
-- **`[R1215]`** Steamworks Documentation — Upcoming Steam Events (2026–2027 Schedule) — <https://partner.steamgames.com/doc/marketing/upcoming_events>
-- **`[R1216]`** Steamworks Documentation — Steam Next Fest Eligibility & Deadlines — <https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest>
-- **`[R1217]`** Steamworks Documentation — Steam Deck & Steam Machine Compatibility Review — <https://partner.steamgames.com/doc/steamdeck/compat>
-- **`[R1218]`** Google Play — DATA WING — <https://play.google.com/store/apps/details?id=com.DanVogt.DATAWING>
-- **`[R1219]`** Google Play — Reckless Racing 3 — <https://play.google.com/store/apps/details?id=com.pixelbite.rr3&hl=en_US>
-- **`[R1220]`** Pure Nintendo (6/10) — <https://purenintendo.com/review-make-way-nintendo-switch/>
-- **`[R1221]`** FMOD Q&A, 2023 — <https://qa.fmod.com/t/correct-way-of-sending-parameters-to-fmod-choppy-sound/20905>
-- **`[R1222]`** FMOD Q&A, 2016 — <https://qa.fmod.com/t/skid/12531>
-- **`[R1223]`** https://steam-revenue-calculator.com/app/550320/art-of-rally — <https://steam-revenue-calculator.com/app/550320/art-of-rally>
-- **`[R1224]`** https://steamcharts.com/app/1097130 — <https://steamcharts.com/app/1097130>
-- **`[R1225]`** https://steamcommunity.com/app/1097130/discussions/0/3095635055518827702/ — <https://steamcommunity.com/app/1097130/discussions/0/3095635055518827702/>
-- **`[R1226]`** https://steamcommunity.com/app/1097130/discussions/0/3103515084632475567/ — <https://steamcommunity.com/app/1097130/discussions/0/3103515084632475567/>
-- **`[R1227]`** Steam Community, Circuit Superstars — <https://steamcommunity.com/app/1097130/discussions/0/4842022494094404862/>
-- **`[R1228]`** Steam News Hub, 2025 — <https://steamcommunity.com/app/1445790/allnews/>
-- **`[R1229]`** Steam Demo Feedback, 2023 — <https://steamcommunity.com/app/1445790/discussions/0/3905242062790664847/?l=koreana&ctp=1>
-- **`[R1230]`** Steam weapon/hazard toggle thread — <https://steamcommunity.com/app/1445790/discussions/0/601892508614557558/>
-- **`[R1231]`** Steam Negative Reviews, 2025 — <https://steamcommunity.com/app/1445790/negativereviews/?browsefilter=toprated>
-- **`[R1232]`** Steam Reviews, 2024 — <https://steamcommunity.com/app/1445790/reviews/?browsefilter=toprated>
-- **`[R1233]`** Steam Discussions SWGP1, 2023 — <https://steamcommunity.com/app/1534180/discussions/0/5828254465013461622/>
-- **`[R1234]`** Oval Thread — <https://steamcommunity.com/app/2083210/discussions/0/4029094770944994227/?l=english&ctp=2>
-- **`[R1235]`** Steam Discussions, 2024 — <https://steamcommunity.com/app/2083210/discussions/0/4354491703528297300/?l=french>
-- **`[R1236]`** Steam Discussions, 2024 — <https://steamcommunity.com/app/2083210/discussions/0/4516633293699865807/?l=french>
-- **`[R1237]`** Steam Community Discussions, 2023 — <https://steamcommunity.com/app/2217580/discussions/0/3803905364136778119/>
-- **`[R1238]`** Steam Discussions — PGRC Complete Cheat Code List — <https://steamcommunity.com/app/2737300/discussions/0/4844274259591945447/>
-- **`[R1239]`** Steam Discussions — PGRC Favorite Track(s) & Shortcut Discussion — <https://steamcommunity.com/app/2737300/discussions/0/599641632829133502/>
-- **`[R1240]`** https://steamcommunity.com/app/302710/reviews/?l=english&browsefilter=toprated — <https://steamcommunity.com/app/302710/reviews/?l=english&browsefilter=toprated>
-- **`[R1241]`** Steam Community — Absolute Drift Negative User Reviews — <https://steamcommunity.com/app/320140/negativereviews/?l=english&browsefilter=toprated>
-- **`[R1242]`** Steam Discussions Camera, 2021 — <https://steamcommunity.com/app/550320/discussions/0/3050611812303616565/>
-- **`[R1243]`** Steam Community, Art of Rally — <https://steamcommunity.com/app/550320/discussions/0/3191365090836493297/>
-- **`[R1244]`** Steam Community, Art of Rally — <https://steamcommunity.com/app/550320/discussions/0/5242718027645734485/>
-- **`[R1245]`** Steam Community, 2025 — <https://steamcommunity.com/app/550320/discussions/0/594021624312802225/>
-- **`[R1246]`** Steam Discussions, 2022 — <https://steamcommunity.com/app/577990/discussions/0/3726197342911026241/>
-- **`[R1247]`** Steamworks Development — New Revenue Share Tiers (Nov 30, 2018) — <https://steamcommunity.com/groups/steamworks/announcements/detail/1697191267930157838>
-- **`[R1248]`** https://steamcommunity.com/sharedfiles/filedetails/?id=2233245383 — <https://steamcommunity.com/sharedfiles/filedetails/?id=2233245383>
-- **`[R1249]`** https://steamcommunity.com/sharedfiles/filedetails/?id=2245118668 — <https://steamcommunity.com/sharedfiles/filedetails/?id=2245118668>
-- **`[R1250]`** https://steamcommunity.com/sharedfiles/filedetails/?id=2375158620 — <https://steamcommunity.com/sharedfiles/filedetails/?id=2375158620>
-- **`[R1251]`** Super Woden GP 2 — Steam Guide: Event Farming Median Lap Ladder (Kylethelion, v1.01b) — <https://steamcommunity.com/sharedfiles/filedetails/?id=3082023278>
-- **`[R1252]`** Steam Community Achievement Guide, 2024 — <https://steamcommunity.com/sharedfiles/filedetails/?id=3211427238>
-- **`[R1253]`** Steam Guide — How To Make PGRC Mod Tracks (Godot 4.5 / 8×8 Tiles) — <https://steamcommunity.com/sharedfiles/filedetails/?id=3609386018>
-- **`[R1254]`** Steam Community — The Technicalities of Absolute Drifting (2016) — <https://steamcommunity.com/sharedfiles/filedetails/?id=720312667>
-- **`[R1255]`** Steam Workshop, 2026 — <https://steamcommunity.com/workshop/browse/?appid=1285230&browsesort=trend&section=readytouseitems>
-- **`[R1256]`** SteamDB — Circuit Superstars Charts & Owner Estimations — <https://steamdb.info/app/1097130/charts/>
-- **`[R1257]`** SteamDB — Ultimate Racing 2D 2 Charts — <https://steamdb.info/app/1285230/charts/>
-- **`[R1258]`** SteamDB, 2026 — <https://steamdb.info/app/1445790/>
-- **`[R1259]`** https://steamdb.info/app/1445790/charts/ — <https://steamdb.info/app/1445790/charts/>
-- **`[R1260]`** SteamDB — Victory Heat Rally Charts & Owner Estimations — <https://steamdb.info/app/1594060/charts/>
-- **`[R1261]`** SteamDB — Rush Rally Origins Charts & Owner Estimations — <https://steamdb.info/app/1728660/charts/>
-- **`[R1262]`** SteamDB — Stampede: Racing Royale Charts & Stats — <https://steamdb.info/app/1851350/charts/>
-- **`[R1263]`** SteamDB telemetry — <https://steamdb.info/app/2083210/>
-- **`[R1264]`** https://steamdb.info/app/2083210/charts/ — <https://steamdb.info/app/2083210/charts/>
-- **`[R1265]`** SteamDB — GeneRally 2 Charts & Owner Estimations — <https://steamdb.info/app/2104920/charts/>
-- **`[R1266]`** SteamDB, 2026 — <https://steamdb.info/app/2217580/>
-- **`[R1267]`** SteamDB, 2026 — <https://steamdb.info/app/262690/>
-- **`[R1268]`** SteamDB — Parking Garage Rally Circuit Charts & Owner Estimations — <https://steamdb.info/app/2737300/charts/>
-- **`[R1269]`** SteamDB — BlazeRush Charts & Owner Estimations — <https://steamdb.info/app/302710/charts/>
-- **`[R1270]`** SteamDB — F1 25 Charts & Gamalytic Estimate — <https://steamdb.info/app/3059520/charts/>
-- **`[R1271]`** SteamDB — Absolute Drift Charts & Owner Estimations — <https://steamdb.info/app/320140/charts/>
-- **`[R1272]`** SteamDB — Horizon Chase Turbo Charts — <https://steamdb.info/app/389140/charts/>
-- **`[R1273]`** SteamDB, 2026 — <https://steamdb.info/app/450670/charts/>
-- **`[R1274]`** SteamDB — art of rally Charts & Owner Estimations — <https://steamdb.info/app/550320/charts/>
-- **`[R1275]`** SteamDB — Ultimate Racing 2D Charts — <https://steamdb.info/app/808080/charts/>
-- **`[R1276]`** SteamDB — Updated Steam Pricing Recommendations (Mar 31, 2026) — <https://steamdb.info/blog/valve-price-matrix-2026-update/>
-- **`[R1277]`** SteamDB — Bloody Rally Show Online Multiplayer Update (Nov 2026) — <https://steamdb.info/patchnotes/26598806/>
-- **`[R1278]`** https://steamdb.info/patchnotes/7851670/ — <https://steamdb.info/patchnotes/7851670/>
-- **`[R1279]`** https://steamdb.info/patchnotes/9263145/ — <https://steamdb.info/patchnotes/9263145/>
-- **`[R1280]`** SteamDB — Steam Game Release Summary by Year — <https://steamdb.info/stats/releases/>
-- **`[R1281]`** https://steamspy.com/app/1097130 — <https://steamspy.com/app/1097130>
-- **`[R1282]`** SteamSpy, 2026 — <https://steamspy.com/app/2083210>
-- **`[R1283]`** Epic Games Store achievement unlock rates — <https://store.epicgames.com/achievements/make-way-bddf5f>
-- **`[R1284]`** https://store.epicgames.com/p/art-of-rally — <https://store.epicgames.com/p/art-of-rally>
-- **`[R1285]`** Epic Games Store, 2022 — <https://store.epicgames.com/p/ignition-5246f9>
-- **`[R1286]`** https://store.steampowered.com/app/108700/Death_Rally/ — <https://store.steampowered.com/app/108700/Death_Rally/>
-- **`[R1287]`** Steam Store — Circuit Superstars (App 1097130) — <https://store.steampowered.com/app/1097130/>
-- **`[R1288]`** https://store.steampowered.com/app/1097130/Circuit_Superstars/ — <https://store.steampowered.com/app/1097130/Circuit_Superstars/>
-- **`[R1289]`** https://store.steampowered.com/app/1285230/Ultimate_Racing_2D_2/ — <https://store.steampowered.com/app/1285230/Ultimate_Racing_2D_2/>
-- **`[R1290]`** https://store.steampowered.com/app/1297600/art_of_rally_OST/ — <https://store.steampowered.com/app/1297600/art_of_rally_OST/>
-- **`[R1291]`** Steam Store — It Takes Two (Friend's Pass) — <https://store.steampowered.com/app/1426210/It_Takes_Two/>
-- **`[R1292]`** Steam Prologue, 2025 — <https://store.steampowered.com/app/1435090/Bloody_Rally_Show_Prologue/>
-- **`[R1293]`** https://store.steampowered.com/app/1445790/ — <https://store.steampowered.com/app/1445790/>
-- **`[R1294]`** https://store.steampowered.com/app/1445790/Make_Way/ — <https://store.steampowered.com/app/1445790/Make_Way/>
-- **`[R1295]`** https://store.steampowered.com/app/1529180/Deck_RX_The_Deckbuilding_Racing_Game/ — <https://store.steampowered.com/app/1529180/Deck_RX_The_Deckbuilding_Racing_Game/>
-- **`[R1296]`** Victory Heat Rally — <https://store.steampowered.com/app/1594060/>
-- **`[R1297]`** https://store.steampowered.com/app/1594060/Victory_Heat_Rally/ — <https://store.steampowered.com/app/1594060/Victory_Heat_Rally/>
-- **`[R1298]`** Steam App 1728660 — <https://store.steampowered.com/app/1728660/>
-- **`[R1299]`** https://store.steampowered.com/app/207140/SpeedRunners/ — <https://store.steampowered.com/app/207140/SpeedRunners/>
-- **`[R1300]`** Steam Store — Super Woden GP 2 (App 2083210) — <https://store.steampowered.com/app/2083210/>
-- **`[R1301]`** https://store.steampowered.com/app/2083210/Super_Woden_GP_2/ — <https://store.steampowered.com/app/2083210/Super_Woden_GP_2/>
-- **`[R1302]`** https://store.steampowered.com/app/2104920/ — <https://store.steampowered.com/app/2104920/>
-- **`[R1303]`** https://store.steampowered.com/app/2104920/GeneRally_2/ — <https://store.steampowered.com/app/2104920/GeneRally_2/>
-- **`[R1304]`** https://store.steampowered.com/app/2174510/Backseat_Champions/ — <https://store.steampowered.com/app/2174510/Backseat_Champions/>
-- **`[R1305]`** New Star GP — <https://store.steampowered.com/app/2217580/>
-- **`[R1306]`** https://store.steampowered.com/app/2217580/New_Star_GP/ — <https://store.steampowered.com/app/2217580/New_Star_GP/>
-- **`[R1307]`** https://store.steampowered.com/app/2250420/art_of_rally_australia/ — <https://store.steampowered.com/app/2250420/art_of_rally_australia/>
-- **`[R1308]`** Steam, 2014 — <https://store.steampowered.com/app/262690/Little_Racers_STREET/>
-- **`[R1309]`** Parking Garage Rally Circuit — <https://store.steampowered.com/app/2737300/>
-- **`[R1310]`** https://store.steampowered.com/app/2737300/Parking_Garage_Rally_Circuit/ — <https://store.steampowered.com/app/2737300/Parking_Garage_Rally_Circuit/>
-- **`[R1311]`** https://store.steampowered.com/app/281280/ — <https://store.steampowered.com/app/281280/>
-- **`[R1312]`** Toybox Turbos — <https://store.steampowered.com/app/287260/>
-- **`[R1313]`** Steam Store — BlazeRush (App 302710) — <https://store.steampowered.com/app/302710/>
-- **`[R1314]`** https://store.steampowered.com/app/302710/BlazeRush/ — <https://store.steampowered.com/app/302710/BlazeRush/>
-- **`[R1315]`** https://store.steampowered.com/app/320140/ — <https://store.steampowered.com/app/320140/>
-- **`[R1316]`** Steam Rally Edge, 2026 — <https://store.steampowered.com/app/3218630/Super_Woden_Rally_Edge/>
-- **`[R1317]`** https://store.steampowered.com/app/358270/ — <https://store.steampowered.com/app/358270/>
-- **`[R1318]`** https://store.steampowered.com/app/358270/Death_Rally_Classic/ — <https://store.steampowered.com/app/358270/Death_Rally_Classic/>
-- **`[R1319]`** Horizon Chase Turbo — <https://store.steampowered.com/app/389140/>
-- **`[R1320]`** Steam Store — WheelMates (Friend's Pass RC Co-Op) — <https://store.steampowered.com/app/3905450/WheelMates/>
-- **`[R1321]`** https://store.steampowered.com/app/3949820/Parking_Garage_Rally_Circuit_European_Tour/ — <https://store.steampowered.com/app/3949820/Parking_Garage_Rally_Circuit_European_Tour/>
-- **`[R1322]`** Steam DLC, 2026 — <https://store.steampowered.com/app/4060690/Make_Way_Legends_Pack/>
-- **`[R1323]`** https://store.steampowered.com/app/446100/ — <https://store.steampowered.com/app/446100/>
-- **`[R1324]`** https://store.steampowered.com/app/446100/Mantis_Burn_Racing/ — <https://store.steampowered.com/app/446100/Mantis_Burn_Racing/>
-- **`[R1325]`** Steam SWGP3, 2026 — <https://store.steampowered.com/app/4516440/Super_Woden_GP_3/>
-- **`[R1326]`** Micro Machines World Series — <https://store.steampowered.com/app/535850/>
-- **`[R1327]`** https://store.steampowered.com/app/550320/ — <https://store.steampowered.com/app/550320/>
-- **`[R1328]`** https://store.steampowered.com/app/550320/art_of_rally/ — <https://store.steampowered.com/app/550320/art_of_rally/>
-- **`[R1329]`** Ignition — <https://store.steampowered.com/app/577990/>
-- **`[R1330]`** https://store.steampowered.com/app/577990/Ignition/ — <https://store.steampowered.com/app/577990/Ignition/>
-- **`[R1331]`** Steam UR2D 1, 2026 — <https://store.steampowered.com/app/808080/Ultimate_Racing_2D/>
-- **`[R1332]`** Bloody Rally Show — <https://store.steampowered.com/app/926860/>
-- **`[R1333]`** https://store.steampowered.com/app/926860/Bloody_Rally_Show/ — <https://store.steampowered.com/app/926860/Bloody_Rally_Show/>
-- **`[R1334]`** Steam — Funselektor Bundle, 2026 — <https://store.steampowered.com/bundle/36639/Funselektor_collectors_edition/>
-- **`[R1335]`** https://store.steampowered.com/developer/kodolinija/ — <https://store.steampowered.com/developer/kodolinija/>
-- **`[R1336]`** Steam Patch v1.1.0 notes, 2021 — <https://store.steampowered.com/news/?feed=steam_community_announcements&appids=1097130&appgroupname=Circuit+Superstars&enddate=1641024000>
-- **`[R1337]`** Steam Community Announcements — Circuit Superstars Balance & Slipstream Patch Notes — <https://store.steampowered.com/news/?feed=steam_community_announcements&appids=1097130&appgroupname=Circuit+Superstars&enddate=1672560000>
-- **`[R1338]`** Steam News Archive, 2024 — <https://store.steampowered.com/news/?feed=steam_community_announcements&appids=1097130&appgroupname=Circuit+Superstars&enddate=1735718400>
-- **`[R1339]`** Bloody Rally Show Steam Announcements — <https://store.steampowered.com/news/?headlines=0&feed=steam_community_announcements&appids=926860&appgroupname=Bloody+Rally+Show>
-- **`[R1340]`** Circuit Superstars Patch v1.1.0 (Siena & Reverse Layouts) — Steam News (Nov 2021) — <https://store.steampowered.com/news/app/1097130/view/3113671649272104378>
-- **`[R1341]`** Original Fire Games, 2023 — <https://store.steampowered.com/news/app/1097130/view/3645149037656527330>
-- **`[R1342]`** Original Fire Games, 2024 — <https://store.steampowered.com/news/app/1097130/view/4178853497476166888>
-- **`[R1343]`** Steam News, 2024 — <https://store.steampowered.com/news/app/1445790/view/4240783699881063966>
-- **`[R1344]`** Steam News, 2026 — <https://store.steampowered.com/news/app/1445790/view/510733750483551172>
-- **`[R1345]`** Steam News v1.3, 2025 — <https://store.steampowered.com/news/app/1445790/view/517455541724776024>
-- **`[R1346]`** Steam News, 2025 — <https://store.steampowered.com/news/app/1445790/view/538864124750202809>
-- **`[R1347]`** https://store.steampowered.com/news/app/1445790/view/697638207931549428 — <https://store.steampowered.com/news/app/1445790/view/697638207931549428>
-- **`[R1348]`** Steam News, 2026 — <https://store.steampowered.com/news/app/1445790/view/716791824502489168?l=english&snr=1_5_9_>
-- **`[R1349]`** https://store.steampowered.com/news/app/1851350/view/541100079887417487 — <https://store.steampowered.com/news/app/1851350/view/541100079887417487>
-- **`[R1350]`** Custom Skins (Patch 1.23) — <https://store.steampowered.com/news/app/2083210/view/4154078631375910549>
-- **`[R1351]`** Custom Driver Names (Patch 1.25) — <https://store.steampowered.com/news/app/2083210/view/4212630494661908634>
-- **`[R1352]`** https://store.steampowered.com/news/app/2104920/view/3502140638069868052 — <https://store.steampowered.com/news/app/2104920/view/3502140638069868052>
-- **`[R1353]`** https://store.steampowered.com/news/app/2104920/view/3663169144645428459 — <https://store.steampowered.com/news/app/2104920/view/3663169144645428459>
-- **`[R1354]`** https://store.steampowered.com/news/app/2104920/view/3682305818651986103 — <https://store.steampowered.com/news/app/2104920/view/3682305818651986103>
-- **`[R1355]`** Steam News Hub, 2025 — <https://store.steampowered.com/news/app/2217580>
-- **`[R1356]`** Steam News — Take Control!, 2025 — <https://store.steampowered.com/news/app/2217580/view/533216872394394625>
-- **`[R1357]`** https://store.steampowered.com/news/app/550320/view/2993191480166772217 — <https://store.steampowered.com/news/app/550320/view/2993191480166772217>
-- **`[R1358]`** https://store.steampowered.com/news/app/550320/view/3306227167849555517 — <https://store.steampowered.com/news/app/550320/view/3306227167849555517>
-- **`[R1359]`** https://store.steampowered.com/news/app/550320/view/496061541789991094 — <https://store.steampowered.com/news/app/550320/view/496061541789991094>
-- **`[R1360]`** https://store.steampowered.com/news/app/926860/view/4648234090320284411 — <https://store.steampowered.com/news/app/926860/view/4648234090320284411>
-- **`[R1361]`** Secret Mode / Steam News — Make Way Announcement & Ice BEAM Lineage (Jun 2023) — <https://store.steampowered.com/news/group/40103847/view/3645149672545327860>
-- **`[R1362]`** Valve / Steamworks, 2024 — <https://store.steampowered.com/news/group/4145017/view/3862463747997849618>
-- **`[R1363]`** Valve Steamworks Development — An Update on February 2027 Next Fest (Nov 30, 2026) — <https://store.steampowered.com/news/group/4145017/view/696530069632320391>
-- **`[R1364]`** https://store.steampowered.com/news/posts/?feed=steam_blog&enddate=1574719332 — <https://store.steampowered.com/news/posts/?feed=steam_blog&enddate=1574719332>
-- **`[R1365]`** EA Reveal — <https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=1097130&enddate=1619715061>
-- **`[R1366]`** Steam Early Access v0.2.0 notes, 2021 — <https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=1097130&enddate=1621535235>
-- **`[R1367]`** Steam Community Announcements — Circuit Superstars Friend Lobbies & Penalty Updates — <https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=1097130&enddate=1624556121>
-- **`[R1368]`** Valve — Steam Refunds Policy (14 Days / 2 Hours) — <https://store.steampowered.com/steam_refunds/>
-- **`[R1369]`** Unity Blog, 2024 — <https://unity.com/blog/unity-is-canceling-the-runtime-fee>
-- **`[R1370]`** Unity 6.7 Manual, 2026 — <https://unity.com/releases/editor/whats-new/6000.7.0f1>
-- **`[R1371]`** AppBrain — Horizon Chase Android Stats (Pre-May 2026 Removal) — <https://www.appbrain.com/app/horizon-chase-arcade-racing/com.aquiris.horizonchase>
-- **`[R1372]`** AppBrain, 2026b — <https://www.appbrain.com/app/reckless-racing-3/com.pixelbite.rr3>
-- **`[R1373]`** AppBrain, 2026a — <https://www.appbrain.com/app/reckless-racing-hd/com.polarbit.RecklessRacingPlay>
-- **`[R1374]`** Audiokinetic Part 1, 2021 — <https://www.audiokinetic.com/en/community/blog/loop-based-car-engine-design-with-wwise-part-1/>
-- **`[R1375]`** Audiokinetic Part 2, 2021 — <https://www.audiokinetic.com/en/community/blog/loop-based-car-engine-design-with-wwise-part-2/>
-- **`[R1376]`** Audiokinetic Wwise 101, 2026 — <https://www.audiokinetic.com/en/courses/wwise101/?source=wwise101&id=ducking>
-- **`[R1377]`** Audiokinetic Auto-Ducking, 2026 — <https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=Help&id=auto_ducking>
-- **`[R1378]`** Audiokinetic Priority, 2026 — <https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=Help&id=defining_playback_priority>
-- **`[R1379]`** Audiokinetic Sidechain, 2026 — <https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=Help&id=wwise_sidechain_send_effect>
-- **`[R1380]`** Audiokinetic REV, 2026 — <https://www.audiokinetic.com/en/wwise/plugins/crankcase-rev-plugin/>
-- **`[R1381]`** Audiokinetic, 2026 — <https://www.audiokinetic.com/en/wwise/pricing/for-games/>
-- **`[R1382]`** Deku Deals, 2026 — <https://www.dekudeals.com/items/absolute-drift>
-- **`[R1383]`** https://www.dekudeals.com/items/art-of-rally — <https://www.dekudeals.com/items/art-of-rally>
-- **`[R1384]`** https://www.dekudeals.com/items/circuit-superstars-top-gear-the-stig-challenge — <https://www.dekudeals.com/items/circuit-superstars-top-gear-the-stig-challenge>
-- **`[R1385]`** Deku Deals — Horizon Chase Turbo (MSRP & Metacritic) — <https://www.dekudeals.com/items/horizon-chase-turbo>
-- **`[R1386]`** Deku Deals, 2026 — <https://www.dekudeals.com/items/hot-lap-league-deluxe-edition-switch>
-- **`[R1387]`** Deku Deals, 2026 — <https://www.dekudeals.com/items/make-way>
-- **`[R1388]`** Deku Deals — New Star GP (Switch MSRP & Metacritic) — <https://www.dekudeals.com/items/new-star-gp>
-- **`[R1389]`** Deku Deals, 2026 — <https://www.dekudeals.com/items/rush-rally-origins>
-- **`[R1390]`** https://www.fia.com/system/files/documents/appendix_o_2026_published_03112026_2.pdf — <https://www.fia.com/system/files/documents/appendix_o_2026_published_03112026_2.pdf>
-- **`[R1391]`** FMOD Docs 2.04, 2026 — <https://www.fmod.com/docs/2.04/api/managing-resources-in-the-core-api.html>
-- **`[R1392]`** FMOD Studio Troubleshooting, 2026 — <https://www.fmod.com/docs/2.04/studio/troubleshooting.html>
-- **`[R1393]`** FMOD, 2026 — <https://www.fmod.com/licensing>
-- **`[R1394]`** GameAnalytics — 2026 Mobile & PC Gaming Benchmarks (Aug 24, 2026) — <https://www.gameanalytics.com/reports/2026-mobile-pc-gaming-benchmarks>
-- **`[R1395]`** GOG.com, 2026 — <https://www.gog.com/en/game/ignition>
-- **`[R1396]`** Pure Xbox, 2025 — <https://www.purexbox.com/news/2025/05/six-xbox-games-are-shutting-down-their-servers-in-june-2025>
-- **`[R1397]`** Unreal Engine EULA Log, 2024 — <https://www.unrealengine.com/eula-change-log/unreal>
-- **`[R1398]`** Epic Games, 2026 — <https://www.unrealengine.com/release>
-- **`[R1399]`** https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html — <https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html>
-- **`[R1400]`** W3C WAI, SC 2.5.8 — <https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html>
+- **`[R1252]`** Sensor Tower / Video Game Insights — art of rally Steam Stats — <https://app.sensortower.com/vgi/game/art-of-rally>
+- **`[R1253]`** Sensor Tower / VGI — Circuit Superstars Steam Stats — <https://app.sensortower.com/vgi/game/circuit-superstars>
+- **`[R1254]`** Sensor Tower / VGI — Horizon Chase Turbo Steam Stats — <https://app.sensortower.com/vgi/game/horizon-chase-turbo>
+- **`[R1255]`** Sensor Tower / VGI — Make Way Steam Stats — <https://app.sensortower.com/vgi/game/make-way>
+- **`[R1256]`** Sensor Tower / VGI — Mantis Burn Racing Steam Stats — <https://app.sensortower.com/vgi/game/mantis-burn-racing>
+- **`[R1257]`** Sensor Tower / VGI — Micro Machines World Series Steam Stats — <https://app.sensortower.com/vgi/game/micro-machines-world-series>
+- **`[R1258]`** Sensor Tower / VGI — Parking Garage Rally Circuit Steam Stats — <https://app.sensortower.com/vgi/game/parking-garage-rally-circuit>
+- **`[R1259]`** Sensor Tower / VGI — Victory Heat Rally Steam Stats — <https://app.sensortower.com/vgi/game/victory-heat-rally>
+- **`[R1260]`** Apple App Store, 2025 — <https://apps.apple.com/ae/app/new-star-gp/id1624667058>
+- **`[R1261]`** App Store, DATA WING — <https://apps.apple.com/au/app/data-wing/id1206723870>
+- **`[R1262]`** https://apps.apple.com/ga/app/skidz-retro-top-down-racing/id6835037940 — <https://apps.apple.com/ga/app/skidz-retro-top-down-racing/id6835037940>
+- **`[R1263]`** App Store UK, 2026 — <https://apps.apple.com/gb/app/reckless-racing-3/id882453590>
+- **`[R1264]`** App Store GB, 2025 — <https://apps.apple.com/gb/app/rush-rally-origins/id1557502285?see-all=reviews>
+- **`[R1265]`** https://apps.apple.com/id/app/hot-lap-league/id1526090084 — <https://apps.apple.com/id/app/hot-lap-league/id1526090084>
+- **`[R1266]`** https://apps.apple.com/se/app/art-of-rally/id6459581344?l=en-GB&platform=mac — <https://apps.apple.com/se/app/art-of-rally/id6459581344?l=en-GB&platform=mac>
+- **`[R1267]`** https://apps.apple.com/sg/app/new-star-gp/id1624667058 — <https://apps.apple.com/sg/app/new-star-gp/id1624667058>
+- **`[R1268]`** App Store RR2, 2020 — <https://apps.apple.com/ua/app/reckless-racing-2/id476274173>
+- **`[R1269]`** App Store, Art of Rally — <https://apps.apple.com/us/app/art-of-rally/id6459581344>
+- **`[R1270]`** https://apps.apple.com/us/app/data-wing/id1206723870 — <https://apps.apple.com/us/app/data-wing/id1206723870>
+- **`[R1271]`** https://apps.apple.com/us/app/death-rally/id422020153 — <https://apps.apple.com/us/app/death-rally/id422020153>
+- **`[R1272]`** Apple App Store, 2025 — <https://apps.apple.com/us/app/new-star-gp/id1624667058?l=es-MX>
+- **`[R1273]`** App Store US, 2026 — <https://apps.apple.com/us/app/reckless-racing-3/id882453590>
+- **`[R1274]`** App Store RR HD, 2026 — <https://apps.apple.com/us/app/reckless-racing-hd/id386239683>
+- **`[R1275]`** PlayStation.Blog, 2011 — <https://blog.playstation.com/2011/11/22/introducing-motorstorm-rc-for-psn-and-ps-vita/>
+- **`[R1276]`** PlayStation.Blog, 2012a — <https://blog.playstation.com/2012/02/22/motorstorm-rc-comes-to-ps-vita-ps3-on-march-6th/>
+- **`[R1277]`** PlayStation.Blog, 2012b — <https://blog.playstation.com/2012/03/05/motorstorm-rc-driving-to-ps-vita-for-free-courtesy-of-scion/>
+- **`[R1278]`** PlayStation.Blog, 2012c — <https://blog.playstation.com/2012/04/02/motorstorm-rc-carnival-expansion-hits-tomorrow/>
+- **`[R1279]`** PlayStation.Blog, 2021 — <https://blog.playstation.com/2021/02/19/blizzard-arcade-collection-arrives-today-on-ps4-and-ps5/>
+- **`[R1280]`** https://box2d.org/documentation/md_simulation.html — <https://box2d.org/documentation/md_simulation.html>
+- **`[R1281]`** https://box2d.org/files/ErinCatto_ModelingAndSolvingConstraints_GDC2009.pdf — <https://box2d.org/files/ErinCatto_ModelingAndSolvingConstraints_GDC2009.pdf>
+- **`[R1282]`** https://box2d.org/posts/2020/06/ghost-collisions/ — <https://box2d.org/posts/2020/06/ghost-collisions/>
+- **`[R1283]`** Box2D, 2024 — <https://box2d.org/posts/2024/08/determinism/>
+- **`[R1284]`** Box2D, 2025 — <https://box2d.org/posts/2025/04/box2d-3.1/>
+- **`[R1285]`** *Ignition* Official Manual, 1997 — <https://cdn.akamai.steamstatic.com/steam/apps/577990/manuals/ignition_manual_en.pdf?t=1668618699>
+- **`[R1286]`** Epic Dev Docs, 2026 — <https://dev.epicgames.com/community/learning/tutorials/lMxR/unreal-engine-car-skid-marks-tutorial>
+- **`[R1287]`** Epic Games Docs, Landscape Splines — <https://dev.epicgames.com/documentation/unreal-engine/landscape-splines-in-unreal-engine?lang=en-US>
+- **`[R1288]`** Epic Games, 2026 — <https://dev.epicgames.com/documentation/unreal-engine/physics-in-unreal-engine>
+- **`[R1289]`** Epic Games UE 4.27 Docs, n.d. — <https://dev.epicgames.com/documentation/unreal-engine/stylized-rendering-materials?application_version=4.27>
+- **`[R1290]`** Apple Developer — App Store Small Business Program (15% Commission) — <https://developer.apple.com/app-store/small-business-program/>
+- **`[R1291]`** Apple HIG, Buttons — <https://developer.apple.com/design/human-interface-guidelines/buttons>
+- **`[R1292]`** Nintendo Developer Portal — Developing for Nintendo Switch 2 — <https://developer.nintendo.com/home/developing-for-switch2>
+- **`[R1293]`** Unity Discussions, 2026 — <https://discussions.unity.com/t/render-pipelines-strategy-for-2026/1710004/print>
+- **`[R1294]`** Unity URP Docs, 2026 — <https://docs.unity.com/en-us/engine/6000.0/manual/visual-effects/decals/renderer-feature-decal/decal>
+- **`[R1295]`** Unity GPU Instancing Docs, 2026 — <https://docs.unity.com/en-us/engine/6000.6/manual/analysis/graphics-performance-profiling/reduce-draw-calls/gpuinstancing/gpuinstancing>
+- **`[R1296]`** Unity Documentation, n.d. — <https://docs.unity3d.com/Packages/com.unity.cinemachine@2.9/manual/CinemachineBodyFramingTransposer.html>
+- **`[R1297]`** https://docs.unity3d.com/Packages/com.unity.cinemachine@3.1/manual/CinemachineGroupFraming.html — <https://docs.unity3d.com/Packages/com.unity.cinemachine@3.1/manual/CinemachineGroupFraming.html>
+- **`[R1298]`** Unity Splines Docs, 2024 — <https://docs.unity3d.com/Packages/com.unity.splines@2.3/changelog/CHANGELOG.html>
+- **`[R1299]`** Gamalytic — Developer Profile: Funselektor — <https://gamalytic.com/developer/Funselektor>
+- **`[R1300]`** Gamalytic peer table, 2026 — <https://gamalytic.com/game/1329500>
+- **`[R1301]`** Gamalytic — Bloody Rally Show: Prologue Steam Stats — <https://gamalytic.com/game/1435090>
+- **`[R1302]`** Gamalytic — Forza Horizon 5 Steam Stats — <https://gamalytic.com/game/1551360>
+- **`[R1303]`** Gamalytic — Rush Rally 3 Steam Stats — <https://gamalytic.com/game/2020860>
+- **`[R1304]`** Gamalytic — Super Woden GP 2 Steam Stats — <https://gamalytic.com/game/2083210>
+- **`[R1305]`** Gamalytic, 2026 — <https://gamalytic.com/game/2083210?utm_source=SteamDB>
+- **`[R1306]`** Gamalytic — Assetto Corsa Steam Stats — <https://gamalytic.com/game/244210>
+- **`[R1307]`** Gamalytic — Forza Horizon 6 Steam Stats — <https://gamalytic.com/game/2483190>
+- **`[R1308]`** Gamalytic — Karting Superstars Steam Stats — <https://gamalytic.com/game/2503220/>
+- **`[R1309]`** Gamalytic — over the hill Steam Stats — <https://gamalytic.com/game/2929250>
+- **`[R1310]`** Gamalytic — Make Way: Legends Pack Steam Stats — <https://gamalytic.com/game/4060690>
+- **`[R1311]`** https://gamalytic.com/game/711540 — <https://gamalytic.com/game/711540>
+- **`[R1312]`** Gentlemen of Science, n.d. — <https://gentsci.com/app/dev-assistance/>
+- **`[R1313]`** GitHub — nsgp-vr, 2026 — <https://github.com/drowhunter/nsgp-vr>
+- **`[R1314]`** `Karlos-fr/fun-tracks-recomp-releases`, 2026 — <https://github.com/Karlos-fr/fun-tracks-recomp-releases>
+- **`[R1315]`** https://github.com/MiSTer-devel/Arcade-AtariSystem2_MiSTer — <https://github.com/MiSTer-devel/Arcade-AtariSystem2_MiSTer>
+- **`[R1316]`** plasticbugs, 2026 — <https://github.com/plasticbugs/analogue-pocket-atarisy2/blob/main/README.md>
+- **`[R1317]`** https://github.com/spacejack/carphysics2d — <https://github.com/spacejack/carphysics2d>
+- **`[R1318]`** `xesf/ignition`, 2026 — <https://github.com/xesf/ignition>
+- **`[R1319]`** `xesf/ignition`, 2026 — <https://github.com/xesf/ignition/releases>
+- **`[R1320]`** `Zeusthenen/Ignition-Vita`, 2026 — <https://github.com/Zeusthenen/Ignition-Vita>
+- **`[R1321]`** Godot Engine Home, 2026 — <https://godotengine.org/>
+- **`[R1322]`** Godot Foundation, 2026 — <https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/>
+- **`[R1323]`** Godot Engine, 2026 — <https://godotengine.org/releases/4.6/>
+- **`[R1324]`** How To Market A Game (Chris Zukowski) — What the hell happened in 2024? (Jan 2025) — <https://howtomarketagame.com/2025/01/15/what-the-hell-happened-in-2024/>
+- **`[R1325]`** How To Market A Game (Chris Zukowski) — What the hell happened in 2025? (Jan 2026) — <https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/>
+- **`[R1326]`** Zukowski, Apr 2026 — <https://howtomarketagame.com/2026/04/13/making-sense-of-the-february-2026-steam-next-fest/>
+- **`[R1327]`** Zukowski, Jul 2026 — <https://howtomarketagame.com/2026/07/13/did-ai-slop-ruin-steam-next-fest-june-2026/>
+- **`[R1328]`** How To Market A Game (Chris Zukowski) — State of Virtual 3rd-Party Festivals 2026 (Aug 2026) — <https://howtomarketagame.com/2026/08/11/the-state-of-virtual-3rd-party-festivals-2026/>
+- **`[R1329]`** How To Market A Game (Chris Zukowski) — Wishlist Inflation Is Real (Oct 2026) — <https://howtomarketagame.com/2026/10/13/wishlist-inflation-is-real-but-they-are-still-important/>
+- **`[R1330]`** Zukowski, Oct 2026 — <https://howtomarketagame.com/2026/10/21/how-sloppy-is-the-october-2026-steam-next-fest/>
+- **`[R1331]`** Nintendo *Iwata Asks*, 2008 — <https://iwataasks.nintendo.com/interviews/wii/mariokart/0/0/>
+- **`[R1332]`** Microsoft Learn, XINPUT_GAMEPAD — <https://learn.microsoft.com/en-us/windows/win32/api/xinput/ns-xinput-xinput_gamepad>
+- **`[R1333]`** Microsoft Learn, XInput — <https://learn.microsoft.com/en-us/windows/win32/xinput/getting-started-with-xinput>
+- **`[R1334]`** https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/101 — <https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/101>
+- **`[R1335]`** https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/102 — <https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/102>
+- **`[R1336]`** Microsoft XAG 103 — <https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103>
+- **`[R1337]`** Microsoft XAG 107 — <https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/107>
+- **`[R1338]`** Material Design 3, Structure — <https://m3.material.io/foundations/designing/structure>
+- **`[R1339]`** Xbox Wire, 2023 — <https://news.xbox.com/en-us/2023/04/27/forza-motorsport-accessibility-features-blind-driving/>
+- **`[R1340]`** GameDiscoverCo — Steam Refunds: How Many Should You Expect? (Feb 4, 2025) — <https://newsletter.gamediscover.co/p/steam-refunds-how-many-should-you>
+- **`[R1341]`** GameDiscoverCo — The State of Steam Wishlist Conversions: 2024–2025 (Oct 2025) — <https://newsletter.gamediscover.co/p/the-state-of-steam-wishlist-conversions>
+- **`[R1342]`** Steamworks Documentation — Steam Remote Play & Remote Play Together — <https://partner.steamgames.com/doc/features/remoteplay>
+- **`[R1343]`** Steamworks, In-Game Actions File — <https://partner.steamgames.com/doc/features/steam_controller/iga_file?l=romanian>
+- **`[R1344]`** Steamworks, Input Source Modes — <https://partner.steamgames.com/doc/features/steam_controller/input_source_modes>
+- **`[R1345]`** Steamworks, Input Best Practices — <https://partner.steamgames.com/doc/features/steam_controller/steam_input_gamepad_emulation_bestpractices>
+- **`[R1346]`** Steamworks Documentation — Discounting Rules & 30-Day Cooldowns — <https://partner.steamgames.com/doc/marketing/discounts>
+- **`[R1347]`** Steamworks Documentation — Upcoming Steam Events (2026–2027 Schedule) — <https://partner.steamgames.com/doc/marketing/upcoming_events>
+- **`[R1348]`** Steamworks Documentation — Steam Next Fest Eligibility & Deadlines — <https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest>
+- **`[R1349]`** Steamworks Documentation — Steam Deck & Steam Machine Compatibility Review — <https://partner.steamgames.com/doc/steamdeck/compat>
+- **`[R1350]`** Google Play — DATA WING — <https://play.google.com/store/apps/details?id=com.DanVogt.DATAWING>
+- **`[R1351]`** Google Play — Reckless Racing 3 — <https://play.google.com/store/apps/details?id=com.pixelbite.rr3&hl=en_US>
+- **`[R1352]`** Pure Nintendo (6/10) — <https://purenintendo.com/review-make-way-nintendo-switch/>
+- **`[R1353]`** FMOD Q&A, 2023 — <https://qa.fmod.com/t/correct-way-of-sending-parameters-to-fmod-choppy-sound/20905>
+- **`[R1354]`** FMOD Q&A, 2016 — <https://qa.fmod.com/t/skid/12531>
+- **`[R1355]`** https://steam-revenue-calculator.com/app/550320/art-of-rally — <https://steam-revenue-calculator.com/app/550320/art-of-rally>
+- **`[R1356]`** https://steamcharts.com/app/1097130 — <https://steamcharts.com/app/1097130>
+- **`[R1357]`** https://steamcommunity.com/app/1097130/discussions/0/3095635055518827702/ — <https://steamcommunity.com/app/1097130/discussions/0/3095635055518827702/>
+- **`[R1358]`** https://steamcommunity.com/app/1097130/discussions/0/3103515084632475567/ — <https://steamcommunity.com/app/1097130/discussions/0/3103515084632475567/>
+- **`[R1359]`** Steam Community, Circuit Superstars — <https://steamcommunity.com/app/1097130/discussions/0/4842022494094404862/>
+- **`[R1360]`** Steam News Hub, 2025 — <https://steamcommunity.com/app/1445790/allnews/>
+- **`[R1361]`** Steam Demo Feedback, 2023 — <https://steamcommunity.com/app/1445790/discussions/0/3905242062790664847/?l=koreana&ctp=1>
+- **`[R1362]`** Steam weapon/hazard toggle thread — <https://steamcommunity.com/app/1445790/discussions/0/601892508614557558/>
+- **`[R1363]`** Steam Negative Reviews, 2025 — <https://steamcommunity.com/app/1445790/negativereviews/?browsefilter=toprated>
+- **`[R1364]`** Steam Reviews, 2024 — <https://steamcommunity.com/app/1445790/reviews/?browsefilter=toprated>
+- **`[R1365]`** Steam Discussions SWGP1, 2023 — <https://steamcommunity.com/app/1534180/discussions/0/5828254465013461622/>
+- **`[R1366]`** Oval Thread — <https://steamcommunity.com/app/2083210/discussions/0/4029094770944994227/?l=english&ctp=2>
+- **`[R1367]`** Steam Discussions, 2024 — <https://steamcommunity.com/app/2083210/discussions/0/4354491703528297300/?l=french>
+- **`[R1368]`** Steam Discussions, 2024 — <https://steamcommunity.com/app/2083210/discussions/0/4516633293699865807/?l=french>
+- **`[R1369]`** Steam Community Discussions, 2023 — <https://steamcommunity.com/app/2217580/discussions/0/3803905364136778119/>
+- **`[R1370]`** Steam Community — Parking Garage Rally Circuit (Liberty Island) — <https://steamcommunity.com/app/2737300/discussions/0/4844274022640861685/>
+- **`[R1371]`** Steam Discussions — PGRC Complete Cheat Code List — <https://steamcommunity.com/app/2737300/discussions/0/4844274259591945447/>
+- **`[R1372]`** Steam Discussions — PGRC Favorite Track(s) & Shortcut Discussion — <https://steamcommunity.com/app/2737300/discussions/0/599641632829133502/>
+- **`[R1373]`** https://steamcommunity.com/app/302710/reviews/?l=english&browsefilter=toprated — <https://steamcommunity.com/app/302710/reviews/?l=english&browsefilter=toprated>
+- **`[R1374]`** Steam Community — Absolute Drift Negative User Reviews — <https://steamcommunity.com/app/320140/negativereviews/?l=english&browsefilter=toprated>
+- **`[R1375]`** Steam Discussions Camera, 2021 — <https://steamcommunity.com/app/550320/discussions/0/3050611812303616565/>
+- **`[R1376]`** Steam Community, Art of Rally — <https://steamcommunity.com/app/550320/discussions/0/3191365090836493297/>
+- **`[R1377]`** Steam Community, Art of Rally — <https://steamcommunity.com/app/550320/discussions/0/5242718027645734485/>
+- **`[R1378]`** Steam Community, 2025 — <https://steamcommunity.com/app/550320/discussions/0/594021624312802225/>
+- **`[R1379]`** Steam Discussions, 2022 — <https://steamcommunity.com/app/577990/discussions/0/3726197342911026241/>
+- **`[R1380]`** Steamworks Development — New Revenue Share Tiers (Nov 30, 2018) — <https://steamcommunity.com/groups/steamworks/announcements/detail/1697191267930157838>
+- **`[R1381]`** https://steamcommunity.com/sharedfiles/filedetails/?id=2233245383 — <https://steamcommunity.com/sharedfiles/filedetails/?id=2233245383>
+- **`[R1382]`** https://steamcommunity.com/sharedfiles/filedetails/?id=2245118668 — <https://steamcommunity.com/sharedfiles/filedetails/?id=2245118668>
+- **`[R1383]`** https://steamcommunity.com/sharedfiles/filedetails/?id=2375158620 — <https://steamcommunity.com/sharedfiles/filedetails/?id=2375158620>
+- **`[R1384]`** Super Woden GP 2 — Steam Guide: Event Farming Median Lap Ladder (Kylethelion, v1.01b) — <https://steamcommunity.com/sharedfiles/filedetails/?id=3082023278>
+- **`[R1385]`** Steam Community Achievement Guide, 2024 — <https://steamcommunity.com/sharedfiles/filedetails/?id=3211427238>
+- **`[R1386]`** Steam Guide — How To Make PGRC Mod Tracks (Godot 4.5 / 8×8 Tiles) — <https://steamcommunity.com/sharedfiles/filedetails/?id=3609386018>
+- **`[R1387]`** Steam Community — The Technicalities of Absolute Drifting (2016) — <https://steamcommunity.com/sharedfiles/filedetails/?id=720312667>
+- **`[R1388]`** Steam Workshop, 2026 — <https://steamcommunity.com/workshop/browse/?appid=1285230&browsesort=trend&section=readytouseitems>
+- **`[R1389]`** SteamDB — Circuit Superstars Charts & Owner Estimations — <https://steamdb.info/app/1097130/charts/>
+- **`[R1390]`** SteamDB — Ultimate Racing 2D 2 Charts — <https://steamdb.info/app/1285230/charts/>
+- **`[R1391]`** SteamDB, 2026 — <https://steamdb.info/app/1445790/>
+- **`[R1392]`** https://steamdb.info/app/1445790/charts/ — <https://steamdb.info/app/1445790/charts/>
+- **`[R1393]`** SteamDB — Victory Heat Rally Charts & Owner Estimations — <https://steamdb.info/app/1594060/charts/>
+- **`[R1394]`** SteamDB — Rush Rally Origins Charts & Owner Estimations — <https://steamdb.info/app/1728660/charts/>
+- **`[R1395]`** SteamDB — Stampede: Racing Royale Charts & Stats — <https://steamdb.info/app/1851350/charts/>
+- **`[R1396]`** SteamDB telemetry — <https://steamdb.info/app/2083210/>
+- **`[R1397]`** https://steamdb.info/app/2083210/charts/ — <https://steamdb.info/app/2083210/charts/>
+- **`[R1398]`** SteamDB — GeneRally 2 Charts & Owner Estimations — <https://steamdb.info/app/2104920/charts/>
+- **`[R1399]`** SteamDB, 2026 — <https://steamdb.info/app/2217580/>
+- **`[R1400]`** SteamDB, 2026 — <https://steamdb.info/app/262690/>
+- **`[R1401]`** SteamDB — Parking Garage Rally Circuit Charts & Owner Estimations — <https://steamdb.info/app/2737300/charts/>
+- **`[R1402]`** SteamDB — BlazeRush Charts & Owner Estimations — <https://steamdb.info/app/302710/charts/>
+- **`[R1403]`** SteamDB — F1 25 Charts & Gamalytic Estimate — <https://steamdb.info/app/3059520/charts/>
+- **`[R1404]`** SteamDB — Absolute Drift Charts & Owner Estimations — <https://steamdb.info/app/320140/charts/>
+- **`[R1405]`** SteamDB — Horizon Chase Turbo Charts — <https://steamdb.info/app/389140/charts/>
+- **`[R1406]`** SteamDB, 2026 — <https://steamdb.info/app/450670/charts/>
+- **`[R1407]`** SteamDB — art of rally Charts & Owner Estimations — <https://steamdb.info/app/550320/charts/>
+- **`[R1408]`** SteamDB — Ultimate Racing 2D Charts — <https://steamdb.info/app/808080/charts/>
+- **`[R1409]`** SteamDB — Updated Steam Pricing Recommendations (Mar 31, 2026) — <https://steamdb.info/blog/valve-price-matrix-2026-update/>
+- **`[R1410]`** SteamDB — Bloody Rally Show Online Multiplayer Update (Nov 2026) — <https://steamdb.info/patchnotes/26598806/>
+- **`[R1411]`** https://steamdb.info/patchnotes/7851670/ — <https://steamdb.info/patchnotes/7851670/>
+- **`[R1412]`** https://steamdb.info/patchnotes/9263145/ — <https://steamdb.info/patchnotes/9263145/>
+- **`[R1413]`** SteamDB — Steam Game Release Summary by Year — <https://steamdb.info/stats/releases/>
+- **`[R1414]`** https://steamspy.com/app/1097130 — <https://steamspy.com/app/1097130>
+- **`[R1415]`** SteamSpy, 2026 — <https://steamspy.com/app/2083210>
+- **`[R1416]`** Epic Games Store achievement unlock rates — <https://store.epicgames.com/achievements/make-way-bddf5f>
+- **`[R1417]`** https://store.epicgames.com/p/art-of-rally — <https://store.epicgames.com/p/art-of-rally>
+- **`[R1418]`** Epic Games Store, 2022 — <https://store.epicgames.com/p/ignition-5246f9>
+- **`[R1419]`** https://store.steampowered.com/app/108700/Death_Rally/ — <https://store.steampowered.com/app/108700/Death_Rally/>
+- **`[R1420]`** Steam Store — Circuit Superstars (App 1097130) — <https://store.steampowered.com/app/1097130/>
+- **`[R1421]`** https://store.steampowered.com/app/1097130/Circuit_Superstars/ — <https://store.steampowered.com/app/1097130/Circuit_Superstars/>
+- **`[R1422]`** https://store.steampowered.com/app/1285230/Ultimate_Racing_2D_2/ — <https://store.steampowered.com/app/1285230/Ultimate_Racing_2D_2/>
+- **`[R1423]`** https://store.steampowered.com/app/1297600/art_of_rally_OST/ — <https://store.steampowered.com/app/1297600/art_of_rally_OST/>
+- **`[R1424]`** Steam Store — It Takes Two (Friend's Pass) — <https://store.steampowered.com/app/1426210/It_Takes_Two/>
+- **`[R1425]`** Steam Prologue, 2025 — <https://store.steampowered.com/app/1435090/Bloody_Rally_Show_Prologue/>
+- **`[R1426]`** https://store.steampowered.com/app/1445790/ — <https://store.steampowered.com/app/1445790/>
+- **`[R1427]`** https://store.steampowered.com/app/1445790/Make_Way/ — <https://store.steampowered.com/app/1445790/Make_Way/>
+- **`[R1428]`** https://store.steampowered.com/app/1529180/Deck_RX_The_Deckbuilding_Racing_Game/ — <https://store.steampowered.com/app/1529180/Deck_RX_The_Deckbuilding_Racing_Game/>
+- **`[R1429]`** Victory Heat Rally — <https://store.steampowered.com/app/1594060/>
+- **`[R1430]`** https://store.steampowered.com/app/1594060/Victory_Heat_Rally/ — <https://store.steampowered.com/app/1594060/Victory_Heat_Rally/>
+- **`[R1431]`** Steam App 1728660 — <https://store.steampowered.com/app/1728660/>
+- **`[R1432]`** https://store.steampowered.com/app/207140/SpeedRunners/ — <https://store.steampowered.com/app/207140/SpeedRunners/>
+- **`[R1433]`** Steam Store — Super Woden GP 2 (App 2083210) — <https://store.steampowered.com/app/2083210/>
+- **`[R1434]`** https://store.steampowered.com/app/2083210/Super_Woden_GP_2/ — <https://store.steampowered.com/app/2083210/Super_Woden_GP_2/>
+- **`[R1435]`** https://store.steampowered.com/app/2104920/ — <https://store.steampowered.com/app/2104920/>
+- **`[R1436]`** https://store.steampowered.com/app/2104920/GeneRally_2/ — <https://store.steampowered.com/app/2104920/GeneRally_2/>
+- **`[R1437]`** https://store.steampowered.com/app/2174510/Backseat_Champions/ — <https://store.steampowered.com/app/2174510/Backseat_Champions/>
+- **`[R1438]`** New Star GP — <https://store.steampowered.com/app/2217580/>
+- **`[R1439]`** https://store.steampowered.com/app/2217580/New_Star_GP/ — <https://store.steampowered.com/app/2217580/New_Star_GP/>
+- **`[R1440]`** https://store.steampowered.com/app/2250420/art_of_rally_australia/ — <https://store.steampowered.com/app/2250420/art_of_rally_australia/>
+- **`[R1441]`** Steam, 2014 — <https://store.steampowered.com/app/262690/Little_Racers_STREET/>
+- **`[R1442]`** Parking Garage Rally Circuit — <https://store.steampowered.com/app/2737300/>
+- **`[R1443]`** https://store.steampowered.com/app/2737300/Parking_Garage_Rally_Circuit/ — <https://store.steampowered.com/app/2737300/Parking_Garage_Rally_Circuit/>
+- **`[R1444]`** https://store.steampowered.com/app/281280/ — <https://store.steampowered.com/app/281280/>
+- **`[R1445]`** Toybox Turbos — <https://store.steampowered.com/app/287260/>
+- **`[R1446]`** Steam Store — BlazeRush (App 302710) — <https://store.steampowered.com/app/302710/>
+- **`[R1447]`** https://store.steampowered.com/app/302710/BlazeRush/ — <https://store.steampowered.com/app/302710/BlazeRush/>
+- **`[R1448]`** https://store.steampowered.com/app/320140/ — <https://store.steampowered.com/app/320140/>
+- **`[R1449]`** Steam Rally Edge, 2026 — <https://store.steampowered.com/app/3218630/Super_Woden_Rally_Edge/>
+- **`[R1450]`** https://store.steampowered.com/app/358270/ — <https://store.steampowered.com/app/358270/>
+- **`[R1451]`** https://store.steampowered.com/app/358270/Death_Rally_Classic/ — <https://store.steampowered.com/app/358270/Death_Rally_Classic/>
+- **`[R1452]`** Horizon Chase Turbo — <https://store.steampowered.com/app/389140/>
+- **`[R1453]`** Steam Store — WheelMates (Friend's Pass RC Co-Op) — <https://store.steampowered.com/app/3905450/WheelMates/>
+- **`[R1454]`** https://store.steampowered.com/app/3949820/Parking_Garage_Rally_Circuit_European_Tour/ — <https://store.steampowered.com/app/3949820/Parking_Garage_Rally_Circuit_European_Tour/>
+- **`[R1455]`** Steam DLC, 2026 — <https://store.steampowered.com/app/4060690/Make_Way_Legends_Pack/>
+- **`[R1456]`** https://store.steampowered.com/app/446100/ — <https://store.steampowered.com/app/446100/>
+- **`[R1457]`** https://store.steampowered.com/app/446100/Mantis_Burn_Racing/ — <https://store.steampowered.com/app/446100/Mantis_Burn_Racing/>
+- **`[R1458]`** Steam SWGP3, 2026 — <https://store.steampowered.com/app/4516440/Super_Woden_GP_3/>
+- **`[R1459]`** Micro Machines World Series — <https://store.steampowered.com/app/535850/>
+- **`[R1460]`** https://store.steampowered.com/app/550320/ — <https://store.steampowered.com/app/550320/>
+- **`[R1461]`** https://store.steampowered.com/app/550320/art_of_rally/ — <https://store.steampowered.com/app/550320/art_of_rally/>
+- **`[R1462]`** Ignition — <https://store.steampowered.com/app/577990/>
+- **`[R1463]`** https://store.steampowered.com/app/577990/Ignition/ — <https://store.steampowered.com/app/577990/Ignition/>
+- **`[R1464]`** Steam UR2D 1, 2026 — <https://store.steampowered.com/app/808080/Ultimate_Racing_2D/>
+- **`[R1465]`** Bloody Rally Show — <https://store.steampowered.com/app/926860/>
+- **`[R1466]`** https://store.steampowered.com/app/926860/Bloody_Rally_Show/ — <https://store.steampowered.com/app/926860/Bloody_Rally_Show/>
+- **`[R1467]`** Steam — Funselektor Bundle, 2026 — <https://store.steampowered.com/bundle/36639/Funselektor_collectors_edition/>
+- **`[R1468]`** https://store.steampowered.com/developer/kodolinija/ — <https://store.steampowered.com/developer/kodolinija/>
+- **`[R1469]`** Steam Patch v1.1.0 notes, 2021 — <https://store.steampowered.com/news/?feed=steam_community_announcements&appids=1097130&appgroupname=Circuit+Superstars&enddate=1641024000>
+- **`[R1470]`** Steam Community Announcements — Circuit Superstars Balance & Slipstream Patch Notes — <https://store.steampowered.com/news/?feed=steam_community_announcements&appids=1097130&appgroupname=Circuit+Superstars&enddate=1672560000>
+- **`[R1471]`** Steam News Archive, 2024 — <https://store.steampowered.com/news/?feed=steam_community_announcements&appids=1097130&appgroupname=Circuit+Superstars&enddate=1735718400>
+- **`[R1472]`** Bloody Rally Show Steam Announcements — <https://store.steampowered.com/news/?headlines=0&feed=steam_community_announcements&appids=926860&appgroupname=Bloody+Rally+Show>
+- **`[R1473]`** Circuit Superstars Patch v1.1.0 (Siena & Reverse Layouts) — Steam News (Nov 2021) — <https://store.steampowered.com/news/app/1097130/view/3113671649272104378>
+- **`[R1474]`** Steam News / Announcement — Circuit Superstars (Poke Bowl) — <https://store.steampowered.com/news/app/1097130/view/3372652726359979640>
+- **`[R1475]`** Steam News / Announcement — Circuit Superstars (Thunder Point) — <https://store.steampowered.com/news/app/1097130/view/3645149037656527330>
+- **`[R1476]`** Original Fire Games, 2024 — <https://store.steampowered.com/news/app/1097130/view/4178853497476166888>
+- **`[R1477]`** Steam News, 2024 — <https://store.steampowered.com/news/app/1445790/view/4240783699881063966>
+- **`[R1478]`** Steam News, 2026 — <https://store.steampowered.com/news/app/1445790/view/510733750483551172>
+- **`[R1479]`** Steam News v1.3, 2025 — <https://store.steampowered.com/news/app/1445790/view/517455541724776024>
+- **`[R1480]`** Steam News, 2025 — <https://store.steampowered.com/news/app/1445790/view/538864124750202809>
+- **`[R1481]`** https://store.steampowered.com/news/app/1445790/view/697638207931549428 — <https://store.steampowered.com/news/app/1445790/view/697638207931549428>
+- **`[R1482]`** Steam News, 2026 — <https://store.steampowered.com/news/app/1445790/view/716791824502489168?l=english&snr=1_5_9_>
+- **`[R1483]`** https://store.steampowered.com/news/app/1851350/view/541100079887417487 — <https://store.steampowered.com/news/app/1851350/view/541100079887417487>
+- **`[R1484]`** Custom Skins (Patch 1.23) — <https://store.steampowered.com/news/app/2083210/view/4154078631375910549>
+- **`[R1485]`** Custom Driver Names (Patch 1.25) — <https://store.steampowered.com/news/app/2083210/view/4212630494661908634>
+- **`[R1486]`** https://store.steampowered.com/news/app/2104920/view/3502140638069868052 — <https://store.steampowered.com/news/app/2104920/view/3502140638069868052>
+- **`[R1487]`** https://store.steampowered.com/news/app/2104920/view/3663169144645428459 — <https://store.steampowered.com/news/app/2104920/view/3663169144645428459>
+- **`[R1488]`** https://store.steampowered.com/news/app/2104920/view/3682305818651986103 — <https://store.steampowered.com/news/app/2104920/view/3682305818651986103>
+- **`[R1489]`** Steam News Hub, 2025 — <https://store.steampowered.com/news/app/2217580>
+- **`[R1490]`** Steam News — Take Control!, 2025 — <https://store.steampowered.com/news/app/2217580/view/533216872394394625>
+- **`[R1491]`** https://store.steampowered.com/news/app/550320/view/2993191480166772217 — <https://store.steampowered.com/news/app/550320/view/2993191480166772217>
+- **`[R1492]`** https://store.steampowered.com/news/app/550320/view/3306227167849555517 — <https://store.steampowered.com/news/app/550320/view/3306227167849555517>
+- **`[R1493]`** https://store.steampowered.com/news/app/550320/view/496061541789991094 — <https://store.steampowered.com/news/app/550320/view/496061541789991094>
+- **`[R1494]`** https://store.steampowered.com/news/app/926860/view/4648234090320284411 — <https://store.steampowered.com/news/app/926860/view/4648234090320284411>
+- **`[R1495]`** Secret Mode / Steam News — Make Way Announcement & Ice BEAM Lineage (Jun 2023) — <https://store.steampowered.com/news/group/40103847/view/3645149672545327860>
+- **`[R1496]`** Valve / Steamworks, 2024 — <https://store.steampowered.com/news/group/4145017/view/3862463747997849618>
+- **`[R1497]`** Valve Steamworks Development — An Update on February 2027 Next Fest (Nov 30, 2026) — <https://store.steampowered.com/news/group/4145017/view/696530069632320391>
+- **`[R1498]`** https://store.steampowered.com/news/posts/?feed=steam_blog&enddate=1574719332 — <https://store.steampowered.com/news/posts/?feed=steam_blog&enddate=1574719332>
+- **`[R1499]`** store.steampowered.com — <https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=1097130&enddate=1619715061>
+- **`[R1500]`** Steam Early Access v0.2.0 notes, 2021 — <https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=1097130&enddate=1621535235>
+- **`[R1501]`** Steam Community Announcements — Circuit Superstars Friend Lobbies & Penalty Updates — <https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=1097130&enddate=1624556121>
+- **`[R1502]`** Steam News / Announcement — Circuit Superstars (Buffalo Hill) — <https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=1097130&enddate=1634074547>
+- **`[R1503]`** Valve — Steam Refunds Policy (14 Days / 2 Hours) — <https://store.steampowered.com/steam_refunds/>
+- **`[R1504]`** Unity Blog, 2024 — <https://unity.com/blog/unity-is-canceling-the-runtime-fee>
+- **`[R1505]`** Unity 6.7 Manual, 2026 — <https://unity.com/releases/editor/whats-new/6000.7.0f1>
+- **`[R1506]`** AppBrain — Horizon Chase Android Stats (Pre-May 2026 Removal) — <https://www.appbrain.com/app/horizon-chase-arcade-racing/com.aquiris.horizonchase>
+- **`[R1507]`** AppBrain, 2026b — <https://www.appbrain.com/app/reckless-racing-3/com.pixelbite.rr3>
+- **`[R1508]`** AppBrain, 2026a — <https://www.appbrain.com/app/reckless-racing-hd/com.polarbit.RecklessRacingPlay>
+- **`[R1509]`** Audiokinetic Part 1, 2021 — <https://www.audiokinetic.com/en/community/blog/loop-based-car-engine-design-with-wwise-part-1/>
+- **`[R1510]`** Audiokinetic Part 2, 2021 — <https://www.audiokinetic.com/en/community/blog/loop-based-car-engine-design-with-wwise-part-2/>
+- **`[R1511]`** Audiokinetic Wwise 101, 2026 — <https://www.audiokinetic.com/en/courses/wwise101/?source=wwise101&id=ducking>
+- **`[R1512]`** Audiokinetic Auto-Ducking, 2026 — <https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=Help&id=auto_ducking>
+- **`[R1513]`** Audiokinetic Priority, 2026 — <https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=Help&id=defining_playback_priority>
+- **`[R1514]`** Audiokinetic Sidechain, 2026 — <https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=Help&id=wwise_sidechain_send_effect>
+- **`[R1515]`** Audiokinetic REV, 2026 — <https://www.audiokinetic.com/en/wwise/plugins/crankcase-rev-plugin/>
+- **`[R1516]`** Audiokinetic, 2026 — <https://www.audiokinetic.com/en/wwise/pricing/for-games/>
+- **`[R1517]`** Deku Deals, 2026 — <https://www.dekudeals.com/items/absolute-drift>
+- **`[R1518]`** https://www.dekudeals.com/items/art-of-rally — <https://www.dekudeals.com/items/art-of-rally>
+- **`[R1519]`** https://www.dekudeals.com/items/circuit-superstars-top-gear-the-stig-challenge — <https://www.dekudeals.com/items/circuit-superstars-top-gear-the-stig-challenge>
+- **`[R1520]`** Deku Deals — Horizon Chase Turbo (MSRP & Metacritic) — <https://www.dekudeals.com/items/horizon-chase-turbo>
+- **`[R1521]`** Deku Deals, 2026 — <https://www.dekudeals.com/items/hot-lap-league-deluxe-edition-switch>
+- **`[R1522]`** Deku Deals, 2026 — <https://www.dekudeals.com/items/make-way>
+- **`[R1523]`** Deku Deals — New Star GP (Switch MSRP & Metacritic) — <https://www.dekudeals.com/items/new-star-gp>
+- **`[R1524]`** Deku Deals, 2026 — <https://www.dekudeals.com/items/rush-rally-origins>
+- **`[R1525]`** https://www.fia.com/system/files/documents/appendix_o_2026_published_03112026_2.pdf — <https://www.fia.com/system/files/documents/appendix_o_2026_published_03112026_2.pdf>
+- **`[R1526]`** FMOD Docs 2.04, 2026 — <https://www.fmod.com/docs/2.04/api/managing-resources-in-the-core-api.html>
+- **`[R1527]`** FMOD Studio Troubleshooting, 2026 — <https://www.fmod.com/docs/2.04/studio/troubleshooting.html>
+- **`[R1528]`** FMOD, 2026 — <https://www.fmod.com/licensing>
+- **`[R1529]`** GameAnalytics — 2026 Mobile & PC Gaming Benchmarks (Aug 24, 2026) — <https://www.gameanalytics.com/reports/2026-mobile-pc-gaming-benchmarks>
+- **`[R1530]`** GOG.com, 2026 — <https://www.gog.com/en/game/ignition>
+- **`[R1531]`** Pure Xbox, 2025 — <https://www.purexbox.com/news/2025/05/six-xbox-games-are-shutting-down-their-servers-in-june-2025>
+- **`[R1532]`** Unreal Engine EULA Log, 2024 — <https://www.unrealengine.com/eula-change-log/unreal>
+- **`[R1533]`** Epic Games, 2026 — <https://www.unrealengine.com/release>
+- **`[R1534]`** https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html — <https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html>
+- **`[R1535]`** W3C WAI, SC 2.5.8 — <https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html>
 
 ---
 

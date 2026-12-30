@@ -28,7 +28,7 @@ Cross-genre commercial strategy, global convention & showcase ROI, creator outre
 | Topic | Coverage | Scope | Read Online | Downloads |
 | :--- | :---: | :--- | :--- | :--- |
 | **Point-and-Click Adventure Games** | 1976–2026 | 43 chapters · 205,860 words · 60 surveyed games · 26 case studies · 103 screenshots · 54 Mermaid diagrams · 1131 sources | [Pages](https://bramp.net/game-design-research/point-and-click/) · [Scorecard](https://bramp.net/game-design-research/point-and-click/scorecard.html) · [GitHub](topics/point-and-click/README.md) | [PDF](https://bramp.net/game-design-research/point-and-click/point_and_click_adventure_thesis.pdf) · [EPUB](https://bramp.net/game-design-research/point-and-click/point_and_click_adventure_thesis.epub) |
-| **Top-Down, Isometric & Arcade Racing Games** | 1974–2026 | 35 chapters · 308,603 words · 60 surveyed games · 18 case studies · 126 embedded visuals (232 files incl. 92 F1 SVGs, 45 ref crops & 3 proof sheets) · 56 Mermaid diagrams · 1,400 sources | [Pages](https://bramp.net/game-design-research/top-down-racing/) · [Track Atlas](https://bramp.net/game-design-research/top-down-racing/tracks.html) · [Spline Editor](https://bramp.net/game-design-research/top-down-racing/track-editor.html) · [GitHub](topics/top-down-racing/README.md) | [PDF](https://bramp.net/game-design-research/top-down-racing/top_down_racing_thesis.pdf) · [EPUB](https://bramp.net/game-design-research/top-down-racing/top_down_racing_thesis.epub) |
+| **Top-Down, Isometric & Arcade Racing Games** | 1974–2026 | 35 chapters · 312,688 words · 60 surveyed games · 18 case studies · 129 embedded visuals (330 files incl. 144 F1 SVGs, 91 ref crops & 3 proof sheets) · 56 Mermaid diagrams · 1,535 sources | [Pages](https://bramp.net/game-design-research/top-down-racing/) · [Track Atlas](https://bramp.net/game-design-research/top-down-racing/tracks.html) · [Spline Editor](https://bramp.net/game-design-research/top-down-racing/track-editor.html) · [GitHub](topics/top-down-racing/README.md) | [PDF](https://bramp.net/game-design-research/top-down-racing/top_down_racing_thesis.pdf) · [EPUB](https://bramp.net/game-design-research/top-down-racing/top_down_racing_thesis.epub) |
 | **Top-Down Action-Tactics & Squad Shoot 'Em Ups** | 1985–2026 | 32 chapters · 154,559 words · 48 surveyed games · 16 case studies · 61 screenshots · 31 Mermaid diagrams · 916 sources | [Pages](https://bramp.net/game-design-research/squad-tactics-shmup/) · [GitHub](topics/squad-tactics-shmup/README.md) | [PDF](https://bramp.net/game-design-research/squad-tactics-shmup/squad_tactics_shmup_thesis.pdf) · [EPUB](https://bramp.net/game-design-research/squad-tactics-shmup/squad_tactics_shmup_thesis.epub) |
 | **Detective, Deduction & Information-Gated Mystery Games ("Metroidbrainias")** | 1981–2026 | 37 chapters · 185,842 words · 56 surveyed games · 20 case studies · 76 embedded screenshots (86 files) · 49 Mermaid diagrams · 971 sources | [Pages](https://bramp.net/game-design-research/deduction-and-metroidbrainias/) · [GitHub](topics/deduction-and-metroidbrainias/README.md) | [PDF](https://bramp.net/game-design-research/deduction-and-metroidbrainias/deduction_and_metroidbrainia_thesis.pdf) · [EPUB](https://bramp.net/game-design-research/deduction-and-metroidbrainias/deduction_and_metroidbrainia_thesis.epub) |
 | **Turn-Based Squad Tactics & Strategy-RPGs** | 1988–2026 | 37 chapters · 194,071 words · 56 surveyed games · 20 case studies · 73 embedded screenshots (89 files) · 63 Mermaid diagrams · 1,020 sources | [Pages](https://bramp.net/game-design-research/turn-based-tactics/) · [GitHub](topics/turn-based-tactics/README.md) | [PDF](https://bramp.net/game-design-research/turn-based-tactics/turn_based_tactics_thesis.pdf) · [EPUB](https://bramp.net/game-design-research/turn-based-tactics/turn_based_tactics_thesis.epub) |
@@ -47,7 +47,7 @@ Each monograph follows a source-first research standard:
 game-design-research/
 ├── README.md                    # Research catalog (this file)
 ├── AGENTS.md                    # Standards for contributing future monographs
-├── Makefile                     # validate / verify-tracks / edit-tracks / audit / covers / books / site / site-full
+├── Makefile                     # validate / tracks / render-tracks / verify-tracks / edit-tracks / audit / covers / books / site / site-full
 ├── scripts/                     # Reusable multi-topic Python tooling
 │   ├── validate_repo.py         # Checks LF, links, images, Mermaid, $, path leaks
 │   ├── tracks_loader.py         # Loads per-game tracks/*.json & aspect scaling
@@ -96,9 +96,9 @@ game-design-research/
     ├── top-down-racing/
     │   ├── README.md            # Topic overview & browsable chapter index
     │   ├── topic.json           # Declarative chapter manifest
-    │   ├── tracks/              # Schema v2.2: _meta.json + 21 per-game JSONs (69 entries, 45 pixel traces)
+    │   ├── tracks/              # Schema v2.2: _meta.json + 21 per-game JSONs (118 entries, 91 pixel traces)
     │   ├── chapters/            # 35 individual chapters (incl. Ch. 16 Track Synthesis)
-    │   ├── screenshots/         # 232 files (92 shots, 92 SVGs, 45 ref crops, 3 proof sheets)
+    │   ├── screenshots/         # 330 files (92 shots, 144 SVGs, 91 ref crops, 3 proof sheets)
     │   ├── screenshots_manifest.json
     │   ├── cover_art.jpg        # Bespoke text-free lithograph plate
     │   └── cover.jpg            # Composed 7" × 10" book cover

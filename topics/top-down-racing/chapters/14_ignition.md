@@ -161,13 +161,19 @@ What separated *Ignition*'s seven tracks from flat 2D sprite racers was **functi
 
 ### F1 Broadcast-Style Track Layout Benchmarks
 
-![Ignition (1997) — Moosejaw Falls Layout & Shortcut Profile](../screenshots/f1_grid_14_ignition.svg)
+![Ignition (1997) — Complete 7-Circuit Diorama & Shortcut Atlas](../screenshots/f1_grid_14_ignition.svg)
 
-*Figure 4.1 — Single-circuit F1 broadcast-style hero profile for **Moosejaw Falls** paired with a four-card spatial rationale panel ("Why Ignition Works Spatially": High-Angle Chase Visibility, Dashed Green Shortcut Risk, Longer 32s–36s Lap Cadence, and Provenance Honesty). Notice the dual provenance split: a purple **`Homage Spec`** pill marks the stylized CCW circuit geometry (`8` turn markers plus the dashed green `ALT/CUT` line from T7 to the start/finish straight), while a green **`VERIFIED`** badge flags **`Verified Timing`** (`31.470s` best lap / `32.013s` average over a `1:36.040` three-lap run by Firen; corroborated by Steam capture `ignition_01.jpg` showing `LAP TIME 00:31:82`) ([Firen Run `JJiHijmZDy0`](https://www.youtube.com/watch?v=JJiHijmZDy0); [Firen Companion `M622gviQ7w8`](https://youtu.be/M622gviQ7w8); [WaltekGkay Speedrun, 2026](https://www.youtube.com/watch?v=giRPMDFWoa4)).*
+*Figure 4.1 — Complete 7-circuit F1 broadcast-style grid (`f1_grid_14_ignition.svg`, plus telemetry/spatial summary card) spanning *Ignition*'s entire roster. Because the 1997 engine omits an in-game HUD minimap and no official overhead bitmap exists, every silhouette carries an honest purple **`Homage Spec`** badge grounded in manual descriptions, gameplay captures, and reverse-engineering notes (`xesf/ignition`)—paired with green **`Verified Timing`** anchored to live `speedrun.com/ignition` 3-lap and single-lap world records plus Firen's *Moosejaw Falls* run ([Speedrun.com — Ignition](https://www.speedrun.com/ignition); [Firen `JJiHijmZDy0`](https://www.youtube.com/watch?v=JJiHijmZDy0)). Dashed green `ALT/CUT` splines mark each circuit's signature shortcut.*
 
-| Benchmark Track | ID · Provenance (Layout / Timing) | Direction · Surface | Corners (`s/c`) | Format · Est. Length | Avg Lap / Best (Band) | Key Spatial Features |
-| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Moosejaw Falls** | `ign_moosejaw_ravine` · `Homage Spec` / `Verified Timing` | CCW · Wet Dirt / Timber Bridge / Rain | 8 (`4.00s/c`) | 3L · `~920 m` | `32.01s` / **`31.47s`** (`31.5s–36.0s`) | Broken trestle chasm jump, locomotive crossing, tractor-guarded late-lap cut (`~2.0–3.0s` est. save) |
+| # | Track (`SVG` Card) | Provenance (Layout / Timing) | Dir · Surface | Corners (`s/c`) | Format · Est. Len | Avg Lap / Best WR (3L WR) | Signature Shortcut |
+| :-: | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| 1 | [**Moosejaw Falls**](../screenshots/tracks/ign_moosejaw_ravine.svg) | `Homage Spec` / `Verified Timing` | CCW · Wet Dirt / Timber | 8 (`4.00s/c`) | 3L · `~920 m` | `32.0s` / **`31.47s`** (`1:36.04`) | Tractor-guarded late-lap cut |
+| 2 | [**Gold Rush**](../screenshots/tracks/ign_gold_rush.svg) | `Homage Spec` / `Verified Timing` | CW · Desert Canyon / Dirt | 7 (`3.18s/c`) | 3L · `~640 m` | `22.23s` / **`21.05s`** (`1:06.69`) | Canyon/jump corner bypass |
+| 3 | [**Snake Island**](../screenshots/tracks/ign_snake_island.svg) | `Homage Spec` / `Verified Timing` | CCW · Coastal Asphalt / Bridge | 9 (`4.07s/c`) | 3L · `~1,040 m` | `36.65s` / **`36.34s`** (`1:49.95`) | Late-lap angled ramp cut |
+| 4 | [**Lost Ruins**](../screenshots/tracks/ign_lost_ruins.svg) | `Homage Spec` / `Verified Timing` | CW · Jungle Mud / Stone | 10 (`4.37s/c`) | 3L · `~1,240 m` | `43.7s` / **`42.80s`** (`2:11.06`) | Early wooden-bridge cut |
+| 5 | [**Yodel Peaks**](../screenshots/tracks/ign_yodel_peaks.svg) | `Homage Spec` / `Verified Timing` | CCW · Alpine Snow / Ice | 10 (`4.26s/c`) | 3L · `~1,150 m` | `42.6s` / **`41.74s`** (`2:07.82`) | Opening downhill slide cut |
+| 6 | [**Cape Thor**](../screenshots/tracks/ign_cape_thor.svg) | `Homage Spec` / `Verified Timing` | CW · Volcanic Ash / Lava | 9 (`3.56s/c`) | 3L · `~1,080 m` | `32.05s` / **`30.90s`** (`1:36.14`) | Manual "Shortcut to Hell" volcano vault |
+| 7 | [**Tokyo Bullet**](../screenshots/tracks/ign_tokyo_bullet.svg) | `Homage Spec` / `Verified Timing` | CCW · Night Expressway / Runway | 8 (`4.77s/c`) | 3L · `~1,180 m` | `38.18s` / **`31.66s`** (`1:54.53`) | Airport runway jet-timed cut |
 
 ![Moosejaw Falls Individual Vector Card](../screenshots/tracks/ign_moosejaw_ravine.svg)
 
@@ -353,6 +359,29 @@ For modern AA/indie racing studios targeting PC, Steam Deck, console couch-play,
 37. applemctom (2012). *UDS: DEFUNCT GAME DEVELOPERS in 5 GAMES, PT. 168* [YouTube]. https://www.youtube.com/watch?v=hgT3h1KRSYs
 38. Firen (YouTube). *Ignition — Moosejaw Falls 3-Lap Run (1:36.040 total / 31.470s best lap)*: https://www.youtube.com/watch?v=JJiHijmZDy0
 39. Firen (YouTube). *Ignition — Moosejaw Falls Companion Video Reference*: https://youtu.be/M622gviQ7w8
+
+
+### Additional Track Atlas Primary Sources (Ignition)
+
+- [Speedrun.com — Ignition (Gold Rush)](https://www.speedrun.com/ignition/runs/me4ex59y)
+- [Speedrun.com — Ignition (Gold Rush)](https://www.speedrun.com/ignition/runs/zn0k7dvy)
+- [YouTube (2L5NLl9jLLI) — Ignition Gold Rush](https://www.youtube.com/watch?v=2L5NLl9jLLI)
+- [Cyberscore — Ignition Records](https://cyberscore.me.uk/records?user_id=22270&games=1319&chartstatus=all)
+- [Speedrun.com — Ignition (Snake Island)](https://www.speedrun.com/ignition/runs/y8g91vxz)
+- [Speedrun.com — Ignition (Snake Island)](https://www.speedrun.com/ignition/runs/yd4q0kjy)
+- [YouTube (M2zF52G6xk4) — Ignition Snake Island](https://www.youtube.com/watch?v=M2zF52G6xk4)
+- [Speedrun.com — Ignition (Lost Ruins)](https://www.speedrun.com/ignition/runs/ydd86vvy)
+- [Speedrun.com — Ignition (Lost Ruins)](https://www.speedrun.com/ignition/runs/znpwrg7m)
+- [YouTube (Mzvrfl1vY44) — Ignition Lost Ruins](https://www.youtube.com/watch?v=Mzvrfl1vY44)
+- [Speedrun.com — Ignition (Yodel Peaks)](https://www.speedrun.com/ignition/runs/znvnn78m)
+- [Speedrun.com — Ignition (Yodel Peaks)](https://www.speedrun.com/ignition/runs/ywr9909m)
+- [YouTube (XcrDMOjkKDk) — Ignition Yodel Peaks](https://www.youtube.com/watch?v=XcrDMOjkKDk)
+- [Speedrun.com — Ignition (Cape Thor)](https://www.speedrun.com/ignition/runs/z52ooqjz)
+- [Speedrun.com — Ignition (Cape Thor)](https://www.speedrun.com/ignition/runs/m3731pwz)
+- [YouTube (Tf5w7BwY-Qk) — Ignition Cape Thor](https://www.youtube.com/watch?v=Tf5w7BwY-Qk)
+- [Speedrun.com — Ignition (Tokyo Bullet)](https://www.speedrun.com/ignition/runs/zx6p0jgz)
+- [Speedrun.com — Ignition (Tokyo Bullet)](https://www.speedrun.com/ignition/runs/yo98e05y)
+- [YouTube (u6j6C4UcKFs) — Ignition Tokyo Bullet](https://www.youtube.com/watch?v=u6j6C4UcKFs)
 
 ---
 
