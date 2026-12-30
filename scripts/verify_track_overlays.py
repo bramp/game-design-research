@@ -12,10 +12,24 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import struct
 import sys
 from collections import Counter
 from pathlib import Path
 from typing import Any
+
+
+def _read_image_size(path: Path) -> list[int]:
+    """Read [width, height] from PNG IHDR via stdlib (fallback to Pillow for other formats)."""
+    with path.open("rb") as fh:
+        hdr = fh.read(24)
+    if len(hdr) >= 24 and hdr[:8] == b"\x89PNG\r\n\x1a\n" and hdr[12:16] == b"IHDR":
+        w, h = struct.unpack(">II", hdr[16:24])
+        return [int(w), int(h)]
+    from PIL import Image
+
+    with Image.open(path) as cim:
+        return list(cim.size)
 
 from tracks_loader import DEFAULT_TRACKS_DIR, load_tracks_data
 
@@ -194,9 +208,7 @@ def validate_tracks(data: dict[str, Any], topic_dir: Path) -> list[str]:
                 elif not crop_path.is_file():
                     errors.append(f"[{tid}] missing reference_crop file: {crop_rel}")
                 else:
-                    from PIL import Image
-                    with Image.open(crop_path) as cim:
-                        actual_size = list(cim.size)
+                    actual_size = _read_image_size(crop_path)
 
             cs = t.get("crop_size")
             if t.get("coord_space") == "crop_uv":
