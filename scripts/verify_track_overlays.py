@@ -472,7 +472,7 @@ def render_sheet(
             c_val = prov_c.get(k, 0)
             col = PROV_COLORS.get(k, TXT_MID)
             dr.rectangle([col1_x, y + 3, col1_x + 10, y + 13], fill=col)
-            dr.text((col1_x + 18, y), f"{k:<15s}: {c_val:>2d}  ({c_val/n_tot*100:4.1f}%)", font=f_sc_b, fill=TXT_MID)
+            dr.text((col1_x + 18, y), f"{k:<15s}: {c_val:>3d}  ({c_val/n_tot*100:4.1f}%)", font=f_sc_b, fill=TXT_MID)
             y += 21
 
         dr.text((col2_x, sy0 + 56), "COVERAGE BY ERA (TRACED / TOTAL):", font=f_sc_b, fill=TXT_HI)
@@ -540,7 +540,7 @@ def render_all(data: dict[str, Any], topic_dir: Path, out_dir: Path) -> None:
         out_dir / "verify_overlay_01_classic_traces.png",
         "Overlay Verification Proof Sheet 1/3 — Classic Era 1–3 Traces",
         f"{len(s1)} stitched tilemap & diorama overlays (Super Sprint, R.C. Pro-Am, Super Off Road, Super Cars II, Micro Machines, SMK, RnRR, GeneRally)",
-        cols=4,
+        cols=5 if len(s1) > 16 else 4,
     )
     render_sheet(
         s2,
@@ -558,7 +558,7 @@ def render_all(data: dict[str, Any], topic_dir: Path, out_dir: Path) -> None:
         out_dir / "verify_overlay_03_modern_hud_b.png",
         "Overlay Proof Sheet 3/3 — Modern HUD (B) & Scorecard",
         f"{len(s3)} overlays: New Star GP and Parking Garage Rally Circuit + Full Corpus Provenance Breakdown",
-        cols=4,
+        cols=5 if len(s3) > 16 else 4,
         include_scorecard=True,
     )
 

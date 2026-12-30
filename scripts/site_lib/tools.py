@@ -90,14 +90,27 @@ def build_tracks_atlas_page(
     )
     tracks_dir = td / "tracks"
     if tracks_dir.is_dir():
-        raw_json = json.dumps(load_tracks_data(tracks_dir), ensure_ascii=False)
+        tracks_payload = load_tracks_data(tracks_dir)
+        raw_json = json.dumps(tracks_payload, ensure_ascii=False)
     else:
         raw_json = (td / "tracks_data.json").read_text(encoding="utf-8")
+        tracks_payload = json.loads(raw_json)
+    all_t = tracks_payload.get("tracks", [])
+    n_tot = len(all_t)
+    n_bp = sum(1 for x in all_t if x.get("game_slug") == "ideal_blueprint")
+    n_real = n_tot - n_bp
+    n_games = len({x.get("game_slug") for x in all_t if x.get("game_slug") != "ideal_blueprint"})
+    summary_copy = (
+        f"{n_tot} entries ({n_real} historical &amp; modern track layouts across "
+        f"{n_games} games/collections, 1974–2026, plus {n_bp} Ideal Track Blueprints)"
+    )
     # Escape closing script tags safely while keeping raw valid JSON
     safe_json = raw_json.replace("</", "<\\/")
     json_tag = f'<script id="tracks-atlas-data" type="application/json">\n{safe_json}\n</script>'
     template = (TEMPLATES_DIR / "tracks_atlas.html").read_text(encoding="utf-8")
-    body_html = template.replace("__TRACKS_JSON_TAG__", json_tag)
+    body_html = template.replace("__TRACKS_JSON_TAG__", json_tag).replace(
+        "__TRACKS_SUMMARY_COPY__", summary_copy
+    )
     sidebar = build_sidebar_context(
         meta,
         "__tracks_atlas__",

@@ -10,7 +10,7 @@ TOPIC_SPECS := $(shell $(PYTHON) -c "import json, pathlib; print(' '.join(f'{td.
 FONTS          := $(wildcard assets/fonts/*.ttf assets/fonts/*.otf)
 NODE_STAMP     := scripts/book_renderer/node_modules/.installed
 BOOK_CODE_DEPS := scripts/build_books.py $(wildcard scripts/book_lib/*.py) scripts/book_renderer/render_assets.mjs $(FONTS) $(NODE_STAMP)
-SITE_DEPS      := scripts/build_site.py scripts/tracks_loader.py $(wildcard scripts/site_lib/*.py) $(wildcard scripts/site_templates/* scripts/site_templates/icons/*.svg) README.md $(wildcard topics/*/topic.json topics/*/chapters/*.md topics/*/screenshots/* topics/*/screenshots/tracks/*.svg topics/*/screenshots_manifest.json topics/*/tracks/*.json topics/*/cover.jpg)
+SITE_DEPS      := scripts/build_site.py scripts/tracks_loader.py $(wildcard scripts/site_lib/*.py) $(wildcard scripts/site_templates/* scripts/site_templates/icons/*.svg) README.md $(wildcard topics/*/topic.json topics/*/chapters/*.md topics/*/screenshots/* topics/*/screenshots/tracks/*.svg topics/*/screenshots/ref_crops/*.png topics/*/screenshots_manifest.json topics/*/tracks/*.json topics/*/cover.jpg)
 
 COVER_TARGETS :=
 BOOK_METAS    :=
@@ -51,7 +51,7 @@ $(SITE_DIR)/index.html: $(SITE_DEPS)
 $(SITE_DIR)/books-manifest.json: $(BOOKS_DIR)/manifest.json $(SITE_DEPS)
 	$(PYTHON) scripts/build_site.py --out $(SITE_DIR) --books-dir $(BOOKS_DIR) --verify
 
-.PHONY: all install format format-check analyze test test-ci fix upgrade validate verify-tracks edit-tracks audit covers books site site-full clean clean-books clean-site
+.PHONY: all install format format-check analyze test test-ci fix upgrade validate verify-tracks edit-tracks render-tracks render-track-proofs tracks audit covers books site site-full clean clean-books clean-site
 
 all: format-check analyze test
 
@@ -84,6 +84,15 @@ verify-tracks:
 
 edit-tracks:
 	$(PYTHON) scripts/serve_track_editor.py
+
+render-tracks:
+	$(PYTHON) scripts/verify_track_overlays.py --check
+	$(PYTHON) scripts/render_f1_tracks.py
+
+render-track-proofs:
+	$(PYTHON) scripts/verify_track_overlays.py --check --render
+
+tracks: render-tracks render-track-proofs
 
 audit:
 	$(PYTHON) scripts/audit_topic.py --all

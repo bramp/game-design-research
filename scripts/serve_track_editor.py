@@ -155,7 +155,7 @@ class EditorHandler(SimpleHTTPRequestHandler):
             if dst_shots.exists():
                 shutil.rmtree(dst_shots)
             shutil.copytree(src_shots, dst_shots)
-            msg += " + regenerated all 92 SVGs & 3 overlay proof sheets"
+            msg += " + regenerated all F1 track SVGs & 3 overlay proof sheets"
 
         self._send_json(200, {"ok": True, "message": msg, "steps": extra})
 

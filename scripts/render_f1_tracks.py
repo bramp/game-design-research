@@ -878,31 +878,49 @@ def render_simple_grid(title: str, subtitle: str, badge: str, tracks: list[dict[
 
 
 def render_ignition_grid(tracks: list[dict[str, Any]], out_path: Path) -> int:
-    t = tracks[0]
     parts = svg_header(
-        "IGNITION (1997) — MOOSEJAW FALLS LAYOUT & SHORTCUT PROFILE",
-        "Elevated 3/4 canyon circuit with tractor-guarded cut · Verified 3-lap run 1:36.040 (31.470s best lap)",
+        "IGNITION (1997) — COMPLETE 7-CIRCUIT DIORAMA & SHORTCUT ATLAS",
+        "All 7 official circuits (Homage Spec geometry · Verified Timing from speedrun.com/ignition) with signature shortcuts",
         "CASE STUDY 11",
     )
-    rects = layout_grid(2, 1, gap=18)
-    parts.extend(render_track_card(t, rects[0], large=True))
-    x1, y1, x2, y2 = rects[1]
-    parts.append(f'<rect x="{x1:.1f}" y="{y1:.1f}" width="{x2 - x1:.1f}" height="{y2 - y1:.1f}" rx="12" fill="{CARD}" stroke="{BORDER}" stroke-width="1.5"/>')
-    parts.append(f'<rect x="{x1 + 1:.1f}" y="{y1 + 1:.1f}" width="{x2 - x1 - 2:.1f}" height="4" rx="2" fill="{GAME_COLORS["Ignition"]}"/>')
-    parts.append(f'<text class="mono" x="{x1 + 20:.1f}" y="{y1 + 32:.1f}" font-size="11" font-weight="700" fill="{GAME_COLORS["Ignition"]}">WHY IGNITION WORKS SPATIALLY</text>')
-    notes = [
-        ("High-Angle Chase Visibility", "Elevated trailing camera reveals broken trestle jumps, falling rocks, and oncoming rail traffic ahead of braking zones."),
-        ("Dashed Green Shortcut Risk", "Tractor-guarded canyon bypass trims ~2.0–3.0s if entered cleanly; hitting the tractor or cliff triggers instant respawn penalty."),
-        ("Longer 32s–36s Lap Cadence", "Unlike 10s–15s single-screen arenas, 32s laps sustain multi-set-piece storytelling inside a 3-lap (~1:36) sprint."),
-        ("Provenance Honesty", "Geometry is a Homage Spec grounded in the 1997 manual & gameplay frames; lap time (31.47s best / 32.01s avg) is Verified Timing."),
+    rects = layout_grid(4, 2)
+    for t, r in zip(tracks[:7], rects):
+        parts.extend(render_track_card(t, r, compact=True))
+    x1, y1, x2, y2 = rects[7]
+    gc = GAME_COLORS["Ignition"]
+    parts.append(f'<rect x="{x1:.1f}" y="{y1:.1f}" width="{x2 - x1:.1f}" height="{y2 - y1:.1f}" rx="9" fill="{CARD}" stroke="{BORDER}" stroke-width="1.4"/>')
+    parts.append(f'<rect x="{x1 + 1:.1f}" y="{y1 + 1:.1f}" width="{x2 - x1 - 2:.1f}" height="3.5" rx="2" fill="{gc}"/>')
+    parts.append(f'<text class="mono" x="{x1 + 12:.1f}" y="{y1 + 22:.1f}" font-size="9.0" font-weight="700" fill="{gc}">ROSTER TELEMETRY &amp; PROVENANCE</text>')
+    avgs = [float(t["lap_time_avg_s"]) for t in tracks]
+    pros = [float(t["lap_time_pro_s"]) for t in tracks if t.get("lap_time_pro_s") is not None]
+    crns = [int(t["corners"]) for t in tracks]
+    lines = [
+        f"Circuits plotted: {len(tracks)} / 7 (100%)",
+        f"Avg lap span: {fmt_time(min(avgs))} – {fmt_time(max(avgs))}",
+        f"Best WR lap span: {fmt_time(min(pros))} – {fmt_time(max(pros))}",
+        f"Corners: {min(crns)} – {max(crns)} (~{sorted(a/max(1,c) for a,c in zip(avgs,crns))[len(avgs)//2]:.1f}s/c med)",
+        "Geometry: Homage Spec (no minimap)",
+        "Timing: Verified (speedrun.com)",
+        "All 7 include signature shortcuts",
+        "(dashed green ALT/CUT paths).",
     ]
-    by = y1 + 66
-    for hd, bd in notes:
-        parts.append(f'<rect x="{x1 + 20:.1f}" y="{by:.1f}" width="{x2 - x1 - 40:.1f}" height="150" rx="9" fill="{CARD_INNER}" stroke="{BORDER}" stroke-width="1"/>')
-        parts.append(f'<text class="sans" x="{x1 + 36:.1f}" y="{by + 30:.1f}" font-size="15" font-weight="800" fill="{S3_COL}">{esc(hd)}</text>')
-        for li, ln in enumerate(wrap_text(bd, 66, 3)):
-            parts.append(f'<text class="sans" x="{x1 + 36:.1f}" y="{by + 60 + li * 24:.1f}" font-size="13" fill="{TXT_MID}">{esc(ln)}</text>')
-        by += 172
+    ly = y1 + 48
+    for ln in lines:
+        parts.append(f'<text class="mono" x="{x1 + 12:.1f}" y="{ly:.1f}" font-size="9.0" fill="{TXT_MID}">{esc(ln)}</text>')
+        ly += 24
+    notes = [
+        "Elevated trailing 3D camera keeps",
+        "broken trestles, boulders, lava,",
+        "and jet runways visible ahead of",
+        "braking zones. Mirror mode flips",
+        "worlds horizontally so jumps stay",
+        "one-way playable.",
+    ]
+    ly += 10
+    parts.append(f'<line x1="{x1 + 12:.1f}" y1="{ly - 14:.1f}" x2="{x2 - 12:.1f}" y2="{ly - 14:.1f}" stroke="{BORDER_HI}" stroke-width="1"/>')
+    for ln in notes:
+        parts.append(f'<text class="sans" x="{x1 + 12:.1f}" y="{ly:.1f}" font-size="9.6" fill="{TXT_LO}">{esc(ln)}</text>')
+        ly += 19
     return save_svg(parts, out_path)
 
 
@@ -1227,7 +1245,7 @@ def render_plate_07(data: dict[str, Any], out_path: Path) -> int:
     findings = [
         "1. Classic Era 1–2 loops (1974–1996) cluster at 8–21s (1.5–2.6s/c) because fixed screens & Mode 7 keep sightlines tight.",
         "2. Modern indie GP titles (Era 4) stretch 2.5× longer (26–48s, 3.0–4.3s/c) to fit pit stops, slipstreams & tire evolution.",
-        "3. Chase-cam F1 tributes (New Star GP) & vertical garages (PGRC) push 48–70s/lap with 4.2–8.5s/c reaction spacing.",
+        "3. Chase-cam F1 tributes (New Star GP) & vertical garages (PGRC) push 48–87s/lap with 4.1–8.5s/c reaction spacing.",
         "4. P2P rally stages (Art of Rally: 67–245s, 9–11s/c) replace side-by-side overtakes with pure visual reading rhythm.",
     ]
     fy = by1 + 108
@@ -1239,9 +1257,10 @@ def render_plate_07(data: dict[str, Any], out_path: Path) -> int:
 
 def render_plate_08(data: dict[str, Any], out_path: Path) -> int:
     ideals = [t for t in data["tracks"] if t["game_slug"] == "ideal_blueprint"][:3]
+    real_count = sum(1 for t in data["tracks"] if t["game_slug"] != "ideal_blueprint")
     parts = svg_header(
         "THE IDEAL TRACK BLUEPRINTS — 3 ARCHETYPE SPECIFICATIONS",
-        "Actionable F1-grade design targets synthesized from 66 historical & modern tracks across 4 eras",
+        f"Actionable F1-grade design targets synthesized from {real_count} historical & modern tracks across 4 eras",
         "SYNTHESIS 04 / 04",
     )
     for t, r in zip(ideals, layout_grid(3, 1, top=88, bottom=735, gap=16)):
@@ -1282,10 +1301,16 @@ def main(argv: list[str]) -> int:
     for t in tracks:
         by_slug.setdefault(t["game_slug"], []).append(t)
 
-    # 1. Remove superseded f1_atlas_01..06_*.svg
-    for old in args.out.glob("f1_atlas_0[1-6]_*.svg"):
-        old.unlink()
-        print(f"  removed superseded {old.name}")
+    # 1. Remove superseded single-plate & deprecated SVGs
+    for old in list(args.out.glob("f1_atlas_0[1-6]_*.svg")) + [
+        args.out / "f1_grid_09_super_mario_kart.svg",
+        args.out / "f1_grid_18_circuit_superstars.svg",
+        args.out / "f1_grid_21_new_star_gp.svg",
+        args.out / "tracks" / "nsgp_wet_power_circuit.svg",
+    ]:
+        if old.exists():
+            old.unlink()
+            print(f"  removed superseded {old.name}")
 
     # 2. Individual per-track SVGs
     ind_dir = args.out / "tracks"
@@ -1296,23 +1321,26 @@ def main(argv: list[str]) -> int:
         min_sz = min(min_sz, sz)
     print(f"Rendered {len(tracks)} individual track SVGs -> {ind_dir} (min size: {min_sz:,} bytes)")
 
-    # 3. 19 per-game grid SVGs
+    # 3. 22 per-game grid SVGs (12+ track catalogues split cleanly into 2 plates)
     grid_specs = [
-        ("f1_grid_04_super_sprint.svg", "SUPER SPRINT (1986) — TRACK LAYOUT BENCHMARKS", "Single-screen opening infield loop vs. overpass/underpass shortcut circuit · ~8.4s–15.0s laps", "CASE STUDY 01", by_slug["super_sprint"], 2, 1, False),
+        ("f1_grid_04_super_sprint.svg", "SUPER SPRINT (1986) — COMPLETE 8-CIRCUIT ARCADE ATLAS", "All 8 arcade circuits (Tilemap Trace · VGMaps Arcade sheet) · Cycle order 1→3→7→6→2→5→8→4 · 8.4s–15.0s laps", "CASE STUDY 01", by_slug["super_sprint"], 4, 2, True),
         ("f1_grid_05_rc_pro_am.svg", "R.C. PRO-AM (1988) — TRACK LAYOUT BENCHMARKS", "Isometric 45° starter loop vs. multi-hairpin hazard circuit (NES tilemap traces)", "CASE STUDY 02", by_slug["rc_pro_am"], 2, 1, False),
         ("f1_grid_06_super_off_road.svg", "SUPER OFF ROAD (1989) — TRACK LAYOUT BENCHMARKS", "Sidewinder (NES diorama trace) vs. Huevos Grande serpentine dirt bowl (SNES tilemap trace)", "CASE STUDY 03", by_slug["super_off_road"], 2, 1, False),
         ("f1_grid_07_super_cars_ii.svg", "SUPER CARS II (1991) — TRACK LAYOUT BENCHMARKS", "Bagley Marsh figure-8 overpass starter (ST tilemap trace) vs. Hard Track 6 bridge & train crossing", "CASE STUDY 04", by_slug["super_cars_ii"], 2, 1, False),
         ("f1_grid_08_micro_machines_1_and_2.svg", "MICRO MACHINES 1 & 2 (1991–1994) — TRACK LAYOUT BENCHMARKS", "Household scale-inversion elimination circuits (Breakfast Table & Ferry Fiasco tilemap traces)", "CASE STUDY 05", by_slug["micro_machines_1_and_2"], 2, 1, False),
-        ("f1_grid_09_super_mario_kart.svg", "SUPER MARIO KART (1992) — TRACK LAYOUT BENCHMARKS", "Mario Circuit 1 & zero-rail Rainbow Road (SNES tilemap traces · verified mkwrs.com)", "CASE STUDY 06", by_slug["super_mario_kart"], 2, 1, False),
+        ("f1_grid_09a_super_mario_kart_mushroom_flower.svg", "SUPER MARIO KART (1992) — MUSHROOM & FLOWER CUPS (10 COURSES)", "SNES Mode 7 tilemap traces (1/2) · Verified NTSC 100cc timing (mkwrs.com) · Dashed green shortcuts", "CASE STUDY 06 · 1/2", by_slug["super_mario_kart"][:10], 5, 2, True),
+        ("f1_grid_09b_super_mario_kart_star_special.svg", "SUPER MARIO KART (1992) — STAR & SPECIAL CUPS (10 COURSES)", "SNES Mode 7 tilemap traces (2/2) · Verified NTSC 100cc timing (mkwrs.com) · Zero-rail Rainbow Road finale", "CASE STUDY 06 · 2/2", by_slug["super_mario_kart"][10:20], 5, 2, True),
         ("f1_grid_10_rock_n_roll_racing.svg", "ROCK N' ROLL RACING (1993) — TRACK LAYOUT BENCHMARKS", "Chem VI Track 1 (4c CW) vs. Drakonis Track 3 (6c CW warp arrow · SNES in-game map traces)", "CASE STUDY 07", by_slug["rock_n_roll_racing"], 2, 1, False),
         ("f1_grid_11_skidmarks_and_super_skidmarks.svg", "SKIDMARKS & SUPER SKIDMARKS (1993–1995) — TRACK LAYOUT BENCHMARKS", "Level crossover figure-8 vs. banked dirt/cow-jump drift bowl", "CASE STUDY 08", by_slug["skidmarks_and_super_skidmarks"], 2, 1, False),
         ("f1_grid_12_death_rally.svg", "DEATH RALLY (1996) — TRACK LAYOUT BENCHMARKS", "Velodrome (Hard Div high-speed combat) vs. Borneo technical mine circuit", "CASE STUDY 09", by_slug["death_rally"], 2, 1, False),
         ("f1_grid_13_micro_machines_v3_and_mashed.svg", "MICRO MACHINES V3 & MASHED (1997–2004) — TRACK LAYOUT BENCHMARKS", "Breakfast at Cherry's (GBC 2D port tilemap trace) vs. Polar Wharf two-hairpin zero-rail ice loop", "CASE STUDY 10", by_slug["micro_machines_v3_and_mashed"], 2, 1, False),
         ("f1_grid_15_generally_1_and_2.svg", "GENERALLY (2002) & GENERALLY 2 (2023 EA) — DIORAMA LINEAGE", "20+ years of single-screen bitmap circuits: Canada (v1.05), Xupong overpass, Asphalt GP & Stadium N", "CASE STUDY 12", by_slug["generally"] + by_slug["generally_2"], 2, 2, False),
         ("f1_grid_16_reckless_racing_and_motorstorm_rc.svg", "RECKLESS RACING & MOTORSTORM: RC (2010–2012) — TRACK BENCHMARKS", "Trasher Hill dirt drift rally vs. Monument Valley — Mixing Bowl RC circuit", "CASE STUDY 13", by_slug["reckless_racing_and_motorstorm_rc"], 2, 1, False),
-        ("f1_grid_18_circuit_superstars.svg", "CIRCUIT SUPERSTARS (2021) — COMPLETE 11-TRACK ATLAS", "10 HUD traces (GP, oval, rallycross) + Top Gear Test Track · Verified Time Trial benchmarks", "CASE STUDY 15", by_slug["circuit_superstars"], 4, 3, True),
-        ("f1_grid_21_new_star_gp.svg", "NEW STAR GP (2024) — 10-VENUE F1 COMPRESSION ATLAS", "8 HUD traces (incl. Adriatic Sea, Naples, Brasilia & Tokyo figure-8) + 2 Homage Specs", "CASE STUDY 18", by_slug["new_star_gp"], 5, 2, True),
-        ("f1_grid_pgrc.svg", "PARKING GARAGE RALLY CIRCUIT (2024) — 4 MULTI-LEVEL GARAGES", "Stacked concrete helixes & Liberty Island zero-rail rainbow skyway (all HUD traces)", "PGRC BENCHMARK", by_slug["pgrc"], 2, 2, False),
+        ("f1_grid_18a_circuit_superstars_launch.svg", "CIRCUIT SUPERSTARS (2021) — COMPLETE VENUE ATLAS (1/2: LAUNCH ROAD COURSES)", "9 launch/EA tarmac venues · All HUD Traces · Verified Time Trial benchmarks & manual pit lanes [P]", "CASE STUDY 15 · 1/2", by_slug["circuit_superstars"][:9], 3, 3, True),
+        ("f1_grid_18b_circuit_superstars_expansions.svg", "CIRCUIT SUPERSTARS (2021) — COMPLETE VENUE ATLAS (2/2: RX, OVALS & EXPANSIONS)", "9 RX, oval, post-launch & Top Gear venues · All 18/18 HUD Traces · Verified Time Trial benchmarks", "CASE STUDY 15 · 2/2", by_slug["circuit_superstars"][9:18], 3, 3, True),
+        ("f1_grid_21a_new_star_gp_part1.svg", "NEW STAR GP (2024) — COMPLETE 17-VENUE ATLAS (1/2: ADRIATIC SEA TO NAPLES)", "First 9 global F1-homage venues · All HUD Traces · Sector splits & visible pit lanes [P]", "CASE STUDY 18 · 1/2", by_slug["new_star_gp"][:9], 3, 3, True),
+        ("f1_grid_21b_new_star_gp_part2.svg", "NEW STAR GP (2024) — COMPLETE 17-VENUE ATLAS (2/2: NORTHAMPTON TO VIENNA)", "Remaining 9 entries (incl. Tokyo Short & Long figure-8) · All 18/18 HUD Traces", "CASE STUDY 18 · 2/2", by_slug["new_star_gp"][9:18], 3, 3, True),
+        ("f1_grid_pgrc.svg", "PARKING GARAGE RALLY CIRCUIT (2024) — COMPLETE 8-GARAGE USA TOUR ATLAS", "All 8 base multi-level garages · 8/8 HUD Traces & Verified Timing (speedrun.com/PGRC)", "PGRC BENCHMARK", by_slug["pgrc"], 4, 2, True),
     ]
     for fn, title, sub, badge, trks, c, r, cmpct in grid_specs:
         sz = render_simple_grid(title, sub, badge, trks, c, r, args.out / fn, compact=cmpct)
@@ -1327,7 +1355,7 @@ def main(argv: list[str]) -> int:
     print(f"  wrote f1_synthesis_02_same_analogue_head_to_head.svg ({render_synthesis_02_analogues(by_id, args.out / 'f1_synthesis_02_same_analogue_head_to_head.svg'):,} bytes)")
     print(f"  wrote f1_atlas_07_lap_time_and_corner_distributions.svg ({render_plate_07(data, args.out / 'f1_atlas_07_lap_time_and_corner_distributions.svg'):,} bytes)")
     print(f"  wrote f1_atlas_08_ideal_track_blueprints.svg ({render_plate_08(data, args.out / 'f1_atlas_08_ideal_track_blueprints.svg'):,} bytes)")
-    print(f"DONE: {len(tracks)} individual + 19 game grids + 4 synthesis SVGs verified >= 10KB & valid XML.")
+    print(f"DONE: {len(tracks)} individual + {len(grid_specs) + 4} game grids + 4 synthesis SVGs verified >= 10KB & valid XML.")
     return 0
 
 
