@@ -1,0 +1,489 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "super_sprint",
+  "game": "Super Sprint",
+  "era": "Era 1 (1974-1991)",
+  "tracks": [
+    {
+      "id": "ss_track1_oval_chicane",
+      "name": "Track 1 (Opening Arena)",
+      "game": "Super Sprint",
+      "game_slug": "super_sprint",
+      "era": "Era 1 (1974-1991)",
+      "track_type": "Single-Screen Arena",
+      "analogue_tag": "onboarding",
+      "inspiration": "Super Sprint arcade Race 1 (Easy): wide sweeping onboarding circuit with infield S-bend",
+      "surface": "Tarmac",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 280,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 10.5,
+      "lap_time_pro_s": 8.4,
+      "corners": 6,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "4-lap arcade heat (white flag after Lap 3). Retro Archives (2023) notes typical laps finish near ~10s and full heats under 60s; range spans stock vs. wrench-upgraded pace. Geometry traced 1:1 from the native 512x384 Track 1 (Easy, top-center panel) in VGMaps' Arcade SuperSprint-Tracks.png sheet (CCW from the top grandstand start/finish line; corrects old Homage Spec which placed S/F on the bottom straight and inverted the infield V-chute, revealing 6 actual corners).",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+      "reference_crop": "screenshots/ref_crops/ss_track1_oval_chicane.png",
+      "crop_size": [
+        512,
+        384
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.505,
+          0.22
+        ],
+        [
+          0.34,
+          0.22
+        ],
+        [
+          0.18,
+          0.225
+        ],
+        [
+          0.125,
+          0.3
+        ],
+        [
+          0.122,
+          0.46
+        ],
+        [
+          0.12,
+          0.6501
+        ],
+        [
+          0.135,
+          0.79
+        ],
+        [
+          0.23,
+          0.845
+        ],
+        [
+          0.32,
+          0.81
+        ],
+        [
+          0.348,
+          0.7
+        ],
+        [
+          0.352,
+          0.54
+        ],
+        [
+          0.392,
+          0.47
+        ],
+        [
+          0.464,
+          0.5059
+        ],
+        [
+          0.555,
+          0.595
+        ],
+        [
+          0.655,
+          0.7099
+        ],
+        [
+          0.755,
+          0.815
+        ],
+        [
+          0.848,
+          0.83
+        ],
+        [
+          0.892,
+          0.7299
+        ],
+        [
+          0.885,
+          0.54
+        ],
+        [
+          0.868,
+          0.36
+        ],
+        [
+          0.835,
+          0.245
+        ],
+        [
+          0.69,
+          0.22
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "NW Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "SW Sweeper",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 8,
+          "name": "Chute U-Turn",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 11,
+          "name": "Infield V-Crest",
+          "severity": "hairpin",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 16,
+          "name": "SE Corner",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 20,
+          "name": "NE Return",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://strategywiki.org/wiki/Super_Sprint/Walkthrough",
+        "https://strategywiki.org/wiki/Super_Sprint/Gameplay",
+        "https://retroarchives.fr/super-sprint/",
+        "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+        "https://www.vgmaps.com/Atlas/Arcade/index.htm"
+      ],
+      "lap_time_label": "8.4s–11.5s"
+    },
+    {
+      "id": "ss_figure8_overpass",
+      "name": "Track 8 (Underpass & Shortcut)",
+      "game": "Super Sprint",
+      "game_slug": "super_sprint",
+      "era": "Era 1 (1974-1991)",
+      "track_type": "Overpass / Underpass + Shortcut",
+      "analogue_tag": "figure-8",
+      "inspiration": "Super Sprint arcade Track 8 (Very Hard): twin-bridge underpass occlusion, timed shortcut gate & diagonal bypass",
+      "surface": "Tarmac",
+      "direction": "Figure-8",
+      "closed": true,
+      "est_length_m": 360,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 13.5,
+      "lap_time_pro_s": 11.0,
+      "corners": 10,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "4-lap heat (+3 bonus wrenches on Track 8 select). StrategyWiki documents underpass occlusion, timed shortcut gates, and a diagonal bypass cut (dashed green shortcut). Geometry traced 1:1 from the native 512x384 Track 8 (Very Hard, top-left panel, 10:30 clockwise from Track 1 on the arcade Track Select menu) in VGMaps' Arcade SuperSprint-Tracks.png sheet. Corrects old Homage Spec: Track 8 is NOT a symmetrical twin-bridge X-crossing (that's closer to Track 6 in the bottom-left panel); instead it features a single vertical red-edged overpass bridge spanning a double-width occluded underpass (eastbound upper lane & westbound lower lane), a timed middle-right gate shortcut at u~0.715, and the bottom-left diagonal bypass (shown as shortcut). Lap estimate scales Retro Archives' ~10s baseline for Track 8's longer technical length.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+      "reference_crop": "screenshots/ref_crops/ss_figure8_overpass.png",
+      "crop_size": [
+        512,
+        384
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.432,
+          0.8949
+        ],
+        [
+          0.64,
+          0.8949
+        ],
+        [
+          0.835,
+          0.8901
+        ],
+        [
+          0.922,
+          0.83
+        ],
+        [
+          0.9,
+          0.745
+        ],
+        [
+          0.775,
+          0.725
+        ],
+        [
+          0.63,
+          0.71
+        ],
+        [
+          0.553,
+          0.645
+        ],
+        [
+          0.55,
+          0.495
+        ],
+        [
+          0.55,
+          0.345
+        ],
+        [
+          0.585,
+          0.2749
+        ],
+        [
+          0.735,
+          0.2749
+        ],
+        [
+          0.875,
+          0.258
+        ],
+        [
+          0.902,
+          0.175
+        ],
+        [
+          0.825,
+          0.1179
+        ],
+        [
+          0.63,
+          0.1151
+        ],
+        [
+          0.482,
+          0.155
+        ],
+        [
+          0.44,
+          0.265
+        ],
+        [
+          0.442,
+          0.415
+        ],
+        [
+          0.55,
+          0.418
+        ],
+        [
+          0.715,
+          0.418
+        ],
+        [
+          0.868,
+          0.438
+        ],
+        [
+          0.91,
+          0.505
+        ],
+        [
+          0.862,
+          0.575
+        ],
+        [
+          0.715,
+          0.5801
+        ],
+        [
+          0.55,
+          0.5821
+        ],
+        [
+          0.375,
+          0.5849
+        ],
+        [
+          0.312,
+          0.5301
+        ],
+        [
+          0.31,
+          0.34
+        ],
+        [
+          0.295,
+          0.175
+        ],
+        [
+          0.215,
+          0.1199
+        ],
+        [
+          0.122,
+          0.1651
+        ],
+        [
+          0.098,
+          0.31
+        ],
+        [
+          0.095,
+          0.495
+        ],
+        [
+          0.098,
+          0.7
+        ],
+        [
+          0.132,
+          0.855
+        ],
+        [
+          0.275,
+          0.8921
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.095,
+          0.495
+        ],
+        [
+          0.155,
+          0.5801
+        ],
+        [
+          0.217,
+          0.66
+        ],
+        [
+          0.267,
+          0.7399
+        ],
+        [
+          0.315,
+          0.82
+        ],
+        [
+          0.355,
+          0.8921
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "SE Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 8,
+          "name": "Bridge Overpass",
+          "severity": "fast",
+          "side": "in"
+        },
+        {
+          "num": 3,
+          "idx": 13,
+          "name": "NE Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 16,
+          "name": "Top-Mid Hook",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 20,
+          "name": "Gate Fork (Upper)",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 22,
+          "name": "East Scallop",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 25,
+          "name": "Twin Underpass",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 8,
+          "idx": 30,
+          "name": "NW Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 9,
+          "idx": 33,
+          "name": "Diagonal Cut Fork",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 10,
+          "idx": 35,
+          "name": "SW Outer Bend",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://strategywiki.org/wiki/Super_Sprint/Walkthrough",
+        "https://retroarchives.fr/super-sprint/",
+        "https://www.trueachievements.com/a171402/superior-sprint-achievement",
+        "https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png",
+        "https://www.vgmaps.com/Atlas/Arcade/index.htm"
+      ],
+      "lap_time_label": "11.0s–15.0s"
+    }
+  ]
+}

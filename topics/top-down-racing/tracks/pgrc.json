@@ -1,0 +1,1032 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "pgrc",
+  "game": "Parking Garage Rally Circuit",
+  "era": "Era 4 (2014-2026)",
+  "tracks": [
+    {
+      "id": "pgrc_chicago_marina",
+      "name": "Chicago Marina",
+      "game": "Parking Garage Rally Circuit",
+      "game_slug": "pgrc",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Multi-Level Garage Circuit",
+      "analogue_tag": "technical",
+      "inspiration": "Chicago Marina City twin-tower helical parking decks overlooking the river",
+      "surface": "Concrete",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 1050,
+      "typical_laps": 2,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 58.5,
+      "lap_time_pro_s": 39.7,
+      "corners": 14,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Traced directly from Chicago Marina 3D wireframe minimap in store_09.jpg (Gold 01:57, Silver 02:00, Bronze 02:07 total race). Per-lap values derive from verified total times: Light/base Gold 1:57 (~58.5s/lap × 2L) and Ultra YouTube PB 1:19.383 (~39.7s/lap × 2L); Heavy YouTube 2:13.099, Light 2:20.516. Note: PGRC's 3D minimap projects stacked decks so inner helix overlaps represent vertical separation.",
+      "coord_space": "crop_uv",
+      "reference_image": "pgrc/store_09.jpg",
+      "reference_crop": "screenshots/ref_crops/pgrc_chicago_marina.png",
+      "crop_size": [
+        520,
+        337
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.248,
+          0.212
+        ],
+        [
+          0.385,
+          0.165
+        ],
+        [
+          0.555,
+          0.175
+        ],
+        [
+          0.715,
+          0.235
+        ],
+        [
+          0.822,
+          0.338
+        ],
+        [
+          0.855,
+          0.422
+        ],
+        [
+          0.785,
+          0.455
+        ],
+        [
+          0.655,
+          0.425
+        ],
+        [
+          0.545,
+          0.382
+        ],
+        [
+          0.445,
+          0.385
+        ],
+        [
+          0.405,
+          0.432
+        ],
+        [
+          0.468,
+          0.458
+        ],
+        [
+          0.578,
+          0.445
+        ],
+        [
+          0.602,
+          0.395
+        ],
+        [
+          0.52,
+          0.345
+        ],
+        [
+          0.422,
+          0.335
+        ],
+        [
+          0.395,
+          0.29
+        ],
+        [
+          0.465,
+          0.242
+        ],
+        [
+          0.575,
+          0.245
+        ],
+        [
+          0.655,
+          0.305
+        ],
+        [
+          0.648,
+          0.38
+        ],
+        [
+          0.735,
+          0.448
+        ],
+        [
+          0.84,
+          0.518
+        ],
+        [
+          0.832,
+          0.605
+        ],
+        [
+          0.725,
+          0.645
+        ],
+        [
+          0.575,
+          0.638
+        ],
+        [
+          0.425,
+          0.618
+        ],
+        [
+          0.275,
+          0.548
+        ],
+        [
+          0.18,
+          0.455
+        ],
+        [
+          0.195,
+          0.405
+        ],
+        [
+          0.295,
+          0.425
+        ],
+        [
+          0.415,
+          0.495
+        ],
+        [
+          0.525,
+          0.545
+        ],
+        [
+          0.585,
+          0.595
+        ],
+        [
+          0.47,
+          0.635
+        ],
+        [
+          0.315,
+          0.615
+        ],
+        [
+          0.16,
+          0.595
+        ],
+        [
+          0.125,
+          0.665
+        ],
+        [
+          0.22,
+          0.785
+        ],
+        [
+          0.352,
+          0.892
+        ],
+        [
+          0.458,
+          0.885
+        ],
+        [
+          0.535,
+          0.822
+        ],
+        [
+          0.665,
+          0.788
+        ],
+        [
+          0.785,
+          0.73
+        ],
+        [
+          0.78,
+          0.665
+        ],
+        [
+          0.645,
+          0.642
+        ],
+        [
+          0.495,
+          0.6
+        ],
+        [
+          0.36,
+          0.505
+        ],
+        [
+          0.248,
+          0.395
+        ],
+        [
+          0.182,
+          0.31
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 0,
+          "name": "Marina Apron Left",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 3,
+          "name": "North Deck Sweep",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 5,
+          "name": "East Spiral Ramp",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 10,
+          "name": "Core Helix Loop",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 39,
+          "name": "Riverfront Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "http://www.walaber.com/pgrc-dx-presskit",
+        "https://store.steampowered.com/app/2737300/Parking_Garage_Rally_Circuit/",
+        "https://www.youtube.com/watch?v=ye9zhBqXCVM",
+        "https://www.youtube.com/watch?v=9gF3AApU4j8"
+      ],
+      "lap_time_label": "1:57 Gold / 1:19 Ultra (2L)"
+    },
+    {
+      "id": "pgrc_mt_rushmore",
+      "name": "MT Rushmore",
+      "game": "Parking Garage Rally Circuit",
+      "game_slug": "pgrc",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Multi-Level Garage Circuit",
+      "analogue_tag": "high-speed",
+      "inspiration": "Black Hills cliffside parking garage with falling boulders crashing onto the roof deck",
+      "surface": "Concrete",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 620,
+      "typical_laps": 2,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 30.9,
+      "lap_time_pro_s": 26.1,
+      "corners": 10,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Traced directly from pixel-dotted minimap in store_05.jpg (HUD explicitly reads LAP 1/2, BEST LAP 00:27.266). Total race times verified via YouTube: Ultra 00:52.100 (~26.1s/lap × 2L) and Heavy 01:01.866 (~30.9s/lap × 2L). Lap 2 escalates falling boulder spawns on the top roof deck.",
+      "coord_space": "crop_uv",
+      "reference_image": "pgrc/store_05.jpg",
+      "reference_crop": "screenshots/ref_crops/pgrc_mt_rushmore.png",
+      "crop_size": [
+        396,
+        327
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.482,
+          0.842
+        ],
+        [
+          0.445,
+          0.715
+        ],
+        [
+          0.35,
+          0.708
+        ],
+        [
+          0.32,
+          0.655
+        ],
+        [
+          0.325,
+          0.565
+        ],
+        [
+          0.415,
+          0.555
+        ],
+        [
+          0.518,
+          0.562
+        ],
+        [
+          0.545,
+          0.635
+        ],
+        [
+          0.555,
+          0.732
+        ],
+        [
+          0.645,
+          0.768
+        ],
+        [
+          0.692,
+          0.825
+        ],
+        [
+          0.682,
+          0.892
+        ],
+        [
+          0.55,
+          0.908
+        ],
+        [
+          0.375,
+          0.902
+        ],
+        [
+          0.252,
+          0.868
+        ],
+        [
+          0.212,
+          0.765
+        ],
+        [
+          0.2,
+          0.575
+        ],
+        [
+          0.182,
+          0.365
+        ],
+        [
+          0.172,
+          0.195
+        ],
+        [
+          0.188,
+          0.138
+        ],
+        [
+          0.278,
+          0.148
+        ],
+        [
+          0.368,
+          0.195
+        ],
+        [
+          0.392,
+          0.278
+        ],
+        [
+          0.402,
+          0.362
+        ],
+        [
+          0.575,
+          0.37
+        ],
+        [
+          0.785,
+          0.372
+        ],
+        [
+          0.868,
+          0.415
+        ],
+        [
+          0.868,
+          0.495
+        ],
+        [
+          0.802,
+          0.548
+        ],
+        [
+          0.635,
+          0.558
+        ],
+        [
+          0.578,
+          0.598
+        ],
+        [
+          0.548,
+          0.708
+        ],
+        [
+          0.505,
+          0.805
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 19,
+          "name": "Cliff Hairpin Right",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 26,
+          "name": "Boulder Roof Turn",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 29,
+          "name": "Lower Ramp Drop",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 10,
+          "name": "Inner Deck Switch",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "http://www.walaber.com/pgrc-dx-presskit",
+        "https://www.youtube.com/watch?v=a1ozACsmXYs",
+        "https://www.youtube.com/watch?v=oHqr4E9eE-Y",
+        "https://www.youtube.com/watch?v=TX8v0WjaCmA"
+      ],
+      "lap_time_label": "0:52 Ultra – 1:02 Heavy (2L)"
+    },
+    {
+      "id": "pgrc_seattle_airport",
+      "name": "Seattle Airport",
+      "game": "Parking Garage Rally Circuit",
+      "game_slug": "pgrc",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Multi-Level Garage Circuit",
+      "analogue_tag": "technical",
+      "inspiration": "Sea-Tac-style airport parking structure with spiral ramp tower, D.P.A.D. Cargo luggage carts & 3-floor drop ending",
+      "surface": "Concrete",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 960,
+      "typical_laps": 2,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 57.2,
+      "lap_time_pro_s": 41.4,
+      "corners": 13,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Traced directly from pixel-dotted minimap in store_10.jpg (and cross-checked rotated in store_01.jpg, both displaying BEST LAP 00:49.466 and LAP 2/2). Verified YouTube total times: Ultra 1:22.716 (~41.4s/lap × 2L) and Heavy 1:54.416 (~57.2s/lap × 2L). Spiral ramp & lower loops overlap vertically in 3D projection.",
+      "coord_space": "crop_uv",
+      "reference_image": "pgrc/store_10.jpg",
+      "reference_crop": "screenshots/ref_crops/pgrc_seattle_airport.png",
+      "crop_size": [
+        435,
+        377
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.25,
+          0.145
+        ],
+        [
+          0.325,
+          0.175
+        ],
+        [
+          0.415,
+          0.215
+        ],
+        [
+          0.518,
+          0.25
+        ],
+        [
+          0.552,
+          0.195
+        ],
+        [
+          0.585,
+          0.12
+        ],
+        [
+          0.658,
+          0.118
+        ],
+        [
+          0.715,
+          0.175
+        ],
+        [
+          0.685,
+          0.255
+        ],
+        [
+          0.595,
+          0.268
+        ],
+        [
+          0.542,
+          0.232
+        ],
+        [
+          0.585,
+          0.192
+        ],
+        [
+          0.695,
+          0.205
+        ],
+        [
+          0.81,
+          0.275
+        ],
+        [
+          0.868,
+          0.388
+        ],
+        [
+          0.842,
+          0.478
+        ],
+        [
+          0.735,
+          0.525
+        ],
+        [
+          0.618,
+          0.535
+        ],
+        [
+          0.502,
+          0.532
+        ],
+        [
+          0.39,
+          0.535
+        ],
+        [
+          0.395,
+          0.585
+        ],
+        [
+          0.51,
+          0.628
+        ],
+        [
+          0.64,
+          0.635
+        ],
+        [
+          0.728,
+          0.665
+        ],
+        [
+          0.752,
+          0.775
+        ],
+        [
+          0.715,
+          0.892
+        ],
+        [
+          0.635,
+          0.898
+        ],
+        [
+          0.592,
+          0.815
+        ],
+        [
+          0.592,
+          0.698
+        ],
+        [
+          0.525,
+          0.642
+        ],
+        [
+          0.432,
+          0.665
+        ],
+        [
+          0.435,
+          0.805
+        ],
+        [
+          0.388,
+          0.918
+        ],
+        [
+          0.295,
+          0.922
+        ],
+        [
+          0.252,
+          0.825
+        ],
+        [
+          0.245,
+          0.685
+        ],
+        [
+          0.245,
+          0.515
+        ],
+        [
+          0.242,
+          0.345
+        ],
+        [
+          0.245,
+          0.215
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 0,
+          "name": "Baggage Deck North",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "Spiral Ramp Tower",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 14,
+          "name": "East Terminal Sweep",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 25,
+          "name": "Drop-Jump Deck 1",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 32,
+          "name": "Cargo Lane Chicane",
+          "severity": "medium",
+          "side": "in"
+        }
+      ],
+      "source_urls": [
+        "http://www.walaber.com/pgrc-dx-presskit",
+        "https://www.youtube.com/watch?v=r8Y_g8wmd40",
+        "https://www.youtube.com/watch?v=X46-C6KHdwA",
+        "https://steamcommunity.com/app/2737300/discussions/0/599641632829133502/"
+      ],
+      "lap_time_label": "1:23 Ultra – 1:54 Heavy (2L)"
+    },
+    {
+      "id": "pgrc_liberty_island",
+      "name": "Liberty Island",
+      "game": "Parking Garage Rally Circuit",
+      "game_slug": "pgrc",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Multi-Level Garage Circuit",
+      "analogue_tag": "zero-rail",
+      "inspiration": "New York harbor parking deck, Statue of Liberty spiral & unguarded Rainbow Road skyway",
+      "surface": "Concrete / Dirt / Skyway",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 1280,
+      "typical_laps": 2,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 69.8,
+      "lap_time_pro_s": 50.6,
+      "corners": 14,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Per-lap values follow tracks_r3.json PGRC convention (typical_laps=2; label cites 2-lap totals). Ultra 2-lap race 01:41.116 (~50.6s/lap, YouTube zm1IsS3ZXBs, Sep 2024); Heavy 2-lap race 02:19.616 (~69.8s/lap, BEST LAP HUD 01:10.233, YouTube 0_Qn-XAA5qY, Feb 2026); German HUD reference pgrc/comm_09.jpg shows BESTE RUNDE 01:27.583 (LAP 1/2, 00:59.799). Dotted 3D minimap projects stacked garage decks & translucent rainbow skyway vertically, causing projected 2D overlaps. est_length_m ~1280m estimated.",
+      "coord_space": "crop_uv",
+      "reference_image": "pgrc/comm_09.jpg",
+      "reference_crop": "screenshots/ref_crops/pgrc_liberty_island.png",
+      "crop_size": [
+        346,
+        273
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.232,
+          0.112
+        ],
+        [
+          0.298,
+          0.12
+        ],
+        [
+          0.31,
+          0.205
+        ],
+        [
+          0.322,
+          0.295
+        ],
+        [
+          0.342,
+          0.355
+        ],
+        [
+          0.405,
+          0.295
+        ],
+        [
+          0.482,
+          0.305
+        ],
+        [
+          0.522,
+          0.365
+        ],
+        [
+          0.478,
+          0.422
+        ],
+        [
+          0.395,
+          0.415
+        ],
+        [
+          0.355,
+          0.37
+        ],
+        [
+          0.372,
+          0.445
+        ],
+        [
+          0.442,
+          0.48
+        ],
+        [
+          0.528,
+          0.46
+        ],
+        [
+          0.608,
+          0.405
+        ],
+        [
+          0.702,
+          0.382
+        ],
+        [
+          0.79,
+          0.388
+        ],
+        [
+          0.875,
+          0.348
+        ],
+        [
+          0.942,
+          0.298
+        ],
+        [
+          0.985,
+          0.335
+        ],
+        [
+          0.985,
+          0.425
+        ],
+        [
+          0.925,
+          0.435
+        ],
+        [
+          0.862,
+          0.475
+        ],
+        [
+          0.808,
+          0.562
+        ],
+        [
+          0.768,
+          0.648
+        ],
+        [
+          0.825,
+          0.655
+        ],
+        [
+          0.915,
+          0.585
+        ],
+        [
+          0.955,
+          0.562
+        ],
+        [
+          0.885,
+          0.625
+        ],
+        [
+          0.805,
+          0.695
+        ],
+        [
+          0.735,
+          0.745
+        ],
+        [
+          0.63,
+          0.758
+        ],
+        [
+          0.495,
+          0.755
+        ],
+        [
+          0.37,
+          0.728
+        ],
+        [
+          0.26,
+          0.725
+        ],
+        [
+          0.18,
+          0.702
+        ],
+        [
+          0.215,
+          0.655
+        ],
+        [
+          0.285,
+          0.608
+        ],
+        [
+          0.292,
+          0.505
+        ],
+        [
+          0.29,
+          0.392
+        ],
+        [
+          0.225,
+          0.378
+        ],
+        [
+          0.145,
+          0.335
+        ],
+        [
+          0.142,
+          0.225
+        ],
+        [
+          0.145,
+          0.13
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 6,
+          "name": "Liberty Spiral",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 18,
+          "name": "Rainbow Launch",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 22,
+          "name": "Sky Switchback 1",
+          "severity": "hairpin",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 27,
+          "name": "Sky Switchback 2",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 30,
+          "name": "Waterfront Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 35,
+          "name": "Garage Zig-Zag",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 41,
+          "name": "Roof Exit",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=zm1IsS3ZXBs",
+        "https://www.youtube.com/watch?v=0_Qn-XAA5qY",
+        "http://www.walaber.com/pgrc-dx-presskit",
+        "https://steamcommunity.com/app/2737300/discussions/0/4844274022640861685/",
+        "https://home.darkrulamedia.uk/gaming/parking-garage-rally-circuit-first-impressions/"
+      ],
+      "lap_time_label": "1:41 Ultra – 2:20 Heavy (2L)"
+    }
+  ]
+}

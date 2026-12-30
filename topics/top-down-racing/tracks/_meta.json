@@ -1,0 +1,815 @@
+{
+  "schema_version": "2.2",
+  "generated_date": "2026-12-30",
+  "coord_space_note": "Traced tracks (HUD Trace, Tilemap Trace, Diorama Trace) store native crop_uv [u, v] coordinates in [0, 1]^2 directly on reference_crop pixels with crop_size=[w, h] and overlay_uv_transform=[1.0, 1.0, 0.0, 0.0]. Non-traced tracks store aspect-normalized [0, 1]^2 coordinates.",
+  "meta_notes": {
+    "circuit_superstars_roster": "Complete roster totals 17 venues / 32+ layouts (excl. or incl. delisted Top Gear Test Track DLC depending on storefront snapshot): launch/EA venues Whistle Valley, Sugar Hill, Maple Ridge, Magdalena, Copperwood, Rennvoort, Interstate, Buffalo Hill, Lost Lagoons, Faenza, Siena, Tilksport (10 layouts gained reverse variants in Patch v1.1.0, Nov 2021); free post-launch venues Bullseye Speedway (v1.2 Winter Patch, Dec 2021), Speedopolis & Thunder Point (v1.3.1 Spring Patch, Mar 2022; Thunder Point Club added v1.5.0), Poke Bowl & Sunny Side Park (v1.4.0 Summer Patch, Aug 2022); licensed Top Gear Test Track (free Launch DLC, expanded with Stig Challenge paid DLC in v1.5.0, both later delisted after Square Enix publishing transition). Note Maple Ridge and Sugar Hill returned as the two fictional venues inside iRacing Arcade (2026) and alongside Copperwood/Siena in Karting Superstars (2023).",
+    "generally_2_roster": "Developed by Curious Chicken Games (Steam Early Access May 30, 2023; active through v0.8 Dec 2026). Ships with built-in default tracks updated across EA patches (incl. Cherry Blossom Update May 2024) plus direct GeneRally 1 (.trk) track importing (July 2023) and a built-in 2D/3D/Preview Track Editor supporting world sizes from 25 to 255 grid units (matching GR1 scale). As of November 2025, the Steam Workshop surpassed 1,000 community tracks (~55% circuits, ~10% real-world recreations, ~20% GR1 upgrades). Verified community HUD screenshots show typical micro-circuit lap times of 7.66s–10.71s (Stadium N, comm_01) and ~15.05s–17.21s on rally dioramas (Basin Rally).",
+    "new_star_gp_roster": "17 real-world-inspired global venues (34 track configs: Short & Long, plus Reverse variants in Career). Confirmed mapping from r/NewStarGP + XTgamer + monograph dossier: (1) Adriatic Sea → Imola, (2) Brasilia → Interlagos, (3) Brisbane → Albert Park (Melbourne; podium seen in comm_06.jpg), (4) Brussels → Spa-Francorchamps (verified 1:01.48 no-boost 2020s lap), (5) Caspian Sea → Baku, (6) Côte d'Azur → Circuit de Monaco (HUD confirmed in store_04.jpg & store_05.jpg; 42.96s Championship / ~52.0s Hot Lap), (7) Danube → Hungaroring, (8) Krakow → Sochi Autodrom / Polish nod (added Dec 2023; debated on Reddit), (9) Naples → Monza, (10) Northampton → Silverstone (podium seen in store_09.jpg; 59.59s 1980s Pro TT), (11) Persian Gulf → Yas Marina, (12) Quebec → Circuit Gilles Villeneuve, (13) Rhine → Hockenheimring, (14) Texas → COTA, (15) Tokyo → Suzuka (comm_03.jpg shows Ferris wheel landmark; no crossover in that config), (16) Valencia → Barcelona-Catalunya, (17) Vienna → Red Bull Ring (explicitly labeled VIENNA on Easy Track Cup card in comm_07.jpg; 43.29s Xbox TT). Unlabeled HUD captures also archived on disk: store_01.jpg (bridge/lakeside park circuit, likely Brisbane/Quebec-type), store_06.jpg (alpine mountains, L1 0:45.04), store_08.jpg (rain GP power track, L1 0:56.50), store_10.jpg (2020s cockpit view), comm_02.jpg (6/99 Creation Mode cockpit loop), comm_04.jpg (Elimination race), comm_05.jpg (technical double-lobed sweeping circuit).",
+    "super_woden_gp_2_roster": "Solo developer Víctor Justo Dacruz (ViJuDa, Vigo, Spain) ships 34 total courses at launch per Japanese reviewer maoh_moricchi (note.com, Nov 2023): 17 on-road circuits + 17 off-road/rally stages. Verified named venues from guides, Steam discussions, and screenshots include: Road/Oval/Club — Astral Speedway, Denise Avenue, Denise Beach, Muffring Short, Miniring, Firewheel Ring, Saturn Ring, Plattsburg Raceway (also Plattsburg Sunset / Plattsburg 24H; explicitly labeled ∞ figure-8 gantry in comm_03.jpg), Limestone Hatch, West Millswood, Wamoines, Ichikawa (community-noted Tsukuba homage), Eisenach, Natsuko (Suzuka-inspired 24H venue), Snowy Chicken (snow circuit); Rally — Kenya (2 stages), Spain (2 stages), Argentina (banner explicitly visible in comm_09.jpg), Sweden, Finland, USA Hillclimb. Note: store_02.jpg (00:43.198 MEJOR) and store_09.jpg share a second compact triangular figure-8 crossover minimap distinct from Plattsburg Raceway; store_10.jpg shows an open night rally stage (02:46.134); store_16.jpg shows an urban crosswalk street circuit.",
+    "pgrc_roster": "Complete 18-track ecosystem across Base (2024), Secrets, & European Tour DLC (Apr 2026) / PGRC DX (Dec 2025 Wavedash). USA Circuit (8 base tracks, verified via Walaber DX Press Kit & Steam Mod Guide skybox keys): 1) Learning Lot ('tut'; leaderboard screen lists 'LEARNING GARAGE - HEAVY' ~00:38.483–00:38.516 in comm_01.jpg), 2) MT Rushmore ('mtrush'; 2 laps, boulders), 3) San Francisco ('sanfran'; Golden Gate, turbo-chain gate shortcut, YouTube Light 1:51.716 / Heavy 1:38.466 / Ultra 1:55.883), 4) Seattle Airport ('seattle'; 2 laps, spiral tower, D.P.A.D. Cargo luggage carts), 5) New Orleans Stadium ('neworleans'; Light 2:10.233), 6) Chicago Marina ('chicago'; Gold 01:57 / Silver 02:00 / Bronze 02:07), 7) Minnesota Mega Mall ('mall'; lap 2 lightning blackout + shortcut), 8) Liberty Island ('liberty'; New York, Statue of Liberty + Rainbow Road in comm_09.jpg, 2 laps, Best Lap 1:27.583). Secret cheat-code tracks: LD54 (game jam prototype), OLDSCHOOL (original Learning Lot). European Tour DLC ($4.99, Apr 27, 2026; 8 tracks): Paris Art Car Park, Turin Car Factory, Montpellier Double Loop, Naples Cave Park, York Castle Car Park, Hamburg Concert Hall, Copenhagen Power Plant, Geneva Parking Tour. Engine spec from Steam Mod Guide: Godot 4.5, modular 8×8 ground tiles, 8×6 wall height, two 8×8×3 ramp meshes per story, 12 surface physics layers.",
+    "swgp2_timing_table": [
+      {
+        "track": "Astral Speedway",
+        "time": "26.0s",
+        "type": "Astral Speedway Trophy"
+      },
+      {
+        "track": "Astral Speedway",
+        "time": "25.5s",
+        "type": "Junior Cup"
+      },
+      {
+        "track": "Snowy Chicken",
+        "time": "33.0s",
+        "type": "Junior Cup"
+      },
+      {
+        "track": "Snowy Chicken",
+        "time": "37.0s",
+        "type": "50's to 70's Small Cars"
+      },
+      {
+        "track": "Miniring",
+        "time": "31.0s",
+        "type": "Muscle Car Weekend"
+      },
+      {
+        "track": "Denise Avenue",
+        "time": "36.5s",
+        "type": "Rookie Challenge"
+      },
+      {
+        "track": "Denise Avenue",
+        "time": "40.0s",
+        "type": "Bravery Showdown"
+      },
+      {
+        "track": "Denise Avenue",
+        "time": "44.5s",
+        "type": "Classic Coupe Showdown"
+      },
+      {
+        "track": "Denise Beach",
+        "time": "45.0s",
+        "type": "Rookie Challenge"
+      },
+      {
+        "track": "Denise Beach",
+        "time": "46.0s",
+        "type": "Denise Beach Trophy"
+      },
+      {
+        "track": "Denise Beach",
+        "time": "54.0s",
+        "type": "50's to 70's Small Cars"
+      },
+      {
+        "track": "Denise Beach",
+        "time": "55.0s",
+        "type": "Le Fantomas Danse"
+      },
+      {
+        "track": "Muffring Short",
+        "time": "46.6s",
+        "type": "Classic Coupe Showdown"
+      },
+      {
+        "track": "Eisenach",
+        "time": "46.0s",
+        "type": "Bravery Showdown"
+      },
+      {
+        "track": "West Millswood",
+        "time": "55.5s",
+        "type": "Bravery Showdown"
+      },
+      {
+        "track": "Ichikawa",
+        "time": "60.0s",
+        "type": "SIVI IV Cup"
+      },
+      {
+        "track": "Wamoines",
+        "time": "65.0s",
+        "type": "Muscle Car Weekend"
+      },
+      {
+        "track": "Wamoines",
+        "time": "75.0s",
+        "type": "SIVI IV Cup"
+      },
+      {
+        "track": "Limestone Hatch",
+        "time": "85.0s",
+        "type": "SIVI IV Cup"
+      },
+      {
+        "track": "Kenya S1 / S2",
+        "time": "",
+        "type": "Junior Series Kenya"
+      },
+      {
+        "track": "Spain S1 / S2",
+        "time": "",
+        "type": "Junior Series Spain"
+      },
+      {
+        "track": "USA Hillclimb",
+        "time": "",
+        "type": "USA Hillclimb (comment)"
+      }
+    ],
+    "art_of_rally_countries": [
+      {
+        "country": "Finland",
+        "stages": 12,
+        "surface": "Gravel / Mixed Tarmac",
+        "avg_time_band": "1:08 WR (Noormarkku) – 3:10+ (Haapajärvi); ~1:30–3:45 typical",
+        "character": "Coniferous timber forests, logging stacks, dramatic crests & jumps; notorious early-game wall-check punishing light cars going airborne."
+      },
+      {
+        "country": "Sardinia",
+        "stages": 12,
+        "surface": "Coastal Gravel / Tarmac",
+        "avg_time_band": "1:30–4:30 typical (stage lengths up to 10.9 km)",
+        "character": "Mediterranean beaches, terracotta cliffs, open plains with tight village walls and sea drop-offs."
+      },
+      {
+        "country": "Japan",
+        "stages": 12,
+        "surface": "Narrow Mountain Tarmac / Gravel",
+        "avg_time_band": "2:03 WR (Nikko Grp A) – 3:26 WR (Akagi Grp 3); ~2:30–4:45 typical",
+        "character": "Sakura cherry-blossom avenues, autumn birch, SAKE banners, and repeating cliffside switchbacks honoring Initial D touge roads."
+      },
+      {
+        "country": "Norway",
+        "stages": 12,
+        "surface": "Snow / Ice / Cold Tarmac",
+        "avg_time_band": "2:13–2:21 WR (Laupstad / Kvannkjosen) – ~3:35 typical",
+        "character": "Snow replaces rain; alternates wide throttle-pinned frozen lake crossings with hyper-delicate lift-off corners."
+      },
+      {
+        "country": "Germany",
+        "stages": 12,
+        "surface": "Tarmac",
+        "avg_time_band": "1:32 WR (Hockweiler Grp A) – 3:51 WR (Farschweiler Grp 3); ~2:00–4:40 typical",
+        "character": "Highest-grip paved countryside and windmill roads interrupted by Hinkelstein concrete block hazards punishing corner-cutting."
+      },
+      {
+        "country": "Kenya",
+        "stages": 12,
+        "surface": "Rough Gravel / Water Crossings",
+        "avg_time_band": "1:07 WR (Lake Nakuru Grp B) – 3:33 WR (Karura Grp B)",
+        "character": "Wide fast savanna vistas with zebras, giraffes, elephants, and water bars disturbing chassis balance; challenging night visibility."
+      },
+      {
+        "country": "Indonesia",
+        "stages": 12,
+        "surface": "Tropical Gravel / Dirt",
+        "avg_time_band": "~2:46 WR (Mount Kawi Grp A) – ~4:00 typical",
+        "character": "Lush tropical jungle palettes with alternating high/low volcanic terrain elevations."
+      },
+      {
+        "country": "Australia",
+        "stages": 12,
+        "surface": "Fast Eucalyptus Gravel / Pavement",
+        "avg_time_band": "~1:45–4:00 typical (estimated from base-game parity)",
+        "character": "Very narrow fast straightaways plunging abruptly into residential/elevation-drop corners; kangaroos & emus."
+      }
+    ],
+    "make_way_pieces": [
+      {
+        "piece": "Straights, Curves, Hairpins, Chicanes",
+        "category": "Structural Flow",
+        "notes": "Basic plywood connectors; toggleable side curbs/walls by mode (Race/Classic/Chaos)."
+      },
+      {
+        "piece": "Holed / Gapped Straight & Narrow Plank Bridge",
+        "category": "Structural Flow",
+        "notes": "Mid-road cutouts or single-lane catwalks forcing bumper shunts."
+      },
+      {
+        "piece": "360° Loop-de-Loop",
+        "category": "Vertical Stunt",
+        "notes": "Inverted plywood loop lined with green/black tires (verified store_05.jpg); speed check."
+      },
+      {
+        "piece": "Corkscrew / Helter Skelter",
+        "category": "Vertical Stunt",
+        "notes": "Spiral bank rotating car heading relative to the fixed trailing camera."
+      },
+      {
+        "piece": "Seesaw, Drawbridge & Shifting Bridges",
+        "category": "Vertical Stunt",
+        "notes": "Dynamic hinged/timed spans across void gaps (truss gears visible in store_05.jpg)."
+      },
+      {
+        "piece": "School-Bus Jump Bridge & Rotating Barrel",
+        "category": "Vertical Stunt",
+        "notes": "Gap bridged by 5–6 yellow school buses + red trailer with boost ramps (store_01.jpg, store_06.jpg)."
+      },
+      {
+        "piece": "Active Railway Crossing",
+        "category": "Set-Piece Crossing",
+        "notes": "Locomotive sweeps across track behind flashing lights and STOP booms (store_07.jpg)."
+      },
+      {
+        "piece": "Conveyor Belt, Car-Wash Roller & Rolling-Wheel Pit",
+        "category": "Surface / Kinetics",
+        "notes": "Powered lateral/forward surfaces and rainbow bristle rollers (store_02.jpg)."
+      },
+      {
+        "piece": "Speed Boost & Launch Pad",
+        "category": "Placeable Hazard",
+        "notes": "Orange chevron pad or catapult spring; placed before bends as sabotage."
+      },
+      {
+        "piece": "Static & Rising Barriers",
+        "category": "Placeable Hazard",
+        "notes": "Fixed or pop-up deck roadblocks narrowing racing lines."
+      },
+      {
+        "piece": "Static & Moving Bumpers",
+        "category": "Placeable Hazard",
+        "notes": "Pinball tire bumpers deflecting cars off narrow bridges."
+      },
+      {
+        "piece": "Swinging Sacks, Moving Crusher & Swinging Hammer",
+        "category": "Placeable Hazard",
+        "notes": "Overhead pendulum / stomping / sweeping knockback traps."
+      },
+      {
+        "piece": "Floor Fan & Side Fan",
+        "category": "Placeable Hazard",
+        "notes": "Directional wind generators pushing cars sideways off grip."
+      },
+      {
+        "piece": "Ice Drop",
+        "category": "Placeable Hazard",
+        "notes": "Low-friction frozen hazard patch (physics fixed Apr 2025 hotfix)."
+      },
+      {
+        "piece": "Static & Moving Tesla Coil",
+        "category": "Placeable Hazard",
+        "notes": "Electrified pylon zapping racers (Moving Tesla Coil unlocks last at Lv. 37)."
+      },
+      {
+        "piece": "Power-Up Crate Pad & Bulldozer (v1.3)",
+        "category": "Placeable Utility",
+        "notes": "Spawns green weapon mystery crates; Bulldozer (Mar 2025 v1.3) deletes obstructing pieces/traps."
+      }
+    ],
+    "verified_sources": [
+      {
+        "title": "Circuit Superstars Tracks — Imgur Gallery (galeforce97, Oct 2021)",
+        "url": "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy"
+      },
+      {
+        "title": "Circuit Superstars — Steam Store",
+        "url": "https://store.steampowered.com/app/1097130/Circuit_Superstars/"
+      },
+      {
+        "title": "Circuit Superstars Patch v1.1.0 — Steam News (Nov 2021)",
+        "url": "https://store.steampowered.com/news/app/1097130/view/3113671649272104378"
+      },
+      {
+        "title": "Circuit Superstars Winter Patch v1.2 — SteamDB (Dec 2021)",
+        "url": "https://steamdb.info/patchnotes/7851670/"
+      },
+      {
+        "title": "OnlineRaceDriver — Winter Patch Adds Bullseye Speedway & Impact (Dec 2021)",
+        "url": "https://www.onlineracedriver.com/2021/12/19/circuit-superstars-winter-patch-adds-a-new-car-and-track/"
+      },
+      {
+        "title": "Square Enix Blog — Top Gear x Circuit Superstars 2021 Race Report",
+        "url": "https://www.square-enix-games.com/en_US/news/circuit-superstars-race-report"
+      },
+      {
+        "title": "RacingGames.gg — Circuit Superstars Review (Top Gear 31.504s)",
+        "url": "https://racinggames.gg/article/circuit-superstars-review-a-beautiful-experience"
+      },
+      {
+        "title": "Wikipedia — Top Gear test track (Dunsfold Aerodrome)",
+        "url": "https://en.wikipedia.org/wiki/Top_Gear_test_track"
+      },
+      {
+        "title": "YouTube — Maple Ridge (GP) | Storm | 00:28.243 TT (@MurdocLoch)",
+        "url": "https://www.youtube.com/watch?v=gz7ZWvOTk0w"
+      },
+      {
+        "title": "YouTube — Maple Ridge Circuit | GT | 29.124s (EA, Mar 2021)",
+        "url": "https://www.youtube.com/watch?v=HfGzmstYUGk"
+      },
+      {
+        "title": "YouTube — Sugar Hill (GP) | 50s GP | 25.087s #1 World (@finn-05fm)",
+        "url": "https://www.youtube.com/watch?v=q-Y0fo_JHnc"
+      },
+      {
+        "title": "YouTube — Sugar Hill (GP) | Super Truck | 26.894s (@MurdocLoch)",
+        "url": "https://www.youtube.com/watch?v=SJ4K9hlw9HM"
+      },
+      {
+        "title": "YouTube — Faenza GP | Storm | 26.070s (@MurdocLoch)",
+        "url": "https://www.youtube.com/watch?v=YAVpxj10MOQ"
+      },
+      {
+        "title": "YouTube — Faenza GP | Touring Car | 29.655s #4 World (@finn-05fm)",
+        "url": "https://www.youtube.com/watch?v=K6kA1ONq0J8"
+      },
+      {
+        "title": "YouTube — Faenza GP | Osprey | 30.890s (@MurdocLoch)",
+        "url": "https://www.youtube.com/watch?v=-kYHVk3wLBQ"
+      },
+      {
+        "title": "YouTube — Faenza GP | Feather | 32.686s (@MurdocLoch)",
+        "url": "https://www.youtube.com/watch?v=prWtne0ZEBg"
+      },
+      {
+        "title": "YouTube — Rennvoort | Superlights | 30.576s #3 World (@finn-05fm)",
+        "url": "https://www.youtube.com/watch?v=sSznNQOGAgE"
+      },
+      {
+        "title": "YouTube — Rennvoort | Piccino | 31.620s #2 World (@finn-05fm)",
+        "url": "https://www.youtube.com/watch?v=XpTu8Vf1UAg"
+      },
+      {
+        "title": "YouTube — Whistle Valley | Touring | 25.153s #1 World (@finn-05fm)",
+        "url": "https://www.youtube.com/watch?v=ClNf_yl3k0M"
+      },
+      {
+        "title": "YouTube — Bullseye Speedway | Feather | 18.476s (@fabiosmatsu)",
+        "url": "https://www.youtube.com/watch?v=l_CYDNJq5Fc"
+      },
+      {
+        "title": "GeneRally 2 — Steam Store",
+        "url": "https://store.steampowered.com/app/2104920/GeneRally_2/"
+      },
+      {
+        "title": "GeneRally 2 — Track Editor First Impressions (world size 25–255)",
+        "url": "https://store.steampowered.com/news/app/2104920/view/3502140638069868052"
+      },
+      {
+        "title": "GeneRally 2 — Celebrating 1000 Workshop Tracks Blog (Nov 2025)",
+        "url": "https://gene-rally2.com/blog/2025/11/celebrating-1000-tracks/"
+      },
+      {
+        "title": "GeneRally 2 — Patch Notes (v0.1–v0.8)",
+        "url": "https://gene-rally2.com/patch-notes/"
+      },
+      {
+        "title": "Real World Track Equivalents — r/NewStarGP",
+        "url": "https://www.reddit.com/r/NewStarGP/comments/1bz80ok/real_world_track_equivalents/"
+      },
+      {
+        "title": "Hot Lap mode on switch? (Côte d'Azur 42.96s / 52.00s) — r/NewStarGP",
+        "url": "https://www.reddit.com/r/NewStarGP/comments/1lpeihw/hot_lap_mode_on_switch/"
+      },
+      {
+        "title": "Brussels 1:01.48 (No Boost) — r/NewStarGP",
+        "url": "https://www.reddit.com/r/NewStarGP/comments/1mo8du8/brussels_10148_no_boost/"
+      },
+      {
+        "title": "New Star GP – Vienna | Fastest Lap: 43.29 | Solo Time Trial (YouTube)",
+        "url": "https://www.youtube.com/watch?v=ZFz0akCRTX0"
+      },
+      {
+        "title": "New Star GP | Northampton - Time Trial - Pro - 1980s | 59.59 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=GkE9lyvvz1Q"
+      },
+      {
+        "title": "New Star GP Interview — Nintendo Life (Feb 2024)",
+        "url": "https://www.nintendolife.com/features/werve-tried-to-do-something-very-different-rivalry-and-drama-in-arcade-racer-new-star-gp"
+      },
+      {
+        "title": "New Star GP Steam Store Page",
+        "url": "https://store.steampowered.com/app/2217580/New_Star_GP/"
+      },
+      {
+        "title": "Farming stats for each event — Kylethelion Steam Guide (v1.01b)",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3082023278"
+      },
+      {
+        "title": "I played SUPER WODEN GP2 — maoh_moricchi (note.com, Nov 2023: 17 on-road + 17 off-road)",
+        "url": "https://note.com/maoh_moricchi/n/n9cff3336cad8?hl=en"
+      },
+      {
+        "title": "Super Woden GP 2 Trophy Guide — Knoef",
+        "url": "https://knoef.info/trophy-guides/ps5/super-woden-gp-2-trophy-guide/"
+      },
+      {
+        "title": "Oval Series Rebalancing? (Saturn Ring, Firewheel Ring, Miniring) — Steam Discussions",
+        "url": "https://steamcommunity.com/app/2083210/discussions/0/4029094770944994227/?l=english&ctp=2"
+      },
+      {
+        "title": "Super Woden GP 2 - Plattsburg 24H with an underpowered car (YouTube)",
+        "url": "https://www.youtube.com/watch?v=HDttCYjdsbk"
+      },
+      {
+        "title": "Super Woden GP 2 - Corridas #5 (Ichikawa = Tsukuba, Argentina S1) (YouTube)",
+        "url": "https://www.youtube.com/watch?v=4n_R8ynt0YE"
+      },
+      {
+        "title": "Super Woden GP 2 | Rally - 400s Series (Sweden, Finland, Argentina) (YouTube)",
+        "url": "https://www.youtube.com/watch?v=Ok8G_OtvgZ8"
+      },
+      {
+        "title": "Super Woden GP 2 Steam Store Page",
+        "url": "https://store.steampowered.com/app/2083210/Super_Woden_GP_2/"
+      },
+      {
+        "title": "art of rally — NamuWiki (stage names, surfaces, km lengths)",
+        "url": "https://en.namu.wiki/w/%EC%95%84%ED%8A%B8%20%EC%98%A4%EB%B8%8C%20%EB%9E%A0%EB%A6%AC"
+      },
+      {
+        "title": "art of rally — Steam Store Page (91 base stages)",
+        "url": "https://store.steampowered.com/app/550320/art_of_rally/"
+      },
+      {
+        "title": "art of rally: australia DLC — Steam Store & Press Release",
+        "url": "https://www.savingcontent.com/2023/11/02/art-of-rally-heads-to-australia-in-first-paid-dlc-on-november-16th/"
+      },
+      {
+        "title": "art of rally Indonesia Update — Steam News",
+        "url": "https://store.steampowered.com/news/app/550320/view/3306227167849555517"
+      },
+      {
+        "title": "art of rally WR: Finland Kairila Group A (01:36.701)",
+        "url": "https://www.youtube.com/watch?v=-0gWPf4qeD0"
+      },
+      {
+        "title": "art of rally WR: Japan Mount Akagi Group A-R (03:07.483)",
+        "url": "https://www.youtube.com/watch?v=r1E10UfUz_Q"
+      },
+      {
+        "title": "art of rally WR: Norway Kvannkjosen Group A-R (02:20.867)",
+        "url": "https://www.youtube.com/watch?v=qNmfBSt6qtc"
+      },
+      {
+        "title": "art of rally WR: Germany Hockweiler Group A (01:31.950)",
+        "url": "https://www.youtube.com/watch?v=DoRFIn7Leu0"
+      },
+      {
+        "title": "Make Way — Steam Store Page",
+        "url": "https://store.steampowered.com/app/1445790/Make_Way/"
+      },
+      {
+        "title": "Make Way v1.3 Six-Player Update — Steam News",
+        "url": "https://store.steampowered.com/news/app/1445790/view/517455541724776024"
+      },
+      {
+        "title": "Make Way World Tour Update — Games Press",
+        "url": "https://www.gamespress.com/Make-Way-adds-more-chaos-with-massive-free-update-and-nostalgic-paid-D"
+      },
+      {
+        "title": "Parking Garage Rally Circuit DX Press Kit — Walaber Entertainment",
+        "url": "http://www.walaber.com/pgrc-dx-presskit"
+      },
+      {
+        "title": "Parking Garage Rally Circuit — Steam Store Page",
+        "url": "https://store.steampowered.com/app/2737300/Parking_Garage_Rally_Circuit/"
+      },
+      {
+        "title": "Parking Garage Rally Circuit - European Tour DLC — Steam Store",
+        "url": "https://store.steampowered.com/app/3949820/Parking_Garage_Rally_Circuit_European_Tour/"
+      },
+      {
+        "title": "How To Make PGRC Mod Tracks — Steam Community Guide",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3609386018"
+      },
+      {
+        "title": "PGRC Chicago Marina Ultra (1:19.383) — YouTube",
+        "url": "https://www.youtube.com/watch?v=ye9zhBqXCVM"
+      },
+      {
+        "title": "PGRC Mt Rushmore Ultra (00:52.100) — YouTube",
+        "url": "https://www.youtube.com/watch?v=a1ozACsmXYs"
+      },
+      {
+        "title": "PGRC Seattle Airport Ultra (1:22.716) — YouTube",
+        "url": "https://www.youtube.com/watch?v=r8Y_g8wmd40"
+      },
+      {
+        "title": "PGRC Favorite Track(s) & Shortcut Discussion — Steam Community",
+        "url": "https://steamcommunity.com/app/2737300/discussions/0/599641632829133502/"
+      },
+      {
+        "title": "PGRC Complete Cheat Code List — Steam Community",
+        "url": "https://steamcommunity.com/app/2737300/discussions/0/4844274259591945447/"
+      },
+      {
+        "title": "Circuit Superstars Early Access Interstate Reveal (Steam)",
+        "url": "https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=1097130&enddate=1619715061"
+      },
+      {
+        "title": "CS Copperwood Storm TT 00:26.408 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=QssExoHcIoI"
+      },
+      {
+        "title": "CS Copperwood Mantra TT 00:26.650 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=P8iPuiSeeTE"
+      },
+      {
+        "title": "CS Copperwood Tubular 00:31.353 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=I_zV7LNMzQY"
+      },
+      {
+        "title": "CS Tilksport GP TT 00:34.125 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=JyoY9B_3la0"
+      },
+      {
+        "title": "CS Tilksport GP 00:37.861 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=dDkviVS90Y8"
+      },
+      {
+        "title": "CS Siena Loose Cannon 00:33.754 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=q_9SCWyxakU"
+      },
+      {
+        "title": "CS Siena Impact 00:34.023 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=EsoQmIWyaYA"
+      },
+      {
+        "title": "CS Siena Feather 00:34.730 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=Xo-fXchUpqw"
+      },
+      {
+        "title": "CS Siena Tubular 00:35.402 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=bbL_4WPTLrk"
+      },
+      {
+        "title": "CS Siena Bonk 00:37.619 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=n9WfYEj96_M"
+      },
+      {
+        "title": "CS Interstate RX Storm TT 00:36.024 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=1BLJyh_XVJU"
+      },
+      {
+        "title": "CS Interstate RX Rally TT 00:38.370 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=TIedM8SJWeY"
+      },
+      {
+        "title": "CS Interstate RX Agitator Race (YouTube)",
+        "url": "https://www.youtube.com/watch?v=sy7Ks2bOoWc"
+      },
+      {
+        "title": "CS Interstate RX Reversed (YouTube)",
+        "url": "https://www.youtube.com/watch?v=QYxBklIrIVE"
+      },
+      {
+        "title": "CS Interstate RX Canon (YouTube)",
+        "url": "https://www.youtube.com/watch?v=lzGYGYNQxTA"
+      },
+      {
+        "title": "New Star GP Review (XTgamer, Mar 2024)",
+        "url": "https://www.xtgamer.net/2024/03/07/review-new-star-gp/"
+      },
+      {
+        "title": "NSGP Career Race #7 Adriatic Sea GP (YouTube)",
+        "url": "https://www.youtube.com/watch?v=L3Nt6uTgPzA"
+      },
+      {
+        "title": "NSGP Career Race #2 Naples GP (YouTube)",
+        "url": "https://www.youtube.com/watch?v=-ZK3Idcylq4"
+      },
+      {
+        "title": "NSGP Naples Alternate Reference (YouTube)",
+        "url": "https://www.youtube.com/watch?v=ev_S3qFKVgA"
+      },
+      {
+        "title": "NSGP 2020s Brasilia GP (YouTube)",
+        "url": "https://www.youtube.com/watch?v=DE5lzp-3YWg"
+      },
+      {
+        "title": "NSGP 1980s Brasilia GP (YouTube)",
+        "url": "https://www.youtube.com/watch?v=GsQTCnco120"
+      },
+      {
+        "title": "NSGP Tokyo Long Figure-8 GP (YouTube)",
+        "url": "https://www.youtube.com/watch?v=qmAbpZuYIVo"
+      },
+      {
+        "title": "Art of Rally Kenya Update (Steam News)",
+        "url": "https://store.steampowered.com/news/app/550320/view/2993191480166772217"
+      },
+      {
+        "title": "Art of Rally Maximum Attack Guide (TrueAchievements)",
+        "url": "https://www.trueachievements.com/a335179/maximum-attack-achievement"
+      },
+      {
+        "title": "Art of Rally Sardinia Wiki (Fandom)",
+        "url": "https://art-of-rally.fandom.com/wiki/Sardinia"
+      },
+      {
+        "title": "AoR Kenya Lake Nakuru Group B WR 01:06.800 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=gCx9iQksdbI"
+      },
+      {
+        "title": "AoR Kenya Lake Nakuru Reverse Group B 01:08.427 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=o79YFgTGvvQ"
+      },
+      {
+        "title": "AoR Kenya Lake Nakuru Reverse Group 4 WR 01:11.766 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=9ZqKFdu0nrA"
+      },
+      {
+        "title": "AoR Kenya Lake Nakuru Das Hammer V3 01:15.275 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=s3XDt-XMKgI"
+      },
+      {
+        "title": "AoR Kenya Lake Nakuru Group 2 01:29.1 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=35_q81pyYsU"
+      },
+      {
+        "title": "AoR Kenya Lake Nakuru Career 01:31.482 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=r-GZ-cWj2GM"
+      },
+      {
+        "title": "AoR Sardinia Portu Maga Group A WR 03:13.967 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=h0N5BlTJEOU"
+      },
+      {
+        "title": "AoR Sardinia Portu Maga Group A Reverse WR 03:14.901 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=p7SqCMR0Hus"
+      },
+      {
+        "title": "AoR Sardinia Portu Maga Group B WR 03:15.434 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=p9NbdYmHLT0"
+      },
+      {
+        "title": "AoR Sardinia Portu Maga Group 3 WR 03:40.715 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=jdqMAuJCqqM"
+      },
+      {
+        "title": "AoR Sardinia Portu Maga Group A 03:33.569 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=uT390bS0hmE"
+      },
+      {
+        "title": "AoR Sardinia San Gavino Monreale Group B WR 01:19.798 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=-8Ta0o21Y0A"
+      },
+      {
+        "title": "PGRC Liberty Island Ultra 01:41.116 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=zm1IsS3ZXBs"
+      },
+      {
+        "title": "PGRC Liberty Island Heavy 02:19.616 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=0_Qn-XAA5qY"
+      },
+      {
+        "title": "PGRC Liberty Island Community Discussion (Steam)",
+        "url": "https://steamcommunity.com/app/2737300/discussions/0/4844274022640861685/"
+      },
+      {
+        "title": "Parking Garage Rally Circuit First Impressions (DarkRulaMedia)",
+        "url": "https://home.darkrulamedia.uk/gaming/parking-garage-rally-circuit-first-impressions/"
+      },
+      {
+        "title": "Rock N' Roll Racing Walkthrough — StrategyWiki",
+        "url": "https://strategywiki.org/wiki/Rock_N%27_Roll_Racing/Walkthrough"
+      },
+      {
+        "title": "Rock N' Roll Racing FAQ (SNES, Korasoff) — GameFAQs",
+        "url": "https://gamefaqs.gamespot.com/snes/588623-rock-n-roll-racing/faqs/17521"
+      },
+      {
+        "title": "Rock N' Roll Racing Warrior Difficulty Guide — GameFAQs",
+        "url": "https://gamefaqs.gamespot.com/snes/588623-rock-n-roll-racing/faqs/40619"
+      },
+      {
+        "title": "Rock 'n Roll Racing Sega Genesis Manual — Manuals+",
+        "url": "https://manuals.plus/m/f4392ab7436cde4e3b5b722152d2acccff05977e751de081f70812dcb9cd429a"
+      },
+      {
+        "title": "Super Skidmarks Reviews — Amiga Reviews",
+        "url": "https://www.amigareviews.leveluphost.com/superskd.htm"
+      },
+      {
+        "title": "Super Skidmarks Manual — Amiga Realm",
+        "url": "https://www.amigarealm.com/archives/agm/sskidmak.htm"
+      },
+      {
+        "title": "Super Skidmarks — Hall of Light",
+        "url": "https://amiga.abime.net/games/view/super-skidmarks"
+      },
+      {
+        "title": "Super League Round 5 (Super Skidmarks 4-Lap Default) — EAB",
+        "url": "https://eab.abime.net/showthread.php?t=122583"
+      },
+      {
+        "title": "Death Rally (1996) — DOS Days",
+        "url": "https://www.dosdays.co.uk/topics/Games/game_drally.php"
+      },
+      {
+        "title": "SWAT HQ Salvage Yard: Death Rally Driver's Survival Guide (1998)",
+        "url": "https://www.seanet.com/~owenmp/death-rally/index.html"
+      },
+      {
+        "title": "Death Rally FAQ (PC) — GameFAQs",
+        "url": "https://gamefaqs.gamespot.com/pc/197072-death-rally/faqs/1718"
+      },
+      {
+        "title": "[TAS] DOS Death Rally in 11:36.437 by eien86 — YouTube",
+        "url": "https://www.youtube.com/watch?v=7lcQt1RlpmI"
+      },
+      {
+        "title": "Micro Machines V3 Courses — Fandom Wiki",
+        "url": "https://micro-machines-v3.fandom.com/wiki/Courses"
+      },
+      {
+        "title": "Breakfast at Cherry's — Micro Machines V3 Wiki",
+        "url": "https://micro-machines-v3.fandom.com/wiki/Breakfast_at_Cherry%27s"
+      },
+      {
+        "title": "Micro Machines V3 FAQ (PS1, msephton) — GameFAQs",
+        "url": "https://gamefaqs.gamespot.com/ps/197919-micro-machines-v3/faqs/4032"
+      },
+      {
+        "title": "Micro Machines V3 Review (PS1) — IGN",
+        "url": "https://www.ign.com/articles/1998/01/10/micro-machines-v3-4"
+      },
+      {
+        "title": "The Best Racing Games of All Time (Polar Wharf / Turbo Turns) — IGN",
+        "url": "https://www.ign.com/articles/the-best-racing-games-of-all-time"
+      },
+      {
+        "title": "Wrecked: Revenge Revisited Release Date & Polar Wharf — Eurogamer",
+        "url": "https://www.eurogamer.net/wrecked-revenge-revisited-release-date-announced"
+      },
+      {
+        "title": "Drive to Survive / Mashed Walkthrough — GameFAQs",
+        "url": "https://gamefaqs.gamespot.com/ps2/926909-drive-to-survive/faqs/44850"
+      },
+      {
+        "title": "Mashed — Codex Gamicus",
+        "url": "https://gamicus.fandom.com/wiki/Mashed"
+      },
+      {
+        "title": "Ignition Official English Manual (1997) — Steam CDN",
+        "url": "https://cdn.akamai.steamstatic.com/steam/apps/577990/manuals/ignition_manual_en.pdf?t=1668618699"
+      },
+      {
+        "title": "Ignition — Moosejaw Falls 1:36.040 / Best Lap 31.470 by Firen — YouTube",
+        "url": "https://www.youtube.com/watch?v=JJiHijmZDy0"
+      },
+      {
+        "title": "Ignition — Moosejaw Falls Lap 31.47 — YouTube",
+        "url": "https://youtu.be/M622gviQ7w8"
+      },
+      {
+        "title": "Ignition Novice NG+ Speedrun in 11:51 — YouTube",
+        "url": "https://www.youtube.com/watch?v=giRPMDFWoa4"
+      },
+      {
+        "title": "GeneRally Gameplay (Canada TR 14.48s) — YouTube",
+        "url": "https://www.youtube.com/watch?v=UnV5tF0WRpI"
+      },
+      {
+        "title": "GeneRally — Portuguese Wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/GeneRally"
+      },
+      {
+        "title": "GeneRally Trackpack — GeneRally Wiki",
+        "url": "https://gene-rally.fandom.com/wiki/GeneRally_(Trackpack)"
+      },
+      {
+        "title": "GeneRally Official Site",
+        "url": "https://gene-rally.com/"
+      },
+      {
+        "title": "Reckless Racing — Dirt Rally — Trasher Hill 1:18.98 — YouTube",
+        "url": "https://www.youtube.com/watch?v=h0iZp0YLkBA"
+      },
+      {
+        "title": "Reckless Racing — Dirt Rally — Trasher Hill Reverse 1:27 — YouTube",
+        "url": "https://www.youtube.com/watch?v=HebBHuEJleI"
+      },
+      {
+        "title": "Reckless Racing Gameplay in 2021 — YouTube",
+        "url": "https://www.youtube.com/watch?v=iPmilqFa2cY"
+      },
+      {
+        "title": "Reckless Racing Review — Pocket Gamer",
+        "url": "https://www.pocketgamer.com/reckless-racing/review/"
+      },
+      {
+        "title": "MotorStorm: RC Monument Valley Guide — IGN Wiki",
+        "url": "https://www.ign.com/wikis/motorstorm-rc/Monument_Valley"
+      },
+      {
+        "title": "RC Champion Trophy Guide — PlayStationTrophies",
+        "url": "https://www.playstationtrophies.org/game/motorstorm-rc/trophy/43421-rc-champion.html"
+      },
+      {
+        "title": "MotorStorm: RC Trophy Guide & Road Map — PlayStationTrophies",
+        "url": "https://www.playstationtrophies.org/game/motorstorm-rc/guide/"
+      },
+      {
+        "title": "MotorStorm: RC PS3 HD Gameplay — YouTube",
+        "url": "https://www.youtube.com/watch?v=XDsoXVz3X4c"
+      }
+    ]
+  },
+  "extra_sources": []
+}

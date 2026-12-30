@@ -1,0 +1,483 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "super_mario_kart",
+  "game": "Super Mario Kart",
+  "era": "Era 2 (1991-1996)",
+  "tracks": [
+    {
+      "id": "smk_mario_circuit_1",
+      "name": "Mario Circuit 1",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Mode 7 Kart Circuit",
+      "analogue_tag": "onboarding",
+      "inspiration": "Super Mario Kart (1992) Mushroom Cup Race 1 — franchise's inaugural course",
+      "surface": "Tarmac + Sand Runoff",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 340,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 13.6,
+      "lap_time_pro_s": 10.79,
+      "corners": 5,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 0'55\"87 (Nori Ishi, Feb 2025; 11.17s/lap avg) & Flap 0'10\"79 (KVD, Sep 2021); PAL 5-lap 0'57\"90 & Flap 0'11\"22. Avg 13.6s reflects casual 100cc/150cc GP pace. Note: super_mario_kart_yt_AlAmXXNz5ac.jpg depicts Mario Circuit 3 (not MC1). Layout traced 1:1 from the 1024x1024 stitched SNES Mode 7 overhead map on VGMaps.com. Correction vs. old Homage Spec: the real back straight angles diagonally NW straight from T1 to T2, and the dashed Mushroom/Star sand shortcut cuts inside T4's sharp right apex (verified via Super Mario Wiki), not along the outer lower edge.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-MarioCircuit1.png",
+      "reference_crop": "screenshots/ref_crops/smk_mario_circuit_1.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.912,
+          0.542
+        ],
+        [
+          0.912,
+          0.435
+        ],
+        [
+          0.888,
+          0.375
+        ],
+        [
+          0.79,
+          0.34
+        ],
+        [
+          0.575,
+          0.225
+        ],
+        [
+          0.365,
+          0.118
+        ],
+        [
+          0.225,
+          0.064
+        ],
+        [
+          0.14,
+          0.075
+        ],
+        [
+          0.08,
+          0.148
+        ],
+        [
+          0.072,
+          0.295
+        ],
+        [
+          0.072,
+          0.495
+        ],
+        [
+          0.076,
+          0.678
+        ],
+        [
+          0.118,
+          0.728
+        ],
+        [
+          0.2,
+          0.69
+        ],
+        [
+          0.375,
+          0.61
+        ],
+        [
+          0.495,
+          0.562
+        ],
+        [
+          0.565,
+          0.615
+        ],
+        [
+          0.64,
+          0.77
+        ],
+        [
+          0.702,
+          0.868
+        ],
+        [
+          0.788,
+          0.898
+        ],
+        [
+          0.88,
+          0.862
+        ],
+        [
+          0.912,
+          0.76
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.375,
+          0.61
+        ],
+        [
+          0.488,
+          0.652
+        ],
+        [
+          0.585,
+          0.72
+        ],
+        [
+          0.645,
+          0.78
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 Left",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 7,
+          "name": "T2 Pipe Curve",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 12,
+          "name": "T3 Sharp Left",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 15,
+          "name": "T4 Sand Cut Right",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 19,
+          "name": "T5 Final Sweep",
+          "severity": "fast",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/SNES_Mario_Circuit_1",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-MarioCircuit1.png",
+        "https://www.mariowiki.com/Mario_Circuit_1"
+      ],
+      "lap_time_label": "10.8s–15.0s"
+    },
+    {
+      "id": "smk_rainbow_road",
+      "name": "Rainbow Road",
+      "game": "Super Mario Kart",
+      "game_slug": "super_mario_kart",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Zero-Rail Mode 7 Gauntlet",
+      "analogue_tag": "zero-rail",
+      "inspiration": "Super Mario Kart (1992) Special Cup Race 5 — guardrail-free 90° angles & 16 Star Thwomps",
+      "surface": "Rainbow Tiles (No Guardrails)",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 490,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 20.8,
+      "lap_time_pro_s": 16.47,
+      "corners": 8,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "5-lap 100cc Time Trial WRs (mkwrs.com, Dec 2026): NTSC 5-lap 1'23\"29 (KVD, May 2025; 16.66s/lap avg) & Flap 0'16\"47 (KVD, Dec 2023); PAL 5-lap 1'26\"36 & Flap 0'17\"06. Dashed green arc marks the Mushroom ramp jump over the split void gap. Avg 20.8s reflects casual GP pace incl. Star Thwomp dodges/rescues. Layout traced 1:1 from the 1024x1024 stitched SNES Mode 7 map on VGMaps.com (37 control points keep all eight 90° bends crisp under Catmull-Rom). Corrections vs. old Homage Spec: the S/F grid sits on the LEFT straight heading north (CW), the central S-bend is far wider vertically, and the bottom split is a twin-lane fork around a rectangular void gap (dashed green line shows the north ?-panel lane; south lane is open)—not a Mushroom ramp jumping diagonally across a chasm. Yellow beveled strips before the fork, on the top straight, and on the upper-mid straight are hop/jump ramps (Super Mario Wiki).",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-RainbowRoad.png",
+      "reference_crop": "screenshots/ref_crops/smk_rainbow_road.png",
+      "crop_size": [
+        520,
+        520
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.0615,
+          0.415
+        ],
+        [
+          0.0615,
+          0.25
+        ],
+        [
+          0.0615,
+          0.088
+        ],
+        [
+          0.066,
+          0.052
+        ],
+        [
+          0.105,
+          0.0433
+        ],
+        [
+          0.39,
+          0.0433
+        ],
+        [
+          0.6899,
+          0.0433
+        ],
+        [
+          0.728,
+          0.05
+        ],
+        [
+          0.7327,
+          0.088
+        ],
+        [
+          0.7327,
+          0.23
+        ],
+        [
+          0.7327,
+          0.37
+        ],
+        [
+          0.726,
+          0.408
+        ],
+        [
+          0.688,
+          0.4136
+        ],
+        [
+          0.51,
+          0.4136
+        ],
+        [
+          0.355,
+          0.4136
+        ],
+        [
+          0.319,
+          0.422
+        ],
+        [
+          0.3125,
+          0.46
+        ],
+        [
+          0.3125,
+          0.595
+        ],
+        [
+          0.319,
+          0.632
+        ],
+        [
+          0.355,
+          0.6404
+        ],
+        [
+          0.62,
+          0.6404
+        ],
+        [
+          0.892,
+          0.6404
+        ],
+        [
+          0.9301,
+          0.648
+        ],
+        [
+          0.9356,
+          0.685
+        ],
+        [
+          0.9356,
+          0.865
+        ],
+        [
+          0.928,
+          0.901
+        ],
+        [
+          0.89,
+          0.907
+        ],
+        [
+          0.66,
+          0.907
+        ],
+        [
+          0.475,
+          0.907
+        ],
+        [
+          0.432,
+          0.933
+        ],
+        [
+          0.335,
+          0.9365
+        ],
+        [
+          0.238,
+          0.933
+        ],
+        [
+          0.185,
+          0.907
+        ],
+        [
+          0.105,
+          0.907
+        ],
+        [
+          0.068,
+          0.898
+        ],
+        [
+          0.0615,
+          0.86
+        ],
+        [
+          0.0615,
+          0.64
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.475,
+          0.907
+        ],
+        [
+          0.432,
+          0.874
+        ],
+        [
+          0.335,
+          0.874
+        ],
+        [
+          0.238,
+          0.874
+        ],
+        [
+          0.185,
+          0.907
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "T1 90° R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 7,
+          "name": "T2 90° R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 11,
+          "name": "T3 90° R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 15,
+          "name": "T4 90° L",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 18,
+          "name": "T5 90° L",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 22,
+          "name": "T6 90° R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 25,
+          "name": "T7 90° R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 34,
+          "name": "T8 90° R",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://mkwrs.com/smk/",
+        "https://www.mariowiki.com/Rainbow_Road_(Super_Mario_Kart)",
+        "https://superluigibros.com/super-mario-kart/",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-RainbowRoad.png",
+        "https://www.mariowiki.com/Ramp"
+      ],
+      "lap_time_label": "16.5s–24.0s"
+    }
+  ]
+}

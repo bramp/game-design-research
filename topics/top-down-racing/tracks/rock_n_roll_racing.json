@@ -1,0 +1,356 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "rock_n_roll_racing",
+  "game": "Rock n' Roll Racing",
+  "era": "Era 2 (1991-1996)",
+  "tracks": [
+    {
+      "id": "rnrr_chem_vi_01",
+      "name": "Chem VI — Track 1 (Divisions B & A)",
+      "game": "Rock n' Roll Racing",
+      "game_slug": "rock_n_roll_racing",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Isometric Combat Circuit",
+      "analogue_tag": "onboarding",
+      "inspiration": "Modular 90-degree isometric tile grid (RPM Racing / Racing Destruction Set lineage); wide hazard-free opener with gentle stepped ramps",
+      "surface": "Metal / Industrial Grating",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 460,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 19.0,
+      "lap_time_pro_s": 15.5,
+      "corners": 4,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Estimated",
+      "timing_note": "Rock n' Roll Racing (1993 SNES/Genesis) has NO in-game race clock or lap-time record. Typical 4-lap Marauder/Dirt Devil onboarding race spans ~65–88s total (~15.5s–22.0s/lap est.). Zero surface hazards on Chem VI. Layout traced 1:1 from the SNES orthographic in-game track map panel (upscaled nearest-neighbor from VGMaps's Tracks (In-Game Maps) sheet) and cross-checked against the full isometric Chem VI Track 1 map. Major corrections vs. old Homage Spec: Chem VI Track 1 is a pure 4-corner rounded square (not a 6-corner chicane layout), and the in-game minimap's red arrow points LEFT across the bottom S/F line, establishing CW driving direction (not CCW).",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/RockN'RollRacing-Tracks(In-GameMaps).png",
+      "reference_crop": "screenshots/ref_crops/rnrr_chem_vi_01.png",
+      "crop_size": [
+        380,
+        390
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.328,
+          0.8641
+        ],
+        [
+          0.165,
+          0.8641
+        ],
+        [
+          0.128,
+          0.858
+        ],
+        [
+          0.1237,
+          0.82
+        ],
+        [
+          0.1237,
+          0.505
+        ],
+        [
+          0.1237,
+          0.19
+        ],
+        [
+          0.128,
+          0.152
+        ],
+        [
+          0.165,
+          0.1462
+        ],
+        [
+          0.492,
+          0.1462
+        ],
+        [
+          0.82,
+          0.1462
+        ],
+        [
+          0.856,
+          0.152
+        ],
+        [
+          0.8605,
+          0.19
+        ],
+        [
+          0.8605,
+          0.505
+        ],
+        [
+          0.8605,
+          0.82
+        ],
+        [
+          0.856,
+          0.858
+        ],
+        [
+          0.82,
+          0.8641
+        ],
+        [
+          0.56,
+          0.8641
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 SW 90° Right",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "T2 NW 90° Right",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 10,
+          "name": "T3 NE 90° Right",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 14,
+          "name": "T4 SE 90° Right",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://strategywiki.org/wiki/Rock_N%27_Roll_Racing/Walkthrough",
+        "https://gamefaqs.gamespot.com/snes/588623-rock-n-roll-racing/faqs/17521",
+        "https://manuals.plus/m/f4392ab7436cde4e3b5b722152d2acccff05977e751de081f70812dcb9cd429a",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-Tracks(In-GameMaps).png",
+        "https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-ChemVI-DivisionsB&A-Track1.png"
+      ],
+      "lap_time_label": "~15.5s–22.0s (est.)"
+    },
+    {
+      "id": "rnrr_drakonis_jump",
+      "name": "Drakonis — Track 3 (Divisions B & A)",
+      "game": "Rock n' Roll Racing",
+      "game_slug": "rock_n_roll_racing",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Isometric Hazard Circuit",
+      "analogue_tag": "combat",
+      "inspiration": "Planet 2 modular circuit introducing consecutive alternating 90-degree bends, red turbo warp arrows, green sludge traps & blind elevation jump ramps",
+      "surface": "Alien Stone / Green Slime",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 560,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 22.5,
+      "lap_time_pro_s": 18.5,
+      "corners": 6,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Estimated",
+      "timing_note": "No built-in race timer in RNRR (1993). Estimate reflects 4-lap Air Blade / Marauder pace with Drakonis green slime slowdown & alternating 90-degree bends (~74–104s total race). Dashed line illustrates optional high-risk nitro-ramp cut over the inner slime bend. Selected Drakonis Track 3 (Divisions B & A) after inspecting all 5 SNES isometric maps on VGMaps.com: it is the only Drakonis layout featuring the iconic RED turbo warp arrow alongside green slime and stepped elevation jump ramps (Track 2 has 10 alternating bends & 2 slime pools; Track 4 has a figure-8 crossover loop). Traced 1:1 from the orthographic in-game minimap panel; corrections vs. old Homage Spec: 6 crisp 90° corners (not 8), CW direction (red arrow LEFT across the S/F line, not CCW), and no nitro-ramp void shortcut (removed fabricated shortcut polyline).",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/RockN'RollRacing-Tracks(In-GameMaps).png",
+      "reference_crop": "screenshots/ref_crops/rnrr_drakonis_jump.png",
+      "crop_size": [
+        390,
+        390
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.32,
+        0.66
+      ],
+      "points": [
+        [
+          0.25,
+          0.556
+        ],
+        [
+          0.185,
+          0.556
+        ],
+        [
+          0.151,
+          0.548
+        ],
+        [
+          0.1462,
+          0.515
+        ],
+        [
+          0.1462,
+          0.35
+        ],
+        [
+          0.1462,
+          0.185
+        ],
+        [
+          0.151,
+          0.152
+        ],
+        [
+          0.185,
+          0.1462
+        ],
+        [
+          0.505,
+          0.1462
+        ],
+        [
+          0.825,
+          0.1462
+        ],
+        [
+          0.859,
+          0.152
+        ],
+        [
+          0.8641,
+          0.185
+        ],
+        [
+          0.8641,
+          0.505
+        ],
+        [
+          0.8641,
+          0.825
+        ],
+        [
+          0.859,
+          0.858
+        ],
+        [
+          0.825,
+          0.8641
+        ],
+        [
+          0.655,
+          0.8641
+        ],
+        [
+          0.495,
+          0.8641
+        ],
+        [
+          0.46,
+          0.858
+        ],
+        [
+          0.4538,
+          0.825
+        ],
+        [
+          0.4538,
+          0.71
+        ],
+        [
+          0.4538,
+          0.595
+        ],
+        [
+          0.448,
+          0.562
+        ],
+        [
+          0.415,
+          0.556
+        ],
+        [
+          0.335,
+          0.556
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 Mid-West 90° R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "T2 NW 90° R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 10,
+          "name": "T3 NE 90° R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 14,
+          "name": "T4 SE 90° R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 18,
+          "name": "T5 South 90° R",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 22,
+          "name": "T6 Inner 90° L (Slime)",
+          "severity": "chicane",
+          "side": "in"
+        }
+      ],
+      "source_urls": [
+        "https://strategywiki.org/wiki/Rock_N%27_Roll_Racing/Walkthrough",
+        "https://gamefaqs.gamespot.com/snes/588623-rock-n-roll-racing/faqs/40619",
+        "https://gamefaqs.gamespot.com/snes/588623-rock-n-roll-racing/faqs/17521",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-Tracks(In-GameMaps).png",
+        "https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-Drakonis-DivisionsB&A-Track3.png"
+      ],
+      "lap_time_label": "~18.5s–26.0s (est.)"
+    }
+  ]
+}

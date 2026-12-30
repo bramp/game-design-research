@@ -1,0 +1,398 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "rc_pro_am",
+  "game": "R.C. Pro-Am",
+  "era": "Era 1 (1974-1991)",
+  "tracks": [
+    {
+      "id": "rcpa_track_01",
+      "name": "Track 1 (\"Simple\" Starter Loop)",
+      "game": "R.C. Pro-Am",
+      "game_slug": "rc_pro_am",
+      "era": "Era 1 (1974-1991)",
+      "track_type": "Isometric Asphalt Loop",
+      "analogue_tag": "onboarding",
+      "inspiration": "R.C. Pro-Am (NES) 'Simple' template (Levels 1, 3, 9, 20, 23) — Brian Sulpher ASCII map",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 260,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 10.8,
+      "lap_time_pro_s": 8.6,
+      "corners": 6,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "Stitched NES original map traced 1:1 from VGMaps' RCPro-Am-Level1.png (mapped by Rick N. Bruns; NES isometric 2:1 tile projection, so NE-SW/NW-SE diagonals carry apparent screen foreshortening relative to top-down orthographic scale). Painted yellow arrows confirm CW running from the bottom-center checkered start/finish line; 6 turns ('Simple', Levels 1/3/9/20/23). Instant-finish rule freezes race when 1st crosses line. Calibrated from chessjerk's 20:35 any% One Loop across 24 races (~51s gross/race incl. intermissions, ~34-43s racing ~= 8.6-10.8s/lap in starter Truck).",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/NES/RCPro-Am-Level1.png",
+      "reference_crop": "screenshots/ref_crops/rcpa_track_01.png",
+      "crop_size": [
+        520,
+        316
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.48,
+          0.8049
+        ],
+        [
+          0.335,
+          0.7
+        ],
+        [
+          0.188,
+          0.5819
+        ],
+        [
+          0.088,
+          0.4799
+        ],
+        [
+          0.125,
+          0.375
+        ],
+        [
+          0.245,
+          0.275
+        ],
+        [
+          0.368,
+          0.175
+        ],
+        [
+          0.47,
+          0.095
+        ],
+        [
+          0.562,
+          0.118
+        ],
+        [
+          0.675,
+          0.205
+        ],
+        [
+          0.762,
+          0.3
+        ],
+        [
+          0.735,
+          0.382
+        ],
+        [
+          0.695,
+          0.455
+        ],
+        [
+          0.755,
+          0.542
+        ],
+        [
+          0.855,
+          0.63
+        ],
+        [
+          0.922,
+          0.7199
+        ],
+        [
+          0.84,
+          0.8219
+        ],
+        [
+          0.718,
+          0.892
+        ],
+        [
+          0.595,
+          0.8779
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "West Apex",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 7,
+          "name": "North Crest",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 10,
+          "name": "NE Bulge",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 12,
+          "name": "Step-In Kink",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 15,
+          "name": "East Corner",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 17,
+          "name": "South Return",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://strategywiki.org/wiki/R.C._Pro-Am/Tracks",
+        "https://gamefaqs.gamespot.com/nes/587546-rc-pro-am/faqs/19264",
+        "https://www.youtube.com/watch?v=ELQZpsMMSGE",
+        "https://www.vgmaps.com/Atlas/NES/RCPro-Am-Level1.png",
+        "https://www.vgmaps.com/Atlas/NES/index.htm"
+      ],
+      "lap_time_label": "8.6s–12.0s"
+    },
+    {
+      "id": "rcpa_track_hairpin",
+      "name": "Track 8 (\"Curves\" Multi-Hairpin)",
+      "game": "R.C. Pro-Am",
+      "game_slug": "rc_pro_am",
+      "era": "Era 1 (1974-1991)",
+      "track_type": "Technical Combat Circuit",
+      "analogue_tag": "technical",
+      "inspiration": "R.C. Pro-Am (NES) 'Curves' template (Level 8) — mid-game multi-hairpin & NINTENDO letter gate",
+      "surface": "Tarmac + Oil",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 370,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 14.5,
+      "lap_time_pro_s": 11.6,
+      "corners": 8,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "Stitched NES original map traced 1:1 from VGMaps' RCPro-Am-Level8.png (mapped by Rick N. Bruns; NES isometric 2:1 tile projection — apparent diagonal lengths and angles reflect 2:1 iso skew rather than orthographic top-down view). Painted yellow arrows confirm CW outer loop from the left-side checkered start/finish line; replaces old Homage Spec (which approximated Level 8 with 10 corners) with the real 8-corner folded multi-hairpin + far-east bulb and massive NW return straight. Level 8 ('Curves') gates the first NINTENDO letter-set completion window (Truck -> 4-Wheeler). Lap estimate scaled ~1.34x vs. Track 1.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/NES/RCPro-Am-Level8.png",
+      "reference_crop": "screenshots/ref_crops/rcpa_track_hairpin.png",
+      "crop_size": [
+        520,
+        294
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.2,
+          0.44
+        ],
+        [
+          0.105,
+          0.3651
+        ],
+        [
+          0.052,
+          0.2951
+        ],
+        [
+          0.098,
+          0.2319
+        ],
+        [
+          0.195,
+          0.265
+        ],
+        [
+          0.315,
+          0.32
+        ],
+        [
+          0.365,
+          0.2951
+        ],
+        [
+          0.34,
+          0.228
+        ],
+        [
+          0.262,
+          0.1599
+        ],
+        [
+          0.248,
+          0.095
+        ],
+        [
+          0.318,
+          0.078
+        ],
+        [
+          0.425,
+          0.125
+        ],
+        [
+          0.54,
+          0.222
+        ],
+        [
+          0.565,
+          0.298
+        ],
+        [
+          0.495,
+          0.375
+        ],
+        [
+          0.435,
+          0.4521
+        ],
+        [
+          0.478,
+          0.525
+        ],
+        [
+          0.595,
+          0.625
+        ],
+        [
+          0.725,
+          0.725
+        ],
+        [
+          0.845,
+          0.765
+        ],
+        [
+          0.935,
+          0.79
+        ],
+        [
+          0.952,
+          0.8481
+        ],
+        [
+          0.88,
+          0.905
+        ],
+        [
+          0.775,
+          0.93
+        ],
+        [
+          0.655,
+          0.845
+        ],
+        [
+          0.505,
+          0.7149
+        ],
+        [
+          0.355,
+          0.58
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "West Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "Infield Hook",
+          "severity": "hairpin",
+          "side": "in"
+        },
+        {
+          "num": 3,
+          "idx": 9,
+          "name": "North Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 13,
+          "name": "NE Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 15,
+          "name": "Mid-Left Hook",
+          "severity": "hairpin",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 19,
+          "name": "East Bulb Neck",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 21,
+          "name": "East Bulb Apex",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 23,
+          "name": "South Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://strategywiki.org/wiki/R.C._Pro-Am/Tracks",
+        "https://gamefaqs.gamespot.com/nes/587546-rc-pro-am/faqs/19264",
+        "https://nesquest.blog/2019/07/04/r-c-pro-am/",
+        "https://www.vgmaps.com/Atlas/NES/RCPro-Am-Level8.png",
+        "https://www.vgmaps.com/Atlas/NES/index.htm"
+      ],
+      "lap_time_label": "11.6s–16.0s"
+    }
+  ]
+}

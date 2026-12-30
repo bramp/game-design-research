@@ -1,0 +1,603 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "ideal_blueprint",
+  "game": "Ideal Blueprint",
+  "era": "Blueprint",
+  "tracks": [
+    {
+      "id": "ideal_simcade_gp",
+      "name": "Ideal Simcade GP (Archetype A)",
+      "game": "Ideal Blueprint",
+      "game_slug": "ideal_blueprint",
+      "era": "Blueprint",
+      "track_type": "Reference GP Circuit",
+      "analogue_tag": "blueprint",
+      "inspiration": "Synthesized target (Circuit Superstars / New Star GP / SWGP2)",
+      "surface": "Tarmac + Curbs",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 1350,
+      "typical_laps": 6,
+      "pit_delta_s": 13.5,
+      "lap_time_avg_s": 38.0,
+      "lap_time_pro_s": 33.5,
+      "corners": 11,
+      "layout_provenance": "Blueprint",
+      "timing_provenance": "Ideal Design Target",
+      "timing_note": "Target: 38.0s avg / 33.5s pro · 6L = ~3:50 race · Pit delta 13.5s (~35% lap) enables 1-stop undercut.",
+      "coord_space": "normalized",
+      "reference_image": null,
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.34,
+        0.67
+      ],
+      "points": [
+        [
+          0.36,
+          0.8
+        ],
+        [
+          0.58,
+          0.8
+        ],
+        [
+          0.78,
+          0.79
+        ],
+        [
+          0.85,
+          0.68
+        ],
+        [
+          0.77,
+          0.56
+        ],
+        [
+          0.64,
+          0.58
+        ],
+        [
+          0.56,
+          0.48
+        ],
+        [
+          0.68,
+          0.36
+        ],
+        [
+          0.8,
+          0.28
+        ],
+        [
+          0.74,
+          0.14
+        ],
+        [
+          0.54,
+          0.14
+        ],
+        [
+          0.42,
+          0.26
+        ],
+        [
+          0.32,
+          0.2
+        ],
+        [
+          0.16,
+          0.26
+        ],
+        [
+          0.14,
+          0.46
+        ],
+        [
+          0.24,
+          0.56
+        ],
+        [
+          0.18,
+          0.72
+        ],
+        [
+          0.24,
+          0.8
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.24,
+          0.86
+        ],
+        [
+          0.42,
+          0.87
+        ],
+        [
+          0.62,
+          0.87
+        ],
+        [
+          0.74,
+          0.85
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "T1 Heavy Braking",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "T2 Switchback",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 5,
+          "name": "T3 Mid-Apex",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 6,
+          "name": "T4 Entry Left",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 8,
+          "name": "T5 Outer Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 9,
+          "name": "T6 Fast Sweeper",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 11,
+          "name": "T7 Esses Right",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 8,
+          "idx": 12,
+          "name": "T8 Esses Left",
+          "severity": "chicane",
+          "side": "out"
+        },
+        {
+          "num": 9,
+          "idx": 13,
+          "name": "T9 Crest Bend",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 10,
+          "idx": 15,
+          "name": "T10 Technical Chicane",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 11,
+          "idx": 16,
+          "name": "T11 Final Exit",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [],
+      "lap_time_label": "33.5s–42.0s"
+    },
+    {
+      "id": "ideal_arcade_combat",
+      "name": "Ideal Arcade Combat (Archetype B)",
+      "game": "Ideal Blueprint",
+      "game_slug": "ideal_blueprint",
+      "era": "Blueprint",
+      "track_type": "Reference Combat Loop",
+      "analogue_tag": "figure-8",
+      "inspiration": "Synthesized target (Make Way / Super Skidmarks / Mashed / PGRC)",
+      "surface": "Mixed Tarmac / Dirt",
+      "direction": "Figure-8",
+      "closed": true,
+      "est_length_m": 880,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 28.0,
+      "lap_time_pro_s": 24.5,
+      "corners": 8,
+      "layout_provenance": "Blueprint",
+      "timing_provenance": "Ideal Design Target",
+      "timing_note": "Target: 28.0s avg / 24.5s pro · 5L = ~2:20 sprint · Dashed green shortcut cuts ~1.8s (55% risk penalty on miss).",
+      "coord_space": "normalized",
+      "reference_image": null,
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.34,
+          0.78
+        ],
+        [
+          0.56,
+          0.78
+        ],
+        [
+          0.76,
+          0.72
+        ],
+        [
+          0.85,
+          0.56
+        ],
+        [
+          0.74,
+          0.36
+        ],
+        [
+          0.52,
+          0.49
+        ],
+        [
+          0.31,
+          0.6
+        ],
+        [
+          0.16,
+          0.46
+        ],
+        [
+          0.18,
+          0.24
+        ],
+        [
+          0.38,
+          0.16
+        ],
+        [
+          0.5,
+          0.36
+        ],
+        [
+          0.52,
+          0.49
+        ],
+        [
+          0.54,
+          0.66
+        ],
+        [
+          0.28,
+          0.72
+        ],
+        [
+          0.18,
+          0.76
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.74,
+          0.36
+        ],
+        [
+          0.64,
+          0.2
+        ],
+        [
+          0.46,
+          0.18
+        ],
+        [
+          0.38,
+          0.16
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Wide Funnel T1",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 3,
+          "name": "Drift Bowl",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 4,
+          "name": "Shortcut Entry",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 5,
+          "name": "Crossover X",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 7,
+          "name": "Arena Bank",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 8,
+          "name": "North Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 9,
+          "name": "Jump Rejoin",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 13,
+          "name": "Final Dash",
+          "severity": "medium",
+          "side": "in"
+        }
+      ],
+      "source_urls": [],
+      "lap_time_label": "24.5s–32.0s"
+    },
+    {
+      "id": "ideal_p2p_rally",
+      "name": "Ideal P2P Rally Stage (Archetype C)",
+      "game": "Ideal Blueprint",
+      "game_slug": "ideal_blueprint",
+      "era": "Blueprint",
+      "track_type": "Reference Rally Stage",
+      "analogue_tag": "rally-p2p",
+      "inspiration": "Synthesized target (Art of Rally / Rally Argentina SWGP2)",
+      "surface": "Gravel → Tarmac → Dirt",
+      "direction": "P2P",
+      "closed": false,
+      "est_length_m": 4200,
+      "typical_laps": 1,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 150.0,
+      "lap_time_pro_s": 128.0,
+      "corners": 18,
+      "layout_provenance": "Blueprint",
+      "timing_provenance": "Ideal Design Target",
+      "timing_note": "Target: 150.0s avg / 128s pro (~4.2 km) · 3 rhythm acts (Flow → Hairpins → Sprint) · Split gates every 25–30s.",
+      "coord_space": "normalized",
+      "reference_image": null,
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.09,
+          0.8
+        ],
+        [
+          0.18,
+          0.72
+        ],
+        [
+          0.24,
+          0.6
+        ],
+        [
+          0.16,
+          0.48
+        ],
+        [
+          0.24,
+          0.34
+        ],
+        [
+          0.36,
+          0.4
+        ],
+        [
+          0.42,
+          0.28
+        ],
+        [
+          0.36,
+          0.16
+        ],
+        [
+          0.5,
+          0.15
+        ],
+        [
+          0.58,
+          0.26
+        ],
+        [
+          0.48,
+          0.36
+        ],
+        [
+          0.54,
+          0.48
+        ],
+        [
+          0.68,
+          0.44
+        ],
+        [
+          0.74,
+          0.32
+        ],
+        [
+          0.64,
+          0.22
+        ],
+        [
+          0.78,
+          0.16
+        ],
+        [
+          0.88,
+          0.28
+        ],
+        [
+          0.8,
+          0.46
+        ],
+        [
+          0.88,
+          0.64
+        ],
+        [
+          0.76,
+          0.76
+        ],
+        [
+          0.62,
+          0.68
+        ],
+        [
+          0.52,
+          0.78
+        ],
+        [
+          0.42,
+          0.72
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Act1 Flow R4",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 3,
+          "name": "Crest L3",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 5,
+          "name": "Kink R4",
+          "severity": "fast",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 7,
+          "name": "Lake Bend L3",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 9,
+          "name": "Hairpin R1",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 10,
+          "name": "Hairpin L1",
+          "severity": "hairpin",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 12,
+          "name": "Mid Split",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 14,
+          "name": "Tight L2",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 9,
+          "idx": 15,
+          "name": "Apex R2",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 10,
+          "idx": 17,
+          "name": "Sweep L4",
+          "severity": "fast",
+          "side": "in"
+        },
+        {
+          "num": 11,
+          "idx": 18,
+          "name": "Braking R2",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 12,
+          "idx": 20,
+          "name": "Final Dash",
+          "severity": "fast",
+          "side": "out"
+        }
+      ],
+      "source_urls": [],
+      "lap_time_label": "2:08–2:50"
+    }
+  ]
+}

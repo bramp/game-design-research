@@ -1,0 +1,412 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "super_off_road",
+  "game": "Super Off Road",
+  "era": "Era 1 (1974-1991)",
+  "tracks": [
+    {
+      "id": "sor_sidewinder",
+      "name": "Sidewinder",
+      "game": "Super Off Road",
+      "game_slug": "super_off_road",
+      "era": "Era 1 (1974-1991)",
+      "track_type": "Stadium Switchback Arena",
+      "analogue_tag": "dirt-bowl",
+      "inspiration": "Ivan 'Ironman' Stewart's Super Off Road — Arcade #3 / NES frame capture",
+      "surface": "Clay Dirt + Washboard + Mud",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 310,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 12.0,
+      "lap_time_pro_s": 8.45,
+      "corners": 8,
+      "layout_provenance": "Diorama Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "Centerline directly traced from NES Sidewinder frame (super_off_road_yt_nMEg-xMxCXk.jpg), which shows clock 35:89 during Lap 3 of 4 (~12–13s/lap mid-pack). Pro benchmark reflects upgraded 4-lap Finish Time 33.8 (8.45s/lap) observed on SNES podium frame (super_off_road_yt_oFobNkUwkEM.jpg). Port disclosure: NES/SNES ports, not 1989 dual-Z80 arcade.",
+      "coord_space": "crop_uv",
+      "reference_image": "super_off_road_yt_nMEg-xMxCXk.jpg",
+      "reference_crop": "screenshots/ref_crops/sor_sidewinder.png",
+      "crop_size": [
+        480,
+        360
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.2596,
+          0.8152
+        ],
+        [
+          0.1449,
+          0.8447
+        ],
+        [
+          0.1054,
+          0.7204
+        ],
+        [
+          0.115,
+          0.5399
+        ],
+        [
+          0.1652,
+          0.3646
+        ],
+        [
+          0.2298,
+          0.2449
+        ],
+        [
+          0.3898,
+          0.2502
+        ],
+        [
+          0.5855,
+          0.3048
+        ],
+        [
+          0.7503,
+          0.3351
+        ],
+        [
+          0.8448,
+          0.345
+        ],
+        [
+          0.8351,
+          0.4353
+        ],
+        [
+          0.7551,
+          0.4952
+        ],
+        [
+          0.5999,
+          0.4853
+        ],
+        [
+          0.4746,
+          0.4549
+        ],
+        [
+          0.4052,
+          0.4853
+        ],
+        [
+          0.3551,
+          0.5747
+        ],
+        [
+          0.4148,
+          0.6498
+        ],
+        [
+          0.545,
+          0.6596
+        ],
+        [
+          0.6953,
+          0.665
+        ],
+        [
+          0.8351,
+          0.6748
+        ],
+        [
+          0.8448,
+          0.7651
+        ],
+        [
+          0.7696,
+          0.8751
+        ],
+        [
+          0.5652,
+          0.8849
+        ],
+        [
+          0.385,
+          0.8751
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 1,
+          "name": "SW Wall Entry",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "Rock/Mud Zone",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 9,
+          "name": "NE Mud Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 12,
+          "name": "Central Ramp",
+          "severity": "fast",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 15,
+          "name": "Inner Left Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 19,
+          "name": "SE Switchback",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 22,
+          "name": "5-Rib Washboard",
+          "severity": "flat",
+          "side": "in"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=nMEg-xMxCXk",
+        "https://www.youtube.com/watch?v=oFobNkUwkEM",
+        "http://frgcb.blogspot.com/2022/07/ivan-ironman-stewarts-super-off-road.html"
+      ],
+      "lap_time_label": "8.5s–13.5s"
+    },
+    {
+      "id": "sor_baja_bowl",
+      "name": "Huevos Grande (Serpentine Dirt Bowl)",
+      "game": "Super Off Road",
+      "game_slug": "super_off_road",
+      "era": "Era 1 (1974-1991)",
+      "track_type": "Serpentine Dirt Bowl",
+      "analogue_tag": "dirt-bowl",
+      "inspiration": "Super Off Road base arcade #2 (swapped as 'Wipeout' on Graftgold ports / SMS)",
+      "surface": "Dirt + Ramps + Water/Mud",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 270,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 10.2,
+      "lap_time_pro_s": 8.2,
+      "corners": 8,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "PORT DISCLOSURE: Traced 1:1 from the SNES port stitched map (VGMaps SuperNES/SuperOffRoad-RacingTracks.png, panel row 0 col 1 labeled 'Huevos Grande', 1992 Tradewest/Software Creations), NOT the 1989 Leland arcade original (verified identical layout to the NES port's 'Huevos Grande' panel). MAJOR TOPOLOGY CORRECTION vs. old Homage Spec: Huevos Grande is NOT a figure-8 crossover — it is a non-crossing folded CW serpentine bowl (note Super Off Road also runs tracks in reverse as 'Rewind' heats). Graftgold's 1990 European computer ports swapped the names of Huevos Grande and Wipeout (FRGCB, 2022), so Wipeout is actually the figure-8 X-crossing. Timing calibrated from the inspected 33.8s 4-lap SNES podium clock (8.45s/lap) and ~40-45s un-upgraded heat norm.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/SuperNES/SuperOffRoad-RacingTracks.png",
+      "reference_crop": "screenshots/ref_crops/sor_baja_bowl.png",
+      "crop_size": [
+        256,
+        192
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.545,
+          0.895
+        ],
+        [
+          0.34,
+          0.895
+        ],
+        [
+          0.145,
+          0.88
+        ],
+        [
+          0.07,
+          0.72
+        ],
+        [
+          0.088,
+          0.48
+        ],
+        [
+          0.13,
+          0.2399
+        ],
+        [
+          0.212,
+          0.1349
+        ],
+        [
+          0.375,
+          0.112
+        ],
+        [
+          0.585,
+          0.118
+        ],
+        [
+          0.805,
+          0.125
+        ],
+        [
+          0.945,
+          0.1851
+        ],
+        [
+          0.905,
+          0.305
+        ],
+        [
+          0.75,
+          0.34
+        ],
+        [
+          0.585,
+          0.32
+        ],
+        [
+          0.395,
+          0.315
+        ],
+        [
+          0.302,
+          0.365
+        ],
+        [
+          0.295,
+          0.44
+        ],
+        [
+          0.425,
+          0.48
+        ],
+        [
+          0.585,
+          0.525
+        ],
+        [
+          0.77,
+          0.54
+        ],
+        [
+          0.91,
+          0.56
+        ],
+        [
+          0.915,
+          0.6751
+        ],
+        [
+          0.835,
+          0.8349
+        ],
+        [
+          0.715,
+          0.8919
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "SW Bank",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "NW Bowl Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 10,
+          "name": "NE Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 13,
+          "name": "Washboard Ribs",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 16,
+          "name": "Blue-Flag Hairpin",
+          "severity": "hairpin",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 18,
+          "name": "Cliff-Side Puddle",
+          "severity": "fast",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 20,
+          "name": "East Bank Turn",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 22,
+          "name": "SE Return",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "http://frgcb.blogspot.com/2022/07/ivan-ironman-stewarts-super-off-road.html",
+        "https://retrovolve.com/video-review-super-off-road-arcade/",
+        "https://manuals.plus/m/571b9710cf2fc4b4a0747caa3c577e5bb588da70c88a99cb6a0eb9e17743081e",
+        "https://www.vgmaps.com/Atlas/SuperNES/SuperOffRoad-RacingTracks.png",
+        "https://www.vgmaps.com/Atlas/SuperNES/index.htm",
+        "https://www.vgmaps.com/Atlas/NES/IvanIronmanStewart%27sSuperOffRoad-RacingTracks.png"
+      ],
+      "lap_time_label": "8.2s–11.5s"
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "skidmarks_and_super_skidmarks",
+  "game": "Skidmarks & Super Skidmarks",
+  "era": "Era 2 (1991-1996)",
+  "tracks": [
+    {
+      "id": "skid_banked_figure8",
+      "name": "Track Disk 3 — Figure-8 Crossover",
+      "game": "Skidmarks & Super Skidmarks",
+      "game_slug": "skidmarks_and_super_skidmarks",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Banked Figure-8 Crossover",
+      "analogue_tag": "figure-8",
+      "inspiration": "Acid Software quadratic B-spline crossover archetype (Amiga disks 1–4; canonical individual names unpublished, indexed as Disk/Track numbers). Level X-intersection creates T-bone lottery chaos—no overpass bridge",
+      "surface": "Asphalt + Banking (Persistent Skids)",
+      "direction": "Figure-8",
+      "closed": true,
+      "est_length_m": 420,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 14.5,
+      "lap_time_pro_s": 11.5,
+      "corners": 6,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Estimated",
+      "timing_note": "Super Skidmarks uses a 4-lap default in Match Race mode (confirmed via EAB Super League). No global lap-record DB exists; estimate models 3×2-screen B-spline crossover pace across Mini / Porsche / F1 classes (~46–70s 4-lap race).",
+      "coord_space": "normalized",
+      "reference_image": null,
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.34,
+        0.68
+      ],
+      "points": [
+        [
+          0.34,
+          0.8
+        ],
+        [
+          0.46,
+          0.72
+        ],
+        [
+          0.5,
+          0.52
+        ],
+        [
+          0.58,
+          0.3
+        ],
+        [
+          0.72,
+          0.16
+        ],
+        [
+          0.85,
+          0.24
+        ],
+        [
+          0.88,
+          0.44
+        ],
+        [
+          0.81,
+          0.66
+        ],
+        [
+          0.68,
+          0.76
+        ],
+        [
+          0.56,
+          0.62
+        ],
+        [
+          0.5,
+          0.52
+        ],
+        [
+          0.42,
+          0.36
+        ],
+        [
+          0.32,
+          0.2
+        ],
+        [
+          0.18,
+          0.18
+        ],
+        [
+          0.12,
+          0.36
+        ],
+        [
+          0.14,
+          0.6
+        ],
+        [
+          0.22,
+          0.78
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Level X Crossover",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "East Banked Entry",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 6,
+          "name": "East Bowl Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 8,
+          "name": "South Camber Return",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 12,
+          "name": "West Crest Sweep",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 14,
+          "name": "West Drift Bowl",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.amigareviews.leveluphost.com/superskd.htm",
+        "https://amiga.abime.net/games/view/super-skidmarks",
+        "https://eab.abime.net/showthread.php?t=122583"
+      ],
+      "lap_time_label": "~11.5s–17.5s (est.)"
+    },
+    {
+      "id": "skid_cow_bowl",
+      "name": "Beach & Dirt Bowl (Cow/Caravan)",
+      "game": "Skidmarks & Super Skidmarks",
+      "game_slug": "skidmarks_and_super_skidmarks",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Beach / Dirt Jump Bowl",
+      "analogue_tag": "dirt-bowl",
+      "inspiration": "Quadratic B-spline beach/dirt jump circuit echoing the red/white-curbed 180-degree beach hairpin in super_skidmarks_yt_2ZXpvhXPpd4.jpg & farm-yard/cow race events",
+      "surface": "Tarmac Hairpin / Sand / Dirt Humps",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 470,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 16.0,
+      "lap_time_pro_s": 13.0,
+      "corners": 7,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Estimated",
+      "timing_note": "4-lap Match Race default; persistent rubber/dust scars accumulate across heats. Estimate reflects Porsche / VW / Wheeled Cow pace (towed caravans add ~1.5–2.5s/lap due to wide pendulum exits). Partial hairpin curb detail referenced from super_skidmarks_yt_2ZXpvhXPpd4.jpg.",
+      "coord_space": "normalized",
+      "reference_image": "super_skidmarks_yt_2ZXpvhXPpd4.jpg",
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.36,
+          0.78
+        ],
+        [
+          0.54,
+          0.78
+        ],
+        [
+          0.72,
+          0.78
+        ],
+        [
+          0.84,
+          0.7
+        ],
+        [
+          0.86,
+          0.52
+        ],
+        [
+          0.78,
+          0.38
+        ],
+        [
+          0.64,
+          0.38
+        ],
+        [
+          0.58,
+          0.28
+        ],
+        [
+          0.64,
+          0.16
+        ],
+        [
+          0.5,
+          0.13
+        ],
+        [
+          0.3,
+          0.16
+        ],
+        [
+          0.16,
+          0.28
+        ],
+        [
+          0.14,
+          0.48
+        ],
+        [
+          0.22,
+          0.58
+        ],
+        [
+          0.3,
+          0.62
+        ],
+        [
+          0.22,
+          0.74
+        ],
+        [
+          0.26,
+          0.79
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "Beach 180° Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "Surfside Return Bend",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 7,
+          "name": "Dirt Jump Crest",
+          "severity": "fast",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 8,
+          "name": "North Sand Hook",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 11,
+          "name": "Walled Sweeper",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 13,
+          "name": "Mid-Field Chicane",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 15,
+          "name": "Final Drift Exit",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.amigareviews.leveluphost.com/superskd.htm",
+        "https://www.amigarealm.com/archives/agm/sskidmak.htm",
+        "https://eab.abime.net/showthread.php?t=122583"
+      ],
+      "lap_time_label": "~13.0s–19.0s (est.)"
+    }
+  ]
+}

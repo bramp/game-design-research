@@ -1,0 +1,206 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "ignition",
+  "game": "Ignition",
+  "era": "Era 3 (1997-2013)",
+  "tracks": [
+    {
+      "id": "ign_moosejaw_ravine",
+      "name": "Moosejaw Falls",
+      "game": "Ignition",
+      "game_slug": "ignition",
+      "era": "Era 3 (1997-2013)",
+      "track_type": "Elevated 3D Hazard Sprint",
+      "analogue_tag": "shortcuts",
+      "inspiration": "Exact verified Track 1 of Ignition (1997, Canada); rainstorm farmland, canyon wall, broken wooden trestle jump chasm (ignition_01.jpg), locomotive crossing & tractor-guarded shortcut",
+      "surface": "Wet Dirt / Timber Bridge / Rain",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 920,
+      "typical_laps": 3,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 32.01,
+      "lap_time_pro_s": 31.47,
+      "corners": 8,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Verified YouTube run by Firen (JJiHijmZDy0 / M622gviQ7w8): 3-lap total 1:36.040 (32.013s/lap avg) and best lap 31.470s. Steam capture ignition_01.jpg also displays LAP TIME 00:31:82 mid-run over the broken bridge. Dashed green path denotes tractor-guarded late-lap shortcut.",
+      "coord_space": "normalized",
+      "reference_image": "ignition_01.jpg",
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.34,
+          0.8
+        ],
+        [
+          0.52,
+          0.8
+        ],
+        [
+          0.7,
+          0.78
+        ],
+        [
+          0.83,
+          0.7
+        ],
+        [
+          0.86,
+          0.56
+        ],
+        [
+          0.78,
+          0.44
+        ],
+        [
+          0.64,
+          0.46
+        ],
+        [
+          0.54,
+          0.36
+        ],
+        [
+          0.64,
+          0.24
+        ],
+        [
+          0.78,
+          0.2
+        ],
+        [
+          0.72,
+          0.12
+        ],
+        [
+          0.52,
+          0.12
+        ],
+        [
+          0.36,
+          0.16
+        ],
+        [
+          0.24,
+          0.28
+        ],
+        [
+          0.15,
+          0.38
+        ],
+        [
+          0.14,
+          0.54
+        ],
+        [
+          0.24,
+          0.6
+        ],
+        [
+          0.26,
+          0.7
+        ],
+        [
+          0.18,
+          0.76
+        ],
+        [
+          0.24,
+          0.81
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.24,
+          0.6
+        ],
+        [
+          0.38,
+          0.64
+        ],
+        [
+          0.46,
+          0.72
+        ],
+        [
+          0.52,
+          0.8
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "T1 Rainy Barn Sweep",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "T2 Train Crossing Bend",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 7,
+          "name": "T3 Canyon Switchback",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 9,
+          "name": "T4 Broken Bridge Approach",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 11,
+          "name": "T5 Trestle Chasm Jump",
+          "severity": "flat",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 14,
+          "name": "T6 Farmland Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 16,
+          "name": "T7 Tractor Shortcut Fork",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 8,
+          "idx": 18,
+          "name": "T8 Final Mud Hook",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/577990/manuals/ignition_manual_en.pdf?t=1668618699",
+        "https://www.youtube.com/watch?v=JJiHijmZDy0",
+        "https://youtu.be/M622gviQ7w8",
+        "https://www.youtube.com/watch?v=giRPMDFWoa4"
+      ],
+      "lap_time_label": "31.5s–36.0s"
+    }
+  ]
+}

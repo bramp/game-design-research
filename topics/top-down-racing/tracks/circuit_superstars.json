@@ -1,0 +1,2335 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "circuit_superstars",
+  "game": "Circuit Superstars",
+  "era": "Era 4 (2014-2026)",
+  "tracks": [
+    {
+      "id": "cs_maple_ridge_gp",
+      "name": "Maple Ridge (GP)",
+      "game": "Circuit Superstars",
+      "game_slug": "circuit_superstars",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "technical",
+      "inspiration": "Autódromo do Estoril / Circuit de Barcelona-Catalunya-inspired",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 1020,
+      "typical_laps": 5,
+      "pit_delta_s": 13.0,
+      "lap_time_avg_s": 31.5,
+      "lap_time_pro_s": 28.243,
+      "corners": 11,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Storm modern open-wheel TT best lap 00:28.243 (YouTube @MurdocLoch, Jan 2026); Early Access GT lap 00:29.124 (YouTube, Mar 2021). Range reflects mixed GT/Feather/Storm pace; pit delta estimated for 12-lap race cadence.",
+      "coord_space": "crop_uv",
+      "reference_image": "imgur_csup/csup_03.png",
+      "reference_crop": "screenshots/ref_crops/cs_maple_ridge_gp.png",
+      "crop_size": [
+        403,
+        302
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.3345,
+          0.7153
+        ],
+        [
+          0.1171,
+          0.6481
+        ],
+        [
+          0.055,
+          0.533
+        ],
+        [
+          0.1068,
+          0.3219
+        ],
+        [
+          0.1896,
+          0.13
+        ],
+        [
+          0.2621,
+          0.13
+        ],
+        [
+          0.3552,
+          0.2547
+        ],
+        [
+          0.5623,
+          0.2835
+        ],
+        [
+          0.6348,
+          0.3315
+        ],
+        [
+          0.5623,
+          0.3795
+        ],
+        [
+          0.3242,
+          0.3795
+        ],
+        [
+          0.2414,
+          0.4178
+        ],
+        [
+          0.2931,
+          0.4946
+        ],
+        [
+          0.5416,
+          0.5042
+        ],
+        [
+          0.6451,
+          0.6001
+        ],
+        [
+          0.7383,
+          0.5714
+        ],
+        [
+          0.759,
+          0.4082
+        ],
+        [
+          0.8004,
+          0.2835
+        ],
+        [
+          0.8832,
+          0.3123
+        ],
+        [
+          0.935,
+          0.4658
+        ],
+        [
+          0.8832,
+          0.6001
+        ],
+        [
+          0.8004,
+          0.6961
+        ],
+        [
+          0.7797,
+          0.84
+        ],
+        [
+          0.6555,
+          0.8016
+        ],
+        [
+          0.4898,
+          0.7441
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.8211,
+          0.7441
+        ],
+        [
+          0.8004,
+          0.8592
+        ],
+        [
+          0.6658,
+          0.8784
+        ],
+        [
+          0.3345,
+          0.7728
+        ],
+        [
+          0.0964,
+          0.7057
+        ],
+        [
+          0.0343,
+          0.5714
+        ],
+        [
+          0.0446,
+          0.4754
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Turn 1",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "Turn 2",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 6,
+          "name": "Turn 3",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 8,
+          "name": "Turn 4",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 11,
+          "name": "Turn 5",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 14,
+          "name": "Turn 6",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 18,
+          "name": "Turn 8",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 22,
+          "name": "Final Bend",
+          "severity": "fast",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy",
+        "https://www.youtube.com/watch?v=gz7ZWvOTk0w",
+        "https://www.youtube.com/watch?v=HfGzmstYUGk",
+        "https://store.steampowered.com/news/app/1097130/view/3113671649272104378"
+      ],
+      "lap_time_label": "28.2s–33.0s"
+    },
+    {
+      "id": "cs_sugar_hill_gp",
+      "name": "Sugar Hill (GP)",
+      "game": "Circuit Superstars",
+      "game_slug": "circuit_superstars",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "high-speed",
+      "inspiration": "Watkins Glen International-inspired (shortened Boot return)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 910,
+      "typical_laps": 5,
+      "pit_delta_s": 12.5,
+      "lap_time_avg_s": 28.5,
+      "lap_time_pro_s": 25.087,
+      "corners": 8,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "50s GP (Brusso) #1 World TT 00:25.087 (YouTube @finn-05fm, Jan 2025); Super Truck TT 00:26.894 (#337, Mar 2025); official Steam PC store shot store_06.jpg HUD BEST 00:28.963.",
+      "coord_space": "crop_uv",
+      "reference_image": "imgur_csup/csup_06.png",
+      "reference_crop": "screenshots/ref_crops/cs_sugar_hill_gp.png",
+      "crop_size": [
+        403,
+        305
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.34,
+        0.68
+      ],
+      "points": [
+        [
+          0.4618,
+          0.8929
+        ],
+        [
+          0.1369,
+          0.8929
+        ],
+        [
+          0.0394,
+          0.819
+        ],
+        [
+          0.0719,
+          0.5865
+        ],
+        [
+          0.1044,
+          0.4597
+        ],
+        [
+          0.256,
+          0.4069
+        ],
+        [
+          0.3426,
+          0.3435
+        ],
+        [
+          0.3968,
+          0.185
+        ],
+        [
+          0.4834,
+          0.111
+        ],
+        [
+          0.7217,
+          0.0899
+        ],
+        [
+          0.9275,
+          0.0899
+        ],
+        [
+          0.96,
+          0.185
+        ],
+        [
+          0.895,
+          0.2801
+        ],
+        [
+          0.6676,
+          0.4069
+        ],
+        [
+          0.5051,
+          0.5125
+        ],
+        [
+          0.4834,
+          0.6288
+        ],
+        [
+          0.6026,
+          0.6922
+        ],
+        [
+          0.7867,
+          0.7133
+        ],
+        [
+          0.9058,
+          0.7767
+        ],
+        [
+          0.8733,
+          0.8824
+        ],
+        [
+          0.6784,
+          0.8929
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.9058,
+          0.8295
+        ],
+        [
+          0.8733,
+          0.9352
+        ],
+        [
+          0.4834,
+          0.9563
+        ],
+        [
+          0.0935,
+          0.9563
+        ],
+        [
+          0.0177,
+          0.8929
+        ],
+        [
+          0.0394,
+          0.7767
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "T1 (The 90)",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "Esses Entry",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 8,
+          "name": "Back Straight",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 11,
+          "name": "Outer Loop",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 15,
+          "name": "The Heel",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 18,
+          "name": "The Toe",
+          "severity": "hairpin",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy",
+        "https://www.youtube.com/watch?v=q-Y0fo_JHnc",
+        "https://www.youtube.com/watch?v=SJ4K9hlw9HM",
+        "https://store.steampowered.com/app/1097130/Circuit_Superstars/"
+      ],
+      "lap_time_label": "25.1s–29.5s"
+    },
+    {
+      "id": "cs_faenza",
+      "name": "Faenza",
+      "game": "Circuit Superstars",
+      "game_slug": "circuit_superstars",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "imola",
+      "inspiration": "Autodromo Enzo e Dino Ferrari (Imola)-inspired, rotated 180°",
+      "surface": "Tarmac",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 960,
+      "typical_laps": 5,
+      "pit_delta_s": 13.5,
+      "lap_time_avg_s": 29.8,
+      "lap_time_pro_s": 26.07,
+      "corners": 10,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Verified multi-class TT benchmarks on YouTube: Storm 26.070s (@MurdocLoch, Jan 2026); Touring Car 29.655s (#4 World, @finn-05fm, Dec 2024); Osprey 30.890s; Feather 32.686s; Steam shot store_18.jpg HUD BEST 00:27.298.",
+      "coord_space": "crop_uv",
+      "reference_image": "imgur_csup/csup_02.png",
+      "reference_crop": "screenshots/ref_crops/cs_faenza.png",
+      "crop_size": [
+        247,
+        253
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.35,
+        0.69
+      ],
+      "points": [
+        [
+          0.6218,
+          0.7665
+        ],
+        [
+          0.7782,
+          0.747
+        ],
+        [
+          0.8661,
+          0.6496
+        ],
+        [
+          0.8857,
+          0.5228
+        ],
+        [
+          0.8466,
+          0.3279
+        ],
+        [
+          0.8564,
+          0.2304
+        ],
+        [
+          0.915,
+          0.1427
+        ],
+        [
+          0.8857,
+          0.0745
+        ],
+        [
+          0.6902,
+          0.0842
+        ],
+        [
+          0.485,
+          0.055
+        ],
+        [
+          0.4264,
+          0.1135
+        ],
+        [
+          0.4459,
+          0.2402
+        ],
+        [
+          0.5241,
+          0.3669
+        ],
+        [
+          0.6218,
+          0.4644
+        ],
+        [
+          0.5632,
+          0.5228
+        ],
+        [
+          0.4264,
+          0.4839
+        ],
+        [
+          0.3091,
+          0.4839
+        ],
+        [
+          0.2309,
+          0.5716
+        ],
+        [
+          0.1332,
+          0.6691
+        ],
+        [
+          0.055,
+          0.7373
+        ],
+        [
+          0.182,
+          0.825
+        ],
+        [
+          0.3286,
+          0.7665
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.3384,
+          0.7958
+        ],
+        [
+          0.6218,
+          0.8055
+        ],
+        [
+          0.7977,
+          0.786
+        ],
+        [
+          0.8955,
+          0.6983
+        ],
+        [
+          0.915,
+          0.5911
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Turn 1",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "Chicane",
+          "severity": "chicane",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 7,
+          "name": "North Bend",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 10,
+          "name": "Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 13,
+          "name": "Infield Loop",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 15,
+          "name": "Crest",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 19,
+          "name": "Final Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy",
+        "https://www.youtube.com/watch?v=YAVpxj10MOQ",
+        "https://www.youtube.com/watch?v=K6kA1ONq0J8",
+        "https://www.youtube.com/watch?v=-kYHVk3wLBQ",
+        "https://www.youtube.com/watch?v=prWtne0ZEBg"
+      ],
+      "lap_time_label": "26.1s–32.7s"
+    },
+    {
+      "id": "cs_rennvoort_gp",
+      "name": "Rennvoort (GP)",
+      "game": "Circuit Superstars",
+      "game_slug": "circuit_superstars",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "technical",
+      "inspiration": "Circuit Zandvoort (modern S1 + classic back half)-inspired",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 1060,
+      "typical_laps": 5,
+      "pit_delta_s": 13.5,
+      "lap_time_avg_s": 32.5,
+      "lap_time_pro_s": 30.576,
+      "corners": 10,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Verified Weekly TT benchmarks on YouTube (@finn-05fm): Superlights 30.576s (#3 World, Jan 2025); Piccino 31.620s (#2 World, Feb 2025).",
+      "coord_space": "crop_uv",
+      "reference_image": "imgur_csup/csup_04.png",
+      "reference_crop": "screenshots/ref_crops/cs_rennvoort_gp.png",
+      "crop_size": [
+        363,
+        304
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.32,
+        0.66
+      ],
+      "points": [
+        [
+          0.4139,
+          0.857
+        ],
+        [
+          0.1575,
+          0.8467
+        ],
+        [
+          0.0567,
+          0.7849
+        ],
+        [
+          0.0751,
+          0.6715
+        ],
+        [
+          0.2765,
+          0.6612
+        ],
+        [
+          0.4139,
+          0.62
+        ],
+        [
+          0.5147,
+          0.6612
+        ],
+        [
+          0.5788,
+          0.7333
+        ],
+        [
+          0.6063,
+          0.6303
+        ],
+        [
+          0.5513,
+          0.486
+        ],
+        [
+          0.3956,
+          0.4241
+        ],
+        [
+          0.2582,
+          0.3623
+        ],
+        [
+          0.1758,
+          0.2283
+        ],
+        [
+          0.1758,
+          0.084
+        ],
+        [
+          0.2582,
+          0.0428
+        ],
+        [
+          0.4506,
+          0.0737
+        ],
+        [
+          0.6337,
+          0.0531
+        ],
+        [
+          0.762,
+          0.1046
+        ],
+        [
+          0.8444,
+          0.218
+        ],
+        [
+          0.8078,
+          0.3004
+        ],
+        [
+          0.7437,
+          0.3932
+        ],
+        [
+          0.7803,
+          0.5272
+        ],
+        [
+          0.8536,
+          0.7024
+        ],
+        [
+          0.8169,
+          0.8261
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.8536,
+          0.8158
+        ],
+        [
+          0.7803,
+          0.8879
+        ],
+        [
+          0.4139,
+          0.9086
+        ],
+        [
+          0.1208,
+          0.8879
+        ],
+        [
+          0.0476,
+          0.7952
+        ],
+        [
+          0.0659,
+          0.6715
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Tarzan Analogue",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "Gerlach Kink",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 7,
+          "name": "Hugenholtz",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 13,
+          "name": "Scheivlak",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 18,
+          "name": "Mastersbocht",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 20,
+          "name": "East Chicane",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 22,
+          "name": "Final Bank",
+          "severity": "fast",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy",
+        "https://www.youtube.com/watch?v=sSznNQOGAgE",
+        "https://www.youtube.com/watch?v=XpTu8Vf1UAg",
+        "https://store.steampowered.com/news/app/1097130/view/3113671649272104378"
+      ],
+      "lap_time_label": "30.6s–34.0s"
+    },
+    {
+      "id": "cs_top_gear",
+      "name": "Top Gear Test Track",
+      "game": "Circuit Superstars",
+      "game_slug": "circuit_superstars",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Figure-8 Aerodrome",
+      "analogue_tag": "figure-8",
+      "inspiration": "BBC Top Gear Test Track, Dunsfold Aerodrome (licensed DLC, delisted)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 2820,
+      "typical_laps": 1,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 33.6,
+      "lap_time_pro_s": 29.454,
+      "corners": 8,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Official Top Gear x Circuit Superstars 2021 Invitational (GT car, Time Attack): Lando Norris 29.454s, Sam Bird 30.370s, Jimmy Broadbent 30.568s, Steve 'SuperGT' Brown 31.978s, Romain Grosjean 32.394s, Aarava 33.556s, Charlie Martin 33.654s, Catie Munnings 36.302s, Jamie Chadwick 37.884s, Conor Daly 39.963s (Square Enix Race Report, 2021). Real Dunsfold length 2.82 km (miniaturized in-game).",
+      "coord_space": "normalized",
+      "reference_image": "https://en.wikipedia.org/wiki/Top_Gear_test_track",
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.35,
+        0.7
+      ],
+      "points": [
+        [
+          0.52,
+          0.33
+        ],
+        [
+          0.35,
+          0.34
+        ],
+        [
+          0.24,
+          0.29
+        ],
+        [
+          0.17,
+          0.19
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.38,
+          0.14
+        ],
+        [
+          0.48,
+          0.31
+        ],
+        [
+          0.54,
+          0.48
+        ],
+        [
+          0.63,
+          0.63
+        ],
+        [
+          0.71,
+          0.79
+        ],
+        [
+          0.56,
+          0.87
+        ],
+        [
+          0.33,
+          0.86
+        ],
+        [
+          0.13,
+          0.84
+        ],
+        [
+          0.08,
+          0.72
+        ],
+        [
+          0.19,
+          0.66
+        ],
+        [
+          0.38,
+          0.59
+        ],
+        [
+          0.54,
+          0.47
+        ],
+        [
+          0.72,
+          0.33
+        ],
+        [
+          0.91,
+          0.22
+        ],
+        [
+          0.91,
+          0.41
+        ],
+        [
+          0.82,
+          0.5
+        ],
+        [
+          0.74,
+          0.39
+        ],
+        [
+          0.66,
+          0.33
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Crooner Curves",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "Willson Bend",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 9,
+          "name": "Chicago",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 13,
+          "name": "Hammerhead",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 16,
+          "name": "Follow-Through",
+          "severity": "flat",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 18,
+          "name": "Bentley Bend",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 20,
+          "name": "Bacharach",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 22,
+          "name": "Gambon",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.square-enix-games.com/en_US/news/circuit-superstars-race-report",
+        "https://racinggames.gg/article/circuit-superstars-review-a-beautiful-experience",
+        "https://en.wikipedia.org/wiki/Top_Gear_test_track"
+      ],
+      "lap_time_label": "29.5s–39.9s"
+    },
+    {
+      "id": "cs_whistle_valley",
+      "name": "Whistle Valley",
+      "game": "Circuit Superstars",
+      "game_slug": "circuit_superstars",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "high-speed",
+      "inspiration": "Canadian Tire Motorsport Park (Mosport)-inspired (compressed layout)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 880,
+      "typical_laps": 5,
+      "pit_delta_s": 12.5,
+      "lap_time_avg_s": 28.0,
+      "lap_time_pro_s": 25.153,
+      "corners": 9,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Touring Car (Road Rebel) #1 World TT 00:25.153 (YouTube @finn-05fm, Jan 2025); Steam store shot store_09.jpg HUD BEST 00:23.520 (fast open-wheel/prototype pace); community screenshot comm_09.jpg 00:36.049 (slower class).",
+      "coord_space": "crop_uv",
+      "reference_image": "imgur_csup/csup_08.png",
+      "reference_crop": "screenshots/ref_crops/cs_whistle_valley.png",
+      "crop_size": [
+        284,
+        251
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.61,
+          0.855
+        ],
+        [
+          0.31,
+          0.8439
+        ],
+        [
+          0.22,
+          0.7997
+        ],
+        [
+          0.22,
+          0.6559
+        ],
+        [
+          0.11,
+          0.5232
+        ],
+        [
+          0.13,
+          0.4015
+        ],
+        [
+          0.27,
+          0.2909
+        ],
+        [
+          0.4,
+          0.2135
+        ],
+        [
+          0.48,
+          0.2688
+        ],
+        [
+          0.47,
+          0.4126
+        ],
+        [
+          0.57,
+          0.4679
+        ],
+        [
+          0.64,
+          0.4126
+        ],
+        [
+          0.73,
+          0.2245
+        ],
+        [
+          0.82,
+          0.125
+        ],
+        [
+          0.89,
+          0.2024
+        ],
+        [
+          0.85,
+          0.3241
+        ],
+        [
+          0.77,
+          0.5232
+        ],
+        [
+          0.71,
+          0.667
+        ],
+        [
+          0.8,
+          0.7444
+        ],
+        [
+          0.9,
+          0.7444
+        ],
+        [
+          0.86,
+          0.855
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.9,
+          0.8661
+        ],
+        [
+          0.82,
+          0.9214
+        ],
+        [
+          0.61,
+          0.9103
+        ],
+        [
+          0.29,
+          0.8992
+        ],
+        [
+          0.21,
+          0.8439
+        ],
+        [
+          0.22,
+          0.7444
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Turn 1",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "Forest Sweep",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 7,
+          "name": "Ridge Crest",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 10,
+          "name": "Valley Loop",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 14,
+          "name": "North Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 17,
+          "name": "South Bend",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 20,
+          "name": "Final Corner",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy",
+        "https://www.youtube.com/watch?v=ClNf_yl3k0M",
+        "https://store.steampowered.com/app/1097130/Circuit_Superstars/"
+      ],
+      "lap_time_label": "25.2s–36.0s"
+    },
+    {
+      "id": "cs_bullseye_speedway",
+      "name": "Bullseye Speedway",
+      "game": "Circuit Superstars",
+      "game_slug": "circuit_superstars",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Banked Short Oval",
+      "analogue_tag": "oval",
+      "inspiration": "Original American short-track banked oval (Winter Patch v1.2, Dec 2021)",
+      "surface": "Tarmac",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 580,
+      "typical_laps": 15,
+      "pit_delta_s": 10.5,
+      "lap_time_avg_s": 18.0,
+      "lap_time_pro_s": 17.615,
+      "corners": 4,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Feather TT 18.476s (YouTube @fabiosmatsu, Jan 2025); community screenshot comm_07.jpg single-seater HUD LAP 00:17.615 (with +3.000 Wall Assist penalty active). Note slight outer bow on backstretch visible in both comm_07.jpg and store_10.jpg.",
+      "coord_space": "crop_uv",
+      "reference_image": "circuit_superstars/store_10.jpg",
+      "reference_crop": "screenshots/ref_crops/cs_bullseye_speedway.png",
+      "crop_size": [
+        345,
+        216
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.25,
+        0.75
+      ],
+      "points": [
+        [
+          0.5775,
+          0.665
+        ],
+        [
+          0.7868,
+          0.665
+        ],
+        [
+          0.9064,
+          0.6084
+        ],
+        [
+          0.95,
+          0.4858
+        ],
+        [
+          0.9064,
+          0.3217
+        ],
+        [
+          0.7868,
+          0.2463
+        ],
+        [
+          0.5775,
+          0.245
+        ],
+        [
+          0.3682,
+          0.2463
+        ],
+        [
+          0.2636,
+          0.3217
+        ],
+        [
+          0.22,
+          0.4858
+        ],
+        [
+          0.2636,
+          0.6084
+        ],
+        [
+          0.3682,
+          0.665
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.2723,
+          0.5801
+        ],
+        [
+          0.377,
+          0.6084
+        ],
+        [
+          0.5775,
+          0.6084
+        ],
+        [
+          0.778,
+          0.6084
+        ],
+        [
+          0.8827,
+          0.5801
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Turn 1",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "Turn 2",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 8,
+          "name": "Turn 3",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 10,
+          "name": "Turn 4",
+          "severity": "fast",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=l_CYDNJq5Fc",
+        "https://www.onlineracedriver.com/2021/12/19/circuit-superstars-winter-patch-adds-a-new-car-and-track/",
+        "https://steamdb.info/patchnotes/7851670/"
+      ],
+      "lap_time_label": "17.6s–18.5s"
+    },
+    {
+      "id": "cs_copperwood",
+      "name": "Copperwood",
+      "game": "Circuit Superstars",
+      "game_slug": "circuit_superstars",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "technical",
+      "inspiration": "Croft Circuit (UK) technical hairpin & Sunny Loop homage",
+      "surface": "Tarmac",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 940,
+      "typical_laps": 5,
+      "pit_delta_s": 12.5,
+      "lap_time_avg_s": 31.0,
+      "lap_time_pro_s": 26.408,
+      "corners": 10,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Storm TT 00:26.408 (YouTube QssExoHcIoI, Feb 2026); Mantra 80s GP TT 00:26.650 (HUD-confirmed MELHOR 00:26.650, YouTube P8iPuiSeeTE, Mar 2025); Tubular 00:31.353 (YouTube I_zV7LNMzQY, Mar 2025); GT Cup race best 00:30.952 / player 00:32.785–00:33.144 (store/comm screenshot circuit_superstars/comm_01.jpg). Club layout (~20.1s) excluded. CCW direction verified from forward Mantra gameplay (cars exit bottom hairpin heading up-right). est_length_m ~940m scaled vs CS Maple Ridge (1020m / 28.2s) and Sugar Hill (910m / 25.1s).",
+      "coord_space": "crop_uv",
+      "reference_image": "imgur_csup/csup_07.png",
+      "reference_crop": "screenshots/ref_crops/cs_copperwood.png",
+      "crop_size": [
+        352,
+        307
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.32,
+          0.81
+        ],
+        [
+          0.42,
+          0.92
+        ],
+        [
+          0.49,
+          0.96
+        ],
+        [
+          0.56,
+          0.88
+        ],
+        [
+          0.65,
+          0.69
+        ],
+        [
+          0.73,
+          0.55
+        ],
+        [
+          0.72,
+          0.49
+        ],
+        [
+          0.65,
+          0.51
+        ],
+        [
+          0.62,
+          0.58
+        ],
+        [
+          0.53,
+          0.63
+        ],
+        [
+          0.48,
+          0.69
+        ],
+        [
+          0.48,
+          0.78
+        ],
+        [
+          0.41,
+          0.8
+        ],
+        [
+          0.35,
+          0.69
+        ],
+        [
+          0.33,
+          0.59
+        ],
+        [
+          0.34,
+          0.51
+        ],
+        [
+          0.29,
+          0.47
+        ],
+        [
+          0.18,
+          0.49
+        ],
+        [
+          0.06,
+          0.55
+        ],
+        [
+          0.04,
+          0.61
+        ],
+        [
+          0.14,
+          0.61
+        ],
+        [
+          0.21,
+          0.66
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.22,
+          0.7
+        ],
+        [
+          0.29,
+          0.82
+        ],
+        [
+          0.39,
+          0.94
+        ],
+        [
+          0.48,
+          0.96
+        ],
+        [
+          0.56,
+          0.89
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Tower Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "North Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 9,
+          "name": "Infield Kink",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 11,
+          "name": "Complex Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 16,
+          "name": "Sunny Loop",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 19,
+          "name": "West Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 20,
+          "name": "Pit Chicane",
+          "severity": "chicane",
+          "side": "in"
+        }
+      ],
+      "source_urls": [
+        "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy",
+        "https://www.youtube.com/watch?v=QssExoHcIoI",
+        "https://www.youtube.com/watch?v=P8iPuiSeeTE",
+        "https://www.youtube.com/watch?v=I_zV7LNMzQY"
+      ],
+      "lap_time_label": "26.4s–33.1s"
+    },
+    {
+      "id": "cs_tilksport",
+      "name": "Tilksport",
+      "game": "Circuit Superstars",
+      "game_slug": "circuit_superstars",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "tilke",
+      "inspiration": "Hermann Tilke modern GP archetype (long back straight into tight hairpins & esses)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 1220,
+      "typical_laps": 5,
+      "pit_delta_s": 13.5,
+      "lap_time_avg_s": 37.9,
+      "lap_time_pro_s": 34.125,
+      "corners": 12,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "GP car TT 00:34.125 (3rd in the World, @finn-05fm, YouTube JyoY9B_3la0, Jan 2025); GP lap 00:37.861 (YouTube dDkviVS90Y8, Feb 2026). Direction (CW) inferred from Tilksport Rallycross Reversed footage (cars run right-to-left across top = CCW) and bottom-straight pit-lane geometry. est_length_m ~1220m (longest CS GP circuit, beach-oasis 3-route venue: GP, Club, Rallycross).",
+      "coord_space": "crop_uv",
+      "reference_image": "imgur_csup/csup_09.jpeg",
+      "reference_crop": "screenshots/ref_crops/cs_tilksport.png",
+      "crop_size": [
+        520,
+        470
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.34,
+        0.68
+      ],
+      "points": [
+        [
+          0.56,
+          0.9
+        ],
+        [
+          0.25,
+          0.9
+        ],
+        [
+          0.13,
+          0.85
+        ],
+        [
+          0.11,
+          0.72
+        ],
+        [
+          0.21,
+          0.5801
+        ],
+        [
+          0.29,
+          0.52
+        ],
+        [
+          0.39,
+          0.61
+        ],
+        [
+          0.56,
+          0.7
+        ],
+        [
+          0.66,
+          0.66
+        ],
+        [
+          0.62,
+          0.57
+        ],
+        [
+          0.34,
+          0.35
+        ],
+        [
+          0.26,
+          0.28
+        ],
+        [
+          0.15,
+          0.31
+        ],
+        [
+          0.07,
+          0.28
+        ],
+        [
+          0.05,
+          0.19
+        ],
+        [
+          0.09,
+          0.11
+        ],
+        [
+          0.22,
+          0.09
+        ],
+        [
+          0.8,
+          0.11
+        ],
+        [
+          0.94,
+          0.16
+        ],
+        [
+          0.95,
+          0.26
+        ],
+        [
+          0.86,
+          0.3
+        ],
+        [
+          0.64,
+          0.28
+        ],
+        [
+          0.58,
+          0.33
+        ],
+        [
+          0.64,
+          0.4
+        ],
+        [
+          0.87,
+          0.48
+        ],
+        [
+          0.94,
+          0.59
+        ],
+        [
+          0.93,
+          0.73
+        ],
+        [
+          0.87,
+          0.87
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.89,
+          0.83
+        ],
+        [
+          0.85,
+          0.9101
+        ],
+        [
+          0.56,
+          0.93
+        ],
+        [
+          0.24,
+          0.93
+        ],
+        [
+          0.14,
+          0.8801
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Turn 1",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "Infield Crest",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 8,
+          "name": "Lower Bowl",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 11,
+          "name": "S-Chicane",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 14,
+          "name": "Back-Straight Entry",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 19,
+          "name": "East Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 22,
+          "name": "Inner Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 25,
+          "name": "Lakeside Sweep",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy",
+        "https://www.youtube.com/watch?v=JyoY9B_3la0",
+        "https://www.youtube.com/watch?v=dDkviVS90Y8"
+      ],
+      "lap_time_label": "34.1s–39.5s"
+    },
+    {
+      "id": "cs_siena",
+      "name": "Siena",
+      "game": "Circuit Superstars",
+      "game_slug": "circuit_superstars",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "high-speed",
+      "inspiration": "Fast flowing Italian double-hairpin & sweeping Tuscan bowl circuit",
+      "surface": "Tarmac",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 1120,
+      "typical_laps": 5,
+      "pit_delta_s": 13.0,
+      "lap_time_avg_s": 35.5,
+      "lap_time_pro_s": 33.754,
+      "corners": 11,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "No open-wheel Storm TT time verified (Storm would be ~2-4s faster). Verified @fabiosmatsu Apr 2025 TT series: Loose Cannon 00:33.754 (HUD-confirmed MELHOR 00:33.754, q_9SCWyxakU), Impact 00:34.023 (EsoQmIWyaYA), Feather 00:34.730 (Xo-fXchUpqw), Tubular 00:35.402 (bbL_4WPTLrk), Bonk 00:37.619 (n9WfYEj96_M). Reference image imgur_csup/csup_10.jpeg shows pre-Patch v1.1.0 orientation; Patch v1.1.0 (Nov 18, 2021) rotated Siena's camera perspective (confirmed in post-patch Loose Cannon frame, preserving CCW chirality). est_length_m ~1120m estimated.",
+      "coord_space": "crop_uv",
+      "reference_image": "imgur_csup/csup_10.jpeg",
+      "reference_crop": "screenshots/ref_crops/cs_siena.png",
+      "crop_size": [
+        520,
+        516
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.38,
+          0.3
+        ],
+        [
+          0.18,
+          0.48
+        ],
+        [
+          0.14,
+          0.65
+        ],
+        [
+          0.18,
+          0.8001
+        ],
+        [
+          0.26,
+          0.82
+        ],
+        [
+          0.32,
+          0.72
+        ],
+        [
+          0.3,
+          0.55
+        ],
+        [
+          0.41,
+          0.4
+        ],
+        [
+          0.57,
+          0.31
+        ],
+        [
+          0.57,
+          0.41
+        ],
+        [
+          0.47,
+          0.57
+        ],
+        [
+          0.46,
+          0.71
+        ],
+        [
+          0.56,
+          0.82
+        ],
+        [
+          0.74,
+          0.89
+        ],
+        [
+          0.85,
+          0.81
+        ],
+        [
+          0.86,
+          0.69
+        ],
+        [
+          0.8,
+          0.6
+        ],
+        [
+          0.88,
+          0.48
+        ],
+        [
+          0.9,
+          0.37
+        ],
+        [
+          0.84,
+          0.33
+        ],
+        [
+          0.73,
+          0.45
+        ],
+        [
+          0.66,
+          0.63
+        ],
+        [
+          0.61,
+          0.7
+        ],
+        [
+          0.58,
+          0.59
+        ],
+        [
+          0.66,
+          0.41
+        ],
+        [
+          0.77,
+          0.25
+        ],
+        [
+          0.73,
+          0.14
+        ],
+        [
+          0.61,
+          0.12
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.6,
+          0.14
+        ],
+        [
+          0.37,
+          0.26
+        ],
+        [
+          0.15,
+          0.44
+        ],
+        [
+          0.09,
+          0.64
+        ],
+        [
+          0.14,
+          0.78
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 4,
+          "name": "South Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 8,
+          "name": "Central Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 13,
+          "name": "Tuscan Bowl",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 16,
+          "name": "East Chicane",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 19,
+          "name": "Finger Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 22,
+          "name": "Inner Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 26,
+          "name": "Final Sweep",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://imgur.com/gallery/circuit-superstars-tracks-JaPZqCy",
+        "https://store.steampowered.com/news/app/1097130/view/3113671649272104378",
+        "https://www.youtube.com/watch?v=q_9SCWyxakU",
+        "https://www.youtube.com/watch?v=EsoQmIWyaYA",
+        "https://www.youtube.com/watch?v=Xo-fXchUpqw",
+        "https://www.youtube.com/watch?v=bbL_4WPTLrk",
+        "https://www.youtube.com/watch?v=n9WfYEj96_M"
+      ],
+      "lap_time_label": "33.8s–37.6s"
+    },
+    {
+      "id": "cs_interstate_rx",
+      "name": "Interstate (Rallycross)",
+      "game": "Circuit Superstars",
+      "game_slug": "circuit_superstars",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Rallycross Circuit",
+      "analogue_tag": "rallycross",
+      "inspiration": "US desert interstate highway & red-rock canyon rallycross loop",
+      "surface": "Mixed Tarmac / Dirt",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 1180,
+      "typical_laps": 8,
+      "pit_delta_s": 13.0,
+      "lap_time_avg_s": 40.5,
+      "lap_time_pro_s": 36.024,
+      "corners": 10,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Storm TT 00:36.024 (@MurdocLoch, YouTube 1BLJyh_XVJU, Feb 2026); Rally TT 00:38.370 (@MurdocLoch, Rank #320 Xbox, YouTube TIedM8SJWeY, Mar 2025); Agitator race (LAP 7/8, YouTube sy7Ks2bOoWc): player BEST 00:42.930, AI Steve Stephen 00:41.385. Surface split visually estimated ~55% highway tarmac / ~45% canyon dirt (not developer-disclosed). CCW proven via Interstate RX Reversed (QYxBklIrIVE) climbing dirt upward and turning right onto highway (CW). est_length_m ~1180m estimated.",
+      "coord_space": "crop_uv",
+      "reference_image": "crops_m1/zooms/cs_interstate_rx_canon_map.png",
+      "reference_crop": "screenshots/ref_crops/cs_interstate_rx.png",
+      "crop_size": [
+        231,
+        194
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.35,
+        0.7
+      ],
+      "points": [
+        [
+          0.68,
+          0.73
+        ],
+        [
+          0.86,
+          0.56
+        ],
+        [
+          0.89,
+          0.49
+        ],
+        [
+          0.77,
+          0.43
+        ],
+        [
+          0.65,
+          0.43
+        ],
+        [
+          0.58,
+          0.36
+        ],
+        [
+          0.56,
+          0.16
+        ],
+        [
+          0.5,
+          0.08
+        ],
+        [
+          0.45,
+          0.19
+        ],
+        [
+          0.42,
+          0.33
+        ],
+        [
+          0.49,
+          0.48
+        ],
+        [
+          0.44,
+          0.58
+        ],
+        [
+          0.39,
+          0.52
+        ],
+        [
+          0.3,
+          0.39
+        ],
+        [
+          0.24,
+          0.38
+        ],
+        [
+          0.26,
+          0.46
+        ],
+        [
+          0.4,
+          0.62
+        ],
+        [
+          0.42,
+          0.7
+        ],
+        [
+          0.27,
+          0.74
+        ],
+        [
+          0.29,
+          0.83
+        ],
+        [
+          0.43,
+          0.88
+        ],
+        [
+          0.53,
+          0.87
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.56,
+          0.9
+        ],
+        [
+          0.7,
+          0.77
+        ],
+        [
+          0.86,
+          0.61
+        ],
+        [
+          0.91,
+          0.53
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Customs Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "Dirt Entry",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 3,
+          "idx": 7,
+          "name": "North Canyon",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 11,
+          "name": "Mesa Bowl",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 14,
+          "name": "West Dirt Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 17,
+          "name": "Canyon Exit",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 20,
+          "name": "Highway Entry",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=1BLJyh_XVJU",
+        "https://www.youtube.com/watch?v=TIedM8SJWeY",
+        "https://www.youtube.com/watch?v=sy7Ks2bOoWc",
+        "https://www.youtube.com/watch?v=QYxBklIrIVE",
+        "https://www.youtube.com/watch?v=lzGYGYNQxTA",
+        "https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=1097130&enddate=1619715061"
+      ],
+      "lap_time_label": "36.0s–42.9s"
+    }
+  ]
+}

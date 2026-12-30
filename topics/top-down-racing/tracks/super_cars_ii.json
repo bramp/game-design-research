@@ -1,0 +1,392 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "super_cars_ii",
+  "game": "Super Cars II",
+  "era": "Era 1 (1974-1991)",
+  "tracks": [
+    {
+      "id": "sc2_easy_01",
+      "name": "Bagley Marsh (Easy Track 1)",
+      "game": "Super Cars II",
+      "game_slug": "super_cars_ii",
+      "era": "Era 1 (1974-1991)",
+      "track_type": "Figure-8 Overpass Circuit",
+      "analogue_tag": "figure-8",
+      "inspiration": "Super Cars II (Amiga/ST) Easy Tier opener, named after Shropshire's Bagley Marsh",
+      "surface": "Mixed (Grass / Sand / Snow)",
+      "direction": "Figure-8",
+      "closed": true,
+      "est_length_m": 620,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 21.0,
+      "lap_time_pro_s": 17.5,
+      "corners": 8,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Estimated",
+      "timing_note": "TILEMAP DISCLOSURE: Traced 1:1 from the decoded Atari ST 64x64 Magnetic Fields tilemap (SC2_5.PNG, 640x400 native, shared Magnetic Fields layout with the Amiga original) on exxosforum.co.uk thread t=8736, cross-checked against the game's extracted AI route (SC2ROUTE.PNG, file.php?id=48736). MAJOR TOPOLOGY CORRECTION vs. old Homage Spec: Bagley Marsh is NOT a flat CW 7-corner loop — it is an 8-corner Figure-8 circuit with a central grade-separated bridge overpass crossing over an underpass tunnel, introducing Magnetic Fields' dual-layer height map from Race 1 (Easy). 5-lap Easy opener confirmed via Amiga longplay notes (YfsXFxGQ7_Q). Wasabim's Atari ST chapter gap (02:27 Bagley Marsh -> 05:20 Bwlchyddar = 173s gross incl. pre-race/comms/shop) supports ~90-115s net race (~18-23s/lap).",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.exxosforum.co.uk/forum/download/file.php?id=48712",
+      "reference_crop": "screenshots/ref_crops/sc2_easy_01.png",
+      "crop_size": [
+        520,
+        325
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.59,
+          0.87
+        ],
+        [
+          0.74,
+          0.87
+        ],
+        [
+          0.88,
+          0.865
+        ],
+        [
+          0.928,
+          0.7851
+        ],
+        [
+          0.93,
+          0.57
+        ],
+        [
+          0.922,
+          0.355
+        ],
+        [
+          0.875,
+          0.2581
+        ],
+        [
+          0.79,
+          0.295
+        ],
+        [
+          0.695,
+          0.4349
+        ],
+        [
+          0.595,
+          0.5851
+        ],
+        [
+          0.5,
+          0.625
+        ],
+        [
+          0.375,
+          0.6299
+        ],
+        [
+          0.275,
+          0.715
+        ],
+        [
+          0.195,
+          0.8351
+        ],
+        [
+          0.105,
+          0.84
+        ],
+        [
+          0.076,
+          0.72
+        ],
+        [
+          0.076,
+          0.48
+        ],
+        [
+          0.078,
+          0.2401
+        ],
+        [
+          0.125,
+          0.132
+        ],
+        [
+          0.21,
+          0.125
+        ],
+        [
+          0.315,
+          0.145
+        ],
+        [
+          0.415,
+          0.295
+        ],
+        [
+          0.49,
+          0.44
+        ],
+        [
+          0.5,
+          0.625
+        ],
+        [
+          0.502,
+          0.7851
+        ],
+        [
+          0.525,
+          0.865
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "SE Bend",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "NE Sweeper",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 10,
+          "name": "Bridge Overpass",
+          "severity": "fast",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 14,
+          "name": "SW Return Bend",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 18,
+          "name": "NW Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 20,
+          "name": "North Crest",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 23,
+          "name": "Underpass Tunnel",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 8,
+          "idx": 25,
+          "name": "Final Kink",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://amiga.abime.net/games/view/super-cars-ii",
+        "https://www.youtube.com/watch?v=7IJ9u93fM48",
+        "https://www.youtube.com/watch?v=YfsXFxGQ7_Q",
+        "https://www.exxosforum.co.uk/forum/viewtopic.php?t=8736",
+        "https://www.exxosforum.co.uk/forum/download/file.php?id=48712",
+        "https://www.exxosforum.co.uk/forum/download/file.php?id=48736"
+      ],
+      "lap_time_label": "17.5s–23.5s"
+    },
+    {
+      "id": "sc2_crossover_overpass",
+      "name": "Hard Track 6 (Bridge & Train Crossing)",
+      "game": "Super Cars II",
+      "game_slug": "super_cars_ii",
+      "era": "Era 1 (1974-1991)",
+      "track_type": "Two-Layer Overpass & Crossing",
+      "analogue_tag": "figure-8",
+      "inspiration": "Super Cars II Hard Tier Race 6 — dual-layer AI map, blind tunnel & un-gated crossing train",
+      "surface": "Mixed + Tunnel / Rails",
+      "direction": "Figure-8",
+      "closed": true,
+      "est_length_m": 780,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 26.5,
+      "lap_time_pro_s": 21.8,
+      "corners": 9,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Estimated",
+      "timing_note": "EAB Super League 2021 (jotd666 / fgh) documents Hard Track 6's two-layer tunnel/bridge and un-gated crossing train bug (AI hit by train respawns skipping the lower loop). Real-world Shropshire name unverified in public text sources; lap time scaled ~1.26× above Easy 1 estimate.",
+      "coord_space": "normalized",
+      "reference_image": null,
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.24,
+          0.84
+        ],
+        [
+          0.44,
+          0.84
+        ],
+        [
+          0.68,
+          0.84
+        ],
+        [
+          0.85,
+          0.74
+        ],
+        [
+          0.89,
+          0.52
+        ],
+        [
+          0.84,
+          0.28
+        ],
+        [
+          0.7,
+          0.17
+        ],
+        [
+          0.57,
+          0.29
+        ],
+        [
+          0.48,
+          0.5
+        ],
+        [
+          0.37,
+          0.7
+        ],
+        [
+          0.22,
+          0.78
+        ],
+        [
+          0.12,
+          0.66
+        ],
+        [
+          0.11,
+          0.42
+        ],
+        [
+          0.16,
+          0.22
+        ],
+        [
+          0.3,
+          0.16
+        ],
+        [
+          0.41,
+          0.3
+        ],
+        [
+          0.48,
+          0.5
+        ],
+        [
+          0.56,
+          0.69
+        ],
+        [
+          0.44,
+          0.82
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Train Crossing",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "East Straight",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 6,
+          "name": "NE Crest",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 8,
+          "name": "Overpass Deck",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 11,
+          "name": "SW Loop",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 14,
+          "name": "NW Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 17,
+          "name": "Blind Tunnel Exit",
+          "severity": "chicane",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://amiga.abime.net/games/view/super-cars-ii",
+        "https://eab.abime.net/showthread.php?t=108164",
+        "https://spillhistorie.no/2025/07/31/maybe-we-should-do-an-updated-version/"
+      ],
+      "lap_time_label": "21.8s–29.5s"
+    }
+  ]
+}

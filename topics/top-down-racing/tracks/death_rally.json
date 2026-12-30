@@ -1,0 +1,341 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "death_rally",
+  "game": "Death Rally",
+  "era": "Era 2 (1991-1996)",
+  "tracks": [
+    {
+      "id": "dr_velodrome",
+      "name": "Velodrome (TR7 / Hard Div)",
+      "game": "Death Rally",
+      "game_slug": "death_rally",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "High-Speed Combat Circuit",
+      "analogue_tag": "combat",
+      "inspiration": "Remedy TR7.BPA shareware layout (paired 180° rotated as Eidolon); Hard-division-only fast circuit featuring glowing floor speed-strip boost pads",
+      "surface": "Asphalt + Floor Speed Strips",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 640,
+      "typical_laps": 6,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 15.5,
+      "lap_time_pro_s": 12.0,
+      "corners": 6,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "Hard Division = 6 laps (verified CD-ROM manual). Full-career DOS TAS by eien86 clears campaign in 11:36.437, though individual Velodrome lap splits are unpublished. Band reflects Wraith/Deliverator (115–160 mph) hitting floor speed strips + Rocket Fuel.",
+      "coord_space": "normalized",
+      "reference_image": null,
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.34,
+          0.8
+        ],
+        [
+          0.54,
+          0.8
+        ],
+        [
+          0.74,
+          0.8
+        ],
+        [
+          0.86,
+          0.7
+        ],
+        [
+          0.88,
+          0.5
+        ],
+        [
+          0.86,
+          0.28
+        ],
+        [
+          0.74,
+          0.16
+        ],
+        [
+          0.56,
+          0.16
+        ],
+        [
+          0.44,
+          0.24
+        ],
+        [
+          0.38,
+          0.34
+        ],
+        [
+          0.28,
+          0.26
+        ],
+        [
+          0.18,
+          0.2
+        ],
+        [
+          0.12,
+          0.36
+        ],
+        [
+          0.12,
+          0.58
+        ],
+        [
+          0.16,
+          0.74
+        ],
+        [
+          0.24,
+          0.8
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 1,
+          "name": "Speed-Strip Straight",
+          "severity": "flat",
+          "side": "in"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "East Banked Arc",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 6,
+          "name": "North Fast Entry",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 9,
+          "name": "Inner Stadium Dip",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 11,
+          "name": "NW Boost Exit",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 14,
+          "name": "West Sweeping Return",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.dosdays.co.uk/topics/Games/game_drally.php",
+        "https://www.seanet.com/~owenmp/death-rally/index.html",
+        "https://www.youtube.com/watch?v=7lcQt1RlpmI"
+      ],
+      "lap_time_label": "~12.0s–19.0s (est.)"
+    },
+    {
+      "id": "dr_borneo",
+      "name": "Borneo (TR9 / Shareware)",
+      "game": "Death Rally",
+      "game_slug": "death_rally",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Technical Jungle Combat Circuit",
+      "analogue_tag": "combat",
+      "inspiration": "Remedy TR9.BPA shareware layout (paired 180° rotated as Bogota); Medium–Hard circuit mixing fast sweeps, tight apex curbs, blind lit turns & mine choke points",
+      "surface": "Dirt / Tight Curbs / Lamp-Lit",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 610,
+      "typical_laps": 5,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 18.5,
+      "lap_time_pro_s": 14.5,
+      "corners": 9,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "Medium Division = 5 laps (verified CD-ROM manual; Hard = 6L). Exact single-lap timing unpublished; estimate models Sentinel/Shrieker/Wraith chassis band (90–130 mph) navigating tight lamp-lit corners and minefields.",
+      "coord_space": "normalized",
+      "reference_image": null,
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.34,
+        0.67
+      ],
+      "points": [
+        [
+          0.44,
+          0.8
+        ],
+        [
+          0.64,
+          0.8
+        ],
+        [
+          0.8,
+          0.76
+        ],
+        [
+          0.86,
+          0.64
+        ],
+        [
+          0.78,
+          0.52
+        ],
+        [
+          0.64,
+          0.54
+        ],
+        [
+          0.58,
+          0.44
+        ],
+        [
+          0.7,
+          0.36
+        ],
+        [
+          0.82,
+          0.28
+        ],
+        [
+          0.76,
+          0.14
+        ],
+        [
+          0.56,
+          0.14
+        ],
+        [
+          0.42,
+          0.24
+        ],
+        [
+          0.32,
+          0.18
+        ],
+        [
+          0.18,
+          0.2
+        ],
+        [
+          0.13,
+          0.34
+        ],
+        [
+          0.22,
+          0.46
+        ],
+        [
+          0.14,
+          0.6
+        ],
+        [
+          0.18,
+          0.76
+        ],
+        [
+          0.3,
+          0.8
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Fast Entry Right",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 3,
+          "name": "SE Canopy Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 5,
+          "name": "Mine Choke Left",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 6,
+          "name": "Mid-Jungle Switchback",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 8,
+          "name": "East Blind Lamp Bend",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 9,
+          "name": "North Ridge Sweep",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 11,
+          "name": "Root Chicane",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 8,
+          "idx": 14,
+          "name": "West Curb Pinch",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 9,
+          "idx": 17,
+          "name": "Final Dirt Hook",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.dosdays.co.uk/topics/Games/game_drally.php",
+        "https://www.seanet.com/~owenmp/death-rally/index.html",
+        "https://gamefaqs.gamespot.com/pc/197072-death-rally/faqs/1718"
+      ],
+      "lap_time_label": "~14.5s–22.5s (est.)"
+    }
+  ]
+}

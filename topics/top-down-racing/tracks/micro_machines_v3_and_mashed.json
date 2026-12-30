@@ -1,0 +1,343 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "micro_machines_v3_and_mashed",
+  "game": "Micro Machines V3 & Mashed",
+  "era": "Era 3 (1997-2013)",
+  "tracks": [
+    {
+      "id": "mmv3_household_elim",
+      "name": "Breakfast at Cherry's",
+      "game": "Micro Machines V3 & Mashed",
+      "game_slug": "micro_machines_v3_and_mashed",
+      "era": "Era 3 (1997-2013)",
+      "track_type": "Household Elimination Tabletop",
+      "analogue_tag": "elimination",
+      "inspiration": "Verified Micro Machines V3 Breakfast-biome circuit (Conemasters / Surf Wagon); checkered tablecloth cliff drops, spilled milk slicks, viscous syrup & cereal-box chicanes",
+      "surface": "Tablecloth / Milk / Syrup",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 310,
+      "typical_laps": 3,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 17.5,
+      "lap_time_pro_s": 13.5,
+      "corners": 7,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Estimated",
+      "timing_note": "Solo Challenge & H2H run 3 laps (verified). PS1 Breakfast at Cherry's lap times aren't publicly archived on Cyberscore (GBC 2D 'Beware of the Dog' 1-lap WR is 6.26s, much smaller scale). Estimate reflects 3D PS1 tabletop sprint with jumps & spillages. PORT DISCLOSURE: This stitched tilemap comes from the Game Boy Color (GBC) 2D port via VGMaps.com (MicroMachinesV3-BreakfastAtCherry's.png), NOT the PS1 3D original—its flat cereal-bordered tabletop layout and scale differ from the PS1 3D Breakfast circuit. Note vs. old Homage Spec: direction corrected from CCW to CW (reading the horizontal 'START' text upright on the left straight), featuring a distinctive inverted-U central peninsula flanked by spilled milk, toast, Weetees boxes, playing cards, spoons, and toaster props.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/GB-GBC/MicroMachinesV3-BreakfastAtCherry's.png",
+      "reference_crop": "screenshots/ref_crops/mmv3_household_elim.png",
+      "crop_size": [
+        520,
+        336
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.075,
+          0.4721
+        ],
+        [
+          0.075,
+          0.2801
+        ],
+        [
+          0.075,
+          0.115
+        ],
+        [
+          0.125,
+          0.072
+        ],
+        [
+          0.215,
+          0.0679
+        ],
+        [
+          0.295,
+          0.16
+        ],
+        [
+          0.365,
+          0.215
+        ],
+        [
+          0.585,
+          0.215
+        ],
+        [
+          0.835,
+          0.215
+        ],
+        [
+          0.912,
+          0.245
+        ],
+        [
+          0.922,
+          0.365
+        ],
+        [
+          0.922,
+          0.585
+        ],
+        [
+          0.922,
+          0.7899
+        ],
+        [
+          0.902,
+          0.9049
+        ],
+        [
+          0.755,
+          0.9221
+        ],
+        [
+          0.625,
+          0.9049
+        ],
+        [
+          0.555,
+          0.76
+        ],
+        [
+          0.478,
+          0.6501
+        ],
+        [
+          0.425,
+          0.6119
+        ],
+        [
+          0.382,
+          0.7651
+        ],
+        [
+          0.368,
+          0.91
+        ],
+        [
+          0.265,
+          0.92
+        ],
+        [
+          0.185,
+          0.8801
+        ],
+        [
+          0.105,
+          0.7099
+        ],
+        [
+          0.075,
+          0.575
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "Top-Left Card Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 9,
+          "name": "Cereal Box Right Bend",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 13,
+          "name": "Toaster Bottom-Right",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 15,
+          "name": "Spoon Diagonal Entry",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 18,
+          "name": "Milk & Toast U-Crest",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 20,
+          "name": "Bottom Hairpin Left",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 22,
+          "name": "Weetees Diagonal Exit",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://micro-machines-v3.fandom.com/wiki/Breakfast_at_Cherry%27s",
+        "https://micro-machines-v3.fandom.com/wiki/Courses",
+        "https://gamefaqs.gamespot.com/ps/197919-micro-machines-v3/faqs/4032",
+        "https://www.ign.com/articles/1998/01/10/micro-machines-v3-4",
+        "https://www.vgmaps.com/Atlas/GB-GBC/index.htm",
+        "https://www.vgmaps.com/Atlas/GB-GBC/MicroMachinesV3-BreakfastAtCherry%27s.png"
+      ],
+      "lap_time_label": "~13.5s–21.5s (est.)"
+    },
+    {
+      "id": "mashed_polar_wharf",
+      "name": "Polar Wharf",
+      "game": "Micro Machines V3 & Mashed",
+      "game_slug": "micro_machines_v3_and_mashed",
+      "era": "Era 3 (1997-2013)",
+      "track_type": "Zero-Rail Ice Elimination Loop",
+      "analogue_tag": "zero-rail",
+      "inspiration": "Exact verified Mashed (2004) cult masterpiece: 2 parallel ~5s unrailed icy straights linked by 2 tight 180-degree hairpins (successor to MM2 Turbo Turns, precursor to Wrecked Ice Bridge)",
+      "surface": "Arctic Ice / Frozen Wharf (0 Rails)",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 340,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 14.0,
+      "lap_time_pro_s": 11.5,
+      "corners": 2,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Estimated",
+      "timing_note": "GameFAQs DTS verifies Polar Wharf has exactly 2 hairpin turns, Always Icy, 0 guardrails, and ~5-second straights. IGN (2020) notes MM2's ancestor Turbo Turns takes ~8s/lap while Polar Wharf is slower and heavier (~11.5s–16.0s/lap est.). Battle Mode resets per knockout rather than fixed lap finish.",
+      "coord_space": "normalized",
+      "reference_image": null,
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.5,
+        0.75
+      ],
+      "points": [
+        [
+          0.36,
+          0.72
+        ],
+        [
+          0.5,
+          0.72
+        ],
+        [
+          0.64,
+          0.72
+        ],
+        [
+          0.76,
+          0.72
+        ],
+        [
+          0.85,
+          0.67
+        ],
+        [
+          0.89,
+          0.56
+        ],
+        [
+          0.89,
+          0.44
+        ],
+        [
+          0.85,
+          0.33
+        ],
+        [
+          0.76,
+          0.28
+        ],
+        [
+          0.64,
+          0.28
+        ],
+        [
+          0.5,
+          0.28
+        ],
+        [
+          0.36,
+          0.28
+        ],
+        [
+          0.24,
+          0.28
+        ],
+        [
+          0.15,
+          0.33
+        ],
+        [
+          0.11,
+          0.44
+        ],
+        [
+          0.11,
+          0.56
+        ],
+        [
+          0.15,
+          0.67
+        ],
+        [
+          0.24,
+          0.72
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 5,
+          "name": "East Ice Hairpin (0 Rails)",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 14,
+          "name": "West Ice Hairpin (0 Rails)",
+          "severity": "hairpin",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.ign.com/articles/the-best-racing-games-of-all-time",
+        "https://www.eurogamer.net/wrecked-revenge-revisited-release-date-announced",
+        "https://gamefaqs.gamespot.com/ps2/926909-drive-to-survive/faqs/44850",
+        "https://gamicus.fandom.com/wiki/Mashed"
+      ],
+      "lap_time_label": "~11.5s–16.0s (est.)"
+    }
+  ]
+}

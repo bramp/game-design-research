@@ -1,0 +1,528 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "make_way",
+  "game": "Make Way",
+  "era": "Era 4 (2014-2026)",
+  "tracks": [
+    {
+      "id": "mw_round1_starter",
+      "name": "Round 1 Starter (5 Pieces)",
+      "game": "Make Way",
+      "game_slug": "make_way",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Modular Elimination",
+      "analogue_tag": "modular",
+      "inspiration": "Representative opening scramble-draft round built from 5 modular plywood tiles",
+      "surface": "Wood Plank",
+      "direction": "P2P",
+      "closed": false,
+      "est_length_m": 180,
+      "typical_laps": 1,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 17.5,
+      "lap_time_pro_s": 13.5,
+      "corners": 4,
+      "layout_provenance": "Modular Spec",
+      "timing_provenance": "Estimated",
+      "timing_note": "Make Way has zero pre-built circuits and no official round-time leaderboards. Estimated ~14–20s opening sprint for 4–6 players based on modular piece pacing prior to checkpoint respawns.",
+      "coord_space": "normalized",
+      "reference_image": "make_way/store_03.jpg",
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.12,
+          0.76
+        ],
+        [
+          0.26,
+          0.76
+        ],
+        [
+          0.42,
+          0.76
+        ],
+        [
+          0.54,
+          0.72
+        ],
+        [
+          0.56,
+          0.58
+        ],
+        [
+          0.44,
+          0.52
+        ],
+        [
+          0.32,
+          0.48
+        ],
+        [
+          0.3,
+          0.34
+        ],
+        [
+          0.42,
+          0.24
+        ],
+        [
+          0.58,
+          0.22
+        ],
+        [
+          0.74,
+          0.22
+        ],
+        [
+          0.88,
+          0.22
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 1,
+          "name": "BOOST PAD",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "HAIRPIN",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 7,
+          "name": "PLANK BRIDGE",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 10,
+          "name": "CRATE PAD",
+          "severity": "fast",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://store.steampowered.com/app/1445790/Make_Way/",
+        "https://gamingbolt.com/make-way-interview-vehicles-track-building-progression-and-more"
+      ],
+      "lap_time_label": "0:14–0:20 (est.)"
+    },
+    {
+      "id": "mw_midmatch_gauntlet",
+      "name": "Mid-Match Gauntlet (10 Pieces)",
+      "game": "Make Way",
+      "game_slug": "make_way",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Modular Elimination",
+      "analogue_tag": "modular",
+      "inspiration": "Cumulative 10-piece layout modeled on store_02.jpg aerial course (double car-wash rollers, glowing pads, hairpins)",
+      "surface": "Wood Plank",
+      "direction": "P2P",
+      "closed": false,
+      "est_length_m": 380,
+      "typical_laps": 1,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 35.0,
+      "lap_time_pro_s": 27.0,
+      "corners": 8,
+      "layout_provenance": "Modular Spec",
+      "timing_provenance": "Estimated",
+      "timing_note": "Mid-match cumulative length (~10 tiles). Visual layout inspired by store_02.jpg; shortcut curve illustrates an aggressive boost-jump bypass across the upper hairpin. Duration estimated ~27–40s without total wipeout resets.",
+      "coord_space": "normalized",
+      "reference_image": "make_way/store_02.jpg",
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.8646,
+          0.8797
+        ],
+        [
+          0.743,
+          0.7785
+        ],
+        [
+          0.6013,
+          0.657
+        ],
+        [
+          0.5203,
+          0.5152
+        ],
+        [
+          0.581,
+          0.3734
+        ],
+        [
+          0.7228,
+          0.3734
+        ],
+        [
+          0.8443,
+          0.4544
+        ],
+        [
+          0.8646,
+          0.3329
+        ],
+        [
+          0.7633,
+          0.2114
+        ],
+        [
+          0.6215,
+          0.1911
+        ],
+        [
+          0.4797,
+          0.2316
+        ],
+        [
+          0.3785,
+          0.1709
+        ],
+        [
+          0.4392,
+          0.1
+        ],
+        [
+          0.581,
+          0.1101
+        ],
+        [
+          0.6823,
+          0.1405
+        ],
+        [
+          0.6418,
+          0.2924
+        ],
+        [
+          0.5203,
+          0.4342
+        ],
+        [
+          0.3785,
+          0.5759
+        ],
+        [
+          0.2367,
+          0.6772
+        ],
+        [
+          0.1354,
+          0.7987
+        ],
+        [
+          0.2367,
+          0.9
+        ],
+        [
+          0.3987,
+          0.7987
+        ],
+        [
+          0.5,
+          0.6772
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.7228,
+          0.3734
+        ],
+        [
+          0.78,
+          0.3
+        ],
+        [
+          0.7633,
+          0.2114
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "BOOST TRAP",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "HAIRPIN",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 9,
+          "name": "CAR WASH",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 12,
+          "name": "CHECKPOINT",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 16,
+          "name": "LAUNCH PAD",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 20,
+          "name": "BUMPER TURN",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://store.steampowered.com/app/1445790/Make_Way/",
+        "https://www.eurogamer.net/make-way-offers-fishtailing-horror-across-a-race-track-that-you-build-as-you-go"
+      ],
+      "lap_time_label": "0:27–0:40 (est.)"
+    },
+    {
+      "id": "mw_finale_circuit",
+      "name": "Finale Circuit (15 Pieces)",
+      "game": "Make Way",
+      "game_slug": "make_way",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Modular Elimination",
+      "analogue_tag": "modular",
+      "inspiration": "Late-match 15-piece gauntlet combining 360° loop-de-loop, drawbridge, railway crossing, corkscrew, and school-bus jump",
+      "surface": "Wood Plank",
+      "direction": "P2P",
+      "closed": false,
+      "est_length_m": 620,
+      "typical_laps": 1,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 55.0,
+      "lap_time_pro_s": 42.0,
+      "corners": 12,
+      "layout_provenance": "Modular Spec",
+      "timing_provenance": "Estimated",
+      "timing_note": "Representing a typical 3,000-pt match finale (15 modular pieces plus retroactively bolted traps; Sudden Death strips all side walls on ties). Dashed shortcut represents a high-risk boost-ramp skip past the railway crossing.",
+      "coord_space": "normalized",
+      "reference_image": "make_way/store_05.jpg",
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.08,
+          0.82
+        ],
+        [
+          0.2,
+          0.82
+        ],
+        [
+          0.3,
+          0.8
+        ],
+        [
+          0.36,
+          0.74
+        ],
+        [
+          0.34,
+          0.62
+        ],
+        [
+          0.26,
+          0.6
+        ],
+        [
+          0.22,
+          0.7
+        ],
+        [
+          0.28,
+          0.78
+        ],
+        [
+          0.4,
+          0.76
+        ],
+        [
+          0.52,
+          0.7
+        ],
+        [
+          0.62,
+          0.6
+        ],
+        [
+          0.68,
+          0.48
+        ],
+        [
+          0.58,
+          0.4
+        ],
+        [
+          0.44,
+          0.4
+        ],
+        [
+          0.32,
+          0.36
+        ],
+        [
+          0.26,
+          0.26
+        ],
+        [
+          0.34,
+          0.16
+        ],
+        [
+          0.48,
+          0.14
+        ],
+        [
+          0.6,
+          0.18
+        ],
+        [
+          0.54,
+          0.28
+        ],
+        [
+          0.66,
+          0.26
+        ],
+        [
+          0.78,
+          0.22
+        ],
+        [
+          0.88,
+          0.28
+        ],
+        [
+          0.9,
+          0.44
+        ],
+        [
+          0.84,
+          0.58
+        ],
+        [
+          0.86,
+          0.74
+        ],
+        [
+          0.78,
+          0.86
+        ],
+        [
+          0.66,
+          0.86
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": [
+        [
+          0.68,
+          0.48
+        ],
+        [
+          0.76,
+          0.38
+        ],
+        [
+          0.78,
+          0.22
+        ]
+      ],
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 5,
+          "name": "360 LOOP",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 9,
+          "name": "DRAWBRIDGE",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 12,
+          "name": "TRAIN XING",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 17,
+          "name": "CORKSCREW",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 21,
+          "name": "BUS JUMP",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 24,
+          "name": "TESLA COIL",
+          "severity": "heavy",
+          "side": "in"
+        }
+      ],
+      "source_urls": [
+        "https://store.steampowered.com/app/1445790/Make_Way/",
+        "https://store.steampowered.com/news/app/1445790/view/517455541724776024",
+        "https://www.gamespress.com/Make-Way-adds-more-chaos-with-massive-free-update-and-nostalgic-paid-D"
+      ],
+      "lap_time_label": "0:42–1:02 (est.)"
+    }
+  ]
+}

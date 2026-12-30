@@ -1,0 +1,842 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "super_woden_gp_2",
+  "game": "Super Woden GP 2",
+  "era": "Era 4 (2014-2026)",
+  "tracks": [
+    {
+      "id": "swgp2_plattsburg_raceway",
+      "name": "Plattsburg Raceway",
+      "game": "Super Woden GP 2",
+      "game_slug": "super_woden_gp_2",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "figure-8",
+      "inspiration": "Original 3D crossover figure-8 endurance circuit (long straights + bridge overpass)",
+      "surface": "Tarmac",
+      "direction": "Figure-8",
+      "closed": true,
+      "est_length_m": 2150,
+      "typical_laps": 6,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 39.5,
+      "lap_time_pro_s": 36.231,
+      "corners": 8,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Track identity confirmed by bridge gantry text ('...TSBURG ...WAY') and matching ∞ figure-8 logo in super_woden_gp_2/comm_03.jpg. Live HUD reads 00:36.231 MEJOR (VUELTA 6/6) in a prototype/GT1 car running 345 km/h. Note: Plattsburg Sunset & Plattsburg 24H are documented in Knoef's Trophy Guide and YouTube (HDttCYjdsbk).",
+      "coord_space": "crop_uv",
+      "reference_image": "super_woden_gp_2/comm_03.jpg",
+      "reference_crop": "screenshots/ref_crops/swgp2_plattsburg_raceway.png",
+      "crop_size": [
+        231,
+        259
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.34,
+        0.68
+      ],
+      "points": [
+        [
+          0.411,
+          0.5002
+        ],
+        [
+          0.5062,
+          0.4432
+        ],
+        [
+          0.6143,
+          0.3765
+        ],
+        [
+          0.7223,
+          0.3008
+        ],
+        [
+          0.8314,
+          0.2625
+        ],
+        [
+          0.9256,
+          0.291
+        ],
+        [
+          0.9395,
+          0.3675
+        ],
+        [
+          0.8721,
+          0.453
+        ],
+        [
+          0.7769,
+          0.519
+        ],
+        [
+          0.6956,
+          0.5287
+        ],
+        [
+          0.6549,
+          0.4815
+        ],
+        [
+          0.5736,
+          0.462
+        ],
+        [
+          0.4923,
+          0.4335
+        ],
+        [
+          0.3704,
+          0.396
+        ],
+        [
+          0.2345,
+          0.3675
+        ],
+        [
+          0.1404,
+          0.405
+        ],
+        [
+          0.1265,
+          0.4815
+        ],
+        [
+          0.2078,
+          0.5385
+        ],
+        [
+          0.3158,
+          0.5385
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 1,
+          "name": "Crossover Bridge",
+          "severity": "flat",
+          "side": "in"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "East Bowl",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 9,
+          "name": "Gantry Chicane",
+          "severity": "chicane",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 13,
+          "name": "West Chute",
+          "severity": "flat",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 16,
+          "name": "West Loop",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://knoef.info/trophy-guides/ps5/super-woden-gp-2-trophy-guide/",
+        "https://www.youtube.com/watch?v=HDttCYjdsbk",
+        "https://store.steampowered.com/app/2083210/Super_Woden_GP_2/"
+      ],
+      "lap_time_label": "36.2s (345 km/h race)"
+    },
+    {
+      "id": "swgp2_argentina_s1",
+      "name": "Rally Argentina (Stage)",
+      "game": "Super Woden GP 2",
+      "game_slug": "super_woden_gp_2",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Rally Stage",
+      "analogue_tag": "rally-p2p",
+      "inspiration": "World Rally Championship — Argentina gravel mountain stage",
+      "surface": "Gravel / Dirt",
+      "direction": "P2P",
+      "closed": false,
+      "est_length_m": 2650,
+      "typical_laps": 1,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 62.5,
+      "lap_time_pro_s": 59.99,
+      "corners": 14,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Confirmed by trackside 'Rally Argentina' banner and Online Ranking table in super_woden_gp_2/comm_09.jpg: #1 Jerry Drake 00:59.990 (Aalia Dancer, 216 km/h), #2 Ventilateur 01:00.531 (Mylene Pierrot), #3 Sryteam!! 01:01.770, #4-#8 01:01.900–01:03.145.",
+      "coord_space": "crop_uv",
+      "reference_image": "super_woden_gp_2/comm_09.jpg",
+      "reference_crop": "screenshots/ref_crops/swgp2_argentina_s1.png",
+      "crop_size": [
+        231,
+        259
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.2141,
+          0.675
+        ],
+        [
+          0.3091,
+          0.5766
+        ],
+        [
+          0.4238,
+          0.5444
+        ],
+        [
+          0.5188,
+          0.5037
+        ],
+        [
+          0.5849,
+          0.452
+        ],
+        [
+          0.669,
+          0.3952
+        ],
+        [
+          0.7629,
+          0.3867
+        ],
+        [
+          0.8579,
+          0.4274
+        ],
+        [
+          0.9491,
+          0.5359
+        ],
+        [
+          0.9491,
+          0.569
+        ],
+        [
+          0.96,
+          0.4223
+        ],
+        [
+          0.9283,
+          0.3401
+        ],
+        [
+          0.8579,
+          0.3053
+        ],
+        [
+          0.7946,
+          0.3214
+        ],
+        [
+          0.7421,
+          0.2731
+        ],
+        [
+          0.6482,
+          0.2807
+        ],
+        [
+          0.574,
+          0.3383
+        ],
+        [
+          0.5008,
+          0.3706
+        ],
+        [
+          0.4582,
+          0.2976
+        ],
+        [
+          0.3752,
+          0.2561
+        ],
+        [
+          0.2982,
+          0.2104
+        ],
+        [
+          0.1824,
+          0.3079
+        ],
+        [
+          0.13,
+          0.2672
+        ],
+        [
+          0.2348,
+          0.2019
+        ],
+        [
+          0.403,
+          0.112
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 5,
+          "name": "Canyon Arch",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 9,
+          "name": "East Switchback",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 12,
+          "name": "Ridge Chicane",
+          "severity": "chicane",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 17,
+          "name": "Valley Left",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 22,
+          "name": "Final Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://store.steampowered.com/app/2083210/Super_Woden_GP_2/",
+        "https://www.youtube.com/watch?v=Ok8G_OtvgZ8"
+      ],
+      "lap_time_label": "59.99s WR (60.0s–63.1s Top 8)"
+    },
+    {
+      "id": "swgp2_short_oval",
+      "name": "Short Oval (Astral / Miniring Ref)",
+      "game": "Super Woden GP 2",
+      "game_slug": "super_woden_gp_2",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Oval",
+      "analogue_tag": "oval",
+      "inspiration": "Asymmetric tri-oval / bullring (Astral Speedway / Miniring archetype)",
+      "surface": "Tarmac",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 1200,
+      "typical_laps": 10,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 26.0,
+      "lap_time_pro_s": 17.758,
+      "corners": 4,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Live HUD in super_woden_gp_2/comm_02.jpg shows 00:17.758 BEST (LAP 3/10, 266 km/h in 5th gear). Exact oval name is not printed on screen; Kylethelion's Steam guide (v1.01b) verifies slower-class medians: Astral Speedway 26.0s/25.5s (Decastro R271) and Miniring 31.0s (Soop Gloria).",
+      "coord_space": "crop_uv",
+      "reference_image": "super_woden_gp_2/comm_02.jpg",
+      "reference_crop": "screenshots/ref_crops/swgp2_short_oval.png",
+      "crop_size": [
+        231,
+        259
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.4384,
+          0.5512
+        ],
+        [
+          0.5859,
+          0.5512
+        ],
+        [
+          0.7343,
+          0.5512
+        ],
+        [
+          0.8324,
+          0.5393
+        ],
+        [
+          0.8696,
+          0.4666
+        ],
+        [
+          0.808,
+          0.3812
+        ],
+        [
+          0.6727,
+          0.3205
+        ],
+        [
+          0.5243,
+          0.2599
+        ],
+        [
+          0.4011,
+          0.2239
+        ],
+        [
+          0.303,
+          0.2599
+        ],
+        [
+          0.2535,
+          0.3573
+        ],
+        [
+          0.2657,
+          0.4786
+        ],
+        [
+          0.3273,
+          0.5393
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 4,
+          "name": "East Banking",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 8,
+          "name": "North Crest",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 10,
+          "name": "West Arc",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 11,
+          "name": "Exit Sweep",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3082023278",
+        "https://steamcommunity.com/app/2083210/discussions/0/4029094770944994227/?l=english&ctp=2"
+      ],
+      "lap_time_label": "17.8s (supercar) / 26.0s–31.0s (early cars)"
+    },
+    {
+      "id": "swgp2_club_loop_store01",
+      "name": "Club Loop (store_01 HUD — ~47s Tier)",
+      "game": "Super Woden GP 2",
+      "game_slug": "super_woden_gp_2",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Club Circuit",
+      "analogue_tag": "onboarding",
+      "inspiration": "Original palm-lined short asphalt club circuit (Denise Beach / Eisenach / Muffring Short timing tier)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 1650,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 46.97,
+      "lap_time_pro_s": 45.0,
+      "corners": 6,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Live HUD in super_woden_gp_2/store_01.jpg reads 00:46.965 BEST (LAP 4/4, 173 km/h). Track name is not printed on screen; matches Kylethelion's verified ~46s median-lap cluster (Denise Beach 46.0s in Decastro R271, Eisenach 46.0s in Nanwolf Bravery, Muffring Short 46.6s in Cinder Opalium).",
+      "coord_space": "crop_uv",
+      "reference_image": "super_woden_gp_2/store_01.jpg",
+      "reference_crop": "screenshots/ref_crops/swgp2_club_loop_store01.png",
+      "crop_size": [
+        346,
+        388
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.7047,
+          0.5814
+        ],
+        [
+          0.5825,
+          0.6812
+        ],
+        [
+          0.4916,
+          0.7185
+        ],
+        [
+          0.3845,
+          0.6562
+        ],
+        [
+          0.2331,
+          0.4933
+        ],
+        [
+          0.126,
+          0.3802
+        ],
+        [
+          0.1714,
+          0.2929
+        ],
+        [
+          0.2331,
+          0.2431
+        ],
+        [
+          0.2937,
+          0.268
+        ],
+        [
+          0.324,
+          0.3428
+        ],
+        [
+          0.43,
+          0.3677
+        ],
+        [
+          0.5825,
+          0.3677
+        ],
+        [
+          0.6896,
+          0.3303
+        ],
+        [
+          0.7653,
+          0.2555
+        ],
+        [
+          0.8573,
+          0.2555
+        ],
+        [
+          0.9481,
+          0.3428
+        ],
+        [
+          0.9178,
+          0.4309
+        ],
+        [
+          0.8107,
+          0.5057
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "South Apex",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "West Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 7,
+          "name": "North-West Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 9,
+          "name": "Infield Valley",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 13,
+          "name": "North-East Hairpin",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 15,
+          "name": "East Sweep",
+          "severity": "fast",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3082023278",
+        "https://store.steampowered.com/app/2083210/Super_Woden_GP_2/"
+      ],
+      "lap_time_label": "46.97s BEST (45s–47s tier)"
+    },
+    {
+      "id": "swgp2_coastal_circuit_store06",
+      "name": "Technical Road Course (store_06 HUD)",
+      "game": "Super Woden GP 2",
+      "game_slug": "super_woden_gp_2",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "GP Circuit",
+      "analogue_tag": "technical",
+      "inspiration": "Original technical club/GP circuit with thumb hairpin loop (West Millswood / Ichikawa / Limestone Hatch tier)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 2280,
+      "typical_laps": 4,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 60.0,
+      "lap_time_pro_s": 55.5,
+      "corners": 10,
+      "layout_provenance": "HUD Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "Track name is not printed in store_06.jpg HUD. Live timer reads 00:46.720 on LAP 1/4 at ~75% CW distance past the blue S/F tick (red arrow at top-right corner), projecting ~60–63s full opening lap — aligned with Kylethelion's verified mid-tier benchmarks (West Millswood 55.5s, Ichikawa/Tsukuba 60.0s, Wamoines 65–75s).",
+      "coord_space": "crop_uv",
+      "reference_image": "super_woden_gp_2/store_06.jpg",
+      "reference_crop": "screenshots/ref_crops/swgp2_coastal_circuit_store06.png",
+      "crop_size": [
+        346,
+        388
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.7476,
+          0.6035
+        ],
+        [
+          0.6433,
+          0.6969
+        ],
+        [
+          0.5624,
+          0.7474
+        ],
+        [
+          0.5037,
+          0.6712
+        ],
+        [
+          0.4463,
+          0.5692
+        ],
+        [
+          0.3184,
+          0.5692
+        ],
+        [
+          0.2375,
+          0.553
+        ],
+        [
+          0.2375,
+          0.4596
+        ],
+        [
+          0.2023,
+          0.4253
+        ],
+        [
+          0.2375,
+          0.3748
+        ],
+        [
+          0.2493,
+          0.231
+        ],
+        [
+          0.2728,
+          0.0535
+        ],
+        [
+          0.4228,
+          0.0364
+        ],
+        [
+          0.5963,
+          0.0449
+        ],
+        [
+          0.6198,
+          0.1547
+        ],
+        [
+          0.5859,
+          0.2643
+        ],
+        [
+          0.5859,
+          0.3663
+        ],
+        [
+          0.6668,
+          0.4168
+        ],
+        [
+          0.7594,
+          0.4253
+        ],
+        [
+          0.805,
+          0.3748
+        ],
+        [
+          0.8168,
+          0.2815
+        ],
+        [
+          0.8755,
+          0.2986
+        ],
+        [
+          0.8638,
+          0.4253
+        ],
+        [
+          0.805,
+          0.5359
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "South Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "West Turn-In",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 3,
+          "idx": 8,
+          "name": "West Straight Notch",
+          "severity": "flat",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 11,
+          "name": "North-West Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 13,
+          "name": "North-East Corner",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 20,
+          "name": "East Thumb Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3082023278",
+        "https://www.youtube.com/watch?v=4n_R8ynt0YE"
+      ],
+      "lap_time_label": "~55.5s–63.0s (est. from L1 split)"
+    }
+  ]
+}

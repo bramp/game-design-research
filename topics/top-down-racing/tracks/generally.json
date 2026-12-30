@@ -1,0 +1,428 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "generally",
+  "game": "GeneRally (2002)",
+  "era": "Era 3 (1997-2013)",
+  "tracks": [
+    {
+      "id": "gr1_classic_circuit",
+      "name": "Canada (World Tour, v1.05)",
+      "game": "GeneRally (2002)",
+      "game_slug": "generally",
+      "era": "Era 3 (1997-2013)",
+      "track_type": "Single-Screen Diorama Circuit",
+      "analogue_tag": "onboarding",
+      "inspiration": "Official Räbinä Brothers bundled World Tour circuit (v1.05, 2003); pixel-traced directly from full-track diorama capture generally_yt_UnV5tF0WRpI.jpg",
+      "surface": "Tarmac + Pine Forest Verge",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 310,
+      "typical_laps": 3,
+      "pit_delta_s": 6.0,
+      "lap_time_avg_s": 16.5,
+      "lap_time_pro_s": 14.48,
+      "corners": 6,
+      "layout_provenance": "Diorama Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "HUD-verified directly from generally_yt_UnV5tF0WRpI.jpg: Track Record TR: 14.48s, 3 laps. Avg clean General race lap ~16.5s. Pit lane runs outside the main straight behind 6 blue-roofed huts (~6.0s est. detour).",
+      "coord_space": "crop_uv",
+      "reference_image": "generally_yt_UnV5tF0WRpI.jpg",
+      "reference_crop": "screenshots/ref_crops/gr1_classic_circuit.png",
+      "crop_size": [
+        520,
+        292
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.36,
+          0.74
+        ],
+        [
+          0.51,
+          0.72
+        ],
+        [
+          0.66,
+          0.71
+        ],
+        [
+          0.76,
+          0.71
+        ],
+        [
+          0.83,
+          0.66
+        ],
+        [
+          0.85,
+          0.56
+        ],
+        [
+          0.82,
+          0.42
+        ],
+        [
+          0.76,
+          0.25
+        ],
+        [
+          0.69,
+          0.14
+        ],
+        [
+          0.56,
+          0.1
+        ],
+        [
+          0.38,
+          0.11
+        ],
+        [
+          0.22,
+          0.12
+        ],
+        [
+          0.18,
+          0.19
+        ],
+        [
+          0.19,
+          0.26
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.4,
+          0.31
+        ],
+        [
+          0.43,
+          0.39
+        ],
+        [
+          0.39,
+          0.48
+        ],
+        [
+          0.25,
+          0.55
+        ],
+        [
+          0.18,
+          0.65
+        ],
+        [
+          0.12,
+          0.74
+        ],
+        [
+          0.22,
+          0.77
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.76,
+          0.71
+        ],
+        [
+          0.84,
+          0.74
+        ],
+        [
+          0.83,
+          0.82
+        ],
+        [
+          0.7,
+          0.87
+        ],
+        [
+          0.52,
+          0.89
+        ],
+        [
+          0.36,
+          0.9
+        ],
+        [
+          0.21,
+          0.9
+        ],
+        [
+          0.12,
+          0.86
+        ],
+        [
+          0.1,
+          0.79
+        ],
+        [
+          0.12,
+          0.74
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 4,
+          "name": "T1 Forest Sweep",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 8,
+          "name": "T2 North-East Arch",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 12,
+          "name": "T3 Top-Left Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 14,
+          "name": "T4 Infield Entry",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 16,
+          "name": "T5 Grandstand S-Bend",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 20,
+          "name": "T6 Final Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=UnV5tF0WRpI",
+        "https://pt.wikipedia.org/wiki/GeneRally",
+        "https://gene-rally.com/"
+      ],
+      "lap_time_label": "14.48s TR (3L)"
+    },
+    {
+      "id": "gr1_rally_or_cross",
+      "name": "Xupong (Old Tracks, v1.0b)",
+      "game": "GeneRally (2002)",
+      "game_slug": "generally",
+      "era": "Era 3 (1997-2013)",
+      "track_type": "Mixed-Surface Figure-8 Overpass",
+      "analogue_tag": "figure-8",
+      "inspiration": "Official Räbinä Brothers bundled GeneRally v1.0b circuit (Old Tracks pack): single-screen figure-8 mixing sand, gravel & tarmac surfaces with central level crossing",
+      "surface": "Tarmac / Gravel / Sand",
+      "direction": "Figure-8",
+      "closed": true,
+      "est_length_m": 260,
+      "typical_laps": 5,
+      "pit_delta_s": 5.5,
+      "lap_time_avg_s": 13.5,
+      "lap_time_pro_s": 11.5,
+      "corners": 5,
+      "layout_provenance": "Diorama Trace",
+      "timing_provenance": "Estimated",
+      "timing_note": "Original May 2002 v1.0b bundled track (Old Tracks pack). Exact WR unpublished; estimate scaled against pixel-verified Canada TR: 14.48s (compact WS100 figure-8 offset by loose gravel/sand drag zones). Typically run 5+ laps for crossover traffic. Layout traced directly from the GeneRally Wiki single-screen diorama screenshot (WebP converted to PNG, ocean margins cropped). Verification vs. old Homage Spec: Xupong IS a mixed-surface figure-8, BUT the central crossing is a raised concrete BRIDGE OVERPASS (not a flat level crossing), the 6-box pit lane sits along the OUTSIDE of the NE tarmac sweeper behind a curved white dashed line (not along the bottom edge—the pink gravel branch at SE is a scenic village road to the brick houses), and the bottom tarmac-to-gravel transition runs flush against the front diorama lip.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://static.wikia.nocookie.net/gene-rally/images/0/04/Xupong.png",
+      "reference_crop": "screenshots/ref_crops/gr1_rally_or_cross.png",
+      "crop_size": [
+        520,
+        389
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.5,
+        0.75
+      ],
+      "points": [
+        [
+          0.285,
+          0.6249
+        ],
+        [
+          0.175,
+          0.695
+        ],
+        [
+          0.095,
+          0.785
+        ],
+        [
+          0.115,
+          0.885
+        ],
+        [
+          0.245,
+          0.865
+        ],
+        [
+          0.355,
+          0.88
+        ],
+        [
+          0.455,
+          0.915
+        ],
+        [
+          0.535,
+          0.835
+        ],
+        [
+          0.495,
+          0.7
+        ],
+        [
+          0.415,
+          0.56
+        ],
+        [
+          0.315,
+          0.415
+        ],
+        [
+          0.215,
+          0.2999
+        ],
+        [
+          0.185,
+          0.165
+        ],
+        [
+          0.295,
+          0.095
+        ],
+        [
+          0.44,
+          0.085
+        ],
+        [
+          0.595,
+          0.085
+        ],
+        [
+          0.705,
+          0.155
+        ],
+        [
+          0.705,
+          0.265
+        ],
+        [
+          0.615,
+          0.375
+        ],
+        [
+          0.495,
+          0.48
+        ],
+        [
+          0.375,
+          0.56
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.715,
+          0.068
+        ],
+        [
+          0.805,
+          0.135
+        ],
+        [
+          0.832,
+          0.228
+        ],
+        [
+          0.798,
+          0.338
+        ],
+        [
+          0.702,
+          0.4321
+        ],
+        [
+          0.56,
+          0.515
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "SW Tarmac Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 7,
+          "name": "SE Gravel Turn",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 9,
+          "name": "Bridge Overpass X",
+          "severity": "fast",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 12,
+          "name": "NW Lake Gravel Bend",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 16,
+          "name": "NE Pit Sweeper",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://pt.wikipedia.org/wiki/GeneRally",
+        "https://gene-rally.fandom.com/wiki/GeneRally_(Trackpack)",
+        "https://gene-rally.com/",
+        "https://static.wikia.nocookie.net/gene-rally/images/0/04/Xupong.png"
+      ],
+      "lap_time_label": "~11.5s–15.5s (est.)"
+    }
+  ]
+}

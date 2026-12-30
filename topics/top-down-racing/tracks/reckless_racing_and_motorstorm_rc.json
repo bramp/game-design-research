@@ -1,0 +1,343 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "reckless_racing_and_motorstorm_rc",
+  "game": "Reckless Racing & MotorStorm: RC",
+  "era": "Era 3 (1997-2013)",
+  "tracks": [
+    {
+      "id": "rr_dixie_loop",
+      "name": "Trasher Hill (RR1 Dirt Rally)",
+      "game": "Reckless Racing & MotorStorm: RC",
+      "game_slug": "reckless_racing_and_motorstorm_rc",
+      "era": "Era 3 (1997-2013)",
+      "track_type": "Backroad Dirt Drift Circuit",
+      "analogue_tag": "dirt-bowl",
+      "inspiration": "Exact verified Reckless Racing (2010) signature track (in-game UI 'Trasher Hill', often spelled 'Thrasher Hill' in press); Dixie cliff drops, creek splashes & mixed dirt powerslides",
+      "surface": "Red Dirt / Mud / Creek / Tarmac",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 680,
+      "typical_laps": 3,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 28.0,
+      "lap_time_pro_s": 26.33,
+      "corners": 8,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Verified YouTube Dirt Rally 3-lap runs: Trasher Hill 1:18.98 (26.33s/lap avg, h0iZp0YLkBA) and Reverse 1:27 (29.0s/lap, HebBHuEJleI). Reference thumbnail reckless_racing_yt_iPmilqFa2cY.jpg is partially occluded/blurred, so layout is Homage Spec (not HUD Trace).",
+      "coord_space": "normalized",
+      "reference_image": "reckless_racing_yt_iPmilqFa2cY.jpg",
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.34,
+        0.67
+      ],
+      "points": [
+        [
+          0.34,
+          0.8
+        ],
+        [
+          0.54,
+          0.8
+        ],
+        [
+          0.74,
+          0.78
+        ],
+        [
+          0.85,
+          0.66
+        ],
+        [
+          0.78,
+          0.54
+        ],
+        [
+          0.64,
+          0.56
+        ],
+        [
+          0.58,
+          0.44
+        ],
+        [
+          0.68,
+          0.34
+        ],
+        [
+          0.78,
+          0.22
+        ],
+        [
+          0.66,
+          0.12
+        ],
+        [
+          0.52,
+          0.18
+        ],
+        [
+          0.46,
+          0.32
+        ],
+        [
+          0.34,
+          0.24
+        ],
+        [
+          0.2,
+          0.22
+        ],
+        [
+          0.14,
+          0.36
+        ],
+        [
+          0.22,
+          0.48
+        ],
+        [
+          0.14,
+          0.62
+        ],
+        [
+          0.18,
+          0.76
+        ],
+        [
+          0.26,
+          0.8
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "T1 Mud Bank Sweep",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "T2 Creek Splash Cut",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 3,
+          "idx": 6,
+          "name": "T3 Mid-Hill Pinch",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 9,
+          "name": "T4 Cliffside Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 11,
+          "name": "T5 Saddle S-Curve",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 6,
+          "idx": 13,
+          "name": "T6 Fence Drift Left",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 16,
+          "name": "T7 Backroad Switchback",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 17,
+          "name": "T8 Final Tarmac Entry",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=h0iZp0YLkBA",
+        "https://www.youtube.com/watch?v=HebBHuEJleI",
+        "https://www.youtube.com/watch?v=iPmilqFa2cY",
+        "https://www.pocketgamer.com/reckless-racing/review/"
+      ],
+      "lap_time_label": "26.3s–29.0s (3L)"
+    },
+    {
+      "id": "msrc_monument_valley",
+      "name": "Monument Valley — Mixing Bowl",
+      "game": "Reckless Racing & MotorStorm: RC",
+      "game_slug": "reckless_racing_and_motorstorm_rc",
+      "era": "Era 3 (1997-2013)",
+      "track_type": "Miniature RC Dirt Arena",
+      "analogue_tag": "technical",
+      "inspiration": "Exact verified Monument Valley opening Festival event (Supermini Race) in MotorStorm: RC (2012); dusty desert bowl, wooden trestles, mud & oversized PA speaker scale anchors (XDsoXVz3X4c)",
+      "surface": "Red Clay / Chalk Lines / Mud",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 185,
+      "typical_laps": 3,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 17.97,
+      "lap_time_pro_s": null,
+      "corners": 7,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Verified Supermini 3-lap Race total from PlayStationTrophies RC Champion guide: 0:53.923 (~17.974s/lap avg). Separate Monument Valley Hot Lap Gold targets (different layouts/classes): Meat Grinder Super Car 10.0s, Rock Skipper Rally 14.5s, Eat My Dust Monster Truck 25.5s. Est. length ~185m perceived scale (~1:10 RC toy scale).",
+      "coord_space": "normalized",
+      "reference_image": "motorstorm_rc_yt_XDsoXVz3X4c.jpg",
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.34,
+          0.78
+        ],
+        [
+          0.54,
+          0.78
+        ],
+        [
+          0.74,
+          0.76
+        ],
+        [
+          0.85,
+          0.64
+        ],
+        [
+          0.84,
+          0.44
+        ],
+        [
+          0.74,
+          0.3
+        ],
+        [
+          0.56,
+          0.34
+        ],
+        [
+          0.48,
+          0.24
+        ],
+        [
+          0.54,
+          0.14
+        ],
+        [
+          0.36,
+          0.14
+        ],
+        [
+          0.18,
+          0.22
+        ],
+        [
+          0.13,
+          0.4
+        ],
+        [
+          0.24,
+          0.48
+        ],
+        [
+          0.22,
+          0.62
+        ],
+        [
+          0.16,
+          0.72
+        ],
+        [
+          0.24,
+          0.78
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "T1 PA-Speaker Bank",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "T2 Mesa Rim Sweep",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 6,
+          "name": "T3 Mud Patch Dip",
+          "severity": "heavy",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 8,
+          "name": "T4 North Chalk Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 11,
+          "name": "T5 Trestle Entry",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 12,
+          "name": "T6 Inner Bowl Chicane",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 14,
+          "name": "T7 Finish Clay Arc",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.ign.com/wikis/motorstorm-rc/Monument_Valley",
+        "https://www.playstationtrophies.org/game/motorstorm-rc/trophy/43421-rc-champion.html",
+        "https://www.playstationtrophies.org/game/motorstorm-rc/guide/",
+        "https://www.youtube.com/watch?v=XDsoXVz3X4c"
+      ],
+      "lap_time_label": "17.97s avg (3L)"
+    }
+  ]
+}

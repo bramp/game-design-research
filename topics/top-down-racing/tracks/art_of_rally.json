@@ -1,0 +1,1039 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "art_of_rally",
+  "game": "Art of Rally",
+  "era": "Era 4 (2014-2026)",
+  "tracks": [
+    {
+      "id": "aor_finland_kairila",
+      "name": "Finland — Kairila",
+      "game": "Art of Rally",
+      "game_slug": "art_of_rally",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Point-to-Point Rally Stage",
+      "analogue_tag": "rally-p2p",
+      "inspiration": "Rally Finland / 1000 Lakes high-speed timber forest crests and jumps",
+      "surface": "Gravel",
+      "direction": "P2P",
+      "closed": false,
+      "est_length_m": 5200,
+      "typical_laps": 1,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 135.0,
+      "lap_time_pro_s": 96.7,
+      "corners": 15,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Length (5.2 km gravel) via NamuWiki; pro time anchored to verified Steam Time Attack Group A WR 01:36.701 (YouTube -0gWPf4qeD0) and Group B-R WR 01:39.950; avg 2:15 reflects clean Career/Normal run.",
+      "coord_space": "normalized",
+      "reference_image": "art_of_rally/store_01.jpg",
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.09,
+          0.86
+        ],
+        [
+          0.16,
+          0.78
+        ],
+        [
+          0.22,
+          0.68
+        ],
+        [
+          0.2,
+          0.56
+        ],
+        [
+          0.25,
+          0.45
+        ],
+        [
+          0.34,
+          0.38
+        ],
+        [
+          0.43,
+          0.44
+        ],
+        [
+          0.48,
+          0.54
+        ],
+        [
+          0.54,
+          0.5
+        ],
+        [
+          0.56,
+          0.37
+        ],
+        [
+          0.52,
+          0.25
+        ],
+        [
+          0.58,
+          0.16
+        ],
+        [
+          0.68,
+          0.15
+        ],
+        [
+          0.76,
+          0.22
+        ],
+        [
+          0.74,
+          0.34
+        ],
+        [
+          0.67,
+          0.43
+        ],
+        [
+          0.69,
+          0.55
+        ],
+        [
+          0.78,
+          0.62
+        ],
+        [
+          0.87,
+          0.56
+        ],
+        [
+          0.91,
+          0.44
+        ],
+        [
+          0.88,
+          0.31
+        ],
+        [
+          0.86,
+          0.19
+        ],
+        [
+          0.92,
+          0.11
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "Crest Left 5",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "Fast Right 4 Over Jump",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 10,
+          "name": "Logging Hairpin Left 2",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 13,
+          "name": "Sweeping Right 3",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 18,
+          "name": "Forest Chicane",
+          "severity": "heavy",
+          "side": "in"
+        }
+      ],
+      "source_urls": [
+        "https://en.namu.wiki/w/%EC%95%84%ED%8A%B8%20%EC%98%A4%EB%B8%8C%20%EB%9E%A0%EB%A6%AC",
+        "https://www.youtube.com/watch?v=-0gWPf4qeD0",
+        "https://www.youtube.com/watch?v=BTVbtuN0nRY"
+      ],
+      "lap_time_label": "1:37 WR – 2:30"
+    },
+    {
+      "id": "aor_japan_mount_akagi",
+      "name": "Japan — Mount Akagi",
+      "game": "Art of Rally",
+      "game_slug": "art_of_rally",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Point-to-Point Rally Stage",
+      "analogue_tag": "rally-p2p",
+      "inspiration": "Gunma touge mountain pass (Mount Akagi / Initial D switchbacks & sakura avenues)",
+      "surface": "Tarmac",
+      "direction": "P2P",
+      "closed": false,
+      "est_length_m": 10000,
+      "typical_laps": 1,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 245.0,
+      "lap_time_pro_s": 187.5,
+      "corners": 24,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Length (10.0 km tarmac) via NamuWiki; pro time anchored to verified Steam Time Attack Group A-R WR 03:07.483 (YouTube r1E10UfUz_Q) and Group 3 WR 03:25.834; avg ~4:05 reflects clean Career tarmac pacing.",
+      "coord_space": "normalized",
+      "reference_image": "art_of_rally/store_05.jpg",
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.1,
+          0.88
+        ],
+        [
+          0.21,
+          0.85
+        ],
+        [
+          0.27,
+          0.77
+        ],
+        [
+          0.16,
+          0.72
+        ],
+        [
+          0.1,
+          0.64
+        ],
+        [
+          0.22,
+          0.6
+        ],
+        [
+          0.38,
+          0.61
+        ],
+        [
+          0.45,
+          0.54
+        ],
+        [
+          0.31,
+          0.49
+        ],
+        [
+          0.18,
+          0.45
+        ],
+        [
+          0.15,
+          0.37
+        ],
+        [
+          0.28,
+          0.34
+        ],
+        [
+          0.47,
+          0.36
+        ],
+        [
+          0.56,
+          0.29
+        ],
+        [
+          0.42,
+          0.23
+        ],
+        [
+          0.3,
+          0.18
+        ],
+        [
+          0.37,
+          0.12
+        ],
+        [
+          0.53,
+          0.12
+        ],
+        [
+          0.68,
+          0.16
+        ],
+        [
+          0.82,
+          0.14
+        ],
+        [
+          0.89,
+          0.22
+        ],
+        [
+          0.76,
+          0.29
+        ],
+        [
+          0.66,
+          0.36
+        ],
+        [
+          0.8,
+          0.43
+        ],
+        [
+          0.9,
+          0.51
+        ],
+        [
+          0.77,
+          0.58
+        ],
+        [
+          0.64,
+          0.64
+        ],
+        [
+          0.76,
+          0.72
+        ],
+        [
+          0.89,
+          0.78
+        ],
+        [
+          0.84,
+          0.87
+        ],
+        [
+          0.68,
+          0.88
+        ],
+        [
+          0.58,
+          0.8
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 4,
+          "name": "Touge Hairpin Left 1",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 9,
+          "name": "Sakura Switchback 1",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 13,
+          "name": "Right 2 Tighten",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 19,
+          "name": "Ridge Sweep Right 4",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 24,
+          "name": "Cliff Hairpin Right 1",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 28,
+          "name": "Temple Exit Left 2",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://en.namu.wiki/w/%EC%95%84%ED%8A%B8%20%EC%98%A4%EB%B8%8C%20%EB%9E%A0%EB%A6%AC",
+        "https://www.youtube.com/watch?v=r1E10UfUz_Q",
+        "https://www.youtube.com/watch?v=LS3LWOtaJkw"
+      ],
+      "lap_time_label": "3:07 WR – 4:25"
+    },
+    {
+      "id": "aor_norway_kvannkjosen",
+      "name": "Norway — Kvannkjosen",
+      "game": "Art of Rally",
+      "game_slug": "art_of_rally",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Point-to-Point Rally Stage",
+      "analogue_tag": "rally-p2p",
+      "inspiration": "Nordic fjord winter stage alternating frozen lake flat-out runs with slick hairpins",
+      "surface": "Snow / Ice",
+      "direction": "P2P",
+      "closed": false,
+      "est_length_m": 10800,
+      "typical_laps": 1,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 192.0,
+      "lap_time_pro_s": 140.9,
+      "corners": 17,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Length (10.8 km snow/ice) via NamuWiki; pro time anchored to verified Steam Time Attack Group A-R WR 02:20.867 (YouTube qNmfBSt6qtc); high avg speed on frozen lakes explains faster time than Mount Akagi despite +0.8 km length.",
+      "coord_space": "normalized",
+      "reference_image": "art_of_rally/store_07.jpg",
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.09,
+          0.8
+        ],
+        [
+          0.21,
+          0.82
+        ],
+        [
+          0.36,
+          0.83
+        ],
+        [
+          0.5,
+          0.8
+        ],
+        [
+          0.62,
+          0.74
+        ],
+        [
+          0.74,
+          0.77
+        ],
+        [
+          0.84,
+          0.84
+        ],
+        [
+          0.92,
+          0.77
+        ],
+        [
+          0.88,
+          0.65
+        ],
+        [
+          0.77,
+          0.58
+        ],
+        [
+          0.64,
+          0.55
+        ],
+        [
+          0.51,
+          0.58
+        ],
+        [
+          0.4,
+          0.54
+        ],
+        [
+          0.33,
+          0.44
+        ],
+        [
+          0.42,
+          0.36
+        ],
+        [
+          0.57,
+          0.35
+        ],
+        [
+          0.71,
+          0.37
+        ],
+        [
+          0.84,
+          0.34
+        ],
+        [
+          0.9,
+          0.24
+        ],
+        [
+          0.8,
+          0.16
+        ],
+        [
+          0.63,
+          0.14
+        ],
+        [
+          0.45,
+          0.15
+        ],
+        [
+          0.28,
+          0.18
+        ],
+        [
+          0.16,
+          0.25
+        ],
+        [
+          0.1,
+          0.37
+        ],
+        [
+          0.18,
+          0.46
+        ],
+        [
+          0.13,
+          0.57
+        ],
+        [
+          0.09,
+          0.66
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Frozen Lake Flat Right 6",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 7,
+          "name": "Cabin Hairpin Left 2",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 13,
+          "name": "Ice Bend Right 3",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 18,
+          "name": "Tundra Hairpin Left 1",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 24,
+          "name": "Snowbank S-Curves",
+          "severity": "medium",
+          "side": "in"
+        }
+      ],
+      "source_urls": [
+        "https://en.namu.wiki/w/%EC%95%84%ED%8A%B8%20%EC%98%A4%EB%B8%8C%20%EB%9E%A0%EB%A6%AC",
+        "https://www.youtube.com/watch?v=qNmfBSt6qtc"
+      ],
+      "lap_time_label": "2:21 WR – 3:35"
+    },
+    {
+      "id": "aor_germany_hockweiler",
+      "name": "Germany — Hockweiler",
+      "game": "Art of Rally",
+      "game_slug": "art_of_rally",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Point-to-Point Rally Stage",
+      "analogue_tag": "rally-p2p",
+      "inspiration": "Rallye Deutschland vineyard tarmac sprint with Hinkelstein stone-block junctions",
+      "surface": "Tarmac",
+      "direction": "P2P",
+      "closed": false,
+      "est_length_m": 4200,
+      "typical_laps": 1,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 125.0,
+      "lap_time_pro_s": 92.0,
+      "corners": 13,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Length (4.2 km tarmac) via NamuWiki; pro time anchored to verified Steam Time Attack Group A WR 01:31.950 (YouTube DoRFIn7Leu0) and Group 3-R rain WR 01:46.683; avg ~2:05 reflects clean sprint run.",
+      "coord_space": "normalized",
+      "reference_image": "art_of_rally/store_03.jpg",
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.08,
+          0.82
+        ],
+        [
+          0.22,
+          0.79
+        ],
+        [
+          0.38,
+          0.76
+        ],
+        [
+          0.5,
+          0.73
+        ],
+        [
+          0.54,
+          0.61
+        ],
+        [
+          0.44,
+          0.52
+        ],
+        [
+          0.29,
+          0.5
+        ],
+        [
+          0.21,
+          0.41
+        ],
+        [
+          0.28,
+          0.31
+        ],
+        [
+          0.46,
+          0.29
+        ],
+        [
+          0.64,
+          0.27
+        ],
+        [
+          0.77,
+          0.22
+        ],
+        [
+          0.86,
+          0.13
+        ],
+        [
+          0.92,
+          0.22
+        ],
+        [
+          0.87,
+          0.35
+        ],
+        [
+          0.8,
+          0.48
+        ],
+        [
+          0.84,
+          0.62
+        ],
+        [
+          0.9,
+          0.76
+        ],
+        [
+          0.79,
+          0.86
+        ],
+        [
+          0.65,
+          0.84
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "Hinkelstein Left 2",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 7,
+          "name": "Windmill Hairpin Right 1",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 12,
+          "name": "Fast Crest Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 17,
+          "name": "Village Square Right 2",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://en.namu.wiki/w/%EC%95%84%ED%8A%B8%20%EC%98%A4%EB%B8%8C%20%EB%9E%A0%EB%A6%AC",
+        "https://www.youtube.com/watch?v=DoRFIn7Leu0",
+        "https://www.youtube.com/watch?v=NxlEs_32KL0"
+      ],
+      "lap_time_label": "1:32 WR – 2:20"
+    },
+    {
+      "id": "aor_kenya_lake_nakuru",
+      "name": "Kenya — Lake Nakuru",
+      "game": "Art of Rally",
+      "game_slug": "art_of_rally",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Point-to-Point Rally Stage",
+      "analogue_tag": "rally-p2p",
+      "inspiration": "East African Safari Rally high-speed savannah gravel stage",
+      "surface": "Gravel",
+      "direction": "P2P",
+      "closed": false,
+      "est_length_m": 3700,
+      "typical_laps": 1,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 89.1,
+      "lap_time_pro_s": 66.8,
+      "corners": 8,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Group B WR (Morning) 01:06.800 (@proporo1999, YouTube gCx9iQksdbI, Jan 2022, card verified); Reverse Group B 01:08.427 (o79YFgTGvvQ, Aug 2021); Reverse Group 4 WR 01:11.766 (9ZqKFdu0nrA, May 2022); Das Hammer V3 01:15.275 (s3XDt-XMKgI, Sep 2025); Group 2 Top 2% 01:29.1 (35_q81pyYsU, May 2025); career run 01:31.482 (r-GZ-cWj2GM, Jan 2024). NamuWiki omits Kenya km lengths; est_length_m ~3700m estimated from AoR gravel WR pace (54-56 m/s across Kairila 5.2km / Portu Maga 10.9km). Homage Spec polyline (no minimap HUD).",
+      "coord_space": "normalized",
+      "reference_image": "crops_m1/yt/aor_nakuru_grpb.jpg",
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.1,
+          0.84
+        ],
+        [
+          0.16,
+          0.78
+        ],
+        [
+          0.24,
+          0.72
+        ],
+        [
+          0.3,
+          0.63
+        ],
+        [
+          0.37,
+          0.56
+        ],
+        [
+          0.44,
+          0.52
+        ],
+        [
+          0.51,
+          0.49
+        ],
+        [
+          0.57,
+          0.43
+        ],
+        [
+          0.61,
+          0.35
+        ],
+        [
+          0.68,
+          0.29
+        ],
+        [
+          0.75,
+          0.25
+        ],
+        [
+          0.8,
+          0.19
+        ],
+        [
+          0.85,
+          0.16
+        ],
+        [
+          0.9,
+          0.12
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Start Kink",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "Savannah Sweeper",
+          "severity": "fast",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 7,
+          "name": "High-Speed Crest",
+          "severity": "flat",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 9,
+          "name": "Red Shed Bend",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 12,
+          "name": "Finish Rocks",
+          "severity": "fast",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=gCx9iQksdbI",
+        "https://www.youtube.com/watch?v=o79YFgTGvvQ",
+        "https://www.youtube.com/watch?v=9ZqKFdu0nrA",
+        "https://www.youtube.com/watch?v=s3XDt-XMKgI",
+        "https://www.youtube.com/watch?v=35_q81pyYsU",
+        "https://www.youtube.com/watch?v=r-GZ-cWj2GM",
+        "https://en.namu.wiki/w/%EC%95%84%ED%8A%B8%20%EC%98%A4%EB%B8%8C%20%EB%9E%A0%EB%A6%AC",
+        "https://store.steampowered.com/news/app/550320/view/2993191480166772217",
+        "https://www.trueachievements.com/a335179/maximum-attack-achievement"
+      ],
+      "lap_time_label": "1:07 WR – 1:31"
+    },
+    {
+      "id": "aor_sardinia_portu_maga",
+      "name": "Sardinia — Portu Maga",
+      "game": "Art of Rally",
+      "game_slug": "art_of_rally",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Point-to-Point Rally Stage",
+      "analogue_tag": "rally-p2p",
+      "inspiration": "Rally Italia Sardegna endurance pebble/gravel coastal & village stage (10.9 km)",
+      "surface": "Gravel",
+      "direction": "P2P",
+      "closed": false,
+      "est_length_m": 10900,
+      "typical_laps": 1,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 235.0,
+      "lap_time_pro_s": 193.967,
+      "corners": 18,
+      "layout_provenance": "Homage Spec",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Longest verified Sardinia stage on NamuWiki (10.9 km, 'Pebble'/gravel surface; selected over San Gavino Monreale 4.1 km / Group B WR 01:19.798, -8Ta0o21Y0A). Group A WR (Morning) 03:13.967 (193.967s, @proporo1999, YouTube h0N5BlTJEOU, Apr 2021, card verified); Group A Reverse WR 03:14.901 (p7SqCMR0Hus); Group B WR 03:15.434 (p9NbdYmHLT0); Group 3 WR 03:40.715 (jdqMAuJCqqM); Group A player run 03:33.569 (uT390bS0hmE). Homage Spec polyline (no minimap HUD).",
+      "coord_space": "normalized",
+      "reference_image": "crops_m1/yt/aor_portumaga_grpa.jpg",
+      "reference_crop": null,
+      "crop_size": null,
+      "overlay_uv_transform": null,
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.1,
+          0.86
+        ],
+        [
+          0.18,
+          0.82
+        ],
+        [
+          0.22,
+          0.72
+        ],
+        [
+          0.17,
+          0.62
+        ],
+        [
+          0.25,
+          0.54
+        ],
+        [
+          0.36,
+          0.56
+        ],
+        [
+          0.42,
+          0.47
+        ],
+        [
+          0.35,
+          0.37
+        ],
+        [
+          0.43,
+          0.28
+        ],
+        [
+          0.54,
+          0.31
+        ],
+        [
+          0.58,
+          0.42
+        ],
+        [
+          0.66,
+          0.48
+        ],
+        [
+          0.73,
+          0.41
+        ],
+        [
+          0.7,
+          0.3
+        ],
+        [
+          0.78,
+          0.24
+        ],
+        [
+          0.86,
+          0.28
+        ],
+        [
+          0.89,
+          0.19
+        ],
+        [
+          0.92,
+          0.11
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Plains Switchback",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 3,
+          "name": "Village Entry",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 7,
+          "name": "Coastal Cliff",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 11,
+          "name": "Wall Chicane",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 13,
+          "name": "Dune Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 16,
+          "name": "Sea Drop Exit",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=h0N5BlTJEOU",
+        "https://www.youtube.com/watch?v=p7SqCMR0Hus",
+        "https://www.youtube.com/watch?v=p9NbdYmHLT0",
+        "https://www.youtube.com/watch?v=jdqMAuJCqqM",
+        "https://www.youtube.com/watch?v=uT390bS0hmE",
+        "https://www.youtube.com/watch?v=-8Ta0o21Y0A",
+        "https://en.namu.wiki/w/%EC%95%84%ED%8A%B8%20%EC%98%A4%EB%B8%8C%20%EB%9E%A0%EB%A6%AC",
+        "https://art-of-rally.fandom.com/wiki/Sardinia"
+      ],
+      "lap_time_label": "3:14 WR – 4:15"
+    }
+  ]
+}

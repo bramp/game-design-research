@@ -1,0 +1,353 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "generally_2",
+  "game": "GeneRally 2",
+  "era": "Era 4 (2014-2026)",
+  "tracks": [
+    {
+      "id": "gr2_cherry_blossom_gp",
+      "name": "GeneRally 2 Asphalt GP (Store Shot)",
+      "game": "GeneRally 2",
+      "game_slug": "generally_2",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Diorama GP Circuit",
+      "analogue_tag": "onboarding",
+      "inspiration": "Original diorama floating-block circuit (cherry blossom canyon)",
+      "surface": "Tarmac",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 420,
+      "typical_laps": 10,
+      "pit_delta_s": 6.5,
+      "lap_time_avg_s": 13.5,
+      "lap_time_pro_s": 11.8,
+      "corners": 10,
+      "layout_provenance": "Diorama Trace",
+      "timing_provenance": "Class-Adjusted Estimate",
+      "timing_note": "Track name and lap timer not visible in Steam store_01.jpg. Estimated ~11.8s–15.0s scaled from verified GeneRally 2 community screenshots Stadium N (7.66s–8.10s open-wheel), comm_01 (10.45s–10.71s), and Basin Rally (15.05s–17.21s) relative to visible corner density & diorama block size.",
+      "coord_space": "crop_uv",
+      "reference_image": "generally_2/store_01.jpg",
+      "reference_crop": "screenshots/ref_crops/gr2_cherry_blossom_gp.png",
+      "crop_size": [
+        520,
+        292
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.34,
+        0.67
+      ],
+      "points": [
+        [
+          0.65,
+          0.78
+        ],
+        [
+          0.5,
+          0.85
+        ],
+        [
+          0.32,
+          0.85
+        ],
+        [
+          0.25,
+          0.76
+        ],
+        [
+          0.27,
+          0.61
+        ],
+        [
+          0.38,
+          0.49
+        ],
+        [
+          0.38,
+          0.4
+        ],
+        [
+          0.29,
+          0.34
+        ],
+        [
+          0.29,
+          0.26
+        ],
+        [
+          0.38,
+          0.27
+        ],
+        [
+          0.49,
+          0.33
+        ],
+        [
+          0.62,
+          0.24
+        ],
+        [
+          0.69,
+          0.27
+        ],
+        [
+          0.64,
+          0.39
+        ],
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.47,
+          0.62
+        ],
+        [
+          0.55,
+          0.66
+        ],
+        [
+          0.62,
+          0.58
+        ],
+        [
+          0.72,
+          0.57
+        ],
+        [
+          0.75,
+          0.66
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.77,
+          0.79
+        ],
+        [
+          0.7,
+          0.86
+        ],
+        [
+          0.56,
+          0.91
+        ],
+        [
+          0.42,
+          0.92
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 3,
+          "name": "Tower Hairpin",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 5,
+          "name": "West Sweep",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 8,
+          "name": "North-West Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 10,
+          "name": "Village Bend",
+          "severity": "medium",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 12,
+          "name": "Sakura Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 16,
+          "name": "Infield Hairpin",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 7,
+          "idx": 18,
+          "name": "Final Loop",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://store.steampowered.com/app/2104920/GeneRally_2/",
+        "https://store.steampowered.com/news/app/2104920/view/3502140638069868052"
+      ],
+      "lap_time_label": "~11.8s–15.0s (est.)"
+    },
+    {
+      "id": "gr2_stadium_n",
+      "name": "Stadium N",
+      "game": "GeneRally 2",
+      "game_slug": "generally_2",
+      "era": "Era 4 (2014-2026)",
+      "track_type": "Stadium Circuit",
+      "analogue_tag": "oval",
+      "inspiration": "GeneRally 2 community stadium tarmac diorama (open-wheel race HUD)",
+      "surface": "Tarmac",
+      "direction": "CCW",
+      "closed": true,
+      "est_length_m": 260,
+      "typical_laps": 5,
+      "pit_delta_s": 5.5,
+      "lap_time_avg_s": 8.1,
+      "lap_time_pro_s": 7.658,
+      "corners": 6,
+      "layout_provenance": "Diorama Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "Direct in-frame HUD timings from generally_2/comm_10.jpg ('Stadium N', Volta 5/5): JOKER 7.658s, TURBO 7.685s, ACE 7.728s, DOC 7.729s, JET 7.990s, ROCK 8.098s (note player JOG shows 6.236s likely cut/lap-anomaly; median clean AI best ~7.73s). Also compares with Basin Rally (comm_03.jpg: 15.048s fastest lap).",
+      "coord_space": "crop_uv",
+      "reference_image": "generally_2/comm_10.jpg",
+      "reference_crop": "screenshots/ref_crops/gr2_stadium_n.png",
+      "crop_size": [
+        520,
+        292
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.77,
+          0.42
+        ],
+        [
+          0.74,
+          0.16
+        ],
+        [
+          0.6,
+          0.14
+        ],
+        [
+          0.4,
+          0.1
+        ],
+        [
+          0.28,
+          0.13
+        ],
+        [
+          0.26,
+          0.28
+        ],
+        [
+          0.24,
+          0.5
+        ],
+        [
+          0.22,
+          0.72
+        ],
+        [
+          0.26,
+          0.83
+        ],
+        [
+          0.49,
+          0.8
+        ],
+        [
+          0.71,
+          0.76
+        ],
+        [
+          0.8,
+          0.67
+        ],
+        [
+          0.79,
+          0.55
+        ]
+      ],
+      "pit_lane": [
+        [
+          0.28,
+          0.2
+        ],
+        [
+          0.32,
+          0.36
+        ],
+        [
+          0.32,
+          0.54
+        ],
+        [
+          0.3,
+          0.7
+        ]
+      ],
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Turn 1",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 4,
+          "name": "Turn 2",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 8,
+          "name": "Turn 3",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 11,
+          "name": "Turn 4",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://store.steampowered.com/app/2104920/GeneRally_2/",
+        "https://gene-rally2.com/patch-notes/"
+      ],
+      "lap_time_label": "7.7s–8.1s (best)"
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "schema_version": "2.2",
+  "game_slug": "micro_machines_1_and_2",
+  "game": "Micro Machines 1 & 2",
+  "era": "Era 2 (1991-1996)",
+  "tracks": [
+    {
+      "id": "mm1_breakfast_table",
+      "name": "Breakfast Bends (Breakfast Table)",
+      "game": "Micro Machines 1 & 2",
+      "game_slug": "micro_machines_1_and_2",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Tabletop Elimination Loop",
+      "analogue_tag": "elimination",
+      "inspiration": "Micro Machines (1991) Race 1 Breakfast Table biome (Oatmeal in Over-Drive adds milk spill & Toppies box jump)",
+      "surface": "Table / Cereal + Honey / Milk",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 410,
+      "typical_laps": 3,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 16.5,
+      "lap_time_pro_s": 13.8,
+      "corners": 6,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Estimated",
+      "timing_note": "Stitched NES original map traced 1:1 from VGMaps' MicroMachines-Race1-BreakfastBends.png (Camerica/Codemasters 1991, mapped by Ricardo Sallin; NES original release). Corrects old Homage Spec: the northern straight runs dead straight across the woven placemat/toaster tile (no upper waffle chicane dip), and the lone technical chicane is the lower-right honey-drop step-down S-bend (u~0.50-0.75, v~0.80-0.90). Cars face UP at the cereal-O start line (CW, 6 corners). 3-lap Jeep opener (or 8-LED Head-to-Head tug-of-war); Terotrous FAQ maps soft cereal-O barriers, waffles, and honey on Breakfast Bends (while Race 5 Oatmeal in Over-Drive adds spilled milk and Toppies cereal-box jump). Timing estimated against MM2 short-track TT baselines (~13.8-18.5s/lap).",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/NES/MicroMachines-Race1-BreakfastBends.png",
+      "reference_crop": "screenshots/ref_crops/mm1_breakfast_table.png",
+      "crop_size": [
+        520,
+        346
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.132,
+          0.592
+        ],
+        [
+          0.132,
+          0.455
+        ],
+        [
+          0.135,
+          0.32
+        ],
+        [
+          0.168,
+          0.24
+        ],
+        [
+          0.232,
+          0.192
+        ],
+        [
+          0.365,
+          0.19
+        ],
+        [
+          0.505,
+          0.19
+        ],
+        [
+          0.65,
+          0.19
+        ],
+        [
+          0.755,
+          0.195
+        ],
+        [
+          0.822,
+          0.275
+        ],
+        [
+          0.868,
+          0.365
+        ],
+        [
+          0.87,
+          0.51
+        ],
+        [
+          0.865,
+          0.655
+        ],
+        [
+          0.815,
+          0.7349
+        ],
+        [
+          0.745,
+          0.7951
+        ],
+        [
+          0.64,
+          0.8
+        ],
+        [
+          0.562,
+          0.815
+        ],
+        [
+          0.495,
+          0.892
+        ],
+        [
+          0.365,
+          0.9
+        ],
+        [
+          0.235,
+          0.898
+        ],
+        [
+          0.172,
+          0.8251
+        ],
+        [
+          0.135,
+          0.715
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 4,
+          "name": "NW Cereal-O Bank",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 2,
+          "idx": 8,
+          "name": "NE Table Bend",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 13,
+          "name": "SE Diagonal",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 4,
+          "idx": 16,
+          "name": "Honey S-Bend",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 5,
+          "idx": 17,
+          "name": "Lower Trough Exit",
+          "severity": "chicane",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 19,
+          "name": "SW Return",
+          "severity": "medium",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://gamefaqs.gamespot.com/nes/587455-micro-machines/faqs/55994",
+        "https://www.timeextension.com/features/the-making-of-micro-machines-the-best-racer-on-the-nes",
+        "https://www.vgmaps.com/Atlas/NES/MicroMachines-Race1-BreakfastBends.png",
+        "https://www.vgmaps.com/Atlas/NES/index.htm"
+      ],
+      "lap_time_label": "13.8s–18.5s"
+    },
+    {
+      "id": "mm2_ruler_bridge_loop",
+      "name": "Ferry Fiasco (Kitchen Sink Bridge)",
+      "game": "Micro Machines 1 & 2",
+      "game_slug": "micro_machines_1_and_2",
+      "era": "Era 2 (1991-1996)",
+      "track_type": "Shared-Screen Bottleneck",
+      "analogue_tag": "elimination",
+      "inspiration": "Micro Machines 2: Turbo Tournament (1994) Kitchen biome — moving sponge bridge bottleneck over flooded sink",
+      "surface": "Kitchen Counter + Sponge Ferry",
+      "direction": "CW",
+      "closed": true,
+      "est_length_m": 490,
+      "typical_laps": 3,
+      "pit_delta_s": 0.0,
+      "lap_time_avg_s": 19.3,
+      "lap_time_pro_s": 16.607,
+      "corners": 8,
+      "layout_provenance": "Tilemap Trace",
+      "timing_provenance": "Verified Timing",
+      "timing_note": "3-lap Time Trial / Head-to-Head bottleneck (moving sponge platform forces shared-screen elimination chicken). Verified YouTube TT runs: 3-lap best 0:49.820 (16.61s/lap avg, Jan 2026 @six_is_dead9492); earlier 3-lap runs 0:57.70 (Jul 2025) & 0:58.12 (Mar 2025, 19.2–19.4s/lap avg); 1-lap best 0:18.960. Layout traced 1:1 from Maxim's stitched Sega Genesis tilemap on VGMaps.com (cropped to exclude sidebar UI). Note vs. old Homage Spec: the kitchen sink sponge ferry sits across the TOP blue basin (not a side chicane), the bottom return uses TWO sequential bridges—a grey metal tray linking the right counter to the brown chopping board, followed by a white cutting board linking back to the left counter—and the left counter forces an outer-edge squeeze past toast, butter, toaster, cups, and butter knives. Because the static tilemap omits the dynamic S/F grid sprite, sf_idx=0 anchors at the top-left sink approach preserving baseline CW orientation.",
+      "coord_space": "crop_uv",
+      "reference_image": "https://www.vgmaps.com/Atlas/Genesis/MicroMachines2-TurboTournament-FerryFiasco.png",
+      "reference_crop": "screenshots/ref_crops/mm2_ruler_bridge_loop.png",
+      "crop_size": [
+        520,
+        476
+      ],
+      "overlay_uv_transform": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "sf_idx": 0,
+      "sector_splits": [
+        0.33,
+        0.67
+      ],
+      "points": [
+        [
+          0.115,
+          0.095
+        ],
+        [
+          0.215,
+          0.1251
+        ],
+        [
+          0.32,
+          0.145
+        ],
+        [
+          0.45,
+          0.145
+        ],
+        [
+          0.595,
+          0.145
+        ],
+        [
+          0.75,
+          0.138
+        ],
+        [
+          0.875,
+          0.13
+        ],
+        [
+          0.91,
+          0.175
+        ],
+        [
+          0.91,
+          0.255
+        ],
+        [
+          0.865,
+          0.335
+        ],
+        [
+          0.905,
+          0.435
+        ],
+        [
+          0.908,
+          0.5851
+        ],
+        [
+          0.908,
+          0.72
+        ],
+        [
+          0.908,
+          0.84
+        ],
+        [
+          0.892,
+          0.898
+        ],
+        [
+          0.815,
+          0.918
+        ],
+        [
+          0.66,
+          0.918
+        ],
+        [
+          0.52,
+          0.918
+        ],
+        [
+          0.495,
+          0.865
+        ],
+        [
+          0.525,
+          0.8
+        ],
+        [
+          0.495,
+          0.752
+        ],
+        [
+          0.375,
+          0.752
+        ],
+        [
+          0.225,
+          0.752
+        ],
+        [
+          0.155,
+          0.75
+        ],
+        [
+          0.055,
+          0.735
+        ],
+        [
+          0.042,
+          0.64
+        ],
+        [
+          0.042,
+          0.515
+        ],
+        [
+          0.048,
+          0.42
+        ],
+        [
+          0.042,
+          0.34
+        ],
+        [
+          0.048,
+          0.255
+        ],
+        [
+          0.042,
+          0.165
+        ],
+        [
+          0.062,
+          0.098
+        ]
+      ],
+      "pit_lane": null,
+      "shortcut": null,
+      "turn_markers": [
+        {
+          "num": 1,
+          "idx": 2,
+          "name": "Sponge Ferry Crossing",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 2,
+          "idx": 6,
+          "name": "Draining Board Knives",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 3,
+          "idx": 9,
+          "name": "Coffee Cup Weave",
+          "severity": "chicane",
+          "side": "in"
+        },
+        {
+          "num": 4,
+          "idx": 14,
+          "name": "Metal Tray Entry",
+          "severity": "heavy",
+          "side": "out"
+        },
+        {
+          "num": 5,
+          "idx": 19,
+          "name": "Chopping Board S-Arc",
+          "severity": "hairpin",
+          "side": "out"
+        },
+        {
+          "num": 6,
+          "idx": 21,
+          "name": "White Cutting Board",
+          "severity": "fast",
+          "side": "in"
+        },
+        {
+          "num": 7,
+          "idx": 28,
+          "name": "Toaster & Toast Squeeze",
+          "severity": "medium",
+          "side": "out"
+        },
+        {
+          "num": 8,
+          "idx": 31,
+          "name": "Top-Left Corner",
+          "severity": "heavy",
+          "side": "out"
+        }
+      ],
+      "source_urls": [
+        "https://gamefaqs.gamespot.com/pc/197917-micro-machines-2-turbo-tournament/faqs/16129",
+        "https://www.youtube.com/watch?v=jpSpOn8IJC8",
+        "https://www.youtube.com/watch?v=-OKHSE3fxf8",
+        "https://www.youtube.com/watch?v=rAMgFgCweZg",
+        "https://www.vgmaps.com/Atlas/Genesis/index.htm",
+        "https://www.vgmaps.com/Atlas/Genesis/MicroMachines2-TurboTournament-FerryFiasco.png"
+      ],
+      "lap_time_label": "16.6s–19.4s"
+    }
+  ]
+}
