@@ -60,26 +60,70 @@ def optimize_screenshots(
     max_width: int,
     quality: int,
 ) -> int:
-    """Resize/compress screenshots into cached JPEGs for print PDF or EPUB."""
+    """Resize/compress screenshots for print PDF or EPUB while preserving lossless retro PNGs."""
     dst_dir.mkdir(parents=True, exist_ok=True)
     if not src_dir.exists():
         return 0
     count = 0
     for fp in sorted(src_dir.iterdir()):
-        if not fp.is_file() or fp.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp"}:
+        suffix = fp.suffix.lower()
+        if not fp.is_file() or suffix not in {".jpg", ".jpeg", ".png", ".webp"}:
             continue
-        out = dst_dir / f"{fp.stem}.jpg"
         count += 1
-        if out.exists() and out.stat().st_mtime >= fp.stat().st_mtime:
-            continue
-        with Image.open(fp) as im:
-            rgb = im.convert("RGB")
-            w, h = rgb.size
-            if w > max_width:
-                nh = max(1, int(round(h * (max_width / w))))
-                rgb = rgb.resize((max_width, nh), Image.Resampling.LANCZOS)
-            rgb.save(out, "JPEG", quality=quality, optimize=True, progressive=True)
+        if suffix == ".png":
+            out = dst_dir / f"{fp.stem}.png"
+            stale = dst_dir / f"{fp.stem}.jpg"
+            if stale.exists():
+                stale.unlink()
+            if out.exists() and out.stat().st_mtime >= fp.stat().st_mtime:
+                continue
+            with Image.open(fp) as im:
+                w, h = im.size
+                if w > max_width:
+                    nh = max(1, int(round(h * (max_width / w))))
+                    im = im.resize((max_width, nh), Image.Resampling.LANCZOS)
+                im.save(out, "PNG", optimize=True)
+        else:
+            out = dst_dir / f"{fp.stem}.jpg"
+            stale = dst_dir / f"{fp.stem}.png"
+            if stale.exists():
+                stale.unlink()
+            if out.exists() and out.stat().st_mtime >= fp.stat().st_mtime:
+                continue
+            with Image.open(fp) as im:
+                rgb = im.convert("RGB")
+                w, h = rgb.size
+                q = min(84, quality + 10) if w <= 640 else quality
+                if w > max_width:
+                    nh = max(1, int(round(h * (max_width / w))))
+                    rgb = rgb.resize((max_width, nh), Image.Resampling.LANCZOS)
+                rgb.save(out, "JPEG", quality=q, optimize=True, progressive=True)
     return count
+
+
+def optimize_pdf_with_qpdf(pdf_path: Path) -> bool:
+    """Compress PDF object streams and linearize (Fast Web View) via qpdf without losing tags."""
+    qpdf_bin = shutil.which("qpdf")
+    if not qpdf_bin:
+        print("NOTE: qpdf not found on PATH; skipping PDF object-stream compression & linearization.")
+        return False
+    tmp_path = pdf_path.with_suffix(".qpdf.tmp.pdf")
+    cmd = [
+        qpdf_bin,
+        "--object-streams=generate",
+        "--recompress-flate",
+        "--compression-level=9",
+        "--linearize",
+        str(pdf_path),
+        str(tmp_path),
+    ]
+    res = subprocess.run(cmd, capture_output=True, text=True)
+    if res.returncode not in (0, 3):
+        if tmp_path.exists():
+            tmp_path.unlink()
+        raise RuntimeError(f"qpdf failed on {pdf_path} (rc={res.returncode}): {res.stderr[:2000]}")
+    os.replace(tmp_path, pdf_path)
+    return True
 
 
 def render_cover_jpg(
@@ -268,7 +312,7 @@ def main() -> int:
                 "code": mm["code"],
                 "accent": cfg["accent"],
                 "accentSoft": cfg["accent_soft"],
-                "outPng": str(topic_mermaid_dir / f"{mm['hash']}.png"),
+                "outSvg": str(topic_mermaid_dir / f"{mm['hash']}.svg"),
             }
             for mm in mmds
         ]
@@ -286,9 +330,9 @@ def main() -> int:
         shots_pdf_dir = img_pdf_cache / slug
         shots_epub_dir = img_epub_cache / slug
         if not args.skip_pdf:
-            optimize_screenshots(td / "screenshots", shots_pdf_dir, max_width=1300, quality=80)
+            optimize_screenshots(td / "screenshots", shots_pdf_dir, max_width=1100, quality=74)
         if not args.skip_epub:
-            optimize_screenshots(td / "screenshots", shots_epub_dir, max_width=1100, quality=76)
+            optimize_screenshots(td / "screenshots", shots_epub_dir, max_width=960, quality=70)
 
         rec["parsed_chapters"] = parsed_chapters
         rec["total_words"] = total_words
@@ -303,7 +347,7 @@ def main() -> int:
         rec["math_jobs"] = math_jobs
         rec["abstract_paras"] = extract_abstract_paragraphs(td)
 
-    # Phase 3: Render Mermaid PNGs & MathJax SVGs per topic (isolated jobs & metrics files)
+    # Phase 3: Render Mermaid SVGs & MathJax SVGs per topic (isolated jobs & metrics files)
     for rec in topic_records:
         slug = rec["slug"]
         jobs_path = cache_dir / f"render_jobs_{slug}.json"
@@ -392,8 +436,10 @@ def main() -> int:
                 all_errors.append(f"{slug}: Typst compile failed")
                 topic_errs += 1
             else:
+                qpdf_ok = optimize_pdf_with_qpdf(pdf_out)
                 size_mb = pdf_out.stat().st_size / (1024 * 1024)
-                print(f"PDF    -> {pdf_out.relative_to(REPO_ROOT)} ({size_mb:.1f} MB, {dt:.1f}s)")
+                opt_tag = ", qpdf+linearized" if qpdf_ok else ""
+                print(f"PDF    -> {pdf_out.relative_to(REPO_ROOT)} ({size_mb:.1f} MB, {dt:.1f}s{opt_tag})")
                 info["pdf_filename"] = pdf_out.name
                 info["pdf_bytes"] = pdf_out.stat().st_size
                 if args.verify:

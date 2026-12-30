@@ -116,7 +116,7 @@ stateDiagram-v2
         EdgeWarning --> EliminationEvent: "Trailing Car Exits Screen OR Falls Off Track"
     }
 
-    EliminationEvent --> ScoreTransfer: "Trailing Car Explodes; Leader Steals 1 LED"
+    EliminationEvent --> ScoreTransfer: "Trailing Car Explodes — Leader Steals 1 LED"
     ScoreTransfer --> SuddenDeathCheck: "Respawn Pack at Leader Coordinate"
 
     SuddenDeathCheck --> MatchWon: "8–0 Clean Sweep (All LEDs Same Color)"

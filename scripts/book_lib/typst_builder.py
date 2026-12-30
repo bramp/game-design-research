@@ -22,11 +22,44 @@ from .metadata import (
 )
 
 
+_SVG_ROOT_RE = re.compile(r"<svg\b[^>]*>", re.IGNORECASE)
+_SVG_NUM_ATTR_RE = lambda name: re.compile(rf'\b{name}="([0-9]+(?:\.[0-9]+)?)(?:px)?"', re.IGNORECASE)
+_SVG_VIEWBOX_RE = re.compile(r'\bviewBox="([^"]+)"', re.IGNORECASE)
+
+
+def _svg_dimensions(path: Path) -> tuple[float, float] | None:
+    """Extract numeric (width, height) from root <svg> tag attributes or viewBox."""
+    try:
+        head = path.read_text(encoding="utf-8", errors="replace")[:4096]
+        m_root = _SVG_ROOT_RE.search(head)
+        if not m_root:
+            return None
+        tag = m_root.group(0)
+        mw = _SVG_NUM_ATTR_RE("width").search(tag)
+        mh = _SVG_NUM_ATTR_RE("height").search(tag)
+        if mw and mh:
+            w, h = float(mw.group(1)), float(mh.group(1))
+            if w > 0 and h > 0:
+                return w, h
+        mvb = _SVG_VIEWBOX_RE.search(tag)
+        if mvb:
+            parts = [float(p) for p in re.split(r"[\s,]+", mvb.group(1).strip()) if p]
+            if len(parts) == 4 and parts[2] > 0 and parts[3] > 0:
+                return parts[2], parts[3]
+    except Exception:
+        pass
+    return None
+
+
 def _image_dim_arg(path: Path, max_w_in: float, max_h_in: float) -> str:
     """Choose width: 100% or height: X.XXin so images preserve natural aspect ratio without letterboxing."""
     try:
-        with Image.open(path) as im:
-            w, h = im.size
+        dims = _svg_dimensions(path) if path.suffix.lower() == ".svg" else None
+        if dims is not None:
+            w, h = dims
+        else:
+            with Image.open(path) as im:
+                w, h = im.size
         if w > 0 and h > 0:
             scaled_h = max_w_in * (h / w)
             if scaled_h <= max_h_in:
@@ -419,30 +452,51 @@ def _render_blocks(
 
         elif bt == "mermaid":
             h = b["hash"]
-            png_path = mermaid_dir / f"{h}.png"
+            svg_path = mermaid_dir / f"{h}.svg"
             cap = escape_typst(b["caption"])
-            if png_path.exists():
-                rel = rel_typst_path(png_path, book_dir)
-                dim_arg = _image_dim_arg(png_path, 5.28, 5.60)
-                out.append(
-                    f'\n#block(breakable: false, above: 10pt, below: 12pt)[\n'
-                    f'  #figure(\n'
-                    f'    box(width: 100%, stroke: 0.6pt + rgb("#d5dce6"), radius: 4pt, inset: 6pt, fill: white,\n'
-                    f'      align(center, image("{escape_typst_str(rel)}", {dim_arg}))\n'
-                    f'    ),\n'
-                    f'    kind: "diagram",\n'
-                    f'    supplement: [Diagram],\n'
-                    f'    caption: [{cap}],\n'
-                    f'  )\n'
-                    f']\n'
-                )
+            if svg_path.exists():
+                rel = rel_typst_path(svg_path, book_dir)
+                dims = _svg_dimensions(svg_path)
+                is_wide = bool(dims and dims[0] >= 1350 and (dims[0] / dims[1]) >= 1.85)
+                if is_wide:
+                    dim_arg = _image_dim_arg(svg_path, 8.50, 4.90)
+                    out.append(
+                        f'\n#page(flipped: true, margin: (inside: 0.65in, outside: 0.55in, top: 0.68in, bottom: 0.65in))[\n'
+                        f'  #block(breakable: false, above: 6pt, below: 8pt)[\n'
+                        f'    #figure(\n'
+                        f'      box(width: 100%, stroke: 0.6pt + rgb("#d5dce6"), radius: 4pt, inset: 6pt, fill: white,\n'
+                        f'        align(center, image("{escape_typst_str(rel)}", {dim_arg}))\n'
+                        f'      ),\n'
+                        f'      kind: "diagram",\n'
+                        f'      supplement: [Diagram],\n'
+                        f'      caption: [{cap}],\n'
+                        f'    )\n'
+                        f'  ]\n'
+                        f']\n'
+                    )
+                else:
+                    dim_arg = _image_dim_arg(svg_path, 5.28, 7.30)
+                    out.append(
+                        f'\n#block(breakable: false, above: 10pt, below: 12pt)[\n'
+                        f'  #figure(\n'
+                        f'    box(width: 100%, stroke: 0.6pt + rgb("#d5dce6"), radius: 4pt, inset: 6pt, fill: white,\n'
+                        f'      align(center, image("{escape_typst_str(rel)}", {dim_arg}))\n'
+                        f'    ),\n'
+                        f'    kind: "diagram",\n'
+                        f'    supplement: [Diagram],\n'
+                        f'    caption: [{cap}],\n'
+                        f'  )\n'
+                        f']\n'
+                    )
             else:
                 out.append(f'\n#emph[(Diagram omitted: {cap})]\n')
 
         elif bt == "image":
             src = b["src"].split("#", 1)[0]
             fn = Path(src).name
-            opt_path = screenshots_pdf_dir / f"{Path(fn).stem}.jpg"
+            opt_path = screenshots_pdf_dir / f"{Path(fn).stem}.png"
+            if not opt_path.exists():
+                opt_path = screenshots_pdf_dir / f"{Path(fn).stem}.jpg"
             if not opt_path.exists():
                 opt_path = screenshots_pdf_dir / fn
             cap_inlines = b["caption_inlines"]
@@ -804,7 +858,7 @@ Copyright © 2026 {escape_typst(AUTHOR_NAME)}. All rights reserved for original 
 
 #line(length: 100%, stroke: 0.5pt + rgb("#cbd5e1"))
 #v(4pt)
-#strong[Colophon:] First self-published print & digital edition, compiled {escape_typst(compiled_date)}. Trim size 7" × 10" technical monograph (mirrored inner/outer margins). Typeset with Typst v0.15 in #emph[Source Serif 4], #emph[Space Grotesk], and #emph[JetBrains Mono]. Analytical diagrams pre-rendered via Mermaid v11 at ~300 DPI; mathematical equations typeset as vector SVG via MathJax. Cover artwork bespoke to the {escape_typst(SERIES_NAME)} series.
+#strong[Colophon:] First self-published print & digital edition, compiled {escape_typst(compiled_date)}. Trim size 7" × 10" technical monograph (mirrored inner/outer margins). Typeset with Typst v0.15 in #emph[Source Serif 4], #emph[Space Grotesk], and #emph[JetBrains Mono]. Analytical diagrams rendered as vector SVG via Mermaid v11; mathematical equations typeset as vector SVG via MathJax. Cover artwork bespoke to the {escape_typst(SERIES_NAME)} series.
 #set par(justify: true, leading: 0.62em)
 #set text(size: 9.4pt, fill: rgb("#111827"))
 #pagebreak()
@@ -1030,11 +1084,19 @@ Copyright © 2026 {escape_typst(AUTHOR_NAME)}. All rights reserved for original 
                 else ""
             )
             ch_outlined = "false" if (len(p_chapters) == 1 and ch_meta["title"].strip() == ptitle.strip()) else "true"
+            heading_override = (
+                f'  #show heading.where(level: 2): _ => block(above: 0pt, below: 0pt)[\n'
+                f'    #set par(justify: false, leading: 0.45em)\n'
+                f'    #text(font: "Space Grotesk", size: 17.5pt, weight: "bold", fill: rgb("#0f172a"))[{escape_typst(main_ch_title)}]\n'
+                f'  ]\n'
+                if kicker
+                else ""
+            )
             body_parts.append(f"""
 #pagebreak(weak: true)
 #block(above: 0pt, below: 14pt)[
   {kicker_line}
-  #heading(level: 2, outlined: {ch_outlined}, bookmarked: true)[{escape_typst(ch_meta['title'])}] <{lbl}>
+{heading_override}  #heading(level: 2, outlined: {ch_outlined}, bookmarked: true)[{escape_typst(ch_meta['title'])}] <{lbl}>
   #metadata("{escape_typst_str(short_ch)}")<running-ch>
   #v(3pt)
   #text(font: "JetBrains Mono", size: 7.3pt, fill: rgb("#64748b"))[{wc:,} words · ~{rm} min read]

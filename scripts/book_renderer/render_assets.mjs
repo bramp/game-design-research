@@ -1,14 +1,15 @@
 #!/usr/bin/env node
 /**
- * Pre-renders Mermaid v11 diagrams to 3x high-DPI PNGs (via headless Chrome + playwright-core)
- * and LaTeX equations to pure-path self-contained SVGs (via mathjax-full).
+ * Pre-renders Mermaid v11 diagrams to crisp pure-vector SVGs (via headless Chrome + playwright-core
+ * with bundled Space Grotesk font metrics and htmlLabels: false) and LaTeX equations to
+ * pure-path self-contained SVGs (via mathjax-full).
  *
  * Usage:
  *   node scripts/book_renderer/render_assets.mjs --jobs <jobs.json>
  *
  * jobs.json schema:
  * {
- *   "mermaid": [{ "id": "...", "hash": "...", "code": "...", "accent": "#...", "accentSoft": "#...", "outPng": "..." }],
+ *   "mermaid": [{ "id": "...", "hash": "...", "code": "...", "accent": "#...", "accentSoft": "#...", "outSvg": "..." }],
  *   "math":    [{ "hash": "...", "tex": "...", "display": true, "outSvg": "..." }],
  *   "metricsOut": "/path/to/math_metrics.json"
  * }
@@ -112,15 +113,12 @@ function renderMathJobs(mathJobs, metricsOut) {
 
       // Typst's SVG renderer does not reliably inherit CSS currentColor; bake ink color explicitly.
       svgStr = svgStr.replace(/currentColor/g, "#111827");
-      // Check for MathJax merror text
       if (containerHtml.includes("data-mjx-error")) {
         throw new Error(`MathJax TeX error in: ${job.tex.slice(0, 120)}`);
       }
-      // Ensure xmlns attribute exists for standalone XML/SVG parsers (Typst & EPUB).
       if (!/\bxmlns="/.test(svgStr)) {
         svgStr = svgStr.replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ');
       }
-      // Remove CSS style vertical-align inside standalone SVG and keep clean XML
       svgStr = svgStr.replace(/\s+focusable="false"/g, "");
       fs.writeFileSync(job.outSvg, svgStr + "\n", "utf8");
       metrics[job.hash] = {
@@ -143,14 +141,19 @@ function renderMathJobs(mathJobs, metricsOut) {
   return errors;
 }
 
+function loadFontDataUri(fontsDir, filename) {
+  const full = path.join(fontsDir, filename);
+  return fs.readFileSync(full).toString("base64");
+}
+
 async function renderMermaidJobs(mermaidJobs) {
-  const pending = mermaidJobs.filter((j) => !fs.existsSync(j.outPng));
+  const pending = mermaidJobs.filter((j) => !fs.existsSync(j.outSvg));
   if (pending.length === 0) {
     console.log(`Mermaid: all ${mermaidJobs.length} diagrams cached.`);
     return 0;
   }
 
-  console.log(`Mermaid: rendering ${pending.length} / ${mermaidJobs.length} diagrams...`);
+  console.log(`Mermaid: rendering ${pending.length} / ${mermaidJobs.length} SVG diagrams...`);
   const chromePath = findChrome();
   const mermaidScript = path.join(
     __dirname,
@@ -162,6 +165,11 @@ async function renderMermaidJobs(mermaidJobs) {
   if (!fs.existsSync(mermaidScript)) {
     throw new Error(`Missing local Mermaid bundle at ${mermaidScript}. Run npm ci.`);
   }
+
+  const fontsDir = path.resolve(__dirname, "../../assets/fonts");
+  const sgRegular = loadFontDataUri(fontsDir, "SpaceGrotesk-Regular.ttf");
+  const sgMedium = loadFontDataUri(fontsDir, "SpaceGrotesk-Medium.ttf");
+  const sgBold = loadFontDataUri(fontsDir, "SpaceGrotesk-Bold.ttf");
 
   const { chromium } = require("playwright-core");
   const launchOpts = {
@@ -186,8 +194,7 @@ async function renderMermaidJobs(mermaidJobs) {
 
   try {
     const context = await browser.newContext({
-      viewport: { width: 1200, height: 1400 },
-      deviceScaleFactor: 3,
+      viewport: { width: 1600, height: 1400 },
     });
     const page = await context.newPage();
     page.setDefaultTimeout(25000);
@@ -198,24 +205,35 @@ async function renderMermaidJobs(mermaidJobs) {
 <head>
 <meta charset="utf-8">
 <style>
+  @font-face {
+    font-family: "Space Grotesk";
+    src: url("data:font/ttf;base64,${sgRegular}") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Space Grotesk";
+    src: url("data:font/ttf;base64,${sgMedium}") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Space Grotesk";
+    src: url("data:font/ttf;base64,${sgBold}") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+  }
   * { box-sizing: border-box; }
   html, body {
     margin: 0;
     padding: 0;
     background: #ffffff;
     color: #111827;
-    font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+    font-family: "Space Grotesk", "Liberation Sans", sans-serif;
   }
   #stage {
-    display: inline-block;
-    background: #ffffff;
-    padding: 16px 20px;
-    max-width: 1120px;
-  }
-  #stage svg {
     display: block;
-    max-width: 1080px;
-    height: auto !important;
+    background: #ffffff;
   }
 </style>
 </head>
@@ -224,19 +242,23 @@ async function renderMermaidJobs(mermaidJobs) {
       { waitUntil: "domcontentloaded" }
     );
     await page.addScriptTag({ path: mermaidScript });
+    await page.evaluate(async () => {
+      await document.fonts.ready;
+    });
 
     for (let i = 0; i < pending.length; i++) {
       const job = pending[i];
-      fs.mkdirSync(path.dirname(job.outPng), { recursive: true });
+      fs.mkdirSync(path.dirname(job.outSvg), { recursive: true });
       try {
         const res = await page.evaluate(
           async ({ id, code, accent, accentSoft }) => {
+            await document.fonts.ready;
             const stage = document.getElementById("stage");
             stage.innerHTML = "";
             const isXY = code.trimStart().startsWith("xychart-beta");
             const themeVars = {
-              fontFamily: '"Liberation Sans", "DejaVu Sans", Arial, sans-serif',
-              fontSize: "13px",
+              fontFamily: '"Space Grotesk", "Liberation Sans", sans-serif',
+              fontSize: "14px",
               primaryColor: accentSoft || "#eef4f8",
               primaryBorderColor: accent || "#0369a1",
               primaryTextColor: "#111827",
@@ -277,11 +299,33 @@ async function renderMermaidJobs(mermaidJobs) {
               startOnLoad: false,
               securityLevel: "loose",
               theme: "base",
+              htmlLabels: false,
               themeVariables: themeVars,
-              flowchart: { curve: "basis", padding: 14, htmlLabels: true, useMaxWidth: true },
-              sequence: { useMaxWidth: true, diagramMarginX: 20, diagramMarginY: 16, messageMargin: 32 },
-              state: { useMaxWidth: true },
-              xyChart: { width: isXY ? 820 : undefined, height: isXY ? 420 : undefined, showDataLabel: true },
+              flowchart: {
+                curve: "basis",
+                padding: 14,
+                nodeSpacing: 32,
+                rankSpacing: 38,
+                htmlLabels: false,
+                useMaxWidth: false,
+              },
+              class: {
+                htmlLabels: false,
+              },
+              sequence: {
+                useMaxWidth: false,
+                diagramMarginX: 20,
+                diagramMarginY: 16,
+                messageMargin: 32,
+              },
+              state: {
+                useMaxWidth: false,
+              },
+              xyChart: {
+                width: isXY ? 720 : undefined,
+                height: isXY ? 390 : undefined,
+                showDataLabel: false,
+              },
             });
             const renderId = `mmd_${id.replace(/[^a-zA-Z0-9_]/g, "_")}_${Date.now()}`;
             const { svg } = await mermaid.render(renderId, code);
@@ -294,11 +338,71 @@ async function renderMermaidJobs(mermaidJobs) {
             if (/Syntax error in text/i.test(txt) || /mermaid version/i.test(txt)) {
               return { ok: false, error: "Mermaid syntax error rendered: " + txt.slice(0, 120) };
             }
-            // Allow layout to settle and check bbox
-            await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
-            const rect = stage.getBoundingClientRect();
-            // Ensure wide SVG stays crisp within max-width
-            return { ok: true, width: rect.width, height: rect.height };
+            if (svgEl.querySelectorAll("foreignObject").length > 0) {
+              return { ok: false, error: "SVG contains <foreignObject> elements" };
+            }
+
+            // Remove empty temporary scratch groups emitted by Mermaid
+            for (const tmp of svgEl.querySelectorAll(".mermaid-tmp-group")) {
+              if (tmp.children.length === 0 && (tmp.textContent || "").trim() === "") {
+                tmp.remove();
+              }
+            }
+
+            // Ensure edge-label backdrops are fully opaque so arrows never strike through text in Typst/usvg
+            for (const styleEl of svgEl.querySelectorAll("style")) {
+              let css = styleEl.textContent || "";
+              css = css.replace(/(\.edgeLabel\s+rect\s*\{[^}]*?)opacity\s*:\s*0\.5/gi, "$1opacity:1");
+              styleEl.textContent = css;
+            }
+            const fixStyle = document.createElementNS("http://www.w3.org/2000/svg", "style");
+            fixStyle.textContent = `#${renderId} .edgeLabel rect{opacity:1 !important;fill:#ffffff !important;}`;
+            svgEl.appendChild(fixStyle);
+            for (const rect of svgEl.querySelectorAll(".edgeLabel rect")) {
+              rect.setAttribute("opacity", "1");
+              rect.setAttribute("fill", "#ffffff");
+              const inlineStyle = rect.getAttribute("style");
+              if (inlineStyle) {
+                const cleaned = inlineStyle.replace(/opacity\s*:[^;]+;?/gi, "").trim();
+                if (cleaned) {
+                  rect.setAttribute("style", cleaned);
+                } else {
+                  rect.removeAttribute("style");
+                }
+              }
+            }
+
+            // Normalize root <svg> viewBox and explicit numeric width/height
+            let vb = svgEl.getAttribute("viewBox");
+            let vw = 0;
+            let vh = 0;
+            if (vb) {
+              const parts = vb.trim().split(/[\s,]+/).map(Number);
+              if (parts.length === 4 && parts.every(Number.isFinite) && parts[2] > 0 && parts[3] > 0) {
+                vw = parts[2];
+                vh = parts[3];
+              }
+            }
+            if (!(vw >= 20 && vh >= 20)) {
+              const bb = svgEl.getBBox();
+              const pad = 12;
+              const bx = bb.x - pad;
+              const by = bb.y - pad;
+              vw = bb.width + pad * 2;
+              vh = bb.height + pad * 2;
+              svgEl.setAttribute("viewBox", `${bx} ${by} ${vw} ${vh}`);
+            }
+            if (vw < 20 || vh < 20) {
+              return { ok: false, error: `degenerate dimensions ${vw}x${vh}` };
+            }
+
+            svgEl.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+            svgEl.setAttribute("width", String(vw));
+            svgEl.setAttribute("height", String(vh));
+            svgEl.removeAttribute("style");
+
+            const xml = new XMLSerializer().serializeToString(svgEl);
+            return { ok: true, width: vw, height: vh, svg: xml };
           },
           { id: job.id, code: job.code, accent: job.accent, accentSoft: job.accentSoft }
         );
@@ -308,18 +412,7 @@ async function renderMermaidJobs(mermaidJobs) {
           console.error(`ERROR Mermaid [${job.id}]: ${res.error}`);
           continue;
         }
-        if (res.width < 20 || res.height < 20) {
-          errors++;
-          console.error(`ERROR Mermaid [${job.id}]: degenerate dimensions ${res.width}x${res.height}`);
-          continue;
-        }
-        // Handle tall diagrams exceeding viewport height by adjusting viewport dynamically if needed
-        const vp = page.viewportSize();
-        if (Math.ceil(res.height) + 40 > vp.height) {
-          await page.setViewportSize({ width: vp.width, height: Math.min(4000, Math.ceil(res.height) + 60) });
-        }
-        const stageLoc = page.locator("#stage");
-        await stageLoc.screenshot({ path: job.outPng, type: "png", animations: "disabled" });
+        fs.writeFileSync(job.outSvg, res.svg + "\n", "utf8");
         if ((i + 1) % 25 === 0 || i + 1 === pending.length) {
           console.log(`Mermaid: ${i + 1}/${pending.length} rendered`);
         }

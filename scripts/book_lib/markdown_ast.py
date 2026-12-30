@@ -38,6 +38,7 @@ INLINE_TOKEN_RE = re.compile(
     r"|(?P<img_inl>!\[[^\]]*\]\([^)\s]+\))"
     r"|(?P<link>\[[^\[\]\n]*(?:\[[^\[\]\n]*\][^\[\]\n]*)*\]\([^\s\n()]+(?:\([^\s\n()]*\)[^\s\n()]*)*\))"
     r"|(?P<esc_dollar>\\\$)"
+    r"|(?P<esc_star>\\\*)"
     r"|(?P<bold_italic>\*\*\*[^*\n]+?\*\*\*)"
     r"|(?P<bold>\*\*(?:[^*\n]|\*(?!\*))+?\*\*)"
     r"|(?P<italic>(?<!\*)\*(?!\s)(?:[^*\n])+?(?<!\s)\*(?!\*))"
@@ -111,6 +112,8 @@ def parse_inline(text: str) -> list[dict[str, Any]]:
             nodes.append({"type": "math", "tex": tex, "hash": content_hash("I:" + tex)})
         elif kind == "esc_dollar":
             nodes.append({"type": "text", "text": "$"})
+        elif kind == "esc_star":
+            nodes.append({"type": "text", "text": "*"})
         elif kind == "autolink":
             url = raw[1:-1]
             nodes.append({"type": "link", "href": url, "children": [{"type": "text", "text": url}], "raw_url": True})
@@ -144,6 +147,48 @@ def parse_inline(text: str) -> list[dict[str, Any]]:
     if pos < len(text):
         nodes.append({"type": "text", "text": text[pos:]})
     return nodes
+
+
+def _is_outer_italic(text: str) -> bool:
+    """Return True if the entire paragraph is wrapped in a single matching *...* italic span."""
+    s = text.strip()
+    if len(s) < 3 or not s.startswith("*") or not s.endswith("*"):
+        return False
+    if s.startswith("**") or s.endswith("**"):
+        return False
+    if s[1].isspace() or s[-2].isspace():
+        return False
+    inner = s[1:-1]
+    cleaned = re.sub(r"`[^`]+`", "", inner)
+    cleaned = re.sub(r"\\\((?:(?!\\\)).)+\\\)", "", cleaned)
+    cleaned = re.sub(r"(?<!\\)\$(?!\s)[^$\n]*[\\_^=][^$\n]*?(?<!\s)(?<!\\)\$", "", cleaned)
+    cleaned = cleaned.replace(r"\*", "")
+    cleaned = re.sub(r"\*{2,}", "", cleaned)
+    in_it = False
+    for m in re.finditer(r"\*", cleaned):
+        i = m.start()
+        prev_c = cleaned[i - 1] if i > 0 else " "
+        next_c = cleaned[i + 1] if i + 1 < len(cleaned) else " "
+        can_open = (not next_c.isspace()) and (prev_c.isspace() or prev_c in "([{\"'“‘—–-/")
+        can_close = (not prev_c.isspace()) and (next_c.isspace() or next_c in ".,;:!?)]}\"'”’—–-/")
+        if not in_it:
+            if can_open:
+                in_it = True
+            else:
+                return False
+        else:
+            if can_close:
+                in_it = False
+            else:
+                return False
+    return not in_it
+
+
+def parse_paragraph_inline(text: str) -> list[dict[str, Any]]:
+    """Parse paragraph inline markup, handling outer *...* spans that wrap nested bold/italic."""
+    if _is_outer_italic(text):
+        return [{"type": "italic", "children": parse_inline(text.strip()[1:-1])}]
+    return parse_inline(text)
 
 
 def inline_to_plain(nodes: list[dict[str, Any]]) -> str:
@@ -416,7 +461,7 @@ def parse_chapter_markdown(raw_md: str, chapter_file: str) -> dict[str, Any]:
             para_lines.append(nst)
             i += 1
         para_text = " ".join(para_lines)
-        blocks.append({"type": "paragraph", "inlines": parse_inline(para_text)})
+        blocks.append({"type": "paragraph", "inlines": parse_paragraph_inline(para_text)})
 
     word_count = len(re.findall(r"\b\w+\b", cleaned))
     return {

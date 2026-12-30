@@ -133,6 +133,14 @@ figcaption {{
   text-align: left;
   margin-top: 0.35em;
 }}
+.diagram-figure img {{
+  background: #ffffff;
+  padding: 6px;
+  border-radius: 4px;
+}}
+em em, i i, em i, i em {{
+  font-style: normal;
+}}
 .math-display {{
   text-align: center;
   margin: 0.9em 0;
@@ -375,24 +383,28 @@ def build_epub(
                     parts_html.append(f"<pre><code>{html.escape(b['tex'])}</code></pre>")
             elif bt == "mermaid":
                 h = b["hash"]
-                png_path = mermaid_dir / f"{h}.png"
+                svg_path = mermaid_dir / f"{h}.svg"
                 cap = html.escape(b["caption"])
-                if png_path.exists():
-                    ep_name = f"images/mmd_{h}.png"
-                    asset_tracker[ep_name] = (png_path, "image/png")
+                if svg_path.exists():
+                    ep_name = f"images/mmd_{h}.svg"
+                    asset_tracker[ep_name] = (svg_path, "image/svg+xml")
                     parts_html.append(
-                        f'<figure><img src="{ep_name}" alt="{html.escape(b["caption"], quote=True)}"/>'
+                        f'<figure class="diagram-figure"><img src="{ep_name}" alt="{html.escape(b["caption"], quote=True)}"/>'
                         f"<figcaption>Diagram — {cap}</figcaption></figure>"
                     )
             elif bt == "image":
                 src = b["src"].split("#", 1)[0]
                 fn = Path(src).name
-                opt_path = screenshots_epub_dir / f"{Path(fn).stem}.jpg"
+                opt_path = screenshots_epub_dir / f"{Path(fn).stem}.png"
+                if not opt_path.exists():
+                    opt_path = screenshots_epub_dir / f"{Path(fn).stem}.jpg"
                 if not opt_path.exists():
                     opt_path = screenshots_epub_dir / fn
                 if opt_path.exists():
-                    ep_name = f"images/shot_{_slug_id(opt_path.stem)}.jpg"
-                    asset_tracker[ep_name] = (opt_path, "image/jpeg")
+                    ext = opt_path.suffix.lower()
+                    mime = "image/png" if ext == ".png" else "image/jpeg"
+                    ep_name = f"images/shot_{_slug_id(opt_path.stem)}{ext}"
+                    asset_tracker[ep_name] = (opt_path, mime)
                     cap_inner = (
                         _render_inlines(
                             b["caption_inlines"],
@@ -544,7 +556,7 @@ def build_epub(
             parsed = ch_by_file[fn]
             ch_xh = ch_href_map[fn]
             ch_id = f"ch-{ch_global:03d}"
-            kicker, _ = split_chapter_kicker(ch_m["title"])
+            kicker, main_ch_title = split_chapter_kicker(ch_m["title"])
             wc = parsed["word_count"]
             rm = max(1, round(wc / 230))
             seen_in_section: set[str] = set()
@@ -557,7 +569,7 @@ def build_epub(
             kicker_html = f'<p class="kicker">{html.escape(kicker)}</p>' if kicker else ""
             body_inner = (
                 f'<div id="ch-top">{kicker_html}'
-                f'<h1 class="chapter-title">{html.escape(ch_m["title"])}</h1>'
+                f'<h1 class="chapter-title">{html.escape(main_ch_title)}</h1>'
                 f'<p class="ch-meta">{wc:,} words · ~{rm} min read</p></div>\n'
                 + render_blocks(parsed["blocks"], fn, ch_xh, ch_global, seen_in_section, anchor_seq)
             )

@@ -44,13 +44,15 @@ jobs:
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: _books/.cache
-          key: book-cache-${{ runner.os }}-${{ hashFiles('topics/*/chapters/*.md', 'scripts/book_renderer/render_assets.mjs') }}
+          key: book-cache-svg-${{ runner.os }}-${{ hashFiles('topics/*/chapters/*.md', 'scripts/book_renderer/render_assets.mjs') }}
           restore-keys: |
-            book-cache-${{ runner.os }}-
+            book-cache-svg-${{ runner.os }}-
 
-      - name: Install Python and Node book-rendering dependencies
+      - name: Install Python, qpdf, and Node book-rendering dependencies
         run: |
           set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends qpdf
           python3 -m pip install --quiet pillow pypdf
           npm --prefix scripts/book_renderer ci
           touch scripts/book_renderer/node_modules/.installed

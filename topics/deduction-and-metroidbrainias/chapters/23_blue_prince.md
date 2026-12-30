@@ -88,7 +88,7 @@ stateDiagram-v2
     Explore --> DoorDraft: "Steps > 0 & Exits Open"
     Explore --> PrepTomorrow: "Draft Tomorrow Room (Sauna / Mail / Freezer) or Coat Check / Observatory Star"
     PrepTomorrow --> Midnight: "Steps = 0 or Call It a Day"
-    Midnight --> Morning: "Grid & Pockets Reset; Knowledge, Allowance, Stars, Disks & 6 Permanent Additions Persist!"
+    Midnight --> Morning: "Grid & Pockets Reset — Knowledge, Allowance, Stars, Disks & 6 Permanent Additions Persist!"
 ```
 
 ---
