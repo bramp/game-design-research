@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./32_commercial_strategy_and_lane_comparison.md) | [Next →](./34_synthesis_rubric_and_master_bibliography.md)
+[← Topic Index](../README.md) | [← Previous](./32_commercial_strategy_and_lane_comparison.md) | [Next →](./34_modern_track_layout_atlas_and_ideal_track_blueprint.md)
 
 # Chapter 15: Senior PM Strategy Playbook — Choosing Your Lane, Budget Tiers, GTM & Vertical-Slice Specs
 
@@ -393,4 +393,4 @@ flowchart TD
 
 ---
 
-[← Topic Index](../README.md) | [← Previous](./32_commercial_strategy_and_lane_comparison.md) | [Next →](./34_synthesis_rubric_and_master_bibliography.md)
+[← Topic Index](../README.md) | [← Previous](./32_commercial_strategy_and_lane_comparison.md) | [Next →](./34_modern_track_layout_atlas_and_ideal_track_blueprint.md)

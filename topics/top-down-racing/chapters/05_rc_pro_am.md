@@ -153,6 +153,25 @@ Every track relies on **hard-bounded isometric asphalt corridors** flanked by co
 
 Critically, track width leaves **tight lateral tolerances** against four wide isometric vehicle sprites, amplifying a classic 8-bit hardware constraint: the NES Picture Processing Unit (PPU) supports 64 total sprites but caps rendering at **8 sprites per horizontal scanline** ([Nocash NES Specs, n.d.](https://problemkaputt.de/everynes.htm)). When four cars, oil slicks, stars, projectiles, and letters share a horizontal band, Rare's sprite-multiplexing flicker rotates which objects draw each frame. At late-game scrolling speeds, *Hoz* documents that puddles, oil slicks, or crucial bonus letters can **flicker out for critical frames right as the player crosses them**, effectively elevating spatial memorization from a skill bonus into a survival requirement ([Hoz's 8-bit NES Quest, 2019](https://nesquest.blog/2019/07/04/r-c-pro-am/)).
 
+### F1 Broadcast-Style Track Layout Benchmarks
+
+The vector grid below contrasts *R.C. Pro-Am*'s opening **Track 1 ("Simple")** template against **Track 8 ("Curves")**, the mid-game multi-hairpin layout coinciding with the first `NINTENDO` letter-set completion window (Truck to 4-Wheeler). Both silhouettes are now **`Tilemap Trace`** extractions traced directly from Rick N. Bruns' stitched NES maps ([VGMaps NES — Level 1](https://www.vgmaps.com/Atlas/NES/RCPro-Am-Level1.png); [Level 8](https://www.vgmaps.com/Atlas/NES/RCPro-Am-Level8.png); [NES Index](https://www.vgmaps.com/Atlas/NES/index.htm))—*note: these stitched images preserve the NES's 2:1 isometric tile projection rather than an orthographic top-down plan*. Timing retains `Class-Adjusted Estimate` lap bands calibrated from `chessjerk`'s 20:35 `any%` One Loop run (~51 s gross per race including intermissions, ~34–43 s active racing across 4 laps on Track 1) ([GameFAQs / Sulpher, 2007](https://gamefaqs.gamespot.com/nes/587546-rc-pro-am/faqs/19264); [chessjerk, 2026](https://www.youtube.com/watch?v=ELQZpsMMSGE)).
+
+![R.C. Pro-Am (1988) F1 broadcast-style track layout benchmarks comparing Track 1 Simple Starter Loop and Track 8 Curves Multi-Hairpin](../screenshots/f1_grid_05_rc_pro_am.svg)
+*Track Layout Benchmark Grid — R.C. Pro-Am (1988) (`f1_grid_05_rc_pro_am.svg`; `Tilemap Trace` geometry in native NES 2:1 isometric projection, `Class-Adjusted Estimate` timing). Left panel (`Track 1 "Simple"`, CW, 6c): painted yellow arrows confirm clockwise running from the lower-center checkered start/finish strip past `1`–`6`. Right panel (`Track 8 "Curves"`, CW, 8c): exact pixel trace corrects the earlier 10-corner schematic to **8 folded corners**, tracing clockwise from the left checkered line through the west infield bends, far-east bulb, and long NW `PRO-AM` straight.*
+
+| Track | Dir | Corners | Avg Lap | Pro/Fast | Laps | Sec/Corner | Provenance | Analogue / Key Notes |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| **Track 1 ("Simple" Starter Loop)** (`rcpa_track_01.svg`) | CW | 6 | 10.8 s | 8.6 s | 4 | 1.80 s/c | `Tilemap Trace` / `Class-Adjusted Estimate` | `onboarding` · ~260 m est.; 8.6–12.0 s range; NES 2:1 iso projection; template reused on Levels 1/3/9/20/23 |
+| **Track 8 ("Curves" Multi-Hairpin)** (`rcpa_track_hairpin.svg`) | CW | 8 | 14.5 s | 11.6 s | 5 | 1.81 s/c | `Tilemap Trace` / `Class-Adjusted Estimate` | `technical` · ~370 m est.; 11.6–16.0 s range; NES 2:1 iso projection; first `NINTENDO` Truck → 4-Wheeler gate window |
+
+*Individual companion vector cards: [rcpa_track_01.svg](../screenshots/tracks/rcpa_track_01.svg) (Track 1) and the featured Track 8 callout below.*
+
+![R.C. Pro-Am Track 8 Curves Multi-Hairpin individual F1 telemetry card](../screenshots/tracks/rcpa_track_hairpin.svg)
+*Featured Track Callout — Track 8 "Curves" (`rcpa_track_hairpin.svg`; `Tilemap Trace` / `Class-Adjusted Estimate`). Across ~370 m and 5 laps (`1.81 s/c`), the NES isometric tilemap trace confirms 8 alternating bends rather than 10, linking the tight western hairpins across a long back straight to the far-east bulb—demonstrating how alternating-handedness hairpins convert tight NES corridors and oil slicks into precision rhythm gates ([VGMaps NES Level 8](https://www.vgmaps.com/Atlas/NES/RCPro-Am-Level8.png); [StrategyWiki Tracks, 2015](https://strategywiki.org/wiki/R.C._Pro-Am/Tracks); [Hoz's 8-bit NES Quest, 2019](https://nesquest.blog/2019/07/04/r-c-pro-am/)).*
+
+For cross-era comparisons against modern isometric and technical hairpin circuits—plus an interactive side-by-side comparator in `tracks.html`—see [Chapter 16](./34_modern_track_layout_atlas_and_ideal_track_blueprint.md).
+
 ---
 
 ## 5. Vehicle Roster, Handling Physics & Control Feel
@@ -346,6 +365,9 @@ For a Senior Product Manager greenlighting a modern isometric or top-down arcade
 34. chessjerk (2026). *NES R.C. Pro-Am Speedrun (Nintendo%) 4:48* [YouTube video]. https://www.youtube.com/watch?v=3OKVzVGQ-kk
 35. chessjerk (2026). *NES R.C. Pro-Am Speedrun (any% One Loop) 20:35* [YouTube video]. https://www.youtube.com/watch?v=ELQZpsMMSGE
 36. chessjerk (2025). *NES R.C. Pro-Am Speedrun (rageless%) 22:17* [YouTube video]. https://www.youtube.com/watch?v=OlJ70VFEsZE
+37. VGMaps NES — *R.C. Pro-Am* Level 1 stitched isometric map (Rick N. Bruns): https://www.vgmaps.com/Atlas/NES/RCPro-Am-Level1.png
+38. VGMaps NES — *R.C. Pro-Am* Level 8 stitched isometric map (Rick N. Bruns): https://www.vgmaps.com/Atlas/NES/RCPro-Am-Level8.png
+39. VGMaps NES Index: https://www.vgmaps.com/Atlas/NES/index.htm
 
 ---
 

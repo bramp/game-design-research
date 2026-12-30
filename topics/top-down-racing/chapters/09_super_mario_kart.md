@@ -138,6 +138,26 @@ Technically, every course is a single **1024×1024 pixel flat affine plane** com
 2. **Destructible environmental state**: Knocking down *Ghost Valley*'s wooden edge blocks or *Vanilla Lake*'s ice blocks permanently alters the track topology for the remainder of the race, escalating risk on Laps 3–5.
 3. **Simulated verticality**: *Mario Circuit 2*'s ramp flings sprites upward over a pre-rendered intersection, using shadow offsets and discrete sprite scaling to *imply* an overpass across a flat bitmap.
 
+### F1 Broadcast-Style Track Layout Benchmarks
+
+The grid below flanks *Super Mario Kart*'s entire difficulty arc inside a single Mode 7 plane: **Mario Circuit 1** (Mushroom Cup opener, onboarding gold standard) beside **Rainbow Road** (Special Cup finale, zero-rail gauntlet). Both track shapes are now **`Tilemap Trace`** extractions traced directly from stitched SNES maps ([VGMaps SNES — MC1](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-MarioCircuit1.png); [Rainbow Road](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-RainbowRoad.png); [SNES Index](https://www.vgmaps.com/Atlas/SuperNES/index.htm)), paired with **`Verified Timing`** anchored to December 2026 `mkwrs.com` 100cc Time Trial world records ([Mario Kart World Records, 2026](https://mkwrs.com/smk/); [Super Mario Wiki — MC1](https://www.mariowiki.com/Mario_Circuit_1); [Super Mario Wiki — Rainbow Road](https://www.mariowiki.com/Rainbow_Road_(Super_Mario_Kart)); [Ramp](https://www.mariowiki.com/Ramp)). Note that the local screenshot `super_mario_kart_yt_AlAmXXNz5ac.jpg` in Section 9 depicts *Mario Circuit 3*, not *Mario Circuit 1*.
+
+![Super Mario Kart (1992) F1 broadcast-style track layout benchmarks comparing Mario Circuit 1 and Rainbow Road](../screenshots/f1_grid_09_super_mario_kart.svg)
+*Track Layout Benchmark Grid — Super Mario Kart (1992) (`f1_grid_09_super_mario_kart.svg`; `Tilemap Trace` geometry from SNES maps, `Verified Timing` from `mkwrs.com`). Left panel (`Mario Circuit 1`, CCW, 5c): traced from the stitched SNES map confirming the grid below the right-hand checkered line, straight NW backstretch, and the dashed green **inner sand shortcut cutting across Turn 4's sharp right apex**. Right panel (`Rainbow Road`, CW, 8c): verified grid heading north on the left straight, taller central S-bend, yellow beveled hop ramps, and a bottom **twin-lane split fork** around a rectangular void gap (south open lane vs. north `?`-panel lane in dashed green).*
+
+| Track | Dir | Corners | Avg Lap | Pro/Fast | Laps | Sec/Corner | Provenance | Analogue / Key Notes |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| **Mario Circuit 1** (`smk_mario_circuit_1.svg`) | CCW | 5 | 13.6 s | 10.79 s | 5 | 2.72 s/c | `Tilemap Trace` / `Verified Timing` | `onboarding` · ~340 m est.; inner T4 sand cut; NTSC 100cc WR `0'55"87` / Flap `0'10"79`; PAL `0'57"90` / `0'11"22` |
+| **Rainbow Road** (`smk_rainbow_road.svg`) | CW | 8 | 20.8 s | 16.47 s | 5 | 2.60 s/c | `Tilemap Trace` / `Verified Timing` | `zero-rail` · ~490 m est.; twin-lane void fork; NTSC 100cc WR `1'23"29` / Flap `0'16"47`; PAL `1'26"36` / `0'17"06` |
+
+![Super Mario Kart Mario Circuit 1 individual F1 telemetry card](../screenshots/tracks/smk_mario_circuit_1.svg)
+*Featured Track Callout 1 — Mario Circuit 1 (`smk_mario_circuit_1.svg`; `Tilemap Trace` / `Verified Timing`). Five corners spread across ~340 m yield an unhurried `2.72 s/c` rhythm (balanced `S1` 4.5 s / `S2` 4.6 s / `S3` 4.5 s splits): the straight NW backstretch runs cleanly from T1 to T2, while the Mushroom sand shortcut slices directly inside **T4's sharp right apex** rather than the outer SW verge ([VGMaps SNES MC1](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-MarioCircuit1.png); [Super Mario Wiki](https://www.mariowiki.com/Mario_Circuit_1)).*
+
+![Super Mario Kart Rainbow Road individual F1 telemetry card](../screenshots/tracks/smk_rainbow_road.svg)
+*Featured Track Callout 2 — Rainbow Road (`smk_rainbow_road.svg`; `Tilemap Trace` / `Verified Timing`). Traced with 37 control points across ~490 m (`2.60 s/c`), every 90° unguarded bend and the bottom **twin-lane split fork around the rectangular void** now match the SNES ROM tiles pixel-for-pixel—confirming yellow beveled strips act as hop/jump ramps and explaining why casual-GP vs. WR pace spreads ~4.3 s/lap (`20.8 s` vs. `16.47 s`) once Star Thwomp dodges and Lakitu rescues enter the mix ([VGMaps SNES Rainbow Road](https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-RainbowRoad.png); [Mario Kart World Records, 2026](https://mkwrs.com/smk/); [Super Luigi Bros., 2010](https://superluigibros.com/super-mario-kart/)).*
+
+For cross-era comparisons against modern onboarding circuits and zero-rail finales—plus an interactive side-by-side comparator in `tracks.html`—see [Chapter 16](./34_modern_track_layout_atlas_and_ideal_track_blueprint.md).
+
 ---
 
 ## 5. Vehicle Roster, Handling Physics & Control Feel
@@ -319,6 +339,13 @@ For contemporary product leaders building arcade, party, or top-down/chase hybri
 24. RetroGame.Stream — *Super Mario Kart - SNES 150cc Grand Prix All Courses - No Commentary Playthrough* (YouTube, oEmbed verified): https://www.youtube.com/watch?v=_s4LJqoYAvI
 25. TASVideosChannel — *[TAS] SNES Super Mario Kart by cstrakm in 21:27.02* (YouTube, oEmbed verified): https://www.youtube.com/watch?v=ybb0Yjrebmk
 26. Ben's Gameplay Hoard — *Super Mario Kart - All Cups 100cc - No Commentary - SNES - Nintendo Switch Online - Longplay* (YouTube, oEmbed verified): https://www.youtube.com/watch?v=7LskINepCc8
+27. Mario Kart World Records (`mkwrs.com`) — *Super Mario Kart* 100cc Time Trial World Records (Dec. 2026 NTSC/PAL 5-lap & Flap baselines): https://mkwrs.com/smk/
+28. Super Mario Wiki — *SNES Mario Circuit 1*: https://www.mariowiki.com/SNES_Mario_Circuit_1
+29. Super Mario Wiki — *Rainbow Road (Super Mario Kart)*: https://www.mariowiki.com/Rainbow_Road_(Super_Mario_Kart)
+30. VGMaps SNES — *Super Mario Kart* *Mario Circuit 1* stitched map: https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-MushroomCup-MarioCircuit1.png
+31. VGMaps SNES — *Super Mario Kart* *Rainbow Road* stitched map: https://www.vgmaps.com/Atlas/SuperNES/SuperMarioKart-SpecialCup-RainbowRoad.png
+32. VGMaps SNES Index: https://www.vgmaps.com/Atlas/SuperNES/index.htm
+33. Super Mario Wiki — *Mario Circuit 1* & *Ramp*: https://www.mariowiki.com/Mario_Circuit_1 | https://www.mariowiki.com/Ramp
 
 ---
 

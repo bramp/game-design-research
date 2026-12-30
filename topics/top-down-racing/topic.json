@@ -4,11 +4,11 @@
   "title": "The Architecture of Top-Down, Isometric & Arcade Racing Games (1974–2026)",
   "subtitle": "Historical Lineage, Handling & Camera Engineering, Walkthrough-Grounded Case Studies, Multiplayer & UGC Systems, and Platform-Agnostic Commercial Product Strategy",
   "output_stem": "top_down_racing_thesis",
-  "compiled_date": "2026-12-28",
+  "compiled_date": "2026-12-30",
   "coverage_window": "1974–2026",
   "surveyed_games": 60,
   "deep_dive_games": 18,
-  "unique_sources": 1284,
+  "unique_sources": 1400,
   "parts": [
     {
       "id": "part-i",
@@ -280,6 +280,13 @@
           "min_words": 4000,
           "min_urls": 16,
           "min_images": 0
+        },
+        {
+          "file": "34_modern_track_layout_atlas_and_ideal_track_blueprint.md",
+          "title": "Chapter 16: Cross-Game Track Layout Synthesis, Lap-Time Telemetry & The Ideal Track Blueprint",
+          "min_words": 4500,
+          "min_urls": 25,
+          "min_images": 4
         }
       ]
     },
@@ -288,7 +295,7 @@
       "title": "Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography",
       "chapters": [
         {
-          "file": "34_synthesis_rubric_and_master_bibliography.md",
+          "file": "35_synthesis_rubric_and_master_bibliography.md",
           "title": "Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography",
           "min_words": 2500,
           "min_urls": 200,

@@ -123,6 +123,23 @@ Elevation ramps are both *Rock n' Roll Racing*'s signature visual differentiator
 
 While Division A recycles the same planet's track roster from Division B with tougher opponents—a core source of mid-game repetition noted by *Sega-16* and *Super Gamer* ([Sega-16, 2008](https://www.sega-16.com/2008/10/rock-n-roll-racing/); [Wikipedia, 2026](https://en.wikipedia.org/wiki/Rock_n%27_Roll_Racing))—the **Mega Drive/Genesis (1994)** port added extra track layout variations absent from the SNES and GBA builds ([World-of-Longplays GBA Notes, 2021](https://www.youtube.com/watch?v=r-3MDGTk6DU)). Twenty-seven years later, Digital Eclipse's **2021 *Definitive Edition*** pushed this modular generator further, expanding track combinations to **384 variations** alongside atmospheric **snow and rain** visual effects ([PlayStation.Blog, 2021](https://blog.playstation.com/2021/02/19/blizzard-arcade-collection-arrives-today-on-ps4-and-ps5/)).
 
+### F1 Broadcast-Style Track Layout Benchmarks
+
+![Rock n' Roll Racing (1993) — F1 Broadcast-Style Track Layout Benchmarks](../screenshots/f1_grid_10_rock_n_roll_racing.svg)
+
+*Figure 4.1 — Two-panel F1 broadcast-style benchmark comparing **Chem VI — Track 1 (Divisions B & A)** (left, **4 corners, `CW`**) against Planet 2's **Drakonis — Track 3 (Divisions B & A)** (right, **6 corners, `CW`**, the sole Drakonis map featuring the red turbo warp arrow). Both panels are now cyan **`Tilemap Trace`** extractions traced directly from the SNES orthographic in-game minimaps ([VGMaps SNES — In-Game Maps](https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-Tracks(In-GameMaps).png); [Chem VI Track 1](https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-ChemVI-DivisionsB&A-Track1.png); [Drakonis Track 3](https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-Drakonis-DivisionsB&A-Track3.png)), correcting the earlier `CCW` 6-corner / 8-corner `Homage Spec` schematics (the official red start arrow points **left** across S/F, making both **`CW`**). Timing retains **`EST.`** labels because Rock n' Roll Racing (1993) omits an in-game race clock ([Manuals.plus Archive](https://manuals.plus/m/f4392ab7436cde4e3b5b722152d2acccff05977e751de081f70812dcb9cd429a); [StrategyWiki — Walkthrough, 2026](https://strategywiki.org/wiki/Rock_N%27_Roll_Racing/Walkthrough); [GameFAQs — Korasoff, 2002](https://gamefaqs.gamespot.com/snes/588623-rock-n-roll-racing/faqs/17521)).*
+
+| Benchmark Track | ID · Provenance (Layout / Timing) | Direction · Surface | Corners (`s/c`) | Format · Est. Length | Avg Lap / Range | Key Spatial Features |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| **Chem VI — Track 1 (Divisions B & A)** | `rnrr_chem_vi_01` · `Tilemap Trace` / `Estimated` | CW · Metal / Industrial Grating | 4 (`4.75s/c`) | 4L · `~460 m` | `19.0s` / `~15.5s–22.0s (est.)` | Pure 4-corner rounded square from in-game map; zero hazards; wide opener |
+| **Drakonis — Track 3 (Divisions B & A)** | `rnrr_drakonis_jump` · `Tilemap Trace` / `Estimated` | CW · Alien Stone / Green Slime | 6 (`3.75s/c`) | 4L · `~560 m` | `22.5s` / `~18.5s–26.0s (est.)` | L-stepped 6-corner loop; red turbo warp arrow, green slime, stepped ramps (no void shortcut polyline) |
+
+![Drakonis — Track 3 Individual Vector Card](../screenshots/tracks/rnrr_drakonis_jump.svg)
+
+*Figure 4.2 — Featured individual telemetry card for **Drakonis — Track 3 (Divisions B & A)** (`rnrr_drakonis_jump`, `Tilemap Trace` / `Estimated`), showing balanced `S1/S2/S3` splits and six crisp 90° isometric turns (`3.75s/c`) traced directly from the SNES orthographic map panel—removing the earlier speculative void-shortcut line. Companion card for **Chem VI — Track 1** (`rnrr_chem_vi_01.svg`) sits in `../screenshots/tracks/`.*
+
+For cross-era lap-time telemetry, provenance definitions, and synthesis into a reusable design target, see [Chapter 16](./34_modern_track_layout_atlas_and_ideal_track_blueprint.md) and the interactive comparator in `tracks.html`.
+
 ---
 
 ## 5. Vehicle Roster, Handling Physics & Control Feel
@@ -328,6 +345,10 @@ For a Senior PM greenlighting an isometric or top-down combat racer in 2026, *Ro
 34. YouTube (oEmbed `200 OK`) — World-of-Longplays, *Game Boy Advance Longplay \[284\] Rock N Roll Racing (US)*: https://www.youtube.com/watch?v=r-3MDGTk6DU
 35. YouTube (oEmbed `200 OK`) — VideoGameObsession, *Rock 'N Roll Racing: Definitive Edtn-ChemVI , 8 Tracks \[Blizzard Arcade Collection\] PS4 CD Music*: https://www.youtube.com/watch?v=r7DGvBFxYVM
 36. YouTube (oEmbed `200 OK`) — Old School Fighting Games, *Jogando Rock N' Roll Racing Definitive Edition \[Nível Warrior\] Quinto Planeta - N.H.O.*: https://www.youtube.com/watch?v=YE3YXyYQabE
+37. Manuals.plus Archive — *Rock n' Roll Racing* Instruction Manual (reference cited in `tracks/rock_n_roll_racing.json` for *Chem VI*): https://manuals.plus/m/f4392ab7436cde4e3b5b722152d2acccff05977e751de081f70812dcb9cd429a
+38. VGMaps SNES — *Rock n' Roll Racing* In-Game Orthographic Maps: https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-Tracks(In-GameMaps).png
+39. VGMaps SNES — *Chem VI — Track 1 (Divisions B & A)*: https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-ChemVI-DivisionsB&A-Track1.png
+40. VGMaps SNES — *Drakonis — Track 3 (Divisions B & A)*: https://www.vgmaps.com/Atlas/SuperNES/RockN%27RollRacing-Drakonis-DivisionsB&A-Track3.png
 
 ---
 

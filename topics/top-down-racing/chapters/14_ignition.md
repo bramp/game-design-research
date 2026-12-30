@@ -159,6 +159,22 @@ What separated *Ignition*'s seven tracks from flat 2D sprite racers was **functi
 
 *Correction note on common genre conflations*: Unlike later arcade kart racers, *Ignition*'s documented track roster contains **no subway cars and no rocket launches**, and its sixth track is **Cape Thor (Iceland)**—not Florida's Cape Canaveral—ending with the nighttime **Tokyo Bullet** expressway.
 
+### F1 Broadcast-Style Track Layout Benchmarks
+
+![Ignition (1997) — Moosejaw Falls Layout & Shortcut Profile](../screenshots/f1_grid_14_ignition.svg)
+
+*Figure 4.1 — Single-circuit F1 broadcast-style hero profile for **Moosejaw Falls** paired with a four-card spatial rationale panel ("Why Ignition Works Spatially": High-Angle Chase Visibility, Dashed Green Shortcut Risk, Longer 32s–36s Lap Cadence, and Provenance Honesty). Notice the dual provenance split: a purple **`Homage Spec`** pill marks the stylized CCW circuit geometry (`8` turn markers plus the dashed green `ALT/CUT` line from T7 to the start/finish straight), while a green **`VERIFIED`** badge flags **`Verified Timing`** (`31.470s` best lap / `32.013s` average over a `1:36.040` three-lap run by Firen; corroborated by Steam capture `ignition_01.jpg` showing `LAP TIME 00:31:82`) ([Firen Run `JJiHijmZDy0`](https://www.youtube.com/watch?v=JJiHijmZDy0); [Firen Companion `M622gviQ7w8`](https://youtu.be/M622gviQ7w8); [WaltekGkay Speedrun, 2026](https://www.youtube.com/watch?v=giRPMDFWoa4)).*
+
+| Benchmark Track | ID · Provenance (Layout / Timing) | Direction · Surface | Corners (`s/c`) | Format · Est. Length | Avg Lap / Best (Band) | Key Spatial Features |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| **Moosejaw Falls** | `ign_moosejaw_ravine` · `Homage Spec` / `Verified Timing` | CCW · Wet Dirt / Timber Bridge / Rain | 8 (`4.00s/c`) | 3L · `~920 m` | `32.01s` / **`31.47s`** (`31.5s–36.0s`) | Broken trestle chasm jump, locomotive crossing, tractor-guarded late-lap cut (`~2.0–3.0s` est. save) |
+
+![Moosejaw Falls Individual Vector Card](../screenshots/tracks/ign_moosejaw_ravine.svg)
+
+*Figure 4.2 — Featured individual telemetry card for **Moosejaw Falls** (`ign_moosejaw_ravine`, `Homage Spec` / `Verified Timing`: `31.47s` best / `32.01s` avg). Balanced `S1 10.6s / S2 10.9s / S3 10.6s` splits (`33% / 34% / 33%`; rounding totals `32.1s` vs. `32.01s` avg) sustain multi-set-piece storytelling across a `~1:36` three-lap sprint—moving from T2 Train Crossing Bend into the T4 Broken Bridge Approach and T5 Trestle Chasm Jump before confronting the T7 Tractor Shortcut Fork, where clipping the tractor or cliff triggers an instant respawn penalty.*
+
+For cross-era lap-time telemetry, provenance definitions, and synthesis into a reusable design target, see [Chapter 16](./34_modern_track_layout_atlas_and_ideal_track_blueprint.md) and the interactive comparator in `tracks.html`.
+
 ---
 
 ## 5. Vehicle Roster, Handling Physics & Control Feel
@@ -335,6 +351,8 @@ For modern AA/indie racing studios targeting PC, Steam Deck, console couch-play,
 35. WaltekGkay (2026). *Ignition (PC/DOS) Novice NG+ Speedrun in 11:51* [YouTube]. https://www.youtube.com/watch?v=giRPMDFWoa4
 36. RetroGamer. biz (2011). *Ignition (1997, Unique Development Studios)* [YouTube]. https://www.youtube.com/watch?v=F3DAkHLrJb0
 37. applemctom (2012). *UDS: DEFUNCT GAME DEVELOPERS in 5 GAMES, PT. 168* [YouTube]. https://www.youtube.com/watch?v=hgT3h1KRSYs
+38. Firen (YouTube). *Ignition — Moosejaw Falls 3-Lap Run (1:36.040 total / 31.470s best lap)*: https://www.youtube.com/watch?v=JJiHijmZDy0
+39. Firen (YouTube). *Ignition — Moosejaw Falls Companion Video Reference*: https://youtu.be/M622gviQ7w8
 
 ---
 

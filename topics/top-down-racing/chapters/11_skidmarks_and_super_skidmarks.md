@@ -154,6 +154,23 @@ Source basis: ([Amiga Reviews — Skidmarks](https://amigareviews.leveluphost.co
 4. **The Beach Hairpin Archetype (Pixel-Observed):** In `super_skidmarks_yt_2ZXpvhXPpd4.jpg`, Acid's spatial clarity shines in a single frame: a wide asphalt **180-degree beach hairpin** wrapped in high-contrast **red-and-white rumble curbing** separates the playable gray roadbed from warm golden sand, dotted with dark concrete blocks, palm trees, beach towels, blue ocean surf, and a lifeguard tower. Crucially, the sweeping **dark tire skidmarks** painted across the apex telegraph the exact braking/entry cone and oversteer exit arc more intuitively than any modern glowing racing line.
 5. **Reverse-Direction Value Multiplier:** By permitting every circuit to be driven forward *or* backward—an early adoption of route mirroring in overhead racers—Acid doubled perceived circuit volume from 24 to **48 distinct corner sequences** with near-zero extra bitmap disk cost ([Amiga Reviews — Super Skidmarks](https://www.amigareviews.leveluphost.com/superskd.htm)).
 
+### F1 Broadcast-Style Track Layout Benchmarks
+
+![Skidmarks & Super Skidmarks (1993–1995) — F1 Broadcast-Style Track Layout Benchmarks](../screenshots/f1_grid_11_skidmarks_and_super_skidmarks.svg)
+
+*Figure 4.1 — Two-panel F1 broadcast-style benchmark comparing **Track Disk 3 — Figure-8 Crossover** (left, 6 numbered turn markers intersecting at a flat level X-crossing marked `1`) against **Beach & Dirt Bowl (Cow/Caravan)** (right, 7 numbered turn markers). Both cards carry purple **`Homage Spec`** pills—stylized quadratic B-spline reconstructions rather than 1:1 disk extracts, as canonical individual track names are unpublished—and **`EST.`** pacing anchored to Super Skidmarks' verified 4-lap Match Race default ([EAB Super League Thread](https://eab.abime.net/showthread.php?t=122583); [Amiga Reviews — Super Skidmarks](https://www.amigareviews.leveluphost.com/superskd.htm); [Hall of Light, 2026](https://amiga.abime.net/games/view/super-skidmarks)).*
+
+| Benchmark Track | ID · Provenance (Layout / Timing) | Direction · Surface | Corners (`s/c`) | Format · Est. Length | Avg Lap / Range | Key Spatial Features |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| **Track Disk 3 — Figure-8 Crossover** | `skid_banked_figure8` · `Homage Spec` / `Estimated` | Figure-8 · Asphalt + Banking (Persistent Skids) | 6 (`2.42s/c`) | 4L · `~420 m` | `14.5s` / `~11.5s–17.5s (est.)` | Level X-intersection (no overpass bridge); banked drift bowls |
+| **Beach & Dirt Bowl (Cow/Caravan)** | `skid_cow_bowl` · `Homage Spec` / `Estimated` | CCW · Tarmac Hairpin / Sand / Dirt Humps | 7 (`~2.3s/c`) | 4L · `~470 m` | `16.0s` / `~13.0s–19.0s (est.)` | Red/white-curbed 180° beach hairpin (`super_skidmarks_yt_2ZXpvhXPpd4.jpg`); towed caravans add `~1.5–2.5s/lap` |
+
+![Track Disk 3 — Figure-8 Crossover Individual Vector Card](../screenshots/tracks/skid_banked_figure8.svg)
+
+*Figure 4.2 — Featured individual telemetry card for **Track Disk 3 — Figure-8 Crossover** (`skid_banked_figure8`, `Homage Spec` / `Estimated`). Crucially, Turn 1 is a **level X-intersection with no overpass bridge**, converting lap differentials into zero-damage T-bone lottery chaos inside a tight `4L` (`~46–70s` total) race. Sector splits run `S1 4.9s / S2 4.9s / S3 4.6s` (`34% / 34% / 32%`; rounding yields `14.4s` vs. `14.5s` avg) across banked fast arcs (T2, T5) and drift bowls (T3, T6). A companion card for **Beach & Dirt Bowl (Cow/Caravan)** is stored at `skid_cow_bowl.svg` inside `../screenshots/tracks/`.*
+
+For cross-era lap-time telemetry, provenance definitions, and synthesis into a reusable design target, see [Chapter 16](./34_modern_track_layout_atlas_and_ideal_track_blueprint.md) and the interactive comparator in `tracks.html`.
+
 ---
 
 ## 5. Vehicle Roster, Handling Physics & Control Feel
@@ -361,6 +378,7 @@ For a Senior Product Manager greenlighting a modern isometric or top-down arcade
 26. Retro Hawk (YouTube, oEmbed `200 OK`). *Super Skidmarks (1995) - Commodore Amiga CD32*. [https://www.youtube.com/watch?v=MS-QLG5SkPE](https://www.youtube.com/watch?v=MS-QLG5SkPE)
 27. Ice Breaker (YouTube, oEmbed `200 OK`). *Ultimate Super Skidmarks for the Commodore Amiga CD32*. [https://www.youtube.com/watch?v=2C5vvt6YgMY](https://www.youtube.com/watch?v=2C5vvt6YgMY)
 28. Apple App Store (2026). *SKIDZ — Retro Top-Down Racing* (courses licensed with permission of Simon Armstrong, Acid Software). [https://apps.apple.com/ga/app/skidz-retro-top-down-racing/id6835037940](https://apps.apple.com/ga/app/skidz-retro-top-down-racing/id6835037940)
+29. English Amiga Board (EAB) — *Super Skidmarks Super League Thread* (confirms 4-lap default Match Race format): [https://eab.abime.net/showthread.php?t=122583](https://eab.abime.net/showthread.php?t=122583)
 
 ---
 

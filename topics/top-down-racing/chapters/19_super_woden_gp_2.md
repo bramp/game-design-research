@@ -102,6 +102,46 @@ Spatially, the single biggest leap from *Super Woden GP* (2021) to *Super Woden 
 
 Environmental storytelling punches far above the `1 GB` footprint. Tracks combine crisp alternating red/white and blue/white kerbs, cracked-earth or gravel runoff shoulders, painted street crosswalks, parody sponsor hoardings (`MIRTANI`—"No mirtani, no rally"—`VERSASHE`, `Cantimental`), parked emergency vehicles, clustered spectator crowds, and roadside hazards such as log piles on rally stages ([Complete Xbox, 2024](https://completexbox.co.uk/reviews/super-woden-gp-2-review/); visual inspection of `super_woden_gp_2_01.jpg`, `02.jpg`, `04.jpg`). **Time-of-day and weather permutations**—morning, afternoon, sunset/evening, night, rain, and snow—multiply visual freshness across reused venue geometry while dynamically toggling headlights and wet-surface grip. Yet isometric framing imposes a persistent spatial penalty: tall trackside props (palm fronds, buildings, bridges, overhangs) occasionally **occlude the player car** without an X-ray silhouette shader, an issue both Vandal's review and `super_woden_gp_2_01.jpg` explicitly confirm ([Vandal, 2023](https://vandal.elespanol.com/analisis/pc/super-woden-gp-2/128408)).
 
+### F1 Broadcast-Style Track Layout Atlas
+
+Independent Japanese reviewer `maoh_moricchi` documents **34 launch courses** in *Super Woden GP 2*: **17 on-road circuits + 17 off-road/rally stages** ([note.com, Nov 2023](https://note.com/maoh_moricchi/n/n9cff3336cad8?hl=en)). Five representative layouts captured at `1080p` were traced directly from in-game HUD minimaps (**`HUD Trace`** provenance) and paired with verified on-screen lap displays and Kylethelion's Steam farming guide ([Steam Guide v1.01b](https://steamcommunity.com/sharedfiles/filedetails/?id=3082023278)).
+
+![Super Woden GP 2 — 5 HUD Traces & Event Lap Ladder (F1 Broadcast Vector Grid)](../screenshots/f1_grid_19_super_woden_gp_2.svg)
+*Figure 4.1 — F1 broadcast-style vector grid (`CASE STUDY 16`) displaying all five **`HUD Trace`** circuits—Plattsburg Raceway (`39.5s` avg, `8` corners, `6L`), Rally Argentina (Stage) (`1:02.5` avg, `14` corners, `~2.6 km`), Short Oval (Astral / Miniring Ref) (`26.0s` avg, `4` corners, `10L`), Club Loop (store_01 HUD — ~47s Tier) (`47.0s` avg, `6` corners, `4L`), and Technical Road Course (store_06 HUD) (`1:00.0` est., `10` corners, `4L`)—plus a sixth benchmark table tile excerpting the first 12 rows of Kylethelion's median-pace event ladder (`Astral Speedway` `26.0s` down to `Denise Beach` `55.0s`).*
+
+| Track (HUD Trace) | Type / Surface | Dir. | Corners | Est. Length | Avg Lap | Pro / Best | Range Label | Provenance (Layout / Timing) | Primary Sources |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| **Plattsburg Raceway** | GP / Tarmac | Figure-8 | 8 | ~2,150 m | 39.5s | 36.231s | `36.2s (345 km/h race)` | `HUD Trace` / `Verified Timing` | [Knoef, 2024](https://knoef.info/trophy-guides/ps5/super-woden-gp-2-trophy-guide/); [YT `HDttCYjdsbk`](https://www.youtube.com/watch?v=HDttCYjdsbk); [Steam](https://store.steampowered.com/app/2083210/Super_Woden_GP_2/) |
+| **Rally Argentina (Stage)** | Rally / Gravel | P2P | 14 | ~2,650 m | 62.5s | 59.990s | `59.99s WR (60.0s–63.1s Top 8)` | `HUD Trace` / `Verified Timing` | [Steam](https://store.steampowered.com/app/2083210/Super_Woden_GP_2/); [YT `Ok8G_OtvgZ8`](https://www.youtube.com/watch?v=Ok8G_OtvgZ8) |
+| **Short Oval (Astral / Miniring Ref)** | Oval / Tarmac | CCW | 4 | ~1,200 m | 26.0s | 17.758s | `17.8s (supercar) / 26.0s–31.0s (early)` | `HUD Trace` / `Verified Timing` | [Steam Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3082023278); [Oval Thread](https://steamcommunity.com/app/2083210/discussions/0/4029094770944994227/?l=english&ctp=2) |
+| **Club Loop (`store_01` HUD)** | Club / Tarmac | CW | 6 | ~1,650 m | 46.97s | 45.0s | `46.97s BEST (45s–47s tier)` | `HUD Trace` / `Verified Timing` | [Steam Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3082023278); [Steam](https://store.steampowered.com/app/2083210/Super_Woden_GP_2/) |
+| **Technical Road Course (`store_06` HUD)** | GP / Tarmac | CW | 10 | ~2,280 m | ~60.0s | ~55.5s | `~55.5s–63.0s (est. from L1 split)` | `HUD Trace` / `Class-Adjusted Estimate` | [Steam Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3082023278); [YT `4n_R8ynt0YE`](https://www.youtube.com/watch?v=4n_R8ynt0YE) |
+
+*Note:* The three unlabeled HUD captures (`Short Oval`, `Club Loop`, `Technical Road Course`) do not print a track name inside the HUD frame; they are mapped to matching median-lap bands in Kylethelion's guide rather than claimed as exact named-circuit IDs. Notice *Technical Road Course*'s `00:46.720` timer occurs at `~75%` of Lap 1 (`Class-Adjusted Estimate` `~60–63s` full lap).
+
+#### Complete 22-Row Kylethelion Event Lap-Time Ladder (`v1.01b`)
+
+Summarizing all **22 rows** recorded in Kylethelion's Steam farming guide ([Steam Guide, 2023](https://steamcommunity.com/sharedfiles/filedetails/?id=3082023278)) reveals a remarkably clean **3.3× lap-time progression** from starter ovals (`25.5s`) up to mid/late technical road courses (`85.0s`), plus three untimed cumulative rally/hillclimb references:
+
+| Track | Event / Series | Median Lap | Track | Event / Series | Median Lap |
+| :--- | :--- | :---: | :--- | :--- | :---: |
+| **Astral Speedway** | Astral Speedway Trophy | 26.0s | **Denise Beach** | Le Fantomas Danse | 55.0s |
+| **Astral Speedway** | Junior Cup | 25.5s | **Muffring Short** | Classic Coupe Showdown | 46.6s |
+| **Snowy Chicken** | Junior Cup | 33.0s | **Eisenach** | Bravery Showdown | 46.0s |
+| **Snowy Chicken** | 50's to 70's Small Cars | 37.0s | **West Millswood** | Bravery Showdown | 55.5s |
+| **Miniring** | Muscle Car Weekend | 31.0s | **Ichikawa** | SIVI IV Cup | 60.0s |
+| **Denise Avenue** | Rookie Challenge | 36.5s | **Wamoines** | Muscle Car Weekend | 65.0s |
+| **Denise Avenue** | Bravery Showdown | 40.0s | **Wamoines** | SIVI IV Cup | 75.0s |
+| **Denise Avenue** | Classic Coupe Showdown | 44.5s | **Limestone Hatch** | SIVI IV Cup | 85.0s |
+| **Denise Beach** | Rookie Challenge | 45.0s | **Kenya S1 / S2** | Junior Series Kenya | — (rally) |
+| **Denise Beach** | Denise Beach Trophy | 46.0s | **Spain S1 / S2** | Junior Series Spain | — (rally) |
+| **Denise Beach** | 50's to 70's Small Cars | 54.0s | **USA Hillclimb** | USA Hillclimb (comment) | — (rally) |
+
+![Plattsburg Raceway F1 Broadcast Track Callout](../screenshots/tracks/swgp2_plattsburg_raceway.svg)
+*Figure 4.2 — Featured callout: **Plattsburg Raceway** (`HUD Trace` / `Verified Timing`). Enabled directly by SWGP2's shift from 2D to 3D physics, this **figure-8 crossover endurance circuit** runs `~2,150 m` with `8` corners (`39.5s` avg, `4.94s/c`, `S1 13.4s` / `S2 13.4s` / `S3 12.6s`, `6L` typical). Five annotated landmarks—Crossover Bridge, East Bowl, Gantry Chicane, West Chute, and West Loop—highlight how flat-out straightaway speed (`345 km/h` prototype/GT1 HUD best `36.231s`) balances against the signature ∞ bridge overpass (also used in Plattsburg Sunset and Plattsburg 24H, [YT `HDttCYjdsbk`](https://www.youtube.com/watch?v=HDttCYjdsbk)).*
+
+For cross-title comparisons of figure-8 crossovers, oval compression, and lap-duration ladders, see [Chapter 16](./34_modern_track_layout_atlas_and_ideal_track_blueprint.md) and the interactive comparator in `tracks.html`.
+
 ---
 
 ## 5. Vehicle Roster, Handling Physics & Control Feel
@@ -270,6 +310,11 @@ Ultimately, *Super Woden GP 2* validates a timeless PM maxim: **players forgive 
 42. HokiHoshi (Nov 21, 2023). *SWGP2 Is Gran Turismo With a Retro Arcade Twist* (YouTube, oEmbed `200 OK`). https://www.youtube.com/watch?v=03DD3XZXQJA
 43. PlayStation (Jul 24, 2024). *Super Woden GP II - Launch Trailer | PS5 & PS4 Games* (YouTube, oEmbed `200 OK`). https://www.youtube.com/watch?v=EEI0YLCGj1Q
 44. Hippo Cat (Dec 31, 2023). *SWGP2 - Vijuda MPX / Natsuko Circuit - 2 laps - 2.18.710* (YouTube, oEmbed `200 OK`). https://www.youtube.com/watch?v=usvMmZrE9BM
+45. maoh_moricchi (Nov 2023). *I played SUPER WODEN GP2* (note.com — 17 on-road + 17 off-road launch course count). https://note.com/maoh_moricchi/n/n9cff3336cad8?hl=en
+46. YouTube (`HDttCYjdsbk`). *Super Woden GP 2 - Plattsburg 24H with an underpowered car*. https://www.youtube.com/watch?v=HDttCYjdsbk
+47. YouTube (`Ok8G_OtvgZ8`). *Super Woden GP 2 | Rally - 400s Series (Sweden, Finland, Argentina)*. https://www.youtube.com/watch?v=Ok8G_OtvgZ8
+48. Steam Community Discussions — *Oval Series Rebalancing? (Saturn Ring, Firewheel Ring, Miniring)*. https://steamcommunity.com/app/2083210/discussions/0/4029094770944994227/?l=english&ctp=2
+49. YouTube (`4n_R8ynt0YE`). *Super Woden GP 2 - Corridas #5 (Ichikawa = Tsukuba, Argentina S1)*. https://www.youtube.com/watch?v=4n_R8ynt0YE
 
 ---
 

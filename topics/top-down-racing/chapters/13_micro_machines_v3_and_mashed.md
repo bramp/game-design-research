@@ -153,6 +153,23 @@ Original *Mashed* (2004) shipped **13 tracks**; *Mashed: Fully Loaded* (2005) / 
 
 Why does **Polar Wharf** endure two decades later as arguably the greatest couch-party circuit in top-down racing history? Two geometric virtues align simultaneously: **zero camera occlusion** (no bridges, tunnels, or cliffs fooling the zoom algorithm into clipping overhead geometry) and **maximal lethal-edge density** (two parallel unrailed frozen straights linked by tight 180-degree hairpins). Supersonic managing director Pete Williamson later admitted during *Wrecked* development that recreating it (*Icebridge*) was their single hardest task: *"Polar Wharf was so insanely addictive that anything less than that in Wrecked would have been a fail, so we endlessly tweaked that track and how the physics behaved on it too"* ([Eurogamer Wrecked Date, 2012](https://www.eurogamer.net/wrecked-revenge-revisited-release-date-announced)).
 
+### F1 Broadcast-Style Track Layout Benchmarks
+
+![Micro Machines V3 & Mashed (1997–2004) — F1 Broadcast-Style Track Layout Benchmarks](../screenshots/f1_grid_13_micro_machines_v3_and_mashed.svg)
+
+*Figure 4.1 — Two-panel F1 broadcast-style benchmark contrasting Micro Machines V3's **Breakfast at Cherry's** (left, cyan **`Tilemap Trace`**, 7 corners, **`CW`** — **port disclosure:** traced 1:1 from the **Game Boy Color 2D port** stitched tilemap via VGMaps, *not* the PS1 3D original; horizontal `START` lettering confirms `CW` running around the inverted-U peninsula) against Mashed's **Polar Wharf** (right, purple **`Homage Spec`**, just **2 numbered hairpin markers**, `S1` spanning half the loop, `4L`). Both panels retain **`EST.`** pacing labels ([VGMaps GBC — Breakfast at Cherry's](https://www.vgmaps.com/Atlas/GB-GBC/MicroMachinesV3-BreakfastAtCherry%27s.png); [GB-GBC Index](https://www.vgmaps.com/Atlas/GB-GBC/index.htm); [MMV3 Wiki](https://micro-machines-v3.fandom.com/wiki/Breakfast_at_Cherry%27s); [GameFAQs DTS, 2007](https://gamefaqs.gamespot.com/ps2/926909-drive-to-survive/faqs/44850); [IGN Best Racing Games, 2020](https://www.ign.com/articles/the-best-racing-games-of-all-time)).*
+
+| Benchmark Track | ID · Provenance (Layout / Timing) | Direction · Surface | Corners (`s/c`) | Format · Est. Length | Avg Lap / Range | Key Spatial Features |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| **Breakfast at Cherry's** (*MMV3*) | `mmv3_household_elim` · `Tilemap Trace` / `Estimated` | CW · Tablecloth / Milk / Syrup | 7 (`2.50s/c`) | 3L · `~310 m` | `17.5s` / `~13.5s–21.5s (est.)` | **GBC 2D port tilemap** (vs. PS1 3D original); inverted-U peninsula, cereal letters, spilled milk & Weetees boxes |
+| **Polar Wharf** (*Mashed*) | `mashed_polar_wharf` · `Homage Spec` / `Estimated` | CCW · Arctic Ice / Frozen Wharf (0 Rails) | **2** (`7.00s/c`) | 4L† · `~340 m` | `14.0s` / `~11.5s–16.0s (est.)` | **Exact: 2 hairpins, Always Icy, 0 guardrails, `~5s` straights** (†Battle Mode resets per KO); heavier than *MM2*'s `~8s/lap` *Turbo Turns* |
+
+![Polar Wharf Individual Vector Card](../screenshots/tracks/mashed_polar_wharf.svg)
+
+*Figure 4.2 — Featured individual telemetry card for **Polar Wharf** (`mashed_polar_wharf`, `Homage Spec` / `Estimated`). Stripped to **exactly 2 hairpin turns, Always Icy friction, and zero guardrails**, Polar Wharf drives seconds-per-corner dwell to `7.00s/c` (`S1 7.0s / S2 3.5s / S3 3.5s`, `50% / 25% / 25%` split)—turning both parallel `~5`-second straights into sustained slipstream and rear-corner pit-maneuver duels. A companion individual card for Micro Machines V3's **Breakfast at Cherry's** is stored at `mmv3_household_elim.svg` inside `../screenshots/tracks/`.*
+
+For cross-era lap-time telemetry, provenance definitions, and synthesis into a reusable design target, see [Chapter 16](./34_modern_track_layout_atlas_and_ideal_track_blueprint.md) and the interactive comparator in `tracks.html`.
+
 ---
 
 ## 5. Vehicle Roster, Handling Physics & Control Feel
@@ -372,6 +389,10 @@ Translating 29 years of hits, budget relaunches, and live-service shutdowns into
 41. YouTube (RobGHH2, oEmbed 200 OK) — *Mashed: Fully Loaded Part 15 - Nukov*: https://www.youtube.com/watch?v=90QbWHAro5U
 42. YouTube (RobGHH2, oEmbed 200 OK) — *Mashed: Fully Loaded Part 19 - Night Tournament*: https://www.youtube.com/watch?v=oA5jWVayA2Y
 43. YouTube (RobGHH2, oEmbed 200 OK) — *Mashed: Fully Loaded Part 20 - Bonus Features*: https://www.youtube.com/watch?v=CIElhN1sfa0
+44. Micro Machines V3 Wiki (Fandom) — *Breakfast at Cherry's*: https://micro-machines-v3.fandom.com/wiki/Breakfast_at_Cherry%27s
+45. IGN (2020) — *The Best Racing Games of All Time* (*Micro Machines 2* *Turbo Turns* ~8s/lap note): https://www.ign.com/articles/the-best-racing-games-of-all-time
+46. VGMaps GB-GBC — *Micro Machines V3* *Breakfast at Cherry's* (Game Boy Color 2D port tilemap): https://www.vgmaps.com/Atlas/GB-GBC/MicroMachinesV3-BreakfastAtCherry%27s.png
+47. VGMaps GB-GBC Index: https://www.vgmaps.com/Atlas/GB-GBC/index.htm
 
 ---
 

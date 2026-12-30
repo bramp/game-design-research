@@ -170,6 +170,25 @@ Examining the inspected NES gameplay capture of *Sidewinder* (`super_off_road_yt
 
 In the upper-right section, where the blue, light-grey, and pink/magenta trucks are densely bunched, the arena pinches around a **dark pitted mud/water crater** tucked directly beside the outer apex, punishing anyone forced wide by pack rubbing. On the far upper-left, a **jagged rocky/mud zone** guards the switchback turn-in, visually distinct from the cleaner clay apron via high-contrast black stippling and dark cast shadows. This spatial density creates *zero dead straights*: every 1.5-second segment presents either a jump, a crater, a tight hairpin, or an off-line pickup bait.
 
+### 4.4 F1 Broadcast-Style Track Layout Benchmarks
+
+The grid below contrasts **Sidewinder** (`Diorama Trace` from the NES gameplay frame `super_off_road_yt_nMEg-xMxCXk.jpg`) against **Huevos Grande (Serpentine Dirt Bowl)**, now upgraded to **`Tilemap Trace`** from the **SNES 1992 port** stitched map sheet (`row 0, col 1`, explicitly labeled *"Huevos Grande"*; visually identical to the NES stitched map—**port disclosure:** both captures depict NES/SNES ports rather than the 1989 dual-Z80 arcade PCB) ([VGMaps SNES](https://www.vgmaps.com/Atlas/SuperNES/SuperOffRoad-RacingTracks.png); [VGMaps NES](https://www.vgmaps.com/Atlas/NES/IvanIronmanStewart%27sSuperOffRoad-RacingTracks.png)). Crucially, **real pixels corrected a widespread secondary-source error**: *Huevos Grande* is **not** a figure-8 crossover, but a **non-crossing `CW` 8-corner serpentine dirt bowl** with three upper puddles, a washboard lane, and a cliff-bottom central puddle—Graftgold's 1990 European computer ports swapped the names of *Huevos Grande* and *Wipeout* (making *Wipeout* the true figure-8 X-crossing) ([FRGCB Pt. 1, 2022](http://frgcb.blogspot.com/2022/07/ivan-ironman-stewarts-super-off-road.html)). Both timing profiles retain **`Class-Adjusted Estimate`** values calibrated against the observed NES Lap 3 clock (`35:89` mid-pack, ~12–13 s/lap) and upgraded 4-lap SNES podium finish time (`33.8`, or `8.45 s/lap`) ([World-of-Longplays NES, `nMEg-xMxCXk`](https://www.youtube.com/watch?v=nMEg-xMxCXk); [World-of-Longplays SNES, `oFobNkUwkEM`](https://www.youtube.com/watch?v=oFobNkUwkEM)).
+
+![Super Off Road (1989) F1 broadcast-style track layout benchmarks comparing Sidewinder Diorama Trace and Huevos Grande Serpentine Dirt Bowl Tilemap Trace](../screenshots/f1_grid_06_super_off_road.svg)
+*Track Layout Benchmark Grid — Super Off Road (1989) (`f1_grid_06_super_off_road.svg`; `Diorama Trace` vs. `Tilemap Trace`, `Class-Adjusted Estimate` timing; NES/SNES port disclosures). Left panel (`Sidewinder`, CW, 8c): three stacked horizontal dirt corridors traced from the NES frame. Right panel (`Huevos Grande`, CW, 8c, `Tilemap Trace`): non-crossing folded serpentine bowl traced 1:1 from the SNES port map (note *Super Off Road* also runs tracks in reverse as Rewind).*
+
+| Track | Dir | Corners | Avg Lap | Pro/Fast | Laps | Sec/Corner | Provenance | Analogue / Key Notes |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| **Sidewinder** (`sor_sidewinder.svg`) | CW | 8 | 12.0 s | 8.45 s | 4 | 1.50 s/c | `Diorama Trace` / `Class-Adjusted Estimate` | `dirt-bowl` · ~310 m est.; 8.5–13.5 s label (`33.8 s` 4-lap SNES podium = 8.45 s/lap); traced from NES frame (port disclosure) |
+| **Huevos Grande (Serpentine Dirt Bowl)** (`sor_baja_bowl.svg`) | CW | 8 | 10.2 s | 8.2 s | 4 | 1.28 s/c | `Tilemap Trace` / `Class-Adjusted Estimate` | `dirt-bowl` · ~270 m est.; 8.2–11.5 s range; **SNES port tilemap** (non-crossing bowl; swapped with *Wipeout* on Graftgold ports / SMS) |
+
+*Individual companion vector cards: [sor_baja_bowl.svg](../screenshots/tracks/sor_baja_bowl.svg) (Huevos Grande) and the featured Sidewinder callout below.*
+
+![Super Off Road Sidewinder Diorama Trace individual F1 telemetry card](../screenshots/tracks/sor_sidewinder.svg)
+*Featured Track Callout — Sidewinder (`sor_sidewinder.svg`; `Diorama Trace` / `Class-Adjusted Estimate`). Over ~310 m (`1.50 s/c`, sectors `S1` 4.0 s / `S2` 4.1 s / `S3` 4.0 s; card rounds pro `8.45 s` to `8.4 s`), the 7-item feature log maps pixel-verified rhythm breakers onto each switchback corridor: `T1 SW Wall Entry` (heavy) and `T2 Rock/Mud Zone` (medium) kick off `S1`, `T3 NE Mud Hairpin` (hairpin) → `T4 Central Ramp` (fast) → `T5 Inner Left Hairpin` (hairpin) pack Z-axis air and tight pivot braking into `S2`, and `T6 SE Switchback` (hairpin) feeds `T7 5-Rib Washboard` (flat)—quantifying why single-screen dirt stadiums achieve zero dead straights inside 12-second average laps ([World-of-Longplays NES, `nMEg-xMxCXk`](https://www.youtube.com/watch?v=nMEg-xMxCXk); [Manuals+, NES Manual](https://manuals.plus/m/571b9710cf2fc4b4a0747caa3c577e5bb588da70c88a99cb6a0eb9e17743081e)).*
+
+For cross-era comparisons against modern dirt-bowl and arena switchback layouts—plus an interactive side-by-side comparator in `tracks.html`—see [Chapter 16](./34_modern_track_layout_atlas_and_ideal_track_blueprint.md).
+
 ---
 
 ## 5. Vehicle Roster, Handling Physics & Control Feel
@@ -349,6 +368,8 @@ For a Senior Product Manager greenlighting a modern isometric/top-down off-road 
 28. YouTube (AL82 Retrogaming Longplays) — *Super Off Road Longplay (Sega Genesis) [QHD]* (`o74RMJRCo1c`): https://www.youtube.com/watch?v=o74RMJRCo1c
 29. Virgin Mastertronic / Load64 Archive — *Ivan 'Ironman' Stewart's Super Off Road Home Computer Manual* (1990): https://load64.com/tapbank/C64/I/Ivan_%27Ironman%27_Stewart%27s_Super_Off_Road_%281990_Virgin%29_%5B6113%5D/Extras/Instructions.pdf
 30. Skooldays — *Ironman Ivan Stewart's Super Off Road series*: http://www.skooldays.com/categories/arcade/ag1066.htm
+31. VGMaps SNES — *Super Off Road* stitched racing tracks sheet (port disclosure; *Huevos Grande* panel `row 0, col 1`): https://www.vgmaps.com/Atlas/SuperNES/SuperOffRoad-RacingTracks.png
+32. VGMaps NES — *Ivan 'Ironman' Stewart's Super Off Road* stitched tracks sheet (cross-check): https://www.vgmaps.com/Atlas/NES/IvanIronmanStewart%27sSuperOffRoad-RacingTracks.png
 
 ---
 

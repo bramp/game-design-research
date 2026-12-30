@@ -123,6 +123,23 @@ Unlike *Super Skidmarks*'s jump-ramp physics or the 2011 remake's ice-slick *Eur
 3. **Splatterable Spectators (*Death Race 2000* Tone Check):** Small animated spectators crowd trackside aprons. Players can shoot or run them over, painting persistent crimson blood decals across the road surface—but **striking pedestrians awards zero cash and actually slows the vehicle down**, turning dark humor into a subtle racing penalty rather than a *Carmageddon*-style score loop ([Bloody Disgusting, 2026](https://bloody-disgusting.com/video-games/3966500/death-rally-turns-30-looking-back-at-remedys-bloody-vehicular-combat-debut/); [GameFAQs FAQ, 1998](https://gamefaqs.gamespot.com/pc/197072-death-rally/faqs/1718)).
 4. **Trackside Pickups & Interface-Screw Hazards:** Seven dynamic items spawn across lanes: **Small/Large Money** (`$`), **Ammo** (bullet icon), **Turbo Recharge** (lightning bolt), **Small Wrench** (`1%–5%` repair), **Big Wrench** (`20%` repair), and **Mushroom**—a toxic pickup that warps the viewport in a wavy hallucination while triggering *"Whoa, man"*, uniquely affecting AI racers as well ([Seanet, 1998](https://www.seanet.com/~owenmp/death-rally/index.html); [Tropedia, 2026](https://tropedia.fandom.com/wiki/Death_Rally)).
 
+### F1 Broadcast-Style Track Layout Benchmarks
+
+![Death Rally (1996) — F1 Broadcast-Style Track Layout Benchmarks](../screenshots/f1_grid_12_death_rally.svg)
+
+*Figure 4.1 — Two-panel F1 broadcast-style benchmark comparing **Velodrome (TR7 / Hard Div)** (left, 6 numbered turn markers, `6L`) against **Borneo (TR9 / Shareware)** (right, 9 numbered turn markers, `5L`). Both panels carry purple **`Homage Spec`** pills—stylized circuit reconstructions rather than extracted `TR*.BPA` binary coordinates—paired with **`EST.`** / **`Class-Adjusted Estimate`** pacing anchored to CD-ROM manual lap counts and division chassis speed bands, as individual lap splits from `eien86`'s `11:36.437` full-career DOS TAS remain unpublished ([DOS Days, 2026](https://www.dosdays.co.uk/topics/Games/game_drally.php); [Seanet, 1998](https://www.seanet.com/~owenmp/death-rally/index.html); [TASVideosChannel](https://www.youtube.com/watch?v=7lcQt1RlpmI)).*
+
+| Benchmark Track | ID · Provenance (Layout / Timing) | Direction · Surface | Corners (`s/c`) | Format · Est. Length | Avg Lap / Range | Key Spatial Features |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| **Velodrome (TR7 / Hard Div)** | `dr_velodrome` · `Homage Spec` / `Class-Adjusted Estimate` | CCW · Asphalt + Floor Speed Strips | 6 (`2.58s/c`) | **6L (Hard Div only)** · `~640 m` | `15.5s` / `~12.0s–19.0s (est.)` | `TR7.BPA` paired 180° rotated as *Eidolon*; glowing boost strips + Wraith/Deliverator (`115–160 mph`) |
+| **Borneo (TR9 / Shareware)** | `dr_borneo` · `Homage Spec` / `Class-Adjusted Estimate` | CCW · Dirt / Tight Curbs / Lamp-Lit | 9 (`~2.1s/c`) | **5L (Med; 6L Hard)** · `~610 m` | `18.5s` / `~14.5s–22.5s (est.)` | `TR9.BPA` paired 180° rotated as *Bogota*; Medium–Hard pool, blind lamp-lit turns & mine choke points |
+
+![Velodrome (TR7 / Hard Div) Individual Vector Card](../screenshots/tracks/dr_velodrome.svg)
+
+*Figure 4.2 — Featured individual telemetry card for **Velodrome (TR7 / Hard Div)** (`dr_velodrome`, `Homage Spec` / `Class-Adjusted Estimate`), explicitly scoped to the **Hard Division only** at **6 laps**. Nearly even sectors (`S1 5.1s / S2 5.3s / S3 5.1s`, `33% / 34% / 33%`) link T1 Speed-Strip Straight and T2 East Banked Arc into the tight T4 Inner Stadium Dip and T5 NW Boost Exit (`2.58s/c`). A companion individual card for the Medium–Hard **Borneo (TR9 / Shareware)** layout is stored at `dr_borneo.svg` inside `../screenshots/tracks/`.*
+
+For cross-era lap-time telemetry, provenance definitions, and synthesis into a reusable design target, see [Chapter 16](./34_modern_track_layout_atlas_and_ideal_track_blueprint.md) and the interactive comparator in `tracks.html`.
+
 ## 5. Vehicle Roster, Handling Physics & Control Feel
 
 *Death Rally*'s six playable vehicles trace a remarkably steep power and capital curve—and critically, weapon firepower **cannot** be upgraded inside The Shop. The first three chassis (*Vagabond*, *Dervish*, *Sentinel*) mount a single forward-firing machine gun; the upper three (*Shrieker*, *Wraith*, *Deliverator*) unlock dual guns, compelling chassis upgrades purely to remain lethal in higher divisions ([Seanet, 1998](https://www.seanet.com/~owenmp/death-rally/index.html); [GameFAQs FAQ, 1998](https://gamefaqs.gamespot.com/pc/197072-death-rally/faqs/1718)).

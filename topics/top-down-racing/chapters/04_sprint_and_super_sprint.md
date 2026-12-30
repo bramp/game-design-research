@@ -123,6 +123,25 @@ Across higher cycles, **dynamic hazards** (oil slicks, water puddles, mud puddle
 
 *Sibling Variants:* Atari's September 1986 *Championship Sprint* reused **3 tracks from *Super Sprint*** and added **5 new circuits** (focusing on longer, grounded ovals, gates, jumps, and crossroads) ([Grospixels, 2009](https://www.grospixels.com/site/sprint.php); [Nostalgia Central, 2026](https://nostalgiacentral.com/pop-culture/toys-games/sprint-series/)). Tengen's 1989 NES port dropped to **7 unique tracks** (featuring crossovers, underpasses, and a double-loop Track 7), resetting AI speed at the start of Loop 2 while adding extra hazards ([StrategyWiki, 2014](https://strategywiki.org/wiki/Super_Sprint/Walkthrough_(NES))).
 
+### F1 Broadcast-Style Track Layout Benchmarks
+
+To benchmark *Super Sprint*'s opening onboarding loop against its flagship overpass-and-shortcut finale, the F1 broadcast-style vector grid below pairs **Track 1 (Opening Arena)** and **Track 8 (Underpass & Shortcut)** with normalized sector splits (`S1` red, `S2` cyan, `S3` yellow) and explicit provenance tags. Both vectors are now **`Tilemap Trace`** extractions traced directly from the stitched native arcade map sheet ([VGMaps Arcade — SuperSprint-Tracks.png](https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png); [Arcade Index](https://www.vgmaps.com/Atlas/Arcade/index.htm)), correcting the earlier schematic estimates—verified pixel-for-pixel via `scripts/verify_track_overlays.py` against `screenshots/ref_crops/`. Timing retains `Class-Adjusted Estimate` bands anchored to Retro Archives' ~10 s typical lap baseline across stock versus wrench-upgraded pace ([Retro Archives, 2023](https://retroarchives.fr/super-sprint/); [StrategyWiki, 2021b](https://strategywiki.org/wiki/Super_Sprint/Walkthrough)).
+
+![Super Sprint (1986) F1 broadcast-style track layout benchmarks comparing Track 1 Opening Arena and Track 8 Underpass and Shortcut](../screenshots/f1_grid_04_super_sprint.svg)
+*Track Layout Benchmark Grid — Super Sprint (1986) (`f1_grid_04_super_sprint.svg`; `Tilemap Trace` geometry, `Class-Adjusted Estimate` timing). Left panel (`Track 1`, CCW, 6c): traced from the arcade top-center "EASY" panel, start/finish sits on the **top grandstand straight** heading left (CCW) down the west wall (`1`), U-turning up the inner-left chute (`2`–`3`) around an inverted-V crest (`4`), dropping down the long SE diagonal (`5`), and climbing back up the east wall (`6`). Right panel (`Track 8`, Figure-8, 10c): traced from the top-left "VERY HARD" panel—**not** a symmetrical twin-bridge X-crossing (which is Track 6), but a single vertical red-edged overpass bridge spanning a **double-width occluded underpass** (eastbound upper lane + westbound lower lane), plus a timed middle-right gate and the bottom-left **diagonal bypass lane** (`ALT/CUT`, dashed green).*
+
+| Track | Dir | Corners | Avg Lap | Pro/Fast | Laps | Sec/Corner | Provenance | Analogue / Key Notes |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| **Track 1 (Opening Arena)** (`ss_track1_oval_chicane.svg`) | CCW | 6 | 10.5 s | 8.4 s | 4 | 1.75 s/c | `Tilemap Trace` / `Class-Adjusted Estimate` | `onboarding` · ~280 m est.; 8.4–11.5 s range; top grandstand S/F, CCW inverted-V infield crest |
+| **Track 8 (Underpass & Shortcut)** (`ss_figure8_overpass.svg`) | Figure-8 | 10 | 13.5 s | 11.0 s | 4 | 1.35 s/c | `Tilemap Trace` / `Class-Adjusted Estimate` | `figure-8` · ~360 m est.; 11.0–15.0 s range; single overpass over double-width underpass, timed gate & SW diagonal cut |
+
+*Individual companion vector cards: [ss_track1_oval_chicane.svg](../screenshots/tracks/ss_track1_oval_chicane.svg) (Track 1) and the featured Track 8 callout below.*
+
+![Super Sprint Track 8 Underpass and Shortcut individual F1 telemetry card](../screenshots/tracks/ss_figure8_overpass.svg)
+*Featured Track Callout — Track 8 (`ss_figure8_overpass.svg`; `Tilemap Trace` / `Class-Adjusted Estimate`). Its 10-corner pixel-traced arcade layout compresses ~360 m into `13.5 s` (`1.35 s/c`, 4-lap heat): bottom S/F launches right (CCW winding) into the east hairpin (`1`), climbs vertically across the central overpass (`2`) into the NE lobe (`3`–`4`), threads the middle double-lane underpass and timed gate (`5`–`7`), and returns via the west wall (`8`–`10`)—where the dashed green bypass slices diagonally from Turn 9 directly toward S/F ([VGMaps Arcade](https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png); [StrategyWiki, 2021b](https://strategywiki.org/wiki/Super_Sprint/Walkthrough); [TrueAchievements, 2013](https://www.trueachievements.com/a171402/superior-sprint-achievement)).*
+
+For cross-era comparisons against modern figure-8 and onboarding benchmarks—plus an interactive side-by-side comparator in `tracks.html`—see [Chapter 16](./34_modern_track_layout_atlas_and_ideal_track_blueprint.md).
+
 ---
 
 ## 5. Vehicle Roster, Handling Physics & Control Feel
@@ -289,6 +308,8 @@ For a Senior Product Manager scoping a modern top-down, isometric, or couch-part
 34. YouTube (oEmbed HTTP 200 verified) — *Arcade Longplay [827] Championship Sprint* (World-of-Longplays): https://www.youtube.com/watch?v=PI7kZf9QSac
 35. YouTube (oEmbed HTTP 200 verified) — *Super Sprint (NES) Playthrough - NintendoComplete* (NintendoComplete): https://www.youtube.com/watch?v=dprpXUWrH3Y
 36. Video Game Sales Wiki (Fandom) — *1980s* (secondary compilation estimating worldwide arcade unit sales including electro-mechanical units): https://vgsales.fandom.com/wiki/1980s
+37. VGMaps Arcade — *Super Sprint* stitched arcade track sheet (`SuperSprint-Tracks.png`, `Tilemap Trace` reference): https://www.vgmaps.com/Atlas/Arcade/SuperSprint-Tracks.png
+38. VGMaps Arcade Index: https://www.vgmaps.com/Atlas/Arcade/index.htm
 
 ---
 

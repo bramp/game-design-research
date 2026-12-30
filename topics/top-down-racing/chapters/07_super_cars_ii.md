@@ -159,6 +159,25 @@ Shaun Southern explained the exact technical solution powering multi-level track
 
 The downside of static bitmap respawn/navigation showed up three decades later in competitive play: on **Hard Track 6**, EAB Super League champion `fgh` and reverse-engineer `jotd666` documented a notorious AI fairness bug—**computer cars hit by the crossing train respawn past the lower track loop**, effectively skipping a large section of the lap ([EAB, 2021](https://eab.abime.net/showthread.php?t=108164)). As `jotd666` observed, winning Hard Track 6 legitimately often requires rivals to blow each other up or die to the train rather than out-driving them cleanly.
 
+### F1 Broadcast-Style Track Layout Benchmarks
+
+To visualize Magnetic Fields' two-layer bridge/tunnel design right from Race 1, the grid below places **Bagley Marsh (Easy Track 1)**—now upgraded to **`Tilemap Trace`** from the decoded **Atari ST 64×64 tilemap** (`SC2_5.PNG`, cross-checked against extracted AI route `SC2ROUTE.PNG`; shared layout with the Amiga original) ([ExxosForum Thread `t=8736`](https://www.exxosforum.co.uk/forum/viewtopic.php?t=8736); [`SC2_5.PNG`](https://www.exxosforum.co.uk/forum/download/file.php?id=48712); [`SC2ROUTE.PNG`](https://www.exxosforum.co.uk/forum/download/file.php?id=48736))—beside **Hard Track 6 (Bridge & Train Crossing)**, which remains **`Homage Spec`** because the 21-panel decoded sheet lacks text labels identifying which train-crossing panel corresponds to Hard Track 6. Crucially, decoded ST pixels revealed **Bagley Marsh is itself an 8-corner `Figure-8` overpass/underpass circuit**, not a flat `CW` opener! Lap windows carry **`Estimated`** provenance derived from Amiga longplay notes (5-lap Easy opener, [`YfsXFxGQ7_Q`](https://www.youtube.com/watch?v=YfsXFxGQ7_Q)) and Wasabim's Atari ST chapter interval (`02:27` Bagley Marsh → `05:20` Bwlchyddar = 173 s gross including pre-race, comms, and shop, implying ~90–115 s net racing or ~18–23 s/lap), with Hard Track 6 scaled ~1.26× longer ([Wasabim, 2017](https://www.youtube.com/watch?v=7IJ9u93fM48); [EAB, 2021](https://eab.abime.net/showthread.php?t=108164)).
+
+![Super Cars II (1991) F1 broadcast-style track layout benchmarks comparing Bagley Marsh Easy Track 1 ST Tilemap Trace and Hard Track 6 Bridge and Train Crossing](../screenshots/f1_grid_07_super_cars_ii.svg)
+*Track Layout Benchmark Grid — Super Cars II (1991) (`f1_grid_07_super_cars_ii.svg`; `Tilemap Trace` [Atari ST decoded 64×64 map] vs. `Homage Spec`, `Estimated` timing). Left panel (`Bagley Marsh`, Figure-8, 8c): decoded ST pixels prove Race 1 already introduces a central bridge overpass/underpass crossing inside ~620 m. Right panel (`Hard Track 6`, Figure-8, 9c, `Homage Spec`): schematic representation of the dual-layer tunnel, bridge, and un-gated crossing train bug.*
+
+| Track | Dir | Corners | Avg Lap | Pro/Fast | Laps | Sec/Corner | Provenance | Analogue / Key Notes |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| **Bagley Marsh (Easy Track 1)** (`sc2_easy_01.svg`) | Figure-8 | 8 | 21.0 s | 17.5 s | 5 | 2.63 s/c | `Tilemap Trace` / `Estimated` | `figure-8` · ~620 m est.; 17.5–23.5 s range; **Atari ST 64×64 tilemap** (shared w/ Amiga) confirms overpass opener |
+| **Hard Track 6 (Bridge & Train Crossing)** (`sc2_crossover_overpass.svg`) | Figure-8 | 9 | 26.5 s | 21.8 s | 5 | 2.94 s/c | `Homage Spec` / `Estimated` | `figure-8` · ~780 m est.; 21.8–29.5 s range (~1.26× Easy 1 est.); dual-layer AI map, blind tunnel & un-gated crossing train bug |
+
+*Individual companion vector cards: [sc2_easy_01.svg](../screenshots/tracks/sc2_easy_01.svg) (Bagley Marsh) and the featured Hard Track 6 callout below.*
+
+![Super Cars II Hard Track 6 Bridge and Train Crossing individual F1 telemetry card](../screenshots/tracks/sc2_crossover_overpass.svg)
+*Featured Track Callout — Hard Track 6 (`sc2_crossover_overpass.svg`; `Homage Spec` / `Estimated`). Retained honestly as `Homage Spec` pending labeled map attribution across the 21 unlabeled ST panels in `SC2_4.PNG`. At ~780 m and 26.5 s average (`2.94 s/c`, sectors `S1` 8.7 s / `S2` 9.0 s / `S3` 8.7 s), stacking a blind exit and an un-gated train beside a two-layer crossover magnifies spectacle, but static respawn tables turn one hazard collision into a lap-skipping exploit ([Spillhistorie.no, 2025](https://spillhistorie.no/2025/07/31/maybe-we-should-do-an-updated-version/); [EAB, 2021](https://eab.abime.net/showthread.php?t=108164)).*
+
+For cross-era comparisons against modern scrolling combat and figure-8 overpass circuits—plus an interactive side-by-side comparator in `tracks.html`—see [Chapter 16](./34_modern_track_layout_atlas_and_ideal_track_blueprint.md).
+
 ---
 
 ## 5. Vehicle Roster, Handling Physics & Control Feel
@@ -334,6 +353,10 @@ For a Senior Product Manager greenlighting a modern top-down combat racer (e.g.,
 25. YouTube (oEmbed 200 OK) — World-of-Longplays, *Amiga 500 Longplay \[116\] Super Cars II*: https://www.youtube.com/watch?v=F3gvfxHBiWc
 26. YouTube (oEmbed 200 OK) — Wasabim, *Super Cars II - Atari ST (1991)* (verified 11 track names & timestamps): https://www.youtube.com/watch?v=7IJ9u93fM48
 27. YouTube (oEmbed 200 OK) — Kuokka77, *Amiga music: Super Cars II (menu - Dolby Headphone)*: https://www.youtube.com/watch?v=hAN1ole9WnU
+28. YouTube — *Super Cars II* Amiga longplay (Bagley Marsh 5-lap Easy opener reference cited in `tracks/super_cars_ii.json`): https://www.youtube.com/watch?v=YfsXFxGQ7_Q
+29. ExxosForum — *Super Cars II* Atari ST decoded 64×64 tilemaps thread (`t=8736`): https://www.exxosforum.co.uk/forum/viewtopic.php?t=8736
+30. ExxosForum — Decoded *Bagley Marsh* tilemap attachment (`SC2_5.PNG`): https://www.exxosforum.co.uk/forum/download/file.php?id=48712
+31. ExxosForum — Extracted AI route attachment (`SC2ROUTE.PNG`): https://www.exxosforum.co.uk/forum/download/file.php?id=48736
 
 ---
 

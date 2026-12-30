@@ -110,6 +110,29 @@ Because raster editors made complex curves effortless, thousands of real-world c
 
 Note the revealing **proportional shift** between *GR1* and *GR2*: stunt tracks shrank from 6.9% in *GR1*'s playful freeware archive to under 2% in *GR2*'s Workshop, while classic circuits rose past 55%—evidence of a maturing sim-lite audience favoring clean motorsport layouts, and of the crucial role played by *GR1* nostalgia (over one-fifth of *GR2*'s first thousand tracks originated as *GR1* imports, with prolific author Strava alone publishing 270 tracks) ([GeneRally 2 1000 Tracks Blog, 2025](https://gene-rally2.com/blog/2025/11/celebrating-1000-tracks/)).
 
+### F1 Broadcast-Style Track Layout Benchmarks
+
+![GeneRally (2002) & GeneRally 2 (2023 EA) — Diorama Lineage Track Layout Benchmarks](../screenshots/f1_grid_15_generally_1_and_2.svg)
+
+*Figure 4.1 — Four-panel (`2×2`) F1 broadcast-style benchmark tracing 20+ years of single-screen bitmap circuits: **Canada (World Tour, v1.05)** (top-left), **Xupong (Old Tracks, v1.0b)** (top-right), **GeneRally 2 Asphalt GP (Store Shot)** (bottom-left), and **Stadium N** (bottom-right). **All four panels** now carry teal **`Diorama Trace`** pills pixel-traced directly from full-track diorama captures—**Xupong** was upgraded from `Homage Spec` using the official wiki overview image, revealing a raised **concrete bridge overpass** (not a flat X-crossing) and an **outside NE tarmac pit lane** ([Xupong Diorama](https://static.wikia.nocookie.net/gene-rally/images/0/04/Xupong.png)). Green **`VERIFIED`** timing badges appear solely on **Canada** (`14.48s` TR) and **Stadium N** (`7.7s–8.1s` HUD AI bests), while **Xupong** (`Estimated`) and **Asphalt GP** (`Class-Adjusted Estimate`) remain labeled `EST.` ([UnV5tF0WRpI](https://www.youtube.com/watch?v=UnV5tF0WRpI); [GR1 Trackpack Wiki, 2020](https://gene-rally.fandom.com/wiki/GeneRally_%28Trackpack%29); [GR2 Track Editor First Impressions](https://store.steampowered.com/news/app/2104920/view/3502140638069868052); [GR2 Patch Notes](https://gene-rally2.com/patch-notes/)).*
+
+| Benchmark Track | ID · Provenance (Layout / Timing) | Direction · Surface | Corners (`s/c`) | Format · Pit · Est. Length | Avg Lap / Verified or Est. | Key Spatial Features |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| **Canada (World Tour, v1.05)** | `gr1_classic_circuit` · `Diorama Trace` / `Verified Timing` | CCW · Tarmac + Pine Forest Verge | 6 (`2.75s/c`) | 3L · `+6.0s` pit · `~310 m` | `16.5s` / **`14.48s` TR** | Traced from `generally_yt_UnV5tF0WRpI.jpg`; external pit lane behind 6 blue-roofed huts |
+| **Xupong (Old Tracks, v1.0b)** | `gr1_rally_or_cross` · `Diorama Trace` / `Estimated` | Figure-8 · Tarmac / Gravel / Sand | 5 (`2.70s/c`) | 5L · `+5.5s` pit · `~260 m` | `13.5s` / `~11.5s–15.5s (est.)` | Raised concrete bridge overpass + **6-box pit lane outside NE tarmac sweeper** (wiki diorama trace) |
+| **GeneRally 2 Asphalt GP (Store Shot)** | `gr2_cherry_blossom_gp` · `Diorama Trace` / `Class-Adjusted Estimate` | CW · Tarmac | 10\* (`~1.4s/c`) | 10L · `+6.5s` pit · `~420 m` | `13.5s` / `~11.8s–15.0s (est.)` | Cherry-blossom canyon floating diorama (`store_01.jpg`); \*7 numbered turn markers plotted |
+| **Stadium N** (*GR2*) | `gr2_stadium_n` · `Diorama Trace` / `Verified Timing` | CCW · Tarmac | 6\* (`1.35s/c`) | 5L · `+5.5s` pit · `~260 m` | `8.1s` / **`7.658s` JOKER** (`7.7s–8.1s`) | `comm_10.jpg` `Volta 5/5` HUD timings; internal infield pit lane; \*4 numbered turn markers plotted |
+
+![Canada (World Tour, v1.05) Individual Vector Card](../screenshots/tracks/gr1_classic_circuit.svg)
+
+*Figure 4.2 — Featured GR1 individual telemetry card for **Canada (World Tour, v1.05)** (`gr1_classic_circuit`, `Diorama Trace` / `Verified Timing`, `TR: 14.48s`). Balanced `S1 5.4s / S2 5.6s / S3 5.4s` splits (`33% / 34% / 33%`) move from T1 Forest Sweep and T2 North-East Arch into the tight T3–T6 technical complex, paired with an external `+6.0s` pit lane tucked behind six blue-roofed huts.*
+
+![Stadium N Individual Vector Card](../screenshots/tracks/gr2_stadium_n.svg)
+
+*Figure 4.3 — Featured GR2 individual telemetry card for **Stadium N** (`gr2_stadium_n`, `Diorama Trace` / `Verified Timing`). In-frame `Volta 5/5` HUD timings record `JOKER 7.658s`, `TURBO 7.685s`, `ACE 7.728s`, `DOC 7.729s`, `JET 7.990s`, and `ROCK 8.098s` (median clean AI best `~7.73s`; player `JOG` reads `6.236s`, likely a cut/lap anomaly). Rapid `1.35s/c` corner cadence (`S1 2.7s / S2 2.8s / S3 2.7s`, `33% / 34% / 33%`) pairs with a compact `+5.5s` internal pit lane. Companion individual cards are stored at `gr1_rally_or_cross.svg` (**Xupong v1.0b**) and `gr2_cherry_blossom_gp.svg` (**GeneRally 2 Asphalt GP**) inside `../screenshots/tracks/`.*
+
+For cross-era lap-time telemetry, provenance definitions, and synthesis into a reusable design target, see [Chapter 16](./34_modern_track_layout_atlas_and_ideal_track_blueprint.md) and the interactive comparator in `tracks.html`.
+
 ---
 
 ## 5. Vehicle Roster, Handling Physics & Control Feel
@@ -270,6 +293,8 @@ Translating *GeneRally*'s 24-year arc into actionable product decisions for a mo
 29. OverTake.gg (formerly RaceDepartment) — *2014 Kickstarter Announcement*, *2023 James Burgess Interview*, *2023 Awards Results*, and *Cherry Blossom Update* (May 2024). [https://www.overtake.gg/threads/generally-2.186778/](https://www.overtake.gg/threads/generally-2.186778/) | [https://www.overtake.gg/news/shared-passion-and-excitement-for-the-progress-of-generally-2-interview-with-james-burgess.1100/page/console-versions-vr.210/](https://www.overtake.gg/news/shared-passion-and-excitement-for-the-progress-of-generally-2-interview-with-james-burgess.1100/page/console-versions-vr.210/) | [https://www.overtake.gg/news/2023-racedepartment-overtake-awards-presenting-your-winners.1785/](https://www.overtake.gg/news/2023-racedepartment-overtake-awards-presenting-your-winners.1785/) | [https://www.overtake.gg/news/generally-2-drift-car-track-arrive-in-cherry-blossom-update.2082/](https://www.overtake.gg/news/generally-2-drift-car-track-arrive-in-cherry-blossom-update.2082/)
 30. Markan.games — *GeneRally 2* Steam Sales & Revenue Estimate *(Third-Party Estimate)*. [https://markan.games/games/2104920-generally-2/](https://markan.games/games/2104920-generally-2/)
 31. Verified YouTube Video Corpus (`200 OK` oEmbed): [*GeneRally Gameplay* (`UnV5tF0WRpI`)](https://www.youtube.com/watch?v=UnV5tF0WRpI) · [*GeneRally Gameplay 1080p60* (`LJ4zi7UaEAU`)](https://www.youtube.com/watch?v=LJ4zi7UaEAU) · [*GeneRally 2 All Tracks 4K* (`1h4czJ7HRLU`)](https://www.youtube.com/watch?v=1h4czJ7HRLU) · [*GR1 Track Importing* (`oWgBHWRlgeI`)](https://www.youtube.com/watch?v=oWgBHWRlgeI) · [*23 Year Old Top-Down Racer* (`Co6jyBX7VT0`)](https://www.youtube.com/watch?v=Co6jyBX7VT0)
+32. Steam News — *GeneRally 2 — Track Editor First Impressions (World Size 25–255)*. [https://store.steampowered.com/news/app/2104920/view/3502140638069868052](https://store.steampowered.com/news/app/2104920/view/3502140638069868052)
+33. GeneRally Wiki (Fandom CDN) — *Xupong* full-track diorama image: https://static.wikia.nocookie.net/gene-rally/images/0/04/Xupong.png
 
 ---
 
