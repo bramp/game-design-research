@@ -24,7 +24,12 @@
         <div class="article-meta">
           <span class="meta-chip">{{ "{:,}".format(word_count) }} words</span>
           <span class="meta-chip">~{{ read_min }} min read</span>
-          <a class="meta-chip meta-link" href="{{ repo_url }}/blob/main/topics/{{ topic_slug }}/chapters/{{ chapter_filename }}" target="_blank" rel="noopener">Source .md ↗</a>
+          <a class="meta-chip meta-link" href="./{{ chapter_stem }}.md" type="text/markdown" data-md-alternate title="Open raw Markdown for LLMs or offline reading">View .md</a>
+          <span class="copy-md-wrap">
+            <button type="button" class="meta-chip meta-link meta-btn" data-copy-md="./{{ chapter_stem }}.md" title="Copy chapter Markdown to clipboard">Copy .md</button>
+            <span class="copy-md-tip" role="status"></span>
+          </span>
+          <a class="meta-chip meta-link" href="{{ repo_url }}/edit/main/topics/{{ topic_slug }}/chapters/{{ chapter_filename }}" target="_blank" rel="noopener" title="Edit this chapter on GitHub">Edit ↗</a>
         </div>
       </div>
     </header>
@@ -42,7 +47,7 @@
       {% endif %}
     </nav>
     <footer class="site-footer">
-      <a href="../index.html">{{ book_title }}</a> · <a href="../../index.html">Research Catalog</a> · Published via GitHub Pages
+      <a href="../index.html">{{ book_title }}</a> · <a href="../../index.html">Research Catalog</a> · <a href="./{{ chapter_stem }}.md" type="text/markdown" data-md-alternate>View .md</a> · <a href="{{ repo_url }}/edit/main/topics/{{ topic_slug }}/chapters/{{ chapter_filename }}" target="_blank" rel="noopener">Edit on GitHub ↗</a> · Published via GitHub Pages
     </footer>
   </article>
 </main>

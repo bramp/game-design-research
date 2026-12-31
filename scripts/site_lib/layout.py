@@ -100,6 +100,7 @@ def render_page(
     tool_label: str = "Scorecard",
     needs_mermaid: bool = False,
     needs_math: bool = False,
+    markdown_href: str = "",
     **extra: Any,
 ) -> str:
     """Render a Jinja2 page template extending base.html."""
@@ -121,6 +122,7 @@ def render_page(
         tool_label=tool_label,
         needs_mermaid=needs_mermaid,
         needs_math=needs_math,
+        markdown_href=markdown_href,
         **extra,
     )
     return rendered.rstrip("\n") + "\n"

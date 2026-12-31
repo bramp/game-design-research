@@ -251,6 +251,77 @@
     });
   }
 
+  // Copy raw Markdown twin to clipboard with in-memory cache and accessible status feedback
+  const mdTextCache = new Map();
+  const copyTimers = new WeakMap();
+  let lastCopyMessage = '';
+
+  function fetchMdText(url) {
+    if (mdTextCache.has(url)) return Promise.resolve(mdTextCache.get(url));
+    return fetch(url)
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.text();
+      })
+      .then((text) => {
+        mdTextCache.set(url, text);
+        return text;
+      });
+  }
+
+  function reportCopy(button, ok) {
+    const tip = button.nextElementSibling;
+    clearTimeout(copyTimers.get(button));
+    button.removeAttribute('data-copied');
+    button.removeAttribute('data-failed');
+    let message = ok ? 'Copied' : 'Copy failed';
+    if (message === lastCopyMessage) message += '\u00A0';
+    lastCopyMessage = message;
+    if (tip) tip.textContent = '';
+    void button.offsetWidth;
+    button.setAttribute(ok ? 'data-copied' : 'data-failed', '');
+    if (tip) requestAnimationFrame(() => { tip.textContent = message; });
+    copyTimers.set(button, setTimeout(() => {
+      button.removeAttribute('data-copied');
+      button.removeAttribute('data-failed');
+      if (tip) tip.textContent = '';
+    }, 2000));
+  }
+
+  async function copyMdFromUrl(button, url) {
+    try {
+      if (mdTextCache.has(url)) {
+        await navigator.clipboard.writeText(mdTextCache.get(url));
+        reportCopy(button, true);
+        return;
+      }
+      if (navigator.clipboard && navigator.clipboard.write && typeof ClipboardItem !== 'undefined') {
+        try {
+          const item = new ClipboardItem({
+            'text/plain': fetchMdText(url).then((text) => new Blob([text], { type: 'text/plain' })),
+          });
+          await navigator.clipboard.write([item]);
+          reportCopy(button, true);
+          return;
+        } catch {
+          // Fall through to plain fetch + writeText if ClipboardItem promise fails
+        }
+      }
+      const text = await fetchMdText(url);
+      await navigator.clipboard.writeText(text);
+      reportCopy(button, true);
+    } catch {
+      reportCopy(button, false);
+    }
+  }
+
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('button[data-copy-md]');
+    if (!btn) return;
+    const url = btn.getAttribute('data-copy-md');
+    if (url) copyMdFromUrl(btn, url);
+  });
+
   // KaTeX render strictly inside .math-inline / .math-display
   window.addEventListener('load', () => {
     if (window.renderMathInElement) {

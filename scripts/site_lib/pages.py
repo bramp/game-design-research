@@ -12,8 +12,14 @@ from typing import Any
 
 from tracks_loader import load_tracks_data
 
-from .layout import build_sidebar_context, render_page
-from .markdown import INLINE_MATH_RE, render_markdown, strip_md_to_plain, strip_nav_bars
+from .layout import REPO_URL, build_sidebar_context, render_page
+from .markdown import (
+    INLINE_MATH_RE,
+    render_markdown,
+    rewrite_markdown_links,
+    strip_md_to_plain,
+    strip_nav_bars,
+)
 from .media import resolve_topic_media
 from .seo import (
     SITE_BASE_URL,
@@ -220,12 +226,14 @@ def build_topic_pages(
             tool_label="Track Atlas" if has_tracks else "Scorecard",
             needs_mermaid=needs_mmd,
             needs_math=needs_math,
+            markdown_href=f"{stem}.md",
             book_title=meta["title"],
             part_title=part_title,
             chapter_num=idx + 1,
             total_chapters=len(ordered),
             chapter_title=ch["title"],
             chapter_filename=fn,
+            chapter_stem=stem,
             word_count=wc,
             read_min=read_min,
             hero=chapter_heroes.get(fn),
@@ -234,6 +242,10 @@ def build_topic_pages(
             next_chapter=_pager_entry(ordered[idx + 1][1], chapter_heroes) if idx < len(ordered) - 1 else None,
         )
         (ch_out / f"{stem}.html").write_text(out_html, encoding="utf-8")
+        (ch_out / f"{stem}.md").write_text(
+            rewrite_markdown_links(raw, "chapter", topic_slugs, repo_url=REPO_URL, topic_slug=slug),
+            encoding="utf-8",
+        )
         pages_written += 1
 
     (t_out / "search-index.json").write_text(json.dumps(search_docs, ensure_ascii=False), encoding="utf-8")
@@ -366,6 +378,19 @@ def build_topic_pages(
         lastmod=topic_lastmod,
         image_url=f"{topic_url}cover.jpg" if has_cover_jpg else None,
     )
+    topic_readme = td / "README.md"
+    topic_md_href = "index.md" if topic_readme.exists() else ""
+    if topic_readme.exists():
+        (t_out / "index.md").write_text(
+            rewrite_markdown_links(
+                topic_readme.read_text(encoding="utf-8"),
+                "topic",
+                topic_slugs,
+                repo_url=REPO_URL,
+                topic_slug=slug,
+            ),
+            encoding="utf-8",
+        )
     (t_out / "index.html").write_text(
         render_page(
             "topic.html",
@@ -382,6 +407,7 @@ def build_topic_pages(
             scorecard_href="./scorecard.html" if slug == "point-and-click" else ("./tracks.html" if has_tracks else ""),
             topic_slug=slug,
             tool_label="Track Atlas" if has_tracks else "Scorecard",
+            markdown_href=topic_md_href,
             subtitle=meta.get("subtitle", ""),
             category_label=cat_label_text,
             coverage_window=meta.get("coverage_window", ""),
@@ -457,8 +483,13 @@ def build_catalog_page(
     """Build the root catalog index.html and record its lastmod in page_lastmods."""
     root_readme_html = ""
     root_readme = repo_root / "README.md"
+    root_md_href = "index.md" if root_readme.exists() else ""
     if root_readme.exists():
         rm_txt = root_readme.read_text(encoding="utf-8")
+        (out_dir / "index.md").write_text(
+            rewrite_markdown_links(rm_txt, "root", topic_slugs, repo_url=REPO_URL),
+            encoding="utf-8",
+        )
         if "## Methodology" in rm_txt:
             meth = rm_txt.split("## Methodology", 1)[1].split("## ", 1)[0]
             root_readme_html, _, _ = render_markdown(
@@ -501,6 +532,7 @@ def build_catalog_page(
             site_base_rel="./",
             scorecard_href="./point-and-click/scorecard.html",
             topic_slug="catalog",
+            markdown_href=root_md_href,
             topic_count=len(topic_dirs),
             total_chapters_all=total_chapters_all,
             total_shots_all=total_shots_all,

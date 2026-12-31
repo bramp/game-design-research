@@ -11,6 +11,9 @@
   {% if canonical_url %}
   <link rel="canonical" href="{{ canonical_url }}">
   {% endif %}
+  {% if markdown_href %}
+  <link rel="alternate" type="text/markdown" href="{{ markdown_href }}">
+  {% endif %}
   <meta property="og:type" content="{{ og_type }}">
   <meta property="og:site_name" content="{{ site_name }}">
   <meta property="og:title" content="{{ title }}">

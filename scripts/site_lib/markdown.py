@@ -109,6 +109,115 @@ def rewrite_href(href: str, context: str, topic_slugs: set[str]) -> str:
     return href
 
 
+NON_IMG_LINK_RE = re.compile(r"(?<!!)\[([^\]]+)\]\(([^)\s]+)\)")
+
+
+def rewrite_md_href(
+    href: str,
+    context: str,
+    topic_slugs: set[str],
+    *,
+    repo_url: str = "",
+    topic_slug: str = "",
+) -> str:
+    """Rewrite relative Markdown links for published static-site .md mirrors."""
+    if not href or href.startswith(("http://", "https://", "mailto:", "#", "data:")):
+        return href
+    if "#" in href:
+        path_part, frag = href.split("#", 1)
+        frag_suffix = f"#{frag}"
+    else:
+        path_part, frag_suffix = href, ""
+
+    if context == "chapter":
+        if path_part in ("../../../README.md", "../../README.md"):
+            return "../../index.md" + frag_suffix
+        if path_part == "../README.md":
+            return "../index.md" + frag_suffix
+        if path_part.endswith("/README.md"):
+            return path_part[: -len("README.md")] + "index.md" + frag_suffix
+        return href
+    if context == "topic":
+        if path_part == "../../README.md":
+            return "../index.md" + frag_suffix
+        if path_part.endswith("/README.md"):
+            return path_part[: -len("README.md")] + "index.md" + frag_suffix
+        if path_part in ("./PROMPT.md", "PROMPT.md") and repo_url and topic_slug:
+            return f"{repo_url}/blob/main/topics/{topic_slug}/PROMPT.md{frag_suffix}"
+        return href
+    # context == "root"
+    for slug in topic_slugs:
+        if path_part == f"topics/{slug}/README.md":
+            return f"./{slug}/index.md" + frag_suffix
+        if path_part.startswith(f"topics/{slug}/") and path_part.endswith(".md"):
+            return "./" + path_part[len("topics/") :] + frag_suffix
+    if path_part in ("README.md", "./README.md"):
+        return "./index.md" + frag_suffix
+    return href
+
+
+def rewrite_markdown_links(
+    raw: str,
+    context: str,
+    topic_slugs: set[str],
+    *,
+    repo_url: str = "",
+    topic_slug: str = "",
+) -> str:
+    """Rewrite relative links in Markdown text while preserving fenced and inline code."""
+    normalized = raw.replace("\r\n", "\n").replace("\r", "\n")
+    out_lines: list[str] = []
+    in_fence = False
+    fence_char = ""
+    fence_len = 0
+
+    for line in normalized.split("\n"):
+        stripped = line.lstrip()
+        if not in_fence:
+            fm = FENCE_START_RE.match(stripped)
+            if fm:
+                in_fence = True
+                fence_char = "`"
+                fence_len = 3
+                out_lines.append(line)
+                continue
+        else:
+            if stripped.startswith(fence_char * fence_len) and stripped.strip() == fence_char * len(stripped.strip()):
+                in_fence = False
+            out_lines.append(line)
+            continue
+
+        code_spans: list[str] = []
+
+        def _stash_code(match: re.Match[str]) -> str:
+            tok = f"\x00MDCS{len(code_spans)}\x00"
+            code_spans.append(match.group(0))
+            return tok
+
+        protected = INLINE_CODE_RE.sub(_stash_code, line)
+
+        def _replace_link(match: re.Match[str]) -> str:
+            label, target = match.group(1), match.group(2)
+            rewritten = rewrite_md_href(
+                target,
+                context,
+                topic_slugs,
+                repo_url=repo_url,
+                topic_slug=topic_slug,
+            )
+            return f"[{label}]({rewritten})"
+
+        updated = NON_IMG_LINK_RE.sub(_replace_link, protected)
+        for i, original_code in enumerate(code_spans):
+            updated = updated.replace(f"\x00MDCS{i}\x00", original_code)
+        out_lines.append(updated)
+
+    result = "\n".join(out_lines)
+    if normalized.endswith("\n") and not result.endswith("\n"):
+        result += "\n"
+    return result
+
+
 def render_inline(
     text: str,
     context: str,

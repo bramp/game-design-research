@@ -47,7 +47,7 @@
   {% endif %}
   <div class="article" style="max-width:none; margin-top:34px;">{{ root_readme_html | safe }}</div>
   <footer class="site-footer">
-    Multi-topic research catalog · Built with pure Python 3 &amp; deployed keyless via GitHub Pages · <a href="{{ repo_url }}" target="_blank" rel="noopener">bramp/game-design-research</a>
+    Multi-topic research catalog · Built with pure Python 3 &amp; deployed keyless via GitHub Pages · {% if markdown_href %}<a href="./{{ markdown_href }}" type="text/markdown" data-md-alternate>View .md</a> · {% endif %}<a href="{{ repo_url }}/edit/main/README.md" target="_blank" rel="noopener">Edit on GitHub ↗</a> · <a href="{{ repo_url }}" target="_blank" rel="noopener">bramp/game-design-research</a>
   </footer>
 </main>
 {% endblock %}

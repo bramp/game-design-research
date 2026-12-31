@@ -562,6 +562,7 @@ h1, h2, h3 { text-wrap: balance; }
 .meta-chip {
   display: inline-flex;
   align-items: center;
+  min-block-size: 26px;
   padding: 4px 10px;
   border-radius: 6px;
   background: var(--bg-muted);
@@ -570,12 +571,47 @@ h1, h2, h3 { text-wrap: balance; }
   font-weight: 600;
   text-decoration: none;
 }
+.meta-btn {
+  border: 0;
+  font: inherit;
+  line-height: inherit;
+  cursor: pointer;
+}
 .chapter-hero .meta-chip {
   background: rgba(255, 255, 255, 0.12);
   color: #e2e8f0;
   backdrop-filter: blur(4px);
 }
-.chapter-hero a.meta-link:hover { background: rgba(255, 255, 255, 0.22); color: #ffffff; }
+.chapter-hero .meta-link:hover,
+.chapter-hero .meta-link:focus-visible { background: rgba(255, 255, 255, 0.22); color: #ffffff; }
+.chapter-hero .meta-btn[data-copied] { background: rgba(22, 163, 74, 0.42); color: #ffffff; }
+.chapter-hero .meta-btn[data-failed] { background: rgba(220, 38, 38, 0.42); color: #ffffff; }
+.copy-md-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+.copy-md-tip {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 3px 8px;
+  border-radius: 5px;
+  background: rgba(15, 23, 42, 0.92);
+  color: #f8fafc;
+  font-size: 0.7rem;
+  font-weight: 600;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 140ms ease;
+}
+.meta-btn[data-copied] + .copy-md-tip,
+.meta-btn[data-failed] + .copy-md-tip { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .copy-md-tip { transition: none; }
+}
 .article .meta-link { color: var(--accent); text-decoration: none; }
 
 /* Article Typography & Elements */

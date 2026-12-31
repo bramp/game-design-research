@@ -69,7 +69,7 @@
     </div>
     {% endfor %}
     <footer class="site-footer">
-      Coverage: {{ coverage_window }} · Compiled {{ compiled_date }} · {{ mermaid_total }} Mermaid diagrams · <a href="{{ repo_url }}" target="_blank" rel="noopener">View Source Repository</a>
+      Coverage: {{ coverage_window }} · Compiled {{ compiled_date }} · {{ mermaid_total }} Mermaid diagrams · {% if markdown_href %}<a href="./{{ markdown_href }}" type="text/markdown" data-md-alternate>View .md</a> · {% endif %}<a href="{{ repo_url }}/edit/main/topics/{{ topic_slug }}/README.md" target="_blank" rel="noopener">Edit on GitHub ↗</a> · <a href="{{ repo_url }}" target="_blank" rel="noopener">View Source Repository</a>
     </footer>
   </div>
 </main>

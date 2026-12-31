@@ -23,6 +23,8 @@ def verify_site(out_dir: Path, repo_root: Path) -> int:
         return 1
     errs: list[str] = []
     attr_re = re.compile(r'(?<![\w-])(?:href|src)="([^"]+)"')
+    tag_re = re.compile(r"<([a-zA-Z][\w:-]*)\b([^>]*)>")
+    copy_md_re = re.compile(r'data-copy-md="([^"]+)"')
     img_tag_re = re.compile(r"<img\b[^>]*>", re.IGNORECASE)
     code_strip_re = re.compile(r"<pre class=\"code-block\">.*?</pre>|<code>.*?</code>", re.DOTALL)
     attr_strip_re = re.compile(r'data-mermaid-src="[^"]*"')
@@ -37,31 +39,56 @@ def verify_site(out_dir: Path, repo_root: Path) -> int:
         text = hf.read_text(encoding="utf-8")
         if "\x00" in text:
             errs.append(f"{rel}: contains unresolved placeholder NUL token")
-        for m in attr_re.finditer(text):
-            val = html.unescape(m.group(1)).strip()
-            if not val or val.startswith(("http://", "https://", "mailto:", "#", "data:", "javascript:")):
-                continue
+        for tag_m in tag_re.finditer(text):
+            tag_attrs = tag_m.group(2)
+            has_md_mime = 'type="text/markdown"' in tag_attrs
+            for m in attr_re.finditer(tag_attrs):
+                val = html.unescape(m.group(1)).strip()
+                if not val or val.startswith(("http://", "https://", "mailto:", "#", "data:", "javascript:")):
+                    continue
+                path_part = unquote(val.split("#", 1)[0].split("?", 1)[0])
+                if not path_part:
+                    continue
+                target = (hf.parent / path_part).resolve()
+                if path_part.endswith(".md"):
+                    expected_md = (hf.parent / f"{hf.stem}.md").resolve()
+                    if not (has_md_mime and target == expected_md):
+                        errs.append(f"{rel}: unexpected internal .md link -> {val}")
+                if not target.exists():
+                    errs.append(f"{rel}: broken local asset/link -> {val}")
+        for cm in copy_md_re.finditer(text):
+            val = html.unescape(cm.group(1)).strip()
             path_part = unquote(val.split("#", 1)[0].split("?", 1)[0])
-            if not path_part:
-                continue
-            if path_part.endswith(".md"):
-                errs.append(f"{rel}: unexpected internal .md link -> {val}")
             target = (hf.parent / path_part).resolve()
-            if not target.exists():
-                errs.append(f"{rel}: broken local asset/link -> {val}")
+            if not path_part.endswith(".md"):
+                errs.append(f"{rel}: data-copy-md does not point to a .md file -> {val}")
+            elif not target.exists():
+                errs.append(f"{rel}: broken data-copy-md target -> {val}")
         for im_tag in img_tag_re.findall(text):
             if 'fetchpriority="high"' in im_tag and 'loading="lazy"' in im_tag:
                 errs.append(f"{rel}: LCP image combines fetchpriority='high' with loading='lazy'")
+        needs_md_mirror = False
         if len(rel.parts) == 3 and rel.parts[1] == "chapters":
+            needs_md_mirror = True
             if 'class="chapter-hero"' not in text:
                 errs.append(f"{rel}: missing chapter-hero header")
             if 'fetchpriority="high"' not in text:
                 errs.append(f"{rel}: missing fetchpriority='high' hero image")
         elif len(rel.parts) == 2 and rel.name == "index.html":
+            needs_md_mirror = True
             if 'class="topic-hero"' not in text:
                 errs.append(f"{rel}: missing topic-hero banner")
             if 'class="chapter-card-media"' not in text:
                 errs.append(f"{rel}: missing illustrated chapter-card-media")
+        elif len(rel.parts) == 1 and rel.name == "index.html":
+            needs_md_mirror = True
+        if needs_md_mirror:
+            alt_tag = f'<link rel="alternate" type="text/markdown" href="{html.escape(hf.stem + ".md", quote=True)}">'
+            if alt_tag not in text:
+                errs.append(f"{rel}: missing alternate text/markdown link for {hf.stem}.md")
+            md_sibling = hf.parent / f"{hf.stem}.md"
+            if not md_sibling.is_file() or md_sibling.stat().st_size == 0:
+                errs.append(f"{rel}: missing or empty sibling Markdown mirror {md_sibling.name}")
         if f"googletagmanager.com/gtag/js?id={GA4_MEASUREMENT_ID}" not in text:
             errs.append(f"{rel}: missing GA4 gtag.js snippet ({GA4_MEASUREMENT_ID})")
         if f"gtag('config', '{GA4_MEASUREMENT_ID}', {{ content_group: '{GA4_CONTENT_GROUP}' }})" not in text:
@@ -156,7 +183,26 @@ def verify_site(out_dir: Path, repo_root: Path) -> int:
                     f"sitemap.xml: expected {len(found_urls)} <lastmod> entries, found {lastmod_count}"
                 )
 
-    print(f"Verified {len(html_files)} HTML pages in {out_dir}.")
+    md_files = sorted(out_dir.rglob("*.md"))
+    md_fenced_re = re.compile(r"```.*?```", re.DOTALL)
+    md_inline_code_re = re.compile(r"`[^`\n]+`")
+    md_ref_re = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)\)")
+    for mf in md_files:
+        mrel = mf.relative_to(out_dir)
+        mtext = mf.read_text(encoding="utf-8")
+        cleaned = md_inline_code_re.sub("", md_fenced_re.sub("", mtext))
+        for m in md_ref_re.finditer(cleaned):
+            val = m.group(1).strip()
+            if not val or val.startswith(("http://", "https://", "mailto:", "#", "data:")):
+                continue
+            path_part = unquote(val.split("#", 1)[0].split("?", 1)[0])
+            if not path_part:
+                continue
+            target = (mf.parent / path_part).resolve()
+            if not target.exists():
+                errs.append(f"{mrel}: broken relative Markdown link/image -> {val}")
+
+    print(f"Verified {len(html_files)} HTML pages and {len(md_files)} Markdown mirrors in {out_dir}.")
     if errs:
         print(f"FAILED site verification with {len(errs)} error(s):")
         for e in errs[:40]:
