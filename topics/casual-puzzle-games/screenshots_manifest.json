@@ -1,0 +1,743 @@
+{
+  "tetris_classic": {
+    "title": "Tetris",
+    "images": [
+      {
+        "filename": "tetris_classic_wiki_01.png",
+        "path": "screenshots/tetris_classic_wiki_01.png",
+        "source": "wikipedia",
+        "source_url": "https://upload.wikimedia.org/wikipedia/en/0/0b/Tetris_%28Elektronika_60%29_screenshot.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page_url": "https://en.wikipedia.org/wiki/Tetris",
+        "title": "File:Tetris (Elektronika 60) screenshot.png",
+        "width": 364,
+        "height": 273,
+        "bytes": 11800
+      },
+      {
+        "filename": "tetris_classic_yt_3udorPe_w1M.jpg",
+        "path": "screenshots/tetris_classic_yt_3udorPe_w1M.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/3udorPe_w1M/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=3udorPe_w1M",
+        "bytes": 170597
+      }
+    ]
+  },
+  "puyo_puyo_tsu": {
+    "title": "Puyo Puyo Tsu",
+    "images": [
+      {
+        "filename": "puyo_puyo_tsu_yt_LBSXWy2kw9E.jpg",
+        "path": "screenshots/puyo_puyo_tsu_yt_LBSXWy2kw9E.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/LBSXWy2kw9E/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=LBSXWy2kw9E",
+        "bytes": 186185
+      },
+      {
+        "filename": "puyo_puyo_tsu_yt_qglEpGTrTFE.jpg",
+        "path": "screenshots/puyo_puyo_tsu_yt_qglEpGTrTFE.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/qglEpGTrTFE/sddefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=qglEpGTrTFE",
+        "bytes": 64492
+      },
+      {
+        "filename": "puyo_puyo_tsu_yt_uiLlatuDhRo.jpg",
+        "path": "screenshots/puyo_puyo_tsu_yt_uiLlatuDhRo.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/uiLlatuDhRo/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=uiLlatuDhRo",
+        "bytes": 197375
+      }
+    ]
+  },
+  "puyo_puyo_champions": {
+    "title": "Puyo Puyo Champions",
+    "images": [
+      {
+        "filename": "puyo_puyo_champions_01.jpg",
+        "path": "screenshots/puyo_puyo_champions_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/971620/ss_7997d0a147b881436bcd17b6b9f895abf0cf44ae.1920x1080.jpg?t=1769706695",
+        "store_url": "https://store.steampowered.com/app/971620/",
+        "bytes": 620988
+      },
+      {
+        "filename": "puyo_puyo_champions_02.jpg",
+        "path": "screenshots/puyo_puyo_champions_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/971620/ss_35c3c5dcfe83b0facf6ee9b910ebda22edd6cd19.1920x1080.jpg?t=1769706695",
+        "store_url": "https://store.steampowered.com/app/971620/",
+        "bytes": 421411
+      },
+      {
+        "filename": "puyo_puyo_champions_03.jpg",
+        "path": "screenshots/puyo_puyo_champions_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/971620/ss_68979dcd58efb75a6f2090891a625c748d90fc1d.1920x1080.jpg?t=1769706695",
+        "store_url": "https://store.steampowered.com/app/971620/",
+        "bytes": 449934
+      }
+    ]
+  },
+  "puzzle_bobble": {
+    "title": "Puzzle Bobble",
+    "images": [
+      {
+        "filename": "puzzle_bobble_wiki_01.png",
+        "path": "screenshots/puzzle_bobble_wiki_01.png",
+        "source": "wikipedia",
+        "source_url": "https://upload.wikimedia.org/wikipedia/en/8/8c/ARC_Puzzle_Bobble_%28Bust-a-Move%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page_url": "https://en.wikipedia.org/wiki/Puzzle_Bobble",
+        "title": "File:ARC Puzzle Bobble (Bust-a-Move).png",
+        "width": 320,
+        "height": 224,
+        "bytes": 22111
+      },
+      {
+        "filename": "puzzle_bobble_yt_t0paXhcRQl0.jpg",
+        "path": "screenshots/puzzle_bobble_yt_t0paXhcRQl0.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/t0paXhcRQl0/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=t0paXhcRQl0",
+        "bytes": 167974
+      }
+    ]
+  },
+  "bejeweled_deluxe": {
+    "title": "Bejeweled Deluxe",
+    "images": [
+      {
+        "filename": "bejeweled_deluxe_01.jpg",
+        "path": "screenshots/bejeweled_deluxe_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3350/0000000545.1920x1080.jpg?t=1628006310",
+        "store_url": "https://store.steampowered.com/app/3350/",
+        "bytes": 60850
+      },
+      {
+        "filename": "bejeweled_deluxe_02.jpg",
+        "path": "screenshots/bejeweled_deluxe_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3350/0000000547.1920x1080.jpg?t=1628006310",
+        "store_url": "https://store.steampowered.com/app/3350/",
+        "bytes": 53202
+      }
+    ]
+  },
+  "bejeweled_3": {
+    "title": "Bejeweled 3",
+    "images": [
+      {
+        "filename": "bejeweled_3_01.jpg",
+        "path": "screenshots/bejeweled_3_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/78000/ss_b2eb4ba6d54f1d7fbff69d7050c6d4eda34767fd.1920x1080.jpg?t=1725652822",
+        "store_url": "https://store.steampowered.com/app/78000/",
+        "bytes": 443412
+      },
+      {
+        "filename": "bejeweled_3_02.jpg",
+        "path": "screenshots/bejeweled_3_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/78000/ss_6bfcbde3cec2f608459f014ce79b8f82b2954ebf.1920x1080.jpg?t=1725652822",
+        "store_url": "https://store.steampowered.com/app/78000/",
+        "bytes": 333425
+      },
+      {
+        "filename": "bejeweled_3_03.jpg",
+        "path": "screenshots/bejeweled_3_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/78000/ss_acdcae62a87609b7d1dcdad8b5f9782d5d39a909.1920x1080.jpg?t=1725652822",
+        "store_url": "https://store.steampowered.com/app/78000/",
+        "bytes": 238257
+      },
+      {
+        "filename": "bejeweled_3_extra_01.jpg",
+        "path": "screenshots/bejeweled_3_extra_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/78000/ss_dffe2d8170a18c0f630d922fb8781aae5bb394be.1920x1080.jpg?t=1725652822",
+        "store_url": "https://store.steampowered.com/app/78000/",
+        "bytes": 361151
+      },
+      {
+        "filename": "bejeweled_3_extra_02.jpg",
+        "path": "screenshots/bejeweled_3_extra_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/78000/ss_ba14b972a9088a3749556162af72f548c778fc13.1920x1080.jpg?t=1725652822",
+        "store_url": "https://store.steampowered.com/app/78000/",
+        "bytes": 451581
+      },
+      {
+        "filename": "bejeweled_3_extra_04.jpg",
+        "path": "screenshots/bejeweled_3_extra_04.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/78000/ss_150b3fe80fb78bc94f43ae67d3efdc3272efbacb.1920x1080.jpg?t=1725652822",
+        "store_url": "https://store.steampowered.com/app/78000/",
+        "bytes": 487792
+      }
+    ]
+  },
+  "zuma_deluxe": {
+    "title": "Zuma Deluxe",
+    "images": [
+      {
+        "filename": "zuma_deluxe_01.jpg",
+        "path": "screenshots/zuma_deluxe_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3330/0000000520.1920x1080.jpg?t=1627918693",
+        "store_url": "https://store.steampowered.com/app/3330/",
+        "bytes": 138894
+      },
+      {
+        "filename": "zuma_deluxe_02.jpg",
+        "path": "screenshots/zuma_deluxe_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3330/0000000524.1920x1080.jpg?t=1627918693",
+        "store_url": "https://store.steampowered.com/app/3330/",
+        "bytes": 140541
+      },
+      {
+        "filename": "zuma_deluxe_extra_02.jpg",
+        "path": "screenshots/zuma_deluxe_extra_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3330/0000000522.1920x1080.jpg?t=1627918693",
+        "store_url": "https://store.steampowered.com/app/3330/",
+        "bytes": 155891
+      }
+    ]
+  },
+  "zumas_revenge": {
+    "title": "Zuma's Revenge!",
+    "images": [
+      {
+        "filename": "zumas_revenge_01.jpg",
+        "path": "screenshots/zumas_revenge_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3620/ss_e9f8428b0affd2c3f83996fe752dd4d56c3c3903.1920x1080.jpg?t=1628007882",
+        "store_url": "https://store.steampowered.com/app/3620/",
+        "bytes": 1404843
+      },
+      {
+        "filename": "zumas_revenge_02.jpg",
+        "path": "screenshots/zumas_revenge_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3620/ss_3ef4a405901f2bf26961889220d497e02696e743.1920x1080.jpg?t=1628007882",
+        "store_url": "https://store.steampowered.com/app/3620/",
+        "bytes": 1602372
+      }
+    ]
+  },
+  "lumines": {
+    "title": "LUMINES REMASTERED",
+    "images": [
+      {
+        "filename": "lumines_01.jpg",
+        "path": "screenshots/lumines_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851670/ss_1997b6fc9469d6d6a471afaf4af7191d22f712c1.1920x1080.jpg?t=1785432610",
+        "store_url": "https://store.steampowered.com/app/851670/",
+        "bytes": 505488
+      },
+      {
+        "filename": "lumines_02.jpg",
+        "path": "screenshots/lumines_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851670/ss_1ebe44ef36c14eedb49470dcee188dd6d489b7b9.1920x1080.jpg?t=1785432610",
+        "store_url": "https://store.steampowered.com/app/851670/",
+        "bytes": 399052
+      },
+      {
+        "filename": "lumines_03.jpg",
+        "path": "screenshots/lumines_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851670/ss_df95b3d453d55c66825c11b66c9a255979e26598.1920x1080.jpg?t=1785432610",
+        "store_url": "https://store.steampowered.com/app/851670/",
+        "bytes": 342819
+      }
+    ]
+  },
+  "peggle": {
+    "title": "Peggle Deluxe",
+    "images": [
+      {
+        "filename": "peggle_01.jpg",
+        "path": "screenshots/peggle_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/0000001531.1920x1080.jpg?t=1777394376",
+        "store_url": "https://store.steampowered.com/app/3480/",
+        "bytes": 271504
+      },
+      {
+        "filename": "peggle_02.jpg",
+        "path": "screenshots/peggle_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/0000001535.1920x1080.jpg?t=1777394376",
+        "store_url": "https://store.steampowered.com/app/3480/",
+        "bytes": 245438
+      },
+      {
+        "filename": "peggle_03.jpg",
+        "path": "screenshots/peggle_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/0000001539.1920x1080.jpg?t=1777394376",
+        "store_url": "https://store.steampowered.com/app/3480/",
+        "bytes": 255161
+      }
+    ]
+  },
+  "peggle_nights": {
+    "title": "Peggle Nights",
+    "images": [
+      {
+        "filename": "peggle_nights_01.jpg",
+        "path": "screenshots/peggle_nights_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3540/0000005571.1920x1080.jpg?t=1777484454",
+        "store_url": "https://store.steampowered.com/app/3540/",
+        "bytes": 184614
+      },
+      {
+        "filename": "peggle_nights_02.jpg",
+        "path": "screenshots/peggle_nights_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3540/0000005581.1920x1080.jpg?t=1777484454",
+        "store_url": "https://store.steampowered.com/app/3540/",
+        "bytes": 191985
+      }
+    ]
+  },
+  "puzzle_quest": {
+    "title": "Puzzle Quest: Challenge of the Warlords",
+    "images": [
+      {
+        "filename": "puzzle_quest_01.jpg",
+        "path": "screenshots/puzzle_quest_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12500/0000003423.1920x1080.jpg?t=1478043255",
+        "store_url": "https://store.steampowered.com/app/12500/",
+        "bytes": 166155
+      },
+      {
+        "filename": "puzzle_quest_02.jpg",
+        "path": "screenshots/puzzle_quest_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12500/0000003426.1920x1080.jpg?t=1478043255",
+        "store_url": "https://store.steampowered.com/app/12500/",
+        "bytes": 383067
+      },
+      {
+        "filename": "puzzle_quest_03.jpg",
+        "path": "screenshots/puzzle_quest_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12500/0000003429.1920x1080.jpg?t=1478043255",
+        "store_url": "https://store.steampowered.com/app/12500/",
+        "bytes": 230323
+      },
+      {
+        "filename": "puzzle_quest_extra_01.jpg",
+        "path": "screenshots/puzzle_quest_extra_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12500/0000003424.1920x1080.jpg?t=1478043255",
+        "store_url": "https://store.steampowered.com/app/12500/",
+        "bytes": 256717
+      },
+      {
+        "filename": "puzzle_quest_extra_02.jpg",
+        "path": "screenshots/puzzle_quest_extra_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12500/0000003425.1920x1080.jpg?t=1478043255",
+        "store_url": "https://store.steampowered.com/app/12500/",
+        "bytes": 323247
+      }
+    ]
+  },
+  "candy_crush_saga": {
+    "title": "Candy Crush Saga",
+    "images": [
+      {
+        "filename": "candy_crush_saga_yt__7Qm5iC9NwM.jpg",
+        "path": "screenshots/candy_crush_saga_yt__7Qm5iC9NwM.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/_7Qm5iC9NwM/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=_7Qm5iC9NwM",
+        "bytes": 118359
+      },
+      {
+        "filename": "candy_crush_saga_yt_x0f8M6RKbrE.jpg",
+        "path": "screenshots/candy_crush_saga_yt_x0f8M6RKbrE.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/x0f8M6RKbrE/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=x0f8M6RKbrE",
+        "bytes": 149064
+      }
+    ]
+  },
+  "threes": {
+    "title": "Threes!",
+    "images": [
+      {
+        "filename": "threes_yt__BaHsPeAlww.jpg",
+        "path": "screenshots/threes_yt__BaHsPeAlww.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/_BaHsPeAlww/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=_BaHsPeAlww",
+        "bytes": 10856
+      }
+    ]
+  },
+  "game_2048": {
+    "title": "2048",
+    "images": [
+      {
+        "filename": "game_2048_wiki_02.png",
+        "path": "screenshots/game_2048_wiki_02.png",
+        "source": "wikipedia",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/2048_win.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page_url": "https://en.wikipedia.org/wiki/2048_%28video_game%29",
+        "title": "File:2048 win.png",
+        "width": 620,
+        "height": 794,
+        "bytes": 41265
+      }
+    ]
+  },
+  "tetris_effect": {
+    "title": "Tetris Effect: Connected",
+    "images": [
+      {
+        "filename": "tetris_effect_01.jpg",
+        "path": "screenshots/tetris_effect_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003590/ss_8ba09dc00d14f6a454c5bd62e0166cd56176841a.1920x1080.jpg?t=1774036904",
+        "store_url": "https://store.steampowered.com/app/1003590/",
+        "bytes": 783133
+      },
+      {
+        "filename": "tetris_effect_02.jpg",
+        "path": "screenshots/tetris_effect_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003590/ss_84450b142fa7680b267f00c90f5bdcfef92a6ecc.1920x1080.jpg?t=1774036904",
+        "store_url": "https://store.steampowered.com/app/1003590/",
+        "bytes": 947425
+      },
+      {
+        "filename": "tetris_effect_03.jpg",
+        "path": "screenshots/tetris_effect_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003590/ss_1f88ee71d3ff41e80ec92174d002142ced82d34a.1920x1080.jpg?t=1774036904",
+        "store_url": "https://store.steampowered.com/app/1003590/",
+        "bytes": 492261
+      }
+    ]
+  },
+  "grindstone": {
+    "title": "Grindstone",
+    "images": [
+      {
+        "filename": "grindstone_01.jpg",
+        "path": "screenshots/grindstone_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818690/ss_526d3aa89e177b21c93bd67be911d44366b4af6c.1920x1080.jpg?t=1797554700",
+        "store_url": "https://store.steampowered.com/app/1818690/",
+        "bytes": 519510
+      },
+      {
+        "filename": "grindstone_02.jpg",
+        "path": "screenshots/grindstone_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818690/ss_e45abaffe0668b0835d904aef263c138dc7c9a46.1920x1080.jpg?t=1797554700",
+        "store_url": "https://store.steampowered.com/app/1818690/",
+        "bytes": 326395
+      },
+      {
+        "filename": "grindstone_03.jpg",
+        "path": "screenshots/grindstone_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818690/ss_a3a7a35b06f9abfa541ba7106b6be1b4c7ccb3df.1920x1080.jpg?t=1797554700",
+        "store_url": "https://store.steampowered.com/app/1818690/",
+        "bytes": 478080
+      }
+    ]
+  },
+  "royal_match": {
+    "title": "Royal Match",
+    "images": [
+      {
+        "filename": "royal_match_yt_UjDAoFAVsoU.jpg",
+        "path": "screenshots/royal_match_yt_UjDAoFAVsoU.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/UjDAoFAVsoU/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=UjDAoFAVsoU",
+        "bytes": 124093
+      },
+      {
+        "filename": "royal_match_yt_GS0K4UkZKcE.jpg",
+        "path": "screenshots/royal_match_yt_GS0K4UkZKcE.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/GS0K4UkZKcE/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=GS0K4UkZKcE",
+        "bytes": 129445
+      },
+      {
+        "filename": "royal_match_yt_PiDAQb3l9CY.jpg",
+        "path": "screenshots/royal_match_yt_PiDAQb3l9CY.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/PiDAQb3l9CY/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=PiDAQb3l9CY",
+        "bytes": 80556
+      }
+    ]
+  },
+  "dorfromantik": {
+    "title": "Dorfromantik",
+    "images": [
+      {
+        "filename": "dorfromantik_01.jpg",
+        "path": "screenshots/dorfromantik_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455840/ss_a49e5fcc5301e8a05a1da7ce233a5377cf680e98.1920x1080.jpg?t=1786951108",
+        "store_url": "https://store.steampowered.com/app/1455840/",
+        "bytes": 357455
+      },
+      {
+        "filename": "dorfromantik_02.jpg",
+        "path": "screenshots/dorfromantik_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455840/ss_9784fc1bd96a71b0a4b840740fe0b0387d69cfab.1920x1080.jpg?t=1786951108",
+        "store_url": "https://store.steampowered.com/app/1455840/",
+        "bytes": 725159
+      },
+      {
+        "filename": "dorfromantik_03.jpg",
+        "path": "screenshots/dorfromantik_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455840/ss_bcc712bf21fd4d9c8f7451196f3a35ed7ffc6471.1920x1080.jpg?t=1786951108",
+        "store_url": "https://store.steampowered.com/app/1455840/",
+        "bytes": 744278
+      }
+    ]
+  },
+  "suika_game": {
+    "title": "Suika Game",
+    "images": [
+      {
+        "filename": "suika_game_wiki_01.png",
+        "path": "screenshots/suika_game_wiki_01.png",
+        "source": "wikipedia",
+        "source_url": "https://upload.wikimedia.org/wikipedia/en/3/36/Suika_Game_Gameplay.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page_url": "https://en.wikipedia.org/wiki/Suika_Game",
+        "title": "File:Suika Game Gameplay.png",
+        "width": 421,
+        "height": 237,
+        "bytes": 118841
+      },
+      {
+        "filename": "suika_game_yt_eh_xSyPsEVI.jpg",
+        "path": "screenshots/suika_game_yt_eh_xSyPsEVI.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/eh_xSyPsEVI/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=eh_xSyPsEVI",
+        "bytes": 121566
+      }
+    ]
+  },
+  "peglin": {
+    "title": "Peglin",
+    "images": [
+      {
+        "filename": "peglin_01.jpg",
+        "path": "screenshots/peglin_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_1a2afdad48b809a7adecea90516889316d4f21bc.1920x1080.jpg?t=1779945876",
+        "store_url": "https://store.steampowered.com/app/1296610/",
+        "bytes": 489856
+      },
+      {
+        "filename": "peglin_02.jpg",
+        "path": "screenshots/peglin_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_d9500deafacd3157289e864bdd60067a702b9b54.1920x1080.jpg?t=1779945876",
+        "store_url": "https://store.steampowered.com/app/1296610/",
+        "bytes": 348097
+      },
+      {
+        "filename": "peglin_03.jpg",
+        "path": "screenshots/peglin_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_21a003dcd5c8e1650a6e55801d2628d8fb2c9a22.1920x1080.jpg?t=1779945876",
+        "store_url": "https://store.steampowered.com/app/1296610/",
+        "bytes": 542628
+      }
+    ]
+  },
+  "mini_metro": {
+    "title": "Mini Metro",
+    "images": [
+      {
+        "filename": "mini_metro_01.jpg",
+        "path": "screenshots/mini_metro_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287980/ss_c7bc5df7e606504709e9f53ff9c7584ac4c01b18.1920x1080.jpg?t=1724386220",
+        "store_url": "https://store.steampowered.com/app/287980/",
+        "bytes": 250233
+      },
+      {
+        "filename": "mini_metro_02.jpg",
+        "path": "screenshots/mini_metro_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287980/ss_59eb8258fcfe32686ec98d5ac9fc922cacaca412.1920x1080.jpg?t=1724386220",
+        "store_url": "https://store.steampowered.com/app/287980/",
+        "bytes": 221939
+      }
+    ]
+  },
+  "chuzzle": {
+    "title": "Chuzzle Deluxe",
+    "images": [
+      {
+        "filename": "chuzzle_01.jpg",
+        "path": "screenshots/chuzzle_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3310/0000000535.1920x1080.jpg?t=1729270121",
+        "store_url": "https://store.steampowered.com/app/3310/",
+        "bytes": 154517
+      },
+      {
+        "filename": "chuzzle_02.jpg",
+        "path": "screenshots/chuzzle_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3310/0000000539.1920x1080.jpg?t=1729270121",
+        "store_url": "https://store.steampowered.com/app/3310/",
+        "bytes": 107733
+      }
+    ]
+  },
+  "ballionaire": {
+    "title": "Ballionaire",
+    "images": [
+      {
+        "filename": "ballionaire_01.jpg",
+        "path": "screenshots/ballionaire_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/ss_0b9188304e5f8c80f03281fd71d412ae40296edf.1920x1080.jpg?t=1794830863",
+        "store_url": "https://store.steampowered.com/app/2667120/",
+        "bytes": 574303
+      },
+      {
+        "filename": "ballionaire_02.jpg",
+        "path": "screenshots/ballionaire_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/ss_91e2efec7c585326e253c436c0c9aafcedfbb4e7.1920x1080.jpg?t=1794830863",
+        "store_url": "https://store.steampowered.com/app/2667120/",
+        "bytes": 309599
+      }
+    ]
+  },
+  "you_must_build_a_boat": {
+    "title": "You Must Build A Boat",
+    "images": [
+      {
+        "filename": "you_must_build_a_boat_01.jpg",
+        "path": "screenshots/you_must_build_a_boat_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/290890/ss_96ea9d520df28e3ebb0cf7ee26f0389b3b440816.1920x1080.jpg?t=1572437592",
+        "store_url": "https://store.steampowered.com/app/290890/",
+        "bytes": 408412
+      },
+      {
+        "filename": "you_must_build_a_boat_02.jpg",
+        "path": "screenshots/you_must_build_a_boat_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/290890/ss_f63ba73563c1e50e5a4dea01149246cfc322def1.1920x1080.jpg?t=1572437592",
+        "store_url": "https://store.steampowered.com/app/290890/",
+        "bytes": 425836
+      }
+    ]
+  },
+  "islanders": {
+    "title": "ISLANDERS",
+    "images": [
+      {
+        "filename": "islanders_01.jpg",
+        "path": "screenshots/islanders_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1046030/ss_8c62b14de6d60916ff35a50000596bff79fadd71.1920x1080.jpg?t=1760689653",
+        "store_url": "https://store.steampowered.com/app/1046030/",
+        "bytes": 292366
+      },
+      {
+        "filename": "islanders_02.jpg",
+        "path": "screenshots/islanders_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1046030/ss_4cc2e91e9f14f145ad05ad815592df4fc7274bfb.1920x1080.jpg?t=1760689653",
+        "store_url": "https://store.steampowered.com/app/1046030/",
+        "bytes": 359891
+      }
+    ]
+  },
+  "drop_duchy": {
+    "title": "Drop Duchy",
+    "images": [
+      {
+        "filename": "drop_duchy_01.jpg",
+        "path": "screenshots/drop_duchy_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525310/ss_f81d694396f3a8c2050d275444dbcb010e2ff693.1920x1080.jpg?t=1796902068",
+        "store_url": "https://store.steampowered.com/app/2525310/",
+        "bytes": 555473
+      },
+      {
+        "filename": "drop_duchy_02.jpg",
+        "path": "screenshots/drop_duchy_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525310/ss_54e5c4d6c3096b633b26087d14c3460bbd2be068.1920x1080.jpg?t=1796902068",
+        "store_url": "https://store.steampowered.com/app/2525310/",
+        "bytes": 314979
+      }
+    ]
+  },
+  "puyo_puyo_tetris_2": {
+    "title": "Puyo Puyo Tetris 2",
+    "images": [
+      {
+        "filename": "puyo_puyo_tetris_2_01.jpg",
+        "path": "screenshots/puyo_puyo_tetris_2_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259790/ss_fbdcbad179eddd5b83d1b4fd5b46d5ab243f441b.1920x1080.jpg?t=1763679729",
+        "store_url": "https://store.steampowered.com/app/1259790/",
+        "bytes": 270983
+      },
+      {
+        "filename": "puyo_puyo_tetris_2_02.jpg",
+        "path": "screenshots/puyo_puyo_tetris_2_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259790/ss_4c7b950409e462cd3e08fb292a09d0ee0977836b.1920x1080.jpg?t=1763679729",
+        "store_url": "https://store.steampowered.com/app/1259790/",
+        "bytes": 274274
+      }
+    ]
+  },
+  "a_little_to_the_left": {
+    "title": "A Little to the Left",
+    "images": [
+      {
+        "filename": "a_little_to_the_left_01.jpg",
+        "path": "screenshots/a_little_to_the_left_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1629520/ss_dfd3c87efd52db3ea48b4de22de569bd9eb42ca2.1920x1080.jpg?t=1794218420",
+        "store_url": "https://store.steampowered.com/app/1629520/",
+        "bytes": 442331
+      },
+      {
+        "filename": "a_little_to_the_left_02.jpg",
+        "path": "screenshots/a_little_to_the_left_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1629520/ss_e6cd2f2ed8d46c018fd78ad0857478156380caf9.1920x1080.jpg?t=1794218420",
+        "store_url": "https://store.steampowered.com/app/1629520/",
+        "bytes": 292171
+      }
+    ]
+  }
+}

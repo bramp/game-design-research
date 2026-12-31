@@ -73,6 +73,15 @@ BOOK_SERIES_CONFIG: dict[str, dict[str, str]] = {
         "accent_soft": "#eef2ff",
         "cover_bg": "#111322",
     },
+    "casual-puzzle-games": {
+        "volume_label": "VOLUME VI",
+        "category_badge": "GENRE DESIGN MONOGRAPH",
+        "short_title": "Casual & Arcade Puzzle Games",
+        "accent": "#be185d",
+        "accent_light": "#f472b6",
+        "accent_soft": "#fdf2f8",
+        "cover_bg": "#18101c",
+    },
 }
 
 GAME_TITLE_OVERRIDES: dict[str, str] = {
@@ -92,6 +101,17 @@ GAME_TITLE_OVERRIDES: dict[str, str] = {
     "day_of_the_tentacle": "Day of the Tentacle",
     "return_to_monkey_island": "Return to Monkey Island",
     "zero_sievert": "ZERO Sievert",
+    "puyo_puyo_tsu": "Puyo Puyo Tsu",
+    "candy_crush_saga": "Candy Crush Saga",
+    "tetris_effect": "Tetris Effect: Connected",
+    "royal_match": "Royal Match",
+    "suika_game": "Suika Game",
+    "puzzle_bobble": "Puzzle Bobble",
+    "puzzle_quest": "Puzzle Quest: Challenge of the Warlords",
+    "threes_and_2048": "Threes! & 2048",
+    "lumines": "Lumines: Puzzle Fusion",
+    "you_must_build_a_boat": "You Must Build A Boat",
+    "drop_duchy": "Drop Duchy",
 }
 
 

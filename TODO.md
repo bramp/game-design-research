@@ -5,7 +5,7 @@ Backlog of proposed chapters, standalone business/product monographs, interactiv
 Current published baseline:
 
 - **General Strategy & Publishing Playbook (1):** [Indie Game Marketing, Conventions & Publishing Playbook](topics/indie-marketing-publishing/README.md) (28 chapters · 2016–2026)
-- **Genre Design & Review Monographs (5):** [Point-and-Click Adventure Games](topics/point-and-click/README.md) (43 chapters · 1976–2026) · [Top-Down, Isometric & Arcade Racing Games](topics/top-down-racing/README.md) (34 chapters · 1974–2026) · [Top-Down Action-Tactics & Squad Shoot 'Em Ups](topics/squad-tactics-shmup/README.md) (32 chapters · 1985–2026) · [Detective, Deduction & Information-Gated Mystery Games ("Metroidbrainias")](topics/deduction-and-metroidbrainias/README.md) (37 chapters · 1981–2026) · [Turn-Based Squad Tactics & Strategy-RPGs](topics/turn-based-tactics/README.md) (37 chapters · 1988–2026)
+- **Genre Design & Review Monographs (6):** [Point-and-Click Adventure Games](topics/point-and-click/README.md) (43 chapters · 1976–2026) · [Top-Down, Isometric & Arcade Racing Games](topics/top-down-racing/README.md) (34 chapters · 1974–2026) · [Top-Down Action-Tactics & Squad Shoot 'Em Ups](topics/squad-tactics-shmup/README.md) (32 chapters · 1985–2026) · [Detective, Deduction & Information-Gated Mystery Games ("Metroidbrainias")](topics/deduction-and-metroidbrainias/README.md) (37 chapters · 1981–2026) · [Turn-Based Squad Tactics & Strategy-RPGs](topics/turn-based-tactics/README.md) (37 chapters · 1988–2026) · [Casual & Arcade Action-Puzzle Games](topics/casual-puzzle-games/README.md) (32 chapters · 1984–2026)
 
 ---
 
