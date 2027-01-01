@@ -1,14 +1,14 @@
 {
   "slug": "casual-puzzle-games",
   "category": "genre",
-  "title": "The Architecture of Casual & Arcade Action-Puzzle Games (1984\u20132026)",
-  "subtitle": "Historical Lineage, Spatial & Combinatorial Taxonomies, Walkthrough-Grounded Case Studies, Audiovisual \"Juice\" & Board Engineering, Dual-Ecosystem Product Profiles, and Senior PM Commercial Strategy",
+  "title": "The Architecture of Casual & Arcade Action-Puzzle Games (1984–2026)",
+  "subtitle": "Historical Lineage, Spatial & Combinatorial Taxonomies, Walkthrough-Grounded Case Studies, Daily Ritual & Hybrid-Casual Systems, Audiovisual \"Juice\" & Board Engineering, and Senior PM Commercial Strategy",
   "output_stem": "casual_puzzle_games_thesis",
-  "compiled_date": "2026-12-30",
-  "coverage_window": "1984\u20132026",
-  "surveyed_games": 48,
-  "deep_dive_games": 16,
-  "unique_sources": 648,
+  "compiled_date": "2027-01-01",
+  "coverage_window": "1984–2026",
+  "surveyed_games": 64,
+  "deep_dive_games": 20,
+  "unique_sources": 881,
   "hero_images": [
     "peggle_01.jpg",
     "bejeweled_3_01.jpg",
@@ -18,40 +18,40 @@
   "parts": [
     {
       "id": "part-i",
-      "title": "Part I: Historical Lineage & Combinatorial Mechanical Taxonomy (1984\u20132026)",
+      "title": "Part I: Historical Lineage & Combinatorial Mechanical Taxonomy (1984–2026)",
       "chapters": [
         {
           "file": "01_history_of_genre.md",
-          "title": "Chapter 1: Historical Evolution of Casual & Arcade Action-Puzzle Games (1984\u20132026)",
-          "min_words": 3200,
-          "min_urls": 16,
+          "title": "Chapter 1: Historical Evolution of Casual & Arcade Action-Puzzle Games (1984–2026)",
+          "min_words": 3400,
+          "min_urls": 20,
           "min_images": 2
         },
         {
           "file": "02_mechanics_taxonomy.md",
-          "title": "Chapter 2: Taxonomy of Casual Puzzle Mechanics \u2014 Spatial Packing, Match Grammars, Trajectory Physics, Cascades & Failure Modes",
-          "min_words": 3200,
-          "min_urls": 16,
+          "title": "Chapter 2: Taxonomy of Casual Puzzle Mechanics — Spatial Packing, Match Grammars, Trajectory Physics, Daily Logic & Hybrid-Casual Buffers",
+          "min_words": 3400,
+          "min_urls": 18,
           "min_images": 2
         }
       ]
     },
     {
       "id": "part-ii",
-      "title": "Part II: Comprehensive Critical Game Survey (48 Landmark Titles)",
+      "title": "Part II: Comprehensive Critical Game Survey (64 Landmark Titles Across 8 Branches)",
       "chapters": [
         {
           "file": "03_critical_game_compendium.md",
-          "title": "Chapter 3: Critical Compendium of 48 Landmark Casual & Arcade Action-Puzzle Games (1984\u20132026)",
-          "min_words": 6800,
-          "min_urls": 32,
-          "min_images": 3
+          "title": "Chapter 3: Critical Compendium of 64 Landmark Casual, Daily Ritual & Hybrid-Casual Puzzle Games (1984–2026)",
+          "min_words": 8200,
+          "min_urls": 40,
+          "min_images": 4
         }
       ]
     },
     {
       "id": "part-iii-era-1",
-      "title": "Part III-A: Deep Dives \u2014 Era 1: Arcade, Handheld & Web-Portal Foundations (1984\u20132001)",
+      "title": "Part III-A: Deep Dives — Era 1: Arcade, Handheld & Web-Portal Foundations (1984–2001)",
       "chapters": [
         {
           "file": "04_tetris.md",
@@ -85,7 +85,7 @@
     },
     {
       "id": "part-iii-era-2",
-      "title": "Part III-B: Deep Dives \u2014 Era 2: PopCap \"Juice,\" Audio Synesthesia & RPG-Board Hybrids (2003\u20132008)",
+      "title": "Part III-B: Deep Dives — Era 2: PopCap \"Juice,\" Audio Synesthesia & RPG-Board Hybrids (2003–2008)",
       "chapters": [
         {
           "file": "08_zuma.md",
@@ -119,32 +119,39 @@
     },
     {
       "id": "part-iii-era-3",
-      "title": "Part III-C: Deep Dives \u2014 Era 3: Touchscreen F2P Sagas, Micro-Grid Elegance & Synesthetic Revival (2012\u20132019)",
+      "title": "Part III-C: Deep Dives — Era 3: Touch-Physics Breakouts, F2P Sagas, Micro-Grid Elegance & Synesthetic Revival (2009–2019)",
       "chapters": [
         {
-          "file": "12_candy_crush_saga.md",
-          "title": "Case Study 9: Candy Crush Saga (2012)",
+          "file": "12_angry_birds_and_cut_the_rope.md",
+          "title": "Case Study 9: Angry Birds (2009) & Cut the Rope (2010)",
           "min_words": 2600,
           "min_urls": 10,
           "min_images": 2
         },
         {
-          "file": "13_threes_and_2048.md",
-          "title": "Case Study 10: Threes! (2014) & the 2048 Viral Fork",
+          "file": "13_candy_crush_saga.md",
+          "title": "Case Study 10: Candy Crush Saga (2012)",
           "min_words": 2600,
           "min_urls": 10,
           "min_images": 2
         },
         {
-          "file": "14_tetris_effect.md",
-          "title": "Case Study 11: Tetris Effect: Connected (2018 / 2020)",
+          "file": "14_threes_and_2048.md",
+          "title": "Case Study 11: Threes! (2014) & the 2048 Viral Fork",
           "min_words": 2600,
           "min_urls": 10,
           "min_images": 2
         },
         {
-          "file": "15_grindstone.md",
-          "title": "Case Study 12: Grindstone (2019 / 2020\u20132021)",
+          "file": "15_tetris_effect.md",
+          "title": "Case Study 12: Tetris Effect: Connected (2018 / 2020)",
+          "min_words": 2600,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "16_grindstone.md",
+          "title": "Case Study 13: Grindstone (2019 / 2020–2021)",
           "min_words": 2600,
           "min_urls": 10,
           "min_images": 2
@@ -153,32 +160,53 @@
     },
     {
       "id": "part-iii-era-4",
-      "title": "Part III-D: Deep Dives \u2014 Era 4: Zero-Ad Live-Ops Mastery, Cozy Placement, Physics-Merge & Pachinko Roguelites (2021\u20132026)",
+      "title": "Part III-D: Deep Dives — Era 4: Zero-Ad Live-Ops, Cozy Placement, Daily Ritual Suites & Hybrid-Casual Sorting/Conveyor Boom (2021–2026)",
       "chapters": [
         {
-          "file": "16_royal_match.md",
-          "title": "Case Study 13: Royal Match (2021)",
+          "file": "17_royal_match.md",
+          "title": "Case Study 14: Royal Match (2021)",
           "min_words": 2600,
           "min_urls": 10,
           "min_images": 2
         },
         {
-          "file": "17_dorfromantik.md",
-          "title": "Case Study 14: Dorfromantik (2021 / 2022)",
+          "file": "18_dorfromantik.md",
+          "title": "Case Study 15: Dorfromantik (2021 / 2022)",
           "min_words": 2600,
           "min_urls": 10,
           "min_images": 2
         },
         {
-          "file": "18_suika_game.md",
-          "title": "Case Study 15: Suika Game / Watermelon Game (2021 / 2023)",
+          "file": "19_suika_game.md",
+          "title": "Case Study 16: Suika Game / Watermelon Game (2021 / 2023)",
           "min_words": 2600,
           "min_urls": 10,
           "min_images": 2
         },
         {
-          "file": "19_peglin.md",
-          "title": "Case Study 16: Peglin (2022 Early Access / 2024 1.0)",
+          "file": "20_peglin.md",
+          "title": "Case Study 17: Peglin (2022 Early Access / 2024 1.0)",
+          "min_words": 2600,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "21_nyt_games_wordle_connections_pips.md",
+          "title": "Case Study 18: The New York Times Games — Wordle, Connections, Strands & Pips (2021–2026)",
+          "min_words": 2600,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "22_linkedin_games_queens_tango_zip.md",
+          "title": "Case Study 19: LinkedIn Games — Queens, Tango, Zip, Patches & Sumbreak (2024–2026)",
+          "min_words": 2600,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "23_match_factory_color_block_jam_and_pixel_flow.md",
+          "title": "Case Study 20: Match Factory!, Color Block Jam, Screwdom & Pixel Flow! (2023–2026)",
           "min_words": 2600,
           "min_urls": 10,
           "min_images": 2
@@ -190,87 +218,101 @@
       "title": "Part IV: Cross-Cutting Thematic Analysis, Core Puzzle Engineering, Dual-Ecosystem Product Profiles & Senior PM Commercial Strategy",
       "chapters": [
         {
-          "file": "20_juice_game_feel_and_audiovisual_reward_architecture.md",
-          "title": "Chapter 4: \"Juice,\" Game Feel & Synesthetic Reward Loops \u2014 Hitstop, Anticipation Zooms, Pitch-Escalating Combos & Celebration Pacing",
+          "file": "24_juice_game_feel_and_audiovisual_reward_architecture.md",
+          "title": "Chapter 4: \"Juice,\" Game Feel & Synesthetic Reward Loops — Hitstop, Anticipation Zooms, Pitch-Escalating Combos & Celebration Pacing",
           "min_words": 2800,
           "min_urls": 12,
           "min_images": 2
         },
         {
-          "file": "21_board_algorithms_rng_solvability_and_dda.md",
+          "file": "25_board_algorithms_rng_solvability_and_dda.md",
           "title": "Chapter 5: Board Generation, Bag Randomizers, Solvability Verification, Pinch-Point Funnels & Dynamic Difficulty Adjustment",
           "min_words": 2800,
           "min_urls": 12,
           "min_images": 0
         },
         {
-          "file": "22_art_styles_board_readability_and_colorblind_ux.md",
+          "file": "26_art_styles_board_readability_and_colorblind_ux.md",
           "title": "Chapter 6: Visual & Art Styles, Shape-Color Redundancy, Colorblind Accessibility & Asset Production Budgets",
           "min_words": 2800,
           "min_urls": 12,
           "min_images": 3
         },
         {
-          "file": "23_platforms_touch_gamepad_and_mouse_ergonomics.md",
-          "title": "Chapter 7: Target Platforms & Input Ergonomics \u2014 One-Thumb Portrait Touch, Mouse Precision, Low-Latency D-Pad & Handhelds",
+          "file": "27_platforms_touch_gamepad_and_mouse_ergonomics.md",
+          "title": "Chapter 7: Target Platforms & Input Ergonomics — One-Thumb Portrait Touch, Mouse Precision, Low-Latency D-Pad & Handhelds",
           "min_words": 2800,
           "min_urls": 12,
           "min_images": 2
         },
         {
-          "file": "24_ui_hud_onboarding_and_zero_text_tutorials.md",
+          "file": "28_ui_hud_onboarding_and_zero_text_tutorials.md",
           "title": "Chapter 8: UI/HUD Architecture, Zero-Text Interactive Onboarding, Queue Previews & Streak/Score Telemetry",
           "min_words": 2800,
           "min_urls": 12,
           "min_images": 2
         },
         {
-          "file": "25_physics_grid_state_machines_and_engine_tooling.md",
-          "title": "Chapter 9: Core Puzzle Engineering \u2014 2D Physics Determinism, Asynchronous Swipe Grids, Automated Bot Solvers & 2026 AI Governance",
+          "file": "29_physics_grid_state_machines_and_engine_tooling.md",
+          "title": "Chapter 9: Core Puzzle Engineering — 2D Physics Determinism, Asynchronous Swipe Grids, Automated Bot Solvers & 2026 AI Governance",
           "min_words": 2800,
           "min_urls": 12,
           "min_images": 0
         },
         {
-          "file": "26_meta_progression_roguelite_hybrids_and_live_ops_loops.md",
-          "title": "Chapter 10: Meta-Progression Architectures \u2014 Score-Chasing, Saga & Renovation Metas, Win-Streak Shields, Roguelite Drafting & PvP Garbage Duels",
+          "file": "30_meta_progression_roguelite_hybrids_and_live_ops_loops.md",
+          "title": "Chapter 10: Meta-Progression Architectures — Score-Chasing, Saga & Renovation Metas, Win-Streak Shields, Roguelite Drafting & PvP Garbage Duels",
           "min_words": 2800,
           "min_urls": 14,
           "min_images": 2
         },
         {
-          "file": "27_dual_ecosystem_monetization_and_unit_economics.md",
-          "title": "Chapter 11: Dual-Ecosystem Monetization & Unit Economics \u2014 Premium Indie ($5\u2013$20) vs. Mobile F2P / Hybrid-Casual Live-Ops",
+          "file": "31_dual_ecosystem_monetization_and_unit_economics.md",
+          "title": "Chapter 11: Dual-Ecosystem Monetization & Unit Economics — Premium Indie ($5–$20) vs. Mobile F2P / Hybrid-Casual Live-Ops",
           "min_words": 3200,
           "min_urls": 16,
           "min_images": 0
         },
         {
-          "file": "28_contrasting_candidate_product_profiles.md",
-          "title": "Chapter 12: Contrasting Candidate Product Profiles \u2014 Five Strategic Blueprints Across Micro, Lean Indie & Live-Ops Budgets",
+          "file": "32_contrasting_candidate_product_profiles.md",
+          "title": "Chapter 12: Contrasting Candidate Product Profiles — Five Strategic Blueprints Across Micro, Lean Indie & Live-Ops Budgets",
           "min_words": 3200,
           "min_urls": 14,
           "min_images": 0
         },
         {
-          "file": "29_execution_playbooks_by_product_profile.md",
-          "title": "Chapter 13: Execution Playbooks by Product Profile \u2014 90-Day Vertical Slices, Soft-Launch KPI Kill-Gates, Level Factories & Scope Cuts",
+          "file": "33_execution_playbooks_by_product_profile.md",
+          "title": "Chapter 13: Execution Playbooks by Product Profile — 90-Day Vertical Slices, Soft-Launch KPI Kill-Gates, Level Factories & Scope Cuts",
           "min_words": 3600,
           "min_urls": 16,
           "min_images": 0
         },
         {
-          "file": "30_gtm_discovery_streamers_and_ua_strategy.md",
-          "title": "Chapter 14: Dual-Track Go-To-Market Strategy \u2014 Steam Next Fest Demos, VTuber/Streamer Clip Virality, ASO & Mobile Paid-UA Creative Pipelines",
+          "file": "34_gtm_discovery_streamers_and_ua_strategy.md",
+          "title": "Chapter 14: Dual-Track Go-To-Market Strategy — Steam Next Fest Demos, VTuber/Streamer Clip Virality, ASO & Mobile Paid-UA Creative Pipelines",
           "min_words": 3000,
           "min_urls": 15,
           "min_images": 0
         },
         {
-          "file": "31_comparative_game_evaluation_scorecard.md",
-          "title": "Chapter 15: The Comparative Casual Puzzle Evaluation Scorecard \u2014 100-Point Behaviorally Anchored Rubric & Calibrated Benchmarks",
-          "min_words": 2800,
-          "min_urls": 12,
+          "file": "35_daily_ritual_logic_grids_and_word_suites.md",
+          "title": "Chapter 15: Daily Ritual Puzzles, Logic Grids & Word Suites — Scarcity Loops, CSP/DLX Generation & Multi-Game Subscriptions",
+          "min_words": 2900,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "36_sorting_jam_screw_tray_match_and_card_hybrids.md",
+          "title": "Chapter 16: Hybrid-Casual Sorting, Jam, Screw, Tray-Match & Adjacent Casual Puzzles — Buffer Pressure, Level Factories & Market Shift (2023–2026)",
+          "min_words": 2900,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "37_comparative_game_evaluation_scorecard.md",
+          "title": "Chapter 17: The Comparative Casual Puzzle Evaluation Scorecard — 100-Point Behaviorally Anchored Rubric & Calibrated Benchmarks",
+          "min_words": 3100,
+          "min_urls": 14,
           "min_images": 0
         }
       ]
@@ -280,10 +322,10 @@
       "title": "Part V: Executive Synthesis, 25-Point PM Greenlight Rubric & Master Bibliography",
       "chapters": [
         {
-          "file": "32_synthesis_rubric_and_master_bibliography.md",
+          "file": "38_synthesis_rubric_and_master_bibliography.md",
           "title": "Part V: Executive Synthesis, 25-Point Senior PM Greenlight Rubric & Master Consolidated Bibliography",
-          "min_words": 2500,
-          "min_urls": 220,
+          "min_words": 2700,
+          "min_urls": 250,
           "min_images": 0
         }
       ]

@@ -1,0 +1,983 @@
+[← Topic Index](../README.md) | [← Previous](./37_comparative_game_evaluation_scorecard.md)
+
+# Part V: Executive Synthesis, 25-Point Senior PM Greenlight Rubric & Master Consolidated Bibliography
+
+## Executive Design & Commercial Synthesis
+
+Synthesizing forty-two years of casual and arcade action-puzzle evolution plus pre-digital print/Nikoli logic roots (Chapter 1), five-layer spatial/combinatorial/cascade mechanical grammars, CSP unique-solution logic, and hybrid-casual buffer engines (Chapter 2), **64 surveyed landmark titles** across **eight evolutionary branches** (Chapter 3), **20 walkthrough-grounded case studies** spanning Eras 1–4 (*Tetris*, *Puyo Puyo / Puyo Puyo Tsu*, *Puzzle Bobble*, *Bejeweled*, *Zuma*, *Lumines*, *Peggle*, *Puzzle Quest*, *Angry Birds & Cut the Rope*, *Candy Crush Saga*, *Threes! & 2048*, *Tetris Effect: Connected*, *Grindstone*, *Royal Match*, *Dorfromantik*, *Suika Game*, *Peglin*, *The New York Times Games — Wordle, Connections, Strands & Pips*, *LinkedIn Games — Queens, Tango, Zip, Patches & Sumbreak*, and *Match Factory!, Color Block Jam, Screwdom & Pixel Flow!*), and **14 cross-cutting craft, engineering, dual-ecosystem monetization, product-profile, execution-playbook, go-to-market, daily-ritual, hybrid-casual, and BARS-scorecard chapters** (Part IV) distills into **eight overarching structural laws** governing casual puzzle game design and commercial viability in 2026–2027:
+
+1. **Instant Legibility Conceals Asymptotic Mastery ("Minute-to-Learn, Decade-to-Master").** Every enduring franchise in this corpus lets a first-time player execute a gratifying, valid move inside **ten seconds without reading a paragraph of prose**—whether rotating a tetromino, firing a bubble up a hex ceiling, pulling a slingshot, slicing a candy tether, dragging a *Grindstone* path, swapping two gems, placing a crown on a colored region, or dropping a cherry into a glass box (*Tetris*, *Bejeweled*, *Peggle*, *Angry Birds*, *Cut the Rope*, *Dorfromantik*, *Suika Game*, *Queens*). Yet the survivors never collapse into shallow busywork: their boards sustain thousands of hours of skill expression through stack parity and SRS finesse (*Tetris*), 19-chain GTR stairs and `Sousai` offsetting (*Puyo Puyo Tsu*), *Perfect Placement* tile-refund math (*Dorfromantik*), constraint-propagation deductions (*Pips*, *Tango*, *Queens*), or multi-booster synthesis matrices (*Candy Crush Saga*, *Royal Match*). Where onboarding fails—dumping dense UI modals, blocking the first swipe, or hiding board win conditions—first-session retention evaporates before players ever discover the core hook (Chapters 1, 2, 4, 8, 15, and 17).
+2. **"Juice," Synesthetic Timing & Pacing Discipline Are Retention Engines—Not Post-Alpha Polish.** Casual puzzles lack 3D cutscenes and photorealistic spectacle; instead, their core interaction *is* the spectacle. Anticipation zooms, hitstop frames, pitch-escalating combo scales, key-locked diegetic audio (*Lumines*, *Tetris Effect*), Beethoven's *"Ode to Joy"* fireworks (*Peggle*), tactile spring-damped wood collapses (*Angry Birds*), and crisp particle bursts convert trivial state changes into visceral dopamine payoffs. Yet celebration speed obeys a strict diminishing-returns ceiling: an animation that thrills on Level 1 becomes intolerable friction by Level 500. Winning products decouple input from lengthy animation locks—most decisively via *Royal Match*'s **asynchronous non-blocking swipe engine**—and include speed/turbo toggles in fast roguelite cascade loops (*Ballionaire*, *Peglin*) (Chapters 4, 10, 13, 14, 16, and 17).
+3. **Variance Must Match Player Agency: Honest Randomizers & Unique-Solution Proofs Beat Blind Chaos.** Players tolerate—and even crave—randomness that creates fresh puzzles, yet violently punish perceived unfairness. Memoryless NES *Tetris* droughts, *Puzzle Quest*'s confirmation-biased AI cascades, *Candy Crush* move-limit deadlocks, and *Peglin*'s erratic late-bounce misses all trigger churn when players cannot trace failure back to their own choices. Durable designs constrain variance structurally via **bag/deck randomizers** (Guideline 7-Bag / 14-Bag, *Threes!* 12-card deck), **valid-move invariants and free reshuffles** (*Bejeweled*, *Royal Match*), **telegraphed next-piece queues** (*Puyo Puyo*, *Suika Game*, *Threes!*), **explicit solver-verified win-rate corridors**, and—for logic grids—**CSP/SAT/DLX unique-solution guarantees graded by human deduction techniques** (*Sudoku*, *Shikaku*, *Queens*, *Tango*, *Zip*, *Pips*)—while treating Dynamic Difficulty Adjustment (DDA) and pity timers with ethical transparency so players never feel manipulated into paying (Chapters 2, 5, 15, and 17).
+4. **Shape-Color Redundancy & One-Handed Ergonomics Expand TAM at Near-Zero Marginal Cost.** Roughly one in twelve Northern European men (~8%) experiences red-green color-vision deficiency; relying on hue alone disqualifies a massive share of casual players and destroys readability under glare, motion blur, or miniature mobile/Steam Deck screens. Pairing **distinct geometric silhouettes** with high-contrast palettes and figure-ground separation (*Bejeweled* gem cuts, *Puyo Puyo* expressive eyes, *Two Dots* symbol mode, *Royal Match* icons vs. flat backgrounds, *Tango* sun/moon glyphs, *Patches* shape badges) satisfies WCAG readability while sharpening split-second pattern recognition for *every* player. Simultaneously, honoring thumb-zone ergonomics for portrait mobile (*Candy Crush*, *Royal Match*, *Threes!*, *Color Block Jam*, *Screwdom*, *Pixel Flow!*) and low-latency D-pad/DAS buffering or crisp `1280×800` readability for handheld/PC platforms (*Tetris*, *Dorfromantik*, *Grindstone*) removes mechanical friction before it turns into 1-star reviews or Steam refunds (Chapters 6, 7, and 8).
+5. **Deterministic State Separation Pays Quadruple Dividends: Async Input, Replays, Bot QA & 2026 AI Governance.** Treating a casual puzzle board as a pure deterministic state machine—cleanly decoupled from rendering, particles, and 2D physics frame-rate jitter (fixed timesteps, CCD tunneling guards, infinite-bounce timeouts)—simultaneously unlocks **non-blocking input**, **instant Undo/replay determinism**, **10,000-run headless Monte Carlo balance fuzzers** (like King's `BAIT` QA bot predicting pass rates before human playtests), and low-defect cross-platform porting across Unity, Godot 4, Defold, and Phaser. In 2026–2027, it also keeps studios safely aligned with Valve's **January 16, 2026 Steamworks AI disclosure rules** and *Tetris Holding v. Xio* / *Spry Fox v. Lolapps* clone-law boundaries: use internal automation to test solvability and pacing, never runtime opaque LLMs to dictate board fairness (Chapters 5, 9, 13, and 15).
+6. **The Market Has Split Into Distinct Economies—The Undercapitalized Middle Kills Studios.** Casual puzzle revenues in 2026 polarize sharply across two primary production playbooks plus an emerging subscription-suite lane, all requiring equal analytical rigor:
+   - **Track 1 — Premium Indie & Subscription Buyouts (\$3–\$20, Micro–Lean Indie: \$50K–\$750K):** Wins through high-craft originality, cozy minimalism (*Dorfromantik*, *Islanders*, *Unpacking*, *A Little to the Left*), VTuber/streamer clip virality (*Suika Game*, *Ballionaire*), or systemic roguelite/RPG replayability (*Peglin*, *Drop Duchy*, *Grindstone*). Lifeblood metrics are **visual hook clarity, Steam Deck/Switch fit, Next Fest wishlist velocity, ~35%–40% lifecycle net MSRP yield (`Illustrative Model`), and zero-UA-debt sustainability**.
+   - **Track 2 — Mobile F2P & Hybrid-Casual Live-Ops (\$1.5M–\$5.0M+ Dev + Matching UA):** Wins through **extreme operational precision**: 10,000+ level factories, sawtooth difficulty pacing, win-streak loss aversion (*Super Light Ball*, *Butler's Gift*), post-ATT/SKAN UA creative velocity, D2C webshop fee recovery (post-May 2025 US *Epic v. Apple*), and either **pure high-LTV IAP** (*Royal Match* 2021–2025, transitioning to segmented MAX ads in May 2026), **hybrid-casual IAA+IAP buffer/unblock/conveyor engines** (*Match Factory!*, *Color Block Jam*, *Screwdom*, *Pixel Flow!*), or **massive-scale ad-first DAU** (*Block Blast!*). Attempting to build a "slightly worse *Royal Match*" without matching live-ops tooling and \$10M+ working capital for ROAS payback valleys is the single fastest path to studio closure (Chapters 10, 11, 12, 13, 14, and 16).
+   - **Track 2B — Daily-Ritual Multi-Game Subscriptions & Suite Bundles (\$3.99–\$6.99/mo or Platform-Bundled):** Amortizes CAC across 6–10 lightweight games anchored by one viral tentpole (*NYT Games*, *LinkedIn Games*, *Puzzmo*, *Apple News+ Puzzles*), converting habitual DAU into recurring subscription ARPU or B2B network retention with zero aggressive pinch-point monetization (Chapter 15).
+7. **Core Mechanics Cannot Be Patented, But Craft, Presentation & Timing Moat Everything.** As *Puzz Loop* → *Zuma*, *Bejeweled* → *Candy Crush*, *Threes!* → *2048*, and *Pixel Flow!*'s rapid 2026 clone wave prove across four decades, abstract puzzle rules travel openly through the culture—while *specific trade dress, look-and-feel expression, timing curves, sound design, editorial curation, and live-ops execution* form defensible commercial moats. Winning teams neither rely on novelty alone nor chase copycat saturation blindly: they anchor on **one proven core loop**, pair it with **one unmistakable thematic/systemic twist**, protect **first-60-second clarity**, and validate product-market fit cheaply at Gate 1 before committing full production capital (Chapters 1, 3, 9, 10, 12, 13, 14, and 16).
+8. **Scarcity Rituals and Buffer-Slot Pressure Represent Opposite Poles of Modern Retention.** The 2021–2026 expansion proved that casual puzzles succeed at *both* ends of the scarcity spectrum: **artificial temporal scarcity** (1 shared seed per day, zero archive, spoiler-free emoji sharing, forgiving 2/week streak freezes) drives unprecedented 80%+ D1/D7 habit retention in *NYT Games* and *LinkedIn Games* while cutting content burn to 365 boards/game/year (Chapter 15); conversely, **micro-spatial buffer pressure** (`N=5`–`7` holding trays, FIFO conveyor ammo queues, timed perimeter exits, and 3D layered screw extraction) turns every single tap into an acute reversible-to-irreversible commitment—fueling >60% of hybrid-casual revenue in 2025–2026 and Scopely's >\$1B majority deal valuation for *Pixel Flow!* maker Loom Games (`Disclosed Actual`, Feb 2026) despite flat global Match-3 IAP (−0.4% YoY, `Third-Party Estimate`, AppMagic H1 2026) (Chapter 16).
+
+---
+
+## Dual-Track 25-Point Senior PM Stage-Gate Greenlight Rubric
+
+Score each criterion **0 (Missing / Red Flag)**, **1 (Partial / Unvalidated)**, or **2 (Validated / Production-Ready)** at **Gate 0 (Paper / Toy Prototype)**, **Gate 1 (Day-90 Vertical Slice / Mobile CPI Test)**, and **Gate 2 (Alpha Content Lock / Mobile Soft-Launch)**. **Maximum Score: 50 points** (multiply by 2 for 0–100 normalized comparison alongside Chapter 17's 100-Point BARS Craft Scorecard). Recommended decision thresholds: **≥ 40 (80%)** Greenlight Full Production / Global Scale · **30–39 (60%–78%)** Conditional / Re-Scope & Retest · **< 30 (< 60%)** Hold, Pivot, or Kill.
+
+| # | Pillar | Greenlight Criterion (Score 2 = Validated / Production-Ready) | Applicable Track | Primary Chapter |
+| :-: | :--- | :--- | :---: | :--- |
+| 1 | **Product Profile Lock** | Explicitly commits to one primary blueprint (**Profiles A–E**, daily-ritual suite, or E-Lite hybrid-casual on-ramp) matched to studio DNA—zero scope drift between cozy indie and F2P live-ops. | Both | Ch. 12, Ch. 13, Ch. 15, Ch. 16 |
+| 2 | **Budget-to-Runway Realism** | Cash budget (Micro \$50K–\$150K, Lean \$150K–\$750K, or AA/Live-Ops \$1.5M–\$5.0M+ *plus* UA capital) includes contingency buffers and matches asset/level volume. | Both | Ch. 11, Ch. 12 |
+| 3 | **Conservative Unit Economics** | **Track 1:** Models ~35%–40% lifecycle net Steam MSRP yield (`Illustrative Model`) with ±25% stress test. **Track 2:** Models post-ATT `CPI < LTV(D90–D365)` or suite subscription payback incl. platform cuts & D2C webshop mix. | Dual | Ch. 11, Ch. 12, Ch. 15 |
+| 4 | **No Single-Point Funding Risk** | Survival never hinges on one uncontracted Apple Arcade/Netflix buyout, one cold viral clip, or one unverified UA channel before soft-launch data exists. | Both | Ch. 11, Ch. 13 |
+| 5 | **IP, Clone & Trade-Dress Hygiene** | Clears *Tetris Holding v. Xio* / *Spry Fox v. Lolapps* expression boundaries, trademark screening, and distinct visual/mechanical identity vs. saturated clones. | Both | Ch. 9, Ch. 10, Ch. 16 |
+| 6 | **10-Second Core Verb Clarity** | Unassisted new players perform a valid, satisfying core move within 10 seconds with zero prose paragraphs and zero blocking menu chains. | Both | Ch. 2, Ch. 8 |
+| 7 | **Asymptotic Skill Ceiling** | Simple opening rules support deep advanced mastery (stacking, chain setup, combo synthesis, logical deduction, buffer planning, or deck synergy) across 50+ hours of play. | Both | Ch. 1, Ch. 2, Ch. 15, Ch. 17 |
+| 8 | **Juice & Celebration Pacing** | Every clear triggers layered hitstop, pitch-escalating audio, and crisp particles—capped so late-game celebrations never drag or irritate repeat players. | Both | Ch. 4 |
+| 9 | **Input Responsiveness & Flow** | Eliminates unnecessary lockouts (async swaps for grids, clean DAS/ARR/lock delay for falling blocks, fast Undo/reset/turbo options for roguelite cascades & daily grids). | Both | Ch. 4, Ch. 7, Ch. 9 |
+| 10 | **Fair RNG & Unique-Solution Logic** | Replaces unmitigated memoryless droughts/spawns with bag/deck randomizers, valid-move invariants, free reshuffles, preview queues, or CSP/DLX unique-solution proofs. | Both | Ch. 2, Ch. 5, Ch. 15 |
+| 11 | **Solvability & Difficulty Pacing** | Authored/generated levels pass automated solver/bot verification (predictable sawtooth or human-technique difficulty grading; zero unwinnable deadlocks or bugs). | Both | Ch. 5, Ch. 9, Ch. 13, Ch. 15 |
+| 12 | **Shape-Color CVD Readability** | Active pieces combine distinct geometric silhouettes, contrast, and hue (`WCAG 1.4.1 / 1.4.11`)—tested under deuteranopia, protanopia, and tritanopia filters. | Both | Ch. 6 |
+| 13 | **Figure-Ground & Art Cost Fit** | High-value live board pops cleanly above muted backgrounds; art pipeline (vector, low-poly, 2D sprite, 3D pre-render) stays strictly within profile budget. | Both | Ch. 6, Ch. 12 |
+| 14 | **Platform & Input Ergonomics** | **Portrait mobile:** 1-thumb reach zones & safe areas. **PC/Console/Deck:** crisp mouse/D-pad latency, `1280×800` readability, and clean suspend/resume `dt` clamping. | Both | Ch. 7 |
+| 15 | **Zero-Text FTUE & Localization** | Forced-highlight opening teaches core rule + 1 blocker via play; UI layouts survive +35%–40% German/Finnish expansion, CJK glyphs, and word-list localization costs. | Both | Ch. 8, Ch. 14, Ch. 15 |
+| 16 | **Failure Contract & Undo Policy** | Failure state (move cap, timer, buffer overflow, HP, guess cap) aligns harmoniously with stakes; accidental misclick protection vs. irreversible tension is deliberate. | Both | Ch. 2, Ch. 8, Ch. 16 |
+| 17 | **Deterministic Engine & Physics** | Fixed-timestep simulation decoupled from visuals, CCD tunneling guards, infinite-bounce loop timeouts, and small binary footprint suited to target platform. | Both | Ch. 9 |
+| 18 | **Meta-Progression & Session Fit** | Matches meta loop to core (arcade score/daily seed, forgiving streaks, cozy unlocks, RPG gear, roguelite drafting, or live-ops passes) without inflating grind or boredom. | Both | Ch. 10, Ch. 15 |
+| 19 | **Audio Architecture & Mute Parity** | Key-locked dynamic sound effects, escalating combo tones, and fatigue-free loops work seamlessly *both* with headphones *and* muted on a crowded commute. | Both | Ch. 4, Ch. 6, Ch. 7 |
+| 20 | **2026 AI Governance Compliance** | Cleanly separates internal QA/tooling automation from human-crafted player-facing assets; satisfies Valve's Jan 16, 2026 Steamworks AI disclosure policy & zero runtime LLM fairness risk. | Both | Ch. 9 |
+| 21 | **Track 1 — Demo & Creator Hook** *(or N/A→score on Track 2 equiv.)* | **Premium:** 10-min Steam Next Fest demo captures the *aha!* loop + daily/shareable seeds & VTuber/Twitch clip-ability. **Mobile:** Verified thumb-stopping ad hooks compliant with ASA/FTC honesty norms. | Dual | Ch. 14, Ch. 15 |
+| 22 | **Track 2 — Live-Ops / Content Factory** | **Mobile F2P / Hybrid-Casual:** Repeatable level-factory pipeline (≥ 50–100 tuned levels/mo), event calendar, & remote-config A/B testing. **Daily / Premium:** Disciplined daily-seed QA or post-launch DLC/port plan. | Dual | Ch. 10, Ch. 13, Ch. 16 |
+| 23 | **Monetization Ethics & Guardrails** | **Premium / Sub:** Honest MSRP or suite pricing, zero dark-pattern MTX. **F2P:** Non-predatory IAA cap (≤ 2–3 forced interstitials/session), transparent odds, fair win-streak/tray recovery, & sustainable payer trust. | Both | Ch. 11, Ch. 15, Ch. 16, Ch. 17 |
+| 24 | **Day-1 Telemetry & Soft-Launch Gates** | Privacy-respecting funnel telemetry instruments FTUE drop-off, per-level attempt curves, crash/ANR rates, refund reasons (Steam 2h), and mobile `CPI/D1/D7/D30/ARPDAU`. | Both | Ch. 13 |
+| 25 | **D2C / Multi-Platform Tail Plan** | **Premium:** Staggered PC → Switch/Switch 2 → mobile TBYB or subscription expansion. **Mobile:** Webshop D2C fee-mitigation roadmap, localized ASO/CPPs, & APAC market fit. | Both | Ch. 11, Ch. 14, Ch. 15 |
+
+---
+
+## Gate-by-Gate Production Operationalization Guide
+
+A Senior PM should run this monograph as a live **dual-track stage-gate operating system** rather than a static post-hoc document, cross-linking general storefront funnels, convention ROI, publisher contract waterfalls, and regional PPP pricing directly to [The Indie Game Marketing, Conventions & Publishing Playbook](../../indie-marketing-publishing/README.md):
+
+- **Gate 0 — Paper / Toy Feel & Profile Lock (Weeks 1–2):**
+  - Pick 2–3 structurally analogous Part III case studies (e.g., *Suika Game* / *Threes!* for Profile A; *Peggle* / *Peglin* for Profile B; *Dorfromantik* for Profile C; *Puzzle Quest* / *Grindstone* for Profile D; *Candy Crush Saga* / *Royal Match* for Profile E; *NYT Games* / *LinkedIn Games* for Daily-Ritual Suites; *Color Block Jam* / *Screwdom* / *Pixel Flow!* for Hybrid-Casual Buffer/Conveyor prototypes).
+  - Lock **one** monetization track and product profile (Ch. 12, Ch. 15, or Ch. 16), confirm *Tetris Holding* / *Spry Fox* trade-dress originality (Ch. 9), and test a greybox prototype verifying the **10-second core verb** feels tactile *before* commissioning final art or meta-systems.
+- **Gate 1 — Day-90 Vertical Slice (Track 1) / CPI & Marketability Test (Track 2):**
+  - **Track 1 (Premium Indie):** Ship a playable 1-mode slice with near-final silhouette/CVD readability (Ch. 6), hitstop & pitch-escalating combo audio (Ch. 4), crisp `1280×800` Deck framing (Ch. 7), and Day-1 zero-text onboarding (Ch. 8). Score independently via Chapter 17's **100-Point BARS Scorecard** (target ≥ 75/100 craft floor on target track) and gather ≥ 15 silent think-aloud playtests.
+  - **Track 2 (Mobile F2P / Hybrid-Casual):** Run disciplined paid-UA creative tests (6-hook taxonomy: satisfy/clear, close-call fail, streak save, playable mini-board, ASMR/tactile, progression reveal — compliant with UK ASA/FTC rules, Ch. 14) on 5–10 variants/week to verify Tier-1 CPI viability before building 500 levels or live-ops backends (Ch. 13 & Ch. 16).
+- **Gate 2 — Bot-Verified Content Lock (Track 1) / Soft-Launch Retention & ROAS Gate (Track 2):**
+  - Stand up the deterministic headless solver / 10,000-run Monte Carlo bot (Ch. 5 & Ch. 9) — or CSP/DLX unique-solution generator plus human-technique grader (Ch. 15) — to catch soft-locks, degenerate strategies, infinite-bounce physics traps, ambiguous daily grids, and sawtooth difficulty spikes across every authored stage or orb/relic synergy.
+  - **Track 1:** Freeze UI text before localization (German/Finnish +35%–40% expansion & CJK glyphs), execute Valve Jan 16, 2026 AI disclosure audit, and lock a 10–15 minute Steam Next Fest demo showcasing the core *aha!* loop plus shareable daily seeds / streamer clips.
+  - **Track 2:** Run staged soft-launch geos (e.g., Tier-2/3 retention → Tier-1 monetization) against Chapter 13's hard kill-gates (benchmarking against GameAnalytics 2026 P75–P90 puzzle retention curves: D1, D7, D30, ARPDAU, and D30–D120 ROAS payback trajectories) and verify biweekly level-factory throughput *before* unlocking full global UA spend.
+- **Gate 3 — Launch, Live-Ops & Multi-Platform Tail:**
+  - **Track 1:** Stack Steam Next Fest, Wholesome Direct / Cerebral Puzzle Showcase, and VTuber/Twitch seeding (Ch. 14), monitor Steam 2-hour refund reasons and review velocity, then expand sequentially via Switch/Switch 2 double-dip ports, Apple Arcade/Netflix evaluations, or mobile free-to-try unlocks (*Peglin* model).
+  - **Track 2:** Operate the weekly Mon–Sun live-ops calendar (Ch. 13), graduate hybrid-casual titles from IAA-heavy onboarding to balanced IAA+IAP events (Ch. 16), rotate 15–50+ UA creatives weekly, keep ad loads under churn thresholds (≤ 2–3 forced interstitials/session unless pure ad-first *Block Blast!* format), and capture post-May 2025 US *Epic v. Apple* D2C webshop margin recovery where payer density justifies it (Ch. 11 & Ch. 14).
+
+---
+
+## Colophon & Compilation Verification
+
+This monograph (`casual_puzzle_games_thesis`, **Volume VI** of *Video Game Design Research*) was compiled on **December 30, 2026** and expanded on **January 1, 2027** inside `topics/casual-puzzle-games/` following the repository's source-first standard: **38 modular chapters**, **64 surveyed landmark titles** across eight evolutionary branches, **20 walkthrough-grounded case studies** (covering 23 surveyed entries across Eras 1–4), **91 unique embedded local screenshots** (111 placements across **116 visually inspected files** on disk, with provenance recorded in [`screenshots_manifest.json`](../screenshots_manifest.json)), **50 Mermaid diagrams and charts**, **734 unique chapter-cited URLs** (including **109 YouTube video URLs**), and **881 total unique URLs** including screenshot provenance—with **zero fabricated URLs or unlabeled financial estimates**. Every quantitative commercial metric distinguishes `Disclosed Actual`, `Third-Party Estimate`, or `Illustrative Model`.
+
+---
+
+## Master Consolidated Bibliography & Source Index
+
+Every URL below was extracted and deduplicated programmatically across **Chapters 01–37** (**734 unique chapter-cited URLs**) plus verified local screenshot asset provenance (**881 total unique URLs**).
+
+### A. YouTube Walkthroughs, Longplays & GDC/Postmortem Video Corpus (109)
+
+- **`[R001]`** *Angry Birds Classic — Poached Eggs (Full Chapter Gameplay Walkthrough)* *(Ch. 12)* — <https://www.youtube.com/watch?v=rrkOxZm6_AY>
+- **`[R002]`** *Angry Birds Gameplay Walkthrough Poached Eggs 1 - 21* *(Ch. 12)* — <https://www.youtube.com/watch?v=Hf_LDoYqo0g>
+- **`[R003]`** *Area 7 Metamorphosis* *(Ch. 15)* — <https://www.youtube.com/watch?v=1pfAwpnoSBQ>
+- **`[R004]`** Barely Braining — *Tango* speed (`LWXQ5oiKKXI`) *(Ch. 22)* — <https://www.youtube.com/watch?v=LWXQ5oiKKXI>
+- **`[R005]`** BDP Droid — *Match Factory! Lv. 1–10* (`GdKjyoARUl8`) *(Ch. 23)* — <https://www.youtube.com/watch?v=GdKjyoARUl8>
+- **`[R006]`** Bubunka's King's Nightmare 1 *(Ch. 17)* — <https://www.youtube.com/watch?v=IgyZE8k70ZM>
+- **`[R007]`** Calderon Bridger — *Zip #276* (`hiaE_3bk04M`) *(Ch. 22)* — <https://www.youtube.com/watch?v=hiaE_3bk04M>
+- **`[R008]`** *Candy Crush Saga - Wrapped Candy Combo and Effects* *(Ch. 13)* — <https://www.youtube.com/watch?v=-IbKHo1qPlk>
+- **`[R009]`** *Candy Crush Saga Level 500 (No Boosters)* *(Ch. 13)* — <https://www.youtube.com/watch?v=x0f8M6RKbrE>
+- **`[R010]`** *Candy Crush Saga LEVEL 500 NO BOOSTERS* *(Ch. 13)* — <https://www.youtube.com/watch?v=_7Qm5iC9NwM>
+- **`[R011]`** CherieGaming — *Color Block Jam Lv. 1–10* (`3M4knigtMww`) *(Ch. 23)* — <https://www.youtube.com/watch?v=3M4knigtMww>
+- **`[R012]`** CherieGaming — *Color Block Jam Lv. 567* (`bMnOtCAmeQQ`) *(Ch. 23)* — <https://www.youtube.com/watch?v=bMnOtCAmeQQ>
+- **`[R013]`** *Connected Final Boss: Area 5 - Insane (3p Boss Raid)* *(Ch. 15)* — <https://www.youtube.com/watch?v=m98Hs63nDK0>
+- **`[R014]`** *Cosmic Darkside Part 4 — GOO-POCALYPSE* *(Ch. 16)* — <https://www.youtube.com/watch?v=AuR4aK_SqaI>
+- **`[R015]`** *Cut The Rope Level 1: Cardboard Box 3 Stars Full Walkthrough* *(Ch. 12)* — <https://www.youtube.com/watch?v=aKcH-H6UFDg>
+- **`[R016]`** *Cut the Rope: How to Get All Cardboard Box Stars* *(Ch. 12)* — <https://www.youtube.com/watch?v=BlRSSVFi9cE>
+- **`[R017]`** *Daily Grind Update* *(Ch. 16)* — <https://www.youtube.com/watch?v=QTS_MjbpjwI>
+- **`[R018]`** Daily LinkedIn Games Answers — *Tango* (`I8lpRA5y0SA`) *(Ch. 22)* — <https://www.youtube.com/watch?v=I8lpRA5y0SA>
+- **`[R019]`** Dibzoka (`A-RVbDXnzuA`) *(Ch. 19)* — <https://www.youtube.com/watch?v=A-RVbDXnzuA>
+- **`[R020]`** Dr. Incompetent (`YGD53nn6VtE`) *(Ch. 18)* — <https://www.youtube.com/watch?v=YGD53nn6VtE>
+- **`[R021]`** Dream Island Stories — *Pixel Flow! Lv. 306* (`dO0-F5BnriI`) *(Ch. 23)* — <https://www.youtube.com/watch?v=dO0-F5BnriI>
+- **`[R022]`** flashman92: Sandwiches, 2018 *(Ch. 05)* — <https://www.youtube.com/watch?v=UuHRXG2GSQs>
+- **`[R023]`** Forgotten Towns — *Queens* (`4Uz92RqjlUE`) *(Ch. 22)* — <https://www.youtube.com/watch?v=4Uz92RqjlUE>
+- **`[R024]`** *Fortune Grind* *(Ch. 16)* — <https://www.youtube.com/watch?v=2wmfFOimM7w>
+- **`[R025]`** FrozenSpark94 (`KrikXgTqSPs`) *(Ch. 20)* — <https://www.youtube.com/watch?v=KrikXgTqSPs>
+- **`[R026]`** Game Maker's Toolkit / YouTube, 2015 *(Ch. 24)* — <https://www.youtube.com/watch?v=216_5nu4aVQ>
+- **`[R027]`** gameplayarchive (`EBa1eY7hlwg`) *(Ch. 18)* — <https://www.youtube.com/watch?v=EBa1eY7hlwg>
+- **`[R028]`** *GRINDSTONE - A Puzzle-Battle Splatter-Fest!* *(Ch. 16)* — <https://www.youtube.com/watch?v=26UtmuqU37Q>
+- **`[R029]`** *Grindstone - Gameplay Walkthrough* *(Ch. 16)* — <https://www.youtube.com/watch?v=z2UcjL7gc78>
+- **`[R030]`** justonegamr's 20-minute gameplay video *(Ch. 19)* — <https://www.youtube.com/watch?v=eh_xSyPsEVI>
+- **`[R031]`** *Level Design Saga: Creating Levels for Casual Games* *(Ch. 13)* — <https://www.youtube.com/watch?v=LuNH9Rz2e2k>
+- **`[R032]`** *Lost Lair* *(Ch. 16)* — <https://www.youtube.com/watch?v=7IxfT8gQ6IU>
+- **`[R033]`** *Master the New York Times Connections Game in 9 Minutes!* *(Ch. 21)* — <https://www.youtube.com/watch?v=M8V2xs1fpFQ>
+- **`[R034]`** Matt's Lava Quest Playthrough *(Ch. 17)* — <https://www.youtube.com/watch?v=hdvxNHS_EOI>
+- **`[R035]`** Meeple University Board Game Guide (`bemz_fhAhtE`) *(Ch. 18)* — <https://www.youtube.com/watch?v=bemz_fhAhtE>
+- **`[R036]`** *Monsters & Mamas* *(Ch. 16)* — <https://www.youtube.com/watch?v=cSNd-tUTZ3U>
+- **`[R037]`** Munglore Balladin Act 4 (`vjFAQEm3Cv8`) *(Ch. 20)* — <https://www.youtube.com/watch?v=vjFAQEm3Cv8>
+- **`[R038]`** Munglore Peglin C20 (`P1Zn3ADDlic`) *(Ch. 20)* — <https://www.youtube.com/watch?v=P1Zn3ADDlic>
+- **`[R039]`** Munglore Rough Sledding (`-y1xBYdz-FQ`) *(Ch. 20)* — <https://www.youtube.com/watch?v=-y1xBYdz-FQ>
+- **`[R040]`** Norovo (`-RGBrZxRGBs`) *(Ch. 18)* — <https://www.youtube.com/watch?v=-RGBrZxRGBs>
+- **`[R041]`** *NYT Connections Game App - How to Solve, Plus Tips & Tricks - Step by Step Instructions* *(Ch. 21)* — <https://www.youtube.com/watch?v=a63XrKXcK88>
+- **`[R042]`** Power Down (`cFtmXUVlYp4`) *(Ch. 19)* — <https://www.youtube.com/watch?v=cFtmXUVlYp4>
+- **`[R043]`** Puzzle Pace — *Sumbreak #2* (`3PgnWatsWNs`) *(Ch. 22)* — <https://www.youtube.com/watch?v=3PgnWatsWNs>
+- **`[R044]`** Puzzling Games *(Ch. 21)* — <https://www.youtube.com/watch?v=zVmet-hjzdU>
+- **`[R045]`** Puzzling Games — *Patches* (`5oNfDMEJGw0`) *(Ch. 22)* — <https://www.youtube.com/watch?v=5oNfDMEJGw0>
+- **`[R046]`** *Review and All bosses fights walkthrough* *(Ch. 16)* — <https://www.youtube.com/watch?v=SwEWiCAKhus>
+- **`[R047]`** S3GAMING ZONE (`c0zZzqCTLV8`) *(Ch. 17)* — <https://www.youtube.com/watch?v=c0zZzqCTLV8>
+- **`[R048]`** Silent Play's Level 77–79 walkthrough *(Ch. 17)* — <https://www.youtube.com/watch?v=PiDAQb3l9CY>
+- **`[R049]`** *Solving All 3 Levels of NYT's Pips... with real DOMINOS* *(Ch. 21)* — <https://www.youtube.com/watch?v=vzorZLjOD1A>
+- **`[R050]`** Steveyneo (`rfxHuEodJFs`) *(Ch. 17)* — <https://www.youtube.com/watch?v=rfxHuEodJFs>
+- **`[R051]`** *Tetris Effect Connected Longplay - Journey Mode Full Playthrough* *(Ch. 15)* — <https://www.youtube.com/watch?v=mJgjzrvT7to>
+- **`[R052]`** *Tetris Effect: Connected (Steam) Journey Mode Full Longplay (Normal, All SS Rank)* *(Ch. 15)* — <https://www.youtube.com/watch?v=SC4RUtCTpz0>
+- **`[R053]`** *Tetris Effect: Connected - Area 1* *(Ch. 15)* — <https://www.youtube.com/watch?v=Gx6Ky-upjG4>
+- **`[R054]`** *Tetris' Creators Meet The Designer Of Threes* *(Ch. 14)* — <https://www.youtube.com/watch?v=clLybEo72FU>
+- **`[R055]`** *The Fascinating Story Behind the Explosive Success of Candy Crush* *(Ch. 13)* — <https://www.youtube.com/watch?v=vC4BpmNkKoA>
+- **`[R056]`** *The tech and tools Candy Crush Saga maker King uses to make and release games* *(Ch. 13)* — <https://www.youtube.com/watch?v=9kLe9RKeuBQ>
+- **`[R057]`** *Threes! iOS Gameplay 'N Action* *(Ch. 14)* — <https://www.youtube.com/watch?v=_BaHsPeAlww>
+- **`[R058]`** *THREES! The Original Puzzle Number Game (2048 Game)* *(Ch. 14)* — <https://www.youtube.com/watch?v=WfVN3PTgV0A>
+- **`[R059]`** TriforceTK 23,014 (`ezcjqAvs5LE`) *(Ch. 19)* — <https://www.youtube.com/watch?v=ezcjqAvs5LE>
+- **`[R060]`** TriforceTK 6,034 (`ABS7gVggYNE`) *(Ch. 19)* — <https://www.youtube.com/watch?v=ABS7gVggYNE>
+- **`[R061]`** Tutorial Workspace — *Match Factory! Super Hard* (`qu96rPnQkDI`) *(Ch. 23)* — <https://www.youtube.com/watch?v=qu96rPnQkDI>
+- **`[R062]`** Usman's Gaming — *Screwdom Lv. 1–10* (`gTbGDa2-FmA`) *(Ch. 23)* — <https://www.youtube.com/watch?v=gTbGDa2-FmA>
+- **`[R063]`** YouTube (`-Ou5Bco1sHM`) *(Ch. 08)* — <https://www.youtube.com/watch?v=-Ou5Bco1sHM>
+- **`[R064]`** YouTube (`0sShyLL79C4`) *(Ch. 06)* — <https://www.youtube.com/watch?v=0sShyLL79C4>
+- **`[R065]`** YouTube (`22Jx02tJ69c`) *(Ch. 10)* — <https://www.youtube.com/watch?v=22Jx02tJ69c>
+- **`[R066]`** YouTube (`52PeBdCuvw8`) *(Ch. 11)* — <https://www.youtube.com/watch?v=52PeBdCuvw8>
+- **`[R067]`** YouTube (`6Cvvg64zgFA`) *(Ch. 08)* — <https://www.youtube.com/watch?v=6Cvvg64zgFA>
+- **`[R068]`** YouTube (`AdzjTTxnomM`) *(Ch. 07)* — <https://www.youtube.com/watch?v=AdzjTTxnomM>
+- **`[R069]`** YouTube (`D9y41Q0xVHQ`) *(Ch. 10)* — <https://www.youtube.com/watch?v=D9y41Q0xVHQ>
+- **`[R070]`** YouTube (`db-8svleriU`) *(Ch. 09)* — <https://www.youtube.com/watch?v=db-8svleriU>
+- **`[R071]`** YouTube (`dPHZ-Hxh0DY`) *(Ch. 06)* — <https://www.youtube.com/watch?v=dPHZ-Hxh0DY>
+- **`[R072]`** YouTube (`e1jlw64ddlg`) *(Ch. 07)* — <https://www.youtube.com/watch?v=e1jlw64ddlg>
+- **`[R073]`** YouTube (`fI-ElM6X14U`) *(Ch. 07)* — <https://www.youtube.com/watch?v=fI-ElM6X14U>
+- **`[R074]`** YouTube (`FyXo9fsUNHU`) *(Ch. 08)* — <https://www.youtube.com/watch?v=FyXo9fsUNHU>
+- **`[R075]`** YouTube (`GKfkYJbeJkk`) *(Ch. 10)* — <https://www.youtube.com/watch?v=GKfkYJbeJkk>
+- **`[R076]`** YouTube (`IzozAOsYpIA`) *(Ch. 11)* — <https://www.youtube.com/watch?v=IzozAOsYpIA>
+- **`[R077]`** YouTube (`J3dWDP_2lUI`) *(Ch. 07)* — <https://www.youtube.com/watch?v=J3dWDP_2lUI>
+- **`[R078]`** YouTube (`lnlX7wUW19c`) *(Ch. 10)* — <https://www.youtube.com/watch?v=lnlX7wUW19c>
+- **`[R079]`** YouTube (`lWLWadbXcI4`) *(Ch. 09)* — <https://www.youtube.com/watch?v=lWLWadbXcI4>
+- **`[R080]`** YouTube (`NntJWeqARmg`) *(Ch. 06)* — <https://www.youtube.com/watch?v=NntJWeqARmg>
+- **`[R081]`** YouTube (`OJK14sIy_QE`) *(Ch. 11)* — <https://www.youtube.com/watch?v=OJK14sIy_QE>
+- **`[R082]`** YouTube (`P8Pd2aGnof0`) *(Ch. 07)* — <https://www.youtube.com/watch?v=P8Pd2aGnof0>
+- **`[R083]`** YouTube (`QN2QANeeN_A`) *(Ch. 09)* — <https://www.youtube.com/watch?v=QN2QANeeN_A>
+- **`[R084]`** YouTube (`QwpuOhuVnnQ`) *(Ch. 08)* — <https://www.youtube.com/watch?v=QwpuOhuVnnQ>
+- **`[R085]`** YouTube (`t0paXhcRQl0`) *(Ch. 06)* — <https://www.youtube.com/watch?v=t0paXhcRQl0>
+- **`[R086]`** YouTube (`tLPAqXVE7bo`) *(Ch. 10)* — <https://www.youtube.com/watch?v=tLPAqXVE7bo>
+- **`[R087]`** YouTube (`uaZyZIAy32c`) *(Ch. 09)* — <https://www.youtube.com/watch?v=uaZyZIAy32c>
+- **`[R088]`** YouTube (`UpLVQ3gHMcc`) *(Ch. 07)* — <https://www.youtube.com/watch?v=UpLVQ3gHMcc>
+- **`[R089]`** YouTube (`W0e4Fzo_EpA`) *(Ch. 09)* — <https://www.youtube.com/watch?v=W0e4Fzo_EpA>
+- **`[R090]`** YouTube (`W7XJghNxySo`) *(Ch. 06)* — <https://www.youtube.com/watch?v=W7XJghNxySo>
+- **`[R091]`** YouTube (`WcvKLNfAYmY`) *(Ch. 11)* — <https://www.youtube.com/watch?v=WcvKLNfAYmY>
+- **`[R092]`** YouTube (`X3Zk3TI9foo`) *(Ch. 11)* — <https://www.youtube.com/watch?v=X3Zk3TI9foo>
+- **`[R093]`** YouTube (`Yv3520y2JN8`) *(Ch. 07)* — <https://www.youtube.com/watch?v=Yv3520y2JN8>
+- **`[R094]`** YouTube (`z7z6epwIZVs`) *(Ch. 08)* — <https://www.youtube.com/watch?v=z7z6epwIZVs>
+- **`[R095]`** YouTube `3udorPe_w1M` *(Ch. 04)* — <https://www.youtube.com/watch?v=3udorPe_w1M>
+- **`[R096]`** YouTube `DwZBJhbiz78` *(Ch. 04)* — <https://www.youtube.com/watch?v=DwZBJhbiz78>
+- **`[R097]`** YouTube `ebKzjvtjsns` *(Ch. 05)* — <https://www.youtube.com/watch?v=ebKzjvtjsns>
+- **`[R098]`** YouTube `LBSXWy2kw9E` *(Ch. 05)* — <https://www.youtube.com/watch?v=LBSXWy2kw9E>
+- **`[R099]`** YouTube `PMinvx7QHOo` *(Ch. 05)* — <https://www.youtube.com/watch?v=PMinvx7QHOo>
+- **`[R100]`** YouTube `qglEpGTrTFE` *(Ch. 05)* — <https://www.youtube.com/watch?v=qglEpGTrTFE>
+- **`[R101]`** YouTube `T2-9wvKD1z4` *(Ch. 04)* — <https://www.youtube.com/watch?v=T2-9wvKD1z4>
+- **`[R102]`** YouTube `tDt1w-qK1KQ` *(Ch. 05)* — <https://www.youtube.com/watch?v=tDt1w-qK1KQ>
+- **`[R103]`** YouTube `uiLlatuDhRo` *(Ch. 05)* — <https://www.youtube.com/watch?v=uiLlatuDhRo>
+- **`[R104]`** YouTube walkthrough `UjDAoFAVsoU` *(Ch. 27)* — <https://www.youtube.com/watch?v=UjDAoFAVsoU>
+- **`[R105]`** YouTube — *Royal Match* (`GS0K4UkZKcE`) *(Ch. 01, Ch. 17)* — <https://www.youtube.com/watch?v=GS0K4UkZKcE>
+- **`[R106]`** youtube.com/watch?v=AJdEqssNZ-U *(Ch. 24)* — <https://www.youtube.com/watch?v=AJdEqssNZ-U>
+- **`[R107]`** youtube.com/watch?v=Fy0aCDmgnxg *(Ch. 24)* — <https://www.youtube.com/watch?v=Fy0aCDmgnxg>
+- **`[R108]`** YouTube: Sakurai, 2023 *(Ch. 03)* — <https://www.youtube.com/watch?v=snHecpmPeJs>
+- **`[R109]`** *Zone Battle Tutorial featuring Chris Tang and Beastinshen!* *(Ch. 15)* — <https://www.youtube.com/watch?v=-8a_2La2nEc>
+
+### B. Developer Postmortems, GDC Talks, Patents & Technical/Algorithmic Sources (58)
+
+- **`[R110]`** abstract page *(Ch. 21)* — <https://arxiv.org/abs/2509.10846>
+- **`[R111]`** arxiv.org/html/2011.09201v1 *(Ch. 24)* — <https://arxiv.org/html/2011.09201v1>
+- **`[R112]`** blog.udonis.co *(Ch. 17)* — <https://www.blog.udonis.co/mobile-marketing/mobile-games/dream-games>
+- **`[R113]`** blog.udonis.co/mobile-marketing/mobile-games/unity-alternatives *(Ch. 29)* — <https://www.blog.udonis.co/mobile-marketing/mobile-games/unity-alternatives>
+- **`[R114]`** Deconstructor of Fun, 2021 *(Ch. 17)* — <https://www.deconstructoroffun.com/blog/2021/3/21/royal-match-the-new-king-from-turkey>
+- **`[R115]`** Deconstructor of Fun, 2023 *(Ch. 30)* — <https://www.deconstructoroffun.com/blog/2023/05/09/royal-kingdom-will-it-usurp-the-throne>
+- **`[R116]`** Deconstructor of Fun, August 2024 *(Ch. 30)* — <https://www.deconstructoroffun.com/blog/2024/8/5/win-streak-the-gift-that-keeps-on-giving>
+- **`[R117]`** felixbraberg.substack.com *(Ch. 01, Ch. 17, Ch. 31)* — <https://felixbraberg.substack.com/p/dream-games-brings-interstitial-ads>
+- **`[R118]`** Game Developer (2009) — Casual Game Design: PopCap's Jason Kapalka and *Bejeweled Twist* *(Ch. 01, Ch. 02, Ch. 03, Ch. 08)* — <https://www.gamedeveloper.com/design/casual-game-design-popcap-s-jason-kapalka-and-i-bejeweled-twist-i->
+- **`[R119]`** Game Developer (2010) *(Ch. 08)* — <https://www.gamedeveloper.com/business/ten-years-of-popcap-the-interview>
+- **`[R120]`** Game Developer (2011) *(Ch. 01, Ch. 10)* — <https://www.gamedeveloper.com/business/electronic-arts-confirms-750m-popcap-acquisition-550m-earnout>
+- **`[R121]`** Game Developer (2024) — How Newspaper Games Like *Wordle* Became Behemoths (*Puzzmo*) *(Ch. 01, Ch. 03)* — <https://www.gamedeveloper.com/design/the-rise-of-newspaper-games>
+- **`[R122]`** Game Developer (2026) — Scopely Acquires Majority Stake in *Pixel Flow!* Developer Loom Games *(Ch. 01, Ch. 02, Ch. 03)* — <https://www.gamedeveloper.com/business/scopely-acquires-majority-stake-in-pixel-flow-developer-loom-games>
+- **`[R123]`** Game Developer write-up *(Ch. 13)* — <https://www.gamedeveloper.com/design/video-king-s-guide-to-level-design-for-casual-games>
+- **`[R124]`** Game Developer, 2010 *(Ch. 07)* — <https://www.gamedeveloper.com/business/bejeweled-sales-hit-50-million>
+- **`[R125]`** GameDev Reports citing Sensor Tower, Dec 2026 *(Ch. 34)* — <https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-december-4a7>
+- **`[R126]`** GameDev Reports, Oct 2026 *(Ch. 36)* — <https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-september-1cd>
+- **`[R127]`** gamedeveloper.com/audio/-i-mini-motorways-i-and-the-delicate-art-of-marrying-complexity-and-minimalism *(Ch. 26)* — <https://www.gamedeveloper.com/audio/-i-mini-motorways-i-and-the-delicate-art-of-marrying-complexity-and-minimalism>
+- **`[R128]`** gamedeveloper.com/business/going-mobile-the-right-way-a-i-crack-attack-i-postmortem *(Ch. 25)* — <https://www.gamedeveloper.com/business/going-mobile-the-right-way-a-i-crack-attack-i-postmortem>
+- **`[R129]`** gamedeveloper.com/business/valve-tweaks-and-clarifies-ai-disclosure-rules-for-steam *(Ch. 29)* — <https://www.gamedeveloper.com/business/valve-tweaks-and-clarifies-ai-disclosure-rules-for-steam>
+- **`[R130]`** gamedeveloper.com/design/the-methodical-catharsis-of-tidying-in-a-little-to-the-left *(Ch. 26)* — <https://www.gamedeveloper.com/design/the-methodical-catharsis-of-tidying-in-a-little-to-the-left>
+- **`[R131]`** gamedeveloper.com/production/lumines-arise-developer-enhance-is-forever-chasing-god *(Ch. 15, Ch. 24)* — <https://www.gamedeveloper.com/production/lumines-arise-developer-enhance-is-forever-chasing-god>
+- **`[R132]`** GDC 2016 Slides PDF *(Ch. 28)* — <https://media.gdcvault.com/gdc2016/Presentations/Hodent_Celia_TheGamersBrain.pdf>
+- **`[R133]`** gdcvault.com/play/1016789/Juice-It-or-Lose *(Ch. 24)* — <https://gdcvault.com/play/1016789/Juice-It-or-Lose>
+- **`[R134]`** gdcvault.com/play/1022188/Peggle-Blast-Big-Concepts-Small *(Ch. 24)* — <https://www.gdcvault.com/play/1022188/Peggle-Blast-Big-Concepts-Small>
+- **`[R135]`** gdcvault.com/play/1023231 *(Ch. 28)* — <https://www.gdcvault.com/play/1023231/The-Gamer-s-Brain-Part>
+- **`[R136]`** gdcvault.com/play/1025775/-Tetris-World-Championship-Building *(Ch. 25)* — <https://www.gdcvault.com/play/1025775/-Tetris-World-Championship-Building>
+- **`[R137]`** github.com/renpy/steam-deck-guide *(Ch. 27)* — <https://github.com/renpy/steam-deck-guide>
+- **`[R138]`** *Grind 4 Gold Overview* *(Ch. 16)* — <https://capygames.medium.com/grind-4-gold-overview-ohhh-yaaaa-29165b7ecb5d>
+- **`[R139]`** *Happy 6 years of Grindstone!* *(Ch. 16)* — <https://capygames.medium.com/happy-6-years-of-grindstone-f7d6967fc787>
+- **`[R140]`** Lancaric Substack, Jan 2026 *(Ch. 34)* — <https://lancaric.substack.com/p/my-mobile-ua-predictions-for-2026>
+- **`[R141]`** Lancaric, Sep 2025 *(Ch. 36)* — <https://lancaric.substack.com/p/ikame-case-study-scaling-from-hanoi>
+- **`[R142]`** *Man, these New York Times games are hard! A computational perspective* (`arXiv:2509.10846v1`, Sep 2025 / FUN 2026) *(Ch. 02, Ch. 21, Ch. 35, Ch. 37)* — <https://arxiv.org/html/2509.10846v1>
+- **`[R143]`** Medium / MacMillan, 2026 *(Ch. 23)* — <https://medium.com/@martinmacmillan/turkey-vietnam-and-two-very-different-roads-to-mobile-gaming-success-9c0c545bfac7>
+- **`[R144]`** MobileGamer.biz (2024) — AppMagic Match-3 Lifetime Revenue Rankings *(Ch. 01, Ch. 03)* — <https://mobilegamer.biz/data-digest-pokemon-pocket-rockets-past-150m-apples-1bn-suit-match-factory-and-block-blast-numbers-more/>
+- **`[R145]`** MobileGamer.biz (2025) *(Ch. 01)* — <https://mobilegamer.biz/the-top-grossing-mobile-games-of-2024/>
+- **`[R146]`** MobileGamer.biz (2025b) *(Ch. 01, Ch. 36)* — <https://mobilegamer.biz/data-digest-royal-match-monopoly-go-vita-mahjong-and-disney-magic-match-numbers-ubisoft-shenanigans-more/>
+- **`[R147]`** MobileGamer.biz, Feb 2024 *(Ch. 31)* — <https://mobilegamer.biz/inside-apple-arcade-axed-games-declining-payouts-disillusioned-studios-and-an-uncertain-future/>
+- **`[R148]`** MobileGamer.biz, June 2026 *(Ch. 23, Ch. 31, Ch. 32)* — <https://mobilegamer.biz/data-digest-pixel-flow-hits-100m-mays-top-games-neverness-to-everness-pokemon-go-more/>
+- **`[R149]`** MobileGamer.biz, May 2025 *(Ch. 36)* — <https://mobilegamer.biz/mobile-leads-again-at-take-two-thanks-to-zynga-hits-color-block-jam-and-match-factory/>
+- **`[R150]`** Naavik (2023) — *Solitaire Grand Harvest*: A Puzzle Game with a Casino Economy *(Ch. 01, Ch. 02, Ch. 03)* — <https://naavik.co/deep-dives/solitaire-grand-harvest-deconstruction/>
+- **`[R151]`** Naavik, 2021/2022 *(Ch. 17, Ch. 30, Ch. 33)* — <https://naavik.co/deep-dives/royal-match/>
+- **`[R152]`** Naavik, 2024 *(Ch. 23)* — <https://naavik.co/digest/match-factory-pays-off/>
+- **`[R153]`** Naavik, 2026 *(Ch. 17)* — <https://naavik.co/f2p-mobile/how-royal-match-is-changing-candy-crush-saga/>
+- **`[R154]`** naavik.co/digest/puzzle-games-go-super/ *(Ch. 28, Ch. 30)* — <https://naavik.co/digest/puzzle-games-go-super/>
+- **`[R155]`** naavik.co/digest/why-dream-games-success-is-a-challenge-to-replicate/ *(Ch. 17, Ch. 24, Ch. 25, Ch. 28…)* — <https://naavik.co/digest/why-dream-games-success-is-a-challenge-to-replicate/>
+- **`[R156]`** patents.google.com/patent/US20130310134A1 *(Ch. 25)* — <https://patents.google.com/patent/US20130310134A1>
+- **`[R157]`** patents.google.com/patent/US20160005270A1/en *(Ch. 25)* — <https://patents.google.com/patent/US20160005270A1/en>
+- **`[R158]`** patents.google.com/patent/US20170259177A1/en *(Ch. 25)* — <https://patents.google.com/patent/US20170259177A1/en>
+- **`[R159]`** PlayStation Blog June 2018 Zone preview *(Ch. 15)* — <https://blog.playstation.com/2018/06/25/tetris-effect-adds-a-new-strategic-layer-to-the-decades-old-game-and-it-works/>
+- **`[R160]`** The Tetris Company (2026) *(Ch. 01)* — <https://tetris.com/news/the-history-of-tetris>
+- **`[R161]`** The Tetris Company (2026) — 520M Global Units Milestone *(Ch. 01, Ch. 03)* — <https://tetris.com/news/the-tetris-company-celebrates-a-landmark-year-of-global-growth-in-2025>
+- **`[R162]`** thegradientpub.substack.com/p/update-78-accelerating-candy-crush *(Ch. 25, Ch. 29)* — <https://thegradientpub.substack.com/p/update-78-accelerating-candy-crush>
+- **`[R163]`** This Week in LiveOps / PlayLiner, 2023 *(Ch. 17, Ch. 30)* — <https://thisweekinliveops.substack.com/p/this-week-in-liveops-royal-matchs>
+- **`[R164]`** *Threesus!* dev post *(Ch. 14)* — <http://blog.waltdestler.com/2014/04/threesus.html>
+- **`[R165]`** Udonis / AppMagic, 2025 *(Ch. 23)* — <https://www.blog.udonis.co/mobile-marketing/mobile-games/match-factory>
+- **`[R166]`** Udonis, 2026 *(Ch. 31)* — <https://www.blog.udonis.co/mobile-marketing/mobile-games/mobile-games-whales>
+- **`[R167]`** *Welcome to the Daily Grind* *(Ch. 16)* — <https://capygames.medium.com/welcome-to-the-daily-grind-grindstones-daily-competitive-modes-f84bd2683eb4>
+
+### C. Storefronts, Market Telemetry, Industry Reports & Financial Benchmarks (81)
+
+- **`[R168]`** \$20B milestone report *(Ch. 13)* — <https://www.pocketgamer.biz/candy-crush-celebrates-20-billion-revenue-milestone/>
+- **`[R169]`** App Store *(Ch. 16)* — <https://apps.apple.com/us/app/grindstone/id1476307705?mt=12>
+- **`[R170]`** App Store, 2026 *(Ch. 20)* — <https://apps.apple.com/ca/app/peglin/id6446336622>
+- **`[R171]`** Apple App Store listing (*NYT Games: Wordle & Crossword*) *(Ch. 21)* — <https://apps.apple.com/us/app/nyt-games-wordle-crossword/id307569751>
+- **`[R172]`** Apple App Store — Grindstone Reviews *(Ch. 30, Ch. 33, Ch. 37)* — <https://apps.apple.com/us/app/grindstone/id1357426636>
+- **`[R173]`** Apple App Store, 2026 *(Ch. 20)* — <https://apps.apple.com/us/app/peglin/id6446336622>
+- **`[R174]`** Apple Developer *(Ch. 31)* — <https://developer.apple.com/app-store/small-business-program/>
+- **`[R175]`** Apple Developer News, Apr 2024 *(Ch. 35)* — <https://developer.apple.com/news/?id=ti9czxni>
+- **`[R176]`** Apple Newsroom (2023) — Winners & Finalists of the 2023 Apple Design Awards (*Knotwords*) *(Ch. 03)* — <https://www.apple.com/newsroom/2023/06/apple-announces-winners-of-the-2023-apple-design-awards/>
+- **`[R177]`** Apple Newsroom (Jul 2025) *(Ch. 35)* — <https://www.apple.com/newsroom/2025/07/apple-news-plus-introduces-emoji-game/>
+- **`[R178]`** AppMagic (2024) *(Ch. 01)* — <https://appmagic.rocks/blog/dream-games-3-billion>
+- **`[R179]`** AppMagic 2024 Report *(Ch. 36)* — <https://appmagic.rocks/research/casual-gaming-2024?lang=ko>
+- **`[R180]`** AppMagic Q3 2025 Hybridcasual Report *(Ch. 23, Ch. 36, Ch. 37)* — <https://appmagic.rocks/blog/q3hybrid2025>
+- **`[R181]`** AppMagic, 2025a *(Ch. 23)* — <https://appmagic.rocks/blog/hybridcasual-q1-2025>
+- **`[R182]`** AppMagic, 2025b *(Ch. 23)* — <https://appmagic.rocks/blog/q2hybridcasual-2025>
+- **`[R183]`** appmagic.rocks *(Ch. 23)* — <https://appmagic.rocks/blog/match-factory-peak-games>
+- **`[R184]`** appmagic.rocks/research/casual-report-H12026 *(Ch. 17, Ch. 23)* — <https://appmagic.rocks/research/casual-report-H12026>
+- **`[R185]`** apps.apple.com/nl/app/peglin/id6446336622 *(Ch. 29)* — <https://apps.apple.com/nl/app/peglin/id6446336622?l=en-GB&platform=ipad>
+- **`[R186]`** apps.apple.com/ua/app/royal-match/id1482155847 *(Ch. 17)* — <https://apps.apple.com/ua/app/royal-match/id1482155847>
+- **`[R187]`** *Ballionaire* *(Ch. 24)* — <https://store.steampowered.com/app/2667120/>
+- **`[R188]`** developer.apple.com/design/human-interface-guidelines/playing-haptics *(Ch. 24)* — <https://developer.apple.com/design/human-interface-guidelines/playing-haptics>
+- **`[R189]`** developer.apple.com/documentation/corehaptics *(Ch. 24)* — <https://developer.apple.com/documentation/corehaptics>
+- **`[R190]`** GameDev Reports citing AppMagic, Aug 2026 *(Ch. 36)* — <https://gamedevreports.substack.com/p/appmagic-mobile-casual-games-in-h1>
+- **`[R191]`** GameDev Reports citing Sensor Tower H1'26, Aug 2026 *(Ch. 31)* — <https://gamedevreports.substack.com/p/sensor-tower-the-gaming-market-in>
+- **`[R192]`** GamesIndustry.biz (2023) *(Ch. 01)* — <https://www.gamesindustry.biz/kings-candy-crush-saga-hits-20bn-in-lifetime-revenue>
+- **`[R193]`** GamesIndustry.biz (2024) — *A Little to the Left* Reaches 1M Copies *(Ch. 01, Ch. 03, Ch. 32, Ch. 34)* — <https://www.gamesindustry.biz/how-digital-showcases-helped-make-a-little-to-the-left-an-indie-hit>
+- **`[R194]`** GamesIndustry.biz, Oct 2020 *(Ch. 34)* — <https://www.gamesindustry.biz/asa-bans-misleading-homescapes-gardenscapes-ads>
+- **`[R195]`** gamesindustry.biz/a-little-to-the-left-dev-i-want-people-to-reimagine-the-mundane-as-something-with-hidden-potential *(Ch. 26)* — <https://www.gamesindustry.biz/a-little-to-the-left-dev-i-want-people-to-reimagine-the-mundane-as-something-with-hidden-potential>
+- **`[R196]`** gamesindustry.biz/valve-slightly-relaxes-ai-disclosure-guidelines-on-steam *(Ch. 29)* — <https://www.gamesindustry.biz/valve-slightly-relaxes-ai-disclosure-guidelines-on-steam>
+- **`[R197]`** Google Play — Royal Match *(Ch. 30)* — <https://play.google.com/store/apps/details?id=com.dreamgames.royalmatch&hl=en_US>
+- **`[R198]`** Google Play's *Cut the Rope Daily* (Netflix) listing *(Ch. 12)* — <https://play.google.com/store/apps/details?id=com.netflix.NGP.CutTheRopeDaily&hl=en_US>
+- **`[R199]`** MobileGamer.biz (Feb 2025) *(Ch. 36)* — <https://mobilegamer.biz/data-digest-solitaire-grand-harvest-hits-1bn-earnings-from-rovio-roblox-krafton-and-square-more/>
+- **`[R200]`** MobileGamer.biz, May 2025 *(Ch. 30)* — <https://mobilegamer.biz/kings-all-stars-live-op-appears-to-be-firing-candy-crush-saga-to-near-record-earnings/>
+- **`[R201]`** Naavik, Jan 2025 *(Ch. 36)* — <https://naavik.co/digest/why-peak-games-investors-backed-grand-games/>
+- **`[R202]`** play.google.com/store/apps/details?id=nz.co.codepoint.minimetro *(Ch. 26)* — <https://play.google.com/store/apps/details?id=nz.co.codepoint.minimetro>
+- **`[R203]`** play.google.com/store/apps/editorial?id=mc_editorialevergreen_post_install_candy_crush_saga_game_modes_cpe *(Ch. 25)* — <https://play.google.com/store/apps/editorial?id=mc_editorialevergreen_post_install_candy_crush_saga_game_modes_cpe>
+- **`[R204]`** Playtika Investor Presentation (2025) *(Ch. 36)* — <https://investors.playtika.com/static-files/23bcd180-ca4f-40f2-b3ac-5237ff086280>
+- **`[R205]`** pocketgamer.biz *(Ch. 23)* — <https://www.pocketgamer.biz/scopely-acquires-majority-stake-in-istanbuls-pixel-flow-developer-loom-games/>
+- **`[R206]`** PocketGamer.biz (2021) *(Ch. 01)* — <https://www.pocketgamer.biz/top-50-mobile-game-makers-2021/>
+- **`[R207]`** PocketGamer.biz (2023) — Boosting Revenue in *Solitaire Grand Harvest* *(Ch. 01, Ch. 03)* — <https://www.pocketgamer.biz/boosting-revenue-in-2022-solitaire-grand-harvest/>
+- **`[R208]`** PocketGamer.biz (2026) — Top 50 Mobile Game Makers of 2026 (*NYT Games*) *(Ch. 01, Ch. 02, Ch. 03, Ch. 23)* — <https://www.pocketgamer.biz/the-top-50-mobile-game-makers-of-2026/>
+- **`[R209]`** PocketGamer.biz (Dec 2024) *(Ch. 35)* — <https://www.pocketgamer.biz/the-most-downloaded-mobile-games-of-2024/>
+- **`[R210]`** PocketGamer.biz's *Mobile Masterworks: Candy Crush* *(Ch. 13)* — <https://www.pocketgamer.biz/mobile-masterworks-candy-crush/>
+- **`[R211]`** PocketGamer.biz, 2025 *(Ch. 23)* — <https://www.pocketgamer.biz/how-rollic-scored-a-100m-hybridcasual-hit-by-ideating-1000-games-a-month/>
+- **`[R212]`** PocketGamer.biz, Aug 2026 *(Ch. 23, Ch. 36, Ch. 37)* — <https://www.pocketgamer.biz/loom-games-pixel-flow-makes-almost-200m-in-player-spending-during-first-year/>
+- **`[R213]`** PocketGamer.biz, Dec 2026 *(Ch. 17, Ch. 36)* — <https://www.pocketgamer.biz/the-top-grossing-mobile-games-of-2026/>
+- **`[R214]`** PocketGamer.biz, Jul 2026 *(Ch. 36)* — <https://www.pocketgamer.biz/puzzle-accounts-for-44-of-casual-mobile-earnings-in-h1-2026/>
+- **`[R215]`** PocketGamer.biz, July 2025 *(Ch. 31, Ch. 34)* — <https://www.pocketgamer.biz/5-proven-in-game-linkout-strategies-to-drive-ios-players-to-your-webshop/>
+- **`[R216]`** PocketGamer.biz, Oct 2020 *(Ch. 34)* — <https://www.pocketgamer.biz/asa-bans-gardenscapes-and-homescapes-misleading-ads/>
+- **`[R217]`** pocketgamer.biz/incredible-indies-max-inferno-a-little-to-the-left/ *(Ch. 26)* — <https://www.pocketgamer.biz/incredible-indies-max-inferno-a-little-to-the-left/>
+- **`[R218]`** SEC / Take-Two Interactive (2020) — Playdots \$192M Acquisition Filing *(Ch. 01, Ch. 03)* — <https://www.sec.gov/Archives/edgar/data/946581/000119312520223616/d82273dex991.htm>
+- **`[R219]`** SEC / Zynga (2020) — Peak Games \$1.8B Acquisition Release *(Ch. 01, Ch. 03)* — <https://www.sec.gov/Archives/edgar/data/1439404/000156459020027738/znga-ex991_29.htm>
+- **`[R220]`** Sensor Tower APAC 2024 Report *(Ch. 34)* — <https://sensortower.com/blog/state-of-mobile-games-in-apac-2024-report>
+- **`[R221]`** Steam *(Ch. 31, Ch. 37)* — <https://store.steampowered.com/app/1003590/Tetris_Effect_Connected/>
+- **`[R222]`** Steam (2026) *(Ch. 09)* — <https://store.steampowered.com/app/851670/LUMINES_REMASTERED/>
+- **`[R223]`** Steam (2026) — *Drop Duchy* Official Store Page (110+ Cards, Factions) *(Ch. 02, Ch. 03)* — <https://store.steampowered.com/app/2525310/>
+- **`[R224]`** Steam (2026b) — *Unpacking* Official Store Page *(Ch. 03, Ch. 36)* — <https://store.steampowered.com/app/1135690/Unpacking/>
+- **`[R225]`** Steam Announcements / 2026 Awards post *(Ch. 16)* — <https://store.steampowered.com/news/app/1818690/view/687523504123282824?snr=1_5_9_>
+- **`[R226]`** Steam App 1003590 *(Ch. 24, Ch. 27)* — <https://store.steampowered.com/app/1003590/>
+- **`[R227]`** Steam App 1046030 *(Ch. 26)* — <https://store.steampowered.com/app/1046030/>
+- **`[R228]`** Steam App 1629520 *(Ch. 26)* — <https://store.steampowered.com/app/1629520/>
+- **`[R229]`** Steam App 287980 *(Ch. 26)* — <https://store.steampowered.com/app/287980/>
+- **`[R230]`** Steam App 3350 *(Ch. 26)* — <https://store.steampowered.com/app/3350/>
+- **`[R231]`** Steam App 3480 *(Ch. 24)* — <https://store.steampowered.com/app/3480/>
+- **`[R232]`** Steam App 78000 *(Ch. 28)* — <https://store.steampowered.com/app/78000/>
+- **`[R233]`** Steam News (5032215335969163536) *(Ch. 18)* — <https://store.steampowered.com/news/app/1455840/view/5032215335969163536>
+- **`[R234]`** Steam News (511861099418616300) *(Ch. 18)* — <https://store.steampowered.com/news/app/1455840/view/511861099418616300>
+- **`[R235]`** Steam — Ballionaire *(Ch. 30, Ch. 32)* — <https://store.steampowered.com/app/2667120/Ballionaire/>
+- **`[R236]`** Steam — Drop Duchy *(Ch. 30, Ch. 32)* — <https://store.steampowered.com/app/2525310/Drop_Duchy/>
+- **`[R237]`** Steam — Knotwords *(Ch. 35)* — <https://store.steampowered.com/app/1963900/Knotwords/>
+- **`[R238]`** Steam — Peglin *(Ch. 20, Ch. 30, Ch. 34, Ch. 37)* — <https://store.steampowered.com/app/1296610/Peglin/>
+- **`[R239]`** Steam, 2026 *(Ch. 08)* — <https://store.steampowered.com/app/3330/Zuma_Deluxe/>
+- **`[R240]`** Steam, 2026 *(Ch. 10)* — <https://store.steampowered.com/app/3540/Peggle_Nights/>
+- **`[R241]`** Steam: Bejeweled 3 *(Ch. 07)* — <https://store.steampowered.com/app/78000/Bejeweled_3/>
+- **`[R242]`** Steam: Bejeweled Deluxe *(Ch. 07)* — <https://store.steampowered.com/app/3350/Bejeweled_Deluxe/>
+- **`[R243]`** Steam: Champions, 2019 *(Ch. 05)* — <https://store.steampowered.com/app/971620/Puyo_Puyo_Champions/>
+- **`[R244]`** SteamDB, 2026 *(Ch. 08)* — <https://steamdb.info/app/3620/stats/>
+- **`[R245]`** store.steampowered.com/app/1455840 *(Ch. 18, Ch. 28, Ch. 32)* — <https://store.steampowered.com/app/1455840/Dorfromantik/>
+- **`[R246]`** store.steampowered.com/news/group/4145017/view/3862463747997849618 *(Ch. 29)* — <https://store.steampowered.com/news/group/4145017/view/3862463747997849618>
+- **`[R247]`** *Telling story through gameplay* *(Ch. 16)* — <https://www.gamesindustry.biz/telling-story-through-gameplay>
+- **`[R248]`** The New York Times Company *Wordle* acquisition press release (Jan 31, 2022) *(Ch. 21)* — <https://investors.nytco.com/news-and-events/press-releases/news-details/2022/The-New-York-Times-Company-acquires-Wordle/default.aspx>
+
+### D. Critical Reviews, Wikis, Design Journalism, Manuals & Strategy Guides (486)
+
+- **`[R249]`** 2026 Reddit Retrospective *(Ch. 20)* — <https://www.reddit.com/r/Peglin/comments/1scc9jm/what_did_this_game_do_right_and_what_did_it_do/>
+- **`[R250]`** *2048 (video game)* on Wikipedia *(Ch. 01, Ch. 03, Ch. 14)* — <https://en.wikipedia.org/wiki/2048_(video_game>
+- **`[R251]`** 2HG Listing *(Ch. 11)* — <https://2hg.nl/en/123668-puzzle-quest-challenge-of-the-warlords-psp.html>
+- **`[R252]`** 505 Games Support *(Ch. 11)* — <https://505games.theymes.com/hc/en/gems-of-war/articles/ai-cheating-in-gems-of-war-44>
+- **`[R253]`** A Digital Boom citing Duolingo, Dec 2026 *(Ch. 35)* — <https://adigitalboom.com/marketing/the-zeigarnik-effect/>
+- **`[R254]`** abdunnahid.com/blog/localization-what-breaks/ *(Ch. 28)* — <https://abdunnahid.com/blog/localization-what-breaks/>
+- **`[R255]`** Activision Blizzard (2015) *(Ch. 01)* — <https://investor.activision.com/news-releases/news-release-details/activision-blizzard-acquire-king-digital-entertainment-59>
+- **`[R256]`** Adjump, 2026 *(Ch. 31)* — <https://adjump.io/blog/ecpm-in-mobile-games-complete-guide>
+- **`[R257]`** AdMapix, Apr 2026 *(Ch. 34)* — <https://www.admapix.com/blog/ad-intelligence/mobile-game-ads-guide>
+- **`[R258]`** *Algorithms for Threes and 2048* *(Ch. 14, Ch. 25)* — <https://nbickford.wordpress.com/2014/04/18/how-to-beat-threes-and-2048/>
+- **`[R259]`** Amuse Labs, 2026 *(Ch. 22)* — <https://amuselabs.com/resources/interviews/thomas-snyder-interview/>
+- **`[R260]`** *Angry Birds (video game)* on Wikipedia *(Ch. 01, Ch. 12, Ch. 37)* — <https://en.wikipedia.org/wiki/Angry_Birds_(video_game>
+- **`[R261]`** Angry Birds Wiki (*Angry Birds* game page) *(Ch. 12)* — <https://angrybirds.fandom.com/wiki/Angry_Birds_(game>
+- **`[R262]`** AngryBirdsNest's 3-Star Score Threshold Ledger *(Ch. 12)* — <https://www.angrybirdsnest.com/scores-needed-for-3-stars-on-all-levels/>
+- **`[R263]`** app.cinevva.com/guides/godot-vs-unity-web-games *(Ch. 29)* — <https://app.cinevva.com/guides/godot-vs-unity-web-games>
+- **`[R264]`** app2top.com/tag/appmagic *(Ch. 17)* — <https://app2top.com/tag/appmagic>
+- **`[R265]`** AppAgent, 2026 *(Ch. 31, Ch. 33, Ch. 34)* — <https://appagent.com/blog/mobile-game-retention-benchmarks/>
+- **`[R266]`** AppAgent, 2026 *(Ch. 34)* — <https://appagent.com/blog/mobile-game-user-acquisition-strategy/>
+- **`[R267]`** AppBird, 2026 *(Ch. 23)* — <https://appbird.ai/blog/pixel-flow-copycat-20-million-gone/>
+- **`[R268]`** AppBrain *(Ch. 34, Ch. 37)* — <https://www.appbrain.com/app/royal-match/com.dreamgames.royalmatch>
+- **`[R269]`** AppBrain — JindoBlu (2026) *(Ch. 35)* — <https://www.appbrain.com/dev/JindoBlu/>
+- **`[R270]`** AppFollow, Aug 2026 *(Ch. 31, Ch. 32, Ch. 34)* — <https://appfollow.io/blog/mobile-game-ads-formats-monetization>
+- **`[R271]`** Appleosophy (2024) *(Ch. 01)* — <https://appleosophy.com/2024/10/25/sudoku-coming-to-apple-news-puzzles-with-ios-18-2/>
+- **`[R272]`** AppSamurai (2026) — *Pixel Flow*: An Analysis of Its Rapid Rise *(Ch. 01, Ch. 02)* — <https://appsamurai.com/blog/pixel-flow-an-analysis-of-its-rapid-rise/>
+- **`[R273]`** Arqade / Stack Exchange, 2023 *(Ch. 19)* — <https://gaming.stackexchange.com/questions/405265/how-does-scoring-work-in-suika-game>
+- **`[R274]`** Artstash Performance Creative Guide, May 2026 *(Ch. 34)* — <https://creative.artstash.io/performance-creative-for-games/>
+- **`[R275]`** asherv.com/threes *(Ch. 14)* — <https://asherv.com/threes/>
+- **`[R276]`** ataygames.com/blogs/waiting-room-games-one-handed *(Ch. 27)* — <https://ataygames.com/blogs/waiting-room-games-one-handed>
+- **`[R277]`** automaton-media.com *(Ch. 19)* — <https://automaton-media.com/en/news/20231005-22096/>
+- **`[R278]`** Balladin Wiki *(Ch. 20)* — <https://peglin.fandom.com/wiki/Balladin>
+- **`[R279]`** *Beginner's Community Guide* (`tetriseffect.game`) *(Ch. 15)* — <https://tetriseffect.game/beginners-community-guide/>
+- **`[R280]`** Bejeweled Wiki (`readme.html`) *(Ch. 07)* — <https://bejeweled.fandom.com/wiki/Bejeweled_3/readme.html>
+- **`[R281]`** Block Blast Official (2026) — Reinforces Its Position Among the Free Mobile Games (70M DAU / 300M MAU) *(Ch. 01, Ch. 02, Ch. 03)* — <https://www.blockblast.com/news/reinforces-free-mobile-games>
+- **`[R282]`** BoardGameWire, 2023 *(Ch. 18)* — <https://boardgamewire.com/index.php/2023/10/31/its-clear-there-are-too-many-games-being-published-pegasus-spieles-co-founder-talks-dorfromantik-economic-uncertainty-and-how-it-keeps-winning-board-gamings-biggest-prize/>
+- **`[R283]`** Business Insider *(Ch. 07)* — <https://www.businessinsider.com/the-history-of-bejeweled-2014-2>
+- **`[R284]`** Business Insider, Feb 2023 *(Ch. 35)* — <https://www.businessinsider.com/new-york-times-editor-wordle-2023-2>
+- **`[R285]`** Business of Apps (2026) — Top Grossing Hypercasual & Puzzle Games 2025 *(Ch. 01, Ch. 02, Ch. 03, Ch. 17)* — <https://www.businessofapps.com/data/top-grossing-games/>
+- **`[R286]`** Busy Gamer, 2007 *(Ch. 11)* — <https://www.busygamernation.com/2007/05/busy_gamer_review_puzzle_quest.html>
+- **`[R287]`** Butler's Gift FAQ *(Ch. 17)* — <https://dreamgames.helpshift.com/hc/az/3-royal-match/faq/78-what-is-butler-s-gift/>
+- **`[R288]`** Candy Crush Saga Wiki *Redesigning/Notable Levels* *(Ch. 13)* — <https://candycrush.fandom.com/wiki/Redesigning/Notable%20Levels>
+- **`[R289]`** Candy Crush Saga Wiki — Level *(Ch. 30, Ch. 33, Ch. 37)* — <https://candycrush.fandom.com/wiki/Level>
+- **`[R290]`** *Candy Crush Saga* on Wikipedia *(Ch. 13, Ch. 30, Ch. 37)* — <https://en.wikipedia.org/wiki/Candy_Crush_Saga>
+- **`[R291]`** Candy Crush Wiki Versions, 2025 *(Ch. 13)* — <https://candycrush.fandom.com/wiki/Candy_Crush_Saga/Versions>
+- **`[R292]`** Candy Crush Wiki, 2026 *(Ch. 13)* — <https://candycrush.fandom.com/wiki/Colour_Bomb_(special_candy>
+- **`[R293]`** candycrush.fandom.com/wiki/Super_Hard_Level *(Ch. 25)* — <https://candycrush.fandom.com/wiki/Super_Hard_Level>
+- **`[R294]`** Capybara Games Press Kit *(Ch. 30, Ch. 32)* — <https://press-staging.capybaragames.com/sheet.php?p=grindstone>
+- **`[R295]`** celiahodent.com/gamers-brain-ux-onboarding/ *(Ch. 28)* — <https://celiahodent.com/gamers-brain-ux-onboarding/>
+- **`[R296]`** Cinevva citing Sensor Tower & AppMagic, Jun 2026 *(Ch. 36)* — <https://app.cinevva.com/guides/casual-games-trends-2026>
+- **`[R297]`** ClutchPoints' *Connections* Year-1 stats note *(Ch. 21)* — <https://clutchpoints.com/gaming/nyt-connections-hints-and-answers-today-june-30-2024>
+- **`[R298]`** CNET's *Mini Crossword* paywall report (Sep 17, 2025) *(Ch. 21)* — <https://www.cnet.com/tech/the-new-york-times-mini-crossword-now-has-a-paywall-but-there-is-a-way-to-play/>
+- **`[R299]`** community.king.com/en/candy-crush-saga/discussion/591796/caught-ya-level-difficulties-changing-as-you-play *(Ch. 25)* — <https://community.king.com/en/candy-crush-saga/discussion/591796/caught-ya-level-difficulties-changing-as-you-play>
+- **`[R300]`** Conceptis Puzzles (2026) — Nonogram / Pic-a-Pix History *(Ch. 01, Ch. 03)* — <https://www.conceptispuzzles.com/index.aspx?uri=puzzle/pic-a-pix/history>
+- **`[R301]`** ConnectSafely, 2026 *(Ch. 22)* — <https://connectsafely.ai/articles/linkedin-games>
+- **`[R302]`** Cost Center (2024) — The *Hexa Sort* Competitor Analysis *(Ch. 01, Ch. 02)* — <https://www.costcenter.net/post/the-hexa-sort-competitor-analysis>
+- **`[R303]`** Creative Boom's *Pips* design interview (Sep 1, 2025) *(Ch. 21)* — <https://www.creativeboom.com/news/the-new-york-times-launches-its-first-original-logic-puzzle-pips/>
+- **`[R304]`** CripsyWire (Jun 2026) *(Ch. 35)* — <https://cripsywire.com/linkedin-games-2026/>
+- **`[R305]`** Cut the Rope Wiki (*Fabric Box*) *(Ch. 12)* — <https://cuttherope.fandom.com/wiki/Fabric_Box>
+- **`[R306]`** Cut the Rope Wiki (*Gameplay elements*) *(Ch. 12)* — <https://cuttherope.fandom.com/wiki/Gameplay_elements>
+- **`[R307]`** Cut the Rope Wiki (*List of boxes*) *(Ch. 12)* — <https://cuttherope.fandom.com/wiki/List_of_boxes>
+- **`[R308]`** *Cut the Rope* (franchise) on Wikipedia *(Ch. 01, Ch. 12, Ch. 37)* — <https://en.wikipedia.org/wiki/Cut_the_Rope>
+- **`[R309]`** CVC, May 2025 *(Ch. 31, Ch. 32, Ch. 37)* — <https://www.cvc.com/media/news/2025/dream-games-announces-strategic-investment-by-cvc-to-support-next-chapter-of-growth-and-continued-global-leadership-in-mobile-games/>
+- **`[R310]`** Dataintelo, 2026 *(Ch. 31, Ch. 34)* — <https://dataintelo.com/report/global-mobile-game-market>
+- **`[R311]`** decovar.dev/blog/2023/04/10/steam-deck/ *(Ch. 27)* — <https://decovar.dev/blog/2023/04/10/steam-deck/>
+- **`[R312]`** defold.com/manuals/optimization-size/ *(Ch. 29)* — <https://defold.com/manuals/optimization-size/>
+- **`[R313]`** Deku Deals *(Ch. 31, Ch. 37)* — <https://www.dekudeals.com/items/tetris-effect-connected>
+- **`[R314]`** Deku Deals (2026) — *Unpacking* Metascore & Awards *(Ch. 03)* — <https://www.dekudeals.com/items/unpacking>
+- **`[R315]`** Deku Deals listing *(Ch. 16)* — <https://www.dekudeals.com/items/grindstone>
+- **`[R316]`** dekudeals.com/items/peglin *(Ch. 20)* — <https://www.dekudeals.com/items/peglin>
+- **`[R317]`** dev.epicgames.com/community/learning/knowledge-base/2XEv *(Ch. 26)* — <https://dev.epicgames.com/community/learning/knowledge-base/2XEv/unreal-engine-epic-for-indies-beyond-average-how-tech-artists-can-make-games-more-accessible>
+- **`[R318]`** devtodev citing AppMagic, Feb 2025 *(Ch. 31, Ch. 32, Ch. 33, Ch. 34)* — <https://www.devtodev.com/resources/articles/game-market-overview-the-most-important-reports-published-in-february-2025>
+- **`[R319]`** docs.godotengine.org/en/4.6/.../optimizing_for_size.html *(Ch. 29)* — <https://docs.godotengine.org/en/4.6/engine_details/development/compiling/optimizing_for_size.html>
+- **`[R320]`** dorfromantik.fandom.com/wiki/Game_modes *(Ch. 18)* — <https://dorfromantik.fandom.com/wiki/Game_modes>
+- **`[R321]`** Dream Games — Royal Match *(Ch. 30)* — <https://www.dreamgames.com/games/royal-match>
+- **`[R322]`** egmatic.com/blog/7-best-cross-platform-engine-reviews-indie-devs *(Ch. 29)* — <https://egmatic.com/blog/7-best-cross-platform-engine-reviews-indie-devs>
+- **`[R323]`** Elseland / King Level-Design Analysis, 2026 *(Ch. 25, Ch. 28, Ch. 29)* — <https://www.elseland.ai/blog/candy-crush-level-design>
+- **`[R324]`** en.namu.wiki/w/로얄 매치 *(Ch. 17)* — <https://en.namu.wiki/w/%EB%A1%9C%EC%96%84%20%EB%A7%A4%EC%B9%98>
+- **`[R325]`** en.namu.wiki/w/페글린 *(Ch. 20)* — <https://en.namu.wiki/w/%ED%8E%98%EA%B8%80%EB%A6%B0>
+- **`[R326]`** en.wikipedia.org/wiki/Bejeweled_(video_game) *(Ch. 01, Ch. 07, Ch. 28, Ch. 37)* — <https://en.wikipedia.org/wiki/Bejeweled_(video_game>
+- **`[R327]`** en.wikipedia.org/wiki/Godot_(game_engine) *(Ch. 29)* — <https://en.wikipedia.org/wiki/Godot_(game_engine>
+- **`[R328]`** en.wikipedia.org/wiki/Peggle *(Ch. 01, Ch. 10, Ch. 24)* — <https://en.wikipedia.org/wiki/Peggle>
+- **`[R329]`** en.wikipedia.org/wiki/Peglin *(Ch. 20, Ch. 30, Ch. 31, Ch. 32…)* — <https://en.wikipedia.org/wiki/Peglin>
+- **`[R330]`** en.wikipedia.org/wiki/Royal_Match *(Ch. 17, Ch. 27, Ch. 29)* — <https://en.wikipedia.org/wiki/Royal_Match>
+- **`[R331]`** en.wikipedia.org/wiki/Tetris_Holding,_LLC_v._Xio_Interactive,_Inc. *(Ch. 04, Ch. 29)* — <https://en.wikipedia.org/wiki/Tetris_Holding,_LLC_v._Xio_Interactive,_Inc>
+- **`[R332]`** Encyclopedia of Ludic Terms, 2026 *(Ch. 24)* — <https://eolt.org/articles/game-feel/>
+- **`[R333]`** Enhance's PS5 / PS VR2 release announcement *(Ch. 15)* — <https://www.tetriseffect.game/2023/02/22/tetris-effect-connected-is-now-available-on-playstation-5-and-playstation-vr2/>
+- **`[R334]`** EnjoySudoku Forum *(Ch. 35)* — <http://forum.enjoysudoku.com/hodoko-rating-system-question-t38778.html>
+- **`[R335]`** Esports Insider, June 2025 *(Ch. 33)* — <https://esportsinsider.com/every-game-supercell-killed>
+- **`[R336]`** Eurogamer (2009) *(Ch. 08)* — <https://www.eurogamer.net/zumas-revenge-review>
+- **`[R337]`** Eurogamer *Essential* review *(Ch. 16)* — <https://www.eurogamer.net/grindstone-review-an-instant-puzzle-classic-on-apple-arcade>
+- **`[R338]`** Eurogamer's report on *Threes! Free* *(Ch. 14)* — <https://www.eurogamer.net/you-can-now-play-threes-free-on-ios-android>
+- **`[R339]`** Eurogamer, 2022 *(Ch. 18)* — <https://www.eurogamer.net/the-past-present-and-future-of-dorfromantik>
+- **`[R340]`** eyesoneyecare.com/resources/color-vision-testing-what-it-means/ *(Ch. 26)* — <https://eyesoneyecare.com/resources/color-vision-testing-what-it-means/>
+- **`[R341]`** Fassor (2026) — History of *Sudoku* (*Le Siècle* 1892 & 6.67 Sextillion Grids) *(Ch. 01, Ch. 03)* — <https://www.fassor.com/sudoku/history/>
+- **`[R342]`** Fast Company's *Pips* launch profile (Aug 18, 2025) *(Ch. 21)* — <https://www.fastcompany.com/91386818/pips-new-game-nyt-the-next-wordle>
+- **`[R343]`** `File:Wordle 196 example.svg` *(Ch. 01, Ch. 21, Ch. 35)* — <https://commons.wikimedia.org/wiki/File:Wordle_196_example.svg>
+- **`[R344]`** Financial Times, 2023 *(Ch. 17)* — <https://www.ft.com/content/1bb1ed54-821e-49bf-b12d-353b98fa9912?syn-25a6b1a6=1>
+- **`[R345]`** Financial Times, Feb 2026 *(Ch. 36)* — <https://www.ft.com/content/9503eaad-3a0a-430c-9e4a-c1c4a4889362?syn-25a6b1a6=1>
+- **`[R346]`** Freaking Cool Indies, Nov 2025 *(Ch. 31, Ch. 32)* — <https://freakingcoolindies.com/17-2/>
+- **`[R347]`** gafferongames.com/post/fix_your_timestep/ *(Ch. 29)* — <https://gafferongames.com/post/fix_your_timestep/>
+- **`[R348]`** Gamalytic — Ballionaire *(Ch. 34)* — <https://gamalytic.com/game/2667120>
+- **`[R349]`** Gamalytic — Ballionaire comparables *(Ch. 30, Ch. 31, Ch. 32)* — <https://gamalytic.com/game/2400510>
+- **`[R350]`** Gamalytic — Dorfromantik *(Ch. 31, Ch. 32, Ch. 34, Ch. 37)* — <https://gamalytic.com/game/1455840>
+- **`[R351]`** Gamalytic — Drop Duchy *(Ch. 34)* — <https://gamalytic.com/game/2525310>
+- **`[R352]`** Game Growth Advisor citing Adjust 2026 & AppsFlyer *(Ch. 31, Ch. 33)* — <https://gamegrowthadvisor.com/blog/2026-03-17-mobile-game-kpis-benchmarks-2026/>
+- **`[R353]`** Game Growth Advisor, Apr 2026 *(Ch. 36)* — <https://gamegrowthadvisor.com/blog/2026-04-16-hybrid-casual-game-design-strategy-2026/>
+- **`[R354]`** Game Informer's June 2015 free-edition note *(Ch. 14)* — <https://gameinformer.com/b/news/archive/2015/06/11/free-version-of-threes-hits-ios-and-google-play-today>
+- **`[R355]`** Game Kitchen (2026) *(Ch. 23)* — <https://game-kitchen.com/color-block-jam/>
+- **`[R356]`** Game World Observer's Q2 2023 & AppMagic 2024 breakdown *(Ch. 13)* — <https://gameworldobserver.com/2023/09/27/candy-crush-saga-revenue-20-billion-king>
+- **`[R357]`** Game World Observer, July 2026 *(Ch. 31, Ch. 32, Ch. 34, Ch. 36)* — <https://gameworldobserver.com/2026/07/06/in-2025-mobile-game-advertising-revenue-exceeded-12-billion-analytics>
+- **`[R358]`** Game World Observer, Mar 2024 *(Ch. 33)* — <https://gameworldobserver.com/2024/03/14/all-games-killed-by-supercell-everdale-hay-day-pop-clash-mini>
+- **`[R359]`** Game World Observer, Nov 2024 *(Ch. 31, Ch. 32)* — <https://gameworldobserver.com/2024/11/29/scopely-top-casual-publisher-by-revenue-appmagic>
+- **`[R360]`** gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-a-fixed-colour-alone/ *(Ch. 26)* — <https://gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-a-fixed-colour-alone/>
+- **`[R361]`** GameAnalytics, Aug 2026 *(Ch. 30, Ch. 31, Ch. 33)* — <https://www.gameanalytics.com/reports/2026-mobile-pc-gaming-benchmarks>
+- **`[R362]`** gamedev.stackexchange.com/questions/1192/what-is-the-best-way-to-avoid-colorblind-issues *(Ch. 26)* — <https://gamedev.stackexchange.com/questions/1192/what-is-the-best-way-to-avoid-colorblind-issues>
+- **`[R363]`** GameDiscoverCo, Feb 2023 *(Ch. 33, Ch. 34)* — <https://newsletter.gamediscover.co/p/a-little-to-the-left-how-tidying>
+- **`[R364]`** GameFAQs (2008) *(Ch. 11)* — <https://gamefaqs.gamespot.com/ds/934598-puzzle-quest-challenge-of-the-warlords/faqs/52801>
+- **`[R365]`** GameFAQs Single-Player Guide *(Ch. 15)* — <https://gamefaqs.gamespot.com/pc/296457-tetris-effect-connected/faqs/78800/single-player>
+- **`[R366]`** gamertagmythras.com/blog/tetris/tetris-finesse-guide *(Ch. 27)* — <https://gamertagmythras.com/blog/tetris/tetris-finesse-guide>
+- **`[R367]`** gamertagmythras.com/blog/tetris/tetris-tetrio-handling-settings-guide *(Ch. 27)* — <https://gamertagmythras.com/blog/tetris/tetris-tetrio-handling-settings-guide>
+- **`[R368]`** GamesBeat's Tommy Palm departure profile *(Ch. 13)* — <https://gamesbeat.com/candy-crush-saga-mastermind-tommy-palm-leaves-king-for-a-new-startup/>
+- **`[R369]`** GamesBeat, 2026 *(Ch. 22)* — <https://gamesbeat.com/how-linkedins-new-game-patches-demonstrates-its-shift-away-from-word-games/>
+- **`[R370]`** Gamesforum Intelligence (2025) — Casual Gaming Report (Mobile Downloads & *Merge Mansion*) *(Ch. 03)* — <https://investgame.net/wp-content/uploads/2025/07/Gamesforum-Intelligence-Casual-Gaming-Report.pdf>
+- **`[R371]`** GameSpew (2018) *(Ch. 09)* — <https://www.gamespew.com/2018/06/lumines-remastered-review/>
+- **`[R372]`** GameSpot (2007) *(Ch. 11)* — <https://www.gamespot.com/reviews/puzzle-quest-review/1900-6167777/>
+- **`[R373]`** GameSpot (Jul 2025) *(Ch. 35)* — <https://www.gamespot.com/articles/apples-new-emoji-game-just-launched-in-place-you-might-not-expect/1100-6533273/>
+- **`[R374]`** GameSpot, 2011 *(Ch. 07)* — <https://www.gamespot.com/articles/polishing-bejeweled/1100-6301815/>
+- **`[R375]`** GamesPress Steam launch note *(Ch. 16)* — <https://www.gamespress.com/CAPYS-CRITICALLY-ACCLAIMED-PUZZLER-GRINDSTONE-COMES-TO-STEAM-ON-JUNE-2>
+- **`[R376]`** GameTactics Soft-Launch Guide, Oct 2026 *(Ch. 33)* — <https://www.gametactics.io/blog/how-to-soft-launch-a-mobile-game>
+- **`[R377]`** Gamezebo's *Threes!* walkthrough *(Ch. 14)* — <https://www.gamezebo.com/walkthroughs/threes-walkthrough/>
+- **`[R378]`** Gematsu, 2026 *(Ch. 09)* — <https://www.gematsu.com/2026/07/lumines-remastered-now-available-for-ios-android>
+- **`[R379]`** Gematsu, 2026 *(Ch. 19)* — <https://www.gematsu.com/2026/07/suika-game-planet-now-available-for-ps5-pc>
+- **`[R380]`** generalistprogrammer.com/tutorials/defold-2d-game-complete-cross-platform-tutorial *(Ch. 29)* — <https://generalistprogrammer.com/tutorials/defold-2d-game-complete-cross-platform-tutorial>
+- **`[R381]`** generalistprogrammer.com/tutorials/game-development-engines-2025 *(Ch. 29)* — <https://generalistprogrammer.com/tutorials/game-development-engines-2025>
+- **`[R382]`** Gerasimov, n.d. *(Ch. 04)* — <https://vadim.oversigma.com/Tetris.htm>
+- **`[R383]`** Global Games Forum, 2025 *(Ch. 17)* — <https://www.globalgamesforum.com/allarticles/roundup-dream-games-valued-up-5b-pixel-gun-2-set-early-2026-apple-hit-app-fees-lawsuit-monopoly-go-tops-5b>
+- **`[R384]`** Go Magic (2026) — A Brief History of *Sudoku* *(Ch. 01, Ch. 03)* — <https://gomagic.org/games/sudoku/>
+- **`[R385]`** gridly.com/blog/game-ui-design-localization-best-practices *(Ch. 28)* — <https://www.gridly.com/blog/game-ui-design-localization-best-practices>
+- **`[R386]`** *Grindstone* on Wikipedia *(Ch. 16)* — <https://en.wikipedia.org/wiki/Grindstone_(video_game>
+- **`[R387]`** Hard Drop Tetris Wiki *(Ch. 15)* — <https://harddrop.com/wiki/Tetris_Effect>
+- **`[R388]`** Hard Drop Wiki (2017) — Random Generator (7-Bag) *(Ch. 02, Ch. 04)* — <https://harddrop.com/wiki/Random_Generator>
+- **`[R389]`** Hard Drop Wiki (2024) — Tetris Guideline *(Ch. 02, Ch. 04)* — <https://harddrop.com/wiki/Tetris_Guideline>
+- **`[R390]`** Hard Drop: DAS, n.d. *(Ch. 04)* — <https://harddrop.com/wiki/DAS>
+- **`[R391]`** Hard Drop: GB Tetris, 2024 *(Ch. 04)* — <https://harddrop.com/wiki/Tetris_(Game_Boy>
+- **`[R392]`** Hard Drop: Lock Delay, 2023 *(Ch. 04)* — <https://harddrop.com/wiki/Lock_delay>
+- **`[R393]`** Hard Drop: NES Tetris, n.d. *(Ch. 04)* — <https://harddrop.com/wiki/Tetris_(NES,_Nintendo>
+- **`[R394]`** Hard Drop: SRS, 2026 *(Ch. 04)* — <https://harddrop.com/wiki/SRS>
+- **`[R395]`** Hard Drop: TGM, 2025 *(Ch. 04)* — <https://harddrop.com/wiki/Tetris_The_Grand_Master>
+- **`[R396]`** harddrop.com/wiki/Tetris_at_tetris.com *(Ch. 27, Ch. 28)* — <https://harddrop.com/wiki/Tetris_at_tetris.com>
+- **`[R397]`** harddrop.com/wiki/Tetris_DX *(Ch. 25)* — <https://harddrop.com/wiki/Tetris_DX>
+- **`[R398]`** Hearst Press Release (May 2025) *(Ch. 35)* — <https://www.hearst.com/-/puzzmo-launches-mobile-app-exclusively-for-iphone>
+- **`[R399]`** *History of mobile games* on Wikipedia *(Ch. 12)* — <https://en.wikipedia.org/wiki/History_of_mobile_games>
+- **`[R400]`** How To Market A Game — Festivals *(Ch. 34)* — <https://howtomarketagame.com/festivals/>
+- **`[R401]`** How To Market A Game, 2021 *(Ch. 34)* — <https://howtomarketagame.com/2021/07/12/how-to-market-your-indie-game-a-10-step-plan/>
+- **`[R402]`** How To Market A Game, Mar 2025 *(Ch. 34)* — <https://howtomarketagame.com/2025/03/04/steam-next-fest-feb-2025/>
+- **`[R403]`** IGN (2011) *(Ch. 10)* — <https://www.ign.com/articles/2011/07/12/ea-buys-popcap-games>
+- **`[R404]`** IGN Franchise Hub *(Ch. 06)* — <https://www.ign.com/games/franchise/bust-a-move-puzzle-bobble>
+- **`[R405]`** IGN, 2024 *(Ch. 04)* — <https://www.ign.com/articles/teen-becomes-first-tetris-nes-player-to-clear-level-255-and-achieve-the-mythical-rebirth>
+- **`[R406]`** IGN: Egret II Mini Review *(Ch. 06)* — <https://www.ign.com/articles/taito-egret-ii-mini-review>
+- **`[R407]`** indiewolverine.com/steam-wishlists-guide/ *(Ch. 27)* — <https://indiewolverine.com/steam-wishlists-guide/>
+- **`[R408]`** infoq.com/articles/candy-crush-QA-AI-saga/ *(Ch. 25, Ch. 29)* — <https://www.infoq.com/articles/candy-crush-QA-AI-saga/>
+- **`[R409]`** Innovecs Games, Oct 2026 *(Ch. 33)* — <https://www.innovecsgames.com/blog/how-to-make-a-puzzle-game/>
+- **`[R410]`** Innovecs, 2026 *(Ch. 34, Ch. 36)* — <https://www.innovecsgames.com/blog/hyper-casual-games/>
+- **`[R411]`** Innovecs, Nov 2026 *(Ch. 36)* — <https://www.innovecsgames.com/blog/match-3-game-development/>
+- **`[R412]`** interfaceingame.com/games/mini-metro/ *(Ch. 26)* — <https://interfaceingame.com/games/mini-metro/>
+- **`[R413]`** InvestGame (2020) — Playtika IPO & Supertreat Acquisition Details *(Ch. 03)* — <https://investgame.net/news/update-playtika-raises-2b-with-ipo-on-nasdaq/>
+- **`[R414]`** InvestGame, Feb 2026 *(Ch. 36)* — <https://investgame.net/news/scopely-secures-majority-in-loom-games-at-1b-valuation/>
+- **`[R415]`** Jerry Cards (Dec 2026) *(Ch. 35)* — <https://www.jerrycards.com/news/apple-news-plus-puzzles-arrive-uk-australia-crossword-sudoku-quartiles-emoji-game-27-3-2026>
+- **`[R416]`** King Community Feedback, Jan 2024 *(Ch. 33, Ch. 37)* — <https://community.king.com/en/candy-crush-saga/discussion/comment/2932501>
+- **`[R417]`** Kotaku (2026) — After 12 Years, *Hexcells* Is Still The Best Logic Puzzle Game Ever Made *(Ch. 01, Ch. 02, Ch. 03)* — <https://kotaku.com/hexcells-logic-puzzle-game-matthew-brown-best-ever-steam-2000717605>
+- **`[R418]`** KTH Thesis — Solving Sudoku with Dancing Links *(Ch. 35)* — <https://www.kth.se/social/files/58861771f276547fe1dbf8d1/HLaestanderMHarrysson_dkand14.pdf>
+- **`[R419]`** Lava Quest FAQ *(Ch. 17)* — <https://dreamgames.helpshift.com/hc/en/3-royal-match/faq/187-lava-quest/?l=en&p=android>
+- **`[R420]`** legalmoveslawfirm.com/steam-ai-policy/ *(Ch. 29)* — <https://legalmoveslawfirm.com/steam-ai-policy/>
+- **`[R421]`** LepsLair (2026) — *Picross* Franchise History & *Picross S Climax* *(Ch. 01, Ch. 02, Ch. 03)* — <https://lepslair.com/franchise/picross>
+- **`[R422]`** *Level 495* *(Ch. 13)* — <https://candycrush.fandom.com/wiki/Level_495>
+- **`[R423]`** *Level 500* *(Ch. 13)* — <https://candycrush.fandom.com/wiki/Level_500>
+- **`[R424]`** Lifehacker's *Strands* rules guide *(Ch. 21)* — <https://lifehacker.com/entertainment/strands-nyt-hint-today-its-our-game-iversary-march-4-2025>
+- **`[R425]`** lilt.com/blog/software-localization *(Ch. 28)* — <https://lilt.com/blog/software-localization>
+- **`[R426]`** LinkedIn News (2025) — *Tango*, *Zip* & *Mini Sudoku* Launch Announcements *(Ch. 01, Ch. 02)* — <https://news.linkedin.com/topic/middle-east>
+- **`[R427]`** LinkedIn News, 2024 *(Ch. 22)* — <https://news.linkedin.com/2024/October/linkedin-announces-tango->
+- **`[R428]`** Lucidity Insights, 2026 *(Ch. 17)* — <https://lucidityinsights.com/spotlights/dream-games-unicorn-on-5-billion-game>
+- **`[R429]`** Ludocious (2022) — *Wordscapes* \$216M Lifetime Revenue Analysis *(Ch. 01, Ch. 03)* — <https://ludocious.com/index.php?p=blog&u=naav-worldscapes>
+- **`[R430]`** Lumines Arise / Game Developer, 2025 *(Ch. 15)* — <https://lumines.game/2025/11/12/game-developer-goes-behind-the-scenes-of-enhances-creative-process-for-lumines-arise/>
+- **`[R431]`** Lumines Wiki — Challenge *(Ch. 09)* — <https://lumines.fandom.com/wiki/Challenge_Mode>
+- **`[R432]`** Lumines Wiki, 2026 *(Ch. 09)* — <https://lumines.fandom.com/wiki/Japanese_form>
+- **`[R433]`** Lumines Wiki, 2026 *(Ch. 09)* — <https://lumines.fandom.com/wiki/Lumines_LIVE!>
+- **`[R434]`** Lumines Wiki, 2026 *(Ch. 09)* — <https://lumines.fandom.com/wiki/Lumines_PLUS>
+- **`[R435]`** Lumines Wiki, 2026 *(Ch. 09)* — <https://lumines.fandom.com/wiki/Lumines_Remastered>
+- **`[R436]`** Lumines Wiki, 2026 *(Ch. 09)* — <https://lumines.fandom.com/wiki/Shinin%27>
+- **`[R437]`** Lumines Wiki, 2026 *(Ch. 09)* — <https://lumines.fandom.com/wiki/Timeline>
+- **`[R438]`** luminesremastered.com *(Ch. 09)* — <https://luminesremastered.com/>
+- **`[R439]`** Macworld (2026) *(Ch. 01)* — <https://www.macworld.com/article/2986799/ios-27-features-compatiblity-siri-ai-updates.html>
+- **`[R440]`** Mashable India, 2025 *(Ch. 22)* — <https://in.mashable.com/tech/98473/linkedin-adds-miniature-version-of-this-brain-teasing-japanese-game-heres-how-to-access-and-play>
+- **`[R441]`** Mashable, 2026 *(Ch. 21)* — <https://mashable.com/entertainment/pips-nyt-games-hints-answers-easy-medium-hard-august-25-2026>
+- **`[R442]`** mashable.com/article/colorblindness-video-games-accessibility *(Ch. 26)* — <https://mashable.com/article/colorblindness-video-games-accessibility>
+- **`[R443]`** Match Factory Guide, 2026 *(Ch. 23)* — <https://matchfactoryguide.com/boosters>
+- **`[R444]`** mcvuk.com/business-news/when-we-made-a-little-to-the-left/ *(Ch. 26)* — <https://mcvuk.com/business-news/when-we-made-a-little-to-the-left/>
+- **`[R445]`** MDX Note, 2025 *(Ch. 09)* — <https://note.com/mafiossdx/n/n0b7b2e6afd06?hl=en>
+- **`[R446]`** medlineplus.gov/genetics/condition/color-vision-deficiency/ *(Ch. 26)* — <https://medlineplus.gov/genetics/condition/color-vision-deficiency/>
+- **`[R447]`** Metacritic *(Ch. 33, Ch. 37)* — <https://www.metacritic.com/game/dorfromantik/>
+- **`[R448]`** Metacritic (2026a) — *Peggle Blast* Reviews *(Ch. 02, Ch. 33)* — <https://www.metacritic.com/game/peggle-blast/>
+- **`[R449]`** Metacritic (2026a) — *Super Puzzle Fighter II Turbo* *(Ch. 03)* — <https://www.metacritic.com/game/super-puzzle-fighter-ii-turbo/>
+- **`[R450]`** Metacritic (2026b) — *Meteos* *(Ch. 01, Ch. 03)* — <https://www.metacritic.com/game/meteos/>
+- **`[R451]`** Metacritic (2026b) — *Peglin* Reviews *(Ch. 01, Ch. 02)* — <https://www.metacritic.com/game/peglin/>
+- **`[R452]`** Metacritic (2026c) *(Ch. 01)* — <https://www.metacritic.com/game/threes/>
+- **`[R453]`** Metacritic (2026c) — *10000000* *(Ch. 03)* — <https://www.metacritic.com/game/10000000/>
+- **`[R454]`** Metacritic (2026c) — *Drop Duchy: Complete Edition* Critic Reviews *(Ch. 02, Ch. 03)* — <https://www.metacritic.com/game/drop-duchy-complete-edition/>
+- **`[R455]`** Metacritic (2026d) *(Ch. 01)* — <https://www.metacritic.com/game/tetris-effect-connected/>
+- **`[R456]`** Metacritic (2026d) — *You Must Build a Boat* *(Ch. 03)* — <https://www.metacritic.com/game/you-must-build-a-boat/>
+- **`[R457]`** Metacritic (2026e) *(Ch. 01)* — <https://www.metacritic.com/game/grindstone/critic-reviews/?platform=switch>
+- **`[R458]`** Metacritic (2026e) — *Ballionaire* *(Ch. 03)* — <https://www.metacritic.com/game/ballionaire/>
+- **`[R459]`** Metacritic (2026f) — *Triple Town* *(Ch. 03)* — <https://www.metacritic.com/game/triple-town/>
+- **`[R460]`** Metacritic (2026g) — *Two Dots* *(Ch. 03)* — <https://www.metacritic.com/game/two-dots-2014/>
+- **`[R461]`** Metacritic (2026h) — *Mini Metro* *(Ch. 01, Ch. 03)* — <https://www.metacritic.com/game/mini-metro/>
+- **`[R462]`** Metacritic (2026i) — *ISLANDERS* *(Ch. 01, Ch. 03)* — <https://www.metacritic.com/game/islanders/>
+- **`[R463]`** Metacritic (2026j) — *Drop Duchy* *(Ch. 01, Ch. 03)* — <https://www.metacritic.com/game/drop-duchy/>
+- **`[R464]`** Metacritic (2026l) — *SpellTower* Reviews *(Ch. 03)* — <https://www.metacritic.com/game/spelltower/>
+- **`[R465]`** Metacritic (2026m) — *Knotwords* Critic Reviews *(Ch. 03)* — <https://www.metacritic.com/game/knotwords/critic-reviews/>
+- **`[R466]`** Metacritic (2026n) — *World of Goo 2* Reviews *(Ch. 03)* — <https://www.metacritic.com/game/world-of-goo-2/>
+- **`[R467]`** Metacritic cross-ref *(Ch. 37)* — <https://www.metacritic.com/game/lumines-puzzle-and-music/>
+- **`[R468]`** Metacritic iOS dossier *(Ch. 13)* — <https://www.metacritic.com/game/candy-crush-saga/>
+- **`[R469]`** Metacritic via cross-refs *(Ch. 32, Ch. 37)* — <https://www.metacritic.com/game/garden-mania-saga/>
+- **`[R470]`** Metacritic — Lumines Arise *(Ch. 37)* — <https://www.metacritic.com/game/lumines-arise/>
+- **`[R471]`** Metacritic — Peggle *(Ch. 37)* — <https://www.metacritic.com/game/peggle/>
+- **`[R472]`** Metacritic: Bejeweled 3 *(Ch. 07)* — <https://www.metacritic.com/game/bejeweled-3/>
+- **`[R473]`** mightyprofessionalgaming.com/tutorials/physics-from-scratch.html *(Ch. 29)* — <https://mightyprofessionalgaming.com/tutorials/physics-from-scratch.html>
+- **`[R474]`** Milestones *(Ch. 30)* — <https://candycrush.fandom.com/wiki/Category:Milestones>
+- **`[R475]`** MiniReview — You Must Build A Boat *(Ch. 30)* — <https://minireview.io/simulation/mini-metro/games-like>
+- **`[R476]`** mkaugaming.com/haptic-heavens-how-the-nintendo-switch-2-joy-cons-redefine-gaming-immersion/ *(Ch. 24, Ch. 27)* — <https://www.mkaugaming.com/haptic-heavens-how-the-nintendo-switch-2-joy-cons-redefine-gaming-immersion/>
+- **`[R477]`** Mobidictum, 2025 *(Ch. 23)* — <https://mobidictum.com/gybe-games-rollic-success-story-color-block-jam/>
+- **`[R478]`** Mobidictum, 2025 *(Ch. 23)* — <https://mobidictum.com/mobile-game-market-report-june-2025-color-block-jam/>
+- **`[R479]`** MobileSyrup's Feb 2014 launch review *(Ch. 14)* — <https://mobilesyrup.com/2014/02/07/threes-is-the-flappy-bird-of-good-games/>
+- **`[R480]`** Mobvista (2020) — *Water Sort Puzzle* Case Study *(Ch. 01, Ch. 02)* — <https://www.mobvista.com/en/community/case/how-we-helped-water-sport-puzzle-land-on-the-top-5-free-games-chart-in-china>
+- **`[R481]`** multiples.vc/private-comps/dream-games *(Ch. 17)* — <https://multiples.vc/private-comps/dream-games>
+- **`[R482]`** NamuWiki *Tetris Effect* *(Ch. 15)* — <https://en.namu.wiki/w/Tetris%20Effect>
+- **`[R483]`** NamuWiki, 2026 *(Ch. 09)* — <https://en.namu.wiki/w/%EB%A3%A8%EB%AF%B8%EB%84%A4%EC%8A%A4>
+- **`[R484]`** NerdSip, Apr 2026 *(Ch. 35)* — <https://nerdsip.com/blog/gamification-gone-wrong-when-streaks-become-the-point>
+- **`[R485]`** Newsweek (2013) *(Ch. 01)* — <https://www.newsweek.com/2013/07/10/crazy-candy-crush-237670.html>
+- **`[R486]`** Nintendo Life — Witch Beam *(Ch. 36)* — <https://www.nintendolife.com/companies/witch_beam_games>
+- **`[R487]`** Nintendo Life, 2023 *(Ch. 19)* — <https://www.nintendolife.com/reviews/switch-eshop/suika-game>
+- **`[R488]`** Nintendo Life, Oct 2023 *(Ch. 34)* — <https://www.nintendolife.com/news/2023/10/random-switch-exclusive-watermelon-game-goes-viral-eshop-downloads-skyrocket>
+- **`[R489]`** nintendolife.com/guides/all-nintendo-switch-2-edition-games-upgrade-packs-and-free-performance-updates *(Ch. 27)* — <https://www.nintendolife.com/guides/all-nintendo-switch-2-edition-games-upgrade-packs-and-free-performance-updates>
+- **`[R490]`** nintendolife.com/reviews/switch-eshop/grindstone *(Ch. 27)* — <https://www.nintendolife.com/reviews/switch-eshop/grindstone>
+- **`[R491]`** npmjs.com/package/phaser *(Ch. 29)* — <https://www.npmjs.com/package/phaser>
+- **`[R492]`** NYT Co. *Games* portfolio hub *(Ch. 21)* — <https://www.nytco.com/games/>
+- **`[R493]`** Official Capybara product page *(Ch. 16)* — <https://www.capybaragames.com/games/grindstone>
+- **`[R494]`** OpenCritic's summary of *The Mini Crossword* paywall (Aug 30, 2025) *(Ch. 21)* — <https://opencritic.com/news/20744/the-new-york-times-mini-crossword-is-no-longer-free>
+- **`[R495]`** opencritic.com/game/10698/grindstone *(Ch. 27)* — <https://opencritic.com/game/10698/grindstone>
+- **`[R496]`** osk.sh *(Ch. 30)* — <https://osk.sh/>
+- **`[R497]`** Outlook India Respawn, Jul 2026 *(Ch. 36)* — <https://respawn.outlookindia.com/gaming/gaming-news/top-mobile-puzzle-games-ruling-the-global-grossing-charts-in-2026>
+- **`[R498]`** patents.justia.com/assignee/popcap-games-inc *(Ch. 29)* — <https://patents.justia.com/assignee/popcap-games-inc>
+- **`[R499]`** PC Gamer, 2010 *(Ch. 10)* — <https://www.pcgamer.com/the-making-of-peggle/>
+- **`[R500]`** PC Gamer, 2010 *(Ch. 10)* — <https://www.pcgamer.com/the-making-of-peggle/2/>
+- **`[R501]`** PC Gamer, 2026 *(Ch. 20)* — <https://www.pcgamer.com/games/roguelike/nearly-2-years-after-hitting-1-0-goblin-pachinko-roguelike-peglin-adds-a-fourth-act-and-a-final-boss-its-been-a-long-time-coming/>
+- **`[R502]`** pcgamer.com/games/roguelike/ballionaire-review/ *(Ch. 24)* — <https://www.pcgamer.com/games/roguelike/ballionaire-review/>
+- **`[R503]`** Peggle Wiki — Scoring *(Ch. 10)* — <https://peggle.fandom.com/wiki/Scoring_System>
+- **`[R504]`** Peggle Wiki, 2026 *(Ch. 10)* — <https://peggle.fandom.com/wiki/Game_Mechanics>
+- **`[R505]`** Peggle Wiki, 2026 *(Ch. 10)* — <https://peggle.fandom.com/wiki/Peggle_Masters>
+- **`[R506]`** Peggle Wiki, 2026 *(Ch. 10)* — <https://peggle.fandom.com/wiki/Peggle_Nights>
+- **`[R507]`** Peglin Wiki *(Ch. 20)* — <https://peglin.fandom.com/wiki/Orbelisk>
+- **`[R508]`** Peglin Wiki, 2026 *(Ch. 20)* — <https://peglin.fandom.com/wiki/Peglin_(Game>
+- **`[R509]`** Phaser (`bubbleshooter`) *(Ch. 06)* — <https://phaser.io/packs/bubbleshooter>
+- **`[R510]`** phaser.io/tutorials/world3d/introducing-world3d *(Ch. 29)* — <https://phaser.io/tutorials/world3d/introducing-world3d>
+- **`[R511]`** PitchBook, May 2025 *(Ch. 31)* — <https://pitchbook.com/news/articles/a-dream-match-royal-match-creator-secures-2b-from-cvc-capital-partners-blackstone>
+- **`[R512]`** Play Magical Drop (2026) — *Magical Drop III* Strategy Basics *(Ch. 01, Ch. 02, Ch. 03)* — <https://www.playmagicaldrop.com/basic-strategy>
+- **`[R513]`** Playtika Q1 2026 Earnings Transcript (Jun 2026) *(Ch. 36)* — <https://www.fool.com/earnings/call-transcripts/2026/06/01/playtika-pltk-q1-2026-earnings-transcript/>
+- **`[R514]`** PlayWendGame, 2026 *(Ch. 22)* — <https://www.playwendgame.com/tips>
+- **`[R515]`** Pocket Gamer's Starbucks App of the Week note *(Ch. 14)* — <https://www.pocketgamer.com/threes/threes-is-the-free-ios-app-of-the-week-at-starbucks/>
+- **`[R516]`** PopMatters (2010) *(Ch. 08)* — <https://www.popmatters.com/119153-zumas-revenge-2496152625.html>
+- **`[R517]`** PQ Wiki — Druid *(Ch. 11)* — <https://puzzlequest.fandom.com/wiki/Druid>
+- **`[R518]`** PQ Wiki — Knight *(Ch. 11)* — <https://puzzlequest.fandom.com/wiki/Knight>
+- **`[R519]`** PQ Wiki — Research Spells *(Ch. 11)* — <https://puzzlequest.fandom.com/wiki/Research_Spells_(Challenge_of_the_Warlords>
+- **`[R520]`** PQ Wiki — Warrior *(Ch. 11)* — <https://puzzlequest.fandom.com/wiki/Warrior>
+- **`[R521]`** PQ Wiki — Wizard *(Ch. 11)* — <https://puzzlequest.fandom.com/wiki/Wizard>
+- **`[R522]`** PR Newswire, June 2025 *(Ch. 30)* — <https://www.prnewswire.com/news-releases/the-sweetest-showdown-candy-crush-saga-crowns-its-2025-all-stars-champion-with-a-dazzling-diamond-ring-from-icebox-and-500-000--302490470.html>
+- **`[R523]`** prachub.com/resources/game-developer-interview-questions-spatial-reasoning-collision-tests-and-deterministic-simulation *(Ch. 29)* — <https://prachub.com/resources/game-developer-interview-questions-spatial-reasoning-collision-tests-and-deterministic-simulation>
+- **`[R524]`** psychologytoday.com/us/blog/sensorium/201706/sense-color *(Ch. 26)* — <https://www.psychologytoday.com/us/blog/sensorium/201706/sense-color>
+- **`[R525]`** publications.parliament.uk/pa/cm201719/cmselect/cmcumeds/1846/1846.pdf *(Ch. 25)* — <https://publications.parliament.uk/pa/cm201719/cmselect/cmcumeds/1846/1846.pdf>
+- **`[R526]`** Push Square's Mizuguchi/Ishihara/MacDonald interview *(Ch. 15)* — <https://www.pushsquare.com/features/interview-lumines-arise-could-be-the-most-emotional-high-end-puzzle-game-you-ever-play>
+- **`[R527]`** Puyo Nexus: All Clear, n.d. *(Ch. 05)* — <https://puyonexus.com/wiki/All_Clear>
+- **`[R528]`** Puyo Nexus: Chain Power Table, n.d. *(Ch. 05)* — <https://puyonexus.com/wiki/Chain_Power_Table>
+- **`[R529]`** Puyo Nexus: Margin Time, n.d. *(Ch. 05)* — <https://puyonexus.com/wiki/Margin_time>
+- **`[R530]`** Puyo Nexus: Scoring, n.d. *(Ch. 05)* — <https://puyonexus.com/wiki/Scoring>
+- **`[R531]`** Puyo Nexus: Tsu, n.d. *(Ch. 05)* — <https://puyonexus.com/wiki/Puyo_Puyo_Tsu>
+- **`[R532]`** Puzzle Quest Wiki, 2026 *(Ch. 11)* — <https://puzzlequest.fandom.com/wiki/Puzzle_Quest:_Challenge_of_the_Warlords>
+- **`[R533]`** puzzlebyrinth.com/en/articles/ost-tetris-effect-connected *(Ch. 24)* — <https://puzzlebyrinth.com/en/articles/ost-tetris-effect-connected>
+- **`[R534]`** Puzzmo (2026) — *Puzzmo* Jubilee Timeline *(Ch. 01, Ch. 03)* — <https://www.puzzmo.com/+/tjnews/jubilee>
+- **`[R535]`** Puzzmo FAQ, May 2026 *(Ch. 35)* — <https://www.puzzmo.com/editorial/faq>
+- **`[R536]`** Puzzmo Jubilee (2026) *(Ch. 35)* — <https://www.puzzmo.com/jubilee>
+- **`[R537]`** Puzzmo Press, 2026 *(Ch. 35)* — <https://www.puzzmo.com/press>
+- **`[R538]`** r/sudoku Statistical Study, Aug 2025 *(Ch. 35)* — <https://www.reddit.com/r/sudoku/comments/1mgh7yc/a_statistical_study_on_the_difficulty_of_minimal/>
+- **`[R539]`** RAINE (`pbobble.html`), 2002 *(Ch. 06)* — <https://raine.1emulation.com/zzapraine/issue2/pbobble.html>
+- **`[R540]`** Raviosoft (2026) — *Wordscapes* Q4 2025 US Sensor Tower Analysis *(Ch. 03)* — <https://www.raviosoft.com/post/wordscapes-vs-reveal-it-which-one-is-for-you>
+- **`[R541]`** Reddit / Press Report, 2025 *(Ch. 22)* — <https://www.reddit.com/r/gamingnews/comments/1moc40l/linkedin_launches_mini_sudoku_pushing_deeper_into/>
+- **`[R542]`** Reddit 10k Guide, 2021 *(Ch. 18)* — <https://www.reddit.com/r/Dorfromantik/comments/n7v7gp/simple_guide_to_dorfromantik_and_breaking_10k/>
+- **`[R543]`** Reddit r/Lumines, 2025 *(Ch. 09)* — <https://www.reddit.com/r/Lumines/comments/1ox15je/anyway_to_change_the_way_the_bonus_blocks_works_i/>
+- **`[R544]`** Reddit r/TetrisEffect *(Ch. 15)* — <https://www.reddit.com/r/TetrisEffect/comments/18aqwnm/tetris_effect_journey_mode_levels_tier_list_from/>
+- **`[R545]`** Reddit — r/NYTCrossword, Aug 2025 *(Ch. 35)* — <https://www.reddit.com/r/NYTCrossword/comments/1n0tlf4/mini_behind_paywall_now/>
+- **`[R546]`** researchgate.net/publication/334489308 *(Ch. 25)* — <https://www.researchgate.net/publication/334489308_Unfair_play_Video_games_as_exploitative_monetized_services_An_examination_of_game_patents_from_a_consumer_protection_perspective>
+- **`[R547]`** Resourcera (Dec 2026) *(Ch. 36)* — <https://resourcera.com/statistics/gaming/most-downloaded-mobile-games/>
+- **`[R548]`** Rock Paper Shotgun *Monsters & Mamas* report *(Ch. 16)* — <https://www.rockpapershotgun.com/grindstones-monsters-and-mamas-update-adds-new-playable-character>
+- **`[R549]`** Rollic Helpshift, 2026 *(Ch. 23)* — <https://rollic.helpshift.com/hc/it/24-color-block-jam/faq/1232-what-is-a-booster-what-are-they-for/>
+- **`[R550]`** Rosetta Code (2026) — *2048* Rules Specification (90%/10% Spawn & Non-Greedy Merge) *(Ch. 02)* — <https://rosettacode.org/wiki/2048>
+- **`[R551]`** Roundrel Wiki *(Ch. 20)* — <https://peglin.fandom.com/wiki/Roundrel>
+- **`[R552]`** routledge.com/Game-Feel-A-Game-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282 *(Ch. 24)* — <https://www.routledge.com/Game-Feel-A-Game-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282>
+- **`[R553]`** Rovio's official history timeline *(Ch. 12)* — <https://www.rovio.com/rovio-history/>
+- **`[R554]`** Royal Match Wiki, 2026 *(Ch. 17)* — <https://royalmatch.fandom.com/wiki/%F0%9F%91%91_Royal_League>
+- **`[R555]`** Royal Match Wiki, 2026 *(Ch. 17)* — <https://royalmatch.fandom.com/wiki/Super_Light_Ball>
+- **`[R556]`** Saiganak, 2025 *(Ch. 19)* — <https://saiganak.com/release/suikagame-planet/>
+- **`[R557]`** Saving Content press archive *(Ch. 16)* — <https://www.savingcontent.com/2021/09/17/monsters-mamas-update-brings-new-character-modes-and-accessibility-to-grindstone-today/>
+- **`[R558]`** Scopely Newsroom, Feb 2026 *(Ch. 23, Ch. 36, Ch. 37)* — <https://www.scopely.com/en/news/scopely-to-acquire-majority-stake-in-breakout-mobile-game-pixel-flow-and-the-development-team-behind-it>
+- **`[R559]`** Scopely, 2026b *(Ch. 23)* — <https://www.scopely.com/en/news/fast-company-turkiye-the-paradigm-changer-loom-games-co-founder-and-ceo-kubra-gundogan>
+- **`[R560]`** scotthurff.com/posts/facebook-paper-gestures/ *(Ch. 27)* — <https://www.scotthurff.com/posts/facebook-paper-gestures/>
+- **`[R561]`** scrumlaunch.com/blog/most-popular-game-engines *(Ch. 29)* — <https://www.scrumlaunch.com/blog/most-popular-game-engines>
+- **`[R562]`** SE Rating Guide, Oct 2026 *(Ch. 35)* — <https://www.reddit.com/r/sudokuhelp/comments/1x3fu8k/what_is_the_se_rating_a_complete_guide_to_sudoku/>
+- **`[R563]`** Seafoam Gaming (2018) *(Ch. 09)* — <https://seafoamgaming.com/2018/07/16/lumines-remastered-ps4-review/>
+- **`[R564]`** SEGAbits, 2016 *(Ch. 05)* — <https://segabits.com/blog/2016/04/12/users-guide-puyo-puyo-tsu-puyo-puyo-2/>
+- **`[R565]`** Shacknews Zone-rank explainer *(Ch. 15)* — <https://www.shacknews.com/article/108550/what-are-ultimatris-perfectris-and-decahextris-in-tetris-effect>
+- **`[R566]`** Shane the Gamer, 2026 *(Ch. 19)* — <https://www.shanethegamer.com/news/suika-game-planet-launches-on-ps5-pc-as-original-suika-game-also-lands-same-day/>
+- **`[R567]`** Shikaku.ch, 2026 *(Ch. 22)* — <https://shikaku.ch/shikaku-vs-patches.html>
+- **`[R568]`** Singular, Dec 2026 *(Ch. 01, Ch. 32)* — <https://www.singular.net/blog/top-mobile-games/>
+- **`[R569]`** SNES HUB, 2015 *(Ch. 06)* — <https://playingwithsuperpower.com/bust-a-move-review/>
+- **`[R570]`** Social Media Today, 2026 *(Ch. 22)* — <https://www.socialmediatoday.com/news/linkedin-adds-seventh-in-app-puzzle-game/815147/>
+- **`[R571]`** *Special Candy* *(Ch. 13)* — <https://candycrush.fandom.com/wiki/Special_Candy>
+- **`[R572]`** spieleautorenzunft.de *(Ch. 18)* — <https://www.spieleautorenzunft.de/news-226.html>
+- **`[R573]`** Spinventor Wiki *(Ch. 20)* — <https://peglin.fandom.com/wiki/Spinventor>
+- **`[R574]`** splice.com/blog/hydelic-q-and-a/ *(Ch. 24)* — <https://splice.com/blog/hydelic-q-and-a/>
+- **`[R575]`** Stash.gg *(Ch. 31)* — <https://www.stash.gg/glossary/apple-vs-epic-games>
+- **`[R576]`** Stash.gg, 2025 *(Ch. 31)* — <https://www.stash.gg/blog/game-developers-guide-to-app-store-regulations>
+- **`[R577]`** Steam Achievements Guide *(Ch. 20)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=2803046654>
+- **`[R578]`** Steam Announcements, 2023 *(Ch. 16)* — <https://steamcommunity.com/app/1818690/announcements/>
+- **`[R579]`** Steam Community Guide, 2025 *(Ch. 08)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3567115757&l=german>
+- **`[R580]`** Steam Discussions, 2024 *(Ch. 20)* — <https://steamcommunity.com/app/1296610/discussions/0/4335355681661375295/>
+- **`[R581]`** Steam Infinite Strategy Guide, 2024 *(Ch. 18)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3264929352>
+- **`[R582]`** Steam Orb Guide *(Ch. 20)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3469658012>
+- **`[R583]`** Steam Perfect Tile Guide, 2021 *(Ch. 18)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=2439889141>
+- **`[R584]`** Steam Quest Discussion, 2021 *(Ch. 18)* — <https://steamcommunity.com/app/1455840/discussions/0/3069740688730270539/>
+- **`[R585]`** Steam Quest Guide, 2021 *(Ch. 18)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=2440566562>
+- **`[R586]`** Steam Reviews, 2026 *(Ch. 20)* — <https://steamcommunity.com/app/1296610/reviews/?browsefilter=toprated>
+- **`[R587]`** Steam Water Tiles Thread, 2021 *(Ch. 18)* — <https://steamcommunity.com/app/1455840/discussions/0/3069740688717397818/>
+- **`[R588]`** steampageanalyzer.com/blog/steam-deck-store-page-optimization *(Ch. 27)* — <https://www.steampageanalyzer.com/blog/steam-deck-store-page-optimization>
+- **`[R589]`** SteamResearch, Dec 2026 *(Ch. 36)* — <https://steamresearch.dev/game/1135690/unpacking>
+- **`[R590]`** StrategyWiki — Zuma Stages *(Ch. 08)* — <https://strategywiki.org/wiki/Zuma_Deluxe/Stages>
+- **`[R591]`** StrategyWiki, 2026 *(Ch. 08)* — <https://strategywiki.org/wiki/Zuma%27s_Revenge!/Bonuses>
+- **`[R592]`** StrategyWiki, 2026 *(Ch. 08)* — <https://strategywiki.org/wiki/Zuma%27s_Revenge!/Gameplay>
+- **`[R593]`** StrategyWiki, 2026 *(Ch. 08)* — <https://strategywiki.org/wiki/Zuma_Deluxe/Bonuses>
+- **`[R594]`** StrategyWiki, 2026 *(Ch. 08)* — <https://strategywiki.org/wiki/Zuma_Deluxe/Gameplay>
+- **`[R595]`** StrategyWiki, 2026 *(Ch. 08)* — <https://strategywiki.org/wiki/Zuma_Deluxe/Levels>
+- **`[R596]`** Style Shots *(Ch. 10)* — <https://peggle.fandom.com/wiki/Style_Shots>
+- **`[R597]`** Sudoku Royale (2026) — History of *Sudoku* (*Number Place* 1979) *(Ch. 01, Ch. 03)* — <https://www.sudoku-royale.com/resources/history-of-sudoku>
+- **`[R598]`** Suika Game *(Ch. 19)* — <https://www.dekudeals.com/items/suika-game>
+- **`[R599]`** Suika Game Planet *(Ch. 19)* — <https://www.dekudeals.com/items/suika-game-planet>
+- **`[R600]`** Suika Game Wiki, 2026 *(Ch. 19)* — <https://suikagame.fandom.com/wiki/Suika_Game>
+- **`[R601]`** SuperScale citing Newzoo & Sensor Tower, Dec 2026 *(Ch. 31)* — <https://superscale.com/mobile-game-monetization-strategies>
+- **`[R602]`** TapTap, 2023 *(Ch. 19)* — <https://www.taptap.io/post/6447193>
+- **`[R603]`** TechCrunch, 2021 *(Ch. 17)* — <https://techcrunch.com/2021/06/30/dream-games-raises-155m-at-a-1b-valuation-as-its-royal-match-puzzle-game-hits-a-royal-flush/>
+- **`[R604]`** techcrunch.com *(Ch. 22)* — <https://techcrunch.com/2024/07/07/youtube-and-linkedin-have-games-now-and-heres-how-you-can-play-them/>
+- **`[R605]`** TechRadar's *Pips* overview (Aug 18, 2025) *(Ch. 21)* — <https://www.techradar.com/computing/websites-apps/the-nyt-just-launched-a-new-daily-game-but-its-no-wordle>
+- **`[R606]`** Telecoms.com on EA's Chillingo acquisition *(Ch. 12)* — <https://www.telecoms.com/enterprise-telecoms/angry-birds-makes-new-nest-at-electronic-arts>
+- **`[R607]`** Tenjin Ad Mon Report 2026 *(Ch. 31)* — <https://tenjin.com/blog/ad-mon-gaming-2026/>
+- **`[R608]`** TETR.IO *(Ch. 27)* — <https://tetr.io/>
+- **`[R609]`** TETR.IO About *(Ch. 30)* — <https://tetr.io/about/>
+- **`[R610]`** *Tetris Effect* on Tetris Wiki (Fandom) *(Ch. 15)* — <https://tetris.fandom.com/wiki/Tetris_Effect>
+- **`[R611]`** Tetris Wiki (2026) — Tetris Guideline (Hold, Buffer, Lock Cap, Borg Clause) *(Ch. 01, Ch. 02)* — <https://tetris.fandom.com/wiki/Tetris_Guideline>
+- **`[R612]`** The Logicat (2026) *(Ch. 01)* — <https://www.thelogicat.com/the-history-of-nonograms/>
+- **`[R613]`** The Mac Observer's *Angry Birds: The All-Purpose Guide to Three Stars* *(Ch. 12)* — <https://www.macobserver.com/macos/angry-birds-all-purpose-guide-part-1/>
+- **`[R614]`** *The New Disruptors* Ep. 74 with Greg Wohlwend *(Ch. 14)* — <https://newdisrupt.org/2014/05/08/2014-5-8-threes-a-magic-number-with-greg-wohlwend-episode-74/>
+- **`[R615]`** *The New York Times Connections* on Wikipedia *(Ch. 21)* — <https://en.wikipedia.org/wiki/The_New_York_Times_Connections>
+- **`[R616]`** *The New York Times Strands* on Wikipedia *(Ch. 21)* — <https://en.wikipedia.org/wiki/The_New_York_Times_Strands>
+- **`[R617]`** The Strong Museum of Play, 2015 *(Ch. 04)* — <https://www.museumofplay.org/games/tetris/>
+- **`[R618]`** The Strong Museum of Play, 2021 *(Ch. 07)* — <https://www.museumofplay.org/games/bejeweled/>
+- **`[R619]`** The Word Finder (2026) *(Ch. 35)* — <https://www.thewordfinder.com/blog/nyt-tiles-free-unlimited/>
+- **`[R620]`** The Word Finder, 2026a *(Ch. 22)* — <https://www.thewordfinder.com/blog/how-to-play-linkedin-games/>
+- **`[R621]`** The Word Finder, 2026b *(Ch. 22)* — <https://www.thewordfinder.com/blog/sumbreak-game/>
+- **`[R622]`** The Word Finder, 2026c *(Ch. 22)* — <https://www.thewordfinder.com/blog/meet-wend-linkedins-new-daily-word-game/>
+- **`[R623]`** theexperimentation.group/our-work/field-notes *(Ch. 17)* — <https://www.theexperimentation.group/our-work/field-notes>
+- **`[R624]`** ThinkyGames *(Ch. 35)* — <https://thinkygames.com/reviews/knotwords-binds-together-the-likes-of-scrabble-and-wordle/>
+- **`[R625]`** *Threes Scoring* derivation *(Ch. 14)* — <https://bitsplitting.org/2014/02/11/threes-scoring/>
+- **`[R626]`** *THREES — The Threes Emails* *(Ch. 14, Ch. 26, Ch. 28)* — <https://asherv.com/threes/threemails/>
+- **`[R627]`** *Threes* on Wikipedia *(Ch. 14, Ch. 30, Ch. 32, Ch. 37)* — <https://en.wikipedia.org/wiki/Threes>
+- **`[R628]`** Time Extension, 2025 *(Ch. 04)* — <https://www.timeextension.com/news/2025/04/random-this-rare-version-of-tetris-stumped-the-tetris-companys-co-founder>
+- **`[R629]`** Tipsandtricksfor, 2026 *(Ch. 23)* — <https://tipsandtricksfor.com/match-factory-tips-and-tricks-guide/>
+- **`[R630]`** Tookii AI Playtesting Overview, 2026 *(Ch. 29)* — <https://www.tookii.ai/blog/ai-playtesting-2026>
+- **`[R631]`** Trapster citing GameDiscoverCo, Nov 2026 *(Ch. 33, Ch. 34)* — <https://www.trapster.gg/blog/how-to-market-a-puzzle-game>
+- **`[R632]`** TrueAchievements, 2012 *(Ch. 08)* — <https://www.trueachievements.com/game/Zumas-Revenge/walkthrough/4>
+- **`[R633]`** TrueAchievements, 2026 *(Ch. 08)* — <https://www.trueachievements.com/game/Zuma/walkthrough/2>
+- **`[R634]`** TV Tropes Timeline, 2026 *(Ch. 13)* — <https://tvtropes.org/pmwiki/pmwiki.php/Timeline/CandyCrushSaga>
+- **`[R635]`** TV Tropes YMMV, 2025 *(Ch. 13)* — <https://tvtropes.org/pmwiki/pmwiki.php/YMMV/CandyCrushSaga>
+- **`[R636]`** TV Tropes, 2026 *(Ch. 13)* — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/CandyCrushSaga>
+- **`[R637]`** TV Tropes, 2026 *(Ch. 08)* — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/Zuma>
+- **`[R638]`** U of T Archives, 2025 *(Ch. 04)* — <https://collections.utm.utoronto.ca/exhibits/falling-blocks-the-legacy-of-tetris>
+- **`[R639]`** userintuition.ai/posts/multilingual-ux-research-test-products-across-languages/ *(Ch. 28)* — <https://www.userintuition.ai/posts/multilingual-ux-research-test-products-across-languages/>
+- **`[R640]`** ux.center/en/patterns/thumb-zone/ *(Ch. 27)* — <https://ux.center/en/patterns/thumb-zone/>
+- **`[R641]`** uxdesign.cc/tetris-had-to-cheat-to-feel-random-201913dc69ed *(Ch. 25)* — <https://uxdesign.cc/tetris-had-to-cheat-to-feel-random-201913dc69ed>
+- **`[R642]`** uxmatters.com/mt/archives/2013/02/how-do-users-really-hold-mobile-devices.php *(Ch. 27)* — <https://www.uxmatters.com/mt/archives/2013/02/how-do-users-really-hold-mobile-devices.php>
+- **`[R643]`** vectorviral.com/blog-details?slug=unity-vs-godot-mobile-game-startups-2026 *(Ch. 29)* — <https://www.vectorviral.com/blog-details?slug=unity-vs-godot-mobile-game-startups-2026>
+- **`[R644]`** VG247 (2010) *(Ch. 01)* — <https://www.vg247.com/bejeweled-is-10-has-sold-50-million-units>
+- **`[R645]`** VGC's 25-year *Rez* retrospective *(Ch. 15)* — <https://www.videogameschronicle.com/features/the-story-of-rez-25-years-on/>
+- **`[R646]`** vgmdb.net/product/21395 *(Ch. 24)* — <https://vgmdb.net/product/21395>
+- **`[R647]`** Video Chums (2018) — *ACA NeoGeo: Magical Drop III* Review *(Ch. 02, Ch. 03)* — <https://videochums.com/review/aca-neogeo-magical-drop-iii>
+- **`[R648]`** w3.org/WAI/WCAG21/Understanding/non-text-contrast.html *(Ch. 26)* — <https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html>
+- **`[R649]`** w3.org/WAI/WCAG21/Understanding/use-of-color.html *(Ch. 26)* — <https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html>
+- **`[R650]`** WBOC / Hungry Studio Press Release (2026) — *Block Blast!* #1 Global Downloads 2025 *(Ch. 03)* — <https://www.wboc.com/online_features/press_releases/block-blast-strengthens-its-position-among-the-best-puzzle-games-on-mobile/article_036be9e9-fe99-5a9b-b95c-94d4598a6068.html>
+- **`[R651]`** webyes.com/blogs/color-blindness-accessibility/ *(Ch. 26)* — <https://www.webyes.com/blogs/color-blindness-accessibility/>
+- **`[R652]`** What's On Netflix, 2026 *(Ch. 31)* — <https://www.whats-on-netflix.com/news/netflix-games/full-list-mobile-cloud-games-on-netflix/>
+- **`[R653]`** Wikipedia (2026) *(Ch. 09)* — <https://en.wikipedia.org/wiki/Lumines:_Puzzle_Fusion>
+- **`[R654]`** Wikipedia (2026a) — *Columns* *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Columns_(video_game>
+- **`[R655]`** Wikipedia (2026a) — *Suika Game* *(Ch. 01, Ch. 02, Ch. 19, Ch. 27…)* — <https://en.wikipedia.org/wiki/Suika_Game>
+- **`[R656]`** Wikipedia (2026aa) — *Flow Free* *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Flow_Free>
+- **`[R657]`** Wikipedia (2026ab) — *Mini Metro* *(Ch. 03)* — <https://en.wikipedia.org/wiki/Mini_Metro_(video_game>
+- **`[R658]`** Wikipedia (2026ac) *(Ch. 01)* — <https://en.wikipedia.org/wiki/Acquisition_of_Activision_Blizzard_by_Microsoft>
+- **`[R659]`** Wikipedia (2026ac) — *ISLANDERS* *(Ch. 03)* — <https://en.wikipedia.org/wiki/Islanders_(video_game>
+- **`[R660]`** Wikipedia (2026ad) — *A Little to the Left* *(Ch. 03)* — <https://en.wikipedia.org/wiki/A_Little_to_the_Left>
+- **`[R661]`** Wikipedia (2026ae) — *Puyo Puyo 2* *(Ch. 01, Ch. 02, Ch. 03)* — <https://en.wikipedia.org/wiki/Puyo_Puyo_2>
+- **`[R662]`** Wikipedia (2026af) *(Ch. 01, Ch. 35)* — <https://en.wikipedia.org/wiki/Sudoku>
+- **`[R663]`** Wikipedia (2026ag) *(Ch. 01)* — <https://en.wikipedia.org/wiki/Nikoli_(publisher>
+- **`[R664]`** Wikipedia (2026ag) — *Magical Drop III* *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Magical_Drop_III>
+- **`[R665]`** Wikipedia (2026ah) — *Nonogram* *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Nonogram>
+- **`[R666]`** Wikipedia (2026ai) — *Shikaku* *(Ch. 01, Ch. 02, Ch. 03, Ch. 35)* — <https://en.wikipedia.org/wiki/Shikaku>
+- **`[R667]`** Wikipedia (2026aj) — *Wordscapes* *(Ch. 03)* — <https://en.wikipedia.org/wiki/Wordscapes>
+- **`[R668]`** Wikipedia (2026ak) — *World of Goo* (Metacritic scores) *(Ch. 01, Ch. 03)* — <https://nl.wikipedia.org/wiki/World_of_Goo>
+- **`[R669]`** Wikipedia (2026al) — *Where's My Water?* *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Where%27s_My_Water%3F>
+- **`[R670]`** Wikipedia (2026am) — *Unpacking* *(Ch. 01, Ch. 02, Ch. 03, Ch. 36)* — <https://en.wikipedia.org/wiki/Unpacking_(video_game>
+- **`[R671]`** Wikipedia (2026an) — *Angry Birds* (Sega \$776M acquisition) *(Ch. 01, Ch. 03, Ch. 12)* — <https://en.wikipedia.org/wiki/Angry_Birds>
+- **`[R672]`** Wikipedia (2026ao) — *Cut the Rope* (Metacritic & BAFTA) *(Ch. 01, Ch. 03, Ch. 12)* — <https://en.wikipedia.org/wiki/Cut_the_Rope_(video_game>
+- **`[R673]`** Wikipedia (2026ap) *(Ch. 01)* — <https://en.wikipedia.org/wiki/Josh_Wardle>
+- **`[R674]`** Wikipedia (2026ap) — *LinkedIn* (Games Section) *(Ch. 01, Ch. 02, Ch. 03, Ch. 22…)* — <https://en.wikipedia.org/wiki/LinkedIn>
+- **`[R675]`** Wikipedia (2026b) — *Chuzzle* *(Ch. 02, Ch. 03)* — <https://en.wikipedia.org/wiki/Chuzzle>
+- **`[R676]`** Wikipedia (2026c) *(Ch. 01)* — <https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_video_games>
+- **`[R677]`** Wikipedia (2026c) — *Hexic* *(Ch. 01, Ch. 02, Ch. 03)* — <https://en.wikipedia.org/wiki/Hexic>
+- **`[R678]`** Wikipedia (2026d) — *Dorfromantik* *(Ch. 01, Ch. 02, Ch. 18, Ch. 27)* — <https://en.wikipedia.org/wiki/Dorfromantik>
+- **`[R679]`** Wikipedia (2026d) — *Meteos* *(Ch. 03)* — <https://en.wikipedia.org/wiki/Meteos>
+- **`[R680]`** Wikipedia (2026e) — *Lumines* *(Ch. 01, Ch. 02, Ch. 09)* — <https://en.wikipedia.org/wiki/Lumines>
+- **`[R681]`** Wikipedia (2026e) — *SameGame* *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/SameGame>
+- **`[R682]`** Wikipedia (2026f) — *Shariki* *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Shariki>
+- **`[R683]`** Wikipedia (2026f) — *Super Puzzle Fighter II Turbo* *(Ch. 01, Ch. 02, Ch. 03)* — <https://en.wikipedia.org/wiki/Super_Puzzle_Fighter_II_Turbo>
+- **`[R684]`** Wikipedia (2026g) — *Ballionaire* *(Ch. 01, Ch. 02, Ch. 03)* — <https://en.wikipedia.org/wiki/Ballionaire>
+- **`[R685]`** Wikipedia (2026h) — *Tetris Attack* *(Ch. 01, Ch. 02, Ch. 03)* — <https://en.wikipedia.org/wiki/Tetris_Attack>
+- **`[R686]`** Wikipedia (2026i) — *10000000* *(Ch. 03)* — <https://en.wikipedia.org/wiki/10000000_(video_game>
+- **`[R687]`** Wikipedia (2026j) — *Tetris* *(Ch. 01, Ch. 02, Ch. 04, Ch. 37)* — <https://en.wikipedia.org/wiki/Tetris>
+- **`[R688]`** Wikipedia (2026j) — *You Must Build a Boat* *(Ch. 03)* — <https://en.wikipedia.org/wiki/You_Must_Build_a_Boat>
+- **`[R689]`** Wikipedia (2026k) — *Dr. Mario* *(Ch. 01, Ch. 02, Ch. 03)* — <https://en.wikipedia.org/wiki/Dr._Mario>
+- **`[R690]`** Wikipedia (2026k) — *Snood* *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Snood_(video_game>
+- **`[R691]`** Wikipedia (2026l) — *Luxor* *(Ch. 03)* — <https://en.wikipedia.org/wiki/Luxor_(video_game>
+- **`[R692]`** Wikipedia (2026l) — *The New York Times Games* *(Ch. 01, Ch. 02, Ch. 21, Ch. 35…)* — <https://en.wikipedia.org/wiki/The_New_York_Times_Games>
+- **`[R693]`** Wikipedia (2026n) — *Frank Lantz* (*Drop7*) *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Frank_Lantz>
+- **`[R694]`** Wikipedia (2026o) — *Triple Town* *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Triple_Town>
+- **`[R695]`** Wikipedia (2026p) — *Puzzle & Dragons* *(Ch. 03)* — <https://en.wikipedia.org/wiki/Puzzle_%26_Dragons>
+- **`[R696]`** Wikipedia (2026q) — List of highest-grossing media franchises *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises>
+- **`[R697]`** Wikipedia (2026r) *(Ch. 01, Ch. 11)* — <https://en.wikipedia.org/wiki/Puzzle_Quest:_Challenge_of_the_Warlords>
+- **`[R698]`** Wikipedia (2026r) — *Merge Mansion* *(Ch. 03)* — <https://en.wikipedia.org/wiki/Merge_Mansion>
+- **`[R699]`** Wikipedia (2026s) — *Metacore* *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Metacore>
+- **`[R700]`** Wikipedia (2026t) — *Wooga* (*Diamond Dash*) *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Wooga>
+- **`[R701]`** Wikipedia (2026u) — *Two Dots* *(Ch. 03)* — <https://en.wikipedia.org/wiki/Two_Dots_(video_game>
+- **`[R702]`** Wikipedia (2026v) — *Gardenscapes: New Acres* *(Ch. 03, Ch. 30)* — <https://en.wikipedia.org/wiki/Gardenscapes:_New_Acres>
+- **`[R703]`** Wikipedia (2026w) — *Peak Games* (*Toon Blast*) *(Ch. 03)* — <https://en.wikipedia.org/wiki/Peak_Games>
+- **`[R704]`** Wikipedia (2026x) — *Homescapes* *(Ch. 03)* — <https://en.wikipedia.org/wiki/Homescapes>
+- **`[R705]`** Wikipedia (2026y) *(Ch. 01)* — <https://en.wikipedia.org/wiki/Playrix>
+- **`[R706]`** Wikipedia (2026z) — *Picross* *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Picross>
+- **`[R707]`** Wikipedia — Knuth's Algorithm X *(Ch. 35)* — <https://en.wikipedia.org/wiki/Knuth%27s_Algorithm_X>
+- **`[R708]`** Wikipedia — Peggle (series) *(Ch. 10, Ch. 33, Ch. 37)* — <https://en.wikipedia.org/wiki/Peggle_(series>
+- **`[R709]`** Wikipedia — Rovio Entertainment *(Ch. 37)* — <https://en.wikipedia.org/wiki/Rovio_Entertainment>
+- **`[R710]`** Wikipedia — Suika Game *(Ch. 30, Ch. 31, Ch. 32, Ch. 33…)* — <https://en.wikipedia.org/wiki/Suika_Game_Planet>
+- **`[R711]`** Wikipedia, 2026 *(Ch. 08)* — <https://en.wikipedia.org/wiki/Zuma%27s_Revenge!>
+- **`[R712]`** Wikipedia, 2026 *(Ch. 08)* — <https://en.wikipedia.org/wiki/Zuma_(video_game>
+- **`[R713]`** Wikipedia: Bejeweled 2, 2026 *(Ch. 07)* — <https://en.wikipedia.org/wiki/Bejeweled_2>
+- **`[R714]`** Wikipedia: Bejeweled 3, 2026 *(Ch. 07, Ch. 30)* — <https://en.wikipedia.org/wiki/Bejeweled_3>
+- **`[R715]`** Wikipedia: Bubble Bobble, 2026 *(Ch. 06)* — <https://en.wikipedia.org/wiki/Bubble_Bobble>
+- **`[R716]`** Wikipedia: Puyo Puyo (1991), 2026 *(Ch. 05)* — <https://en.wikipedia.org/wiki/Puyo_Puyo_(1991_video_game>
+- **`[R717]`** Wikipedia: Puyo Puyo Champions, 2026 *(Ch. 05)* — <https://en.wikipedia.org/wiki/Puyo_Puyo_Champions>
+- **`[R718]`** Wikipedia: Puyo Puyo Tsu, 2026 *(Ch. 05)* — <https://en.wikipedia.org/wiki/Puyo_Puyo_Tsu>
+- **`[R719]`** Wikipedia: Puyo Puyo, 2026 *(Ch. 05)* — <https://en.wikipedia.org/wiki/Puyo_Puyo>
+- **`[R720]`** Wikipedia: Puzzle Bobble 2, 2026 *(Ch. 06)* — <https://en.wikipedia.org/wiki/Puzzle_Bobble_2>
+- **`[R721]`** Wikipedia: Puzzle Bobble, 2026 *(Ch. 01, Ch. 06)* — <https://en.wikipedia.org/wiki/Puzzle_Bobble>
+- **`[R722]`** Wikipedia: Tetris (GB), 2026 *(Ch. 01, Ch. 04)* — <https://en.wikipedia.org/wiki/Tetris_(Game_Boy_video_game>
+- **`[R723]`** Wikipedia: Tetris (NES), 2026 *(Ch. 04)* — <https://en.wikipedia.org/wiki/Tetris_(NES_video_game>
+- **`[R724]`** Wikipedia: Tetris Effect, 2026 *(Ch. 04, Ch. 15)* — <https://en.wikipedia.org/wiki/Tetris_Effect>
+- **`[R725]`** Windows Phone release report *(Ch. 13)* — <https://gamesbeat.com/windows-phone-gets-candy-crush-saga/>
+- **`[R726]`** WNHUB / Take-Two, 2026 *(Ch. 23)* — <https://wnhub.io/news/finance/item-52638>
+- **`[R727]`** *Wordle* on Wikipedia *(Ch. 21, Ch. 35)* — <https://en.wikipedia.org/wiki/Wordle>
+- **`[R728]`** WordlyPlay, 2026 *(Ch. 35)* — <https://wordlyplay.com/blog/psychology-of-wordle-why-one-puzzle-a-day-is-addictive>
+- **`[R729]`** WorthPlaying, 2007 *(Ch. 11)* — <https://worthplaying.com/article/2007/4/5/reviews/41067-nds-review-puzzle-quest-challenge-of-the-warlords/>
+- **`[R730]`** ZeptoLab's *Cut the Rope 2* product page *(Ch. 12)* — <https://www.zeptolab.com/games/cut-the-rope-2>
+- **`[R731]`** ZeptoLab's *Cut the Rope Daily* page *(Ch. 12)* — <https://www.zeptolab.com/games/cut-the-rope-daily>
+- **`[R732]`** ZeptoLab's *Cut the Rope: Time Travel* page *(Ch. 12)* — <https://www.zeptolab.com/games/cut-the-rope-time-travel>
+- **`[R733]`** *ZeptoLab* on Wikipedia *(Ch. 12)* — <https://en.wikipedia.org/wiki/ZeptoLab>
+- **`[R734]`** Zynga (2018) — Acquisition of Gram Games (*Merge Dragons!* and *1010!*) *(Ch. 01, Ch. 03)* — <https://www.zynga.com/blog/zynga-acquires-leading-global-mobile-game-developer-gram-games-team-behind-hit-titles-merge-dragons-and-1010/>
+
+### E. Visual & Screenshot Asset Provenance Sources (Local Archive) (147)
+
+- **`[R735]`** 2048 (wikipedia) *(Screenshot provenance)* — <https://en.wikipedia.org/wiki/2048_%28video_game%29>
+- **`[R736]`** 2048 (wikipedia) *(Screenshot provenance)* — <https://upload.wikimedia.org/wikipedia/commons/f/f9/2048_win.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R737]`** A Little to the Left (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1629520/ss_dfd3c87efd52db3ea48b4de22de569bd9eb42ca2.1920x1080.jpg?t=1794218420>
+- **`[R738]`** A Little to the Left (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1629520/ss_e6cd2f2ed8d46c018fd78ad0857478156380caf9.1920x1080.jpg?t=1794218420>
+- **`[R739]`** Angry Birds (apple_app_store) *(Screenshot provenance)* — <https://apps.apple.com/us/app/reds-first-flight/id1596736236?uo=4>
+- **`[R740]`** Angry Birds (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/f8/d8/fe/f8d8feb8-9d9d-a87e-2ff6-00629b9711e6/dfac958a-1a97-4afd-b2c8-3358a87f6e41_CLASSIC22_202203_2208x1242_Screenshots_02_en-US.png/1920x1080bb.png>
+- **`[R741]`** Angry Birds (wikipedia) *(Screenshot provenance)* — <https://en.wikipedia.org/wiki/Angry_Birds_%28video_game%29>
+- **`[R742]`** Angry Birds (wikipedia) *(Screenshot provenance)* — <https://upload.wikimedia.org/wikipedia/commons/6/66/Angry_Birds_gameplay.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R743]`** Ballionaire (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/ss_0b9188304e5f8c80f03281fd71d412ae40296edf.1920x1080.jpg?t=1794830863>
+- **`[R744]`** Ballionaire (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/ss_91e2efec7c585326e253c436c0c9aafcedfbb4e7.1920x1080.jpg?t=1794830863>
+- **`[R745]`** Bejeweled 3 (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/78000/ss_150b3fe80fb78bc94f43ae67d3efdc3272efbacb.1920x1080.jpg?t=1725652822>
+- **`[R746]`** Bejeweled 3 (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/78000/ss_6bfcbde3cec2f608459f014ce79b8f82b2954ebf.1920x1080.jpg?t=1725652822>
+- **`[R747]`** Bejeweled 3 (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/78000/ss_acdcae62a87609b7d1dcdad8b5f9782d5d39a909.1920x1080.jpg?t=1725652822>
+- **`[R748]`** Bejeweled 3 (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/78000/ss_b2eb4ba6d54f1d7fbff69d7050c6d4eda34767fd.1920x1080.jpg?t=1725652822>
+- **`[R749]`** Bejeweled 3 (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/78000/ss_ba14b972a9088a3749556162af72f548c778fc13.1920x1080.jpg?t=1725652822>
+- **`[R750]`** Bejeweled 3 (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/78000/ss_dffe2d8170a18c0f630d922fb8781aae5bb394be.1920x1080.jpg?t=1725652822>
+- **`[R751]`** Bejeweled Deluxe (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3350/0000000545.1920x1080.jpg?t=1628006310>
+- **`[R752]`** Bejeweled Deluxe (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3350/0000000547.1920x1080.jpg?t=1628006310>
+- **`[R753]`** Candy Crush Saga (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/_7Qm5iC9NwM/maxresdefault.jpg>
+- **`[R754]`** Candy Crush Saga (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/x0f8M6RKbrE/maxresdefault.jpg>
+- **`[R755]`** Chuzzle Deluxe (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3310/0000000535.1920x1080.jpg?t=1729270121>
+- **`[R756]`** Chuzzle Deluxe (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3310/0000000539.1920x1080.jpg?t=1729270121>
+- **`[R757]`** Chuzzle Deluxe (steam) *(Screenshot provenance)* — <https://store.steampowered.com/app/3310/>
+- **`[R758]`** Color Block Jam (apple_app_store) *(Screenshot provenance)* — <https://apps.apple.com/us/app/color-block-jam/id6504332779?uo=4>
+- **`[R759]`** Color Block Jam (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/a1/2d/1aa12d3e-ace5-42e7-ae89-ec3b83f697b2/1290x2796.png/1290x2796bb.jpg>
+- **`[R760]`** Color Block Jam (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/4e/9d/9a4e9d9d-ff62-8bb3-37c6-b60324c8ee13/1290x2796__U00282_U0029.png/1290x2796bb.jpg>
+- **`[R761]`** Cut the Rope (apple_app_store) *(Screenshot provenance)* — <https://apps.apple.com/us/app/cut-the-rope-physics-puzzle/id1024506959?uo=4>
+- **`[R762]`** Cut the Rope (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/15/8b/da158bc7-5fef-dab2-b877-edb2897376c8/1-en.png/1290x2796bb.jpg>
+- **`[R763]`** Cut the Rope (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/c0/ec/e6c0ec26-d035-7c9c-4b58-eb25fb7d0009/4-en.png/1290x2796bb.jpg>
+- **`[R764]`** Dorfromantik (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455840/ss_9784fc1bd96a71b0a4b840740fe0b0387d69cfab.1920x1080.jpg?t=1786951108>
+- **`[R765]`** Dorfromantik (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455840/ss_a49e5fcc5301e8a05a1da7ce233a5377cf680e98.1920x1080.jpg?t=1786951108>
+- **`[R766]`** Dorfromantik (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455840/ss_bcc712bf21fd4d9c8f7451196f3a35ed7ffc6471.1920x1080.jpg?t=1786951108>
+- **`[R767]`** Dorfromantik (steam) *(Screenshot provenance)* — <https://store.steampowered.com/app/1455840/>
+- **`[R768]`** Drop Duchy (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525310/ss_54e5c4d6c3096b633b26087d14c3460bbd2be068.1920x1080.jpg?t=1796902068>
+- **`[R769]`** Drop Duchy (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525310/ss_f81d694396f3a8c2050d275444dbcb010e2ff693.1920x1080.jpg?t=1796902068>
+- **`[R770]`** Grindstone (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818690/ss_526d3aa89e177b21c93bd67be911d44366b4af6c.1920x1080.jpg?t=1797554700>
+- **`[R771]`** Grindstone (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818690/ss_a3a7a35b06f9abfa541ba7106b6be1b4c7ccb3df.1920x1080.jpg?t=1797554700>
+- **`[R772]`** Grindstone (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818690/ss_e45abaffe0668b0835d904aef263c138dc7c9a46.1920x1080.jpg?t=1797554700>
+- **`[R773]`** Grindstone (steam) *(Screenshot provenance)* — <https://store.steampowered.com/app/1818690/>
+- **`[R774]`** Hexcells (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/265890/ss_8df5e32325fb8abc43206d8704431538c3038904.1920x1080.jpg?t=1667308643>
+- **`[R775]`** Hexcells (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/265890/ss_a36968bc1c60f944874d637dfd670e3975c610ea.1920x1080.jpg?t=1667308643>
+- **`[R776]`** Hexcells (steam) *(Screenshot provenance)* — <https://store.steampowered.com/app/265890/>
+- **`[R777]`** ISLANDERS (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1046030/ss_4cc2e91e9f14f145ad05ad815592df4fc7274bfb.1920x1080.jpg?t=1760689653>
+- **`[R778]`** ISLANDERS (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1046030/ss_8c62b14de6d60916ff35a50000596bff79fadd71.1920x1080.jpg?t=1760689653>
+- **`[R779]`** Knotwords (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963900/ss_01a2b4bfc7f4287d4a16e14fef8f88b2c4c54164.1920x1080.jpg?t=1651500600>
+- **`[R780]`** Knotwords (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963900/ss_e1e6bb560eeca102e9ca5462b7a402252524b92d.1920x1080.jpg?t=1651500600>
+- **`[R781]`** Knotwords (steam) *(Screenshot provenance)* — <https://store.steampowered.com/app/1963900/>
+- **`[R782]`** LinkedIn Patches (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/5oNfDMEJGw0/maxresdefault.jpg>
+- **`[R783]`** LinkedIn Queens (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/4Uz92RqjlUE/maxresdefault.jpg>
+- **`[R784]`** LinkedIn Tango (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/I8lpRA5y0SA/maxresdefault.jpg>
+- **`[R785]`** LinkedIn Tango (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/LWXQ5oiKKXI/maxresdefault.jpg>
+- **`[R786]`** LinkedIn Zip (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/hiaE_3bk04M/maxresdefault.jpg>
+- **`[R787]`** LUMINES REMASTERED (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851670/ss_1997b6fc9469d6d6a471afaf4af7191d22f712c1.1920x1080.jpg?t=1785432610>
+- **`[R788]`** LUMINES REMASTERED (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851670/ss_1ebe44ef36c14eedb49470dcee188dd6d489b7b9.1920x1080.jpg?t=1785432610>
+- **`[R789]`** LUMINES REMASTERED (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851670/ss_df95b3d453d55c66825c11b66c9a255979e26598.1920x1080.jpg?t=1785432610>
+- **`[R790]`** LUMINES REMASTERED (steam) *(Screenshot provenance)* — <https://store.steampowered.com/app/851670/>
+- **`[R791]`** Match Factory! (apple_app_store) *(Screenshot provenance)* — <https://apps.apple.com/us/app/match-factory/id6449094229?uo=4>
+- **`[R792]`** Match Factory! (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/6c/5e/906c5e79-9bc2-90f3-153a-b193f98f5010/1-6.9inch_1320x2868.png/1290x2796bb.jpg>
+- **`[R793]`** Match Factory! (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/74/c7/c274c711-5ddf-2ddb-a1c7-7360a60ce0cd/2-6.9inch_1320x2868.png/1290x2796bb.jpg>
+- **`[R794]`** Mini Metro (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287980/ss_59eb8258fcfe32686ec98d5ac9fc922cacaca412.1920x1080.jpg?t=1724386220>
+- **`[R795]`** Mini Metro (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287980/ss_c7bc5df7e606504709e9f53ff9c7584ac4c01b18.1920x1080.jpg?t=1724386220>
+- **`[R796]`** NYT Pips (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/vzorZLjOD1A/maxresdefault.jpg>
+- **`[R797]`** Peggle Deluxe (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/0000001531.1920x1080.jpg?t=1777394376>
+- **`[R798]`** Peggle Deluxe (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/0000001535.1920x1080.jpg?t=1777394376>
+- **`[R799]`** Peggle Deluxe (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/0000001539.1920x1080.jpg?t=1777394376>
+- **`[R800]`** Peggle Nights (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3540/0000005571.1920x1080.jpg?t=1777484454>
+- **`[R801]`** Peggle Nights (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3540/0000005581.1920x1080.jpg?t=1777484454>
+- **`[R802]`** Peggle Nights (steam) *(Screenshot provenance)* — <https://store.steampowered.com/app/3540/>
+- **`[R803]`** Peglin (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_1a2afdad48b809a7adecea90516889316d4f21bc.1920x1080.jpg?t=1779945876>
+- **`[R804]`** Peglin (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_21a003dcd5c8e1650a6e55801d2628d8fb2c9a22.1920x1080.jpg?t=1779945876>
+- **`[R805]`** Peglin (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296610/ss_d9500deafacd3157289e864bdd60067a702b9b54.1920x1080.jpg?t=1779945876>
+- **`[R806]`** Peglin (steam) *(Screenshot provenance)* — <https://store.steampowered.com/app/1296610/>
+- **`[R807]`** Pixel Flow! (apple_app_store) *(Screenshot provenance)* — <https://apps.apple.com/us/app/pixel-flow/id6751056652?uo=4>
+- **`[R808]`** Pixel Flow! (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/d4/b3/4ad4b320-0b0e-f725-bde9-5e055d703174/Image_3.jpg/1290x2796bb.jpg>
+- **`[R809]`** Pixel Flow! (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/94/4a/6c944ac7-18b5-64ff-b0b7-3bcd115520c1/Image_2.jpg/1290x2796bb.jpg>
+- **`[R810]`** Pixel Flow! (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/dO0-F5BnriI/maxresdefault.jpg>
+- **`[R811]`** Puyo Puyo Champions (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/971620/ss_35c3c5dcfe83b0facf6ee9b910ebda22edd6cd19.1920x1080.jpg?t=1769706695>
+- **`[R812]`** Puyo Puyo Champions (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/971620/ss_68979dcd58efb75a6f2090891a625c748d90fc1d.1920x1080.jpg?t=1769706695>
+- **`[R813]`** Puyo Puyo Champions (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/971620/ss_7997d0a147b881436bcd17b6b9f895abf0cf44ae.1920x1080.jpg?t=1769706695>
+- **`[R814]`** Puyo Puyo Champions (steam) *(Screenshot provenance)* — <https://store.steampowered.com/app/971620/>
+- **`[R815]`** Puyo Puyo Tetris 2 (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259790/ss_4c7b950409e462cd3e08fb292a09d0ee0977836b.1920x1080.jpg?t=1763679729>
+- **`[R816]`** Puyo Puyo Tetris 2 (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259790/ss_fbdcbad179eddd5b83d1b4fd5b46d5ab243f441b.1920x1080.jpg?t=1763679729>
+- **`[R817]`** Puyo Puyo Tetris 2 (steam) *(Screenshot provenance)* — <https://store.steampowered.com/app/1259790/>
+- **`[R818]`** Puyo Puyo Tsu (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/LBSXWy2kw9E/maxresdefault.jpg>
+- **`[R819]`** Puyo Puyo Tsu (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/qglEpGTrTFE/sddefault.jpg>
+- **`[R820]`** Puyo Puyo Tsu (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/uiLlatuDhRo/maxresdefault.jpg>
+- **`[R821]`** Puzzle Bobble (wikipedia) *(Screenshot provenance)* — <https://upload.wikimedia.org/wikipedia/en/8/8c/ARC_Puzzle_Bobble_%28Bust-a-Move%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R822]`** Puzzle Bobble (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/t0paXhcRQl0/maxresdefault.jpg>
+- **`[R823]`** Puzzle Quest: Challenge of the Warlords (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12500/0000003423.1920x1080.jpg?t=1478043255>
+- **`[R824]`** Puzzle Quest: Challenge of the Warlords (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12500/0000003424.1920x1080.jpg?t=1478043255>
+- **`[R825]`** Puzzle Quest: Challenge of the Warlords (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12500/0000003425.1920x1080.jpg?t=1478043255>
+- **`[R826]`** Puzzle Quest: Challenge of the Warlords (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12500/0000003426.1920x1080.jpg?t=1478043255>
+- **`[R827]`** Puzzle Quest: Challenge of the Warlords (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12500/0000003429.1920x1080.jpg?t=1478043255>
+- **`[R828]`** Puzzle Quest: Challenge of the Warlords (steam) *(Screenshot provenance)* — <https://store.steampowered.com/app/12500/>
+- **`[R829]`** Puzzmo (apple_app_store) *(Screenshot provenance)* — <https://apps.apple.com/us/app/puzzmo-solve-smile-share/id6714482734?uo=4>
+- **`[R830]`** Puzzmo (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/dc/6a/d9dc6a18-905d-b6d5-05f8-42cbb1fb60d2/iPhone_16_Pro_-_50.jpg/1290x2796bb.jpg>
+- **`[R831]`** Puzzmo (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/57/85/2e578556-524d-efce-500b-04640d71c9e2/iPhone_16_Pro_-_46.png/1290x2796bb.jpg>
+- **`[R832]`** Royal Match (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/GS0K4UkZKcE/maxresdefault.jpg>
+- **`[R833]`** Royal Match (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/PiDAQb3l9CY/maxresdefault.jpg>
+- **`[R834]`** Royal Match (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/UjDAoFAVsoU/maxresdefault.jpg>
+- **`[R835]`** Screwdom (apple_app_store) *(Screenshot provenance)* — <https://apps.apple.com/us/app/screwdom/id6740043080?uo=4>
+- **`[R836]`** Screwdom (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/78/35/a87835d6-c201-b313-b100-70443cbbb70d/1290x2796_2.jpg/1290x2796bb.jpg>
+- **`[R837]`** Screwdom (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/9f/dd/bb9fdd12-2044-54da-5e78-e2030bca374a/1290x2796_1.jpg/1290x2796bb.jpg>
+- **`[R838]`** Shikaku (wikipedia) *(Screenshot provenance)* — <https://commons.wikimedia.org/wiki/File%3ASikaku1.png>
+- **`[R839]`** Shikaku (wikipedia) *(Screenshot provenance)* — <https://commons.wikimedia.org/wiki/File%3ASikaku4.png>
+- **`[R840]`** Shikaku (wikipedia) *(Screenshot provenance)* — <https://upload.wikimedia.org/wikipedia/commons/7/78/Sikaku1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R841]`** Shikaku (wikipedia) *(Screenshot provenance)* — <https://upload.wikimedia.org/wikipedia/commons/f/fd/Sikaku4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R842]`** Solitaire Grand Harvest (apple_app_store) *(Screenshot provenance)* — <https://apps.apple.com/us/app/solitaire-grand-harvest/id1223338261?uo=4>
+- **`[R843]`** Solitaire Grand Harvest (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/fa/4c/ddfa4c3d-0051-0769-0967-8a23f17acba3/SGH_Winter_KevinBacon_Levels_1206x2622.jpg/1290x2796bb.jpg>
+- **`[R844]`** Sudoku (wikipedia) *(Screenshot provenance)* — <https://upload.wikimedia.org/wikipedia/commons/1/16/Sudoku_board_game.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R845]`** Sudoku (wikipedia) *(Screenshot provenance)* — <https://upload.wikimedia.org/wikipedia/commons/3/32/Comparison_Sudoku.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R846]`** Sudoku (wikipedia) *(Screenshot provenance)* — <https://upload.wikimedia.org/wikipedia/commons/6/6f/Sudoku.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R847]`** Suika Game (wikipedia) *(Screenshot provenance)* — <https://upload.wikimedia.org/wikipedia/en/3/36/Suika_Game_Gameplay.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R848]`** Suika Game (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/eh_xSyPsEVI/maxresdefault.jpg>
+- **`[R849]`** Tetris (wikipedia) *(Screenshot provenance)* — <https://upload.wikimedia.org/wikipedia/en/0/0b/Tetris_%28Elektronika_60%29_screenshot.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R850]`** Tetris (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/3udorPe_w1M/maxresdefault.jpg>
+- **`[R851]`** Tetris Effect: Connected (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003590/ss_1f88ee71d3ff41e80ec92174d002142ced82d34a.1920x1080.jpg?t=1774036904>
+- **`[R852]`** Tetris Effect: Connected (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003590/ss_84450b142fa7680b267f00c90f5bdcfef92a6ecc.1920x1080.jpg?t=1774036904>
+- **`[R853]`** Tetris Effect: Connected (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003590/ss_8ba09dc00d14f6a454c5bd62e0166cd56176841a.1920x1080.jpg?t=1774036904>
+- **`[R854]`** The New York Times Games (apple_app_store) *(Screenshot provenance)* — <https://apps.apple.com/us/app/nyt-games-wordle-crossword/id307569751?uo=4>
+- **`[R855]`** The New York Times Games (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/c6/3e/ccc63eac-84a1-0c0a-00d3-6d9e80a90e78/a6bd7996-146e-41ea-9b50-eeb9dbb9eb7d_Games8_1Wordle.png/1290x2796bb.png>
+- **`[R856]`** The New York Times Games (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/14/01/e5140103-8e53-fcc6-ad4d-01310feeb652/ac54f69c-89bc-432b-9b91-ed600c059249_NYTGames_iPhone_5.5__iPhone_8_3.jpg/1290x2796bb.jpg>
+- **`[R857]`** The New York Times Games (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/33/a8/c033a88a-2cc6-062d-9e2c-54c83916640e/6a0c0f6b-d1dd-4c99-963f-e8a2a9515731_NYTGames_iPhone_5.5__iPhone_8_2.jpg/1290x2796bb.jpg>
+- **`[R858]`** The New York Times Games (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/08/28/da082817-b73d-83b4-df86-250d3de86ec4/e6533e0d-7e04-43fb-9206-c6655854e2d1_NYTGames_iPhone_5.5__iPhone_8_5.jpg/1290x2796bb.jpg>
+- **`[R859]`** Threes! (youtube_thumbnail) *(Screenshot provenance)* — <https://i.ytimg.com/vi/_BaHsPeAlww/hqdefault.jpg>
+- **`[R860]`** Unpacking (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135690/ss_2066e90763952aac24e03657038977abcf1f7453.1920x1080.jpg?t=1789426289>
+- **`[R861]`** Unpacking (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135690/ss_b32bfdd3f68e1f9e264bd37e10a464629ca034f8.1920x1080.jpg?t=1789426289>
+- **`[R862]`** Unpacking (steam) *(Screenshot provenance)* — <https://store.steampowered.com/app/1135690/>
+- **`[R863]`** Wordle (wikipedia) *(Screenshot provenance)* — <https://commons.wikimedia.org/wiki/File%3AWordle_screenshot.png>
+- **`[R864]`** Wordle (wikipedia) *(Screenshot provenance)* — <https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wordle_196_example.svg/960px-Wordle_196_example.svg.png>
+- **`[R865]`** Wordle (wikipedia) *(Screenshot provenance)* — <https://upload.wikimedia.org/wikipedia/commons/3/3f/Wordle_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R866]`** Wordscapes Uncrossed (apple_app_store) *(Screenshot provenance)* — <https://apps.apple.com/us/app/wordscapes-uncrossed/id1302451299?uo=4>
+- **`[R867]`** Wordscapes Uncrossed (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/2a/25/1e/2a251ebf-a36f-8412-a3fb-e91229be1a72/mzl.kndksqks.png/1290x2796bb.png>
+- **`[R868]`** Wordscapes Uncrossed (apple_app_store) *(Screenshot provenance)* — <https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/81/d3/05/81d30502-2025-55f8-9bae-847835013f7f/mzl.xbbghhbz.png/1290x2796bb.png>
+- **`[R869]`** World of Goo (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22000/0000005585.1920x1080.jpg?t=1764881559>
+- **`[R870]`** World of Goo (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22000/0000005593.1920x1080.jpg?t=1764881559>
+- **`[R871]`** World of Goo (steam) *(Screenshot provenance)* — <https://store.steampowered.com/app/22000/>
+- **`[R872]`** You Must Build A Boat (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/290890/ss_96ea9d520df28e3ebb0cf7ee26f0389b3b440816.1920x1080.jpg?t=1572437592>
+- **`[R873]`** You Must Build A Boat (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/290890/ss_f63ba73563c1e50e5a4dea01149246cfc322def1.1920x1080.jpg?t=1572437592>
+- **`[R874]`** You Must Build A Boat (steam) *(Screenshot provenance)* — <https://store.steampowered.com/app/290890/>
+- **`[R875]`** Zuma Deluxe (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3330/0000000520.1920x1080.jpg?t=1627918693>
+- **`[R876]`** Zuma Deluxe (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3330/0000000522.1920x1080.jpg?t=1627918693>
+- **`[R877]`** Zuma Deluxe (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3330/0000000524.1920x1080.jpg?t=1627918693>
+- **`[R878]`** Zuma Deluxe (steam) *(Screenshot provenance)* — <https://store.steampowered.com/app/3330/>
+- **`[R879]`** Zuma's Revenge! (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3620/ss_3ef4a405901f2bf26961889220d497e02696e743.1920x1080.jpg?t=1628007882>
+- **`[R880]`** Zuma's Revenge! (steam) *(Screenshot provenance)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3620/ss_e9f8428b0affd2c3f83996fe752dd4d56c3c3903.1920x1080.jpg?t=1628007882>
+- **`[R881]`** Zuma's Revenge! (steam) *(Screenshot provenance)* — <https://store.steampowered.com/app/3620/>
+
+[← Topic Index](../README.md) | [← Previous](./37_comparative_game_evaluation_scorecard.md)

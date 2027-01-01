@@ -112,6 +112,20 @@ GAME_TITLE_OVERRIDES: dict[str, str] = {
     "lumines": "Lumines: Puzzle Fusion",
     "you_must_build_a_boat": "You Must Build A Boat",
     "drop_duchy": "Drop Duchy",
+    "angry_birds": "Angry Birds",
+    "cut_the_rope": "Cut the Rope",
+    "world_of_goo": "World of Goo",
+    "unpacking": "Unpacking",
+    "knotwords": "Knotwords",
+    "hexcells": "Hexcells",
+    "wordle": "Wordle",
+    "sudoku": "Sudoku",
+    "nyt_pips": "NYT Pips",
+    "linkedin_queens": "LinkedIn Queens",
+    "linkedin_patches": "LinkedIn Patches",
+    "match_factory": "Match Factory!",
+    "color_block_jam": "Color Block Jam",
+    "pixel_flow": "Pixel Flow!",
 }
 
 

@@ -1,7 +1,7 @@
 # Monograph Prompt Archive — Casual & Arcade Action-Puzzle Games (1984–2026)
 
 > [!NOTE]
-> **Section 1 preserves the author's original verbatim prompt** (provided 2026-12-30). Section 2 records the four clarifying interview decisions, and Section 3 documents the finalized 32-chapter monograph specification.
+> **Section 1 preserves the author's original verbatim prompt** (provided 2026-12-30). Section 2 records the four clarifying interview decisions, Section 3 documents the initial 32-chapter monograph specification, and Section 4 records the 2027-01-01 expansion to 38 chapters.
 
 Use [genre_monograph.md](../../prompts/genre_monograph.md) and [new_chapter.md](../../prompts/new_chapter.md) alongside this archive when adding future chapters or interactive companions.
 
@@ -58,3 +58,19 @@ And you can ask me questions before you get started
   - **Part IV (Ch. 4–15, 12 Chapters):** "Juice" & audiovisual reward architecture · Board algorithms, RNG, solvability & DDA · Art styles, shape-color redundancy & colorblind UX · Platforms & touch/gamepad/mouse ergonomics · UI/HUD, zero-text onboarding & telemetry · 2D physics, async swipe state machines, bot solvers & 2026 AI governance · Meta-progression, roguelite hybrids & live-ops loops · Equal-weight dual-ecosystem monetization & unit economics · 5 contrasting product profiles · Execution playbooks (90-day vertical slices + soft-launch KPI gates) · Dual-track GTM, Steam Next Fest, VTuber virality & paid-UA creatives · 100-Point BARS comparative evaluation scorecard.
   - **Part V:** Executive synthesis, dual-track 25-point Senior PM greenlight rubric, gate-by-gate operationalization guide, and deduplicated master consolidated bibliography.
 - **Cross-Links:** General discovery, convention ROI, publisher contract waterfalls, pricing, and regional PPP mechanics cross-link to [The Indie Game Marketing, Conventions & Publishing Playbook](../indie-marketing-publishing/README.md); narrative deduction/mystery and point-and-click adventures cross-link to [Deduction & "Metroidbrainias"](../deduction-and-metroidbrainias/README.md) and [Point-and-Click Adventure Games](../point-and-click/README.md).
+
+## 4. Expansion Wave — Daily Ritual Suites, Touch-Physics Pioneers & Hybrid-Casual Buffer/Jam Boom (2027-01-01)
+
+Following author review asking whether *NYT Games*, *LinkedIn Games*, and broader casual puzzle genres (logic grids, daily word suites, touch-physics classics, and 2023–2026 hybrid-casual sorting/jam/conveyor hits) were under-represented, the monograph expanded from **32 to 38 chapters**:
+
+- **Part I (Ch. 1–2):** Widened historical lineage to include 19th-century print/*Le Siècle* (1892) & Nikoli logic roots, 2008–2013 touch-physics breakouts, 2021–2026 Daily Ritual Puzzle Suites, and the 2023–2026 Hybrid-Casual Sorting/Jam/Screw/Conveyor wave; expanded mechanical taxonomy with CSP/DLX unique-solution & daily-scarcity grammars plus holding-tray (`N=5`–`7`), spatial-unblock, and FIFO conveyor-queue grammars.
+- **Part II (Ch. 3):** Expanded survey from **48 to 64 landmark titles across 8 branches**, adding **Branch 7: Daily Ritual, Logic Grid & Word Suites** (8 titles) and **Branch 8: Touch-Physics, Card Hybrids, Sorting, Jam & Tray-Match** (8 titles).
+- **Part III (16 → 20 Case Studies, covering 23 surveyed entries):** Added 4 full 11-section case studies:
+  - `12_angry_birds_and_cut_the_rope.md` (*Case Study 9: Angry Birds (2009) & Cut the Rope (2010)* — widening Era 3 to `2009–2019`)
+  - `21_nyt_games_wordle_connections_pips.md` (*Case Study 18: The New York Times Games — Wordle, Connections, Strands & Pips (2021–2026)*)
+  - `22_linkedin_games_queens_tango_zip.md` (*Case Study 19: LinkedIn Games — Queens, Tango, Zip, Patches & Sumbreak (2024–2026)*)
+  - `23_match_factory_color_block_jam_and_pixel_flow.md` (*Case Study 20: Match Factory!, Color Block Jam, Screwdom & Pixel Flow! (2023–2026)*)
+- **Part IV (12 → 14 Chapters):** Added `35_daily_ritual_logic_grids_and_word_suites.md` (*Chapter 15*) and `36_sorting_jam_screw_tray_match_and_card_hybrids.md` (*Chapter 16*), and renumbered/expanded `37_comparative_game_evaluation_scorecard.md` (*Chapter 17*) from 16 to **20 calibrated benchmark case studies**.
+- **Part V (`38_synthesis_rubric_and_master_bibliography.md`):** Expanded synthesis to 8 structural laws, updated 25-point greenlight rubric references (`Ch. 15`–`Ch. 17`), and regenerated the deduplicated bibliography (**881 unique URLs**, including **109 YouTube URLs** and **147 screenshot provenance URLs**).
+- **Out-of-Repo Design Deliverable:** The author's separate 60-game / 6-bundle App Store & Google Play portfolio grouping brief was intentionally kept *outside* this academic repository so the monograph remains focused on objective historical, mechanical, and commercial research.
+

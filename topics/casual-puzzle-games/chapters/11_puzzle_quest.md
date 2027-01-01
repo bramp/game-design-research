@@ -1,4 +1,4 @@
-[← Topic Index](../README.md) | [← Previous](./10_peggle.md) | [Next →](./12_candy_crush_saga.md)
+[← Topic Index](../README.md) | [← Previous](./10_peggle.md) | [Next →](./12_angry_birds_and_cut_the_rope.md)
 
 # Case Study 8: Puzzle Quest: Challenge of the Warlords (2007)
 
@@ -202,4 +202,4 @@ In pure *Bejeweled*, swapping red vs. blue is cosmetically irrelevant. In *Puzzl
 17. YouTube — Nero Mystyra (2014). *Puzzle Quest [HD] Capture Ogre Mage*. [https://www.youtube.com/watch?v=X3Zk3TI9foo](https://www.youtube.com/watch?v=X3Zk3TI9foo)
 18. YouTube — Gaming Jay (2016). *Puzzle Quest: Challenge of the Warlords (PSP) - Episode 145*. [https://www.youtube.com/watch?v=WcvKLNfAYmY](https://www.youtube.com/watch?v=WcvKLNfAYmY)
 
-[← Topic Index](../README.md) | [← Previous](./10_peggle.md) | [Next →](./12_candy_crush_saga.md)
+[← Topic Index](../README.md) | [← Previous](./10_peggle.md) | [Next →](./12_angry_birds_and_cut_the_rope.md)

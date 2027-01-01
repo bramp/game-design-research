@@ -1,20 +1,20 @@
 [← Topic Index](../README.md) | [← Previous](./02_mechanics_taxonomy.md) | [Next →](./04_tetris.md)
 
-# Chapter 3: Critical Compendium of 48 Landmark Casual & Arcade Action-Puzzle Games (1984–2026)
+# Chapter 3: Critical Compendium of 64 Landmark Casual, Daily Ritual & Hybrid-Casual Puzzle Games (1984–2026)
 
-This chapter surveys forty-eight landmark titles spanning forty-two years of casual and arcade action-puzzle design, organized evenly across six evolutionary branches (eight games per branch). Rather than offering nostalgic capsule praise, every entry evaluates a game as a **shipped commercial and mechanical artifact**: what new rule or structural refinement it introduced, where contemporary critics praised or faulted its craft, how its platform and monetization model fit its core loop, and what commercial outcome—clearly labeled as *Disclosed Actual*, *Third-Party Estimate*, or *Unverified / Undisclosed*—resulted.
+This chapter surveys sixty-four landmark titles spanning over four decades of casual, arcade action-puzzle, daily ritual logic/word, and hybrid-casual design (rooted in nineteenth-century print precursors), organized evenly across eight evolutionary branches (eight games per branch). Rather than offering nostalgic capsule praise, every entry evaluates a game as a **shipped commercial and mechanical artifact**: what new rule or structural refinement it introduced, where contemporary critics praised or faulted its craft, how its platform and monetization model fit its core loop, and what commercial outcome—clearly labeled as *Disclosed Actual*, *Third-Party Estimate*, or *Unverified / Undisclosed*—resulted.
 
 ---
 
 ## Historiographical Methodology & Scope Notes
 
-Titles were selected using four inclusion gates: **(1) Mechanical Precedent** (introduced or codified a widely imitated generator, topology, verb, or cascade grammar), **(2) Critical Benchmark** (established an enduring quality floor across Metacritic/legacy press or specialist competitive communities), **(3) Commercial Inflection** (demonstrated a new business model, bundle vector, or viral discovery engine), or **(4) Cautionary Contrast** (exposed structural fragility, clone vulnerability, or monetization backlash).
+Titles were selected using four inclusion gates: **(1) Mechanical Precedent** (introduced or codified a widely imitated generator, topology, verb, CSP constraint, or buffer/cascade grammar), **(2) Critical Benchmark** (established an enduring quality floor across Metacritic/legacy press, awards, or specialist competitive communities), **(3) Commercial Inflection** (demonstrated a new business model, bundle vector, daily-subscription flywheel, or viral discovery engine), or **(4) Cautionary Contrast** (exposed structural fragility, clone vulnerability, or monetization backlash).
 
-**Deep-Dive Reconciliation:** Exactly **48 distinct titles** appear in the Master Comparative Matrix below (8 per branch). Of those 48, **31 non-deep-dive titles** receive standalone **Detailed Critical Capsules** in Section 3.2, while **17 titles** are expanded into full 5-to-6-page walkthrough-grounded chapters across **16 deep-dive files** (`./04_tetris.md` through `./19_peglin.md`, with *Threes!* and *2048* paired side-by-side inside `./13_threes_and_2048.md`) and receive concise **Cross-Referenced Synthesis Capsules** in Section 3.3. For excluded adjacent genres—narrative deduction, Sokoban/rule-mutation puzzles, and inventory graphic adventures—consult [Detective, Deduction & "Metroidbrainias"](../../deduction-and-metroidbrainias/README.md) and [Point-and-Click Adventure Games](../../point-and-click/README.md).
+**Deep-Dive Reconciliation:** Exactly **64 distinct titles/entries** appear in the Master Comparative Matrix below (8 per branch across Branches 1–8). Of those 64, **41 non-deep-dive entries** receive standalone **Detailed Critical Capsules** in Section 3.2, while **23 entries** are expanded into full 5-to-6-page walkthrough-grounded chapters across **20 deep-dive files** (`./04_tetris.md` through `./23_match_factory_color_block_jam_and_pixel_flow.md`, with *Angry Birds*/*Cut the Rope*, *Threes!*/*2048*, *Match Factory!*/*Water & Hexa Sort*, and *Color Block Jam*/*Screwdom*/*Pixel Flow!* mapped inside paired/comparative case studies) and receive concise **Cross-Referenced Synthesis Capsules** in Section 3.3. For excluded adjacent genres—narrative deduction, Sokoban/rule-mutation puzzles, and inventory graphic adventures—consult [Detective, Deduction & "Metroidbrainias"](../../deduction-and-metroidbrainias/README.md) and [Point-and-Click Adventure Games](../../point-and-click/README.md).
 
 ---
 
-## Six-Branch Evolutionary Architecture
+## Eight-Branch Evolutionary Architecture
 
 ```mermaid
 flowchart TD
@@ -41,66 +41,90 @@ flowchart TD
     B6["Branch 6: Cozy Placement, Minimalist Flow & Board Hybrids (8)"] --> B6a["Hexic HD (2005) / Picross DS & S (2007/2017) / Flow Free (2012)"]
     B6a --> B6b["Mini Metro (2015) / Islanders (2019)"]
     B6b --> B6c["Dorfromantik (2021/2022) / A Little to the Left (2022) / Drop Duchy (2025)"]
+
+    B7["Branch 7: Daily Ritual, Logic Grid & Word Suites (8)"] --> B7a["Sudoku (1979/2004) / Nonograms & Shikaku (1987/1989) / Hexcells (2013)"]
+    B7a --> B7b["SpellTower & Knotwords (2011/2022) / Wordscapes (2017)"]
+    B7b --> B7c["Wordle & NYT Games (2021-2026) / Puzzmo (2023) / LinkedIn Games (2024)"]
+
+    B8["Branch 8: Touch-Physics, Card Hybrids, Sorting & Jam (8)"] --> B8a["World of Goo (2008) / Angry Birds (2009) / Cut the Rope (2010)"]
+    B8a --> B8b["Where's My Water? (2011) / Solitaire Grand Harvest (2017) / Unpacking (2021)"]
+    B8b --> B8c["Match Factory! & Sort (2020-2025) / Color Block Jam, Screwdom & Pixel Flow!"]
 ```
 
 ---
 
-## 3.1 Master Comparative Matrix (All 48 Surveyed Titles)
+## 3.1 Master Comparative Matrix (All 64 Surveyed Titles)
 
 | # | Title | Year | Developer / Creator | Branch | Core Mechanical Twist | Critic Consensus | Primary Platform / Business Model |
 | ---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | *Tetris* → [Ch. 4](./04_tetris.md) | 1984 / 1989 | Alexey Pajitnov / Nintendo | B1 | 7 tetrominoes packed in 10×20 well; 7-bag SRS later | Universal classic; industry canon | Minicomputer / Game Boy pack-in / multi-platform |
+| 1 | *Tetris* → [CS 1](./04_tetris.md) | 1984 / 1989 | Alexey Pajitnov / Nintendo | B1 | 7 tetrominoes packed in 10×20 well; 7-bag SRS later | Universal classic; industry canon | Minicomputer / Game Boy pack-in / multi-platform |
 | 2 | *Columns* | 1990 | Jay Geertsen / Sega | B1 | Cycle colors inside 3×1 stack; diagonal 3-matches | Warm retro arcade praise; tougher curves | Arcade / Genesis / Game Gear · Premium |
 | 3 | *Dr. Mario* | 1990 | Nintendo R&D1 | B1 | Pre-seeded virus clearing with dual-color capsules | Generally positive; Game Boy contrast gripe | NES / Game Boy · Premium (\$49.99 era) |
-| 4 | *Puyo Puyo / Puyo Puyo Tsu* → [Ch. 5](./05_puyo_puyo_tsu.md) | 1991 / 1994 | Compile | B1 | 4-way blob chains + *sōsai* garbage offsetting | Japan's enduring arcade puzzle gold standard | Arcade / Consoles · Coin-op / Premium |
+| 4 | *Puyo Puyo / Puyo Puyo Tsu* → [CS 2](./05_puyo_puyo_tsu.md) | 1991 / 1994 | Compile | B1 | 4-way blob chains + *sōsai* garbage offsetting | Japan's enduring arcade puzzle gold standard | Arcade / Consoles · Coin-op / Premium |
 | 5 | *Super Puzzle Fighter II Turbo* | 1996 | Capcom | B1 | Delayed Crash-Gem triggers & giant Power Gems | 83 Metascore (22 reviews) | Arcade / PS1 / Dreamcast / XBLA · Premium |
-| 6 | *Lumines* → [Ch. 9](./09_lumines.md) | 2004 / 2018 | Q Entertainment | B1 | Beat-synced sweeping Time Line clearing 2×2 blocks | 89 Metascore; 2005 PSP GotY | PSP / Remastered multi-platform · Premium |
+| 6 | *Lumines* → [CS 6](./09_lumines.md) | 2004 / 2018 | Q Entertainment | B1 | Beat-synced sweeping Time Line clearing 2×2 blocks | 89 Metascore; 2005 PSP GotY | PSP / Remastered multi-platform · Premium |
 | 7 | *Meteos* | 2005 | Q Entertainment / Sakurai | B1 | Vertical stylus swaps launch burning block rockets | 88 Metascore (49 reviews) | Nintendo DS · Premium handheld |
-| 8 | *Tetris Effect: Connected* → [Ch. 14](./14_tetris_effect.md) | 2018 / 2020 | Monstars / Resonair / Enhance | B1 | Audio-reactive Zone mechanic + 3v1 Boss co-op | 88 Metascore (25 reviews) | PS4 / VR / PC / Switch · Premium |
+| 8 | *Tetris Effect: Connected* → [CS 12](./15_tetris_effect.md) | 2018 / 2020 | Monstars / Resonair / Enhance | B1 | Audio-reactive Zone mechanic + 3v1 Boss co-op | 88 Metascore (25 reviews) | PS4 / VR / PC / Switch · Premium |
 | 9 | *SameGame* | 1985 | Kuniaki Moribe | B2 | Click connected 2+ groups; column collapse left | Cult classic; ancestor of Tap-Blast | Fujitsu FM-8/7 / PC freeware / ports |
 | 10 | *Shariki* | 1994 | Eugene Alemzhin | B2 | Earliest 8×8 adjacent-swap match-3 MS-DOS game | Retro historical milestone | MS-DOS · Freeware / shareware |
 | 11 | *Panel de Pon / Tetris Attack* | 1995 | Intelligent Systems | B2 | Rising floor stack + mid-cascade Active Chains | Acclaimed Nintendo cult competitive hit | Super Famicom / SNES · Premium |
-| 12 | *Bejeweled* series → [Ch. 7](./07_bejeweled.md) | 2001–2010 | PopCap Games | B2 | Pruned 8×8 swap-3; shape-color cues; Zen/Blitz modes | 82 Metascore (*Bejeweled 3*) | Web / PC Deluxe (\$19.99) → F2P mobile |
+| 12 | *Bejeweled* series → [CS 4](./07_bejeweled.md) | 2001–2010 | PopCap Games | B2 | Pruned 8×8 swap-3; shape-color cues; Zen/Blitz modes | 82 Metascore (*Bejeweled 3*) | Web / PC Deluxe (\$19.99) → F2P mobile |
 | 13 | *Chuzzle* | 2005 | Raptisoft / PopCap | B2 | 6×6 wrap-around row/col slide + board Locks | PCMag 4/5; PG 9/10 & IGN 7.9 (Java) | PC / Mac / Java ME / iOS · Premium → F2P seq. |
-| 14 | *Puzzle Quest* → [Ch. 11](./11_puzzle_quest.md) | 2007 | Infinite Interactive | B2 | Match-3 combat fueling mana, spells, loot & quests | 87 Metascore (X360); 82 (DS); 84 (PSP) | DS / PSP / XBLA / Switch · Premium |
+| 14 | *Puzzle Quest* → [CS 8](./11_puzzle_quest.md) | 2007 | Infinite Interactive | B2 | Match-3 combat fueling mana, spells, loot & quests | 87 Metascore (X360); 82 (DS); 84 (PSP) | DS / PSP / XBLA / Switch · Premium |
 | 15 | *10000000 / You Must Build a Boat* | 2012 / 2015 | EightyEight Games | B2 | Row-slide Match-3 pacing an endless-runner RPG | 78 Metascore (*10000000*); *YMBAB* praised | iOS / Android / Steam · Premium indie |
-| 16 | *Grindstone* → [Ch. 15](./15_grindstone.md) | 2019 / 2020 | Capybara Games | B2 | Free-path monster-slashing chains + greedy exit door | 87 Metascore (Switch / Apple Arcade) | Apple Arcade / Switch / PC · Sub / Premium |
-| 17 | *Puzzle Bobble / Bust-a-Move* → [Ch. 6](./06_puzzle_bobble.md) | 1994 | Taito | B3 | Wall-bank polar cannon onto hex bubble ceiling | Arcade landmark; beloved local versus | Neo Geo / Consoles · Coin-op / Premium |
+| 16 | *Grindstone* → [CS 13](./16_grindstone.md) | 2019 / 2020 | Capybara Games | B2 | Free-path monster-slashing chains + greedy exit door | 87 Metascore (Switch / Apple Arcade) | Apple Arcade / Switch / PC · Sub / Premium |
+| 17 | *Puzzle Bobble / Bust-a-Move* → [CS 3](./06_puzzle_bobble.md) | 1994 | Taito | B3 | Wall-bank polar cannon onto hex bubble ceiling | Arcade landmark; beloved local versus | Neo Geo / Consoles · Coin-op / Premium |
 | 18 | *Snood* | 1996 | Dave Dobson | B3 | Untimed desktop shareware hex bubble shooter | Fond cult classic; rough homebrew visuals | Mac / PC shareware · Shareware fee |
 | 19 | *Magical Drop III* | 1997 | Data East | B3 | Grab & toss entire columns at frantic arcade tempo | Praised intensity; harsh garbage spikes | Neo Geo / Saturn / PS1 · Coin-op / Premium |
-| 20 | *Zuma* → [Ch. 8](./08_zuma.md) | 2003 / 2009 | PopCap Games | B3 | 360° frog launcher firing at advancing spline chain | 77 Metascore (16 reviews, *Deluxe*) | Web / PC Deluxe / XBLA · Premium |
+| 20 | *Zuma* → [CS 5](./08_zuma.md) | 2003 / 2009 | PopCap Games | B3 | 360° frog launcher firing at advancing spline chain | 77 Metascore (16 reviews, *Deluxe*) | Web / PC Deluxe / XBLA · Premium |
 | 21 | *Luxor* | 2005 | MumboJumbo | B3 | Horizontal sliding shooter below winding track | Solid commercial popper; derivative critique | PC casual portals / mobile · Premium |
-| 22 | *Peggle* → [Ch. 10](./10_peggle.md) | 2007 / 2008 | PopCap Games | B3 | Pachinko ball drop + slow-mo *Ode to Joy* Fever | 89 Metascore (32 reviews) | PC / XBLA / DS / iOS · Premium |
-| 23 | *Peglin* → [Ch. 19](./19_peglin.md) | 2022 / 2024 | Red Nexus Games | B3 | *Peggle* physics combat + *Slay the Spire* orb deck | 76 Metascore (8 reviews) | Steam / Switch / Mobile · Premium (\$19.99) |
+| 22 | *Peggle* → [CS 7](./10_peggle.md) | 2007 / 2008 | PopCap Games | B3 | Pachinko ball drop + slow-mo *Ode to Joy* Fever | 89 Metascore (32 reviews) | PC / XBLA / DS / iOS · Premium |
+| 23 | *Peglin* → [CS 17](./20_peglin.md) | 2022 / 2024 | Red Nexus Games | B3 | *Peggle* physics combat + *Slay the Spire* orb deck | 76 Metascore (8 reviews) | Steam / Switch / Mobile · Premium (\$19.99) |
 | 24 | *Ballionaire* | 2024 | newobject / Raw Fury | B3 | Pachinko "autobonker" economic trigger synergies | 76 Metascore (9 reviews); 70% OpenCritic | Steam / PC · Premium indie |
 | 25 | *Drop7* | 2009 | Area/Code (Frank Lantz) | B4 | Disc numbers clear when matching row/column length | Acclaimed minimalist iPhone masterpiece | iOS / Android · Paid → F2P |
 | 26 | *Triple Town* | 2010 | Spry Fox | B4 | Static-grid merge-3 evolution (`Grass → Castle`) | Strongly positive; freemium turn criticism | Facebook / iOS / Android / PC · Freemium |
 | 27 | *Puzzle & Dragons* | 2012 | GungHo | B4 | Free-path timed orb drag powering gacha RPG teams | Praised depth; polarizing gacha monetization | iOS / Android · F2P Gacha |
-| 28 | *Threes!* → [Ch. 13](./13_threes_and_2048.md) | 2014 | Sirvo | B4 | 4×4 single-step slide; `1+2=3` balanced deck | 92 Metascore (Universal Acclaim) | iOS / Android / Xbox One · Premium |
-| 29 | *2048* → [Ch. 13](./13_threes_and_2048.md) | 2014 | Gabriele Cirulli | B4 | Open-source full-row slide doubling powers of 2 | Viral phenomenon; shallower clone critique | Web / GitHub / Mobile · Free open source |
+| 28 | *Threes!* → [CS 11](./14_threes_and_2048.md) | 2014 | Sirvo | B4 | 4×4 single-step slide; `1+2=3` balanced deck | 92 Metascore (Universal Acclaim) | iOS / Android / Xbox One · Premium |
+| 29 | *2048* → [CS 11](./14_threes_and_2048.md) | 2014 | Gabriele Cirulli | B4 | Open-source full-row slide doubling powers of 2 | Viral phenomenon; shallower clone critique | Web / GitHub / Mobile · Free open source |
 | 30 | *Merge Dragons!* | 2017 | Gram Games / Zynga | B4 | Camp-based merge-3/merge-5 efficiency bonus | Warm core loop; aggressive IAP clutter | iOS / Android · F2P Live-Ops |
 | 31 | *Merge Mansion* | 2020 | Metacore | B4 | Generator-driven merge-2 board + mystery renovation | Engaging habit loop; energy bottlenecks | iOS / Android · F2P Live-Ops |
-| 32 | *Suika Game* → [Ch. 18](./18_suika_game.md) | 2021 / 2023 | Aladdin X | B4 | 2D rigid-body rolling fruit container merge | Praised charm; Nintendo Life 7/10; TA 4/5 | Switch / Mobile / PC · Micro-premium (~ \$2.99) |
+| 32 | *Suika Game* → [CS 16](./19_suika_game.md) | 2021 / 2023 | Aladdin X | B4 | 2D rigid-body rolling fruit container merge | Praised charm; Nintendo Life 7/10; TA 4/5 | Switch / Mobile / PC · Micro-premium (~ \$2.99) |
 | 33 | *Diamond Dash* | 2011 | Wooga | B5 | 60-second Facebook social *SameGame* blitz | Punchy viral hit; aggressive energy/timers | Facebook / iOS / Android · F2P Social |
-| 34 | *Candy Crush Saga* → [Ch. 12](./12_candy_crush_saga.md) | 2012 | King | B5 | Move-limited objective levels + Saga map + 5 lives | Widely praised craft; monetization scrutiny | Facebook / iOS / Android · F2P IAP |
+| 34 | *Candy Crush Saga* → [CS 10](./13_candy_crush_saga.md) | 2012 | King | B5 | Move-limited objective levels + Saga map + 5 lives | Widely praised craft; monetization scrutiny | Facebook / iOS / Android · F2P IAP |
 | 35 | *Two Dots* | 2014 | Playdots | B5 | Line-connect dots + loop-clear-all-color mechanic | 79 Metascore (9 reviews) | iOS / Android · F2P IAP |
 | 36 | *Gardenscapes* | 2016 | Playrix | B5 | Match-3 stars funding Austin's garden restoration | Solid polish; deceptive-ad regulatory criticism | iOS / Android · F2P Live-Ops |
 | 37 | *Toon Blast* | 2017 | Peak Games / Zynga | B5 | 1-tap cluster blast + hyper-juicy combo merging | Strong craft praise; steep late-level walls | iOS / Android · F2P Live-Ops |
 | 38 | *Homescapes* | 2017 | Playrix | B5 | Interior mansion renovation + faster match tuning | High retention; polarizing fake-ad backlash | iOS / Android · F2P Live-Ops |
-| 39 | *Royal Match* → [Ch. 16](./16_royal_match.md) | 2021 | Dream Games | B5 | Fast cascades, Super Light Ball, 2021–26 no-ad ethos | Praised polish; May 2026 ad rollout debate | iOS / Android · F2P IAP (→ Blended 2026) |
+| 39 | *Royal Match* → [CS 14](./17_royal_match.md) | 2021 | Dream Games | B5 | Fast cascades, Super Light Ball, 2021–26 no-ad ethos | Praised polish; May 2026 ad rollout debate | iOS / Android · F2P IAP (→ Blended 2026) |
 | 40 | *Block Blast!* | 2022 | Hungry Studio | B5 | Offline 8×8 drag-place 3-polyomino tray + combos | Widely praised chill flow; ad frequency gripe | iOS / Android · Pure IAA F2P |
 | 41 | *Hexic HD* | 2005 | Carbonated / Pajitnov | B6 | Rotating 3-hex clusters to build Starflowers/Pearls | Warmly received free Xbox 360 pack-in | Xbox 360 XBLA / MSN · Pack-in / Free |
 | 42 | *Picross DS / Picross S* | 2007 / 2017 | Jupiter Corporation | B6 | Stylus/Joy-Con nonograms + Mega Picross / Rewind | Dependable critical favorite for logic fans | Nintendo DS / Switch · Premium (\$10–\$20) |
 | 43 | *Flow Free* | 2012 | Big Duck Games | B6 | One-finger Numberlink color-pipe coverage grid | Beloved minimalist evergreen time-killer | iOS / Android · F2P IAA + Level Packs |
 | 44 | *Mini Metro* | 2015 | Dinosaur Polo Club | B6 | Beck-diagram transit routing under rising spawn load | 89 Metascore (iOS); 77 (PC/All) | Steam / iOS / Android / Switch · Premium |
 | 45 | *Islanders* | 2019 | Grizzly Games | B6 | Untimed 3D island city-synergy scoring drafts | 82 Metascore (7 reviews) | Steam / Switch / Consoles · Micro-premium |
-| 46 | *Dorfromantik* → [Ch. 17](./17_dorfromantik.md) | 2021 / 2022 | Toukana Interactive | B6 | Hex landscape edge-matching + quest stack refills | 84 Metascore (80 PC, 18 reviews) | Steam / Switch / Consoles · Premium |
+| 46 | *Dorfromantik* → [CS 15](./18_dorfromantik.md) | 2021 / 2022 | Toukana Interactive | B6 | Hex landscape edge-matching + quest stack refills | 84 Metascore (80 PC, 18 reviews) | Steam / Switch / Consoles · Premium |
 | 47 | *A Little to the Left* | 2022 | Max Inferno / Secret Mode | B6 | Everyday household tidying + Daily Tidy + cat | 75 Metascore (PC/NS); 76 (PS5) | Steam / Switch / Consoles · Premium + DLC |
 | 48 | *Drop Duchy* | 2025 | Sleepy Mill Studio | B6 | Falling polyominoes + terrain adjacency + 110+ cards | 83 Metascore (16 reviews); 90% Steam pos. | Steam / Consoles · Premium roguelite |
+| 49 | *Sudoku* (*Number Place*) | 1979 / 2004 | Howard Garns / Nikoli / Wayne Gould | B7 | 9×9 Latin square + 3×3 sub-box uniqueness CSP | Cultural logic staple; global print canon | Print / Web / Mobile · Syndicated / F2P IAA |
+| 50 | *Nonograms / Shikaku* (*Mario's Picross*) | 1987 / 1989 / 1995 | Non Ishida, Tetsuya Nishio / Yoshinao Anpuku | B7 | Run-length pixel logic & NP-complete area boxes | Enduring paper-to-digital deduction pillars | Print / Game Boy / Web · Premium / Apps |
+| 51 | *Wordle & NYT Games Suite* → [CS 18](./21_nyt_games_wordle_connections_pips.md) | 2021–2026 | Josh Wardle / *The New York Times* | B7 | 1/day shared seed, emoji grid, *Connections*, *Strands*, *Pips* | Phenomenon; 11B+ annual puzzles solved | Web / Mobile App · Free + Subscription |
+| 52 | *LinkedIn Games Suite* → [CS 19](./22_linkedin_games_queens_tango_zip.md) | 2024–2026 | LinkedIn | B7 | *Queens*, *Tango*, *Zip*, *Patches*, *Sumbreak* + time ranks | High B2B stickiness; 2 streak freezes/wk | Web / LinkedIn App · Free B2B Retention |
+| 53 | *SpellTower & Knotwords* | 2011 / 2022 | Zach Gage / Jack Schlesinger | B7 | Word-falling tower + clue-free anagram crossword CSP | 84 Metascore (*SpellTower*); 2023 ADA finalist | iOS / Android / Steam · Premium / Sub |
+| 54 | *Wordscapes* | 2017 | PeopleFun | B7 | Circular swipe letter wheel filling crossword grids | Durable category leader; light core depth | iOS / Android · Hybrid IAP + IAA |
+| 55 | *Puzzmo* | 2023–2026 | Zach Gage & Orta Therox / Hearst | B7 | Modern social newspaper page (*Pile-Up Poker*, *Ribbit*) | Praised ethical anti-grind daily framing | Web / iPhone / Syndicated · Free + Sub |
+| 56 | *Hexcells* trilogy | 2013–2014 | Matthew Brown | B7 | Zero-guess hexagonal *Minesweeper* + line/contiguity clues | Revered by logic purists (Kotaku/RPS praise) | PC / Mac / Linux · Micro-premium (\$3–\$9) |
+| 57 | *World of Goo* | 2008 | 2D Boy (Gabler & Carmel) | B8 | Elastic spring-truss bridge physics + excess-goo tower | 90 PC / 94 Wii / 96 iOS Metascore | WiiWare / PC / iOS / Switch · Premium |
+| 58 | *Angry Birds* → [CS 9](./12_angry_birds_and_cut_the_rope.md) | 2009 | Rovio / Chillingo | B8 | One-finger slingshot demolition + 3-star scoring | Iconic touch classic; franchise saturation | iOS / Android / Multi · \$0.99 → F2P |
+| 59 | *Cut the Rope* → [CS 9](./12_angry_birds_and_cut_the_rope.md) | 2010 | ZeptoLab / Chillingo | B8 | Multi-rope pendulum slicing + air cushions/bubbles | 93 Metascore (14 reviews); BAFTA Handheld | iOS / Android / Web · \$0.99 → F2P |
+| 60 | *Where's My Water?* | 2011 | Creature Feep / Disney Mobile | B8 | Multi-touch dirt-carving fluid/steam/ooze routing | 2012 Apple Design Award; charm praise | iOS / Android / Windows · \$0.99 → F2P |
+| 61 | *Solitaire Grand Harvest* | 2017 | Supertreat / Playtika | B8 | TriPeaks card streaks + casino economy + farm meta | Massive LTV; aggressive coin-sink friction | iOS / Android · F2P Casino-Casual IAP |
+| 62 | *Unpacking* | 2021 | Witch Beam / Humble Games | B8 | Wordless isometric pixel-art domestic packing story | 86 Metascore; 2× 2022 BAFTA winner | Steam / Switch / Consoles / Mobile · Premium |
+| 63 | *Match Factory! & Water/Hexa Sort* → [CS 20](./23_match_factory_color_block_jam_and_pixel_flow.md) | 2020–2025 | Peak / IEC Global / Lion Studios | B8 | `N=7` 3D tray-match; LIFO tube sort; hex stack cascades | Strong tactile flow; late pinch/ad scrutiny | iOS / Android · Hybrid IAP+IAA / IAA |
+| 64 | *Color Block Jam, Screwdom & Pixel Flow!* → [CS 20](./23_match_factory_color_block_jam_and_pixel_flow.md) | 2024–2026 | Rollic/Gybe, iKame/Zego, Loom Games | B8 | Timed unblock exits; 3D screw holes; FIFO conveyor queue | Breakout 2025–26 craft; fast clone waves | iOS / Android · Hybrid IAP+IAA |
 
 ---
 
-## 3.2 Detailed Critical Capsules (31 Standalone Survey Titles)
+## 3.2 Detailed Critical Capsules (41 Standalone Survey Titles)
 
 ### Branch 1: Falling-Block, Well-Packing & Synesthetic Cascades
 
@@ -312,11 +336,93 @@ flowchart TD
 - **Critics' Cons:** *Irish Independent* flagged thin mid-game tutorialization for `faith` and perk interactions, while Steam players noted unlockable cards can dilute decks without banish toggles ([Metacritic, 2026k](https://www.metacritic.com/game/drop-duchy-complete-edition/)).
 - **Commercial Notes:** Breakout 2025 indie hybrid expanding with DLC factions (*The Tribe*, *The North*) and a 2026 *Complete Edition*.
 
+### Branch 7: Daily Ritual, Logic Grid & Word Suites
+
+#### #49 *Sudoku* (*Number Place*, 1979 / 2004) — Howard Garns / Nikoli / Wayne Gould
+- **New Mechanism:** Combined **9×9 Latin-square row/column uniqueness** with nine 3×3 sub-boxes so every digit `1–9` appears exactly once per constraint group—yielding `6.67 × 10^21` valid completed grids ([Fassor, 2026](https://www.fassor.com/sudoku/history/); [Sudoku Royale, 2026](https://www.sudoku-royale.com/resources/history-of-sudoku)). Evolved from 1892 French newspaper magic squares (*Le Siècle*), published as *Number Place* in May 1979, named *Sudoku* by Nikoli's Maki Kaji in April 1984, and computerized for *The Times* by Wayne Gould on November 12, 2004 ([Go Magic, 2026](https://gomagic.org/games/sudoku/)).
+- **Critics' Pros:** Universal language-free accessibility, zero guesswork on proper unique-solution grids, and infinite variant adaptability (*Killer*, *Greater-Than*, *Mini 6×6*).
+- **Critics' Cons:** Poorly generated mobile/print grids allow multiple solutions or demand tedious bifurcation guessing; bare grid aesthetics lack tactile "juice" without coaching UI (compare Zach Gage's *Good Sudoku*).
+- **Commercial Notes:** Global public-domain-style rule set powering billions of print pages, newspaper syndication, and *Apple News+* / *NYT Games* / *LinkedIn* subscription suites.
+
+![Comparison Greater-Than Sudoku 9x9 variant grid showing unsolved inequalities on left and completed solution on right](../screenshots/sudoku_wiki_01.png)
+*Diagram of a **Greater-Than (Comparison) Sudoku** variant (`unsolved → solved`) demonstrating how constraint-satisfaction designers layer new rules atop classic 9×9 Latin-square grids: `<` and `>` chevrons between adjacent cells replace given starting digits entirely, forcing relative-order deduction alongside row, column, and 3×3 box uniqueness.*
+
+#### #50 *Nonograms / Shikaku* (*Mario's Picross*, 1987 / 1989 / 1995) — Non Ishida, Tetsuya Nishio / Yoshinao Anpuku
+- **New Mechanism:** Paired two foundational Japanese paper-logic grammars that directly feed modern digital puzzle suites: **Nonograms** (independently invented in 1987 by Non Ishida and Tetsuya Nishio, encoding pixel art via row/column run-length clues) ([Wikipedia, 2026ah](https://en.wikipedia.org/wiki/Nonogram); [Conceptis Puzzles, 2026](https://www.conceptispuzzles.com/index.aspx?uri=puzzle/pic-a-pix/history)) and **Shikaku** (invented by Kyoto University math student Yoshinao Anpuku in *Nikoli* vol. 27, 1989; **NP-complete** rectangular area partitioning) ([Wikipedia, 2026ai](https://en.wikipedia.org/wiki/Shikaku)). *Shikaku* directly prefigures *LinkedIn*'s *Patches* (2026), while *Mario's Picross* (Game Boy, March 1995) launched Jupiter's digital legacy (see #42 *Picross DS / Picross S*).
+- **Critics' Pros:** Deeply gratifying visual reveal (*Nonograms*) or geometric factoring elegance (*Shikaku*), requiring zero language fluency and rewarding pure deductive patience.
+- **Critics' Cons:** Large Nonograms suffer painful pixel mis-taps on small screens without magnification or error-rewind safeguards; early *Mario's Picross* penalized single mistakes with harsh time deductions.
+- **Commercial Notes:** Evergreen print-to-digital pillar spanning weekly broadsheets, Nintendo handhelds, and F2P/premium mobile collections.
+
+#### #53 *SpellTower* (2011) & *Knotwords* (2022) — Zach Gage / Jack Schlesinger
+- **New Mechanism:** Across a decade of iOS craft, Zach Gage pushed word games beyond Scrabble clones: ***SpellTower*** (2011) fused **rising-well *Tetris* pressure with Boggle-style adjacent letter tracing**, wiping entire rows for long words and punishing stranded vowels ([Metacritic, 2026l](https://www.metacritic.com/game/spelltower/)). ***Knotwords*** (April 2022, with Jack Schlesinger) eliminated trivia clues altogether, turning **crossword grids into pure anagram-CSP regions** where every outlined polyomino lists its exact unordered letter pool ([Apple Newsroom, 2023](https://www.apple.com/newsroom/2023/06/apple-announces-winners-of-the-2023-apple-design-awards/)).
+- **Critics' Pros:** ***SpellTower*** holds an **84 Metascore** (11 reviews) ([Metacritic, 2026l](https://www.metacritic.com/game/spelltower/)); ***Knotwords*** earned **2023 Apple Design Award *finalist* honors in Delight and Fun** ([Apple Newsroom, 2023](https://www.apple.com/newsroom/2023/06/apple-announces-winners-of-the-2023-apple-design-awards/)), lauded by critics for pairing *Wordle*-grade daily accessibility with deeper overlapping logic ([Metacritic, 2026m](https://www.metacritic.com/game/knotwords/critic-reviews/)).
+- **Critics' Cons:** *SpellTower*'s harsh dictionary omissions and abrupt endgames frustrate casual spellers; *Knotwords*' lack of semantic clues demands high orthographic patience on large grids.
+- **Commercial Notes:** Anchor titles in Gage's indie portfolio (15M+ combined app installs reported historically) before feeding into *Puzzmo* (#55).
+
+![Knotwords Classic Apr 17 2022 crossword-anagram logic grid showing region letter pools, wavy green error highlight, and Hint button](../screenshots/knotwords_02.jpg)
+*PC/Steam capture of **Knotwords** (`Classic — Apr. 17 2022`). Each outlined region embeds its tiny unordered letter bank in the top-left corner (`TSSI`, `IPOBL`, `CCAS`, `ASFT`, `TEASR`, etc.); completed intersections read `SCATS`, `PROPOSAL`, `MANAGING`, `STANDOFF`, `HEALTH`, and `BOTHERED`. A wavy green underline flags the invalid entry `TOOELS` (with `Hint (+3:00)` and a muted lavender keyboard at bottom right), illustrating how clue-free word CSP eliminates trivia bias.*
+
+#### #54 *Wordscapes* (2017) — PeopleFun
+- **New Mechanism:** Distilled word-finding into a **one-thumb circular letter-wheel swipe** feeding a compact crossword grid—paired with serene nature photography, bonus-word coin jars, and zero timers ([Wikipedia, 2026aj](https://en.wikipedia.org/wiki/Wordscapes)).
+- **Critics' Pros:** Instantaneous intuitive onboarding, relaxing low-stress progression across thousands of levels, and extraordinary demographic breadth among older mobile players.
+- **Critics' Cons:** Repetitive anagram recycling once players advance hundreds of stages; mid-tier ad frequency and repetitive dictionary exclusions draw player fatigue critiques.
+- **Commercial Notes:** **Third-Party Estimate (AppMagic / Sensor Tower):** Crossed **\$216M lifetime IAP by mid-2022** (~88% US share; steady ~\$5M/mo at peak) ([Ludocious, 2022](https://ludocious.com/index.php?p=blog&u=naav-worldscapes)), still generating roughly **\$517K/week in US revenue** in late Q4 2025 ([Raviosoft, 2026](https://www.raviosoft.com/post/wordscapes-vs-reveal-it-which-one-is-for-you))—a decade-long mobile evergreen.
+
+![Official Apple App Store listing screenshot of Wordscapes level WARM 12 showing crossword blanks and purple circular CALM letter wheel](../screenshots/wordscapes_appstore_02.png)
+*Official Apple App Store listing frame for **Wordscapes** (`WARM 12` — **note:** App Store marketing screenshot, not raw Android or emulator capture). Above a sunset cliffside photo sit blank crossword intersections; below, a translucent circular wheel links `C → A → L → M` in violet with a `CALM` preview pill, shuffle toggle left, `50`-coin lightbulb hint right, and `175`-coin wallet bottom right.*
+
+#### #55 *Puzzmo* (2023–2026) — Zach Gage & Orta Therox / Hearst Newspapers
+- **New Mechanism:** Reimagined the classic **daily newspaper games page as a modern, social-first web and iOS suite** (launched October 19, 2023), uniting re-engineered classics (*Cross|word*, *SpellTower*, *Typeshift*, *Really Bad Chess*) with daily-capped originals like ***Pile-Up Poker*** (limited to 5 hands/day) and *Ribbit* (2026) plus club leaderboards ([Puzzmo, 2026](https://www.puzzmo.com/+/tjnews/jubilee); [Game Developer, 2024](https://www.gamedeveloper.com/design/the-rise-of-newspaper-games)).
+- **Critics' Pros:** Praised by press and indie designers as a warm, community-minded counterpoint to *NYT Games*—explicitly rejecting addictive infinite grind in favor of curated daily stops and collaborative solving tools.
+- **Critics' Cons:** Smaller cultural mindshare than *NYT Games*' *Wordle*/*Connections* monolith; paywalling archives and ad-free play sparks routine comparison against free web clones.
+- **Commercial Notes:** **Acquired by Hearst Newspapers in December 2023** (terms undisclosed); syndicated across Canadian Postmedia papers, Yahoo, and AP News Games by 2026 ([Puzzmo, 2026](https://www.puzzmo.com/+/tjnews/jubilee)).
+
+#### #56 *Hexcells* Trilogy (2013–2014) — Matthew Brown
+- **New Mechanism:** Rebuilt *Minesweeper* on curated **hexagonal lattices with 100% deterministic, zero-guess solvability**, adding **line-axis mine totals** and **contiguity brackets** (`{n}` contiguous vs. `-n-` separated) across *Hexcells* (Sept 2013), *Plus* (Feb 2014), and *Infinite* (Sept 2014, adding an endless generator) ([Kotaku, 2026](https://kotaku.com/hexcells-logic-puzzle-game-matthew-brown-best-ever-steam-2000717605)).
+- **Critics' Pros:** Widely celebrated by PC puzzle critics (*Kotaku*, *Rock Paper Shotgun*) as the pinnacle of minimalist numeric deduction—praised for witty hand-crafted teaching curves, serene ambient audio, and ultra-high value (entire trilogy ~ \$9).
+- **Critics' Cons:** Austere geometric presentation offers zero narrative or tactile spectacle for mass audiences; the base game's brevity leaves veterans rushing straight to *Plus* and *Infinite*.
+- **Commercial Notes:** Durable Steam micro-indie sleeper sustaining a decade-long cult following and spawning *SquareCells* and *CrossCells*.
+
+### Branch 8: Touch-Physics, Card Hybrids, Sorting, Jam & Tray-Match
+
+#### #57 *World of Goo* (2008) — 2D Boy (Kyle Gabler & Ron Carmel)
+- **New Mechanism:** Turned **real-time elastic spring-mass truss construction** into tactile physics puzzle art: players drag living googly-eyed Goo Balls to erect bridges, towers, and counterweights reaching an exit pipe—banking surplus balls toward the online *World of Goo Corporation* tallest-tower leaderboard ([Wikipedia, 2026ak](https://nl.wikipedia.org/wiki/World_of_Goo)).
+- **Critics' Pros:** **90 PC / 94 Wii / 96 iOS Metascore** (*Universal Acclaim*) ([Wikipedia, 2026ak](https://nl.wikipedia.org/wiki/World_of_Goo)); hailed as a defining pillar of the 2008 indie breakout for its whimsical Burton-meets-industrial art, expressive orchestral score, and razor-sharp satirical wit.
+- **Critics' Cons:** Occasional fussy node-grabbing when overlapping swaying struts (a gripe echoed on PC for 2024's *World of Goo 2*, 83 Metascore) ([Metacritic, 2026n](https://www.metacritic.com/game/world-of-goo-2/)).
+- **Commercial Notes:** Flagship WiiWare and DRM-free PC indie success helping fund 2D Boy co-founders' creation of the **Indie Fund**; followed by *World of Goo 2* (August 2, 2024).
+
+![World of Goo elastic triangulated black Goo Ball bridge extending toward flying bugs against a warm amber sky](../screenshots/world_of_goo_02.jpg)
+*Steam/PC capture of **World of Goo** (2008). High-contrast silhouetted terrain frames an elastic triangulated bridge built from googly-eyed black Goo Balls reaching rightward across an amber chasm toward floating white-winged bugs. Note the minimalist diegetic cursor (small triangle) and zero-HUD presentation.*
+
+#### #60 *Where's My Water?* (2011) — Creature Feep / Disney Mobile
+- **New Mechanism:** Pioneered **multi-touch dirt-carving fluid simulation**, tasking players to trace underground channels routing freshwater, toxic purple ooze, algae, and steam through pipe triggers into alligator Swampy's bathtub ([Wikipedia, 2026al](https://en.wikipedia.org/wiki/Where%27s_My_Water%3F)).
+- **Critics' Pros:** **2012 Apple Design Award winner**; praised for remarkably responsive fluid physics, adorable expressive animations (Swampy was Disney's first original mobile-born character), and clever chapter extensions (*Cranky's Story*, *Allie's Story*).
+- **Critics' Cons:** Occasional finicky pixel-thin dirt slivers blocking flow unexpectedly; later F2P spin-offs (*Where's My Water? 2*) drew stamina/paywall backlash compared with the \$0.99 original.
+- **Commercial Notes:** Surpassed **100M+ downloads** (*Reported Aggregate*), spawning *Where's My Perry?* and *Where's My Mickey?* brand crossovers.
+
+#### #61 *Solitaire Grand Harvest* (2017) — Supertreat / Playtika
+- **New Mechanism:** Fused classic **TriPeaks ±1 solitaire streak combos** with Match-3 Saga-map progression, a **farm-renovation decoration meta**, and a **social-casino scaling coin economy**—where entry costs and `+5 Cards` near-miss revives inflate dynamically as players climb tiers ([Naavik, 2023](https://naavik.co/deep-dives/solitaire-grand-harvest-deconstruction/)).
+- **Critics' Pros:** Extraordinary habit-loop polish, linked LiveOps event calendars, card-collection albums, and ~2 million daily active players sustaining YoY growth five years post-launch ([PocketGamer.biz, 2023](https://www.pocketgamer.biz/boosting-revenue-in-2022-solitaire-grand-harvest/)).
+- **Critics' Cons:** Industry analysts note heavy slow UI chrome and punishing casino-style credit sinks that turn casual card play into steep bankroll depletion without disciplined spending.
+- **Commercial Notes:** **Disclosed IPO Filing / Third-Party Estimates:** Playtika acquired Vienna-based Supertreat in **January 2019** (\$90M upfront / up to \$200M earn-out, *IPO Filing*) ([InvestGame, 2020](https://investgame.net/news/update-playtika-raises-2b-with-ipo-on-nasdaq/)); *Solitaire Grand Harvest* reached **\$571M–\$600M+ estimated lifetime IAP** on 53.4M–60M downloads (AppMagic / Naavik, 2022–2023), ranking #1 US grossing solitaire ([PocketGamer.biz, 2023](https://www.pocketgamer.biz/boosting-revenue-in-2022-solitaire-grand-harvest/)).
+
+![Official Apple App Store promotional listing graphic for Solitaire Grand Harvest showing three stacked winter TriPeaks card boards](../screenshots/solitaire_gh_appstore_03.jpg)
+*Official Apple App Store promotional listing frame for **Solitaire Grand Harvest** (`ENDLESS LEVELS` — **note:** composite marketing frame featuring three stacked winter-themed gameplay vignettes, not a single unedited live screen). Boards display overlapping TriPeaks pyramids, coin balances (`150,047` to `280,822`), streak-combo gauges ending in `WILD` cards, a holiday dog mascot opening a treasure chest, and active face-up stock cards (`K`, `3`).*
+
+#### #62 *Unpacking* (2021) — Witch Beam / Humble Games
+- **New Mechanism:** Transformed **moving-house unpacking** into a **zero-loss, wordless spatial-packing narrative puzzle** across eight life stages (1997–2018)—forcing players to interpret every object's domestic role (e.g., fitting a partner's diploma, plush pig, or game cases into shrinking shared shelves) ([Wikipedia, 2026am](https://en.wikipedia.org/wiki/Unpacking_(video_game))).
+- **Critics' Pros:** **86 Metascore** (aggregator/Switch listing) ([Deku Deals, 2026](https://www.dekudeals.com/items/unpacking)) and **93% positive across 23,315 English Steam reviews** ([Steam, 2026b](https://store.steampowered.com/app/1135690/Unpacking/)); won **two 2022 BAFTA Games Awards** (Narrative + EE Game of the Year), D.I.C.E. Independent Award, and GDC Best Audio—acclaimed for astonishing surface-specific foley and queer domestic storytelling.
+- **Critics' Cons:** Short 3.5–4.5 hour runtime at \$19.99 MSRP; minor placement-validation friction when pixel-art objects look ambiguous (prompting an accessible *"place anywhere"* toggle).
+- **Commercial Notes:** **Disclosed Actual (Wikipedia):** Sold **100,000+ copies in its first 10 days** across Steam/Switch/consoles, establishing itself as a defining pillar of the cozy indie boom alongside *Dorfromantik* and *A Little to the Left*.
+
+![Unpacking isometric pixel-art bedroom scene showing moving boxes, CRT PC desk, pink plush pig, and red plaid shirt on a hanger](../screenshots/unpacking_01.jpg)
+*Steam/PC capture of **Unpacking** (2021). An isometric pixel-art bedroom anchors environmental storytelling with zero dialogue text: a beige CRT monitor and PC tower, `MURMUR` wall poster, pink plush pig and blue ID lanyard on a red bed, open cardboard moving boxes brimming with packing paper, floating wall shelves, and a red plaid shirt hovered inside a folding-door wardrobe.*
+
 ---
 
-## 3.3 Cross-Referenced Deep-Dive Synthesis Capsules (16 Chapters / 17 Surveyed Titles)
+## 3.3 Cross-Referenced Deep-Dive Synthesis Capsules (20 Chapters / 23 Surveyed Entries)
 
-The remaining seventeen surveyed titles receive full 5-to-6-page, walkthrough-grounded analyses in Part III (grouped into sixteen chapter files, with *Threes!* and *2048* paired side-by-side). Each entry below highlights its strategic position in the 48-game canon:
+The remaining twenty-three surveyed entries receive full 5-to-6-page, walkthrough-grounded analyses in Part III (grouped into twenty chapter files, with *Angry Birds*/*Cut the Rope*, *Threes!*/*2048*, and the hybrid-casual sorting/jam/conveyor cohort paired inside dedicated comparative studies). Each entry below highlights its strategic position in the 64-game canon:
 
 1. **#1 *Tetris* (1984 / 1989) — [Case Study 1 (`04_tetris.md`)](./04_tetris.md):** The foundational 10×20 spatial-packing archetype; 35M+ Game Boy shipments and 520M brand units ([The Tetris Company, 2026](https://tetris.com/news/the-tetris-company-celebrates-a-landmark-year-of-global-growth-in-2025)). Contrasts austere NES memoryless RNG against modern Guideline 7-bag, SRS wall-kicks, and Hold slots.
 2. **#4 *Puyo Puyo / Puyo Puyo Tsu* (1991 / 1994) — [Case Study 2 (`05_puyo_puyo_tsu.md`)](./05_puyo_puyo_tsu.md):** Defines competitive 6×12 chain architecture and *sōsai* garbage offsetting ([Wikipedia, 2026ae](https://en.wikipedia.org/wiki/Puyo_Puyo_2)). Anchors Japan's multi-decade puzzle esports grammar.
@@ -326,34 +432,50 @@ The remaining seventeen surveyed titles receive full 5-to-6-page, walkthrough-gr
 6. **#6 *Lumines: Puzzle Fusion* (2004 / 2018) — [Case Study 6 (`09_lumines.md`)](./09_lumines.md):** Proved audiovisual synesthesia can operate as a *mechanical clock* via its BPM-driven Time Line sweeper (89 Metascore; 2.5M+ series sales).
 7. **#22 *Peggle* (2007) & *Peggle Nights* (2008) — [Case Study 7 (`10_peggle.md`)](./10_peggle.md):** Masterclass in celebratory "juice"—turning ballistic pachinko shots into *Ode to Joy* slow-motion theatre (89 Metascore) before *Peggle Blast* proved how badly F2P gates can clash with joyful randomness.
 8. **#14 *Puzzle Quest: Challenge of the Warlords* (2007) — [Case Study 8 (`11_puzzle_quest.md`)](./11_puzzle_quest.md):** First global proof that a *Bejeweled* board can sustain a full-length turn-based RPG (87 Metascore X360; 40k DS launch sell-out in one week).
-9. **#34 *Candy Crush Saga* (2012) — [Case Study 9 (`12_candy_crush_saga.md`)](./12_candy_crush_saga.md):** Engineered the move-limited Saga funnel, pinch-point `+5 Moves` monetization, and live-ops factory reaching **\$20B+ consumer spend / 5B+ downloads**.
-10. **#28 *Threes!* (2014) & #29 *2048* (2014) — [Case Study 10 (`13_threes_and_2048.md`)](./13_threes_and_2048.md):** Paired tragedy of craft vs. virality: Sirvo's **92-Metascore** balanced `1+2=3` micro-masterpiece outpaced commercially by Gabriele Cirulli's free open-source full-slide fork ([Wikipedia, 2026af](https://en.wikipedia.org/wiki/2048_(video_game))).
-11. **#8 *Tetris Effect: Connected* (2018 / 2020) — [Case Study 11 (`14_tetris_effect.md`)](./14_tetris_effect.md):** Elevated classic Guideline *Tetris* into transcendent VR/AV synesthesia plus innovative co-op *Connected* boss raids (88 Metascore).
-12. **#16 *Grindstone* (2019 / 2020) — [Case Study 12 (`15_grindstone.md`)](./15_grindstone.md):** Demonstrated how subscription buyouts (Apple Arcade) liberate tactical chain-battlers from energy paywalls (87 Metascore).
-13. **#39 *Royal Match* (2021) — [Case Study 13 (`16_royal_match.md`)](./16_royal_match.md):** Re-engineered Match-3 pacing, Super Light Ball win-streaks, and luxury polish to unseat *Candy Crush* in monthly revenue (July 2023)—scaling past **\$5.5B lifetime** (est.) before introducing ads in May 2026.
-14. **#46 *Dorfromantik* (2021 / 2022) — [Case Study 14 (`17_dorfromantik.md`)](./17_dorfromantik.md):** Defined the cozy hex tile-placement renaissance (84 Metascore) and crossed over to physical retail winning the 2023 *Spiel des Jahres*.
-15. **#32 *Suika Game* (2021 / 2023) — [Case Study 15 (`18_suika_game.md`)](./18_suika_game.md):** Proof that a \$2.99 2D rigid-body fruit dropper discovered by VTubers can reach **11M+ downloads** and top Japan's eShop two consecutive years.
-16. **#23 *Peglin* (2022 EA / 2024 1.0) — [Case Study 16 (`19_peglin.md`)](./19_peglin.md):** Flagship *Peggle*-meets-*Slay the Spire* deckbuilder (76 Metascore), bridging PopCap physics nostalgia with Steam roguelite replayability.
+9. **#58 *Angry Birds* (2009) & #59 *Cut the Rope* (2010) — [Case Study 9 (`12_angry_birds_and_cut_the_rope.md`)](./12_angry_birds_and_cut_the_rope.md):** Defined the early iOS touch-physics breakout—**5B+ *Angry Birds* downloads / \$776M Sega buyout (2023)** ([Wikipedia, 2026an](https://en.wikipedia.org/wiki/Angry_Birds)) alongside **93-Metascore, 1B+ download *Cut the Rope*** ([Wikipedia, 2026ao](https://en.wikipedia.org/wiki/Cut_the_Rope_(video_game))).
+10. **#34 *Candy Crush Saga* (2012) — [Case Study 10 (`13_candy_crush_saga.md`)](./13_candy_crush_saga.md):** Engineered the move-limited Saga funnel, pinch-point `+5 Moves` monetization, and live-ops factory reaching **\$20B+ consumer spend / 5B+ downloads**.
+11. **#28 *Threes!* (2014) & #29 *2048* (2014) — [Case Study 11 (`14_threes_and_2048.md`)](./14_threes_and_2048.md):** Paired tragedy of craft vs. virality: Sirvo's **92-Metascore** balanced `1+2=3` micro-masterpiece outpaced commercially by Gabriele Cirulli's free open-source full-slide fork ([Wikipedia, 2026af](https://en.wikipedia.org/wiki/2048_(video_game))).
+12. **#8 *Tetris Effect: Connected* (2018 / 2020) — [Case Study 12 (`15_tetris_effect.md`)](./15_tetris_effect.md):** Elevated classic Guideline *Tetris* into transcendent VR/AV synesthesia plus innovative co-op *Connected* boss raids (88 Metascore).
+13. **#16 *Grindstone* (2019 / 2020) — [Case Study 13 (`16_grindstone.md`)](./16_grindstone.md):** Demonstrated how subscription buyouts (Apple Arcade) liberate tactical chain-battlers from energy paywalls (87 Metascore).
+14. **#39 *Royal Match* (2021) — [Case Study 14 (`17_royal_match.md`)](./17_royal_match.md):** Re-engineered Match-3 pacing, Super Light Ball win-streaks, and luxury polish to unseat *Candy Crush* in monthly revenue (July 2023)—scaling past **\$5.5B lifetime** (est.) before introducing ads in May 2026.
+15. **#46 *Dorfromantik* (2021 / 2022) — [Case Study 15 (`18_dorfromantik.md`)](./18_dorfromantik.md):** Defined the cozy hex tile-placement renaissance (84 Metascore) and crossed over to physical retail winning the 2023 *Spiel des Jahres*.
+16. **#32 *Suika Game* (2021 / 2023) — [Case Study 16 (`19_suika_game.md`)](./19_suika_game.md):** Proof that a \$2.99 2D rigid-body fruit dropper discovered by VTubers can reach **11M+ downloads** and top Japan's eShop two consecutive years.
+17. **#23 *Peglin* (2022 EA / 2024 1.0) — [Case Study 17 (`20_peglin.md`)](./20_peglin.md):** Flagship *Peggle*-meets-*Slay the Spire* deckbuilder (76 Metascore), bridging PopCap physics nostalgia with Steam roguelite replayability.
+18. **#51 *Wordle & NYT Games Suite* (2021–2026) — [Case Study 18 (`21_nyt_games_wordle_connections_pips.md`)](./21_nyt_games_wordle_connections_pips.md):** Turned daily scarcity and spoiler-free emoji grids into an editorial subscription flywheel—**11B+ puzzles solved/year** and ~**\$69M** est. 2025 mobile app gross spend ([PocketGamer.biz, 2026](https://www.pocketgamer.biz/the-top-50-mobile-game-makers-of-2026/)).
+19. **#52 *LinkedIn Games Suite* (2024–2026) — [Case Study 19 (`22_linkedin_games_queens_tango_zip.md`)](./22_linkedin_games_queens_tango_zip.md):** Embedded *Queens*, *Tango*, *Zip*, *Mini Sudoku*, *Patches*, *Wend*, and *Sumbreak* inside a B2B social graph with completion-time rankings and two weekly streak freezes ([Wikipedia, 2026ap](https://en.wikipedia.org/wiki/LinkedIn)).
+20. **#63 *Match Factory! & Water/Hexa Sort* + #64 *Color Block Jam, Screwdom & Pixel Flow!* (2020–2026) — [Case Study 20 (`23_match_factory_color_block_jam_and_pixel_flow.md`)](./23_match_factory_color_block_jam_and_pixel_flow.md):** Chronicles hybrid-casual's billion-dollar surge—*Match Factory!* (\$186M est. 2025), *Color Block Jam* (\$107M), *Screwdom* (\$75M) ([Business of Apps, 2026](https://www.businessofapps.com/data/top-grossing-games/)), and Loom Games' *Pixel Flow!* (**>\$1B Scopely deal valuation**, Feb 2026) ([Game Developer, 2026](https://www.gamedeveloper.com/business/scopely-acquires-majority-stake-in-pixel-flow-developer-loom-games)).
 
 ---
 
 ## 3.4 Cross-Lineage Product Synthesis & Structural Trade-Offs
 
-Stepping back across all forty-eight titles exposes three actionable portfolio truths for Senior Product Managers evaluating a greenlight in 2026:
+Stepping back across all sixty-four titles exposes four actionable portfolio truths for Senior Product Managers evaluating a greenlight in 2026–2027:
 
-1. **The "Pure Core" vs. "Meta Wrapper" Spectrum:** Branch 1 and Branch 4 hits (*Tetris*, *Suika Game*, *Block Blast!*) thrive on ultra-lean cores playable within three seconds—relying on *input feel*, *physics spectacle*, or *ubiquitous distribution* rather than meta depth. By contrast, Branch 2 and Branch 5 giants (*Puzzle Quest*, *Royal Match*, *Merge Mansion*, *Drop Duchy*) build retention moats via **extrinsic persistence**: RPG loot, ship hubs (*You Must Build a Boat*), mansion renovations, or 110-card synergistic decks. Investing in a heavy meta before validating 10-minute core board joy is the #1 capital trap in puzzle production.
-2. **Critical Praise ≠ Commercial Ceiling (and Vice Versa):** *Threes!* (92 Metascore) lost the App Store gold rush to free *2048*; *Super Puzzle Fighter II Turbo* (83) and *Meteos* (88) remained revered cult gems while *Luxor* and *Gardenscapes* generated orders of magnitude more cash. Conversely, *Block Blast!* and *Suika Game* prove modest critic scores (or zero Metacritic footprint) do not cap nine-figure installs when **session friction drops near zero** and **emotional clipability or offline habit loops peak**.
-3. **Where White Space Persists for 2026–2028 Entrants:** Pure F2P Match-3 typically demands **\$2M–\$5M+ live-ops budgets (*Illustrative Model*)** and massive UA war chests to challenge *Royal Match*, *Candy Crush*, and *Gossip Harbor* (see Chapters 11–13). For **Micro (\$50K–\$150K) and Lean Indie (\$200K–\$750K) (*Illustrative Model*)** teams, the highest risk-adjusted ROI across the compendium clusters in **Branch 3/6 hybrids**: kinetic physics-roguelites (*Ballionaire*, *Peglin*), square/hex polyomino deckbuilders (*Drop Duchy*), cozy multi-solution tactile games (*A Little to the Left*), and meditative spatial builders (*Dorfromantik*, *Islanders*)—where \$9.99–\$19.99 Steam/Switch/Deck launches, DLC packs, and creator streams substitute cleanly for prohibitive mobile CPIs.
+1. **The "Pure Core" vs. "Meta Wrapper" Spectrum:** Branch 1 and Branch 4 hits (*Tetris*, *Suika Game*, *Block Blast!*) thrive on ultra-lean cores playable within three seconds—relying on *input feel*, *physics spectacle*, or *ubiquitous distribution* rather than meta depth. By contrast, Branch 2, Branch 5, and *Solitaire Grand Harvest* giants (*Puzzle Quest*, *Royal Match*, *Merge Mansion*, *Drop Duchy*) build retention moats via **extrinsic persistence**: RPG loot, ship hubs (*You Must Build a Boat*), mansion renovations, casino farms, or 110-card synergistic decks. Investing in a heavy meta before validating 10-minute core board joy is the #1 capital trap in puzzle production.
+2. **Critical Praise ≠ Commercial Ceiling (and Vice Versa):** *Threes!* (92 Metascore) lost the App Store gold rush to free *2048*; *Super Puzzle Fighter II Turbo* (83) and *Meteos* (88) remained revered cult gems while *Luxor* and *Gardenscapes* generated orders of magnitude more cash. Conversely, *Block Blast!*, *Wordscapes*, and *Suika Game* prove modest critic scores (or zero Metacritic footprint) do not cap nine-figure installs when **session friction drops near zero** and **emotional clipability or daily/offline habit loops peak**.
+3. **Scarcity as a Distribution Engine (Branch 7):** One-a-day CSP and editorial word puzzles invert endless-play design—maximizing **Day-30 retention, organic word-of-mouth, and subscription LTV** (*NYT Games*, *Puzzmo*, *LinkedIn Games*) with far smaller content factories than Match-3 sagas.
+4. **Where White Space Persists for 2026–2028 Entrants:** Pure F2P Match-3 typically demands **\$2M–\$5M+ live-ops budgets (*Illustrative Model*)** and massive UA war chests to challenge *Royal Match*, *Candy Crush*, and *Gossip Harbor* (see Chapters 11–13). For **Micro (\$50K–\$150K) and Lean Indie (\$200K–\$750K) (*Illustrative Model*)** teams, the highest risk-adjusted ROI across the compendium clusters in **Branch 3/6/7/8 hybrids**: kinetic physics-roguelites (*Ballionaire*, *Peglin*), square/hex polyomino deckbuilders (*Drop Duchy*), zero-guess logic grids (*Hexcells*), cozy tactile packing (*Unpacking*, *A Little to the Left*), and deterministic conveyor/buffer puzzles (*Pixel Flow!*'s 20-person breakout proving tiny teams can still spark unicorn exits)—where \$9.99–\$19.99 Steam/Switch/Deck launches, daily rituals, and creator streams substitute cleanly for prohibitive Match-3 CPIs.
 
 ---
 
 ## References
 
+- [Apple Newsroom (2023) — Winners & Finalists of the 2023 Apple Design Awards (*Knotwords*)](https://www.apple.com/newsroom/2023/06/apple-announces-winners-of-the-2023-apple-design-awards/)
 - [Block Blast Official (2026) — 70M DAU / 300M MAU Announcement](https://www.blockblast.com/news/reinforces-free-mobile-games)
+- [Business of Apps (2026) — Top Grossing Hypercasual & Puzzle Games 2025](https://www.businessofapps.com/data/top-grossing-games/)
+- [Conceptis Puzzles (2026) — Nonogram / Pic-a-Pix History](https://www.conceptispuzzles.com/index.aspx?uri=puzzle/pic-a-pix/history)
+- [Deku Deals (2026) — *Unpacking* Metascore & Awards](https://www.dekudeals.com/items/unpacking)
+- [Fassor (2026) — History of *Sudoku* (*Le Siècle* 1892 & 6.67 Sextillion Grids)](https://www.fassor.com/sudoku/history/)
 - [Game Developer (2009) — PopCap's Jason Kapalka on *Bejeweled Twist*, *Luxor*, and Clones](https://www.gamedeveloper.com/design/casual-game-design-popcap-s-jason-kapalka-and-i-bejeweled-twist-i-)
+- [Game Developer (2024) — How Newspaper Games Like *Wordle* Became Behemoths (*Puzzmo*)](https://www.gamedeveloper.com/design/the-rise-of-newspaper-games)
+- [Game Developer (2026) — Scopely Acquires Majority Stake in *Pixel Flow!* Developer Loom Games](https://www.gamedeveloper.com/business/scopely-acquires-majority-stake-in-pixel-flow-developer-loom-games)
 - [Gamesforum Intelligence (2025) — Casual Gaming Report (Mobile Downloads & *Merge Mansion*)](https://investgame.net/wp-content/uploads/2025/07/Gamesforum-Intelligence-Casual-Gaming-Report.pdf)
 - [GamesIndustry.biz (2024) — *A Little to the Left* Reaches 1M Copies](https://www.gamesindustry.biz/how-digital-showcases-helped-make-a-little-to-the-left-an-indie-hit)
+- [Go Magic (2026) — A Brief History of *Sudoku*](https://gomagic.org/games/sudoku/)
+- [InvestGame (2020) — Playtika IPO & Supertreat Acquisition Details](https://investgame.net/news/update-playtika-raises-2b-with-ipo-on-nasdaq/)
+- [Kotaku (2026) — After 12 Years, *Hexcells* Is Still The Best Logic Puzzle Game Ever Made](https://kotaku.com/hexcells-logic-puzzle-game-matthew-brown-best-ever-steam-2000717605)
 - [LepsLair (2026) — *Picross* Franchise History & *Picross S Climax*](https://lepslair.com/franchise/picross)
+- [Ludocious (2022) — *Wordscapes* \$216M Lifetime Revenue Analysis](https://ludocious.com/index.php?p=blog&u=naav-worldscapes)
 - [Metacritic (2026a) — *Super Puzzle Fighter II Turbo*](https://www.metacritic.com/game/super-puzzle-fighter-ii-turbo/)
 - [Metacritic (2026b) — *Meteos*](https://www.metacritic.com/game/meteos/)
 - [Metacritic (2026c) — *10000000*](https://www.metacritic.com/game/10000000/)
@@ -365,11 +487,21 @@ Stepping back across all forty-eight titles exposes three actionable portfolio t
 - [Metacritic (2026i) — *ISLANDERS*](https://www.metacritic.com/game/islanders/)
 - [Metacritic (2026j) — *Drop Duchy*](https://www.metacritic.com/game/drop-duchy/)
 - [Metacritic (2026k) — *Drop Duchy: Complete Edition*](https://www.metacritic.com/game/drop-duchy-complete-edition/)
+- [Metacritic (2026l) — *SpellTower* Reviews](https://www.metacritic.com/game/spelltower/)
+- [Metacritic (2026m) — *Knotwords* Critic Reviews](https://www.metacritic.com/game/knotwords/critic-reviews/)
+- [Metacritic (2026n) — *World of Goo 2* Reviews](https://www.metacritic.com/game/world-of-goo-2/)
 - [MobileGamer.biz (2024) — AppMagic Match-3 Lifetime Revenue Rankings](https://mobilegamer.biz/data-digest-pokemon-pocket-rockets-past-150m-apples-1bn-suit-match-factory-and-block-blast-numbers-more/)
+- [Naavik (2023) — *Solitaire Grand Harvest*: A Puzzle Game with a Casino Economy](https://naavik.co/deep-dives/solitaire-grand-harvest-deconstruction/)
 - [Play Magical Drop (2026) — *Magical Drop III* Strategy Basics](https://www.playmagicaldrop.com/basic-strategy)
+- [PocketGamer.biz (2023) — Boosting Revenue in *Solitaire Grand Harvest*](https://www.pocketgamer.biz/boosting-revenue-in-2022-solitaire-grand-harvest/)
+- [PocketGamer.biz (2026) — Top 50 Mobile Game Makers of 2026 (*NYT Games*)](https://www.pocketgamer.biz/the-top-50-mobile-game-makers-of-2026/)
+- [Puzzmo (2026) — *Puzzmo* Jubilee Timeline](https://www.puzzmo.com/+/tjnews/jubilee)
+- [Raviosoft (2026) — *Wordscapes* Q4 2025 US Sensor Tower Analysis](https://www.raviosoft.com/post/wordscapes-vs-reveal-it-which-one-is-for-you)
 - [SEC / Take-Two Interactive (2020) — Playdots \$192M Acquisition Filing](https://www.sec.gov/Archives/edgar/data/946581/000119312520223616/d82273dex991.htm)
 - [SEC / Zynga (2020) — Peak Games \$1.8B Acquisition Release](https://www.sec.gov/Archives/edgar/data/1439404/000156459020027738/znga-ex991_29.htm)
 - [Steam (2026) — *Drop Duchy* Official Store Page](https://store.steampowered.com/app/2525310/)
+- [Steam (2026b) — *Unpacking* Official Store Page](https://store.steampowered.com/app/1135690/Unpacking/)
+- [Sudoku Royale (2026) — History of *Sudoku* (*Number Place* 1979)](https://www.sudoku-royale.com/resources/history-of-sudoku)
 - [The Tetris Company (2026) — 520M Global Units Milestone](https://tetris.com/news/the-tetris-company-celebrates-a-landmark-year-of-global-growth-in-2025)
 - [Video Chums (2018) — *ACA NeoGeo: Magical Drop III* Review](https://videochums.com/review/aca-neogeo-magical-drop-iii)
 - [WBOC / Hungry Studio Press Release (2026) — *Block Blast!* #1 Global Downloads 2025](https://www.wboc.com/online_features/press_releases/block-blast-strengthens-its-position-among-the-best-puzzle-games-on-mobile/article_036be9e9-fe99-5a9b-b95c-94d4598a6068.html)
@@ -406,6 +538,15 @@ Stepping back across all forty-eight titles exposes three actionable portfolio t
 - [Wikipedia (2026ae) — *Puyo Puyo 2*](https://en.wikipedia.org/wiki/Puyo_Puyo_2)
 - [Wikipedia (2026af) — *2048*](https://en.wikipedia.org/wiki/2048_(video_game))
 - [Wikipedia (2026ag) — *Magical Drop III*](https://en.wikipedia.org/wiki/Magical_Drop_III)
+- [Wikipedia (2026ah) — *Nonogram*](https://en.wikipedia.org/wiki/Nonogram)
+- [Wikipedia (2026ai) — *Shikaku*](https://en.wikipedia.org/wiki/Shikaku)
+- [Wikipedia (2026aj) — *Wordscapes*](https://en.wikipedia.org/wiki/Wordscapes)
+- [Wikipedia (2026ak) — *World of Goo* (Metacritic scores)](https://nl.wikipedia.org/wiki/World_of_Goo)
+- [Wikipedia (2026al) — *Where's My Water?*](https://en.wikipedia.org/wiki/Where%27s_My_Water%3F)
+- [Wikipedia (2026am) — *Unpacking*](https://en.wikipedia.org/wiki/Unpacking_(video_game))
+- [Wikipedia (2026an) — *Angry Birds* (Sega \$776M acquisition)](https://en.wikipedia.org/wiki/Angry_Birds)
+- [Wikipedia (2026ao) — *Cut the Rope* (Metacritic & BAFTA)](https://en.wikipedia.org/wiki/Cut_the_Rope_(video_game))
+- [Wikipedia (2026ap) — *LinkedIn* (Games Section)](https://en.wikipedia.org/wiki/LinkedIn)
 - [YouTube — *Meteos* [Game Concepts], Masahiro Sakurai (`snHecpmPeJs`)](https://www.youtube.com/watch?v=snHecpmPeJs)
 - [Zynga (2018) — Acquisition of Gram Games (*Merge Dragons!* and *1010!*)](https://www.zynga.com/blog/zynga-acquires-leading-global-mobile-game-developer-gram-games-team-behind-hit-titles-merge-dragons-and-1010/)
 
