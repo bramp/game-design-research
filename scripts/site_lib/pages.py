@@ -39,6 +39,7 @@ MOSAIC_LABELS = {
     "top-down-racing": "Top-Down Racing",
     "deduction-and-metroidbrainias": "Deduction & Mystery",
     "turn-based-tactics": "Turn-Based Tactics",
+    "educational-games": "Educational Games",
 }
 
 

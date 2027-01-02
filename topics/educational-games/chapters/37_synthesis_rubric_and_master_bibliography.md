@@ -1,0 +1,1197 @@
+[← Topic Index](../README.md) | [← Previous](./36_comparative_game_evaluation_scorecard.md)
+
+# Part V: Executive Synthesis, 25-Point B2C Senior PM Greenlight Rubric & Master Consolidated Bibliography
+
+## Executive Design, Pedagogical & B2C Commercial Synthesis
+
+Synthesizing fifty-five years of educational, constructivist, and skill-acquisition game evolution—from Seymour Papert's *Logo* and MECC's mainframe *The Oregon Trail* (1971) through the 1996–2001 retail edutainment roll-up crash, the Nintendo DS *Brain Age* boom, the mobile touch and indie systems renaissance, and 2026's AI-personalized subscription suites and custom-engine hardware sandboxes (Chapter 1), five-layer pedagogical-mechanical taxonomies (Chapter 2), **56 surveyed landmark titles** across **seven evolutionary branches** (Chapter 3), **20 walkthrough-grounded case studies** spanning Eras 1–4 (*The Oregon Trail*, *Rocky's Boots & Robot Odyssey*, *Math Blaster! & Number Munchers*, *Where in the World Is Carmen Sandiego?*, *SimCity*, *The Incredible Machine*, *Freddi Fish and the Case of the Missing Kelp Seeds*, *Logical Journey of the Zoombinis*, *Mavis Beacon Teaches Typing vs. The Typing of the Dead*, *Brain Age*, *Minecraft & Minecraft Education*, *Kerbal Space Program*, *DragonBox Algebra 5+ / 12+ & DragonBox Numbers*, *Rocksmith 2014*, *Human Resource Machine & 7 Billion Humans*, *Assassin's Creed Discovery Tour*, *Duolingo*, *Prodigy Math, Kahoot! & Blooket*, *Turing Complete*, and *Endless Alphabet & Pok Pok Playroom*), and **13 cross-cutting craft, learning-science, compliance, engineering, B2C monetization, product-profile, execution-playbook, GTM, and BARS-scorecard chapters** (Part IV) distills into **eight overarching structural laws** governing educational game design and B2C commercial durability in 2026–2027:
+
+1. **Intrinsic Verb Integration Beats "Chocolate-Covered Broccoli" Over Long Horizons—Though Extrinsic Drills Can Still Monetize Fast.** Across five decades, *Habgood & Ainsworth* (2011) and *Cutting & Iacovides* (2022) confirm that when the curriculum *is* the core interaction verb (*DragonBox*, *Kerbal Space Program*, *Turing Complete*, *Human Resource Machine*, *Zoombinis*, *Rocksmith 2014*), learners sustain deeper attention, stronger conceptual encoding, and genuine voluntary replay without grades. Conversely, bolting unrelated arcade wrappers onto multiple-choice worksheets (*Math Blaster!*, classic drillware) can succeed commercially during classroom novelty spikes—Davidson exited for \$1.8B—yet suffers severe motivation decay the moment students are free to close the tab. Winning B2C teams pass the **Strip-the-Skin Test**: remove the educational badge and ask whether a player would still take one more turn (Chapters 2, 4, and 16).
+2. **Concreteness Fading Closes the "Symbol Barrier" That Pure Toys Cannot Cross Alone.** Playable metaphors lower activation energy for young learners and autodidacts (*DragonBox*'s monster boxes, *Numbers*' Cuisenaire Nooms, *Rocky's Boots*' animated purple logic pulses, *Endless Alphabet*'s phonetic letter monsters), yet *Long & Aleven* (2014/2017) and *Matlen & Devlin* (CHI 2020) expose a fatal failure mode: **learners who master the game's avatar grammar without transferring to formal paper notation**. High-efficacy products deliberately execute Bruner's enactive → iconic → symbolic **concreteness fading** (*Fyfe et al., 2014*), swapping monster icons smoothly into real variables, circuit schematics, or sheet music—and validating *both* in-game progression and out-of-game near-transfer at Gate 1 (Chapters 2, 4, 11, 13, 15, and 16).
+3. **Adaptive Mastery & Honest Memory Scheduling Beat Static Difficulty Ladders.** A fixed curriculum bores top-quartile learners while drowning struggling players in shame and churn. Combining *Corbett & Anderson* (1994) **Bayesian Knowledge Tracing (BKT)** or **IRT/Elo skill estimation** (*Duolingo Birdbrain*) with power-law **Spaced Repetition Scheduling**—evolving from SM-2 through *Half-Life Regression* (*Settles & Meeder, ACL 2016*) to modern **FSRS-6/7 DSR**—keeps learners anchored near *Wilson et al.*'s (2019) **85% success-rate sweet spot** (Vygotsky's Zone of Proximal Development) while slashing review fatigue. Equally vital: guard against Goodhart's Law, "ease hell," review avalanches, and *Baker*'s "gaming the system" heuristics (Chapters 2, 5, and 12).
+4. **Zero-Shame Productive Failure & Cognitive-Load Calm Outperform Sensory Spectacle.** Flashing sirens, punishing game-over screens, and decorative "seductive details" (*Sundararajan & Adesope, 2020*, Hedges' `g = -0.33`) tax working memory without building durable schemas, and *Lillard & Peterson* (2011) show fast-paced overstimulating kids media transiently degrades executive function. Enduring educational products pair **non-spoiling tiered hint ladders** and *Kapur*'s **Productive Failure** framing with restrained, age-banded aesthetics (*Pok Pok*'s quiet analog wood foley, *Terra Nil*'s crisp ecological readability, *Turing Complete*'s clean dark-mode schematics, *Duolingo*'s forgiving mute-first commute toggles)—explicitly escaping the "babyishness cliff" that drives tweens and adults away from loud edutainment tropes (Chapters 9, 10, 11, and 16).
+5. **Bounded Catch-Up Variance Unlocks Synchronous Social Joy—Until Dark-Pattern Peer Envy Breaks Trust.** Live multiplayer game shows (*Kahoot!*, *Blooket*, *Gimkit*) turn dry recall into electric shared rituals, and *Blooket*'s *Gold Quest* proves why bounded **catch-up RNG** keeps trailing learners invested until the final ten seconds (refined on July 27, 2026 to soften punishing "Lose 50%" swings). Yet **school-to-home viral flywheels** collapse into regulatory and reputational liability the moment monetization weaponizes child peer pressure—exemplified by the February 2021 CCFC/Fairplay + 21-organization FTC complaint against *Prodigy Math*'s paid Member pet lockouts. Social B2C loops should drive *celebration and cooperative streaks*, never classroom FOMO shaming (Chapters 6, 8, 14, and 16).
+6. **Empirical Near-Transfer Honesty Protects Both Brand Equity and Regulatory Survival.** The January 5, 2016 **\$2M FTC redress settlement** against *Lumosity* (plus *LearningRx* and *Focus Education / Jungle Rangers*) permanently ended the era of vague "prevent cognitive decline" marketing. Independent large-sample trials (*Owen et al., 2010 Nature*; *Simons et al., 2016 PSPI*; *Sala & Gobet* meta-analyses) consistently show **strong near transfer** inside trained domains (algebraic balancing, typing WPM, orbital delta-v intuition, Japanese kana decoding) and **weak or null far transfer** to general IQ. Senior PMs invest in **Valerie Shute's Stealth Assessment** and modest, falsifiable efficacy studies (*Decker-Woodrow et al., 2023 IES RCT* for *DragonBox*) while restricting consumer copy strictly to **specific, demonstrable skill outcomes** (Chapters 7, 12, and 15).
+7. **In B2C Kids & Family Apps, the Dual-Persona Trust Contract (COPPA 2026 + Calm Parent Dashboards) *Is* the Moat.** Parents pay; children play. Under the **FTC 2025 COPPA Final Rule** (compliance deadline **April 22, 2026**—now enforceable at up to **\$53,088 per violation**), GDPR-K, the UK Age Appropriate Design Code, **Apple App Store Guideline 1.3 (Kids Category)**, and **Google Play Families Policy**, privacy and billing transparency are hard product architecture—not footer legal text. Separating a zero-ad, zero-dark-pattern **Child Sanctuary** from a clean, gated **Parent Payer Hub** featuring calm, asset-based progress insights and offline co-play prompts (*Pok Pok*'s Grown-Up Questions) turns regulatory rigor into defensible renewal retention—while avoiding the FTC enforcement lessons of *ABCmouse* (\$10M) and *Epic Games* (\$520M) (Chapters 8, 12, 13, and 14).
+8. **The B2C Market Bifurcates Into Two Viable Playbooks—Lead With Habit Value on Mobile or Game Fantasy on Steam.** Institutional K–12 RFP cycles remain slow and fragmented; winning direct-to-consumer businesses polarize cleanly around two self-sustaining revenue engines:
+   - **Track 1 — B2C Mobile / Cross-Platform Learning Subscriptions & Kids Toyboxes:** Wins via recurring annual LTV (*Duolingo* \$1,037.6M FY2025 disclosed actuals; *Pok Pok* \$45.99–\$79.99/yr / \$89.99 lifetime; *Brilliant*; *Yousician*), disciplined trial-to-paid onboarding (*RevenueCat SOSA 2026*), post-May 2025 US *Epic v. Apple* D2C web-billing margin recovery, and steady monthly content cadence that avoids upfront paid-app revenue decay (*Endless Alphabet* cautionary arc) (Chapters 13, 14, and 15).
+   - **Track 2 — Steam / Switch / PC Premium "Stealth Learning" & Constructivist Indies:** Wins by **shedding the "edutainment" label entirely**—leading store capsules, trailers, and Next Fest demos with *systems mastery, humor, and craft* (*Kerbal Space Program*, *Turing Complete 2.0*, *Human Resource Machine*, *SHENZHEN I/O*, *Terra Nil*, *Wagotabi* 98% Overwhelmingly Positive) backed by ~35%–44% lifecycle net Steam yield (`Illustrative Model`), YouTube STEM creator seeding (*Scott Manley*, *Real Civil Engineer*, *3Blue1Brown*, *Computerphile*), and deterministic verification harnesses safe under Valve's **January 16, 2026 Steamworks AI disclosure rules** (Chapters 12, 13, 14, and 15).
+
+---
+
+## Dual-Track B2C 25-Point Senior PM Stage-Gate Greenlight Rubric
+
+Score each criterion **0 (Missing / Red Flag)**, **1 (Partial / Unvalidated)**, or **2 (Validated / Production-Ready)** at **Gate 0 (Paper / Toy & Strip-the-Skin Prototype)**, **Gate 1 (Day-90 Fun + Comprehension Slice)**, and **Gate 2 (Compliance, Content & Soft-Launch / Demo Lock)**. **Maximum Score: 50 points** (multiply by 2 for 0–100 normalized parity with Chapter 16's 100-Point BARS Craft Scorecard). Decision thresholds: **≥ 40 (80%)** Greenlight Full Production / Global Scale · **30–39 (60%–78%)** Conditional / Re-Scope & Retest · **< 30 (< 60%)** Hold, Pivot, or Kill. **Hard Veto:** A `0` on Criteria **#19** (COPPA/Privacy/Dark Patterns) or **#20** (FTC Efficacy Claim Hygiene) blocks launch regardless of total score.
+
+| # | Pillar | Greenlight Criterion (Score 2 = Validated / Production-Ready) | Applicable Track | Primary Chapter |
+| :-: | :--- | :--- | :---: | :--- |
+| 1 | **B2C Profile Lock** | Commits explicitly to **one** primary blueprint (**Profiles A–E**): Toybox Sub, Intrinsic Math/Logic, Steam "Stealth" Indie, Adult Habit/SRS Sub, or Consumer Social Quiz-RPG—no B2B RFP drift. | Both | Ch. 14, Ch. 15 |
+| 2 | **Budget-to-Runway Realism** | Cash budget (Micro \$75K–\$200K, Lean \$250K–\$850K, or Scaled Sub \$1.5M–\$5.0M+) funds art, audio, curriculum QA, compliance, and contingency without single-point buyout reliance. | Both | Ch. 13, Ch. 14 |
+| 3 | **Conservative Unit Economics** | **Track 1:** Models trial-to-paid, annual renewal, churn, and Apple/Google/D2C web-billing net fees. **Track 2:** Models ~35%–44% lifecycle net Steam MSRP yield (`Illustrative Model`) + ±25% stress test. | Dual | Ch. 13, Ch. 14 |
+| 4 | **Strip-the-Skin Core Loop** | Voluntary ungraded replay proven in silent playtests; core mechanic stays compelling even after removing curriculum labels, gold stars, or streak badges. | Both | Ch. 2, Ch. 4, Ch. 16 |
+| 5 | **Intrinsic Verb Alignment** | Learning objective *is* the player's primary decision verb (manipulation, deduction, debugging, DSP play)—not an unrelated arcade reward slapped onto worksheet MCQs. | Both | Ch. 2, Ch. 4 |
+| 6 | **Concreteness Fading Bridge** | Maps explicit enactive → iconic → symbolic transitions so avatar intuition transfers cleanly to real-world notation, syntax, instruments, or paper problems. | Both | Ch. 4, Ch. 11 |
+| 7 | **ZPD & Adaptive Pacing** | Targets ~85% success sweet spot using BKT, IRT/Elo, or tiered adaptive progression; prevents both boredom among fast learners and frustration deadlocks. | Both | Ch. 2, Ch. 5 |
+| 8 | **Memory Scheduling (SRS)** | Where retention of facts/vocab/syntax matters, implements SM-2, HLR, or FSRS-style spaced retrieval with lapse/review-avalanche protection and mute-safe sessions. | Dual | Ch. 5, Ch. 11 |
+| 9 | **Productive Failure & Hints** | Replaces punitive game-over shame with instant retry, diagnostic feedback, and a 3–5 tier non-spoiling hint ladder calibrated to avoid learned helplessness. | Both | Ch. 11 |
+| 10 | **Anti-Overfitting Verification** | Simulation/logic/math puzzles run deterministic test harnesses (randomized or exhaustive edge-case checks) preventing hardcoded cheats and broken solutions. | Dual | Ch. 12 |
+| 11 | **Cognitive Load & Calm Visuals** | Eliminates seductive-detail clutter, aggressive blinking sirens, and low-contrast UI; satisfies *Mayer*'s coherence/signaling/contiguity rules and WCAG 2.2 CVD checks. | Both | Ch. 9 |
+| 12 | **Age-Band Taste & Typography** | Avoids the "babyishness cliff" and cheap edutainment tropes; uses legible sans-serif typography with generous spacing rather than unvalidated novelty defaults. | Both | Ch. 9, Ch. 15 |
+| 13 | **Developmental Motor Ergonomics** | Matches target age motor limits (`>= 44–64 pt` touch targets, palm rejection for young kids on iPad); crisp mouse/KB on PC, `1280×800` Deck & Switch usability where relevant. | Both | Ch. 10 |
+| 14 | **Audio, Phonics & Mute Parity** | Accurate phonetic/IPA/musical audio (human or audited neural TTS) paired with calm, non-fatigue foley and full visual parity for muted commute/classroom play. | Both | Ch. 11 |
+| 15 | **Zero-Text / Frictionless FTUE** | First 60 seconds teach the core rule via visual affordance, motion, and guided play—no wall-of-text tutorials or mandatory login walls prior to value. | Both | Ch. 8, Ch. 11 |
+| 16 | **Social Catch-Up & Ethics** | Multiplayer/social modes incorporate bounded catch-up variance (*Blooket* style) and cooperative quests—zero FOMO peer-envy paywalls or classroom shaming. | Dual | Ch. 6, Ch. 8 |
+| 17 | **Neurosymbolic AI Guardrails** | Any LLM/AI tutor sits behind deterministic verification (CAS/SymPy/Z3/rubric checks) with sycophancy guards, prompt-injection filters, and zero child-data model training. | Both | Ch. 12 |
+| 18 | **2026 Platform AI Disclosure** | Maintains asset/audio provenance audit trails and satisfies **Valve's Jan 16, 2026 Steamworks AI disclosure policy** (Pre-Generated vs. Live-Generated) where targeting Steam. | Both | Ch. 12 |
+| 19 | **COPPA 2026 / Privacy & Gates *(Veto)*** | Full **2025 COPPA Final Rule (Apr 22, 2026 deadline)**, GDPR-K, UK AADC, Apple Kids Cat 1.3 / Google Families compliance; true VPC where needed; zero 3rd-party kid ads/trackers. | Both | Ch. 8, Ch. 14 |
+| 20 | **FTC Efficacy Claim Hygiene *(Veto)*** | Marketing copy states only specific, defensible near-transfer skills—zero vague IQ/brain-boost overclaims violating *Lumosity* / *LearningRx* FTC precedents. | Both | Ch. 7, Ch. 15 |
+| 21 | **Dual-Persona Parent Hub** | For child products, pairs a clean Child Sanctuary with a gated Parent Hub featuring calm, asset-based progress insights, offline co-play prompts, and 1-click cancelation. | Track 1 / Kids | Ch. 8, Ch. 13 |
+| 22 | **Pre/Post Transfer Pilot** | Gate 1 slice measures *both* enjoyment (unprompted replay) *and* concrete short-horizon near-transfer gain against baseline foils before full content production. | Both | Ch. 7, Ch. 15 |
+| 23 | **Engine, RTL/CJK & CMS Scale** | Curriculum-as-data CMS separated from engine code (Unity 6, Godot 4, Swift, Web, or custom core), with Unicode/BiDi/CJK localization budget validated early. | Both | Ch. 12 |
+| 24 | **Storefront Positioning & UA** | **Track 1:** Tested parent/learner hooks (`#MomTok`/`#Homeschool`/`#STEMTok`), ASO, Apple Design Award / Teacher Approved fit. **Track 2:** Zero "edutainment" stigma; STEM YouTuber seeding. | Dual | Ch. 15 |
+| 25 | **Grassroots & Multi-Platform Tail** | Evaluates homeschool/micro-school organic seeding & State ESA invoicing (Track 1 kids) or Switch/Switch 2/mobile cross-save DLC expansion (Track 2 indie). | Dual | Ch. 13, Ch. 15 |
+
+---
+
+## Gate-by-Gate Production Operationalization Guide
+
+Run this monograph as an active **B2C stage-gate operating system**, cross-linking general storefront discovery, Steam Next Fest calendars, convention ROI, publisher contract waterfalls, and regional PPP pricing directly to [The Indie Game Marketing, Conventions & Publishing Playbook](../../indie-marketing-publishing/README.md):
+
+- **Gate 0 — Toy Prototype & "Strip-the-Skin" Test (Weeks 1–2):**
+  - Pick 2–3 structurally analogous Part III case studies (e.g., *Pok Pok Playroom* for Profile A; *DragonBox* / *Zoombinis* for Profile B; *KSP* / *Turing Complete* / *HRM* for Profile C; *Duolingo* / *Wagotabi* for Profile D; *Blooket* / *Kahoot!* for Profile E).
+  - Lock **one** B2C monetization track (Ch. 13 & Ch. 14), sketch the concreteness-fading bridge (Ch. 4 & Ch. 11), and test a greybox toy with 10+ target-age learners to verify voluntary replay *before* commissioning curriculum volume or final art.
+- **Gate 1 — Day-90 Dual-Track Comprehension + Fun Vertical Slice:**
+  - Validate **fun AND learning simultaneously** (Ch. 15): silent think-aloud playtests (unprompted "one more level?" ratio + FTUE confusion points) alongside a lightweight pre/post near-transfer probe including distractor foils.
+  - Score independently on Chapter 16's **100-Point BARS Scorecard** (target ≥ 75/100 on the matching lane variant `V1–V4`, with **zero** floor failures on Safety/Privacy `D9` or Pedagogical Fidelity `D2`).
+- **Gate 2 — Compliance, Deterministic QA & Marketability Gate:**
+  - Run automated anti-overfitting / simulation test harnesses (Ch. 12), CVD/cognitive-load audits (Ch. 9), and developmental touch-target / Deck `1280×800` checks (Ch. 10).
+  - Execute formal **FTC COPPA 2025 Final Rule** (enforced April 22, 2026), Apple Kids Category / Google Families Policy, **FTC claim-language legal review** (Ch. 7 & Ch. 8), and **Valve Jan 16, 2026 Steamworks AI disclosure audit** (Ch. 12).
+  - **Track 1 (Subscription):** Soft-launch paywall & trial-to-paid tests against *RevenueCat SOSA 2026* Education medians and AppsFlyer CPI payback ceilings (Ch. 13 & Ch. 15).
+  - **Track 2 (Steam/Switch Indie):** Ship a 15–30 minute Next Fest demo framed strictly around *game fantasy and mastery*—tracking median playtime against *Zukowski* green-tier benchmarks before locking launch date (Ch. 15).
+- **Gate 3 — Launch, Creator Seeding & Evergreen Tail:**
+  - **Track 1:** Scale parent/learner short-form creatives (`#MomTok`, `#Homeschool`, `#STEMTok`), pitch App Store Editorial / Teacher Approved, publish calm parent dashboard updates, add US State ESA invoicing where eligible, and evaluate post-May 2025 *Epic v. Apple* D2C web checkout (Ch. 8, Ch. 13 & Ch. 15).
+  - **Track 2:** Seed STEM/engineering YouTubers (*Scott Manley*, *Real Civil Engineer*, *3Blue1Brown*, *Computerphile*) with embargoed creator keys, ship post-launch sandbox/UGC/DLC packs, and port sequentially to Switch/Switch 2 or cross-save mobile (*Wagotabi* model) (Ch. 13 & Ch. 15).
+
+---
+
+## Colophon & Compilation Verification
+
+This monograph (`educational_games_thesis`, **Volume VII** of *Video Game Design Research*) was compiled on **January 1, 2027** inside `topics/educational-games/` following the repository's source-first standard: **37 modular chapters**, **56 surveyed landmark titles** across seven evolutionary branches, **20 walkthrough-grounded case studies** (covering 27 surveyed entries across Eras 1–4), **81 unique embedded local screenshots** (**92 placements** across **109 verified files** on disk, with provenance recorded in [`screenshots_manifest.json`](../screenshots_manifest.json)), **81 Mermaid diagrams and charts**, **957 unique chapter-cited URLs** (including **79 YouTube walkthrough, longplay, and postmortem video URLs**), and **1,093 total unique URLs** including screenshot provenance—with **zero fabricated URLs or unlabeled financial estimates**. Every quantitative commercial metric distinguishes `Disclosed Actual`, `Third-Party Estimate`, or `Illustrative Model`.
+
+---
+
+## Master Consolidated Bibliography & Source Index
+
+Every URL below was extracted and deduplicated programmatically across **Chapters 01–36** (**957 unique chapter-cited URLs**) plus verified local screenshot asset provenance (**1,093 total unique URLs**).
+
+### A. YouTube Walkthroughs, Longplays & GDC/Postmortem Video Corpus (79)
+
+- **`[R001]`** (Gameplay - 1337) Rocky's Boots (Apple II - 15) (YouTube) *(Ch. 05)* — <https://www.youtube.com/watch?v=1QXNXoEpbeg>
+- **`[R002]`** 1mAehvLEzL0 — Session Mode Tutorial *(Ch. 17)* — <https://www.youtube.com/watch?v=1mAehvLEzL0>
+- **`[R003]`** 2qThRGJRkls *(Ch. 14)* — <https://www.youtube.com/watch?v=2qThRGJRkls>
+- **`[R004]`** 3Blue1Brown *(Ch. 35)* — <https://www.youtube.com/c/3blue1brown/videos>
+- **`[R005]`** 5nI-41lL-Fw — HRM Full Walkthrough *(Ch. 18)* — <https://www.youtube.com/watch?v=5nI-41lL-Fw>
+- **`[R006]`** 7Lb2eSp5c7A *(Ch. 15)* — <https://www.youtube.com/watch?v=7Lb2eSp5c7A>
+- **`[R007]`** 9msXrgv4To — HRM Tripler Room *(Ch. 18)* — <https://www.youtube.com/watch?v=9msXrgv_4To>
+- **`[R008]`** ADA Unboxing (log1SVszzH4) *(Ch. 23)* — <https://www.youtube.com/watch?v=log1SVszzH4>
+- **`[R009]`** Apple II Game: Number Munchers (1986 MECC) (YouTube) *(Ch. 06)* — <https://www.youtube.com/watch?v=bsRDgbYa9b4>
+- **`[R010]`** aRviYWRyoUU *(Ch. 16)* — <https://www.youtube.com/watch?v=aRviYWRyoUU>
+- **`[R011]`** bB3XjkBVdVk *(Ch. 14)* — <https://www.youtube.com/watch?v=bB3XjkBVdVk>
+- **`[R012]`** BLNlCXGx9AQ *(Ch. 16)* — <https://www.youtube.com/watch?v=BLNlCXGx9AQ>
+- **`[R013]`** BPFMDdMpttw — Learn to Jam with Session Mode *(Ch. 17)* — <https://www.youtube.com/watch?v=BPFMDdMpttw>
+- **`[R014]`** Channel *(Ch. 35)* — <https://www.youtube.com/channel/UCxzC4EngIsMrPmbm6Nxvb-A/about>
+- **`[R015]`** cmAMGJm-bwU *(Ch. 15)* — <https://www.youtube.com/watch?v=cmAMGJm-bwU>
+- **`[R016]`** Code Factory (TCkvF1Aq1IE) *(Ch. 23)* — <https://www.youtube.com/watch?v=TCkvF1Aq1IE>
+- **`[R017]`** Computerphile *(Ch. 35)* — <https://www.youtube.com/watch?v=1rQEGKjcVEM>
+- **`[R018]`** CVhfCN-IJZM — 7BH Switch Longplay *(Ch. 18)* — <https://www.youtube.com/watch?v=CVhfCN-IJZM>
+- **`[R019]`** eeBnYuCNRiQ *(Ch. 12)* — <https://www.youtube.com/watch?v=eeBnYuCNRiQ>
+- **`[R020]`** Endless Alphabet 2015 (pNKNVpPOTTg) *(Ch. 23)* — <https://www.youtube.com/watch?v=pNKNVpPOTTg>
+- **`[R021]`** Endless Alphabet Full (Az2HYFByRzE) *(Ch. 23)* — <https://www.youtube.com/watch?v=Az2HYFByRzE>
+- **`[R022]`** Endless Alphabet Letter J (5CZ9G80PU) *(Ch. 23)* — <https://www.youtube.com/watch?v=5CZ9__G80PU>
+- **`[R023]`** F0KiePxOuuc *(Ch. 15)* — <https://www.youtube.com/watch?v=F0KiePxOuuc>
+- **`[R024]`** Freddi Fish and the Case of the Missing Kelp Seeds (PC) - Full Game 4K60 Walkthrough - No Co... *(Ch. 10)* — <https://www.youtube.com/watch?v=bdrApeA7-E4>
+- **`[R025]`** Freddi Fish and The Case of The Missing Kelp Seeds Full Playthrough *(Ch. 10)* — <https://www.youtube.com/watch?v=N6__e-TaItU>
+- **`[R026]`** Freddi Fish and the Case of the Missing Kelp Seeds Walkthrough *(Ch. 10)* — <https://www.youtube.com/watch?v=xxbX80f4Zqg>
+- **`[R027]`** h5Jl4t4qGVU — 7BH No-Commentary Gameplay *(Ch. 18)* — <https://www.youtube.com/watch?v=h5Jl4t4qGVU>
+- **`[R028]`** Logical Journey of the Zoombinis (All Puzzles, Every Difficulty) Walkthrough *(Ch. 11)* — <https://www.youtube.com/watch?v=eePTsHpp1eI>
+- **`[R029]`** Logical Journey of the Zoombinis Deluxe Blind Longplay *(Ch. 11)* — <https://www.youtube.com/watch?v=2ZbOIMHQVjE>
+- **`[R030]`** Logical Journey of the Zoombinis Full Gameplay *(Ch. 11)* — <https://www.youtube.com/watch?v=du1AqhM30K4>
+- **`[R031]`** Longplay: The Even More! Incredible Machine (1993) CD Audio *(Ch. 09)* — <https://www.youtube.com/watch?v=_htVALwY5NM>
+- **`[R032]`** Making of Forest (xgxTh6Vg7o) *(Ch. 23)* — <https://www.youtube.com/watch?v=xg_xTh6Vg7o>
+- **`[R033]`** Math Blaster Plus! gameplay (PC Game, 1987) (YouTube) *(Ch. 06)* — <https://www.youtube.com/watch?v=Koin9utx2_4>
+- **`[R034]`** Math Blaster! © 1983 Davidson & Associates - PC DOS (YouTube) *(Ch. 06)* — <https://www.youtube.com/watch?v=WKi_g0g8EWQ>
+- **`[R035]`** mS4YavaBWw *(Ch. 14)* — <https://www.youtube.com/watch?v=mS4Y_avaBWw>
+- **`[R036]`** muVyY5sTXts — HRM 4K Silent Walkthrough *(Ch. 18)* — <https://www.youtube.com/watch?v=muVyY5sTXts>
+- **`[R037]`** Number Munchers - gameplay - MECC, 1986 - Apple II (YouTube) *(Ch. 06)* — <https://www.youtube.com/watch?v=9RAPdhc2sFQ>
+- **`[R038]`** Phonics (eDbOCpSwf0Y) *(Ch. 23)* — <https://www.youtube.com/watch?v=eDbOCpSwf0Y>
+- **`[R039]`** pkOnRDXRok *(Ch. 12)* — <https://www.youtube.com/watch?v=pk_OnRDXRok>
+- **`[R040]`** Playlists *(Ch. 35)* — <https://www.youtube.com/@3blue1brown/playlists>
+- **`[R041]`** Playlists *(Ch. 35)* — <https://www.youtube.com/@RealCivilEngineerGaming/playlists>
+- **`[R042]`** Pok Pok 2026 Walkthrough (oL3ZZ2aueG0) *(Ch. 23)* — <https://www.youtube.com/watch?v=oL3ZZ2aueG0>
+- **`[R043]`** Pok Pok iPhone (-SdbohErJA) *(Ch. 23)* — <https://www.youtube.com/watch?v=-Sdb_ohErJA>
+- **`[R044]`** Pok Pok Launch (W1UV85LyyFw) *(Ch. 23)* — <https://www.youtube.com/watch?v=W1UV85LyyFw>
+- **`[R045]`** puC-YVh9Us *(Ch. 15)* — <https://www.youtube.com/watch?v=puC-YV_h9Us>
+- **`[R046]`** QGjfrbyHB58 — Guitarcade Mini Games Demo *(Ch. 17)* — <https://www.youtube.com/watch?v=QGjfrbyHB58>
+- **`[R047]`** Real Civil Engineer *(Ch. 35)* — <https://www.youtube.com/@RealCivilEngineerGaming/videos>
+- **`[R048]`** RIRL5ohm6E *(Ch. 14)* — <https://www.youtube.com/watch?v=RIR_L5ohm6E>
+- **`[R049]`** Robot Odyssey (1984) Full Game Playthrough (YouTube) *(Ch. 05)* — <https://www.youtube.com/watch?v=poKpclDf5qg>
+- **`[R050]`** Rocky's Boots for the Apple II (YouTube) *(Ch. 02, Ch. 05)* — <https://www.youtube.com/watch?v=npd-MAeVmDg>
+- **`[R051]`** sAXCNvTRAx0 — Intro Playthrough *(Ch. 17)* — <https://www.youtube.com/watch?v=sAXCNvTRAx0>
+- **`[R052]`** Scott Manley *(Ch. 35)* — <https://www.youtube.com/@scottmanley/videos>
+- **`[R053]`** tGSNTz4nHE *(Ch. 14)* — <https://www.youtube.com/watch?v=tGSNTz_4nHE>
+- **`[R054]`** Th5HamCrtyM — String Skip Saloon *(Ch. 17)* — <https://www.youtube.com/watch?v=Th5HamCrtyM>
+- **`[R055]`** The Logical Journey of the Zoombinis (PC - 1996) Longplay | Part 1 | No Commentary *(Ch. 11)* — <https://www.youtube.com/watch?v=pFu8XGzjEHQ>
+- **`[R056]`** The Oregon Trail (Apple II) Playthrough (YouTube) *(Ch. 01, Ch. 04)* — <https://www.youtube.com/watch?v=EzNkocS1img>
+- **`[R057]`** uQQ-UJYMeu4 *(Ch. 12)* — <https://www.youtube.com/watch?v=uQQ-UJYMeu4>
+- **`[R058]`** uua7Xx5iCWw *(Ch. 16)* — <https://www.youtube.com/watch?v=uua7Xx5iCWw>
+- **`[R059]`** YHe9W5VIUvY *(Ch. 16)* — <https://www.youtube.com/watch?v=YHe9W5VIUvY>
+- **`[R060]`** YM6qZR5F544 *(Ch. 16)* — <https://www.youtube.com/watch?v=YM6qZR5F544>
+- **`[R061]`** YouTube -e0Ez6cIKgg *(Ch. 07)* — <https://www.youtube.com/watch?v=-e0Ez6cIKgg>
+- **`[R062]`** YouTube 1uS1W7iE83I *(Ch. 19)* — <https://www.youtube.com/watch?v=1uS1W7iE83I>
+- **`[R063]`** YouTube 3HaL1xWtAd4 *(Ch. 21)* — <https://www.youtube.com/watch?v=3HaL1xWtAd4>
+- **`[R064]`** YouTube cQ7Mfs46zIo *(Ch. 19)* — <https://www.youtube.com/watch?v=cQ7Mfs46zIo>
+- **`[R065]`** YouTube dYri4AHeO7k *(Ch. 22)* — <https://www.youtube.com/watch?v=dYri4AHeO7k>
+- **`[R066]`** YouTube eORL2dt4I10 *(Ch. 22)* — <https://www.youtube.com/watch?v=eORL2dt4I10>
+- **`[R067]`** YouTube HNQ223VuLc *(Ch. 21)* — <https://www.youtube.com/watch?v=HNQ22_3VuLc>
+- **`[R068]`** YouTube Ic6TJQAgy0 *(Ch. 22)* — <https://www.youtube.com/watch?v=Ic6_TJQAgy0>
+- **`[R069]`** YouTube l9GLqKf-uuA *(Ch. 22)* — <https://www.youtube.com/watch?v=l9GLqKf-uuA>
+- **`[R070]`** YouTube LHYMFgs20oE *(Ch. 08)* — <https://www.youtube.com/watch?v=LHYMFgs20oE>
+- **`[R071]`** YouTube ll5Lk-uUFU *(Ch. 07)* — <https://www.youtube.com/watch?v=ll5Lk-uUF_U>
+- **`[R072]`** YouTube QvuVn2eQo *(Ch. 22)* — <https://www.youtube.com/watch?v=_Q_vuVn2eQo>
+- **`[R073]`** YouTube t-gAi7nYcA *(Ch. 08)* — <https://www.youtube.com/watch?v=t-gA_i7nYcA>
+- **`[R074]`** YouTube YdlTkFYtjR4 *(Ch. 22)* — <https://www.youtube.com/watch?v=YdlTkFYtjR4>
+- **`[R075]`** YouTube — Session Mode *(Ch. 17)* — <https://www.youtube.com/watch?v=d9G5F-57VVI>
+- **`[R076]`** youtube.com — watch *(Ch. 09)* — <https://www.youtube.com/watch?v=pTbSMKGQ_rU>
+- **`[R077]`** YouTube: CB6Zi8XnAzg *(Ch. 12)* — <https://www.youtube.com/watch?v=CB6Zi8XnAzg>
+- **`[R078]`** YouTube: KupNZ8AGPRs *(Ch. 13)* — <https://www.youtube.com/watch?v=KupNZ8AGPRs>
+- **`[R079]`** YouTube: vtjqyvh0QCY *(Ch. 13)* — <https://www.youtube.com/watch?v=vtjqyvh0QCY>
+
+### B. Academic Learning Science, Efficacy Trials & Regulatory/Policy Sources (157)
+
+- **`[R080]`** ACL Anthology P16-1174 *(Ch. 25)* — <https://aclanthology.org/P16-1174/>
+- **`[R081]`** ACM Proc. HCI, 2025 *(Ch. 02)* — <https://www.researchgate.net/publication/396222032_From_In-Game_Behaviors_to_Learning_Gains_Constructing_Bayesian_Networks_for_Stealth_Assessment>
+- **`[R082]`** Akin Gump Tracker, 2025 *(Ch. 32)* — <https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/new-coppa-obligations-for-ai-technologies-collecting-data-from-children>
+- **`[R083]`** Apple App Review Guidelines *(Ch. 28, Ch. 34, Ch. 36)* — <https://developer.apple.com/app-store/review/guidelines/>
+- **`[R084]`** APS Summary *(Ch. 13)* — <https://www.psychologicalscience.org/publications/brain-training.html>
+- **`[R085]`** Art. 8 GDPR *(Ch. 28)* — <https://gdpr-info.eu/art-8-gdpr/>
+- **`[R086]`** arXiv, 2026 *(Ch. 02)* — <https://arxiv.org/html/2603.18873v1>
+- **`[R087]`** arXiv:1506.05908 *(Ch. 25)* — <https://arxiv.org/abs/1506.05908>
+- **`[R088]`** arXiv:1604.02416 *(Ch. 25)* — <https://arxiv.org/abs/1604.02416>
+- **`[R089]`** arXiv:1907.06837 *(Ch. 25)* — <https://arxiv.org/html/1907.06837v1>
+- **`[R090]`** arXiv:2610.10548, 2026 *(Ch. 25)* — <https://arxiv.org/html/2610.10548v1>
+- **`[R091]`** Assessing Implicit Computational Thinking in Zoombinis Puzzle Gameplay (2021 PDF) *(Ch. 11)* — <https://learninganalytics.upenn.edu/ryanbaker/CHB-D-19-03159R1.pdf>
+- **`[R092]`** Baker et al., AIED 2005 / ResearchGate *(Ch. 25)* — <https://www.researchgate.net/publication/221413987_Adapting_to_When_Students_Game_an_Intelligent_Tutoring_System>
+- **`[R093]`** Baker Retrospective PDF *(Ch. 25)* — <https://learninganalytics.upenn.edu/ryanbaker/PSCS-gaming-v6.pdf>
+- **`[R094]`** Beck & Chang, 2007 / cited in ERIC ED560760 *(Ch. 25)* — <http://files.eric.ed.gov/fulltext/ED560760.pdf>
+- **`[R095]`** BERA Blog, 2026 *(Ch. 24)* — <https://www.bera.ac.uk/blog/lessons-learned-from-game-based-learning-in-science-education>
+- **`[R096]`** Boaler, Stanford News 2012 *(Ch. 31)* — <https://ed.stanford.edu/news/boaler-timed-tests-and-development-math-anxiety>
+- **`[R097]`** Cambridge Core, 2018 *(Ch. 17)* — <https://www.cambridge.org/core/journals/british-journal-of-music-education/article/playing-to-learn-or-learning-to-play-playing-rocksmith-to-learn-electric-guitar-and-bass-in-nordic-music-teacher-education/0119E77C73FA85167F9185ABD7EFFB43>
+- **`[R098]`** Cambridge Studies in Second Language Acquisition, 2026 *(Ch. 27)* — <https://www.cambridge.org/core/services/aop-cambridge-core/content/view/68C0E7E296669798089C84CDC7F3BB9E/S0272263126101521a.pdf/comparing_the_effectiveness_of_duolingo_classroom_instruction_and_classroom_duolingo_instruction_conditions_on_beginnerlevel_french_language_development.pdf>
+- **`[R099]`** Case Docket 132-3212 *(Ch. 27)* — <https://www.ftc.gov/legal-library/browse/cases-proceedings/132-3212-lumos-labs-inc-lumosity-mobile-online-cognitive-game>
+- **`[R100]`** Cookiebot COPPA Guide, Dec 2026 *(Ch. 34)* — <https://www.cookiebot.com/us/coppa-compliance-requirements-checklist/>
+- **`[R101]`** COPPA Compliant App Development Guide, 2026 *(Ch. 28)* — <https://www.sportsfirst.net/post/coppa-compliant-app-development>
+- **`[R102]`** Davis Polk Client Update, Apr 2026 *(Ch. 28)* — <https://www.davispolk.com/insights/client-update/ftc-prioritizes-coppa-enforcement-new-compliance-obligations-take-effect>
+- **`[R103]`** Decker-Woodrow et al., 2023 *(Ch. 16)* — <https://www.tandfonline.com/doi/full/10.1080/19345747.2023.2269918>
+- **`[R104]`** e55518 *(Ch. 13)* — <https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0055518>
+- **`[R105]`** EDM 2016 PDF *(Ch. 25)* — <https://www.educationaldatamining.org/EDM2016/proceedings/paper_144.pdf>
+- **`[R106]`** Educational Psychology Review, 26(1), ERIC EJ1036777 *(Ch. 31)* — <https://eric.ed.gov/?id=EJ1036777>
+- **`[R107]`** EMNLP 2026 — Inertia Bias & Sycophancy *(Ch. 32)* — <https://aclanthology.org/2026.emnlp-main.1860.pdf>
+- **`[R108]`** ERIC ED599186 *(Ch. 25)* — <https://files.eric.ed.gov/fulltext/ED599186.pdf>
+- **`[R109]`** ERIC ED682369, 2026 *(Ch. 14)* — <https://files.eric.ed.gov/fulltext/ED682369.pdf>
+- **`[R110]`** ERIC EJ1263249 *(Ch. 29)* — <https://eric.ed.gov/?id=EJ1263249>
+- **`[R111]`** Fairplay Press Release, Feb 2021 *(Ch. 21, Ch. 26, Ch. 36)* — <https://fairplayforkids.org/feb-19-2021-advocates-to-ftc-prodigy-math-game-preys-on-kids-and-families/>
+- **`[R112]`** Federal Register Final Rule, Apr 2025 *(Ch. 28, Ch. 32, Ch. 34)* — <https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule>
+- **`[R113]`** Final Order Approval, Apr 9, 2015 *(Ch. 27)* — <https://www.ftc.gov/news-events/news/press-releases/2015/04/ftc-approves-final-order-barring-company-making-unsubstantiated-claims-related-products-brain>
+- **`[R114]`** Finnegan Enforcement Update, May 2026 *(Ch. 28, Ch. 32)* — <https://www.finnegan.com/en/insights/articles/coppas-amended-rule-is-now-in-full-effect-what-operators-need-to-know.html>
+- **`[R115]`** Finnegan, Jul 2025 *(Ch. 28)* — <https://www.finnegan.com/en/insights/articles/the-ftcs-updated-coppa-rule-redefining-childrens-digital-privacy-protection.html>
+- **`[R116]`** FTC Business Guidance, Sep 2020 *(Ch. 33)* — <https://www.ftc.gov/business-guidance/blog/2020/09/10-million-abcmouse-settlement-avoiding-auto-renewal-traps>
+- **`[R117]`** FTC Case Summary Docket 172-3186 *(Ch. 03, Ch. 28)* — <https://www.ftc.gov/legal-library/browse/cases-proceedings/172-3186-age-learning-inc-abcmouse>
+- **`[R118]`** FTC Docket 142-3206 *(Ch. 27)* — <https://www.ftc.gov/legal-library/browse/cases-proceedings/142-3206-learningrx-franchise-corp>
+- **`[R119]`** FTC Final Order, Mar 2023 *(Ch. 28)* — <https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-finalizes-order-requiring-fortnite-maker-epic-games-pay-245-million-tricking-users-making>
+- **`[R120]`** FTC Press Release, Dec 19, 2022 *(Ch. 28, Ch. 36)* — <https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations>
+- **`[R121]`** FTC Press Release, Jan 16, 2025 *(Ch. 28, Ch. 32, Ch. 36)* — <https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-finalizes-changes-childrens-privacy-rule-limiting-companies-ability-monetize-kids-data>
+- **`[R122]`** FTC Press Release, Jan 20, 2015 *(Ch. 27)* — <https://www.ftc.gov/news-events/news/press-releases/2015/01/makers-jungle-rangers-computer-game-kids-settle-ftc-charges-they-deceived-consumers-baseless-brain>
+- **`[R123]`** FTC Press Release, Jan 5, 2016 *(Ch. 01, Ch. 02, Ch. 13, Ch. 27, Ch. 35, Ch. 36)* — <https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program>
+- **`[R124]`** FTC Press Release, May 18, 2016 *(Ch. 27)* — <https://www.ftc.gov/news-events/news/press-releases/2016/05/marketers-one-one-brain-training-programs-settle-ftc-charges-claims-about-ability-treat-severe>
+- **`[R125]`** FTC Press Release, Sep 2, 2020 *(Ch. 03, Ch. 28, Ch. 33, Ch. 36)* — <https://www.ftc.gov/news-events/news/press-releases/2020/09/childrens-online-learning-program-abcmouse-pay-10-million-settle-ftc-charges-illegal-marketing>
+- **`[R126]`** FTC Refund Release *(Ch. 28)* — <https://www.ftc.gov/news-events/news/press-releases/2021/04/ftc-sends-refunds-consumers-unfairly-billed-abcmouse-memberships>
+- **`[R127]`** FTC Stipulated Final Order PDF *(Ch. 27)* — <https://www.ftc.gov/system/files/documents/cases/160105lumoslabsstip.pdf>
+- **`[R128]`** Fyfe & Nathan, 2018 *(Ch. 31)* — <https://www.researchgate.net/publication/322765369_Making_concreteness_fading_more_concrete_as_a_theory_of_instruction_for_promoting_transfer>
+- **`[R129]`** Fyfe et al. 2014 via ResearchGate *(Ch. 31)* — <https://www.researchgate.net/publication/262943993_Concreteness_Fading_in_Mathematics_and_Science_Instruction_A_Systematic_Review>
+- **`[R130]`** Gee, 2003 / ResearchGate *(Ch. 24)* — <https://www.researchgate.net/publication/220686314_What_Video_Games_Have_to_Teach_Us_About_Learning_and_Literacy>
+- **`[R131]`** Google Play 2021 Help *(Ch. 33)* — <https://support.google.com/googleplay/android-developer/answer/10632485?hl=en>
+- **`[R132]`** Google Play Families Policy *(Ch. 28, Ch. 35)* — <https://support.google.com/googleplay/android-developer/answer/9893335?hl=en>
+- **`[R133]`** Google Play Help, 2026 *(Ch. 33)* — <https://support.google.com/googleplay/android-developer/answer/16954621?hl=en>
+- **`[R134]`** GraphoGame Rime RCT, Frontiers 2020 *(Ch. 27)* — <https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2020.00132/full>
+- **`[R135]`** Habgood & Ainsworth, 2011 *(Ch. 02, Ch. 24)* — <https://www.tandfonline.com/doi/abs/10.1080/10508406.2010.508029>
+- **`[R136]`** HAL / Inria, 2022 *(Ch. 02, Ch. 24)* — <https://inria.hal.science/hal-03652037/document>
+- **`[R137]`** Huettl helps curtail Native stereotypes in Oregon Trail update *(Ch. 04)* — <https://news.unl.edu/article/huettl-helps-curtail-native-stereotypes-in-oregon-trail-update>
+- **`[R138]`** ICO Children's Code *(Ch. 28)* — <https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/introduction-to-the-childrens-code/>
+- **`[R139]`** ICO Code Standards *(Ch. 28)* — <https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/age-appropriate-design-a-code-of-practice-for-online-services/code-standards/>
+- **`[R140]`** IES 2025 Explainer *(Ch. 27)* — <https://ies.ed.gov/ies/2025/01/essa-tiers-evidence>
+- **`[R141]`** IES REL Central, Jan 2025 *(Ch. 35)* — <https://ies.ed.gov/rel-central/2025/01/module-3-chapter-3-requirements-evidence-effectiveness-and-design-standards>
+- **`[R142]`** IES WWC ESSA Evidence Guide *(Ch. 27, Ch. 35)* — <https://ies.ed.gov/ncee/wwc/essa>
+- **`[R143]`** IJHCS via ResearchGate *(Ch. 30)* — <https://www.researchgate.net/publication/268748758_Touch_interaction_for_children_aged_3_to_6_years_Experimental_findings_and_relationship_to_motor_skills>
+- **`[R144]`** Ito, 2006 PDF *(Ch. 02)* — <https://escholarship.org/content/qt2bm2q55m/qt2bm2q55m.pdf>
+- **`[R145]`** JCMST 2019 Abstract *(Ch. 27)* — <https://www.researchgate.net/publication/334046026_Integrating_a_Game_Design_Model_in_a_Serious_Video_Game_for_Learning_Fractions_in_Mathematics_Journal_of_Computers_in_Mathematics_and_Science_Teaching>
+- **`[R146]`** Jiang et al., 2021 via ResearchGate *(Ch. 27)* — <https://www.researchgate.net/publication/357763104_Evaluating_the_reading_and_listening_outcomes_of_beginning-level_Duolingo_courses>
+- **`[R147]`** Kroesbergen et al. / Frontiers in Psychology, 2016, PMC *(Ch. 27)* — <https://pmc.ncbi.nlm.nih.gov/articles/PMC5030270/>
+- **`[R148]`** Lee et al., 2014 UW PDF *(Ch. 27)* — <https://homes.cs.washington.edu/~zoran/lee2014lib.pdf>
+- **`[R149]`** Lillard et al., 2015, cited via ERIC ED677356 *(Ch. 29)* — <https://files.eric.ed.gov/fulltext/ED677356.pdf?hl=pt-BR>
+- **`[R150]`** Logo Foundation, 2015 *(Ch. 01, Ch. 02)* — <https://el.media.mit.edu/logo-foundation/what_is_logo/history.html>
+- **`[R151]`** Long & Aleven, 2017 *(Ch. 16)* — <https://www.researchgate.net/publication/316573598_Educational_Game_and_Intelligent_Tutoring_System_A_Classroom_Study_and_Comparative_Design_Analysis>
+- **`[R152]`** Loughborough Univ. Repository PDF *(Ch. 02)* — <https://repository.lboro.ac.uk/ndownloader/files/55434506/1>
+- **`[R153]`** Malone & Lepper PDF, METU OCW *(Ch. 24)* — <https://ocw.metu.edu.tr/pluginfile.php/2340/mod_resource/content/0/ceit706/week3/MakingLearningFun-ATaxonomyOfIntrinsicMotivationsForLearning.pdf>
+- **`[R154]`** Matlen & Devlin, CHI 2020 *(Ch. 16)* — <https://web.stanford.edu/~kdevlin/Papers/Matlen-Devlin_CHI2020.pdf>
+- **`[R155]`** Mayer, Cambridge Handbook of Multimedia Learning, Ch. 12 *(Ch. 29)* — <https://www.cambridge.org/core/books/cambridge-handbook-of-multimedia-learning/principles-for-reducing-extraneous-processing-in-multimedia-learning-coherence-signaling-redundancy-spatial-contiguity-and-temporal-contiguity-principles/CD5B7AE1279A9AB81F8EEBB53DBEC86E>
+- **`[R156]`** McTigue et al., 2020, ERIC *(Ch. 27)* — <https://eric.ed.gov/?id=EJ1238280>
+- **`[R157]`** Michigan DyslexiaHelp PDF *(Ch. 29)* — <https://dyslexiahelp.umich.edu/wp-content/uploads/2014/02/good_fonts_for_dyslexia_study.pdf>
+- **`[R158]`** MIT Media Lab, 2017 *(Ch. 24)* — <https://www.media.mit.edu/posts/the-seeds-that-seymour-sowed/>
+- **`[R159]`** MIT Press Direct, 2007 *(Ch. 24)* — <https://direct.mit.edu/books/monograph/4392/Persuasive-GamesThe-Expressive-Power-of-Videogames>
+- **`[R160]`** MIT Press: Stealth Assessment *(Ch. 35)* — <https://direct.mit.edu/books/oa-monograph/3700/Stealth-AssessmentMeasuring-and-Supporting>
+- **`[R161]`** MTAGIC Summary *(Ch. 30)* — <https://www.researchgate.net/publication/278658203_Designing_smarter_touch-based_interfaces_for_educational_contexts>
+- **`[R162]`** nav.education *(Ch. 35)* — <https://nav.education/blog/esa-funds-microschool-state-guide/>
+- **`[R163]`** news.cs.washington.edu *(Ch. 16, Ch. 36)* — <https://news.cs.washington.edu/2013/06/12/washington-state-algebra-challenge-early-summary/>
+- **`[R164]`** NHERI 2024–25 Study, Feb 2026 *(Ch. 35)* — <https://nheri.org/how-many-homeschool-students-are-there-in-the-united-states/>
+- **`[R165]`** NHERI Fast Facts, May 2026 *(Ch. 35)* — <https://nheri.org/research-facts-on-homeschooling/>
+- **`[R166]`** Ninth Circuit Opinion, Dec 2025 *(Ch. 33)* — <https://cdn.ca9.uscourts.gov/datastore/opinions/2025/12/11/25-2935.pdf>
+- **`[R167]`** NSF PAR PDF *(Ch. 27)* — <https://par.nsf.gov/servlets/purl/10570092>
+- **`[R168]`** Open-Access Author PDF *(Ch. 02, Ch. 24, Ch. 36)* — <https://shura.shu.ac.uk/3556/1/Habgood_Ainsworth_final.pdf>
+- **`[R169]`** Owen et al., 2010, PMC *(Ch. 13, Ch. 27, Ch. 36)* — <https://pmc.ncbi.nlm.nih.gov/articles/PMC2884087/>
+- **`[R170]`** Oxford Academic, 2026 *(Ch. 02)* — <https://academic.oup.com/policing/article/20/Supplement_1/i116/8846887>
+- **`[R171]`** Papert & Harel, 1991 PDF *(Ch. 02)* — <https://web.media.mit.edu/~calla/web_comunidad/Reading-En/situating_constructionism.pdf>
+- **`[R172]`** Places & Challenges Guide *(Ch. 11)* — <https://www.terc.edu/zoombinis/extras/places-challenges-guide/>
+- **`[R173]`** PLoS ONE, 2012 *(Ch. 13)* — <https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029676>
+- **`[R174]`** PMC 2023 Algebra Impacts Review *(Ch. 24, Ch. 27, Ch. 36)* — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10125888/>
+- **`[R175]`** PMC 2023 Study *(Ch. 29)* — <https://pmc.ncbi.nlm.nih.gov/articles/PMC10176302/>
+- **`[R176]`** PMC4748544 *(Ch. 24, Ch. 36)* — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4748544/>
+- **`[R177]`** PMC4935681 *(Ch. 30)* — <https://pmc.ncbi.nlm.nih.gov/articles/PMC4935681/>
+- **`[R178]`** PMC5179514 *(Ch. 13)* — <https://pmc.ncbi.nlm.nih.gov/articles/PMC5179514/>
+- **`[R179]`** PMC5629233 *(Ch. 29)* — <https://pmc.ncbi.nlm.nih.gov/articles/PMC5629233/>
+- **`[R180]`** PMC5934461 *(Ch. 29)* — <https://pmc.ncbi.nlm.nih.gov/articles/PMC5934461/>
+- **`[R181]`** PMC5978598 *(Ch. 25)* — <https://pmc.ncbi.nlm.nih.gov/articles/PMC5978598/>
+- **`[R182]`** PMC6831579 *(Ch. 25)* — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6831579/>
+- **`[R183]`** PMC9923845 *(Ch. 29)* — <https://pmc.ncbi.nlm.nih.gov/articles/PMC9923845/>
+- **`[R184]`** proceedings.mlr.press *(Ch. 20)* — <https://proceedings.mlr.press/v339/ilidio26a.html>
+- **`[R185]`** PubMed *(Ch. 27)* — <https://pubmed.ncbi.nlm.nih.gov/27697851/>
+- **`[R186]`** PubMed 21911349 *(Ch. 29)* — <https://pubmed.ncbi.nlm.nih.gov/21911349/>
+- **`[R187]`** PubMed, 1999 *(Ch. 24)* — <https://pubmed.ncbi.nlm.nih.gov/10589297/>
+- **`[R188]`** PubMed, 2019 *(Ch. 25)* — <https://pubmed.ncbi.nlm.nih.gov/31690723/>
+- **`[R189]`** putnamcountyny.gov — TV Screen Sense.pdf *(Ch. 28)* — <https://www.putnamcountyny.gov/images/Departments/Department_of_Health/PDF_Documents/ei/TV_Screen_Sense.pdf>
+- **`[R190]`** R. Philip Bouchard: Oregon trailblazer *(Ch. 06)* — <https://honors.uga.edu/r-philip-bouchard-oregon-trailblazer-creating-the-classic-80s-version-of-the-oregon-trail/>
+- **`[R191]`** ResearchGate *(Ch. 30)* — <https://www.researchgate.net/publication/328971307_Touch_Gesture_Performed_by_Children_under_3_Years_Old_When_Drawing_and_Coloring_on_a_Tablet>
+- **`[R192]`** ResearchGate RCT, 2014 *(Ch. 03)* — <https://www.researchgate.net/publication/260638069_A_Randomized_Trial_of_an_Elementary_School_Mathematics_Software_Intervention_Spatial-Temporal_Math>
+- **`[R193]`** ResearchGate — Zones of Proximal Flow *(Ch. 02)* — <https://www.researchgate.net/publication/262328721_The_Zones_of_Proximal_flow_Guiding_students_through_a_space_of_computational_thinking_skills_and_challenges>
+- **`[R194]`** ResearchGate, 2019 *(Ch. 24)* — <https://www.researchgate.net/publication/337109137_Measuring_Preferences_in_Game_Mechanics_Towards_Personalized_Chocolate-Covered_Broccoli>
+- **`[R195]`** ResearchGate, 2022 *(Ch. 02, Ch. 24)* — <https://www.researchgate.net/publication/362685334_Learning_by_doing_Intrinsic_Integration_directs_attention_to_increase_learning_in_games>
+- **`[R196]`** researchgate.net — 268692319 Benefits of concreteness fading for children *(Ch. 31)* — <https://www.researchgate.net/publication/268692319_Benefits_of_concreteness_fading_for_children>
+- **`[R197]`** researchgate.net — 327863357 Evaluating Children *(Ch. 30)* — <https://www.researchgate.net/publication/327863357_Evaluating_Children>
+- **`[R198]`** researchgate.net — 360569507 Development of Curriculum Guides for the Assa *(Ch. 19)* — <https://www.researchgate.net/publication/360569507_Development_of_Curriculum_Guides_for_the_Assassin>
+- **`[R199]`** researchgate.net — 387318925 Guiding teachers *(Ch. 19)* — <https://www.researchgate.net/publication/387318925_Guiding_teachers>
+- **`[R200]`** researchgate.net — 408298407 The Effect of Middle School Students *(Ch. 14)* — <https://www.researchgate.net/publication/408298407_The_Effect_of_Middle_School_Students>
+- **`[R201]`** Retracing The Oregon Trail, California History, 99(3), 53–63 *(Ch. 04)* — <https://online.ucpress.edu/ch/article/99/3/53/189887/Retracing-The-Oregon-Trail>
+- **`[R202]`** Rey, 2012 via Semantic Scholar *(Ch. 29)* — <https://www.semanticscholar.org/paper/A-Review-of-Research-and-a-Meta-Analysis-of-the-Rey/63c23d91ab960ee04f277b95e3b262b9c24a5981>
+- **`[R203]`** Sala & Gobet, 2017, PubMed *(Ch. 27)* — <https://pubmed.ncbi.nlm.nih.gov/29276344/>
+- **`[R204]`** Sala & Gobet, 2020, PubMed *(Ch. 27)* — <https://pubmed.ncbi.nlm.nih.gov/31939109/>
+- **`[R205]`** Sala, Aksayli, Tatlidil, Tatsumi, Gondo, & Gobet, 2019 *(Ch. 27)* — <https://online.ucpress.edu/collabra/article/5/1/18/113004/Near-and-Far-Transfer-in-Cognitive-Training-A>
+- **`[R206]`** SEC Form 10-K, FY2007 *(Ch. 01)* — <https://www.sec.gov/Archives/edgar/data/1138951/000119312508054678/d10k.htm>
+- **`[R207]`** SEC Q3 2026 Shareholder Letter *(Ch. 20, Ch. 32, Ch. 33, Ch. 34)* — <https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm>
+- **`[R208]`** SEC Q4/FY2025 Shareholder Letter *(Ch. 20, Ch. 33, Ch. 34, Ch. 36)* — <https://www.sec.gov/Archives/edgar/data/1562088/000162828026012513/q4fy25duolingo12-31x25shar.htm>
+- **`[R209]`** Semantic Scholar *(Ch. 02)* — <https://www.semanticscholar.org/paper/Knowledge-tracing%3A-Modeling-the-acquisition-of-Corbett-Anderson/645b2c28c28bd28eaa187a2faafa5ec12bc12e3a>
+- **`[R210]`** Semantic Scholar *(Ch. 24)* — <https://www.semanticscholar.org/paper/Toward-a-Theory-of-Intrinsically-Motivating-Malone/9fea9e0d6c4470d2ed8ed29ccf5e3eb27550ccad>
+- **`[R211]`** Semantic Scholar, 2026 *(Ch. 14)* — <https://www.semanticscholar.org/paper/Effectiveness-of-a-minecraft-education-intervention-Slattery-Butler/0d07b58ec637a88ac291650ec7164f5c2109b071>
+- **`[R212]`** Sen. Markey Press Release *(Ch. 21, Ch. 36)* — <https://www.markey.senate.gov/news/press-releases/with-more-children-online-during-the-pandemic-senator-markey-rep-castor-call-for-investigation-of-prodigy-educations-online-math-game-for-kids>
+- **`[R213]`** SHURA, 2011 *(Ch. 24)* — <https://shura.shu.ac.uk/3556/>
+- **`[R214]`** Shute & Rahimi, FSU Preprint PDF *(Ch. 27)* — <https://myweb.fsu.edu/vshute/pdf/saecdpreprint.pdf>
+- **`[R215]`** Shute et al., IJT PDF *(Ch. 27)* — <https://myweb.fsu.edu/vshute/pdf/IJT.pdf>
+- **`[R216]`** Shute, FSU Handbook PDF *(Ch. 27)* — <https://myweb.fsu.edu/vshute/pdf/sa_handbook.pdf>
+- **`[R217]`** Simons et al., 2016, APS *(Ch. 13, Ch. 27)* — <https://www.psychologicalscience.org/journals/pspi/1529100616661983/>
+- **`[R218]`** Simons et al., 2016, PDF *(Ch. 27, Ch. 36)* — <https://cogsci.northwestern.edu/events/2016-2017-events/simonsEtAl_2016-BrainTraining.pdf>
+- **`[R219]`** Sweller 2010 synthesis via PMC *(Ch. 29)* — <https://pmc.ncbi.nlm.nih.gov/articles/PMC12246501/>
+- **`[R220]`** Sweller, van Merriënboer, & Paas, 2019, Educational Psychology Review / ERIC *(Ch. 29)* — <https://eric.ed.gov/?id=EJ1217401>
+- **`[R221]`** SymCode Paper, Oct 2025 *(Ch. 32)* — <https://arxiv.org/html/2510.25975v1>
+- **`[R222]`** TERC Blog, 2020 *(Ch. 11, Ch. 36)* — <https://blog.terc.edu/computational-thinking-and-game-based-learning>
+- **`[R223]`** TERC Computational Thinking Study *(Ch. 11)* — <https://www.terc.edu/publications/the-development-of-students-computational-thinking-practices-in-elementary-and-middle-school-classes-using-the-learning-game-zoombinis/>
+- **`[R224]`** Testing GraphoGame, Taylor & Francis 2022 *(Ch. 27)* — <https://www.tandfonline.com/doi/full/10.1080/10888438.2022.2052884>
+- **`[R225]`** The Mathematical Learning of Zoombinis (PDF) *(Ch. 11)* — <https://www.terc.edu/edge/wp-content/uploads/sites/30/2021/03/mathlearning-1.pdf>
+- **`[R226]`** U.S. Dept. of Education PDF *(Ch. 27)* — <https://www.ed.gov/sites/ed/files/2022/03/Finding.Tier_.1-3.Evidence.from_.the_.WWC_.2022.02.22.pdf>
+- **`[R227]`** UNH Research Summary PDF *(Ch. 29)* — <https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf>
+- **`[R228]`** Validating Game-Based Learning Assessment (Taylor & Francis, Feb 2026) *(Ch. 11)* — <https://www.tandfonline.com/doi/full/10.1080/15391523.2025.2590018>
+- **`[R229]`** W3C WAI — Understanding SC 2.5.8 *(Ch. 30)* — <https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html>
+- **`[R230]`** W3C WCAG 2.2 Standard *(Ch. 29)* — <https://www.w3.org/TR/WCAG22/>
+- **`[R231]`** Wang & Tahir, 2020 / Semantic Scholar *(Ch. 26)* — <https://www.semanticscholar.org/paper/The-effect-of-using-Kahoot!-for-learning-A-review-Wang-Tahir/acf384e74a18b1f907a4654c933fa527bf472be8>
+- **`[R232]`** White Rose ePrints PDF *(Ch. 02, Ch. 24)* — <https://eprints.whiterose.ac.uk/id/eprint/189921/1/LearningByDoingCuttingAndIacovides090822.pdf>
+- **`[R233]`** Ye, Su & Cao, KDD 2022 / ResearchGate *(Ch. 25)* — <https://www.researchgate.net/publication/369233423_A_Stochastic_Shortest_Path_Algorithm_for_Optimizing_Spaced_Repetition_Scheduling>
+- **`[R234]`** Yudelson, Koedinger & Gordon, 2013 / EDM Survey *(Ch. 25)* — <https://arxiv.org/html/2201.06953>
+- **`[R235]`** Zoombinis Detailed Guide (PDF) *(Ch. 11)* — <https://www.terc.edu/zoombinis/wp-content/uploads/sites/16/2021/01/ZoombinisDetailedGuide.pdf>
+- **`[R236]`** Zosh et al., 2018 / PMC *(Ch. 02)* — <https://pmc.ncbi.nlm.nih.gov/articles/PMC6084083/>
+
+### C. Primary Developer Postmortems, Manuals, Source Code, Wikis & Storefronts (630)
+
+- **`[R237]`** 11 Fun Facts About Zoombinis — Mental Floss (2021) *(Ch. 11, Ch. 36)* — <https://www.mentalfloss.com/fun/video-games/zoombinis-game-facts>
+- **`[R238]`** 2015 Q&A *(Ch. 18)* — <https://tomorrowcorporation.com/posts/questions-about-the-machine>
+- **`[R239]`** 2016 *(Ch. 17)* — <https://news.xbox.com/en-us/2016/10/03/rocksmith-2014-edition-remastered-is-now-available-for-xbox-one/>
+- **`[R240]`** 2016 TACCESS PDF *(Ch. 29)* — <https://www.superarladislexia.org/pdf/2016-Luz%20Rello-Fonts-taccess.pdf>
+- **`[R241]`** 2021 Apple Design Awards *(Ch. 23, Ch. 36)* — <https://www.apple.com/newsroom/2021/06/apple-announces-winners-of-the-2021-apple-design-awards/>
+- **`[R242]`** 2022 A2–B1 Whitepaper PDF *(Ch. 27)* — <https://duolingo-papers.s3.amazonaws.com/reports/Duolingo_whitepaper_language_read_listen_A2_to_B1_2022.pdf>
+- **`[R243]`** 2023 App Store Awards *(Ch. 23, Ch. 36)* — <https://www.apple.com/newsroom/2023/11/apple-unveils-app-store-award-winners-the-best-apps-and-games-of-2023/>
+- **`[R244]`** 7 Billion Humans — Wikipedia *(Ch. 03, Ch. 18, Ch. 32, Ch. 36)* — <https://en.wikipedia.org/wiki/7_Billion_Humans>
+- **`[R245]`** 9to5Mac, 2022 *(Ch. 01)* — <https://9to5mac.com/2022/09/15/pok-pok-ios-kids-space-update/>
+- **`[R246]`** A Robot Odyssey Odyssey (Medium) *(Ch. 05)* — <https://medium.com/@sean.duggan/a-robot-odyssey-odyssey-34707092639d>
+- **`[R247]`** ABCmouse Support *(Ch. 33)* — <https://support.abcmouse.com/hc/en-us/articles/34385411866391-Subscription-Pricing-Options-for-ABCmouse>
+- **`[R248]`** Accessibility.build WCAG 2.5.8 *(Ch. 30)* — <https://accessibility.build/wcag/2-5-8>
+- **`[R249]`** Accessible Palettes Guide *(Ch. 29)* — <https://www.webyes.com/blogs/accessible-color-palettes/>
+- **`[R250]`** actonacademy.org *(Ch. 35)* — <https://actonacademy.org/>
+- **`[R251]`** Adafruit Blog, 2021 *(Ch. 03)* — <https://blog.adafruit.com/2021/09/21/the-history-of-the-logo-language-an-updated-post-vintagecomputing-programming-history/>
+- **`[R252]`** Adventure (1980 video game) *(Ch. 05)* — <https://en.wikipedia.org/wiki/Adventure_(1980_video_game>
+- **`[R253]`** AI Engineer, 2026 *(Ch. 20, Ch. 25)* — <https://ai.engineer/orgs/duolingo>
+- **`[R254]`** ai-game.dev Disclosure Guide, 2026 *(Ch. 32)* — <https://ai-game.dev/blog/steam-ai-generated-content-disclosure>
+- **`[R255]`** Android Developers Blog, Jun 2026 *(Ch. 33)* — <https://android-developers.googleblog.com/2026/06/play-expanded-billing.html>
+- **`[R256]`** AoM Analysis, 2019 *(Ch. 03)* — <https://videogames.supertran.net/2019/01/shenzhen-io-pc-2016.html>
+- **`[R257]`** App 246580 *(Ch. 12)* — <https://store.steampowered.com/app/246580/>
+- **`[R258]`** App Store Awards 2026 *(Ch. 35)* — <https://developer.apple.com/app-store/app-store-awards-2026/>
+- **`[R259]`** App Store DK Reviews *(Ch. 23)* — <https://apps.apple.com/dk/app/pok-pok-montessori-preschool/id1550204730>
+- **`[R260]`** App Store ID 1529174508 *(Ch. 31)* — <https://apps.apple.com/us/app/kahoot-numbers-by-dragonbox/id1529174508?uo=4>
+- **`[R261]`** App Store ID 591626572 *(Ch. 31)* — <https://apps.apple.com/us/app/endless-alphabet/id591626572?uo=4>
+- **`[R262]`** App Store ID 908519492 *(Ch. 30)* — <https://apps.apple.com/us/app/swift-playground/id908519492?uo=4>
+- **`[R263]`** App Store listing *(Ch. 28, Ch. 29)* — <https://apps.apple.com/us/app/pok-pok-montessori-preschool/id1550204730?uo=4>
+- **`[R264]`** App Store Reviews — Endless Wordplay *(Ch. 31)* — <https://apps.apple.com/us/app/727871636?see-all=reviews&platform=iphone>
+- **`[R265]`** App Store US *(Ch. 33, Ch. 34)* — <https://apps.apple.com/us/app/slice-fractions-2/id1313342412>
+- **`[R266]`** App Store — Endless Alphabet *(Ch. 23, Ch. 33, Ch. 36)* — <https://apps.apple.com/ca/app/endless-alphabet/id591626572>
+- **`[R267]`** AppBrain *(Ch. 01)* — <https://www.appbrain.com/appstore/endless-alphabet/ios-591626572>
+- **`[R268]`** AppBrain, 2021 *(Ch. 16)* — <https://www.appbrain.com/app/dragonbox-algebra-12/com.wewanttoknow.DragonBox2>
+- **`[R269]`** Appetite UI Target Size Analysis, 2026 *(Ch. 30)* — <https://www.appetiteui.com/blog/touch-target-size-ios-android>
+- **`[R270]`** Apple App Store *(Ch. 01, Ch. 23)* — <https://apps.apple.com/us/app/pok-pok-montessori-preschool/id1550204730>
+- **`[R271]`** Apple App Store, 2026 *(Ch. 03)* — <https://apps.apple.com/us/app/endless-alphabet/id591626572>
+- **`[R272]`** Apple App Store, 2026 *(Ch. 03)* — <https://apps.apple.com/us/app/slice-fractions/id794730213>
+- **`[R273]`** Apple Design Awards 2026 *(Ch. 35)* — <https://developer.apple.com/design/awards/>
+- **`[R274]`** Apple Developer Membership *(Ch. 33)* — <https://developer.apple.com/programs/whats-included/>
+- **`[R275]`** Apple Developer, Jul 2021 *(Ch. 23)* — <https://developer.apple.com/news/?id=5bcex7xf>
+- **`[R276]`** Apple HIG — Buttons *(Ch. 30)* — <https://developer.apple.com/design/human-interface-guidelines/buttons>
+- **`[R277]`** Apple Human Interface Guidelines — Accessibility *(Ch. 30)* — <https://developer.apple.com/design/human-interface-guidelines/accessibility>
+- **`[R278]`** Apple Newsroom, 2020 *(Ch. 33)* — <https://www.apple.com/newsroom/2020/11/apple-announces-app-store-small-business-program/>
+- **`[R279]`** Apple2Games — Leslie Grimm *(Ch. 01)* — <https://apple2games.com/wiki/Leslie_Grimm.html>
+- **`[R280]`** Autism Learn Play *(Ch. 23)* — <https://autismlearnplay.org/best-educational-apps-for-autistic-learners/>
+- **`[R281]`** Avant Assessment / CALICO 2024 PDF *(Ch. 27)* — <https://www.avantassessment.com/wp-content/uploads/Duolingo-English-Courses-in-Developing-Proficiency.pdf>
+- **`[R282]`** Axolotl Adventure Research Audit *(Ch. 03, Ch. 16, Ch. 27, Ch. 33, Ch. 34)* — <https://axolotladventure.com/research/05-competitive-landscape>
+- **`[R283]`** Beginner Orientation *(Ch. 17)* — <https://www.reddit.com/r/rocksmith/comments/14m15jw/absolute_beginner_baffled_rocksmith_2014/>
+- **`[R284]`** Berkeley Systems Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Berkeley_Systems>
+- **`[R285]`** Best Buy Preview, 2021 *(Ch. 30)* — <https://blog.bestbuy.ca/video-games/first-look-at-game-builder-garage-on-nintendo-switch>
+- **`[R286]`** BleepingComputer, Dec 2025 *(Ch. 23)* — <https://www.bleepingcomputer.com/offer/deals/this-montessori-inspired-app-for-kids-is-now-only-40-for-life/>
+- **`[R287]`** blog.khanacademy.org *(Ch. 32)* — <https://blog.khanacademy.org/khanmigos-first-chapter-changed-how-i-think-about-ai-a-note-from-sal-khan/>
+- **`[R288]`** Blooket Official Site *(Ch. 26)* — <https://www.blooket.com/>
+- **`[R289]`** Blooket Wiki — Gold Quest *(Ch. 21, Ch. 36)* — <https://blooket.fandom.com/wiki/Gold_Quest>
+- **`[R290]`** BlueThrone, 2026 *(Ch. 33)* — <https://bluethrone.io/blog/google-play-fees-2026>
+- **`[R291]`** Bogost PDF *(Ch. 24)* — <https://se4n.org/papers/bogost-rhetoric.pdf>
+- **`[R292]`** Bouchard, Crossing Rivers *(Ch. 04)* — <https://www.philipbouchard.com/oregon-trail/crossing-rivers.html>
+- **`[R293]`** Bouchard, Travel Screen *(Ch. 04)* — <https://www.philipbouchard.com/oregon-trail/travel-screen.html>
+- **`[R294]`** Brain Age: Train Your Brain in Minutes a Day! *(Ch. 01, Ch. 03, Ch. 13, Ch. 36)* — <https://en.wikipedia.org/wiki/Brain_Age:_Train_Your_Brain_in_Minutes_a_Day!>
+- **`[R295]`** BridgeBox Architecture Documentation, 2026 *(Ch. 26)* — <https://github.com/getonjbghelp/bridgebox>
+- **`[R296]`** Brighterly, Dec 2026 *(Ch. 33)* — <https://brighterly.com/blog/abcmouse-pricing/>
+- **`[R297]`** Brighterly, Dec 2026 *(Ch. 33)* — <https://brighterly.com/blog/brilliant-org-cost/>
+- **`[R298]`** Brighterly, Dec 2026 *(Ch. 21, Ch. 33)* — <https://brighterly.com/blog/prodigy-membership-cost/>
+- **`[R299]`** Brilliant Subscribe *(Ch. 33, Ch. 34)* — <https://brilliant.org/subscribe/>
+- **`[R300]`** Brilliant Ways to Pay *(Ch. 33, Ch. 35)* — <https://brilliant.org/help/pricing-and-plans/ways-to-pay-for-brilliant/>
+- **`[R301]`** Brilliant.org, 2026 *(Ch. 03)* — <https://brilliant.org/>
+- **`[R302]`** C64-Wiki *(Ch. 08)* — <https://www.c64-wiki.com/wiki/Sim_City>
+- **`[R303]`** Calc Tools *(Ch. 15)* — <https://wiki.kerbalspaceprogram.com/wiki/Calculation_tools>
+- **`[R304]`** Campus Technology, 2014 *(Ch. 27)* — <https://campustechnology.com/articles/2014/04/24/adaptive-game-based-platform-helps-students-master-concepts-in-algebra-challenge.aspx>
+- **`[R305]`** Carmen Sandiego Wiki, 2026 *(Ch. 07)* — <https://carmensandiego.fandom.com/wiki/Carmen_Sandiego_(2025_Video_Game>
+- **`[R306]`** Carmen Sandiego Wiki, 2026 *(Ch. 07)* — <https://carmensandiego.fandom.com/wiki/Where_in_the_World_is_Carmen_Sandiego%3F_(1985>
+- **`[R307]`** carminerodi.blog *(Ch. 19)* — <https://carminerodi.blog/2020/11/22/assassins-creed-discovery-tours-best-digital-tools-for-education-youth-work-learning/>
+- **`[R308]`** CCI Book Summary, 2013 *(Ch. 30)* — <https://jphourcade.com/book/child-computer-interaction-first-edition.pdf>
+- **`[R309]`** Chemistry Update Wiki *(Ch. 14)* — <https://minecraft.fandom.com/wiki/Chemistry_Update>
+- **`[R310]`** Chess.com Security Briefing, 2026 *(Ch. 03)* — <https://lensa.com/job-v1/chess/remote/chief-privacy-officer/0dc98f8976e116b138bd1963277ab039>
+- **`[R311]`** ChessKid Membership, 2026 *(Ch. 03)* — <https://www.chesskid.com/membership>
+- **`[R312]`** ChessKid Official, 2026 *(Ch. 03)* — <https://www.chesskid.com/>
+- **`[R313]`** ChessKid Safety, 2026 *(Ch. 03)* — <https://www.chesskid.com/learn/articles/how-to-understand-chesskids-safety-features2>
+- **`[R314]`** ChessKid Support, 2025 *(Ch. 03)* — <https://support.chesskid.com/en/articles/8858285-what-s-the-difference-between-a-free-account-a-gold-membership>
+- **`[R315]`** Children's Tech Review, 2015 *(Ch. 16)* — <http://childrenstech.com/files/2015/12/ctr189dec2015.pdf>
+- **`[R316]`** cited via German National Library PDF *(Ch. 29)* — <https://d-nb.info/1237220807/34>
+- **`[R317]`** Class Central, 2025 *(Ch. 20)* — <https://www.classcentral.com/report/duolingo-breaks-hearts-for-energy/>
+- **`[R318]`** classicreload.com — dosx the incredible machine.html *(Ch. 09)* — <https://classicreload.com/dosx-the-incredible-machine.html>
+- **`[R319]`** Cleoland, 2026 *(Ch. 21)* — <https://cleoland.com/compare/prodigy>
+- **`[R320]`** Clever PR, 2021 *(Ch. 21)* — <https://kahoot.com/press/2021/09/02/kahoot-completes-acquisition-clever/>
+- **`[R321]`** Code Factory *(Ch. 23)* — <https://playpokpok.com/blog/new-toy-code-factory/>
+- **`[R322]`** Codex Gamicus Walkthrough *(Ch. 11)* — <https://gamicus.fandom.com/wiki/The_Logical_Journey_of_the_Zoombinis/Walkthrough>
+- **`[R323]`** Codex Gamicus: YDKJ *(Ch. 26)* — <https://gamicus.fandom.com/wiki/You_Don%27t_Know_Jack_(franchise>
+- **`[R324]`** Codeyoung Blooket Guide, 2026 *(Ch. 26)* — <https://www.codeyoung.com/blog/blooket-game-modes>
+- **`[R325]`** Coding Horror, 2005 *(Ch. 01)* — <https://blog.codinghorror.com/mavis-beacon-ate-my-brain/>
+- **`[R326]`** Contraption Maker — Kevin Ryan Discussion (Reddit, 2024) *(Ch. 09)* — <https://www.reddit.com/r/Games/comments/1gyj9xl/contraption_maker_kevin_ryan_spiritual_successor/>
+- **`[R327]`** Coursebox, 2025 *(Ch. 02)* — <https://www.coursebox.ai/blog/vygotsky-zone-of-proximal-development>
+- **`[R328]`** Courthouse News, Jun 30, 2026 *(Ch. 33)* — <https://www.courthousenews.com/supreme-court-takes-apple-contempt-fight-over-app-store-fees-on-third-party-payments/>
+- **`[R329]`** CRAN meow Package Documentation *(Ch. 25)* — <https://cran.r-project.org/web/packages/meow/refman/meow.html>
+- **`[R330]`** CRL Mag, 2026 *(Ch. 03)* — <https://crlmag.com/resource-guide/beginners-guide-to-gimkit-learn-what-it-is/>
+- **`[R331]`** CRM.io, 2026 *(Ch. 01)* — <https://crm.io/research/company/duolingo.com>
+- **`[R332]`** CU Independent, 2025 *(Ch. 03)* — <https://www.cuindependent.com/kahoot-vs-blooket-comparision-and-reviews/>
+- **`[R333]`** Deku Deals *(Ch. 12)* — <https://www.dekudeals.com/items/the-typing-of-the-dead-overkill>
+- **`[R334]`** Descubre.vc, 2026 *(Ch. 03)* — <https://www.descubre.vc/en/brilliant>
+- **`[R335]`** developer.apple.com *(Ch. 33)* — <https://developer.apple.com/app-store/small-business-program/>
+- **`[R336]`** Devolver Press Release, Feb 2023 *(Ch. 33, Ch. 34)* — <https://www.devolverdigital.com/propaganda/terra-nil-springs-forth-on-pc-and-netflix-on-march-28>
+- **`[R337]`** DLA Piper, Jul 2025 *(Ch. 28)* — <https://www.dlapiper.com/en/insights/publications/2025/07/ftcs-click-to-cancel-rule-voided>
+- **`[R338]`** Dr. Philippa Hardman Substack, 2025 *(Ch. 25)* — <https://drphilippahardman.substack.com/p/duolingos-ai-revolution>
+- **`[R339]`** DragonBox 12+ *(Ch. 16)* — <https://dragonbox.com/products/algebra-12>
+- **`[R340]`** DragonBox 5+ *(Ch. 16)* — <https://dragonbox.com/products/algebra-5>
+- **`[R341]`** DragonBox About *(Ch. 24)* — <https://dragonbox.com/about>
+- **`[R342]`** DragonBox Algebra Challenge *(Ch. 16, Ch. 24, Ch. 27)* — <https://dragonbox.com/about/algebra-challenge>
+- **`[R343]`** DragonBox Numbers *(Ch. 16)* — <https://dragonbox.com/products/numbers>
+- **`[R344]`** DragonBox Story *(Ch. 31)* — <https://dragonbox.com/about/story-story>
+- **`[R345]`** Duolingo 2021 Whitepaper PDF *(Ch. 27)* — <https://duolingo-papers.s3.amazonaws.com/reports/Duolingo_whitepaper_language_read_listen_2021.pdf>
+- **`[R346]`** Duolingo 2026 Year in Review *(Ch. 32)* — <https://blog.duolingo.com/2026-year-in-review/>
+- **`[R347]`** Duolingo Blog, 2016 *(Ch. 02, Ch. 25)* — <https://blog.duolingo.com/how-we-learn-how-you-learn/>
+- **`[R348]`** Duolingo Blog, 2020 *(Ch. 25)* — <https://blog.duolingo.com/learning-how-to-help-you-learn-introducing-birdbrain/>
+- **`[R349]`** Duolingo Blog, 2023 *(Ch. 02, Ch. 20, Ch. 25)* — <https://blog.duolingo.com/large-language-model-duolingo-lessons/>
+- **`[R350]`** Duolingo Blog, 2025 *(Ch. 01, Ch. 02, Ch. 20)* — <https://blog.duolingo.com/duolingo-energy/>
+- **`[R351]`** Duolingo Blog, 2025 *(Ch. 20)* — <https://blog.duolingo.com/machine-learning-ads/>
+- **`[R352]`** Duolingo Blog, Apr 2025 *(Ch. 20)* — <https://blog.duolingo.com/duolingo-updates/>
+- **`[R353]`** Duolingo Blog: Friends Quests, 2022 *(Ch. 26)* — <https://blog.duolingo.com/friends-quests/>
+- **`[R354]`** Duolingo Blog: Leagues, 2023 *(Ch. 26)* — <https://blog.duolingo.com/duolingo-leagues-leaderboards/>
+- **`[R355]`** Duolingo Efficacy Hub *(Ch. 27)* — <https://www.duolingo.com/efficacy/studies>
+- **`[R356]`** Duolingo Efficacy Overview, 2024 *(Ch. 25)* — <https://blog.duolingo.com/how-well-does-duolingo-work/>
+- **`[R357]`** Duolingo Introvert Guide, 2026 *(Ch. 26)* — <https://blog.duolingo.com/introvert-language-learning-tips/>
+- **`[R358]`** DuoPlanet, 2025 *(Ch. 20)* — <https://duoplanet.com/duolingo-energy-system/>
+- **`[R359]`** Dupple 2026 Review *(Ch. 32)* — <https://dupple.com/learn/best-ai-education-tools>
+- **`[R360]`** Dynamix Wiki: The Incredible Machine Series *(Ch. 09)* — <https://dynamix.fandom.com/wiki/The_Incredible_Machine_(series>
+- **`[R361]`** EaP Civil Society, 2019 *(Ch. 16)* — <https://elearning.eapcivilsociety.eu/2019/05/kahoot-acquires-dragonbox-for-18-million/>
+- **`[R362]`** Earlier Versions of the Game *(Ch. 04)* — <https://www.philipbouchard.com/oregon-trail/early-versions.html>
+- **`[R363]`** Early Access Launch Notice (Aug 28, 2013) *(Ch. 09)* — <https://store.steampowered.com/news/11340/>
+- **`[R364]`** ECampusOntario Pressbooks *(Ch. 26)* — <https://ecampusontario.pressbooks.pub/techinthecurriculum/chapter/kahoot/>
+- **`[R365]`** EdChoice Texas *(Ch. 35)* — <https://www.edchoice.org/school-choice/programs/texas-education-savings-account-program/>
+- **`[R366]`** EdChoice, Jan 2026 *(Ch. 35)* — <https://www.edchoice.org/2026-from-universal-eligibility-to-universal-access-the-next-phase-of-school-choice/>
+- **`[R367]`** EDM 2025 Concept Drift Paper *(Ch. 25)* — <https://educationaldatamining.org/EDM2025/proceedings/2025.EDM.doctoral-consortium-papers.255/index.html>
+- **`[R368]`** EdTech Map, 2026 *(Ch. 21)* — <https://kinescope.com/edtech-map/kahoot>
+- **`[R369]`** education.minecraft.net *(Ch. 14)* — <https://education.minecraft.net/content/dam/education-edition/software-downloads/Chemistry-Lab-Journal.pdf>
+- **`[R370]`** Edumo, 2026 *(Ch. 20)* — <https://edumo.io/blog/duolingo-ai-reversal-language-teachers>
+- **`[R371]`** Eedi Interview with Kapur, 2026 *(Ch. 31)* — <https://eedi.substack.com/p/ai-in-education-14-five-things-i>
+- **`[R372]`** eLearningInside, 2019 *(Ch. 01)* — <https://news.elearninginside.com/seymour-papert-logo-turtles-and-the-origin-of-educational-robots/>
+- **`[R373]`** Emperor *(Ch. 12)* — <https://thehouseofthedead.fandom.com/wiki/Emperor>
+- **`[R374]`** en.wikipedia.org — Little Man Computer *(Ch. 18)* — <https://en.wikipedia.org/wiki/Little_Man_Computer>
+- **`[R375]`** Encyclopedia Gamia: The Incredible Machine *(Ch. 09)* — <https://gamia-archive.fandom.com/wiki/The_Incredible_Machine>
+- **`[R376]`** Encyclopedia.com *(Ch. 08)* — <https://www.encyclopedia.com/arts/culture-magazines/wright-will>
+- **`[R377]`** Encyclopedia.com *(Ch. 01)* — <https://www.encyclopedia.com/books/politics-and-business-magazines/blizzard-entertainment>
+- **`[R378]`** Entrepreneur, 2026 *(Ch. 20)* — <https://www.entrepreneur.com/business-news/duolingos-ceo-changing-how-he-measures-employee-performance-backlash>
+- **`[R379]`** Episode 94: Forging a new Oregon Trail *(Ch. 04)* — <https://www.historyrespawned.com/home/2022/2/5/forging-a-new-oregon-trail>
+- **`[R380]`** EU Commission *(Ch. 28)* — <https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/legal-grounds-processing-data/are-there-any-specific-safeguards-data-about-children_en>
+- **`[R381]`** Evidence for ESSA *(Ch. 27)* — <https://www.evidenceforessa.org/program/st-math-spatial-temporal-math/>
+- **`[R382]`** Expertium Benchmark *(Ch. 25)* — <https://expertium.github.io/Benchmark.html>
+- **`[R383]`** Express *(Ch. 13)* — <https://en.wikipedia.org/wiki/Brain_Age_Express>
+- **`[R384]`** FAQs *(Ch. 23)* — <https://playpokpok.com/faqs/>
+- **`[R385]`** Fiuby, 2026 *(Ch. 03)* — <https://fiuby.com/steam-games/398850>
+- **`[R386]`** FKKS Legal Alert, May 2025 *(Ch. 33)* — <https://fkks.com/passle-post/apple-violated-u-s-court-order-ending-apples-27-commission-on-external-purchases/>
+- **`[R387]`** Freddi Fish and the Case of the Missing Kelp Seeds *(Ch. 03, Ch. 10, Ch. 36)* — <https://en.wikipedia.org/wiki/Freddi_Fish_and_the_Case_of_the_Missing_Kelp_Seeds>
+- **`[R388]`** French Wikipedia / Take-Two *(Ch. 15)* — <https://fr.wikipedia.org/wiki/Kerbal_Space_Program>
+- **`[R389]`** FundingUniverse — Mattel *(Ch. 01)* — <https://www.fundinguniverse.com/company-histories/mattel-inc-history/>
+- **`[R390]`** Game Developer Interview, 2021 *(Ch. 30, Ch. 31)* — <https://www.gamedeveloper.com/design/how-just-letting-kids-be-kids-drives-the-design-of-pok-pok-playroom>
+- **`[R391]`** Game Developer, 2011 *(Ch. 01, Ch. 08, Ch. 36)* — <https://www.gamedeveloper.com/business/the-replay-interviews-will-wright>
+- **`[R392]`** Game Developer, 2015 *(Ch. 18)* — <https://www.gamedeveloper.com/design/why-a-i-world-of-goo-i-dev-made-a-puzzle-game-about-programming-humans>
+- **`[R393]`** Game Developer, 2018 *(Ch. 18)* — <https://www.gamedeveloper.com/design/catching-up-with-indie-studio-tomorrow-corporation>
+- **`[R394]`** Game Developer, 2024 *(Ch. 32)* — <https://www.gamedeveloper.com/business/unity-is-killing-its-controversial-runtime-fee>
+- **`[R395]`** Game Developer, Feb 2024 *(Ch. 33)* — <https://www.gamedeveloper.com/business/apple-arcade-devs-allege-smell-of-death-amid-payout-reductions-and-canceled-projects>
+- **`[R396]`** Game Developer, Jul 2026 *(Ch. 23, Ch. 33)* — <https://www.gamedeveloper.com/mobile/spin-master-lays-off-paw-patrol-the-game-devs-two-days-after-launch>
+- **`[R397]`** Game Genius Lab 2026 Guide *(Ch. 32)* — <https://www.gamegeniuslab.com/steam-ai-disclosure/>
+- **`[R398]`** Game Localization Technical Reference, 2026 *(Ch. 32)* — <https://www.skillsdirectory.com/skills/aimwear23-localization>
+- **`[R399]`** Game Oracle, Nov 2026 *(Ch. 33)* — <https://www.game-oracle.com/how-we-estimate>
+- **`[R400]`** GameIndustry.be, 2026 *(Ch. 03)* — <https://gameindustry.be/games/epistory-typing-chronicles>
+- **`[R401]`** GamerBraves, 2021 *(Ch. 15)* — <https://www.gamerbraves.com/kerbal-space-program-celebrates-10th-anniversary/>
+- **`[R402]`** Games Press, 2019 *(Ch. 03)* — <https://www.gamespress.com/Democracy-4-first-screenshot-development-update>
+- **`[R403]`** GamesBeat, 2021 *(Ch. 30)* — <https://gamesbeat.com/pok-pok-playroom-mobile-app-lets-kids-engage-in-open-ended-play/>
+- **`[R404]`** George Tzanetakis ISMIR Retrospective, 2026 *(Ch. 32)* — <https://medium.com/@georgetzanetakis/ismir-2006-in-victoria-canada-0b1caf63d69a>
+- **`[R405]`** Getting Featured *(Ch. 35)* — <https://developer.apple.com/app-store/getting-featured/>
+- **`[R406]`** Gimkit Wiki, 2026 *(Ch. 03)* — <https://gimkit-wiki-revamp.fandom.com/wiki/Gimkit>
+- **`[R407]`** GitHub — clandrew *(Ch. 18)* — <https://github.com/clandrew/7bh>
+- **`[R408]`** GitHub — dbrady *(Ch. 18)* — <https://github.com/dbrady/human_resource_machine>
+- **`[R409]`** GitHub — duolingo/halflife-regression *(Ch. 02, Ch. 20)* — <https://github.com/duolingo/halflife-regression>
+- **`[R410]`** Glasp Synthesis, 2026 *(Ch. 31)* — <https://glasp.co/articles/desirable-difficulties>
+- **`[R411]`** Global Brands Magazine, 2025 *(Ch. 31)* — <https://www.globalbrandsmagazine.com/pok-pok-reframed-child-screen-time/>
+- **`[R412]`** Godot 4 ProjectSettings Docs *(Ch. 32)* — <https://docs.godotengine.org/en/4.4/classes/class_projectsettings.html>
+- **`[R413]`** Goldman Sachs AM Release, 2024 *(Ch. 21, Ch. 26, Ch. 36)* — <https://am.gs.com/en-int/advisors/news/press-release/2024/kahoot-delisted-from-oslo-bors-following-successful-acquisition-led-by-goldman-sachs-asset-management>
+- **`[R414]`** Google Play *(Ch. 01)* — <https://play.google.com/store/apps/details?id=com.originatorkids.EndlessAlphabet>
+- **`[R415]`** Google Play — Endless Wordplay *(Ch. 31)* — <https://play.google.com/store/apps/details?id=com.originatorkids.EndlessWordplay&hl=en_IE>
+- **`[R416]`** Google Play — Kahoot! Algebra by DragonBox *(Ch. 31)* — <https://play.google.com/store/apps/details?id=com.kahoot.algebra5>
+- **`[R417]`** GraphoGame Evidence *(Ch. 27)* — <https://graphogame.com/evidence/>
+- **`[R418]`** Great Kids Apps, Dec 2026 *(Ch. 23)* — <https://greatkidsapps.org/apps/endless-alphabet>
+- **`[R419]`** GrowthBook Case Study, Mar 2026 *(Ch. 32)* — <https://www.growthbook.io/blog/how-khan-academy-optimizes-ai-tutoring-with-experimentation>
+- **`[R420]`** Grumpy Gamer — About Ron Gilbert *(Ch. 10)* — <https://www.grumpygamer.com/about/>
+- **`[R421]`** Guitar World, 2013 *(Ch. 17)* — <https://www.guitarworld.com/artists/ubisoft-introduces-rocksmith-2014-edition-authentic-guitar-lessons>
+- **`[R422]`** Habitica Official Site *(Ch. 26)* — <https://habitica.com/>
+- **`[R423]`** Hechinger Report, 2023 *(Ch. 31)* — <https://hechingerreport.org/proof-points-do-math-drills-help-children-learn/>
+- **`[R424]`** help.blooket.com *(Ch. 34)* — <https://help.blooket.com/hc/en-us/articles/16182029397655-Blooket-Plus-Features>
+- **`[R425]`** help.sagomini.com *(Ch. 33, Ch. 34)* — <https://help.sagomini.com/article/382-how-much-does-the-subscription-cost-how-does-it-work>
+- **`[R426]`** Herman *(Ch. 10)* — <https://humongous.fandom.com/wiki/Herman_(Freddi_Fish>
+- **`[R427]`** HEXUS, 2020 *(Ch. 19)* — <https://hexus.net/gaming/news/pc/142630-ubisoft-giveaway-greek-egyptian-discovery-tours-go-free/>
+- **`[R428]`** Hierophant *(Ch. 12)* — <https://thehouseofthedead.fandom.com/wiki/Hierophant>
+- **`[R429]`** Hokai Blooket Review, Dec 2026 *(Ch. 26)* — <https://hokai.io/hub/tools/blooket>
+- **`[R430]`** Hour of AI Blog, 2025 *(Ch. 14)* — <https://education.minecraft.net/en-us/blog/hour-of-ai-the-first-night>
+- **`[R431]`** HowStuffWorks *(Ch. 01)* — <https://computer.howstuffworks.com/internet/basics/10-tech-companies-imploded.htm>
+- **`[R432]`** HRM Opt *(Ch. 18)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=550015574>
+- **`[R433]`** HRM Solutions Documentation *(Ch. 18, Ch. 30)* — <https://atesgoral.github.io/hrm-solutions/>
+- **`[R434]`** Hugging Face OSR *(Ch. 25)* — <https://huggingface.co/open-spaced-repetition>
+- **`[R435]`** Humongous Entertainment *(Ch. 10)* — <https://en.wikipedia.org/wiki/Humongous_Entertainment>
+- **`[R436]`** Humongous Wiki, 2026 *(Ch. 10)* — <https://humongous.fandom.com/wiki/Freddi_Fish_and_the_Case_of_the_Missing_Kelp_Seeds>
+- **`[R437]`** Humongous Wiki: Freddi Fish 1 Transcript *(Ch. 10)* — <https://humongous.fandom.com/wiki/Freddi_Fish_and_the_Case_of_the_Missing_Kelp_Seeds/Transcript>
+- **`[R438]`** Humongous Wiki: ScummVM Debug Codes *(Ch. 10)* — <https://humongous.fandom.com/wiki/ScummVM_Debug_Codes>
+- **`[R439]`** ibl.ai Summary of PNAS Field Experiment, Nov 2026 *(Ch. 32)* — <https://ibl.ai/blog/chatgpt-without-guardrails-17-percent-worse-pnas-ai-tutor-design>
+- **`[R440]`** iDownloadBlog, 2021 *(Ch. 23)* — <https://www.idownloadblog.com/2021/05/11/pop-pop-kids-app-creative-learning/>
+- **`[R441]`** IEEE Computer Society, 2026 *(Ch. 01, Ch. 02, Ch. 16)* — <https://www.computer.org/csdl/magazine/co/2026/09/11667436/2jgNnbk52x2>
+- **`[R442]`** IEEE CSDL, 2023 *(Ch. 25)* — <https://www.computer.org/csdl/journal/tk/2023/10/10059206/1LiKKhcXw52>
+- **`[R443]`** Ihor Ihorovich *(Ch. 07)* — <https://carmensandiego.fandom.com/wiki/Ihor_Ihorovich>
+- **`[R444]`** IJCIT PDF *(Ch. 30)* — <https://ijcit.com/archives/volume2/issue3/Paper020314.pdf>
+- **`[R445]`** IJSOC, 2026 PDF *(Ch. 26)* — <https://ijsoc.goacademica.com/index.php/ijsoc/article/download/1821/1522/>
+- **`[R446]`** Imagining the New Design *(Ch. 04)* — <https://www.philipbouchard.com/oregon-trail/imagining-design.html>
+- **`[R447]`** Immutable Steam Guide, Jul 2026 *(Ch. 33)* — <https://www.immutable.com/guides/how-much-does-steam-take>
+- **`[R448]`** Incorporating Real Geography *(Ch. 04)* — <https://www.philipbouchard.com/oregon-trail/real-geography.html>
+- **`[R449]`** IndiaAI Interview with Bicknell, 2022 *(Ch. 25)* — <https://indiaai.gov.in/article/duolingo-s-klinton-bicknell-on-ai-creating-high-quality-learning-experiences>
+- **`[R450]`** Indie Art Budget Guide, Dec 2026 *(Ch. 29)* — <https://www.krasskollektiv.com/blog/indie-game-art-budget>
+- **`[R451]`** Indus AI Case Study, 2026 *(Ch. 02, Ch. 25)* — <https://indusai.academy/blog/duolingo-ai-case-study>
+- **`[R452]`** INR Institute *(Ch. 24)* — <https://inr.institute/en/research/deci-koestner-ryan-1999-meta-analysis-rewards-and-intrinsic-motivation/>
+- **`[R453]`** INTERACT '15 PDF *(Ch. 30)* — <https://lisa-anthony.com/wp-content/uploads/2015/06/vatavu-et-al-interact2015.pdf>
+- **`[R454]`** Interesting People #25: Kevin Ryan on The Incredible Machine *(Ch. 09)* — <https://steemit.com/gaming/@badastroza/interesting-people-25-kevin-ryan-on-the-incredible-machine>
+- **`[R455]`** Internet Archive, 2015 *(Ch. 03)* — <https://archive.org/details/widget-workshop>
+- **`[R456]`** Interview 369: Philip Bouchard, The Oregon Trail *(Ch. 06)* — <https://ataripodcast.libsyn.com/antic-interview-369-philip-bouchard-the-oregon-trail>
+- **`[R457]`** Interview with Ron Gilbert — Nightdive Studios (June 22, 2014) *(Ch. 10)* — <https://nightdivestudios.com/interview-ron-gilbert/>
+- **`[R458]`** iPad Keyboard & Trackpad Tradeoffs Guide, 2026 *(Ch. 30)* — <https://electronics.alibaba.com/question/best-ipad-keyboards-with-trackpad-real-world-tradeoffs>
+- **`[R459]`** IQ Metrics, 2026 *(Ch. 13)* — <https://iqmetrics.org/dr-kawashima-brain-training/>
+- **`[R460]`** Is there a "perfect game" of Oregon Trail? *(Ch. 04)* — <https://perfectpacman.com/2025/08/23/oregon-trail/>
+- **`[R461]`** Jackbox Games Blog, 2018 *(Ch. 26)* — <https://www.jackboxgames.com/blog/our-earliest-memories-of-you-dont-know-jack>
+- **`[R462]`** Jackbox Wiki, 2026 *(Ch. 03)* — <https://jackboxgames.fandom.com/wiki/Jackbox_Games,_Inc>
+- **`[R463]`** Jan Davidson: Self-Made Visionary from Margery Mandell's Interviews *(Ch. 06)* — <https://www.davidsongifted.org/gifted-blog/jan-davidson-self-made-visionary-from-margery-mandells-interviews/>
+- **`[R464]`** JLTR, 2020 PDF *(Ch. 02)* — <https://www.academypublication.com/issues2/jltr/vol11/01/05.pdf>
+- **`[R465]`** JOGHAT, 2025 *(Ch. 19)* — <https://www.joghat.org/uploads/2025-vol-8-issue-2-full-text-509.pdf>
+- **`[R466]`** Journey Down the New Oregon Trail! *(Ch. 04)* — <https://apps.apple.com/us/story/id1612574231>
+- **`[R467]`** Judgment *(Ch. 12)* — <https://thehouseofthedead.fandom.com/wiki/Judgment>
+- **`[R468]`** Jules Morris Case Study *(Ch. 26)* — <https://julesmorrisphd.com/teaching/case-studies/duolingo-one-number/>
+- **`[R469]`** K-12 Dive, 2016 *(Ch. 14)* — <https://www.k12dive.com/news/microsoft-announces-education-edition-of-minecraft/412328/>
+- **`[R470]`** Kahoot! Acquisition Blog, 2019 *(Ch. 31)* — <https://kahoot.com/blog/2019/05/09/kahoot-dragonbox-join-forces-to-make-learning-math-awesome/>
+- **`[R471]`** Kahoot! Annual Report, 2020 *(Ch. 21)* — <https://kahoot.com/files/2021/02/Kahoot-2020-Annual-Report.pdf>
+- **`[R472]`** Kahoot! Blog, 2023 *(Ch. 03)* — <https://kahoot.com/blog/2023/11/09/kahoot-reaches-10-billion/>
+- **`[R473]`** Kahoot! Company History *(Ch. 26)* — <https://kahoot.com/company/>
+- **`[R474]`** Kahoot! Press Release, 2024 *(Ch. 21, Ch. 26)* — <https://kahoot.com/press/2024/01/23/kahoot-delisted-from-oslo-bors-following-successful-acquisition-led-by-goldman-sachs-asset-management/>
+- **`[R475]`** Kapur Publications *(Ch. 31)* — <https://www.manukapur.com/publications/>
+- **`[R476]`** Katherine Drib *(Ch. 07)* — <https://carmensandiego.fandom.com/wiki/Katherine_Drib>
+- **`[R477]`** Kelley Drye, Dec 2025 *(Ch. 28)* — <https://www.kelleydrye.com/viewpoints/blogs/ad-law-access/ftc-quietly-reopens-click-to-cancel-rulemaking-in-response-to-petition>
+- **`[R478]`** Kerbal Space Program *(Ch. 03, Ch. 15, Ch. 36)* — <https://en.wikipedia.org/wiki/Kerbal_Space_Program>
+- **`[R479]`** Kevin Ryan AMA / Retrospective Post (Reddit, 2025) *(Ch. 09)* — <https://www.reddit.com/user/kevryan/comments/1n8e1bc/i_designed_programmed_the_incredible_machine_back/>
+- **`[R480]`** Khan Academy Blog, 2026 *(Ch. 23)* — <https://blog.khanacademy.org/best-early-learning-apps-for-kids/>
+- **`[R481]`** Kidocode citing 4th-grade study, 2026 *(Ch. 14)* — <https://kidocode.com/blog/how-minecraft-coding-turns-kids-become-creator>
+- **`[R482]`** Kidscreen, Jun 2024 *(Ch. 23, Ch. 33, Ch. 34)* — <https://kidscreen.com/2024/06/19/indie-game-developer-pok-pok-raises-us6-million-in-financing/>
+- **`[R483]`** Kidscreen, May 2014 *(Ch. 23)* — <https://kidscreen.com/2014/05/22/endless-alphabet-creator-spells-out-success-tactics/>
+- **`[R484]`** Kinescope Comparison, Oct 2026 *(Ch. 34)* — <https://kinescope.com/edtech-map/compare/kahoot-vs-blooket>
+- **`[R485]`** Kinescope EdTech Map, 2026 *(Ch. 03)* — <https://kinescope.com/edtech-map/yousician>
+- **`[R486]`** Klinkenberg, Straatemeier & van der Maas, 2011 / GameComponents *(Ch. 25)* — <https://www.gamecomponents.eu/content/71/computer-adaptive-practice-of-maths-ability-using-a-new-item-response-model-for-on-the-fly-ability-and-difficulty-estimation>
+- **`[R487]`** Krass Kollektiv, Dec 2026 *(Ch. 29)* — <https://www.krasskollektiv.com/blog/how-much-does-game-art-cost>
+- **`[R488]`** KSP v1.7 Update Notes, Steam *(Ch. 30)* — <https://store.steampowered.com/news/posts/?appids=220200&enddate=1557151214>
+- **`[R489]`** KSP Wiki *(Ch. 15)* — <https://wiki.kerbalspaceprogram.com/wiki/KSPedia>
+- **`[R490]`** KSP Wiki *(Ch. 15)* — <https://wiki.kerbalspaceprogram.com/wiki/Main_Page>
+- **`[R491]`** KSP Wiki Tutorials *(Ch. 15)* — <https://wiki.kerbalspaceprogram.com/wiki/Tutorial:Mun_For_Dummies>
+- **`[R492]`** KSP Wiki — KerbalEdu *(Ch. 15)* — <https://wiki.kerbalspaceprogram.com/wiki/KerbalEdu>
+- **`[R493]`** Lady Agatha Wayland *(Ch. 07)* — <https://carmensandiego.fandom.com/wiki/Lady_Agatha_Wayland>
+- **`[R494]`** LeadWithAI, 2026 *(Ch. 20)* — <https://www.leadwithai.co/ai-strategy/duolingo>
+- **`[R495]`** Learning Counsel *(Ch. 33)* — <https://thelearningcounsel.com/articles/app-of-the-week/yousician-is-the-worlds-leading-platform-to-learn-and-play-music-new/>
+- **`[R496]`** Learning Liftoff, 2015 *(Ch. 16)* — <https://learningliftoff.com/curriculum/learning-games/apps-tablets-individualize-technology-in-the-classroombring-technology-individualized-instruction-6/>
+- **`[R497]`** LearningGame, 2026 *(Ch. 14)* — <https://www.learninggame.org/how-much-does-minecraft-edu-cost/>
+- **`[R498]`** Len "Red" Bulk *(Ch. 07)* — <https://carmensandiego.fandom.com/wiki/Len_%22Red%22_Bulk>
+- **`[R499]`** Lepper, Greene & Nisbett, 1973 PDF *(Ch. 24)* — <https://www.heartofcharacter.org/wp-content/uploads/Undermining_Childrens_Intrinsic_Interest_with_Ext-1.pdf>
+- **`[R500]`** Lernwunder EIS Synthesis, 2026 *(Ch. 31)* — <https://lernwunder.com/en-US/blog/enactive-iconic-symbolic/>
+- **`[R501]`** Lightbot Official, 2026 *(Ch. 03)* — <https://lightbot.com/>
+- **`[R502]`** LinuxMusicians DSP Thread, 2022 *(Ch. 32)* — <https://linuxmusicians.com/viewtopic.php?t=24618>
+- **`[R503]`** Looper, 2023 *(Ch. 07)* — <https://www.looper.com/1258287/where-in-the-world-is-carmen-sandiego-facts-about-one-of-most-underrated-game-shows-ever/>
+- **`[R504]`** LotusArise IRT Overview *(Ch. 25)* — <https://lotusarise.com/item-response-theory-psychology-optional/>
+- **`[R505]`** Love My Fire *(Ch. 16)* — <https://www.lovemyfire.com/educational-apps-for-kindle-fire.html>
+- **`[R506]`** MaiMemo GitHub *(Ch. 25)* — <https://github.com/maimemo/SSP-MMC-Plus>
+- **`[R507]`** MakeTechEasier, 2026 *(Ch. 01)* — <https://maketecheasier.com/in-1971-the-minneapolis-student-teachers-who-wrote-the-oregon-trail-deleted-it-when-the-term-ended-and-the-game-that-went-on-to-sell-more-than-65-million-copies-came-back-because-one-of-them-typed-i/>
+- **`[R508]`** manual/reference.html *(Ch. 08)* — <https://github.com/SimHacker/micropolis/blob/master/micropolis-activity/manual/reference.html>
+- **`[R509]`** Markan, Dec 2026 *(Ch. 22)* — <https://markan.games/games/1444480-turing-complete/>
+- **`[R510]`** Masters of Music, 2016 *(Ch. 17)* — <https://masters-of-music.com/review-rocksmith-2014-edition-a-terrible-way-to-learn-guitar/>
+- **`[R511]`** Matcha.fm, 2026 *(Ch. 03)* — <https://matcha.fm/company/brilliant>
+- **`[R512]`** Material Design 3 Structure *(Ch. 30)* — <https://m3.material.io/foundations/designing/structure>
+- **`[R513]`** Math Blaster Episode I: In Search of Spot *(Ch. 06)* — <https://en.wikipedia.org/wiki/Math_Blaster_Episode_I:_In_Search_of_Spot>
+- **`[R514]`** Math Blaster! Official Manual (Apple IIGS Archive PDF) *(Ch. 06)* — <https://www.whatisthe2gs.apple2.org.za/files/MathBlaster/Manual/Math_Blaster-Manual.pdf>
+- **`[R515]`** Mazal / Lenny's Newsletter, 2023 *(Ch. 26)* — <https://www.lennysnewsletter.com/p/how-duolingo-reignited-user-growth>
+- **`[R516]`** Medium — 7BH Analysis, 2025 *(Ch. 18)* — <https://medium.com/gaming-is-good/7-billion-humans-the-most-accessible-way-to-learn-programming-logic-01e10f198205>
+- **`[R517]`** Medium, 2013 *(Ch. 16)* — <https://medium.com/wisdom-of-video-games/it-only-takes-about-42-minutes-to-learn-algebra-with-video-games-e9c80fefa30b>
+- **`[R518]`** Meet Anvi Review, 2026 *(Ch. 31)* — <https://meetanvi.com/articles/best-offline-ios-apps-preschoolers-abcs-reading/>
+- **`[R519]`** Memly FSRS-6 Guide, 2026 *(Ch. 25)* — <https://memly.ai/en/blog/memly-fsrs6-algorithm>
+- **`[R520]`** Mental Floss, 2015 *(Ch. 08)* — <https://www.mentalfloss.com/fun/video-games/15-things-former-simcity-mayors-should-know>
+- **`[R521]`** Merey LaRoc *(Ch. 07)* — <https://carmensandiego.fandom.com/wiki/Merey_LaRoc>
+- **`[R522]`** MerQur IRT Reference *(Ch. 25)* — <https://sekizgenacademy.com/merqurplus/en/kitap/temel/091.html>
+- **`[R523]`** Mikey Does SM-2 Glossary *(Ch. 25)* — <https://mikeydoes.com/glossary/sm-2/>
+- **`[R524]`** MIND 2025 Review *(Ch. 27)* — <https://www.mindeducation.org/resources/why-st-maths-essa-tier-1-rating-means-more-than-a-checkmark/>
+- **`[R525]`** MIND Education, 2025 *(Ch. 03)* — <https://www.mindeducation.org/wp-content/uploads/2025/04/ST_Math_Underlying_Scientific_Concepts_Mechanisms.pdf>
+- **`[R526]`** Mindomax, 2026 *(Ch. 02)* — <https://www.mindomax.com/what-makes-a-spaced-repetition-algorithm-effective>
+- **`[R527]`** MindRover *(Ch. 05)* — <https://en.wikipedia.org/wiki/MindRover>
+- **`[R528]`** Mindstorms: Children, Computers, and Powerful Ideas *(Ch. 01, Ch. 02)* — <https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf>
+- **`[R529]`** Minecraft Education Hour of Code Wiki *(Ch. 14)* — <https://minecraft.fandom.com/wiki/Minecraft_Education_Hour_of_Code>
+- **`[R530]`** Minecraft Educational Benefits Whitepaper *(Ch. 14, Ch. 36)* — <https://education.minecraft.net/content/dam/education-edition/learning-experiences/research_folder/Minecraft%20Educational%20Benefits%20Whitepaper.pdf>
+- **`[R531]`** Minecraft Wiki — Redstone Mechanics *(Ch. 14)* — <https://minecraft.fandom.com/wiki/Redstone_mechanics>
+- **`[R532]`** Minecraft Wiki, 2026 *(Ch. 14)* — <https://minecraft.fandom.com/wiki/Minecraft_Education>
+- **`[R533]`** Mission.io Mode Ranking, 2026 *(Ch. 26)* — <https://mission.io/blog/blooket-game-modes>
+- **`[R534]`** Mitchel Resnick / Medium, 2020 *(Ch. 24)* — <https://mres.medium.com/the-seeds-that-seymour-sowed-c2860379617b>
+- **`[R535]`** MobileGamer.biz, Feb 2024 *(Ch. 33)* — <https://mobilegamer.biz/inside-apple-arcade-axed-games-declining-payouts-disillusioned-studios-and-an-uncertain-future/>
+- **`[R536]`** Modulo Gimkit Guide *(Ch. 26)* — <https://joinmodulo.com/products/gimkit>
+- **`[R537]`** moneyflowinvesting.substack.com *(Ch. 20)* — <https://moneyflowinvesting.substack.com/p/duolingo-duol-the-owl-was-resurrected>
+- **`[R538]`** Multiples.vc *(Ch. 21)* — <https://multiples.vc/private-comps/kahoot>
+- **`[R539]`** NamuWiki Technical Profile *(Ch. 22, Ch. 32)* — <https://en.namu.wiki/w/Turing%20Complete>
+- **`[R540]`** NamuWiki, 2026 *(Ch. 14)* — <https://en.namu.wiki/w/%EB%A7%88%EC%9D%B8%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8%20%EC%97%90%EB%93%80%EC%BC%80%EC%9D%B4%EC%85%98>
+- **`[R541]`** NamuWiki, 2026 *(Ch. 11)* — <https://en.namu.wiki/w/%EC%A4%8C%EB%B9%84%EB%8B%88%20%EC%88%98%ED%95%99%EB%85%BC%EB%A6%AC%EC%97%AC%ED%96%89>
+- **`[R542]`** NamuWiki, 2026 *(Ch. 15)* — <https://en.namu.wiki/w/Kerbal%20Space%20Program/%ED%8C%81>
+- **`[R543]`** NCTM Teaching Children Mathematics, 2014 *(Ch. 31)* — <https://pubs.nctm.org/view/journals/tcm/20/8/article-p469.xml>
+- **`[R544]`** Nesta Blog *(Ch. 02)* — <https://www.nesta.org.uk/blog/are-digital-games-a-valuable-tool-for-learning/>
+- **`[R545]`** NeurIPS 2015 PDF *(Ch. 25)* — <https://proceedings.neurips.cc/paper_files/paper/2015/file/bac9162b47c56fc8a4d2a519803d51b3-Paper.pdf>
+- **`[R546]`** New Learning Online *(Ch. 02)* — <https://newlearningonline.com/literacies/chapter-2/gee-on-what-video-games-have-to-teach-us-about-learning-and-literacy>
+- **`[R547]`** New Literacies Curiosity Review, 2025 *(Ch. 31)* — <https://newliteracies.ai/curiosity/>
+- **`[R548]`** Nick Brunch *(Ch. 07)* — <https://carmensandiego.fandom.com/wiki/Nick_Brunch>
+- **`[R549]`** Nim Blog, Nov 2021 *(Ch. 22)* — <https://nim-lang.org/blog/2021/11/02/this-month-with-nim.html>
+- **`[R550]`** Noisy Pixel, 2020 *(Ch. 03)* — <https://noisypixel.net/democracy-interview-a-game-about-the-fantasy-of-influencing-our-political-system/>
+- **`[R551]`** Nominations Help *(Ch. 35)* — <https://developer.apple.com/help/app-store-connect/manage-featuring-nominations/nominate-your-app-for-featuring/>
+- **`[R552]`** Notebookcheck Coverage, Oct 2026 *(Ch. 01, Ch. 02, Ch. 22, Ch. 32)* — <https://www.notebookcheck.net/Turing-Complete-2-0-swaps-Godot-for-a-custom-engine.1422915.0.html>
+- **`[R553]`** Notebookcheck, Sep 2026 *(Ch. 33, Ch. 34)* — <https://www.notebookcheck.net/This-strategy-game-with-87-positive-reviews-is-now-75-off-on-Steam.1408218.0.html>
+- **`[R554]`** Number Munchers & MECC Corporate History (Bouchard Interview) *(Ch. 04, Ch. 06)* — <https://www.retrogaminggeek.com/number-munchers-the-history-development-of-meccs-classroom-classic/>
+- **`[R555]`** Number Munchers Reference *(Ch. 06)* — <https://classicreload.com/number-munchers.html>
+- **`[R556]`** Okara Growth Analysis, 2026 *(Ch. 26)* — <https://okara.ai/blog/how-duolingo-grew>
+- **`[R557]`** OpenAlex / Malone, 1981 *(Ch. 24)* — <https://openalex.org/works/W1972888601>
+- **`[R558]`** Opoinstall, Oct 2026 *(Ch. 33)* — <https://www.opoinstall.com/blog/apple-sees-more-premium-games-monetization>
+- **`[R559]`** Optima Learn Review, 2026 *(Ch. 30)* — <https://www.optimalearn.com/blogs/explore/8-best-apps-for-cat-2026-prep-quant-varc-and-dilr-on-mobile>
+- **`[R560]`** Oregon Trail High Scores & Benchmarks *(Ch. 04)* — <https://www.visitoregon.com/oregon-trail-high-scores/>
+- **`[R561]`** Orrick Analysis, Feb 2023 *(Ch. 28)* — <https://www.orrick.com/en/Insights/2023/02/6-Top-Takeaways-from-FTCs-Landmark-Epic-Games-Settlements>
+- **`[R562]`** OtakuStudy, 2021 *(Ch. 19)* — <https://www.otakustudy.com/video-game/2021/10/ubisoft-invite-everyone-to-tour-the-viking-age-in-latest-discovery-tour-release/>
+- **`[R563]`** Ouva, Nov 2026 *(Ch. 23)* — <https://ouva.co/blog/apps-for-toddlers-with-autism/>
+- **`[R564]`** Parametric Architecture, 2023 *(Ch. 08)* — <https://parametric-architecture.com/a-journey-through-the-evolution-of-architectural-influences-in-video-games-the-sims-simcity-and-control/>
+- **`[R565]`** Parslow Learning Synthesis, 2026 *(Ch. 31)* — <https://parslow.net/topics/knowledge-half-life/learning-that-transfers.html>
+- **`[R566]`** PCGamesN, 2021 *(Ch. 19)* — <https://www.pcgamesn.com/assassins-creed-valhalla/discovery-tour-review-viking-age>
+- **`[R567]`** Peabody Kids, 2026 *(Ch. 24)* — <https://peabody.kids/blog/intrinsic-integration-why-the-learning-must-be-the-game>
+- **`[R568]`** Peabody Kids, 2026 *(Ch. 01)* — <https://peabody.kids/resources/lists/famous-learning-games-through-history>
+- **`[R569]`** Peabody Kids, 2026 *(Ch. 14)* — <https://peabody.kids/resources/software/minecraft-education>
+- **`[R570]`** Pixelkin, 2015 *(Ch. 23)* — <https://pixelkin.org/2015/02/05/anas-apps-endless-alphabet-and-endless-reader/>
+- **`[R571]`** PlayStation Blog, 2018 *(Ch. 30)* — <https://blog.playstation.com/2018/01/10/kerbal-space-program-enhanced-edition-launches-january-16-on-ps4/>
+- **`[R572]`** PlayStation LifeStyle, 2013 *(Ch. 17)* — <https://www.playstationlifestyle.net/2013/08/05/paul-cross-on-rocksmith-2014-the-definitive-way-to-learn-guitar-or-bass>
+- **`[R573]`** PlayStation LifeStyle, 2016 *(Ch. 17)* — <https://www.playstationlifestyle.net/2016/08/25/rocksmith-2014-edition-remastered-available-october-4-ps4-xbox-one-pc>
+- **`[R574]`** Poiron, 2021, via The Young Historians, 2026 *(Ch. 19)* — <https://www.theyounghistorians.com/blog/classroom-or-console-exploring-the-educational-value-of-history-in-discovery-tour-by-assassins-creed-ancient-egypt>
+- **`[R575]`** Pok Pok Blog *(Ch. 23)* — <https://playpokpok.com/blog/category/toys/>
+- **`[R576]`** Pok Pok Blog — Dinosaurs *(Ch. 23)* — <https://playpokpok.com/blog/new-toy-dinosaurs/>
+- **`[R577]`** Pok Pok Blog, 2021 *(Ch. 03)* — <https://playpokpok.com/blog/pok-pok-playroom-is-a-2021-apple-design-award-winner-cf07e4b1f450/>
+- **`[R578]`** Pok Pok Blog, Jan 2025 *(Ch. 23)* — <https://playpokpok.com/blog/new-toy-space/>
+- **`[R579]`** Pok Pok Blog, Jun 2025 *(Ch. 23)* — <https://playpokpok.com/blog/pok-pok-is-one-of-time100s-most-influential-companies/>
+- **`[R580]`** Pok Pok Blog, Nov 2026 *(Ch. 23, Ch. 33)* — <https://playpokpok.com/blog/all-aboard-mega-train-has-pulled-into-pok-pok/>
+- **`[R581]`** Pok Pok Press Kit *(Ch. 01, Ch. 23)* — <https://playpokpok.com/press/press-kit/>
+- **`[R582]`** Positech Blog, 2020 *(Ch. 03)* — <https://www.positech.co.uk/cliffsblog/2020/12/03/democracy-4-in-early-access-after-2-months/>
+- **`[R583]`** Premier Guitar, 2013 *(Ch. 17)* — <https://www.premierguitar.com/ubisoft-announces-rocksmith-2014>
+- **`[R584]`** Prenda Florida Guide, Feb 2025 *(Ch. 35)* — <https://www.prenda.com/post/what-is-a-microschool-and-how-do-i-start-one-in-florida>
+- **`[R585]`** Preply Japanese Games Guide, 2026 *(Ch. 31)* — <https://preply.com/en/blog/japanese-language-learning-games/>
+- **`[R586]`** PricePush Fee Guide, 2026 *(Ch. 33)* — <https://pricepush.app/glossary/service-fee>
+- **`[R587]`** primer.com *(Ch. 35)* — <https://primer.com/>
+- **`[R588]`** Private Equity International, 2021 *(Ch. 01)* — <https://www.privateequityinternational.com/bain-capital-double-impact-tpg-growth-bet-on-edtech-in-the-new-year/>
+- **`[R589]`** Prodigy Blog, 2025 *(Ch. 21)* — <https://www.prodigygame.com/main-en/blog/edtech-insiders-podcast-interview>
+- **`[R590]`** Prodigy Official Blog Interview *(Ch. 26)* — <https://www.prodigygame.com/pt/blog/alex-rohan-interview>
+- **`[R591]`** Prodigy Pricing *(Ch. 33)* — <https://www.prodigygame.com/main-en/parents-learn-more-prices>
+- **`[R592]`** Prodigy Research Synthesis *(Ch. 31)* — <https://www.prodigygame.com/main-en/blog/math-facts-timed-tests-anxiety>
+- **`[R593]`** ProductTribe Gamification Stats, 2026 *(Ch. 26)* — <https://producttribe.com/productivity/life-gamification>
+- **`[R594]`** Promise Legal Comparison, 2026 *(Ch. 32)* — <https://blog.promise.legal/game-engine-license-agreements-unreal-unity-godot/>
+- **`[R595]`** Psique Académica, 2026 *(Ch. 24)* — <https://psiqueacademica.com/en/psychological-processes/intrinsic-vs-extrinsic-motivation/>
+- **`[R596]`** Public Citizen CLP Blog, Mar 2026 *(Ch. 28)* — <https://clpblog.citizen.org/ftc-restarts-rulemaking-on-subscription-practices/>
+- **`[R597]`** Pulse 2.0, 2019 *(Ch. 16)* — <https://pulse2.com/kahoot-acquires-math-app-company-dragonbox-for-18-million/>
+- **`[R598]`** Purple Sea Urchin *(Ch. 10)* — <https://humongous.fandom.com/wiki/Purple_sea_urchin>
+- **`[R599]`** Quizzy.earth vs. Gimkit, 2026 *(Ch. 26)* — <https://quizzy.earth/vs/gimkit>
+- **`[R600]`** r/gamedev Thread Analysis, Jul 2024 *(Ch. 35)* — <https://www.reddit.com/r/gamedev/comments/1dtjdb6/why_do_educational_games_suck/>
+- **`[R601]`** r/itrunsdoom, Jan 2026 *(Ch. 22)* — <https://www.reddit.com/r/itrunsdoom/comments/1qgki80/inside_of_turing_complete_on_own_cpu_riscv_based/>
+- **`[R602]`** r/rocksmith Wiki *(Ch. 17)* — <https://www.reddit.com/r/rocksmith/wiki/faq/>
+- **`[R603]`** r/rocksmith, 2015 *(Ch. 17)* — <https://www.reddit.com/r/rocksmith/comments/2rv3ao/favorite_guitarcade_games_in_rocksmith_2014/>
+- **`[R604]`** r/rocksmith, 2022 *(Ch. 17)* — <https://www.reddit.com/r/rocksmith/comments/uvq59d/is_there_a_way_to_flip_the_order_of_the_strings/>
+- **`[R605]`** r/TuringComplete, 2024 *(Ch. 22)* — <https://www.reddit.com/r/TuringComplete/comments/1choot7/how_difficult_should_this_game_be_for_programmer/>
+- **`[R606]`** r/TuringComplete, Jan 2026 *(Ch. 22)* — <https://www.reddit.com/r/TuringComplete/comments/1qgk857/i_got_doom_running/>
+- **`[R607]`** Ragequit.gg, 2026 *(Ch. 03)* — <https://ragequit.gg/steam-charts/wagotabi-a-japanese-journey/>
+- **`[R608]`** ReadySetSay, Nov 2026 *(Ch. 23, Ch. 33, Ch. 34)* — <https://readysetsay.com/low-stimulation-apps-for-toddlers.html>
+- **`[R609]`** Real Tone Cable Technical Guide, 2026 *(Ch. 32)* — <https://electronics.alibaba.com/buyingguides/real-tone-cable-alternatives-guide>
+- **`[R610]`** Reason, 2020 *(Ch. 08)* — <https://reason.com/2020/02/09/simcity-created-a-generation-of-urban-planners/>
+- **`[R611]`** Reasoning LLMs Review, Nov 2025 *(Ch. 32)* — <https://medium.com/@adnanmasood/state-of-reasoning-llms-the-new-era-of-thinking-machines-f241b1a3096d>
+- **`[R612]`** Reddit r/learnprogramming, 2025 *(Ch. 22)* — <https://www.reddit.com/r/learnprogramming/comments/1l987j5/if_you_want_to_be_a_good_programmer_consider/>
+- **`[R613]`** Redstone Comparator *(Ch. 14)* — <https://minecraft.fandom.com/wiki/Redstone_Comparator>
+- **`[R614]`** RemNote, 2026 *(Ch. 02)* — <https://www.remnote.com/blog/spaced-repetition-algorithms>
+- **`[R615]`** Reruption Case Study *(Ch. 32)* — <https://reruption.com/en/knowledge/industry-cases/khanmigo-khan-academys-gpt-4-ai-tutor-scaling-education>
+- **`[R616]`** Retention.Blog, Oct 2026 *(Ch. 33)* — <https://www.retention.blog/p/app2web-flows-cheat-sheet>
+- **`[R617]`** Revenue Memo, 2026 *(Ch. 01, Ch. 02, Ch. 03, Ch. 21, Ch. 26)* — <https://www.revenuememo.com/p/who-owns-blooket>
+- **`[R618]`** Revenue Memo, 2026 *(Ch. 01, Ch. 21, Ch. 34)* — <https://www.revenuememo.com/p/who-owns-kahoot>
+- **`[R619]`** Revision Legal Summary, Jan 2016 *(Ch. 35)* — <https://revisionlegal.com/corporate/revision-legal/lumosity-deceives-the-public-result-is-a-2-million-settlement/>
+- **`[R620]`** RiotIQ, 2026 *(Ch. 14)* — <https://www.riotiq.com/articles/advanced-topics-and-research/iq-and-minecraft>
+- **`[R621]`** Robot Odyssey I Official Manual (Color Computer Archive PDF) *(Ch. 05)* — <https://colorcomputerarchive.com/coco/Documents/Manuals/Educational/Robot%20Odyssey%20I%20(The%20Learning%20Company>
+- **`[R622]`** Robot Odyssey: The sewers and subway *(Ch. 05)* — <https://datadrivengamer.blogspot.com/2023/03/robot-odyssey-sewers-and-subway.html>
+- **`[R623]`** RobotWar *(Ch. 05)* — <https://en.wikipedia.org/wiki/RobotWar>
+- **`[R624]`** Rocksmith 2014 Remastered: Learn & Play *(Ch. 17, Ch. 36)* — <https://store.steampowered.com/app/221680/Rocksmith_2014_Edition_REMASTERED_LEARN_PLAY/>
+- **`[R625]`** Rocky's Boots Official Manual (Color Computer Archive PDF) *(Ch. 05)* — <https://colorcomputerarchive.com/coco/Documents/Manuals/Educational/Rocky%27s%20Boots%20(The%20Learning%20Company>
+- **`[R626]`** Ron Gilbert *(Ch. 10)* — <https://en.wikipedia.org/wiki/Ron_Gilbert>
+- **`[R627]`** Sala & Gobet, 2019, Trends in Cognitive Sciences summary via Scholar *(Ch. 27)* — <https://scholar.google.com/citations?user=Efzur8UAAAAJ&hl=en>
+- **`[R628]`** Saratoga Living, 2026 *(Ch. 03, Ch. 26)* — <https://saratogaliving.com/resource-guide/the-ultimate-guide-to-learning-what-gimkit-is/>
+- **`[R629]`** Scar Graynolt *(Ch. 07)* — <https://carmensandiego.fandom.com/wiki/Scar_Graynolt>
+- **`[R630]`** SCL LLP, Dec 2025 *(Ch. 33)* — <https://scl-llp.com/insights/ninth-circuit-upholds-apple-contempt-finding-but-narrows-scope-of-remedial-relief/>
+- **`[R631]`** Screenwise Review — Endless Reader *(Ch. 31)* — <https://screenwiseapp.com/media/endless-reader-2014-game>
+- **`[R632]`** Screenwise, 2026 *(Ch. 16)* — <https://screenwiseapp.com/guides/dragonbox-algebra-12>
+- **`[R633]`** Screenwise, 2026 *(Ch. 16)* — <https://screenwiseapp.com/guides/dragonbox-numbers>
+- **`[R634]`** Screenwise, 2026 *(Ch. 16)* — <https://screenwiseapp.com/guides/dragonbox-numbers-app>
+- **`[R635]`** Screenwise, 2026 *(Ch. 07)* — <https://screenwiseapp.com/media/carmen-sandiego-game>
+- **`[R636]`** Screenwise, 2026 *(Ch. 16)* — <https://screenwiseapp.com/media/dragonbox-numbers-game>
+- **`[R637]`** Scribd — NoA Manual *(Ch. 13)* — <https://www.scribd.com/document/99591415/brain-age>
+- **`[R638]`** SDT Archive PDF *(Ch. 24)* — <https://selfdeterminationtheory.org/wp-content/uploads/2014/04/1999_DeciKoestnerRyan_Meta.pdf>
+- **`[R639]`** Secret Sauce Investing, 2026 *(Ch. 20, Ch. 33)* — <https://dough.substack.com/p/duolingo-deep-dive-duol>
+- **`[R640]`** Settles & Meeder, ACL 2016 *(Ch. 01, Ch. 02, Ch. 20, Ch. 25, Ch. 36)* — <https://research.duolingo.com/papers/settles.acl16.pdf>
+- **`[R641]`** SFGate, Dec 2025 *(Ch. 23)* — <https://www.sfgate.com/shopping/article/pok-pok-lifetime-subscription-deal-21243310.php>
+- **`[R642]`** Shute & Ventura, 2013, OAPEN Open Access PDF *(Ch. 02, Ch. 27, Ch. 36)* — <https://library.oapen.org/bitstream/handle/20.500.12657/26058/1004027.pdf?sequence=1>
+- **`[R643]`** Siew et al., 2016 *(Ch. 16)* — <https://ejmt.mathandtech.org/Contents/eJMT_v10n1p1.pdf>
+- **`[R644]`** Siirt Study, 2024 *(Ch. 34)* — <https://dergipark.org.tr/en/download/article-file/4109465>
+- **`[R645]`** Silicone Heart Coding Games Index, 2026 *(Ch. 22, Ch. 30)* — <https://siliconeheart.com/en/genre/games-like-the-farmer-was-replaced/>
+- **`[R646]`** sim.h *(Ch. 08)* — <https://raw.githubusercontent.com/SimHacker/micropolis/master/micropolis-activity/src/sim/headers/sim.h>
+- **`[R647]`** SimCity USA SNES Manual *(Ch. 08)* — <https://www.videogamemanual.com/snes/SimCity%20(USA>
+- **`[R648]`** SimCity Wiki, 2026 *(Ch. 08)* — <https://simcity.fandom.com/wiki/SimCity_(1989>
+- **`[R649]`** SimHacker/micropolis *(Ch. 08)* — <https://github.com/SimHacker/micropolis>
+- **`[R650]`** SimHacker/MicropolisCore *(Ch. 08)* — <https://github.com/SimHacker/MicropolisCore>
+- **`[R651]`** Simply Psychology Review, 2026 *(Ch. 31)* — <https://www.simplypsychology.org/expository-method-of-teaching.html>
+- **`[R652]`** Sinha & Kapur, 2021 PDF *(Ch. 31)* — <https://janfasen.nl/wp-content/uploads/2023/05/Sinha-and-Kapur-PS-I.pdf>
+- **`[R653]`** Sketch Blog, May 2022 *(Ch. 23)* — <https://www.sketch.com/blog/pok-pok/>
+- **`[R654]`** Smithsonian Magazine, 2019 *(Ch. 07)* — <https://www.smithsonianmag.com/innovation/how-generation-became-obsessed-with-tracking-down-carmen-sandiego-180973333/>
+- **`[R655]`** Sondero, 2026 *(Ch. 20)* — <https://www.sondero.ai/blog/authority-von-ahn-ai-first-walkback>
+- **`[R656]`** spower.c *(Ch. 08)* — <https://raw.githubusercontent.com/SimHacker/micropolis/master/micropolis-activity/src/sim/s_power.c>
+- **`[R657]`** SQ Magazine, 2026 *(Ch. 01)* — <https://sqmagazine.co.uk/minecraft-statistics/>
+- **`[R658]`** SRI Review PDF *(Ch. 27)* — <https://www.sri.com/wp-content/uploads/2021/12/qed-spatial-temporal-math-evidence-091819.pdf>
+- **`[R659]`** sri.com — st math nonregulatory essa standards evidence review wh *(Ch. 27)* — <https://www.sri.com/publication/education-learning-pubs/stem-and-computer-science-pubs/st-math-nonregulatory-essa-standards-evidence-review-what-works-clearinghouse-standards-review/>
+- **`[R660]`** ssim.c *(Ch. 08)* — <https://raw.githubusercontent.com/SimHacker/micropolis/master/micropolis-activity/src/sim/s_sim.c>
+- **`[R661]`** Steam *(Ch. 35)* — <https://store.steampowered.com/app/220200/Kerbal_Space_Program/>
+- **`[R662]`** Steam Community Guide: Freddi Fish 1 *(Ch. 10)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=348025148>
+- **`[R663]`** Steam Guide 2639130456 *(Ch. 22)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=2639130456>
+- **`[R664]`** Steam Guide 3058316651 *(Ch. 22)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=3058316651>
+- **`[R665]`** Steam Guide, 2017 *(Ch. 18)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=1249677160>
+- **`[R666]`** Steam Guide, 2018 *(Ch. 18)* — <https://steamcommunity.com/sharedfiles/filedetails/?id=1492607776>
+- **`[R667]`** Steam Localized Text Archive *(Ch. 22)* — <https://www.scribd.com/document/808840161/Ids-and-English>
+- **`[R668]`** Steam News 3.0, Dec 2026 *(Ch. 22)* — <https://store.steampowered.com/news/app/1444480/view/674012705238027076>
+- **`[R669]`** Steam News Feb 2025 *(Ch. 22)* — <https://store.steampowered.com/news/app/1444480/view/507321174540159330>
+- **`[R670]`** Steam News, Dec 2026 *(Ch. 01)* — <https://store.steampowered.com/news/app/2701720/view/692028372031635773?snr=1_5_9_>
+- **`[R671]`** Steam News, Jul 2026 *(Ch. 22)* — <https://store.steampowered.com/news/app/1444480/view/670623586021540403>
+- **`[R672]`** Steam Page Analyzer Boxleiter *(Ch. 33, Ch. 35)* — <https://www.steampageanalyzer.com/blog/indie-game-revenue-data>
+- **`[R673]`** Steam Page Analyzer Calculator *(Ch. 33)* — <https://www.steampageanalyzer.com/tools/revenue-calculator>
+- **`[R674]`** Steam Page Analyzer, 2026 *(Ch. 03)* — <https://www.steampageanalyzer.com/games/382310>
+- **`[R675]`** Steam Page Analyzer, Nov 2026 *(Ch. 33)* — <https://www.steampageanalyzer.com/blog/how-much-does-steam-game-make>
+- **`[R676]`** Steam Rev Calc, 2026 *(Ch. 18)* — <https://steam-revenue-calculator.com/app/375820/human-resource-machine>
+- **`[R677]`** Steam Reviews *(Ch. 22)* — <https://steamcommunity.com/app/1444480/reviews/?browsefilter=toprated>
+- **`[R678]`** Steam SHENZHEN I/O *(Ch. 34, Ch. 35)* — <https://store.steampowered.com/app/504210/SHENZHEN_IO/>
+- **`[R679]`** Steam store *(Ch. 29)* — <https://store.steampowered.com/app/1444480/>
+- **`[R680]`** Steam store *(Ch. 29)* — <https://store.steampowered.com/app/1593030/>
+- **`[R681]`** Steam store *(Ch. 29)* — <https://store.steampowered.com/app/2013360/>
+- **`[R682]`** Steam Store — Wagotabi *(Ch. 01, Ch. 03, Ch. 31, Ch. 33, Ch. 34, Ch. 35)* — <https://store.steampowered.com/app/2701720/Wagotabi_A_Japanese_Journey/>
+- **`[R683]`** Steam — D3, 2026 *(Ch. 03)* — <https://store.steampowered.com/app/245470/Democracy_3/>
+- **`[R684]`** Steam — D4, 2026 *(Ch. 03)* — <https://store.steampowered.com/app/1410710/Democracy_4/>
+- **`[R685]`** Steam — KSP *(Ch. 15, Ch. 36)* — <https://store.steampowered.com/app/220200/>
+- **`[R686]`** Steam, 2026 *(Ch. 03)* — <https://store.steampowered.com/app/1593030/Terra_Nil/>
+- **`[R687]`** Steam, 2026 *(Ch. 17)* — <https://store.steampowered.com/app/2834910/Rocksmith/>
+- **`[R688]`** Steam, 2026 *(Ch. 18, Ch. 34, Ch. 35, Ch. 36)* — <https://store.steampowered.com/app/375820/Human_Resource_Machine/>
+- **`[R689]`** Steam, 2026 *(Ch. 03)* — <https://store.steampowered.com/app/382310/Eco/>
+- **`[R690]`** Steam, 2026 *(Ch. 03)* — <https://store.steampowered.com/app/398850/Epistory_Typing_Chronicles/>
+- **`[R691]`** Steam, 2026 *(Ch. 18)* — <https://store.steampowered.com/app/792100/7_Billion_Humans/>
+- **`[R692]`** steam-revenue-calculator.com *(Ch. 33, Ch. 34)* — <https://steam-revenue-calculator.com/app/1444480/turing-complete>
+- **`[R693]`** Steam: Contraption Maker (App 241240) *(Ch. 09, Ch. 36)* — <https://store.steampowered.com/app/241240/Contraption_Maker/>
+- **`[R694]`** Steam: Freddi Fish and the Case of the Missing Kelp Seeds (App 283940) *(Ch. 10, Ch. 36)* — <https://store.steampowered.com/app/283940/Freddi_Fish_and_the_Case_of_the_Missing_Kelp_Seeds/>
+- **`[R695]`** Steam: Zoombinis (App 397430) *(Ch. 11, Ch. 36)* — <https://store.steampowered.com/app/397430/Zoombinis/>
+- **`[R696]`** Steamworks — Steam Deck & Steam Machine Compatibility Review *(Ch. 30)* — <https://partner.steamgames.com/doc/steamdeck/compat>
+- **`[R697]`** STEMateTech, 2026 *(Ch. 14)* — <https://stematetech.com/how-to-teach-kids-coding-with-minecraft/>
+- **`[R698]`** StockTitan 8-K, 2026 *(Ch. 20)* — <https://www.stocktitan.net/sec-filings/DUOL/8-k-duolingo-inc-reports-material-event-6974ab47316e.html>
+- **`[R699]`** store.steampowered.com *(Ch. 30)* — <https://store.steampowered.com/app/230290/>
+- **`[R700]`** StrategyWiki — Unlockables, 2025 *(Ch. 13)* — <https://strategywiki.org/wiki/Brain_Age/Unlockables>
+- **`[R701]`** Strength *(Ch. 12)* — <https://thehouseofthedead.fandom.com/wiki/Strength>
+- **`[R702]`** Stripe Pricing *(Ch. 33)* — <https://stripe.com/pricing>
+- **`[R703]`** Structural Learning, 2024 *(Ch. 02)* — <https://www.structural-learning.com/post/flow-state>
+- **`[R704]`** SuperMemo Blog, 2018 *(Ch. 02)* — <https://www.supermemo.com/en/blog/the-true-history-of-spaced-repetition>
+- **`[R705]`** SuperMemo Primary Article, 1990 *(Ch. 25)* — <https://www.supermemo.com/en/blog/application-of-a-computer-to-improve-the-results-obtained-in-working-with-the-supermemo-method>
+- **`[R706]`** SuperParent Pok Pok Interview, 2021 *(Ch. 30, Ch. 31)* — <https://www.superparent.com/pok-pok-playroom-lets-kids-create-their-own-fun-on-mobile-with-open-ended-toys-interview/>
+- **`[R707]`** Taalhammer FSRS, 2026 *(Ch. 25)* — <https://www.taalhammer.com/how-fsrs-works/>
+- **`[R708]`** Taalhammer — SuperMemo *(Ch. 02)* — <https://www.taalhammer.com/supermemo-the-first-app-that-really-works/>
+- **`[R709]`** Taalhammer, 2026 *(Ch. 25)* — <https://www.taalhammer.com/spaced-repetition-the-power-of-repetition/>
+- **`[R710]`** Tabletop 2012 PDF *(Ch. 30)* — <https://lisa-anthony.com/wp-content/uploads/2012/09/anthony-et-al-tabletop20121.pdf>
+- **`[R711]`** TACD Summary, Mar 2021 *(Ch. 26)* — <https://tacd.org/tacd-members-deceptive-edtech/>
+- **`[R712]`** Take-Two Earnings Release *(Ch. 33, Ch. 34)* — <https://taketwointeractivesoftwareinc.gcs-web.com/news-releases/news-release-details/take-two-interactive-software-inc-reports-strong-results-13/>
+- **`[R713]`** Tami Borowick Interview — Lucasdelirium *(Ch. 10)* — <https://www.lucasdelirium.it/tami-borowick-interview.php>
+- **`[R714]`** Taskade SRS Overview, 2026 *(Ch. 25)* — <https://www.taskade.com/blog/spaced-repetition-explained>
+- **`[R715]`** TC Blog, 2021 *(Ch. 18)* — <https://tomorrowcorporation.com/page/8>
+- **`[R716]`** Teacher Approved Portal *(Ch. 28, Ch. 35)* — <https://google.play/business/programs/teacherapproved/>
+- **`[R717]`** TeachYourKidToRead, Sep 2026 *(Ch. 23)* — <https://teachyourkidtoread.org/blog/best-phonics-app-for-letter-sounds-6-picks-for-2026>
+- **`[R718]`** TechPowerUp, 2019 *(Ch. 19)* — <https://www.techpowerup.com/news-tags/Ubisoft?page=11>
+- **`[R719]`** Terra Nil *(Ch. 35)* — <https://www.terranil.com/>
+- **`[R720]`** That's Edutainment: Math Blaster, 'Arcadeification', and Beyond *(Ch. 06)* — <https://the-avocado.org/2019/12/19/thats-edutainment-math-blaster-arcadeification-and-beyond/>
+- **`[R721]`** The Avocado, 2021 *(Ch. 02, Ch. 24)* — <https://the-avocado.org/2021/11/17/thats-edutainment-duolingo-and-chocolate-dipped-broccoli/>
+- **`[R722]`** The Digital Antiquarian, 2014 *(Ch. 07, Ch. 36)* — <https://www.filfre.net/2014/08/apple-carmen-sandiego-and-the-rise-of-edutainment/>
+- **`[R723]`** The Globe and Mail / Wikipedia *(Ch. 03, Ch. 21, Ch. 36)* — <https://en.wikipedia.org/wiki/Prodigy_Math_Game>
+- **`[R724]`** The Hunting Activity *(Ch. 04)* — <https://www.philipbouchard.com/oregon-trail/hunting.html>
+- **`[R725]`** The Incredible Machine — The Digital Antiquarian (2018) *(Ch. 09, Ch. 36)* — <https://www.filfre.net/2018/06/the-incredible-machine/>
+- **`[R726]`** The Independent, 2022 *(Ch. 12)* — <https://www.independent.co.uk/news/world/americas/mavis-beacon-teaches-typing-real-b2028678.html>
+- **`[R727]`** The Oregon Trail (1985 video game) *(Ch. 04, Ch. 36)* — <https://en.wikipedia.org/wiki/The_Oregon_Trail_(1985_video_game>
+- **`[R728]`** The Oregon Trail (1990 MS-DOS) Reference Guide *(Ch. 04)* — <https://classicreload.com/oregon-trail.html>
+- **`[R729]`** The Oregon Trail (2021 video game) *(Ch. 04)* — <https://en.wikipedia.org/wiki/The_Oregon_Trail_(2021_video_game>
+- **`[R730]`** The Oregon Trail (App 2013360, Gameloft, Nov 14, 2022) *(Ch. 04, Ch. 36)* — <https://store.steampowered.com/app/2013360/The_Oregon_Trail/>
+- **`[R731]`** The Oregon Trail (series) *(Ch. 03, Ch. 04)* — <https://en.wikipedia.org/wiki/The_Oregon_Trail_(series>
+- **`[R732]`** The Oregon Trail (Video Game) Mechanics & Caps Reference *(Ch. 04)* — <https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheOregonTrail>
+- **`[R733]`** The Oregon Trail Deluxe (1992) Mechanics Reference *(Ch. 04)* — <https://oregontrail.ws/games/the-oregon-trail-deluxe>
+- **`[R734]`** The Oregon Trail Design Retrospective Hub *(Ch. 04)* — <https://www.philipbouchard.com/oregon-trail.html>
+- **`[R735]`** The Research Ninja, 2018 *(Ch. 02, Ch. 25)* — <https://www.theresearch.ninja/2018/05/knowledge-tracing-modeling-acquisition.html>
+- **`[R736]`** The Riff Repeater, 2013 *(Ch. 17)* — <https://theriffrepeater.com/rocksmith-2014-ubisoft-aerosmith-real-guitar-pc-mac-360-ps3/>
+- **`[R737]`** The Riff Repeater, 2024 *(Ch. 17)* — <https://theriffrepeater.com/rocksmith-announces-metallica-content-its-region-locked-price-increase-eu-guitar-bass-metal-thrash/>
+- **`[R738]`** The Standard, 2023 *(Ch. 14)* — <https://www.standard.co.uk/news/tech/minecraft-first-video-game-300m-sales-b1113985.html>
+- **`[R739]`** The Straits Times, 2025 *(Ch. 01)* — <https://www.straitstimes.com/life/entertainment/how-minecraft-became-the-biggest-video-game-in-the-world>
+- **`[R740]`** The Strong, 2021 *(Ch. 07)* — <https://www.museumofplay.org/games/where-in-the-world-is-carmen-sandiego/>
+- **`[R741]`** The Strong, 2024 *(Ch. 08)* — <https://www.museumofplay.org/games/simcity/>
+- **`[R742]`** Their First Words, Oct 2026 *(Ch. 23)* — <https://theirfirstwords.org/best/best-kids-learning-apps-without-a-subscription>
+- **`[R743]`** TimTis Review, 2026 *(Ch. 03)* — <https://www.timtis.com/blog/gimkit-host-a-honest-2026-review-of-running-live-games/>
+- **`[R744]`** Tom's Hardware, Aug 2026 *(Ch. 22)* — <https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-coder-gets-doom-running-on-a-custom-cpu-designed-by-gpt-5-6-sol-game-viewport-is-overlaid-on-a-pulsing-schematic-of-the-cpu-in-turing-completes-sandbox-environment>
+- **`[R745]`** Tomorrow Corp Blog, 2015 *(Ch. 18)* — <https://tomorrowcorporation.com/posts/tag/human-resource-machine/page/6>
+- **`[R746]`** Tower *(Ch. 12)* — <https://thehouseofthedead.fandom.com/wiki/Tower>
+- **`[R747]`** Toy Book, 2021 *(Ch. 30)* — <https://toybook.com/nintendo-game-builder-garage/>
+- **`[R748]`** TPG News, 2021 *(Ch. 01)* — <https://www.tpg.com/news/prodigy-education-raises-one-largest-series-b-rounds-global/>
+- **`[R749]`** transcript.open, 2020 *(Ch. 19)* — <https://www.transcript-open.de/pdf_chapter/9783839454213/9783839454213-003/9783839454213-003.pdf>
+- **`[R750]`** TrueAchievements, 2013 *(Ch. 17)* — <https://www.trueachievements.com/game/Rocksmith-2014-Edition-Xbox-360/walkthrough/2>
+- **`[R751]`** TrueAchievements, 2013 *(Ch. 17)* — <https://www.trueachievements.com/game/Rocksmith-2014-Edition-Xbox-360/walkthrough/3>
+- **`[R752]`** TrueAchievements, 2023 *(Ch. 19)* — <https://www.trueachievements.com/game/Discovery-Tour-Viking-Age/walkthrough>
+- **`[R753]`** Turing Complete (App 1444480) *(Ch. 03, Ch. 22, Ch. 33, Ch. 34, Ch. 35, Ch. 36)* — <https://store.steampowered.com/app/1444480/Turing_Complete/>
+- **`[R754]`** Turing Complete 2 Patch Notes, Steam News, July 2026 *(Ch. 22, Ch. 30, Ch. 31, Ch. 32)* — <https://store.steampowered.com/news/app/1444480/view/717910748082208816>
+- **`[R755]`** Turing Complete Issues, GitHub *(Ch. 30, Ch. 32)* — <https://github.com/Turing-Complete-Game/Suggestions-and-Issues/issues>
+- **`[R756]`** turingcomplete.game *(Ch. 22)* — <https://turingcomplete.game/>
+- **`[R757]`** Tutorial: Basic Rocket Design *(Ch. 15)* — <https://wiki.kerbalspaceprogram.com/wiki/Tutorial:Basic_Rocket_Design>
+- **`[R758]`** Tutorial: Hopping around celestial bodies *(Ch. 15)* — <https://wiki.kerbalspaceprogram.com/wiki/Tutorial:Hopping_around_celestial_bodies>
+- **`[R759]`** TV Tropes — Anti-Frustration Features *(Ch. 31)* — <https://tvtropes.org/pmwiki/pmwiki.php/AntiFrustrationFeatures/NonGamingExamples>
+- **`[R760]`** TV Tropes — Feelies *(Ch. 30)* — <https://tvtropes.org/pmwiki/pmwiki.php/Main/Feelies>
+- **`[R761]`** Ululab Press Kit, 2026 *(Ch. 03, Ch. 24, Ch. 27)* — <https://ululab.com/press-kit-slice-fractions/>
+- **`[R762]`** Unity Official Announcement, 2024 *(Ch. 32)* — <https://unity.com/blog/unity-is-canceling-the-runtime-fee>
+- **`[R763]`** Universe Sandbox Blog, 2026 *(Ch. 03)* — <https://universesandbox.com/blog/author/admin/>
+- **`[R764]`** Universe Sandbox, 2026 *(Ch. 03)* — <https://universesandbox.com/>
+- **`[R765]`** UpMarket, 2026 *(Ch. 03)* — <https://www.upmarket.co/private-markets/pre-ipo/age-of-learning/>
+- **`[R766]`** UrSinger Multi-Label ML Framework, MDPI 2026 *(Ch. 32)* — <https://www.mdpi.com/2073-431x/15/12/906>
+- **`[R767]`** Use a Potion Review, 2021 *(Ch. 30)* — <https://www.useapotion.com/2021/12/big-brain-academy-brain-vs-brain-nintendo-switch-review/>
+- **`[R768]`** v1.1 *(Ch. 15)* — <https://wiki.kerbalspaceprogram.com/wiki/1.1>
+- **`[R769]`** Verbamor *(Ch. 25)* — <https://verbamor.com/blog/fsrs-parameters>
+- **`[R770]`** VG247, 2017 *(Ch. 01)* — <https://www.vg247.com/a-pioneering-games-journey-the-history-of-oregon-trail>
+- **`[R771]`** VGHF, 2020 *(Ch. 07)* — <https://gamehistory.org/where-in-north-dakota-is-carmen-sandiego/>
+- **`[R772]`** Video Game Sales Wiki *(Ch. 01)* — <https://vgsales.fandom.com/wiki/Take-Two_Interactive>
+- **`[R773]`** Virtwave, 2026 *(Ch. 01, Ch. 14)* — <https://www.virtwave.com/industry-news/minecraft-statistics>
+- **`[R774]`** Vivendi Games *(Ch. 06)* — <https://en.wikipedia.org/wiki/Vivendi_Games>
+- **`[R775]`** Vocal Media, 2025 *(Ch. 26)* — <https://vocal.media/education/gimkit-controversy-2025>
+- **`[R776]`** Wagotabi FAQ *(Ch. 33)* — <https://www.wagotabi.com/faq>
+- **`[R777]`** Walkthrough *(Ch. 13)* — <https://strategywiki.org/wiki/Brain_Age/Walkthrough>
+- **`[R778]`** Wanderlustyle Offline Toddler Guide, 2026 *(Ch. 30)* — <https://wanderlustyle.com/offline-android-games-toddlers/>
+- **`[R779]`** Warren Robinett, Archive *(Ch. 01)* — <http://www.warrenrobinett.com/rockysboots/>
+- **`[R780]`** WayTooManyGames Switch Review, 2022 *(Ch. 30)* — <https://waytoomany.games/2022/11/17/review-the-oregon-trail/>
+- **`[R781]`** WebYes CVD Guide, 2026 *(Ch. 29)* — <https://www.webyes.com/blogs/color-blindness-accessibility/>
+- **`[R782]`** WEF ETH Zurich Summary, 2021 *(Ch. 31)* — <https://www.weforum.org/stories/education-and-skills/students-who-productively-fail-learn-more>
+- **`[R783]`** WestEd 2019 Report *(Ch. 27)* — <https://www.wested.org/resource/st-math-evaluation/>
+- **`[R784]`** WestEd June 2019 PDF *(Ch. 27)* — <https://wested2024.s3.us-west-1.amazonaws.com/wp-content/uploads/2024/07/11170048/ST-Math-Evaluation-Report-June-2019.pdf>
+- **`[R785]`** Where in the World Is Carmen Sandiego? (1985) *(Ch. 01, Ch. 03, Ch. 07, Ch. 36)* — <https://en.wikipedia.org/wiki/Where_in_the_World_Is_Carmen_Sandiego%3F_(1985_video_game>
+- **`[R786]`** Wiki of the Dead — TotD *(Ch. 12)* — <https://thehouseofthedead.fandom.com/wiki/The_Typing_of_the_Dead>
+- **`[R787]`** Wikimedia Commons *(Ch. 07)* — <https://upload.wikimedia.org/wikipedia/commons/8/8f/Gene_Portwood_and_Lauren_Elliott_in_the_%22Rubber_Room%22_%281986%29.jpg>
+- **`[R788]`** Wikipedia DS, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Big_Brain_Academy_(video_game>
+- **`[R789]`** Wikipedia Franchise, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/You_Don%27t_Know_Jack_(franchise>
+- **`[R790]`** Wikipedia Odyssey, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Assassin%27s_Creed_Odyssey>
+- **`[R791]`** Wikipedia Origins, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Assassin%27s_Creed_Origins>
+- **`[R792]`** Wikipedia RU, 2026 *(Ch. 10)* — <https://ru.wikipedia.org/wiki/Humongous_Entertainment>
+- **`[R793]`** Wikipedia — Blaster Learning System *(Ch. 01, Ch. 06)* — <https://en.wikipedia.org/wiki/Blaster_Learning_System>
+- **`[R794]`** Wikipedia — Brain Age 2, 2026 *(Ch. 13)* — <https://en.wikipedia.org/wiki/Brain_Age_2:_More_Training_in_Minutes_a_Day!>
+- **`[R795]`** Wikipedia — Davidson & Associates *(Ch. 01, Ch. 06)* — <https://en.wikipedia.org/wiki/Davidson_%26_Associates>
+- **`[R796]`** Wikipedia — Duolingo *(Ch. 01, Ch. 03)* — <https://en.wikipedia.org/wiki/Duolingo>
+- **`[R797]`** Wikipedia — Gee 2003 *(Ch. 02)* — <https://en.wikipedia.org/wiki/What_Video_Games_Have_to_Teach_Us_About_Learning_and_Literacy>
+- **`[R798]`** Wikipedia — Human Resource Machine *(Ch. 01, Ch. 03, Ch. 18, Ch. 30, Ch. 31, Ch. 32 +1)* — <https://en.wikipedia.org/wiki/Human_Resource_Machine>
+- **`[R799]`** Wikipedia — Kahoot! *(Ch. 01, Ch. 02, Ch. 21, Ch. 24, Ch. 26)* — <https://en.wikipedia.org/wiki/Kahoot!>
+- **`[R800]`** Wikipedia — KSP 2, 2026 *(Ch. 15, Ch. 36)* — <https://en.wikipedia.org/wiki/Kerbal_Space_Program_2>
+- **`[R801]`** Wikipedia — Math Blaster! *(Ch. 03, Ch. 06, Ch. 36)* — <https://en.wikipedia.org/wiki/Math_Blaster!>
+- **`[R802]`** Wikipedia — Mavis Beacon character, 2026 *(Ch. 12)* — <https://en.wikipedia.org/wiki/Mavis_Beacon_(character>
+- **`[R803]`** Wikipedia — Mavis Beacon, 2026 *(Ch. 03, Ch. 12, Ch. 36)* — <https://en.wikipedia.org/wiki/Mavis_Beacon_Teaches_Typing>
+- **`[R804]`** Wikipedia — Minecraft *(Ch. 01, Ch. 03, Ch. 14)* — <https://en.wikipedia.org/wiki/Minecraft>
+- **`[R805]`** Wikipedia — Minecraft Modding *(Ch. 14, Ch. 36)* — <https://en.wikipedia.org/wiki/Minecraft_modding>
+- **`[R806]`** Wikipedia — Number Munchers *(Ch. 03, Ch. 06, Ch. 36)* — <https://en.wikipedia.org/wiki/Number_Munchers>
+- **`[R807]`** Wikipedia — Robot Odyssey *(Ch. 03, Ch. 05, Ch. 36)* — <https://en.wikipedia.org/wiki/Robot_Odyssey>
+- **`[R808]`** Wikipedia — Rocksmith 2014 *(Ch. 03, Ch. 17, Ch. 36)* — <https://en.wikipedia.org/wiki/Rocksmith_2014>
+- **`[R809]`** Wikipedia — Rocky's Boots *(Ch. 01, Ch. 03, Ch. 05, Ch. 36)* — <https://en.wikipedia.org/wiki/Rocky%27s_Boots>
+- **`[R810]`** Wikipedia — SimCity 1989 *(Ch. 03, Ch. 08, Ch. 36)* — <https://en.wikipedia.org/wiki/SimCity_(1989_video_game>
+- **`[R811]`** Wikipedia — Software Toolworks, 2026 *(Ch. 12)* — <https://en.wikipedia.org/wiki/The_Software_Toolworks>
+- **`[R812]`** Wikipedia — Sue Khim, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Sue_Khim>
+- **`[R813]`** Wikipedia — The ClueFinders *(Ch. 01)* — <https://en.wikipedia.org/wiki/The_ClueFinders>
+- **`[R814]`** Wikipedia — The Oregon Trail (1971) *(Ch. 01, Ch. 04, Ch. 36)* — <https://en.wikipedia.org/wiki/The_Oregon_Trail_(1971_video_game>
+- **`[R815]`** Wikipedia — Tomorrow Corp, 2026 *(Ch. 18)* — <https://en.wikipedia.org/wiki/Tomorrow_Corporation>
+- **`[R816]`** Wikipedia — TotD, 2026 *(Ch. 03, Ch. 12)* — <https://en.wikipedia.org/wiki/The_Typing_of_the_Dead>
+- **`[R817]`** Wikipedia — VTech *(Ch. 01)* — <https://en.wikipedia.org/wiki/VTech>
+- **`[R818]`** Wikipedia — Zoombinis *(Ch. 01, Ch. 11, Ch. 34)* — <https://en.wikipedia.org/wiki/Zoombinis>
+- **`[R819]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/ABCmouse>
+- **`[R820]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Civilization_(series>
+- **`[R821]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Civilization_(video_game>
+- **`[R822]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/DragonBox>
+- **`[R823]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Epistory_%E2%80%93_Typing_Chronicles>
+- **`[R824]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/JumpStart>
+- **`[R825]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/List_of_best-selling_video_game_franchises>
+- **`[R826]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Logo_(programming_language>
+- **`[R827]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Plague_Inc>
+- **`[R828]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/QuizUp>
+- **`[R829]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Reader_Rabbit>
+- **`[R830]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Spore_(2008_video_game>
+- **`[R831]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Swift_Playground>
+- **`[R832]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Terra_Nil>
+- **`[R833]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/The_Amazon_Trail>
+- **`[R834]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/The_Incredible_Machine_(1993_video_game>
+- **`[R835]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/The_Magic_School_Bus_(video_game_series>
+- **`[R836]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Valiant_Hearts:_The_Great_War>
+- **`[R837]`** Wikipedia, 2026 *(Ch. 07)* — <https://en.wikipedia.org/wiki/Where_in_the_World_is_Carmen_Sandiego%3F_(Prodigy_video_game>
+- **`[R838]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Widget_Workshop>
+- **`[R839]`** Wikipedia, 2026 *(Ch. 03)* — <https://en.wikipedia.org/wiki/Yousician>
+- **`[R840]`** Wikipedia, ChipWits *(Ch. 05)* — <https://en.wikipedia.org/wiki/ChipWits>
+- **`[R841]`** Wikipedia, Robinett *(Ch. 05)* — <https://en.wikipedia.org/wiki/Warren_Robinett>
+- **`[R842]`** Wikipedia: Big Brain Academy *(Ch. 03, Ch. 34)* — <https://en.wikipedia.org/wiki/Big_Brain_Academy:_Brain_vs._Brain>
+- **`[R843]`** Wikipedia: Dynamix *(Ch. 09)* — <https://en.wikipedia.org/wiki/Dynamix>
+- **`[R844]`** Wikipedia: Habitica *(Ch. 26)* — <https://en.wikipedia.org/wiki/Habitica>
+- **`[R845]`** Wikipedia: Logical Journey of the Zoombinis *(Ch. 03, Ch. 11)* — <https://en.wikipedia.org/wiki/Logical_Journey_of_the_Zoombinis>
+- **`[R846]`** Wikipedia: ScummVM *(Ch. 10)* — <https://en.wikipedia.org/wiki/ScummVM>
+- **`[R847]`** Wikipedia: SuperMemo *(Ch. 25)* — <https://en.wikipedia.org/wiki/SuperMemo>
+- **`[R848]`** Wikipedia: The Incredible Machine *(Ch. 09)* — <https://en.wikipedia.org/wiki/The_Incredible_Machine>
+- **`[R849]`** Wikipedia: The Jackbox Party Pack *(Ch. 26)* — <https://en.wikipedia.org/wiki/The_Jackbox_Party_Pack>
+- **`[R850]`** Wikipedia: You Don't Know Jack 1995 *(Ch. 03, Ch. 26)* — <https://en.wikipedia.org/wiki/You_Don%27t_Know_Jack_(1995_video_game>
+- **`[R851]`** Wikipédia FR: The Incredible Machine *(Ch. 09)* — <https://fr.wikipedia.org/wiki/The_Incredible_Machine>
+- **`[R852]`** WilmerHale Alert, Aug 2025 *(Ch. 28)* — <https://www.wilmerhale.com/en/insights/client-alerts/20250801-eighth-circuit-vacates-the-ftcs-click-to-cancel-rule-but-federal-and-state-regulators-likely-to-remain-active>
+- **`[R853]`** Wonster Words *(Ch. 23)* — <https://www.wonsterwords.com/resources/best-reading-apps-by-age>
+- **`[R854]`** Worldmaking Project, 2026 *(Ch. 08)* — <https://worldmakingproject.substack.com/p/the-toy-model-of-the-world>
+- **`[R855]`** wtool.c *(Ch. 08)* — <https://raw.githubusercontent.com/SimHacker/micropolis/master/micropolis-activity/src/sim/w_tool.c>
+- **`[R856]`** Xbox Product Page *(Ch. 26)* — <https://play.xbox.com/en-us/products/C088Z2HZN3ZJ/the-jackbox-party-pack>
+- **`[R857]`** Xiao et al., CHI '14 *(Ch. 30)* — <https://www.robertxiao.ca/research/palm-rejection/>
+- **`[R858]`** You Have Died of Dysentery: Exploring The Oregon Trail's Design *(Ch. 04)* — <https://www.format.com/magazine/you-have-died-of-dysentery-oregon-trail-design>
+- **`[R859]`** YouCubed Fluency Without Fear *(Ch. 31)* — <https://www.youcubed.org/evidence/fluency-without-fear/>
+- **`[R860]`** Yousician Family *(Ch. 33, Ch. 34)* — <https://yousician.com/family>
+- **`[R861]`** Yousician Holiday *(Ch. 33)* — <https://yousician.com/holiday>
+- **`[R862]`** ZenML LLMOps Education Case Study *(Ch. 32)* — <https://www.zenml.io/llmops-database/llm-applications-in-education-personalized-learning-and-assessment-systems>
+- **`[R863]`** Zoombini Wiki, 2026 *(Ch. 11)* — <https://zoombinis.fandom.com/wiki/Logical_Journey_of_the_Zoombinis>
+- **`[R864]`** zoombinis.fandom.com — Fleens! (puzzle *(Ch. 11)* — <https://zoombinis.fandom.com/wiki/Fleens!_(puzzle>
+- **`[R865]`** zoombinis.fandom.com — Mirror Machine *(Ch. 11)* — <https://zoombinis.fandom.com/wiki/Mirror_Machine>
+- **`[R866]`** zoombinis.fandom.com — The Lion%27s Lair *(Ch. 11)* — <https://zoombinis.fandom.com/wiki/The_Lion%27s_Lair>
+
+### D. Commercial Market Data, SEC Filings & Critical Reviews (91)
+
+- **`[R867]`** 2013 *(Ch. 17)* — <https://www.eurogamer.net/rocksmith-2014-edition-review>
+- **`[R868]`** 2016 *(Ch. 17)* — <https://news.ubisoft.com/en-us/article/1jeVsNnuONMvmQCwP7EDyc/rocksmith-2014-edition-remastered-coming-october-4>
+- **`[R869]`** 2016 *(Ch. 18)* — <https://www.rockpapershotgun.com/can-video-games-teach-you-programming>
+- **`[R870]`** Axios, Feb 2021 *(Ch. 26)* — <https://www.axios.com/2021/02/19/prodigy-math-game-ftc-complaint>
+- **`[R871]`** Bringing Native American and Black stories to Apple Arcade's The Oregon Trail *(Ch. 04)* — <https://www.pocketgamer.biz/bringing-native-american-and-black-stories-to-apple-arcades-the-oregon-trail/>
+- **`[R872]`** Business of Apps CPI, Nov 2026 *(Ch. 35)* — <https://www.businessofapps.com/marketplace/user-acquisition/research/cost-per-install/>
+- **`[R873]`** CNET, Nov 2022 *(Ch. 23)* — <https://www.cnet.com/tech/services-and-software/pok-pok-playroom-kids-game-subscription-is-the-perfect-gift-for-families/>
+- **`[R874]`** Countdown *(Ch. 18)* — <https://gamefaqs.gamespot.com/iphone/191100-human-resource-machine/faqs/74788/countdown>
+- **`[R875]`** Destructoid Review, 2021 *(Ch. 30)* — <https://www.destructoid.com/reviews/review-big-brain-academy-brain-vs-brain-nintendo-switch/>
+- **`[R876]`** Digit *(Ch. 18)* — <https://gamefaqs.gamespot.com/iphone/191100-human-resource-machine/faqs/74788/digit-exploder>
+- **`[R877]`** docs.imsidesign.com *(Ch. 12)* — <https://docs.imsidesign.com/projects/Mavis-Beacon-Teaches-Typing-2020-Publication/Mavis-Beacon-Teaches-Typing-2020-Publication/Typing-Games/Check-Out-Time/>
+- **`[R878]`** Duolingo IR Form 8-K *(Ch. 32)* — <https://investors.duolingo.com/static-files/237bf3ed-3e73-40ea-a08b-aaea2e291266>
+- **`[R879]`** Duolingo IR, 2026 *(Ch. 03)* — <http://investors.duolingo.com/investor-relations>
+- **`[R880]`** EdSurge, 2016 *(Ch. 24)* — <https://www.edsurge.com/news/2016-08-03-a-glimpse-into-the-playful-world-of-seymour-papert>
+- **`[R881]`** EdSurge, 2019 *(Ch. 16, Ch. 36)* — <https://www.edsurge.com/news/2019-05-08-game-on-kahoot-snaps-up-dragonbox-for-18-million-for-its-first-acquisition>
+- **`[R882]`** Education Week, 1994 *(Ch. 01)* — <https://www.edweek.org/education/noted-educational-entertainment-software-firms-announce-merger/1994/02>
+- **`[R883]`** Education Week, Feb 23, 2021 *(Ch. 21, Ch. 26, Ch. 28, Ch. 34)* — <https://www.edweek.org/technology/popular-interactive-math-game-prodigy-is-target-of-complaint-to-federal-trade-commission/2021/02>
+- **`[R884]`** Forbes, 2002 *(Ch. 01)* — <https://www.forbes.com/forbes/2002/1223/346.html>
+- **`[R885]`** Forbes, Feb 2021 *(Ch. 26)* — <https://www.forbes.com/sites/petergreene/2021/02/22/advocacy-group-files-complaint-against-math-game/>
+- **`[R886]`** Game Informer, 2019 *(Ch. 07)* — <https://gameinformer.com/classic/2019/07/07/worldwide-infamy-the-birth-of-carmen-sandiego>
+- **`[R887]`** GameFAQs Walkthrough *(Ch. 10)* — <https://gamefaqs.gamespot.com/pc/582922-freddi-fish-and-the-case-of-the-missing-kelp-seeds/faqs/42427>
+- **`[R888]`** GameFAQs — FAQ 42734 *(Ch. 13)* — <https://gamefaqs.gamespot.com/ds/931667-brain-age-train-your-brain-in-minutes-a-day/faqs/42734>
+- **`[R889]`** GameSpot Piracy, 2008 *(Ch. 03)* — <https://www.gamespot.com/articles/spore-tops-2008-piracy-chart/1100-6202081/>
+- **`[R890]`** GameSpot, 2008 *(Ch. 03)* — <https://www.gamespot.com/articles/spore-spawns-1-million-sales/1100-6198159/>
+- **`[R891]`** GameSpot, 2015 *(Ch. 12)* — <https://www.gamespot.com/articles/kill-zombies-with-your-own-words-in-typing-of-the/1100-6426238/>
+- **`[R892]`** GameSpot, 2017 *(Ch. 01)* — <https://www.gamespot.com/articles/rockstar-parent-company-take-two-acquires-kerbal-s/1100-6450444/>
+- **`[R893]`** Guide 55458 *(Ch. 13)* — <https://gamefaqs.gamespot.com/ds/931667-brain-age-train-your-brain-in-minutes-a-day/faqs/55458>
+- **`[R894]`** How to Market a Game, Oct 2022 *(Ch. 35)* — <https://howtomarketagame.com/2022/10/26/what-is-a-good-median-play-time-for-a-demo-benchmark/>
+- **`[R895]`** HTMAG Postmortem, Oct 2023 *(Ch. 35)* — <https://howtomarketagame.com/2023/10/31/deconstructing-the-underwhelming-launch-of-a-automation-builder-game/>
+- **`[R896]`** IGN PS4/XBO Review, 2014 *(Ch. 17)* — <https://www.ign.com/articles/2014/11/13/rocksmith-2014-ps4xbox-one-review>
+- **`[R897]`** IGN, 1998 *(Ch. 01)* — <https://www.ign.com/articles/1998/11/21/french-group-buys-sierra-and-blizzard>
+- **`[R898]`** IGN, 2013 *(Ch. 17)* — <https://www.ign.com/articles/2013/10/22/rocksmith-2014-review>
+- **`[R899]`** IGN, 2017 *(Ch. 15)* — <https://www.ign.com/articles/2017/05/31/gta-publisher-acquires-space-sim-kerbal-space-program>
+- **`[R900]`** LA Times, 1998 *(Ch. 01)* — <https://www.latimes.com/archives/la-xpm-1998-aug-26-fi-16557-story.html>
+- **`[R901]`** Los Angeles Times, 2000 *(Ch. 24)* — <https://www.latimes.com/archives/la-xpm-2000-aug-02-fi-62844-story.html>
+- **`[R902]`** Metacritic PC, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/valiant-hearts-the-great-war/critic-reviews/?platform=pc>
+- **`[R903]`** Metacritic — HRM, 2026 *(Ch. 18)* — <https://www.metacritic.com/game/human-resource-machine/>
+- **`[R904]`** Metacritic, 2026 *(Ch. 17)* — <https://www.metacritic.com/game/rocksmith-plus/>
+- **`[R905]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/shenzhen-i-o/>
+- **`[R906]`** Metacritic, 2026 *(Ch. 03)* — <https://www.metacritic.com/game/terra-nil/>
+- **`[R907]`** Microsoft Education Blog, 2024 *(Ch. 14)* — <https://www.microsoft.com/en-us/education/blog/2024/10/code-create-and-take-the-spotlight-minecrafts-hour-of-code-2024/>
+- **`[R908]`** Microsoft Education Blog, 2024 *(Ch. 14)* — <https://www.microsoft.com/en-us/education/blog/2024/12/celebrate-csedweek-2024-and-hour-of-code-with-curriculum-from-microsoft/>
+- **`[R909]`** Microsoft Learn — Guide to Redstone, 2023 *(Ch. 14)* — <https://learn.microsoft.com/en-us/minecraft/creator/documents/redstoneguide?view=minecraft-bedrock-stable>
+- **`[R910]`** Microsoft News, 2017 *(Ch. 14)* — <https://news.microsoft.com/apac/2017/11/15/new-minecraft-hour-code-tutorial-released-minecraft-education-edition-crosses-2-million-licensed-users/>
+- **`[R911]`** Microsoft Startups Blog — Duolingo Speech AI, 2023 *(Ch. 31, Ch. 32)* — <https://www.microsoft.com/en-us/startups/blog/duolingo-makes-learning-language-fun-with-help-from-ai/>
+- **`[R912]`** Microsoft UK Stories, 2018 *(Ch. 14)* — <https://ukstories.microsoft.com/features/new-minecraft-tools-and-items-will-teach-kids-about-chemistry/>
+- **`[R913]`** Nintendo Life Mouse Mode Guide, 2025 *(Ch. 30)* — <https://www.nintendolife.com/guides/nintendo-switch-2-all-mouse-mode-compatible-games>
+- **`[R914]`** Nintendo Life Review, 2021 *(Ch. 30)* — <https://www.nintendolife.com/reviews/nintendo-switch/big-brain-academy-brain-vs-brain>
+- **`[R915]`** Nintendo Life, 2006 *(Ch. 01)* — <https://www.nintendolife.com/news/2006/03/european_brain_training_begins_in_may>
+- **`[R916]`** nintendolife.com — 7 billion humans *(Ch. 18)* — <https://www.nintendolife.com/reviews/switch-eshop/7_billion_humans>
+- **`[R917]`** nintendolife.com — human resource machine *(Ch. 18)* — <https://www.nintendolife.com/reviews/switch-eshop/human_resource_machine>
+- **`[R918]`** PC Gamer / Microsoft, 2023 *(Ch. 14, Ch. 36)* — <https://www.pcgamer.com/minecraft-is-the-first-videogame-ever-to-sell-more-than-300-million-copies/>
+- **`[R919]`** PC Gamer, 2018 *(Ch. 18)* — <https://www.pcgamer.com/world-of-goo-devs-new-game-launches-next-week/>
+- **`[R920]`** PC Gamer, 2021 *(Ch. 15)* — <https://www.pcgamer.com/kerbal-space-program-creator-looks-back-on-leaving-it-behind-the-hardest-thing-ive-had-to-do-in-my-whole-life/>
+- **`[R921]`** PCMag Review, Aug 2025 *(Ch. 30)* — <https://www.pcmag.com/reviews/game-builder-garage-for-nintendo-switch>
+- **`[R922]`** PCWorld, 2015 *(Ch. 07)* — <https://www.pcworld.com/article/423117/the-17-best-educational-games-of-the-70s-80s-and-90s.html>
+- **`[R923]`** PlayStation *(Ch. 17)* — <https://www.ubisoft.com/en-us/help/rocksmith-plus/connectivity-and-performance/article/reducing-audio-latency-in-rocksmith-on-playstation/000108395>
+- **`[R924]`** Pocket Gamer, 2018 *(Ch. 18)* — <https://www.pocketgamer.com/7-billion-humans/review/>
+- **`[R925]`** RevenueCat 10-Min Brief, 2026 *(Ch. 33, Ch. 34, Ch. 35)* — <https://www.revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026>
+- **`[R926]`** RevenueCat SOSA, 2024 *(Ch. 33)* — <https://www.revenuecat.com/state-of-subscription-apps-2024>
+- **`[R927]`** RevenueCat SOSA, 2026 *(Ch. 33, Ch. 35)* — <https://www.revenuecat.com/state-of-subscription-apps>
+- **`[R928]`** RevenueCat, Sep 2026 *(Ch. 35)* — <https://www.revenuecat.com/blog/growth/free-trial-length>
+- **`[R929]`** Robot Odyssey Guide and Walkthrough (Apple II, GameFAQs) *(Ch. 05)* — <https://gamefaqs.gamespot.com/appleii/566255-robot-odyssey/faqs/57379>
+- **`[R930]`** Rock Paper Shotgun, 2016 *(Ch. 30)* — <https://www.rockpapershotgun.com/premature-evaluation-shenzhen-io>
+- **`[R931]`** Rock Paper Shotgun, 2018 *(Ch. 01)* — <https://www.rockpapershotgun.com/7-billion-humans-released>
+- **`[R932]`** RPS, 2015 *(Ch. 18)* — <https://www.rockpapershotgun.com/human-resource-machine-released>
+- **`[R933]`** Sensor Tower *(Ch. 23, Ch. 33, Ch. 34)* — <https://app.sensortower.com/overview/1550204730?country=US>
+- **`[R934]`** Sensor Tower *(Ch. 33, Ch. 34)* — <https://app.sensortower.com/overview/874425722?country=US>
+- **`[R935]`** Sort *(Ch. 18)* — <https://gamefaqs.gamespot.com/iphone/191100-human-resource-machine/faqs/74788/sorting-floor>
+- **`[R936]`** SteamDB *(Ch. 12)* — <https://steamdb.info/app/259211/info/>
+- **`[R937]`** SteamDB, 2026 *(Ch. 03)* — <https://steamdb.info/app/382310/charts/>
+- **`[R938]`** SteamDB, 2026 *(Ch. 03)* — <https://steamdb.info/app/504210/charts/>
+- **`[R939]`** Teacher, Tutor, High-tech Tycoon *(Ch. 06)* — <https://www.edweek.org/technology/teacher-tutor-high-tech-tycoon/1995/03>
+- **`[R940]`** TechCrunch Kahoot! Tag *(Ch. 26)* — <https://techcrunch.com/tag/kahoot/>
+- **`[R941]`** TechCrunch, 2016 *(Ch. 14)* — <https://techcrunch.com/2016/01/19/microsoft-to-launch-minecraft-education-edition-for-classrooms-this-summer-following-acquisition-of-learning-game/>
+- **`[R942]`** TechCrunch, 2023 *(Ch. 01)* — <https://techcrunch.com/2023/07/14/kahoot-acquired/>
+- **`[R943]`** TechCrunch, May 2021 *(Ch. 23)* — <https://techcrunch.com/2021/05/11/snowman-the-studio-behind-altos-adventure-and-others-launches-a-kids-app-company-pok-pok/>
+- **`[R944]`** The Oregon Trail (1985) Game Script (GameFAQs) *(Ch. 04)* — <https://gamefaqs.gamespot.com/pc/577345-the-oregon-trail-1985/faqs/56073>
+- **`[R945]`** THE SUNDAY PROFILE: A Big Math Attack (Jan Davidson) *(Ch. 06)* — <https://www.latimes.com/archives/la-xpm-1994-07-03-ls-11453-story.html>
+- **`[R946]`** The Typing of the Dead *(Ch. 12, Ch. 36)* — <https://www.metacritic.com/game/the-typing-of-the-dead/>
+- **`[R947]`** Tripler *(Ch. 18)* — <https://gamefaqs.gamespot.com/iphone/191100-human-resource-machine/faqs/74788/tripler-room>
+- **`[R948]`** Turing Complete Charts *(Ch. 22, Ch. 36)* — <https://steamdb.info/app/1444480/charts/>
+- **`[R949]`** Ubisoft Discovery Tour *(Ch. 19)* — <https://www.ubisoft.com/en-us/game/assassins-creed/discovery-tour>
+- **`[R950]`** Ubisoft Help — PC *(Ch. 17)* — <https://www.ubisoft.com/en-us/help/connectivity-and-performance/article/troubleshooting-real-tone-cable-issues-on-pc/000063166>
+- **`[R951]`** Ubisoft Store, 2021 *(Ch. 19)* — <https://store.ubisoft.com/us/assassins-creed-discovery-tour?lang=en_US>
+- **`[R952]`** Ubisoft Viking Age Guide *(Ch. 19)* — <https://www.ubisoft.com/en-us/game/assassins-creed/discovery-tour/curriculum-guide/viking-age/gameplay-and-pedagody-guide>
+- **`[R953]`** Ubisoft — Discovery Tour *(Ch. 19, Ch. 36)* — <https://www.ubisoft.com/en-us/game/assassins-creed/discovery-tour/curriculum-guide/viking-age>
+- **`[R954]`** Ubisoft, 2020 *(Ch. 19)* — <https://www.ubisoft.com/ko-kr/game/assassins-creed/news/4D130pw1YqzFsNFjYRydbR/play-your-part-play-at-home-explore-ancient-worlds-for-free-with-assassins-creed-discovery-tour>
+- **`[R955]`** VICE *(Ch. 12)* — <https://www.vice.com/en/article/whats-mavis-beacon-up-to-these-days-nothing-shes-fake-926/>
+- **`[R956]`** Vice, 2020 *(Ch. 24)* — <https://www.vice.com/en/article/inside-story-sierra-online-death-cuc-cendant-fraud/>
+- **`[R957]`** Wishlist Velocity, Jun 2024 *(Ch. 35)* — <https://howtomarketagame.com/2024/06/04/what-is-wishlist-velocity-and-is-it-a-better-indicator-of-success/>
+
+### E. Additional Verified Screenshot Asset Provenance (136)
+
+- **`[R958]`** Brilliant (app_store: `brilliant_ios_01.jpg`) *(Manifest)* — <https://apps.apple.com/us/app/brilliant-learn-math-coding/id913335252?uo=4>
+- **`[R959]`** Duolingo (app_store: `duolingo_ios_01.jpg`) *(Manifest)* — <https://apps.apple.com/us/app/duolingo-learn-languages/id570060128?uo=4>
+- **`[R960]`** DragonBox Algebra 2 (app_store: `dragonbox_algebra_2_ios_01.jpg`) *(Manifest)* — <https://apps.apple.com/us/app/kahoot-algebra-2-by-dragonbox/id1550574547?uo=4>
+- **`[R961]`** DragonBox Algebra (app_store: `dragonbox_algebra_ios_01.png`) *(Manifest)* — <https://apps.apple.com/us/app/kahoot-algebra-by-dragonbox/id1550574178?uo=4>
+- **`[R962]`** Kahoot! (app_store: `kahoot_ios_01.png`) *(Manifest)* — <https://apps.apple.com/us/app/kahoot-play-create-quizzes/id1131203560?uo=4>
+- **`[R963]`** Prodigy Math (app_store: `prodigy_math_ios_01.png`) *(Manifest)* — <https://apps.apple.com/us/app/prodigy-math-game/id950795722?uo=4>
+- **`[R964]`** Slice Fractions (app_store: `slice_fractions_ios_01.png`) *(Manifest)* — <https://apps.apple.com/us/app/slice-fractions/id794730213?uo=4>
+- **`[R965]`** Yousician (app_store: `yousician_ios_01.jpg`) *(Manifest)* — <https://apps.apple.com/us/app/yousician-learn-guitar-more/id959883039?uo=4>
+- **`[R966]`** Brain Age (wikipedia: `brain_age_wiki_01.jpg`) *(Manifest)* — <https://en.wikipedia.org/wiki/Brain_Age%3A_Train_Your_Brain_in_Minutes_a_Day%21>
+- **`[R967]`** SimCity (wikipedia: `simcity_wiki_01.png`) *(Manifest)* — <https://en.wikipedia.org/wiki/SimCity_%281989_video_game%29>
+- **`[R968]`** Where in the World Is Carmen Sandiego? (wikipedia: `carmen_sandiego_wiki_01.png`) *(Manifest)* — <https://en.wikipedia.org/wiki/Where_in_the_World_Is_Carmen_Sandiego%3F_%281985_video_game%29>
+- **`[R969]`** Where in the World Is Carmen Sandiego? (youtube_thumbnail: `carmen_sandiego_yt_-e0Ez6cIKgg.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/-e0Ez6cIKgg/maxresdefault.jpg>
+- **`[R970]`** Rocky's Boots (youtube_thumbnail: `rockys_boots_yt_1QXNXoEpbeg.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/1QXNXoEpbeg/sddefault.jpg>
+- **`[R971]`** Discovery Tour: Viking Age (youtube_thumbnail: `discovery_tour_viking_yt_1uS1W7iE83I.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/1uS1W7iE83I/maxresdefault.jpg>
+- **`[R972]`** Minecraft Education (youtube_thumbnail: `minecraft_education_yt_2qThRGJRkls.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/2qThRGJRkls/maxresdefault.jpg>
+- **`[R973]`** Blooket (youtube_thumbnail: `blooket_yt_3HaL1xWtAd4.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/3HaL1xWtAd4/maxresdefault.jpg>
+- **`[R974]`** Mavis Beacon Teaches Typing (youtube_thumbnail: `mavis_beacon_yt_8SbkBVpjofg.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/8SbkBVpjofg/sddefault.jpg>
+- **`[R975]`** Number Munchers (youtube_thumbnail: `number_munchers_yt_9RAPdhc2sFQ.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/9RAPdhc2sFQ/maxresdefault.jpg>
+- **`[R976]`** Mavis Beacon Teaches Typing (youtube_thumbnail: `mavis_beacon_yt_CB6Zi8XnAzg.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/CB6Zi8XnAzg/maxresdefault.jpg>
+- **`[R977]`** The Oregon Trail (1985 Apple II) (youtube_thumbnail: `oregon_trail_1985_yt_DwHee12Z_Dg.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/DwHee12Z_Dg/maxresdefault.jpg>
+- **`[R978]`** The Oregon Trail (1985 Apple II) (youtube_thumbnail: `oregon_trail_1985_yt_EzNkocS1img.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/EzNkocS1img/maxresdefault.jpg>
+- **`[R979]`** Blooket (youtube_thumbnail: `blooket_yt_HNQ22_3VuLc.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/HNQ22_3VuLc/maxresdefault.jpg>
+- **`[R980]`** Math Blaster! (youtube_thumbnail: `math_blaster_yt_Koin9utx2_4.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/Koin9utx2_4/maxresdefault.jpg>
+- **`[R981]`** Brain Age (youtube_thumbnail: `brain_age_yt_KupNZ8AGPRs.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/KupNZ8AGPRs/sddefault.jpg>
+- **`[R982]`** SimCity (youtube_thumbnail: `simcity_yt_LHYMFgs20oE.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/LHYMFgs20oE/maxresdefault.jpg>
+- **`[R983]`** Math Blaster! (youtube_thumbnail: `math_blaster_yt_WKi_g0g8EWQ.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/WKi_g0g8EWQ/maxresdefault.jpg>
+- **`[R984]`** The Incredible Machine (youtube_thumbnail: `incredible_machine_yt__htVALwY5NM.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/_htVALwY5NM/maxresdefault.jpg>
+- **`[R985]`** Number Munchers (youtube_thumbnail: `number_munchers_yt_bsRDgbYa9b4.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/bsRDgbYa9b4/maxresdefault.jpg>
+- **`[R986]`** Discovery Tour by Assassin's Creed: Ancient Greece (youtube_thumbnail: `discovery_tour_greece_yt_cQ7Mfs46zIo.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/cQ7Mfs46zIo/maxresdefault.jpg>
+- **`[R987]`** Where in the World Is Carmen Sandiego? (youtube_thumbnail: `carmen_sandiego_yt_ll5Lk-uUF_U.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/ll5Lk-uUF_U/maxresdefault.jpg>
+- **`[R988]`** Minecraft Education (youtube_thumbnail: `minecraft_education_yt_mS4Y_avaBWw.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/mS4Y_avaBWw/maxresdefault.jpg>
+- **`[R989]`** Assassin's Creed Discovery Tour (youtube_thumbnail: `discovery_tour_yt_na8sbXIreUo.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/na8sbXIreUo/maxresdefault.jpg>
+- **`[R990]`** Rocky's Boots (youtube_thumbnail: `rockys_boots_yt_npd-MAeVmDg.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/npd-MAeVmDg/maxresdefault.jpg>
+- **`[R991]`** The Incredible Machine (youtube_thumbnail: `incredible_machine_yt_pTbSMKGQ_rU.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/pTbSMKGQ_rU/maxresdefault.jpg>
+- **`[R992]`** Robot Odyssey (youtube_thumbnail: `robot_odyssey_yt_poKpclDf5qg.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/poKpclDf5qg/maxresdefault.jpg>
+- **`[R993]`** Assassin's Creed Discovery Tour (youtube_thumbnail: `discovery_tour_yt_qSRUdgk-uk8.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/qSRUdgk-uk8/maxresdefault.jpg>
+- **`[R994]`** SimCity (youtube_thumbnail: `simcity_yt_t-gA_i7nYcA.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/t-gA_i7nYcA/maxresdefault.jpg>
+- **`[R995]`** Brain Age (youtube_thumbnail: `brain_age_yt_vtjqyvh0QCY.jpg`) *(Manifest)* — <https://i.ytimg.com/vi/vtjqyvh0QCY/maxresdefault.jpg>
+- **`[R996]`** Endless Alphabet (app_store: `endless_alphabet_ios_01.png`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/51/ff/23/51ff2331-403d-c3f8-7bf2-ab043d1482cc/mzl.mvxucdof.png/552x414bb.png>
+- **`[R997]`** Endless Alphabet (app_store: `endless_alphabet_ios_02.png`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/ae/05/18/ae0518b1-e2c8-ddcf-cee2-e0c4f05d91aa/mzl.zjqdnqsx.png/552x414bb.png>
+- **`[R998]`** Slice Fractions (app_store: `slice_fractions_ios_02.png`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/3e/cf/46/3ecf46e2-bafd-8b9f-49e1-2b20ee1cf1d1/mzl.xheszwvm.png/552x414bb.png>
+- **`[R999]`** Slice Fractions (app_store: `slice_fractions_ios_01.png`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/9e/2f/ca/9e2fca15-5858-30a5-da60-a1a6867f3b1b/mzl.iqzjhtki.png/552x414bb.png>
+- **`[R1000]`** DragonBox Numbers (app_store: `dragonbox_numbers_ios_02.png`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/a7/e8/b0a7e8ec-0167-a9da-f98f-d5ecb106d35c/8713374d-ab86-490c-bd4c-bfa0197eef73_IPadPro_AppStoreNumbers_2.png/576x768bb.png>
+- **`[R1001]`** DragonBox Numbers (app_store: `dragonbox_numbers_ios_01.jpg`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/32/4e/e3324ec5-1311-0c61-241f-64a69224c6c2/dacd1aaa-c9b9-4649-ac0d-a8f1711bc93f_IPadPro_AppStoreNumbers-En_1.jpg/576x768bb.jpg>
+- **`[R1002]`** Kahoot! (app_store: `kahoot_ios_01.png`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/b4/3c/13b43c23-7f1f-b13d-0c00-95ce2e1d8224/0_APP_IPAD_PRO_129_0.png/576x768bb.png>
+- **`[R1003]`** DragonBox Algebra 2 (app_store: `dragonbox_algebra_2_ios_02.jpg`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/71/bc/2771bc42-3339-861f-ae12-e95eaf0d50d7/3fc22c06-3638-4dd0-90d0-5d94cd590848_2_APP_IPAD_PRO_129.jpg/576x768bb.jpg>
+- **`[R1004]`** Yousician (app_store: `yousician_ios_01.jpg`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/28/e0/3628e098-ddd9-123f-844d-e6f2cdc43fe9/App_store_YS_ipad13_2048x2732_1.jpg/360x480bb.jpg>
+- **`[R1005]`** Duolingo (app_store: `duolingo_ios_02.jpg`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/ef/44/78ef44ed-7a2e-2a36-4e13-274b53f8328b/V2_Tablet_02.jpg/360x480bb.jpg>
+- **`[R1006]`** Prodigy Math (app_store: `prodigy_math_ios_02.png`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/6e/2b/826e2bca-d9b0-8832-48c7-397fdda73850/4be43232-79e9-4c73-9bd3-ded67d94dad3_Apple_App_Store_iPad_Pro_Gen_2-2.png/576x768bb.png>
+- **`[R1007]`** Pok Pok Playroom (app_store: `pok_pok_ios_01.jpg`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/5b/1c/855b1ccb-7102-d68d-bff0-45a1c3c2a7c2/12.9-001.jpg/360x480bb.jpg>
+- **`[R1008]`** Swift Playgrounds (app_store: `swift_playgrounds_ios_02.png`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/17/f9/c617f97c-1d98-e31c-d1af-c455e736f2d7/77854e3f-80d0-4009-8082-af668cf82abd_2-English.png/552x414bb.png>
+- **`[R1009]`** Duolingo (app_store: `duolingo_ios_03.jpg`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/c2/61/05c26136-ccf4-bc28-1ddc-12905f8586d7/V2_Tablet_03.jpg/360x480bb.jpg>
+- **`[R1010]`** Prodigy Math (app_store: `prodigy_math_ios_01.png`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/42/33/08423373-435a-08ce-fe6d-934875c66a32/cc17e67f-bb29-4f0c-84da-0368f84befe6_Apple_App_Store_iPad_Pro_Gen_2-1_.png/576x768bb.png>
+- **`[R1011]`** Kahoot! (app_store: `kahoot_ios_02.png`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/ec/82/16ec8272-2582-599e-fb9f-5cb0614cc300/1_APP_IPAD_PRO_129_1.png/576x768bb.png>
+- **`[R1012]`** Brilliant (app_store: `brilliant_ios_01.jpg`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/48/7b/f3/487bf384-6c59-43b7-e24f-43ec7b80842f/mobile_-_272.png/360x480bb.jpg>
+- **`[R1013]`** DragonBox Algebra (app_store: `dragonbox_algebra_ios_03.png`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/f2/ed/5bf2ed5d-b17a-e040-9214-05063b55ef83/c52a6da2-479c-46fc-9b87-57119faa1705_2_APP_IPAD_PRO_129_2.png/576x768bb.png>
+- **`[R1014]`** DragonBox Algebra 2 (app_store: `dragonbox_algebra_2_ios_01.jpg`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/77/c2/6177c27c-1f25-40c3-1ed8-87fd360bf7ce/3c537595-1470-4da8-aca5-4e5818223e1f_1_APP_IPAD_PRO_129.jpg/576x768bb.jpg>
+- **`[R1015]`** Pok Pok Playroom (app_store: `pok_pok_ios_02.jpg`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/09/6a/71096a10-8519-f146-f481-22a3eaeda2d4/12.9-002.jpg/360x480bb.jpg>
+- **`[R1016]`** Swift Playgrounds (app_store: `swift_playgrounds_ios_01.png`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/0c/54/860c543a-d882-ebdc-cdb2-948045890b0c/86aad280-61f8-4764-8ff7-421991bbd10c_1-English.png/552x414bb.png>
+- **`[R1017]`** Brilliant (app_store: `brilliant_ios_02.jpg`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/c5/91/92c5916e-913d-c488-4172-1b487d94b389/mobile_-_273.png/360x480bb.jpg>
+- **`[R1018]`** DragonBox Algebra (app_store: `dragonbox_algebra_ios_01.png`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/51/1b/a2511b7f-aa30-9de9-d6bc-bc409290d8f7/d25eee33-131c-45ae-a43d-4138f93624ec_0_APP_IPAD_PRO_129_0.png/576x768bb.png>
+- **`[R1019]`** Duolingo (app_store: `duolingo_ios_01.jpg`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/95/fc/a495fc5f-c0be-ffe8-8847-45cbbaae9987/Tablet_-_Default_-_first_screen_adapt_Var_2_01.png/360x480bb.jpg>
+- **`[R1020]`** Prodigy Math (app_store: `prodigy_math_ios_03.png`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/a8/f3/ada8f3d4-a7e5-2f98-a310-0922ea70d3d4/43777fe5-6d92-4fdb-ba18-60b0e15127e6_Apple_App_Store_iPad_Pro_Gen_2-3.png/576x768bb.png>
+- **`[R1021]`** DragonBox Algebra (app_store: `dragonbox_algebra_ios_02.jpg`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/a9/b6/c1a9b699-254e-d630-c08b-7e2abc718582/IPAD_PRO_129_02.jpg/576x768bb.jpg>
+- **`[R1022]`** Yousician (app_store: `yousician_ios_02.jpg`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/36/35/df3635f1-d443-0c92-d90b-5bd740bb75c0/App_store_YS_ipad13_2048x2732_2.jpg/360x480bb.jpg>
+- **`[R1023]`** Pok Pok Playroom (app_store: `pok_pok_ios_03.jpg`) *(Manifest)* — <https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/84/19/e48419e5-18bf-e24d-7a7d-6d151f6158c7/12.9-003.jpg/360x480bb.jpg>
+- **`[R1024]`** Turing Complete (steam: `turing_complete_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1444480/10f0987dc0010cd1a95e99674b77bdf5ba91c948/ss_10f0987dc0010cd1a95e99674b77bdf5ba91c948.1920x1080.jpg?t=1787893529>
+- **`[R1025]`** Turing Complete (steam: `turing_complete_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1444480/65ac5660daf8f24bad19c0df28dfa2454a8c7965/ss_65ac5660daf8f24bad19c0df28dfa2454a8c7965.1920x1080.jpg?t=1787893529>
+- **`[R1026]`** Turing Complete (steam: `turing_complete_03.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1444480/9f96587b027ecdefbb89b5225c3955f353442c63/ss_9f96587b027ecdefbb89b5225c3955f353442c63.1920x1080.jpg?t=1787893529>
+- **`[R1027]`** Turing Complete (steam: `turing_complete_04.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1444480/f653a2687d410e5b1e9d5fcdfe76d0931672026e/ss_f653a2687d410e5b1e9d5fcdfe76d0931672026e.1920x1080.jpg?t=1787893529>
+- **`[R1028]`** Terra Nil (steam: `terra_nil_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593030/ss_6cd1cb55eaa724b291f669f8d9d17b88ecb1f2e9.1920x1080.jpg?t=1776447714>
+- **`[R1029]`** Terra Nil (steam: `terra_nil_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593030/ss_d38258aeac2379c3485912bf7b6f47f566f4ff6c.1920x1080.jpg?t=1776447714>
+- **`[R1030]`** The Oregon Trail (2021/2022 Gameloft Remake) (steam: `oregon_trail_03.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2013360/ss_761dabb38f0bb1950a6bf300b830969a266672c8.1920x1080.jpg?t=1796430900>
+- **`[R1031]`** The Oregon Trail (2021/2022 Gameloft Remake) (steam: `oregon_trail_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2013360/ss_f1a39f0223e7c29a385d5ccd05b16880460e544b.1920x1080.jpg?t=1796430900>
+- **`[R1032]`** The Oregon Trail (2021/2022 Gameloft Remake) (steam: `oregon_trail_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2013360/ss_ff40adbd03fb224c991a4cba6839343e1495dd29.1920x1080.jpg?t=1796430900>
+- **`[R1033]`** Kerbal Space Program (steam: `kerbal_space_program_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_44f586b0c58ed455c309efd87ce15f46e072242b.1920x1080.jpg?t=1738037585>
+- **`[R1034]`** Kerbal Space Program (steam: `kerbal_space_program_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_56a37855f26e4737222e912a2e309cb26386ae68.1920x1080.jpg?t=1738037585>
+- **`[R1035]`** Kerbal Space Program (steam: `kerbal_space_program_03.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_f93547d532f3b0b19dbc23a1500fd313f3619e03.1920x1080.jpg?t=1738037585>
+- **`[R1036]`** Rocksmith 2014 (steam: `rocksmith_2014_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221680/ss_26d63a5384c78ac8014617333ea5ccbda16e6644.1920x1080.jpg?t=1738085431>
+- **`[R1037]`** Rocksmith 2014 (steam: `rocksmith_2014_03.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221680/ss_4939f7d062257a638f09470fa7bddda28334abe1.1920x1080.jpg?t=1738085431>
+- **`[R1038]`** Rocksmith 2014 (steam: `rocksmith_2014_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221680/ss_dbbea1cc50fa822b88b27261a8497de9969db755.1920x1080.jpg?t=1738085431>
+- **`[R1039]`** Universe Sandbox (steam: `universe_sandbox_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230290/05149b63cc368cb253aad35c55481040791870ae/ss_05149b63cc368cb253aad35c55481040791870ae.1920x1080.jpg?t=1793801004>
+- **`[R1040]`** Universe Sandbox (steam: `universe_sandbox_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230290/51403cdf946510e4031f1ae4bed2dd69d5cd473f/ss_51403cdf946510e4031f1ae4bed2dd69d5cd473f.1920x1080.jpg?t=1793801004>
+- **`[R1041]`** The Typing of the Dead: Overkill (steam: `typing_of_the_dead_03.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/246580/ss_136d27169fbb17dc641ecd7c2e367c046f2515b9.1920x1080.jpg?t=1763675367>
+- **`[R1042]`** The Typing of the Dead: Overkill (steam: `typing_of_the_dead_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/246580/ss_e67e785ccd2cb7c485a3a74c1a15ddc657c18a33.1920x1080.jpg?t=1763675367>
+- **`[R1043]`** The Typing of the Dead: Overkill (steam: `typing_of_the_dead_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/246580/ss_fbc049532e42291fe852adae05232f74d2ed53c2.1920x1080.jpg?t=1763675367>
+- **`[R1044]`** Plague Inc: Evolved (steam: `plague_inc_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/246620/ac1f90dba97bb4e25ed99196f331c87519c18a54/ss_ac1f90dba97bb4e25ed99196f331c87519c18a54.1920x1080.jpg?t=1795435601>
+- **`[R1045]`** Plague Inc: Evolved (steam: `plague_inc_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/246620/ss_9a5c4d45543113ad9de9d9b928f6fadf1fa17d25.1920x1080.jpg?t=1795435601>
+- **`[R1046]`** Valiant Hearts: The Great War (steam: `valiant_hearts_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/260230/ss_6cd2a0530ea5d414111862229bc6950299a4adf1.1920x1080.jpg?t=1782158578>
+- **`[R1047]`** Valiant Hearts: The Great War (steam: `valiant_hearts_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/260230/ss_c2d1ae7fbd0eeb8ceba84f07b3640926ba533426.1920x1080.jpg?t=1782158578>
+- **`[R1048]`** Wagotabi: A Japanese Journey (steam: `wagotabi_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701720/53578781d025ca7b74e01b9b74600b3c3547c5bd/ss_53578781d025ca7b74e01b9b74600b3c3547c5bd.1920x1080.jpg?t=1795614581>
+- **`[R1049]`** Wagotabi: A Japanese Journey (steam: `wagotabi_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701720/ss_6e966ab9b6925d68c4b89f410720331a13710b41.1920x1080.jpg?t=1795614581>
+- **`[R1050]`** Freddi Fish and the Case of the Missing Kelp Seeds (steam: `freddi_fish_03.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/283940/ss_b7fa3b64ddfa2b29fb28c4a8e52aceabfb998921.1920x1080.jpg?t=1578016205>
+- **`[R1051]`** Freddi Fish and the Case of the Missing Kelp Seeds (steam: `freddi_fish_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/283940/ss_d6d219dfc72443c462429ecf6e832f0625e82b53.1920x1080.jpg?t=1578016205>
+- **`[R1052]`** Freddi Fish and the Case of the Missing Kelp Seeds (steam: `freddi_fish_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/283940/ss_eb8a55d6d256cd4ab509c16b6b43489be2f3cf69.1920x1080.jpg?t=1578016205>
+- **`[R1053]`** Human Resource Machine (steam: `human_resource_machine_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/375820/ss_4a55aa15071a8ae58b2a90015dbb4e35ecaa8723.1920x1080.jpg?t=1692721273>
+- **`[R1054]`** Human Resource Machine (steam: `human_resource_machine_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/375820/ss_5de238ca62f67dc97c940bd6af61c03a4320c981.1920x1080.jpg?t=1692721273>
+- **`[R1055]`** Human Resource Machine (steam: `human_resource_machine_03.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/375820/ss_eed19c65fcb61b9a1d211d0a2670e623c571ad23.1920x1080.jpg?t=1692721273>
+- **`[R1056]`** Eco (steam: `eco_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/382310/ss_1274926dada7ac4f001d973fa7db6028c06c6b70.1920x1080.jpg?t=1798135845>
+- **`[R1057]`** Eco (steam: `eco_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/382310/ss_2af0884ef6f40738166e818daa511455d9e33954.1920x1080.jpg?t=1798135845>
+- **`[R1058]`** Zoombinis (steam: `zoombinis_03.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397430/ss_6166cb87df4a324ae4786103d1b782b353b4c741.1920x1080.jpg?t=1749361401>
+- **`[R1059]`** Zoombinis (steam: `zoombinis_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397430/ss_76b01526bc9c9891fc0366bffe56b7f9ee54c8d3.1920x1080.jpg?t=1749361401>
+- **`[R1060]`** Zoombinis (steam: `zoombinis_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397430/ss_9019ff35126d5e7627f0925420424b6bb509c723.1920x1080.jpg?t=1749361401>
+- **`[R1061]`** Epistory - Typing Chronicles (steam: `epistory_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/398850/ss_f3a3a856a16c6f9e43c36b3abc16d9e41f8cba3d.1920x1080.jpg?t=1754388260>
+- **`[R1062]`** Epistory - Typing Chronicles (steam: `epistory_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/398850/ss_fce758055e9ddde80359ffcc9d6083bcdcbdf3fe.1920x1080.jpg?t=1754388260>
+- **`[R1063]`** SHENZHEN I/O (steam: `shenzhen_io_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504210/ss_cd0868d4ca1e22da7ac4c10b45c072ad05581577.1920x1080.jpg?t=1787697741>
+- **`[R1064]`** SHENZHEN I/O (steam: `shenzhen_io_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504210/ss_f82dbe324f90188e80c1b576735b11d0470aa599.1920x1080.jpg?t=1787697741>
+- **`[R1065]`** Discovery Tour by Assassin's Creed: Ancient Egypt (steam: `discovery_tour_egypt_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/775430/ss_700ba22c98be9c9c239fb970a8297bcca67a34c0.1920x1080.jpg?t=1765572523>
+- **`[R1066]`** Discovery Tour by Assassin's Creed: Ancient Egypt (steam: `discovery_tour_egypt_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/775430/ss_75befb8a9bb88ac76c7e762c4d5f4196d78d1e6a.1920x1080.jpg?t=1765572523>
+- **`[R1067]`** 7 Billion Humans (steam: `seven_billion_humans_01.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792100/ss_84773301712e356120ef6ea03132db15b28e289d.1920x1080.jpg?t=1667105092>
+- **`[R1068]`** 7 Billion Humans (steam: `seven_billion_humans_02.jpg`) *(Manifest)* — <https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792100/ss_c8f1d507b1606bbfe4a6a3eca080e44ecf347c34.1920x1080.jpg?t=1667105092>
+- **`[R1069]`** Rocksmith 2014 (steam: `rocksmith_2014_01.jpg`) *(Manifest)* — <https://store.steampowered.com/app/221680/>
+- **`[R1070]`** Plague Inc: Evolved (steam: `plague_inc_01.jpg`) *(Manifest)* — <https://store.steampowered.com/app/246620/>
+- **`[R1071]`** Valiant Hearts: The Great War (steam: `valiant_hearts_01.jpg`) *(Manifest)* — <https://store.steampowered.com/app/260230/>
+- **`[R1072]`** Wagotabi: A Japanese Journey (steam: `wagotabi_01.jpg`) *(Manifest)* — <https://store.steampowered.com/app/2701720/>
+- **`[R1073]`** Freddi Fish and the Case of the Missing Kelp Seeds (steam: `freddi_fish_01.jpg`) *(Manifest)* — <https://store.steampowered.com/app/283940/>
+- **`[R1074]`** Human Resource Machine (steam: `human_resource_machine_01.jpg`) *(Manifest)* — <https://store.steampowered.com/app/375820/>
+- **`[R1075]`** Eco (steam: `eco_01.jpg`) *(Manifest)* — <https://store.steampowered.com/app/382310/>
+- **`[R1076]`** Zoombinis (steam: `zoombinis_01.jpg`) *(Manifest)* — <https://store.steampowered.com/app/397430/>
+- **`[R1077]`** Epistory - Typing Chronicles (steam: `epistory_01.jpg`) *(Manifest)* — <https://store.steampowered.com/app/398850/>
+- **`[R1078]`** SHENZHEN I/O (steam: `shenzhen_io_01.jpg`) *(Manifest)* — <https://store.steampowered.com/app/504210/>
+- **`[R1079]`** Discovery Tour by Assassin's Creed: Ancient Egypt (steam: `discovery_tour_egypt_01.jpg`) *(Manifest)* — <https://store.steampowered.com/app/775430/>
+- **`[R1080]`** 7 Billion Humans (steam: `seven_billion_humans_01.jpg`) *(Manifest)* — <https://store.steampowered.com/app/792100/>
+- **`[R1081]`** Minecraft (wikipedia: `minecraft_wiki_01.png`) *(Manifest)* — <https://upload.wikimedia.org/wikipedia/commons/0/0f/Screenshot_from_the_Minecraft_End.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R1082]`** Brain Age (wikipedia: `brain_age_wiki_01.jpg`) *(Manifest)* — <https://upload.wikimedia.org/wikipedia/commons/5/51/Holding-NDS-sideways.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R1083]`** SimCity (wikipedia: `simcity_wiki_01.png`) *(Manifest)* — <https://upload.wikimedia.org/wikipedia/commons/6/6d/Micropolis_-_big_city.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R1084]`** Where in the World Is Carmen Sandiego? (wikipedia: `carmen_sandiego_wiki_02.jpg`) *(Manifest)* — <https://upload.wikimedia.org/wikipedia/commons/8/8f/Gene_Portwood_and_Lauren_Elliott_in_the_%22Rubber_Room%22_%281986%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R1085]`** Minecraft (wikipedia: `minecraft_wiki_02.png`) *(Manifest)* — <https://upload.wikimedia.org/wikipedia/commons/c/cd/Screenshot_from_the_Minecraft_Nether.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R1086]`** SimCity (wikipedia: `simcity_wiki_02.png`) *(Manifest)* — <https://upload.wikimedia.org/wikipedia/en/2/25/NES_SimCity.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R1087]`** Robot Odyssey (wikipedia: `robot_odyssey_wiki_01.png`) *(Manifest)* — <https://upload.wikimedia.org/wikipedia/en/8/88/Robot_Odyssey_Title_Screen.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R1088]`** Where in the World Is Carmen Sandiego? (wikipedia: `carmen_sandiego_wiki_01.png`) *(Manifest)* — <https://upload.wikimedia.org/wikipedia/en/d/d2/Screenshot_of_Where_in_the_World_is_Carmen_Sandiego_%281985%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R1089]`** Brain Age (wikipedia: `brain_age_wiki_02.jpg`) *(Manifest)* — <https://upload.wikimedia.org/wikipedia/en/e/ef/NDS_BrainTrainingForAdults.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+- **`[R1090]`** Mavis Beacon Teaches Typing (youtube_thumbnail: `mavis_beacon_yt_8SbkBVpjofg.jpg`) *(Manifest)* — <https://www.youtube.com/watch?v=8SbkBVpjofg>
+- **`[R1091]`** The Oregon Trail (1985 Apple II) (youtube_thumbnail: `oregon_trail_1985_yt_DwHee12Z_Dg.jpg`) *(Manifest)* — <https://www.youtube.com/watch?v=DwHee12Z_Dg>
+- **`[R1092]`** Assassin's Creed Discovery Tour (youtube_thumbnail: `discovery_tour_yt_na8sbXIreUo.jpg`) *(Manifest)* — <https://www.youtube.com/watch?v=na8sbXIreUo>
+- **`[R1093]`** Assassin's Creed Discovery Tour (youtube_thumbnail: `discovery_tour_yt_qSRUdgk-uk8.jpg`) *(Manifest)* — <https://www.youtube.com/watch?v=qSRUdgk-uk8>
+
+---
+
+[← Topic Index](../README.md) | [← Previous](./36_comparative_game_evaluation_scorecard.md)

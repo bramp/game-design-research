@@ -1,0 +1,327 @@
+{
+  "slug": "educational-games",
+  "category": "genre",
+  "title": "The Architecture of Educational, Constructivist & Skill-Acquisition Games (1971\u20132026)",
+  "subtitle": "Historical Lineage, Intrinsic Integration & Mastery Taxonomies, Walkthrough-Grounded Case Studies, Learning Science & Efficacy Craft, and B2C Consumer Product Strategy",
+  "output_stem": "educational_games_thesis",
+  "compiled_date": "2027-01-01",
+  "coverage_window": "1971\u20132026",
+  "surveyed_games": 56,
+  "deep_dive_games": 20,
+  "unique_sources": 1093,
+  "hero_images": [
+    "oregon_trail_01.jpg",
+    "kerbal_space_program_01.jpg",
+    "turing_complete_01.jpg",
+    "zoombinis_01.jpg"
+  ],
+  "parts": [
+    {
+      "id": "part-i",
+      "title": "Part I: Historical Lineage & Pedagogical-Mechanical Taxonomy (1971\u20132026)",
+      "chapters": [
+        {
+          "file": "01_history_of_genre.md",
+          "title": "Chapter 1: Historical Evolution of Educational, Constructivist & Skill-Acquisition Games (1971\u20132026)",
+          "min_words": 3600,
+          "min_urls": 20,
+          "min_images": 2
+        },
+        {
+          "file": "02_mechanics_taxonomy.md",
+          "title": "Chapter 2: Taxonomy of Educational Game Mechanics \u2014 Intrinsic Integration, Constructivist Sandboxes, Adaptive SRS Loops & Social Wrappers",
+          "min_words": 4000,
+          "min_urls": 20,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-ii",
+      "title": "Part II: Comprehensive Critical Game Survey (56 Landmark Titles Across 7 Lineages)",
+      "chapters": [
+        {
+          "file": "03_critical_game_compendium.md",
+          "title": "Chapter 3: Critical Compendium of 56 Landmark Educational, Constructivist & Skill-Acquisition Games (1971\u20132026)",
+          "min_words": 9200,
+          "min_urls": 42,
+          "min_images": 4
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-1",
+      "title": "Part III-A: Deep Dives \u2014 Era 1: Mainframe Pioneers, Constructivist Circuits & The Apple II / DOS Golden Age (1971\u20131989)",
+      "chapters": [
+        {
+          "file": "04_the_oregon_trail.md",
+          "title": "Case Study 1: The Oregon Trail (1971 Mainframe / 1985 Apple II MECC / 2021 Gameloft Revival)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "05_rockys_boots.md",
+          "title": "Case Study 2: Rocky's Boots (1982) & Robot Odyssey (1984)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "06_math_blaster_and_number_munchers.md",
+          "title": "Case Study 3: Math Blaster! (1983 / 1987) & Number Munchers (1986)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "07_carmen_sandiego.md",
+          "title": "Case Study 4: Where in the World Is Carmen Sandiego? (1985)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "08_simcity_classic.md",
+          "title": "Case Study 5: SimCity (1989)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-2",
+      "title": "Part III-B: Deep Dives \u2014 Era 2: Multimedia CD-ROM Craft, Deductive Logic, Typing Mastery & The DS Adult Brain Boom (1993\u20132005)",
+      "chapters": [
+        {
+          "file": "09_the_incredible_machine.md",
+          "title": "Case Study 6: The Incredible Machine (1993)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "10_freddi_fish_and_humongous_junior_adventures.md",
+          "title": "Case Study 7: Freddi Fish and the Case of the Missing Kelp Seeds (1994) & Humongous Junior Adventures",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "11_zoombinis.md",
+          "title": "Case Study 8: Logical Journey of the Zoombinis (1996 / 2015 Remake)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "12_mavis_beacon_and_typing_of_the_dead.md",
+          "title": "Case Study 9: Mavis Beacon Teaches Typing (1987\u20131997) vs. The Typing of the Dead (1999 / Overkill 2013)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "13_brain_age_kawashima.md",
+          "title": "Case Study 10: Brain Age: Train Your Brain in Minutes a Day! (2005)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-3",
+      "title": "Part III-C: Deep Dives \u2014 Era 3: Intrinsic Touch Algebra, Orbital & Block Sandboxes, Real-Instrument DSP & Assembly Puzzles (2011\u20132018)",
+      "chapters": [
+        {
+          "file": "14_minecraft_and_minecraft_education.md",
+          "title": "Case Study 11: Minecraft (2011) & Minecraft Education (2016)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "15_kerbal_space_program.md",
+          "title": "Case Study 12: Kerbal Space Program (2011 Early Access / 2015 1.0)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "16_dragonbox_algebra_and_numbers.md",
+          "title": "Case Study 13: DragonBox Algebra 5+ / 12+ (2012\u20132013) & DragonBox Numbers (2015)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "17_rocksmith_2014.md",
+          "title": "Case Study 14: Rocksmith 2014 (2013 / Remastered 2016)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "18_human_resource_machine_and_7_billion_humans.md",
+          "title": "Case Study 15: Human Resource Machine (2015) & 7 Billion Humans (2018)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iii-era-4",
+      "title": "Part III-D: Deep Dives \u2014 Era 4: AI-Personalized Daily Subscriptions, Living Museums, NAND-to-CPU Mastery, Social Quiz-RPGs & Montessori Digital Toyboxes (2018\u20132026)",
+      "chapters": [
+        {
+          "file": "19_assassins_creed_discovery_tour.md",
+          "title": "Case Study 16: Assassin's Creed Discovery Tour \u2014 Ancient Egypt, Ancient Greece & Viking Age (2018\u20132021)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "20_duolingo.md",
+          "title": "Case Study 17: Duolingo (2012\u20132026 Evolution \u2014 Path Redesign, Birdbrain SRS, Duolingo Max, Math & Music)",
+          "min_words": 3200,
+          "min_urls": 12,
+          "min_images": 2
+        },
+        {
+          "file": "21_prodigy_math_kahoot_and_blooket.md",
+          "title": "Case Study 18: Prodigy Math, Kahoot! & Blooket (2013\u20132026) \u2014 Social Game Shows, RPG Wrappers & School-to-Home B2C Flywheels",
+          "min_words": 3000,
+          "min_urls": 12,
+          "min_images": 2
+        },
+        {
+          "file": "22_turing_complete.md",
+          "title": "Case Study 19: Turing Complete (2021 Early Access / 2.0 Overhaul 2026)",
+          "min_words": 3000,
+          "min_urls": 10,
+          "min_images": 2
+        },
+        {
+          "file": "23_endless_alphabet_and_pok_pok_playroom.md",
+          "title": "Case Study 20: Endless Alphabet (2013) & Pok Pok Playroom (2021\u20132026)",
+          "min_words": 2800,
+          "min_urls": 10,
+          "min_images": 2
+        }
+      ]
+    },
+    {
+      "id": "part-iv",
+      "title": "Part IV: Cross-Cutting Thematic Analysis, Learning-Science Engineering, Product Profiles & B2C Senior PM Commercial Strategy",
+      "chapters": [
+        {
+          "file": "24_intrinsic_integration_vs_chocolate_covered_broccoli.md",
+          "title": "Chapter 4: Intrinsic Mechanical Integration vs. \"Chocolate-Covered Broccoli\" \u2014 Turning Curriculum Into Core Gameplay Verbs",
+          "min_words": 3400,
+          "min_urls": 15,
+          "min_images": 2
+        },
+        {
+          "file": "25_adaptive_mastery_knowledge_tracing_and_spaced_repetition.md",
+          "title": "Chapter 5: Adaptive Mastery, Knowledge Tracing (BKT / IRT / Elo) & Spaced Repetition (SRS) Architectures",
+          "min_words": 3400,
+          "min_urls": 15,
+          "min_images": 2
+        },
+        {
+          "file": "26_synchronous_social_loops_party_quizzes_and_rpg_wrappers.md",
+          "title": "Chapter 6: Synchronous Social Game Shows, Multiplayer Catch-Up Loops & Meta-RPG Wrappers",
+          "min_words": 3200,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "27_efficacy_validation_rcts_and_consumer_marketing_claims.md",
+          "title": "Chapter 7: Efficacy Measurement, Randomized Controlled Trials (RCTs), Stealth Assessment & Honest B2C Conversion Claims",
+          "min_words": 3200,
+          "min_urls": 16,
+          "min_images": 0
+        },
+        {
+          "file": "28_buyer_vs_user_ux_coppa_privacy_and_parent_telemetry.md",
+          "title": "Chapter 8: The Buyer-vs.-User Split, Child Privacy Compliance (COPPA / GDPR-K / Kids Category), Ethical Monetization & Parent Dashboards",
+          "min_words": 3400,
+          "min_urls": 16,
+          "min_images": 1
+        },
+        {
+          "file": "29_art_styles_cognitive_load_and_age_banded_visual_craft.md",
+          "title": "Chapter 9: Visual & Art Styles, Cognitive Load Theory, Age-Banded Aesthetics & Asset Production Budgets",
+          "min_words": 3200,
+          "min_urls": 14,
+          "min_images": 3
+        },
+        {
+          "file": "30_platforms_input_ergonomics_and_developmental_motor_ux.md",
+          "title": "Chapter 10: Target B2C Platforms & Developmental Input Ergonomics \u2014 Tablet Touch, Mobile Micro-Sessions, Steam Mouse & Switch Family Play",
+          "min_words": 3000,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "31_onboarding_scaffolding_productive_failure_and_audio_ux.md",
+          "title": "Chapter 11: Zero-Shame Onboarding, Scaffolding Fade, \"Productive Failure\" Hint Systems, Humor & Phonetic/Instructional Audio",
+          "min_words": 3200,
+          "min_urls": 14,
+          "min_images": 2
+        },
+        {
+          "file": "32_engines_sandbox_simulation_tooling_and_2026_ai_tutors.md",
+          "title": "Chapter 12: Engine & Tooling Stack, Deterministic Logic/Physics Simulators, Authoring Pipelines & 2026 AI Tutor Governance",
+          "min_words": 3200,
+          "min_urls": 14,
+          "min_images": 0
+        },
+        {
+          "file": "33_b2c_consumer_monetization_subscriptions_and_unit_economics.md",
+          "title": "Chapter 13: B2C Consumer Monetization & Unit Economics \u2014 Learning Subscriptions vs. Steam/Switch Premium \"Stealth Learning\"",
+          "min_words": 3600,
+          "min_urls": 18,
+          "min_images": 0
+        },
+        {
+          "file": "34_contrasting_candidate_product_profiles.md",
+          "title": "Chapter 14: Contrasting B2C Candidate Product Profiles \u2014 Five Strategic Blueprints Across Micro, Lean Indie & Consumer Subscription Budgets",
+          "min_words": 3800,
+          "min_urls": 16,
+          "min_images": 0
+        },
+        {
+          "file": "35_execution_playbooks_vertical_slices_and_gtm_discovery.md",
+          "title": "Chapter 15: B2C Execution Playbooks & Go-To-Market Strategy \u2014 90-Day Comprehension Slices, Overcoming Steam \"Edutainment Stigma\" & Parent/Learner UA",
+          "min_words": 3800,
+          "min_urls": 18,
+          "min_images": 0
+        },
+        {
+          "file": "36_comparative_game_evaluation_scorecard.md",
+          "title": "Chapter 16: The Comparative Educational Game Evaluation Scorecard \u2014 100-Point Behaviorally Anchored Rubric & 20 Calibrated Benchmarks",
+          "min_words": 3600,
+          "min_urls": 16,
+          "min_images": 0
+        }
+      ]
+    },
+    {
+      "id": "part-v",
+      "title": "Part V: Executive Synthesis, 25-Point B2C Senior PM Greenlight Rubric & Master Bibliography",
+      "chapters": [
+        {
+          "file": "37_synthesis_rubric_and_master_bibliography.md",
+          "title": "Part V: Executive Synthesis, 25-Point B2C Senior PM Greenlight Rubric & Master Consolidated Bibliography",
+          "min_words": 2500,
+          "min_urls": 200,
+          "min_images": 0
+        }
+      ]
+    }
+  ]
+}

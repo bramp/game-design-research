@@ -33,6 +33,7 @@ Cross-genre commercial strategy, global convention & showcase ROI, creator outre
 | **Detective, Deduction & Information-Gated Mystery Games ("Metroidbrainias")** | 1981–2026 | 37 chapters · 185,842 words · 56 surveyed games · 20 case studies · 76 embedded screenshots (86 files) · 49 Mermaid diagrams · 971 sources | [Pages](https://bramp.net/game-design-research/deduction-and-metroidbrainias/) · [GitHub](topics/deduction-and-metroidbrainias/README.md) | [PDF](https://bramp.net/game-design-research/deduction-and-metroidbrainias/deduction_and_metroidbrainia_thesis.pdf) · [EPUB](https://bramp.net/game-design-research/deduction-and-metroidbrainias/deduction_and_metroidbrainia_thesis.epub) |
 | **Turn-Based Squad Tactics & Strategy-RPGs** | 1988–2026 | 37 chapters · 194,071 words · 56 surveyed games · 20 case studies · 73 embedded screenshots (89 files) · 63 Mermaid diagrams · 1,020 sources | [Pages](https://bramp.net/game-design-research/turn-based-tactics/) · [GitHub](topics/turn-based-tactics/README.md) | [PDF](https://bramp.net/game-design-research/turn-based-tactics/turn_based_tactics_thesis.pdf) · [EPUB](https://bramp.net/game-design-research/turn-based-tactics/turn_based_tactics_thesis.epub) |
 | **Casual & Arcade Action-Puzzle Games** | 1984–2026 | 38 chapters · 157,901 words · 64 surveyed games · 20 case studies · 91 embedded screenshots (116 files) · 50 Mermaid diagrams · 881 sources | [Pages](https://bramp.net/game-design-research/casual-puzzle-games/) · [GitHub](topics/casual-puzzle-games/README.md) | [PDF](https://bramp.net/game-design-research/casual-puzzle-games/casual_puzzle_games_thesis.pdf) · [EPUB](https://bramp.net/game-design-research/casual-puzzle-games/casual_puzzle_games_thesis.epub) |
+| **Educational, Constructivist & Skill-Acquisition Games** | 1971–2026 | 37 chapters · 203,449 words · 56 surveyed games · 20 case studies · 81 embedded screenshots (109 files) · 81 Mermaid diagrams · 1,093 sources | [Pages](https://bramp.net/game-design-research/educational-games/) · [GitHub](topics/educational-games/README.md) | [PDF](https://bramp.net/game-design-research/educational-games/educational_games_thesis.pdf) · [EPUB](https://bramp.net/game-design-research/educational-games/educational_games_thesis.epub) |
 
 ## Methodology
 
@@ -76,6 +77,15 @@ game-design-research/
     │   ├── topic.json           # Declarative chapter manifest (category: genre)
     │   ├── chapters/            # 37 individual chapters (GitHub & Pages previews)
     │   ├── screenshots/         # 86 harvested screenshots (76 unique embedded)
+    │   ├── screenshots_manifest.json
+    │   ├── cover_art.jpg        # Bespoke text-free lithograph plate
+    │   └── cover.jpg            # Composed 7" × 10" book cover
+    ├── educational-games/
+    │   ├── README.md            # Topic overview & browsable chapter index
+    │   ├── PROMPT.md            # Archived research brief & interview decisions
+    │   ├── topic.json           # Declarative chapter manifest (category: genre)
+    │   ├── chapters/            # 37 individual chapters (GitHub & Pages previews)
+    │   ├── screenshots/         # 109 harvested screenshots (81 unique embedded)
     │   ├── screenshots_manifest.json
     │   ├── cover_art.jpg        # Bespoke text-free lithograph plate
     │   └── cover.jpg            # Composed 7" × 10" book cover

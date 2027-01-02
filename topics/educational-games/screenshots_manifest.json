@@ -1,0 +1,1158 @@
+{
+  "oregon_trail": {
+    "title": "The Oregon Trail (2021/2022 Gameloft Remake)",
+    "images": [
+      {
+        "filename": "oregon_trail_01.jpg",
+        "path": "screenshots/oregon_trail_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2013360/ss_ff40adbd03fb224c991a4cba6839343e1495dd29.1920x1080.jpg?t=1796430900",
+        "store_url": "https://store.steampowered.com/app/2013360/",
+        "bytes": 598388
+      },
+      {
+        "filename": "oregon_trail_02.jpg",
+        "path": "screenshots/oregon_trail_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2013360/ss_f1a39f0223e7c29a385d5ccd05b16880460e544b.1920x1080.jpg?t=1796430900",
+        "store_url": "https://store.steampowered.com/app/2013360/",
+        "bytes": 361456
+      },
+      {
+        "filename": "oregon_trail_03.jpg",
+        "path": "screenshots/oregon_trail_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2013360/ss_761dabb38f0bb1950a6bf300b830969a266672c8.1920x1080.jpg?t=1796430900",
+        "store_url": "https://store.steampowered.com/app/2013360/",
+        "bytes": 378408
+      }
+    ]
+  },
+  "rockys_boots": {
+    "title": "Rocky's Boots",
+    "images": [
+      {
+        "filename": "rockys_boots_yt_npd-MAeVmDg.jpg",
+        "path": "screenshots/rockys_boots_yt_npd-MAeVmDg.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/npd-MAeVmDg/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=npd-MAeVmDg",
+        "video_title": "Rocky's Boots for the Apple II",
+        "bytes": 88469
+      },
+      {
+        "filename": "rockys_boots_yt_1QXNXoEpbeg.jpg",
+        "path": "screenshots/rockys_boots_yt_1QXNXoEpbeg.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/1QXNXoEpbeg/sddefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=1QXNXoEpbeg",
+        "video_title": "(Gameplay - 1337) Rocky's Boots (Apple II - 15)",
+        "bytes": 52755
+      }
+    ]
+  },
+  "robot_odyssey": {
+    "title": "Robot Odyssey",
+    "images": [
+      {
+        "filename": "robot_odyssey_wiki_01.png",
+        "path": "screenshots/robot_odyssey_wiki_01.png",
+        "source": "wikipedia",
+        "source_url": "https://upload.wikimedia.org/wikipedia/en/8/88/Robot_Odyssey_Title_Screen.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page_url": "https://en.wikipedia.org/wiki/Robot_Odyssey",
+        "title": "File:Robot Odyssey Title Screen.png",
+        "width": 381,
+        "height": 261,
+        "bytes": 121036
+      },
+      {
+        "filename": "robot_odyssey_yt_poKpclDf5qg.jpg",
+        "path": "screenshots/robot_odyssey_yt_poKpclDf5qg.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/poKpclDf5qg/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=poKpclDf5qg",
+        "video_title": "Robot Odyssey (1984) Full Game Playthrough",
+        "bytes": 164875
+      }
+    ]
+  },
+  "math_blaster": {
+    "title": "Math Blaster!",
+    "images": [
+      {
+        "filename": "math_blaster_yt_Koin9utx2_4.jpg",
+        "path": "screenshots/math_blaster_yt_Koin9utx2_4.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/Koin9utx2_4/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=Koin9utx2_4",
+        "video_title": "Math Blaster Plus! gameplay (PC Game, 1987)",
+        "bytes": 61940
+      },
+      {
+        "filename": "math_blaster_yt_WKi_g0g8EWQ.jpg",
+        "path": "screenshots/math_blaster_yt_WKi_g0g8EWQ.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/WKi_g0g8EWQ/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=WKi_g0g8EWQ",
+        "video_title": "Math Blaster! \u00a9 1983 Davidson & Associates - PC DOS - Gameplay",
+        "bytes": 71330
+      }
+    ]
+  },
+  "number_munchers": {
+    "title": "Number Munchers",
+    "images": [
+      {
+        "filename": "number_munchers_yt_9RAPdhc2sFQ.jpg",
+        "path": "screenshots/number_munchers_yt_9RAPdhc2sFQ.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/9RAPdhc2sFQ/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=9RAPdhc2sFQ",
+        "video_title": "Number Munchers - gameplay - MECC, 1986 - Apple II - edutainment - math learning education",
+        "bytes": 140127
+      },
+      {
+        "filename": "number_munchers_yt_bsRDgbYa9b4.jpg",
+        "path": "screenshots/number_munchers_yt_bsRDgbYa9b4.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/bsRDgbYa9b4/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=bsRDgbYa9b4",
+        "video_title": "Apple II Game:  Number Munchers (1986 MECC)",
+        "bytes": 110582
+      }
+    ]
+  },
+  "carmen_sandiego": {
+    "title": "Where in the World Is Carmen Sandiego?",
+    "images": [
+      {
+        "filename": "carmen_sandiego_wiki_01.png",
+        "path": "screenshots/carmen_sandiego_wiki_01.png",
+        "source": "wikipedia",
+        "source_url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Screenshot_of_Where_in_the_World_is_Carmen_Sandiego_%281985%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page_url": "https://en.wikipedia.org/wiki/Where_in_the_World_Is_Carmen_Sandiego%3F_%281985_video_game%29",
+        "title": "File:Screenshot of Where in the World is Carmen Sandiego (1985).png",
+        "width": 381,
+        "height": 261,
+        "bytes": 6620
+      },
+      {
+        "filename": "carmen_sandiego_wiki_02.jpg",
+        "path": "screenshots/carmen_sandiego_wiki_02.jpg",
+        "source": "wikipedia",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Gene_Portwood_and_Lauren_Elliott_in_the_%22Rubber_Room%22_%281986%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page_url": "https://en.wikipedia.org/wiki/Where_in_the_World_Is_Carmen_Sandiego%3F_%281985_video_game%29",
+        "title": "File:Gene Portwood and Lauren Elliott in the \"Rubber Room\" (1986).jpg",
+        "width": 2970,
+        "height": 2340,
+        "bytes": 2749528
+      },
+      {
+        "filename": "carmen_sandiego_yt_ll5Lk-uUF_U.jpg",
+        "path": "screenshots/carmen_sandiego_yt_ll5Lk-uUF_U.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/ll5Lk-uUF_U/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=ll5Lk-uUF_U",
+        "video_title": "Where in the World Is Carmen Sandiego? - longplay fullplay - Broderbund, 1985 - PC DOS - edutainment",
+        "bytes": 138303
+      },
+      {
+        "filename": "carmen_sandiego_yt_-e0Ez6cIKgg.jpg",
+        "path": "screenshots/carmen_sandiego_yt_-e0Ez6cIKgg.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/-e0Ez6cIKgg/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=-e0Ez6cIKgg",
+        "video_title": "Where in the World Is Carmen Sandiego? Deluxe - longplay fullplay - Broderbund, 1992 - PC / DOS",
+        "bytes": 165043
+      }
+    ]
+  },
+  "simcity": {
+    "title": "SimCity",
+    "images": [
+      {
+        "filename": "simcity_wiki_01.png",
+        "path": "screenshots/simcity_wiki_01.png",
+        "source": "wikipedia",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Micropolis_-_big_city.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page_url": "https://en.wikipedia.org/wiki/SimCity_%281989_video_game%29",
+        "title": "File:Micropolis - big city.png",
+        "width": 1200,
+        "height": 900,
+        "bytes": 129709
+      },
+      {
+        "filename": "simcity_wiki_02.png",
+        "path": "screenshots/simcity_wiki_02.png",
+        "source": "wikipedia",
+        "source_url": "https://upload.wikimedia.org/wikipedia/en/2/25/NES_SimCity.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page_url": "https://en.wikipedia.org/wiki/SimCity_%281989_video_game%29",
+        "title": "File:NES SimCity.png",
+        "width": 256,
+        "height": 224,
+        "bytes": 9323
+      },
+      {
+        "filename": "simcity_yt_t-gA_i7nYcA.jpg",
+        "path": "screenshots/simcity_yt_t-gA_i7nYcA.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/t-gA_i7nYcA/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=t-gA_i7nYcA",
+        "video_title": "SimCity longplay (PC Game, 1989)",
+        "bytes": 137010
+      },
+      {
+        "filename": "simcity_yt_LHYMFgs20oE.jpg",
+        "path": "screenshots/simcity_yt_LHYMFgs20oE.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/LHYMFgs20oE/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=LHYMFgs20oE",
+        "video_title": "SimCity v1.2 original longplay - Maxis, 1989 - Will Wright - PC / DOS city building classic gameplay",
+        "bytes": 207576
+      }
+    ]
+  },
+  "incredible_machine": {
+    "title": "The Incredible Machine",
+    "images": [
+      {
+        "filename": "incredible_machine_yt_pTbSMKGQ_rU.jpg",
+        "path": "screenshots/incredible_machine_yt_pTbSMKGQ_rU.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/pTbSMKGQ_rU/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=pTbSMKGQ_rU",
+        "video_title": "Longplay: The Incredible Machine (1993) [MS-DOS]",
+        "bytes": 110385
+      },
+      {
+        "filename": "incredible_machine_yt__htVALwY5NM.jpg",
+        "path": "screenshots/incredible_machine_yt__htVALwY5NM.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/_htVALwY5NM/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=_htVALwY5NM",
+        "video_title": "Longplay: The Even More! Incredible Machine (Puzzle 1/170 - 100%) - CD Audio [MS-DOS] (1993) | 4K/60",
+        "bytes": 164931
+      }
+    ]
+  },
+  "freddi_fish": {
+    "title": "Freddi Fish and the Case of the Missing Kelp Seeds",
+    "images": [
+      {
+        "filename": "freddi_fish_01.jpg",
+        "path": "screenshots/freddi_fish_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/283940/ss_d6d219dfc72443c462429ecf6e832f0625e82b53.1920x1080.jpg?t=1578016205",
+        "store_url": "https://store.steampowered.com/app/283940/",
+        "bytes": 108073
+      },
+      {
+        "filename": "freddi_fish_02.jpg",
+        "path": "screenshots/freddi_fish_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/283940/ss_eb8a55d6d256cd4ab509c16b6b43489be2f3cf69.1920x1080.jpg?t=1578016205",
+        "store_url": "https://store.steampowered.com/app/283940/",
+        "bytes": 157098
+      },
+      {
+        "filename": "freddi_fish_03.jpg",
+        "path": "screenshots/freddi_fish_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/283940/ss_b7fa3b64ddfa2b29fb28c4a8e52aceabfb998921.1920x1080.jpg?t=1578016205",
+        "store_url": "https://store.steampowered.com/app/283940/",
+        "bytes": 100682
+      }
+    ]
+  },
+  "zoombinis": {
+    "title": "Zoombinis",
+    "images": [
+      {
+        "filename": "zoombinis_01.jpg",
+        "path": "screenshots/zoombinis_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397430/ss_76b01526bc9c9891fc0366bffe56b7f9ee54c8d3.1920x1080.jpg?t=1749361401",
+        "store_url": "https://store.steampowered.com/app/397430/",
+        "bytes": 213164
+      },
+      {
+        "filename": "zoombinis_02.jpg",
+        "path": "screenshots/zoombinis_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397430/ss_9019ff35126d5e7627f0925420424b6bb509c723.1920x1080.jpg?t=1749361401",
+        "store_url": "https://store.steampowered.com/app/397430/",
+        "bytes": 310747
+      },
+      {
+        "filename": "zoombinis_03.jpg",
+        "path": "screenshots/zoombinis_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397430/ss_6166cb87df4a324ae4786103d1b782b353b4c741.1920x1080.jpg?t=1749361401",
+        "store_url": "https://store.steampowered.com/app/397430/",
+        "bytes": 426971
+      }
+    ]
+  },
+  "mavis_beacon": {
+    "title": "Mavis Beacon Teaches Typing",
+    "images": [
+      {
+        "filename": "mavis_beacon_yt_CB6Zi8XnAzg.jpg",
+        "path": "screenshots/mavis_beacon_yt_CB6Zi8XnAzg.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/CB6Zi8XnAzg/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=CB6Zi8XnAzg",
+        "video_title": "Mavis Beacon Teaches Typing gameplay (PC Game, 1987)",
+        "bytes": 90714
+      },
+      {
+        "filename": "mavis_beacon_yt_8SbkBVpjofg.jpg",
+        "path": "screenshots/mavis_beacon_yt_8SbkBVpjofg.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/8SbkBVpjofg/sddefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=8SbkBVpjofg",
+        "video_title": "Mavis Beacon Teaches Typing 8 (PC) - \"Gameplay\"",
+        "bytes": 30600
+      }
+    ]
+  },
+  "typing_of_the_dead": {
+    "title": "The Typing of the Dead: Overkill",
+    "images": [
+      {
+        "filename": "typing_of_the_dead_01.jpg",
+        "path": "screenshots/typing_of_the_dead_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/246580/ss_fbc049532e42291fe852adae05232f74d2ed53c2.1920x1080.jpg?t=1763675367",
+        "store_url": "https://store.steampowered.com/app/246580/",
+        "bytes": 427881
+      },
+      {
+        "filename": "typing_of_the_dead_02.jpg",
+        "path": "screenshots/typing_of_the_dead_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/246580/ss_e67e785ccd2cb7c485a3a74c1a15ddc657c18a33.1920x1080.jpg?t=1763675367",
+        "store_url": "https://store.steampowered.com/app/246580/",
+        "bytes": 656221
+      },
+      {
+        "filename": "typing_of_the_dead_03.jpg",
+        "path": "screenshots/typing_of_the_dead_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/246580/ss_136d27169fbb17dc641ecd7c2e367c046f2515b9.1920x1080.jpg?t=1763675367",
+        "store_url": "https://store.steampowered.com/app/246580/",
+        "bytes": 788803
+      }
+    ]
+  },
+  "brain_age": {
+    "title": "Brain Age",
+    "images": [
+      {
+        "filename": "brain_age_wiki_01.jpg",
+        "path": "screenshots/brain_age_wiki_01.jpg",
+        "source": "wikipedia",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Holding-NDS-sideways.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page_url": "https://en.wikipedia.org/wiki/Brain_Age%3A_Train_Your_Brain_in_Minutes_a_Day%21",
+        "title": "File:Holding-NDS-sideways.jpg",
+        "width": 2240,
+        "height": 1400,
+        "bytes": 445541
+      },
+      {
+        "filename": "brain_age_wiki_02.jpg",
+        "path": "screenshots/brain_age_wiki_02.jpg",
+        "source": "wikipedia",
+        "source_url": "https://upload.wikimedia.org/wikipedia/en/e/ef/NDS_BrainTrainingForAdults.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page_url": "https://en.wikipedia.org/wiki/Brain_Age%3A_Train_Your_Brain_in_Minutes_a_Day%21",
+        "title": "File:NDS BrainTrainingForAdults.jpg",
+        "width": 333,
+        "height": 298,
+        "bytes": 32964
+      },
+      {
+        "filename": "brain_age_yt_KupNZ8AGPRs.jpg",
+        "path": "screenshots/brain_age_yt_KupNZ8AGPRs.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/KupNZ8AGPRs/sddefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=KupNZ8AGPRs",
+        "video_title": "Longplay of Brain Age: Train Your Brain in Minutes a Day!",
+        "bytes": 48673
+      },
+      {
+        "filename": "brain_age_yt_vtjqyvh0QCY.jpg",
+        "path": "screenshots/brain_age_yt_vtjqyvh0QCY.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/vtjqyvh0QCY/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=vtjqyvh0QCY",
+        "video_title": "Dr. Kawashima's Brain Training DS - Full Game Playthrough",
+        "bytes": 91184
+      }
+    ]
+  },
+  "minecraft_education": {
+    "title": "Minecraft Education",
+    "images": [
+      {
+        "filename": "minecraft_education_yt_mS4Y_avaBWw.jpg",
+        "path": "screenshots/minecraft_education_yt_mS4Y_avaBWw.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/mS4Y_avaBWw/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=mS4Y_avaBWw",
+        "video_title": "Minecraft Beta: Chemistry Lab (Education Edition)",
+        "bytes": 183796
+      },
+      {
+        "filename": "minecraft_education_yt_2qThRGJRkls.jpg",
+        "path": "screenshots/minecraft_education_yt_2qThRGJRkls.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/2qThRGJRkls/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=2qThRGJRkls",
+        "video_title": "Chemistry World - MINECRAFT EDUCATION",
+        "bytes": 201228
+      }
+    ]
+  },
+  "minecraft": {
+    "title": "Minecraft",
+    "images": [
+      {
+        "filename": "minecraft_wiki_01.png",
+        "path": "screenshots/minecraft_wiki_01.png",
+        "source": "wikipedia",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Screenshot_from_the_Minecraft_End.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page_url": "https://en.wikipedia.org/wiki/Minecraft",
+        "title": "File:Screenshot from the Minecraft End.png",
+        "width": 1920,
+        "height": 960,
+        "bytes": 492712
+      },
+      {
+        "filename": "minecraft_wiki_02.png",
+        "path": "screenshots/minecraft_wiki_02.png",
+        "source": "wikipedia",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Screenshot_from_the_Minecraft_Nether.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page_url": "https://en.wikipedia.org/wiki/Minecraft",
+        "title": "File:Screenshot from the Minecraft Nether.png",
+        "width": 1920,
+        "height": 960,
+        "bytes": 762578
+      }
+    ]
+  },
+  "kerbal_space_program": {
+    "title": "Kerbal Space Program",
+    "images": [
+      {
+        "filename": "kerbal_space_program_01.jpg",
+        "path": "screenshots/kerbal_space_program_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_44f586b0c58ed455c309efd87ce15f46e072242b.1920x1080.jpg?t=1738037585",
+        "store_url": "https://store.steampowered.com/app/220200/",
+        "bytes": 195892
+      },
+      {
+        "filename": "kerbal_space_program_02.jpg",
+        "path": "screenshots/kerbal_space_program_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_56a37855f26e4737222e912a2e309cb26386ae68.1920x1080.jpg?t=1738037585",
+        "store_url": "https://store.steampowered.com/app/220200/",
+        "bytes": 358404
+      },
+      {
+        "filename": "kerbal_space_program_03.jpg",
+        "path": "screenshots/kerbal_space_program_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_f93547d532f3b0b19dbc23a1500fd313f3619e03.1920x1080.jpg?t=1738037585",
+        "store_url": "https://store.steampowered.com/app/220200/",
+        "bytes": 669869
+      }
+    ]
+  },
+  "rocksmith_2014": {
+    "title": "Rocksmith 2014",
+    "images": [
+      {
+        "filename": "rocksmith_2014_01.jpg",
+        "path": "screenshots/rocksmith_2014_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221680/ss_dbbea1cc50fa822b88b27261a8497de9969db755.1920x1080.jpg?t=1738085431",
+        "store_url": "https://store.steampowered.com/app/221680/",
+        "bytes": 304410
+      },
+      {
+        "filename": "rocksmith_2014_02.jpg",
+        "path": "screenshots/rocksmith_2014_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221680/ss_26d63a5384c78ac8014617333ea5ccbda16e6644.1920x1080.jpg?t=1738085431",
+        "store_url": "https://store.steampowered.com/app/221680/",
+        "bytes": 407363
+      },
+      {
+        "filename": "rocksmith_2014_03.jpg",
+        "path": "screenshots/rocksmith_2014_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221680/ss_4939f7d062257a638f09470fa7bddda28334abe1.1920x1080.jpg?t=1738085431",
+        "store_url": "https://store.steampowered.com/app/221680/",
+        "bytes": 536448
+      }
+    ]
+  },
+  "human_resource_machine": {
+    "title": "Human Resource Machine",
+    "images": [
+      {
+        "filename": "human_resource_machine_01.jpg",
+        "path": "screenshots/human_resource_machine_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/375820/ss_5de238ca62f67dc97c940bd6af61c03a4320c981.1920x1080.jpg?t=1692721273",
+        "store_url": "https://store.steampowered.com/app/375820/",
+        "bytes": 245128
+      },
+      {
+        "filename": "human_resource_machine_02.jpg",
+        "path": "screenshots/human_resource_machine_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/375820/ss_4a55aa15071a8ae58b2a90015dbb4e35ecaa8723.1920x1080.jpg?t=1692721273",
+        "store_url": "https://store.steampowered.com/app/375820/",
+        "bytes": 251072
+      },
+      {
+        "filename": "human_resource_machine_03.jpg",
+        "path": "screenshots/human_resource_machine_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/375820/ss_eed19c65fcb61b9a1d211d0a2670e623c571ad23.1920x1080.jpg?t=1692721273",
+        "store_url": "https://store.steampowered.com/app/375820/",
+        "bytes": 362540
+      }
+    ]
+  },
+  "seven_billion_humans": {
+    "title": "7 Billion Humans",
+    "images": [
+      {
+        "filename": "seven_billion_humans_01.jpg",
+        "path": "screenshots/seven_billion_humans_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792100/ss_84773301712e356120ef6ea03132db15b28e289d.1920x1080.jpg?t=1667105092",
+        "store_url": "https://store.steampowered.com/app/792100/",
+        "bytes": 287531
+      },
+      {
+        "filename": "seven_billion_humans_02.jpg",
+        "path": "screenshots/seven_billion_humans_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792100/ss_c8f1d507b1606bbfe4a6a3eca080e44ecf347c34.1920x1080.jpg?t=1667105092",
+        "store_url": "https://store.steampowered.com/app/792100/",
+        "bytes": 351140
+      }
+    ]
+  },
+  "turing_complete": {
+    "title": "Turing Complete",
+    "images": [
+      {
+        "filename": "turing_complete_01.jpg",
+        "path": "screenshots/turing_complete_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1444480/65ac5660daf8f24bad19c0df28dfa2454a8c7965/ss_65ac5660daf8f24bad19c0df28dfa2454a8c7965.1920x1080.jpg?t=1787893529",
+        "store_url": "https://store.steampowered.com/app/1444480/",
+        "bytes": 619136
+      },
+      {
+        "filename": "turing_complete_02.jpg",
+        "path": "screenshots/turing_complete_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1444480/10f0987dc0010cd1a95e99674b77bdf5ba91c948/ss_10f0987dc0010cd1a95e99674b77bdf5ba91c948.1920x1080.jpg?t=1787893529",
+        "store_url": "https://store.steampowered.com/app/1444480/",
+        "bytes": 476568
+      },
+      {
+        "filename": "turing_complete_03.jpg",
+        "path": "screenshots/turing_complete_03.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1444480/9f96587b027ecdefbb89b5225c3955f353442c63/ss_9f96587b027ecdefbb89b5225c3955f353442c63.1920x1080.jpg?t=1787893529",
+        "store_url": "https://store.steampowered.com/app/1444480/",
+        "bytes": 165211
+      },
+      {
+        "filename": "turing_complete_04.jpg",
+        "path": "screenshots/turing_complete_04.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1444480/f653a2687d410e5b1e9d5fcdfe76d0931672026e/ss_f653a2687d410e5b1e9d5fcdfe76d0931672026e.1920x1080.jpg?t=1787893529",
+        "store_url": "https://store.steampowered.com/app/1444480/",
+        "bytes": 199470
+      }
+    ]
+  },
+  "endless_alphabet": {
+    "title": "Endless Alphabet",
+    "images": [
+      {
+        "filename": "endless_alphabet_ios_01.png",
+        "path": "screenshots/endless_alphabet_ios_01.png",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/51/ff/23/51ff2331-403d-c3f8-7bf2-ab043d1482cc/mzl.mvxucdof.png/552x414bb.png",
+        "store_url": "https://apps.apple.com/us/app/endless-alphabet/id591626572?uo=4",
+        "bytes": 286816
+      },
+      {
+        "filename": "endless_alphabet_ios_02.png",
+        "path": "screenshots/endless_alphabet_ios_02.png",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/ae/05/18/ae0518b1-e2c8-ddcf-cee2-e0c4f05d91aa/mzl.zjqdnqsx.png/552x414bb.png",
+        "store_url": "https://apps.apple.com/us/app/endless-alphabet/id591626572?uo=4",
+        "bytes": 278180
+      }
+    ]
+  },
+  "terra_nil": {
+    "title": "Terra Nil",
+    "images": [
+      {
+        "filename": "terra_nil_01.jpg",
+        "path": "screenshots/terra_nil_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593030/ss_6cd1cb55eaa724b291f669f8d9d17b88ecb1f2e9.1920x1080.jpg?t=1776447714",
+        "store_url": "https://store.steampowered.com/app/1593030/",
+        "bytes": 781148
+      },
+      {
+        "filename": "terra_nil_02.jpg",
+        "path": "screenshots/terra_nil_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593030/ss_d38258aeac2379c3485912bf7b6f47f566f4ff6c.1920x1080.jpg?t=1776447714",
+        "store_url": "https://store.steampowered.com/app/1593030/",
+        "bytes": 777389
+      }
+    ]
+  },
+  "universe_sandbox": {
+    "title": "Universe Sandbox",
+    "images": [
+      {
+        "filename": "universe_sandbox_01.jpg",
+        "path": "screenshots/universe_sandbox_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230290/51403cdf946510e4031f1ae4bed2dd69d5cd473f/ss_51403cdf946510e4031f1ae4bed2dd69d5cd473f.1920x1080.jpg?t=1793801004",
+        "store_url": "https://store.steampowered.com/app/230290/",
+        "bytes": 488084
+      },
+      {
+        "filename": "universe_sandbox_02.jpg",
+        "path": "screenshots/universe_sandbox_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230290/05149b63cc368cb253aad35c55481040791870ae/ss_05149b63cc368cb253aad35c55481040791870ae.1920x1080.jpg?t=1793801004",
+        "store_url": "https://store.steampowered.com/app/230290/",
+        "bytes": 397789
+      }
+    ]
+  },
+  "plague_inc": {
+    "title": "Plague Inc: Evolved",
+    "images": [
+      {
+        "filename": "plague_inc_01.jpg",
+        "path": "screenshots/plague_inc_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/246620/ss_9a5c4d45543113ad9de9d9b928f6fadf1fa17d25.1920x1080.jpg?t=1795435601",
+        "store_url": "https://store.steampowered.com/app/246620/",
+        "bytes": 530921
+      },
+      {
+        "filename": "plague_inc_02.jpg",
+        "path": "screenshots/plague_inc_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/246620/ac1f90dba97bb4e25ed99196f331c87519c18a54/ss_ac1f90dba97bb4e25ed99196f331c87519c18a54.1920x1080.jpg?t=1795435601",
+        "store_url": "https://store.steampowered.com/app/246620/",
+        "bytes": 314281
+      }
+    ]
+  },
+  "epistory": {
+    "title": "Epistory - Typing Chronicles",
+    "images": [
+      {
+        "filename": "epistory_01.jpg",
+        "path": "screenshots/epistory_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/398850/ss_f3a3a856a16c6f9e43c36b3abc16d9e41f8cba3d.1920x1080.jpg?t=1754388260",
+        "store_url": "https://store.steampowered.com/app/398850/",
+        "bytes": 563864
+      },
+      {
+        "filename": "epistory_02.jpg",
+        "path": "screenshots/epistory_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/398850/ss_fce758055e9ddde80359ffcc9d6083bcdcbdf3fe.1920x1080.jpg?t=1754388260",
+        "store_url": "https://store.steampowered.com/app/398850/",
+        "bytes": 662574
+      }
+    ]
+  },
+  "eco": {
+    "title": "Eco",
+    "images": [
+      {
+        "filename": "eco_01.jpg",
+        "path": "screenshots/eco_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/382310/ss_1274926dada7ac4f001d973fa7db6028c06c6b70.1920x1080.jpg?t=1798135845",
+        "store_url": "https://store.steampowered.com/app/382310/",
+        "bytes": 575404
+      },
+      {
+        "filename": "eco_02.jpg",
+        "path": "screenshots/eco_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/382310/ss_2af0884ef6f40738166e818daa511455d9e33954.1920x1080.jpg?t=1798135845",
+        "store_url": "https://store.steampowered.com/app/382310/",
+        "bytes": 801173
+      }
+    ]
+  },
+  "shenzhen_io": {
+    "title": "SHENZHEN I/O",
+    "images": [
+      {
+        "filename": "shenzhen_io_01.jpg",
+        "path": "screenshots/shenzhen_io_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504210/ss_f82dbe324f90188e80c1b576735b11d0470aa599.1920x1080.jpg?t=1787697741",
+        "store_url": "https://store.steampowered.com/app/504210/",
+        "bytes": 491240
+      },
+      {
+        "filename": "shenzhen_io_02.jpg",
+        "path": "screenshots/shenzhen_io_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504210/ss_cd0868d4ca1e22da7ac4c10b45c072ad05581577.1920x1080.jpg?t=1787697741",
+        "store_url": "https://store.steampowered.com/app/504210/",
+        "bytes": 464318
+      }
+    ]
+  },
+  "valiant_hearts": {
+    "title": "Valiant Hearts: The Great War",
+    "images": [
+      {
+        "filename": "valiant_hearts_01.jpg",
+        "path": "screenshots/valiant_hearts_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/260230/ss_6cd2a0530ea5d414111862229bc6950299a4adf1.1920x1080.jpg?t=1782158578",
+        "store_url": "https://store.steampowered.com/app/260230/",
+        "bytes": 530869
+      },
+      {
+        "filename": "valiant_hearts_02.jpg",
+        "path": "screenshots/valiant_hearts_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/260230/ss_c2d1ae7fbd0eeb8ceba84f07b3640926ba533426.1920x1080.jpg?t=1782158578",
+        "store_url": "https://store.steampowered.com/app/260230/",
+        "bytes": 1461018
+      }
+    ]
+  },
+  "discovery_tour_egypt": {
+    "title": "Discovery Tour by Assassin's Creed: Ancient Egypt",
+    "images": [
+      {
+        "filename": "discovery_tour_egypt_01.jpg",
+        "path": "screenshots/discovery_tour_egypt_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/775430/ss_75befb8a9bb88ac76c7e762c4d5f4196d78d1e6a.1920x1080.jpg?t=1765572523",
+        "store_url": "https://store.steampowered.com/app/775430/",
+        "bytes": 486900
+      },
+      {
+        "filename": "discovery_tour_egypt_02.jpg",
+        "path": "screenshots/discovery_tour_egypt_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/775430/ss_700ba22c98be9c9c239fb970a8297bcca67a34c0.1920x1080.jpg?t=1765572523",
+        "store_url": "https://store.steampowered.com/app/775430/",
+        "bytes": 811962
+      }
+    ]
+  },
+  "discovery_tour_greece": {
+    "title": "Discovery Tour by Assassin's Creed: Ancient Greece",
+    "images": [
+      {
+        "filename": "discovery_tour_greece_yt_cQ7Mfs46zIo.jpg",
+        "path": "screenshots/discovery_tour_greece_yt_cQ7Mfs46zIo.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/cQ7Mfs46zIo/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=cQ7Mfs46zIo",
+        "video_title": "Ubisoft Discovery Tour Ancient Greece Gameplay",
+        "bytes": 133723
+      }
+    ]
+  },
+  "discovery_tour_viking": {
+    "title": "Discovery Tour: Viking Age",
+    "images": [
+      {
+        "filename": "discovery_tour_viking_yt_1uS1W7iE83I.jpg",
+        "path": "screenshots/discovery_tour_viking_yt_1uS1W7iE83I.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/1uS1W7iE83I/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=1uS1W7iE83I",
+        "video_title": "Discovery Tour: Viking Age Full Quests | Assassin's Creed Valhalla",
+        "bytes": 157496
+      }
+    ]
+  },
+  "wagotabi": {
+    "title": "Wagotabi: A Japanese Journey",
+    "images": [
+      {
+        "filename": "wagotabi_01.jpg",
+        "path": "screenshots/wagotabi_01.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701720/53578781d025ca7b74e01b9b74600b3c3547c5bd/ss_53578781d025ca7b74e01b9b74600b3c3547c5bd.1920x1080.jpg?t=1795614581",
+        "store_url": "https://store.steampowered.com/app/2701720/",
+        "bytes": 468707
+      },
+      {
+        "filename": "wagotabi_02.jpg",
+        "path": "screenshots/wagotabi_02.jpg",
+        "source": "steam",
+        "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701720/ss_6e966ab9b6925d68c4b89f410720331a13710b41.1920x1080.jpg?t=1795614581",
+        "store_url": "https://store.steampowered.com/app/2701720/",
+        "bytes": 167797
+      }
+    ]
+  },
+  "dragonbox_algebra": {
+    "title": "DragonBox Algebra",
+    "images": [
+      {
+        "filename": "dragonbox_algebra_ios_01.png",
+        "path": "screenshots/dragonbox_algebra_ios_01.png",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/51/1b/a2511b7f-aa30-9de9-d6bc-bc409290d8f7/d25eee33-131c-45ae-a43d-4138f93624ec_0_APP_IPAD_PRO_129_0.png/576x768bb.png",
+        "store_url": "https://apps.apple.com/us/app/kahoot-algebra-by-dragonbox/id1550574178?uo=4",
+        "bytes": 221898
+      },
+      {
+        "filename": "dragonbox_algebra_ios_02.jpg",
+        "path": "screenshots/dragonbox_algebra_ios_02.jpg",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/a9/b6/c1a9b699-254e-d630-c08b-7e2abc718582/IPAD_PRO_129_02.jpg/576x768bb.jpg",
+        "store_url": "https://apps.apple.com/us/app/kahoot-algebra-by-dragonbox/id1550574178?uo=4",
+        "bytes": 55447
+      },
+      {
+        "filename": "dragonbox_algebra_ios_03.png",
+        "path": "screenshots/dragonbox_algebra_ios_03.png",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/f2/ed/5bf2ed5d-b17a-e040-9214-05063b55ef83/c52a6da2-479c-46fc-9b87-57119faa1705_2_APP_IPAD_PRO_129_2.png/576x768bb.png",
+        "store_url": "https://apps.apple.com/us/app/kahoot-algebra-by-dragonbox/id1550574178?uo=4",
+        "bytes": 276348
+      }
+    ]
+  },
+  "dragonbox_algebra_2": {
+    "title": "DragonBox Algebra 2",
+    "images": [
+      {
+        "filename": "dragonbox_algebra_2_ios_01.jpg",
+        "path": "screenshots/dragonbox_algebra_2_ios_01.jpg",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/77/c2/6177c27c-1f25-40c3-1ed8-87fd360bf7ce/3c537595-1470-4da8-aca5-4e5818223e1f_1_APP_IPAD_PRO_129.jpg/576x768bb.jpg",
+        "store_url": "https://apps.apple.com/us/app/kahoot-algebra-2-by-dragonbox/id1550574547?uo=4",
+        "bytes": 75899
+      },
+      {
+        "filename": "dragonbox_algebra_2_ios_02.jpg",
+        "path": "screenshots/dragonbox_algebra_2_ios_02.jpg",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/71/bc/2771bc42-3339-861f-ae12-e95eaf0d50d7/3fc22c06-3638-4dd0-90d0-5d94cd590848_2_APP_IPAD_PRO_129.jpg/576x768bb.jpg",
+        "store_url": "https://apps.apple.com/us/app/kahoot-algebra-2-by-dragonbox/id1550574547?uo=4",
+        "bytes": 62309
+      }
+    ]
+  },
+  "dragonbox_numbers": {
+    "title": "DragonBox Numbers",
+    "images": [
+      {
+        "filename": "dragonbox_numbers_ios_01.jpg",
+        "path": "screenshots/dragonbox_numbers_ios_01.jpg",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/32/4e/e3324ec5-1311-0c61-241f-64a69224c6c2/dacd1aaa-c9b9-4649-ac0d-a8f1711bc93f_IPadPro_AppStoreNumbers-En_1.jpg/576x768bb.jpg",
+        "store_url": "https://apps.apple.com/us/app/kahoot-numbers-by-dragonbox/id1529174508?uo=4",
+        "bytes": 82663
+      },
+      {
+        "filename": "dragonbox_numbers_ios_02.png",
+        "path": "screenshots/dragonbox_numbers_ios_02.png",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/a7/e8/b0a7e8ec-0167-a9da-f98f-d5ecb106d35c/8713374d-ab86-490c-bd4c-bfa0197eef73_IPadPro_AppStoreNumbers_2.png/576x768bb.png",
+        "store_url": "https://apps.apple.com/us/app/kahoot-numbers-by-dragonbox/id1529174508?uo=4",
+        "bytes": 203119
+      }
+    ]
+  },
+  "duolingo": {
+    "title": "Duolingo",
+    "images": [
+      {
+        "filename": "duolingo_ios_01.jpg",
+        "path": "screenshots/duolingo_ios_01.jpg",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/95/fc/a495fc5f-c0be-ffe8-8847-45cbbaae9987/Tablet_-_Default_-_first_screen_adapt_Var_2_01.png/360x480bb.jpg",
+        "store_url": "https://apps.apple.com/us/app/duolingo-learn-languages/id570060128?uo=4",
+        "bytes": 25354
+      },
+      {
+        "filename": "duolingo_ios_02.jpg",
+        "path": "screenshots/duolingo_ios_02.jpg",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/ef/44/78ef44ed-7a2e-2a36-4e13-274b53f8328b/V2_Tablet_02.jpg/360x480bb.jpg",
+        "store_url": "https://apps.apple.com/us/app/duolingo-learn-languages/id570060128?uo=4",
+        "bytes": 24281
+      },
+      {
+        "filename": "duolingo_ios_03.jpg",
+        "path": "screenshots/duolingo_ios_03.jpg",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/c2/61/05c26136-ccf4-bc28-1ddc-12905f8586d7/V2_Tablet_03.jpg/360x480bb.jpg",
+        "store_url": "https://apps.apple.com/us/app/duolingo-learn-languages/id570060128?uo=4",
+        "bytes": 26937
+      }
+    ]
+  },
+  "prodigy_math": {
+    "title": "Prodigy Math",
+    "images": [
+      {
+        "filename": "prodigy_math_ios_01.png",
+        "path": "screenshots/prodigy_math_ios_01.png",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/42/33/08423373-435a-08ce-fe6d-934875c66a32/cc17e67f-bb29-4f0c-84da-0368f84befe6_Apple_App_Store_iPad_Pro_Gen_2-1_.png/576x768bb.png",
+        "store_url": "https://apps.apple.com/us/app/prodigy-math-game/id950795722?uo=4",
+        "bytes": 590059
+      },
+      {
+        "filename": "prodigy_math_ios_02.png",
+        "path": "screenshots/prodigy_math_ios_02.png",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/6e/2b/826e2bca-d9b0-8832-48c7-397fdda73850/4be43232-79e9-4c73-9bd3-ded67d94dad3_Apple_App_Store_iPad_Pro_Gen_2-2.png/576x768bb.png",
+        "store_url": "https://apps.apple.com/us/app/prodigy-math-game/id950795722?uo=4",
+        "bytes": 514126
+      },
+      {
+        "filename": "prodigy_math_ios_03.png",
+        "path": "screenshots/prodigy_math_ios_03.png",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/a8/f3/ada8f3d4-a7e5-2f98-a310-0922ea70d3d4/43777fe5-6d92-4fdb-ba18-60b0e15127e6_Apple_App_Store_iPad_Pro_Gen_2-3.png/576x768bb.png",
+        "store_url": "https://apps.apple.com/us/app/prodigy-math-game/id950795722?uo=4",
+        "bytes": 528506
+      }
+    ]
+  },
+  "kahoot": {
+    "title": "Kahoot!",
+    "images": [
+      {
+        "filename": "kahoot_ios_01.png",
+        "path": "screenshots/kahoot_ios_01.png",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/b4/3c/13b43c23-7f1f-b13d-0c00-95ce2e1d8224/0_APP_IPAD_PRO_129_0.png/576x768bb.png",
+        "store_url": "https://apps.apple.com/us/app/kahoot-play-create-quizzes/id1131203560?uo=4",
+        "bytes": 597553
+      },
+      {
+        "filename": "kahoot_ios_02.png",
+        "path": "screenshots/kahoot_ios_02.png",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/ec/82/16ec8272-2582-599e-fb9f-5cb0614cc300/1_APP_IPAD_PRO_129_1.png/576x768bb.png",
+        "store_url": "https://apps.apple.com/us/app/kahoot-play-create-quizzes/id1131203560?uo=4",
+        "bytes": 288704
+      }
+    ]
+  },
+  "pok_pok": {
+    "title": "Pok Pok Playroom",
+    "images": [
+      {
+        "filename": "pok_pok_ios_01.jpg",
+        "path": "screenshots/pok_pok_ios_01.jpg",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/5b/1c/855b1ccb-7102-d68d-bff0-45a1c3c2a7c2/12.9-001.jpg/360x480bb.jpg",
+        "store_url": "https://apps.apple.com/us/app/pok-pok-montessori-preschool/id1550204730?uo=4",
+        "bytes": 59583
+      },
+      {
+        "filename": "pok_pok_ios_02.jpg",
+        "path": "screenshots/pok_pok_ios_02.jpg",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/09/6a/71096a10-8519-f146-f481-22a3eaeda2d4/12.9-002.jpg/360x480bb.jpg",
+        "store_url": "https://apps.apple.com/us/app/pok-pok-montessori-preschool/id1550204730?uo=4",
+        "bytes": 46385
+      },
+      {
+        "filename": "pok_pok_ios_03.jpg",
+        "path": "screenshots/pok_pok_ios_03.jpg",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/84/19/e48419e5-18bf-e24d-7a7d-6d151f6158c7/12.9-003.jpg/360x480bb.jpg",
+        "store_url": "https://apps.apple.com/us/app/pok-pok-montessori-preschool/id1550204730?uo=4",
+        "bytes": 40042
+      }
+    ]
+  },
+  "slice_fractions": {
+    "title": "Slice Fractions",
+    "images": [
+      {
+        "filename": "slice_fractions_ios_01.png",
+        "path": "screenshots/slice_fractions_ios_01.png",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/9e/2f/ca/9e2fca15-5858-30a5-da60-a1a6867f3b1b/mzl.iqzjhtki.png/552x414bb.png",
+        "store_url": "https://apps.apple.com/us/app/slice-fractions/id794730213?uo=4",
+        "bytes": 256054
+      },
+      {
+        "filename": "slice_fractions_ios_02.png",
+        "path": "screenshots/slice_fractions_ios_02.png",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/3e/cf/46/3ecf46e2-bafd-8b9f-49e1-2b20ee1cf1d1/mzl.xheszwvm.png/552x414bb.png",
+        "store_url": "https://apps.apple.com/us/app/slice-fractions/id794730213?uo=4",
+        "bytes": 286916
+      }
+    ]
+  },
+  "yousician": {
+    "title": "Yousician",
+    "images": [
+      {
+        "filename": "yousician_ios_01.jpg",
+        "path": "screenshots/yousician_ios_01.jpg",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/28/e0/3628e098-ddd9-123f-844d-e6f2cdc43fe9/App_store_YS_ipad13_2048x2732_1.jpg/360x480bb.jpg",
+        "store_url": "https://apps.apple.com/us/app/yousician-learn-guitar-more/id959883039?uo=4",
+        "bytes": 36950
+      },
+      {
+        "filename": "yousician_ios_02.jpg",
+        "path": "screenshots/yousician_ios_02.jpg",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/36/35/df3635f1-d443-0c92-d90b-5bd740bb75c0/App_store_YS_ipad13_2048x2732_2.jpg/360x480bb.jpg",
+        "store_url": "https://apps.apple.com/us/app/yousician-learn-guitar-more/id959883039?uo=4",
+        "bytes": 42964
+      }
+    ]
+  },
+  "swift_playgrounds": {
+    "title": "Swift Playgrounds",
+    "images": [
+      {
+        "filename": "swift_playgrounds_ios_01.png",
+        "path": "screenshots/swift_playgrounds_ios_01.png",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/0c/54/860c543a-d882-ebdc-cdb2-948045890b0c/86aad280-61f8-4764-8ff7-421991bbd10c_1-English.png/552x414bb.png",
+        "store_url": "https://apps.apple.com/us/app/swift-playground/id908519492?uo=4",
+        "bytes": 188297
+      },
+      {
+        "filename": "swift_playgrounds_ios_02.png",
+        "path": "screenshots/swift_playgrounds_ios_02.png",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/17/f9/c617f97c-1d98-e31c-d1af-c455e736f2d7/77854e3f-80d0-4009-8082-af668cf82abd_2-English.png/552x414bb.png",
+        "store_url": "https://apps.apple.com/us/app/swift-playground/id908519492?uo=4",
+        "bytes": 156915
+      }
+    ]
+  },
+  "brilliant": {
+    "title": "Brilliant",
+    "images": [
+      {
+        "filename": "brilliant_ios_01.jpg",
+        "path": "screenshots/brilliant_ios_01.jpg",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/48/7b/f3/487bf384-6c59-43b7-e24f-43ec7b80842f/mobile_-_272.png/360x480bb.jpg",
+        "store_url": "https://apps.apple.com/us/app/brilliant-learn-math-coding/id913335252?uo=4",
+        "bytes": 18030
+      },
+      {
+        "filename": "brilliant_ios_02.jpg",
+        "path": "screenshots/brilliant_ios_02.jpg",
+        "source": "app_store",
+        "source_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/c5/91/92c5916e-913d-c488-4172-1b487d94b389/mobile_-_273.png/360x480bb.jpg",
+        "store_url": "https://apps.apple.com/us/app/brilliant-learn-math-coding/id913335252?uo=4",
+        "bytes": 21250
+      }
+    ]
+  },
+  "oregon_trail_1985": {
+    "title": "The Oregon Trail (1985 Apple II)",
+    "images": [
+      {
+        "filename": "oregon_trail_1985_yt_EzNkocS1img.jpg",
+        "path": "screenshots/oregon_trail_1985_yt_EzNkocS1img.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/EzNkocS1img/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=EzNkocS1img",
+        "video_title": "The Oregon Trail (Apple II) Playthrough",
+        "bytes": 229848
+      },
+      {
+        "filename": "oregon_trail_1985_yt_DwHee12Z_Dg.jpg",
+        "path": "screenshots/oregon_trail_1985_yt_DwHee12Z_Dg.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/DwHee12Z_Dg/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=DwHee12Z_Dg",
+        "video_title": "The Oregon Trail - longplay fullplay - MECC, 1985 - Apple II version | also for DOS / C64 / Mac",
+        "bytes": 136031
+      }
+    ]
+  },
+  "discovery_tour": {
+    "title": "Assassin's Creed Discovery Tour",
+    "images": [
+      {
+        "filename": "discovery_tour_yt_qSRUdgk-uk8.jpg",
+        "path": "screenshots/discovery_tour_yt_qSRUdgk-uk8.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/qSRUdgk-uk8/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=qSRUdgk-uk8",
+        "video_title": "Assassin's Creed Discovery Tour The Ancient Egypt",
+        "bytes": 147979
+      },
+      {
+        "filename": "discovery_tour_yt_na8sbXIreUo.jpg",
+        "path": "screenshots/discovery_tour_yt_na8sbXIreUo.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/na8sbXIreUo/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=na8sbXIreUo",
+        "video_title": "Assassin's Creed Discovery Tour | Part 1 | Ancient Egypt | Region: Alexandria",
+        "bytes": 74601
+      }
+    ]
+  },
+  "blooket": {
+    "title": "Blooket",
+    "images": [
+      {
+        "filename": "blooket_yt_3HaL1xWtAd4.jpg",
+        "path": "screenshots/blooket_yt_3HaL1xWtAd4.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/3HaL1xWtAd4/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=3HaL1xWtAd4",
+        "video_title": "Every Blooket Game Mode Explained",
+        "bytes": 146413
+      },
+      {
+        "filename": "blooket_yt_HNQ22_3VuLc.jpg",
+        "path": "screenshots/blooket_yt_HNQ22_3VuLc.jpg",
+        "source": "youtube_thumbnail",
+        "source_url": "https://i.ytimg.com/vi/HNQ22_3VuLc/maxresdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=HNQ22_3VuLc",
+        "video_title": "Gold Quest Mode",
+        "bytes": 111033
+      }
+    ]
+  }
+}

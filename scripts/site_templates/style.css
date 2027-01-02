@@ -146,6 +146,22 @@
   --accent-hover: #a5b4fc;
 }
 
+[data-topic="educational-games"] {
+  --accent: #7c3aed;
+  --accent-2: #d97706;
+  --accent-ink: #ffffff;
+  --accent-soft: #f5f3ff;
+  --accent-hover: #6d28d9;
+}
+[data-theme="dark"] [data-topic="educational-games"],
+[data-theme="dark"][data-topic="educational-games"] {
+  --accent: #a78bfa;
+  --accent-2: #fbbf24;
+  --accent-ink: #100b20;
+  --accent-soft: rgba(167, 139, 250, 0.16);
+  --accent-hover: #c4b5fd;
+}
+
 @media (pointer: coarse) {
   :root { --target-size: 44px; }
 }
